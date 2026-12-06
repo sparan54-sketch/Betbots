@@ -56,6 +56,7 @@
   .board .empty { opacity: .8; font-size: 14px; }
   .legs { display: flex; justify-content: space-around; height: 44px; margin: 0 22%; }
   .legs span { width: 10px; height: 100%; }
+  .fbtag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #ff4fa3; color: #fff; vertical-align: middle; }
   .support { display: block; width: 100%; height: auto; overflow: visible; }
   .scare { display: block; }
   .sway-s { transform-origin: 70px 240px; animation: sway 5s ease-in-out infinite; }
@@ -477,7 +478,7 @@ function hoodScene() {
 // ---------------------------------------------------------------- shared widgets
 function billboard(k, b) {
   const c = latestCard(b);
-  const rows = c.picks.length ? c.picks.map(p => `<div class="row"><span class="p">${esc(p.pick)}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`).join("")
+  const rows = c.picks.length ? c.picks.map(p => `<div class="row"><span class="p">${esc(p.pick)}${p.fallback ? ' <small class="fbtag">fallback</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`).join("")
     : `<div class="empty">No card posted yet.</div>`;
   const title = k === "joey" ? "The Don's Card" : "Mother's Picks";
   const board = `<div class="board">${k === "kok" ? '<div class="spot"></div>' : ""}<h3>${title}</h3><div class="date">${esc(dayLabel(c.date))}</div><div class="rows">${rows}</div></div>`;
@@ -532,7 +533,7 @@ function scarecrow() {
   </g><defs><pattern id="plaid" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="5" fill="#0003"/><rect width="5" height="14" fill="#0003"/></pattern></defs></svg>`;
 }
 function pickCard(p) {
-  return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>
+  return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}${p.fallback ? ' <small class="fbtag">fallback</small>' : ""}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>
     <div class="meta">${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
     <div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</div>`;
 }
@@ -652,7 +653,7 @@ function renderHood() {
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>
         <div class="today"><h4>Today's plate · ${esc(dayLabel(c.date))}</h4>
-          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.pick)}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
+          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.pick)}${p.fallback ? ' <small class="fbtag">fallback</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
 }

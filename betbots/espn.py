@@ -21,6 +21,7 @@ LEAGUES = {
     "NBA": ("NBA", "basketball/nba", "basketball", {}),
     "WNBA": ("WNBA", "basketball/wnba", "basketball", {}),
     "NCAAB": ("College Basketball", "basketball/mens-college-basketball", "cbb", {"groups": "50"}),
+    "NCAAW": ("Women's College Basketball", "basketball/womens-college-basketball", "cbb", {"groups": "50"}),
     "NHL": ("NHL", "hockey/nhl", "hockey", {}),
     "MLB": ("MLB", "baseball/mlb", "baseball", {}),
     "EPL": ("Premier League", "soccer/eng.1", "soccer", {}),

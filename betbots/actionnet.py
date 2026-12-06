@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131 Safari/537.36")
 PAGES = {
-    "NFL": "nfl", "NCAAF": "ncaaf", "NBA": "nba", "WNBA": "wnba", "NCAAB": "ncaab",
+    "NFL": "nfl", "NCAAF": "ncaaf", "NBA": "nba", "WNBA": "wnba", "NCAAB": "ncaab", "NCAAW": "ncaaw",
     "NHL": "nhl", "MLB": "mlb",
     "EPL": "soccer", "LALIGA": "soccer", "SERIEA": "soccer", "BUNDESLIGA": "soccer",
     "LIGUE1": "soccer", "UCL": "soccer", "MLS": "soccer",

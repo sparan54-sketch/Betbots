@@ -182,6 +182,7 @@ def record(bot, st, chosen, now, label=None):
                                "team", "pick", "line", "open_line", "price", "open_price", "implied", "fair",
                                "prob", "ev", "units", "signal", "bucket", "features", "forced", "seg_mult",
                                "book", "source_name", "source_url", "fetched_from", "read_at", "books_checked")}
+        p["fallback"] = bool(r.get("fallback"))
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
                  made_at=now.isoformat(), result=None, pl=0.0,
                  segments=B.segment_keys(r),
@@ -211,8 +212,12 @@ def announcement(bot, picks, st):
     for p in picks:
         t = espn.parse_time(p["start"]).astimezone(ET).strftime("%a %-I:%M%p ET")
         read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
-        lines.append(f"- **{p['pick']} {fmt(p['price'])}** ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
+        tag = " [fallback]" if p.get("fallback") else ""
+        lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
+    if bot.focus_leagues and picks:
+        fb = sum(1 for p in picks if p.get("fallback"))
+        lines.append(f"_{len(picks) - fb} {'/'.join(bot.focus_leagues)} play(s), {fb} fallback._")
     if len(picks) < bot.min_picks:
         if st.get("_equalized"):
             lines.append(f"_{len(picks)} play(s) today: the other bot only had {len(picks)} verified, and both bots "

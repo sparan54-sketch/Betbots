@@ -28,6 +28,10 @@ class Persona:
     min_picks, max_picks, max_per_league = 5, 7, 3
     intros = outros = []
     lesson_prefix = ""
+    # focus_leagues: the bot's specialty. Its card comes only from these leagues (no per-league cap) and
+    # other sports are used only to reach min_picks when the specialty has too few verified plays.
+    focus_leagues = ()
+    exclude_leagues = ()  # leagues this bot never bets
 
     def fit(self, cand):
         return 1.0
@@ -53,11 +57,30 @@ class Persona:
         return rows
 
     def select(self, cands, brain, recent):
-        rows = self.evaluate(cands, brain)
-        chosen, games, per_league = [], set(), {}
+        rows = [r for r in self.evaluate(cands, brain) if r["league"] not in self.exclude_leagues]
+        if not self.focus_leagues:
+            return self._fill(rows, recent, [])
+        # specialty first: every verified play from the focus leagues, ranked, no league cap
+        focus = [r for r in rows if r["league"] in self.focus_leagues]
+        chosen = self._fill(focus, recent, [], capped=False)
+        for r in chosen:
+            r["fallback"] = False
+        if len(chosen) >= self.min_picks:
+            return chosen
+        # not enough specialty plays: top up to the daily minimum from other sports, ranked after them
+        rest = [r for r in rows if r["league"] not in self.focus_leagues]
+        extra = self._fill(rest, recent, chosen, target=self.min_picks)
+        for r in extra:
+            r["fallback"] = True
+        return chosen + extra
+
+    def _fill(self, rows, recent, already, capped=True, target=None):
+        chosen, games, per_league = [], {r["event_id"] for r in already}, {}
         positive = sum(1 for r in rows if r["score"] > 0)
-        target = max(self.min_picks, min(self.max_picks, positive))
-        for strict in (True, False):  # second pass relaxes league cap if the slate is thin
+        if target is None:
+            target = max(self.min_picks, min(self.max_picks, positive))
+        target -= len(already)
+        for strict in ((True, False) if capped else (False,)):  # second pass relaxes league cap if thin
             for r in rows:
                 if len(chosen) >= target:
                     break
@@ -93,6 +116,9 @@ class Persona:
                          f" (sizing x{r['seg_mult']:.2f}).")
         if r.get("forced"):
             facts.append("Thin board: no true edge here; this is the daily-minimum play, kept small.")
+        if r.get("fallback"):
+            facts.append(f"Fallback play: not enough verified {'/'.join(self.focus_leagues)} plays today, "
+                         f"so this one comes from outside the specialty.")
         flavor = self.flavor(r, rnd)
         return f"{rnd.choice(self.intros)} {flavor} " + " ".join(facts) + f" {rnd.choice(self.outros)}"
 
@@ -110,6 +136,7 @@ class JoeyChestnut(Persona):
              "stakes by fractional Kelly, and cuts his sizing hard during a drawdown.")
     prior = {"move": 0.55, "rec": 0.25, "dog": -0.10, "home": 0.08, "over": 0.0, "long": -0.30}
     min_picks, max_picks, max_per_league = 5, 7, 3
+    exclude_leagues = ("NCAAW",)  # Joey's board is unchanged by Kok's women's-hoops specialty
     lesson_prefix = "Note to the family:"
     intros = ["Listen to me.", "Sit down, I'm only sayin' this once.", "The family's been watchin' this one.",
               "I got a guy who knows a guy.", "Capisce? Here's the play.", "Close the door."]
@@ -144,10 +171,12 @@ class KokGobler(Persona):
     slug = "kok"
     name = "The Kok Gobler"
     nickname = "Mother"
-    tagline = "Loud, proud, and allergic to chalk. Hunts underdogs and fades the herd."
-    style = ("Contrarian dog hunter. Free to bet anything from -175 to +1000, and he usually lands on +150 to "
-             "+350 underdogs. Fades steam to buy the inflated price, looks for dogs whose record beats the "
-             "market's view, and presses the bet on a heater.")
+    tagline = "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd."
+    style = ("Women's college basketball specialist. Bets only NCAAW, and falls back to other sports only when "
+             "there aren't 5 verified NCAAW plays that day. Contrarian dog hunter: free to bet anything from "
+             "-175 to +1000, usually lands on +150 to +350 underdogs, fades steam to buy the inflated price, "
+             "looks for dogs whose record beats the market's view, and presses the bet on a heater.")
+    focus_leagues = ("NCAAW",)
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
     min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dear diary:"

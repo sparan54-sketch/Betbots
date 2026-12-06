@@ -13,10 +13,11 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 | | Joey Chestnut, "The Don" | The Kok Gobler, "Mother" |
 |---|---|---|
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant |
+| Sports | All covered sports except women's college basketball | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" |
 | Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side |
 | Price zone | -175 to +400, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 |
 | Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins |
-| Picks/day | 5-7, max 3 per league. **Always the same count as Kok** | 5-7, max 4 per league. **Always the same count as Joey** |
+| Picks/day | 5-7, max 3 per league. **Always the same count as Kok** | 5-7, all NCAAW when possible. **Always the same count as Joey** |
 
 ## How picking works
 
@@ -25,7 +26,7 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
    and other books. Every pick follows [ODDS_POLICY.md](ODDS_POLICY.md): bet365 or Stake preferred,
    otherwise the best price, with the book, source URL and read time recorded. Plays are dropped if
    the sources conflict or no price can be verified. Leagues covered: NFL, NBA, NHL, MLB,
-   college football and basketball, WNBA, EPL, La Liga, Serie A, Bundesliga, Ligue 1, Champions
+   college football, men's and women's college basketball, WNBA, EPL, La Liga, Serie A, Bundesliga, Ligue 1, Champions
    League and MLS. CS2 comes from odds-api.io when `ODDS_API_IO_KEY` is set.
 2. **Features.** For every side of every market the bots compute:
    - the no-vig market probability;

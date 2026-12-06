@@ -16,7 +16,7 @@ from .odds import implied, in_range, no_vig
 
 PREFERRED = ("bet365", "stake")
 ESPN_PAGES = {"NFL": "nfl", "NCAAF": "college-football", "NBA": "nba", "WNBA": "wnba",
-              "NCAAB": "mens-college-basketball", "NHL": "nhl", "MLB": "mlb"}
+              "NCAAB": "mens-college-basketball", "NCAAW": "womens-college-basketball", "NHL": "nhl", "MLB": "mlb"}
 CONFLICT_PROB = 0.03  # same book, same line, >3 pts of implied probability apart = disagreement
 
 

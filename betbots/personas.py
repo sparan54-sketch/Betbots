@@ -105,7 +105,8 @@ class JoeyChestnut(Persona):
     name = "Joey Chestnut"
     nickname = "The Don"
     tagline = "Former boss of the family. Follows the money, collects on favorites, never chases."
-    style = ("Market follower. Backs the side the sharp money moved toward, lives between -175 and +150, "
+    style = ("Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on "
+             "favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, "
              "stakes by fractional Kelly, and cuts his sizing hard during a drawdown.")
     prior = {"move": 0.55, "rec": 0.25, "dog": -0.10, "home": 0.08, "over": 0.0, "long": -0.30}
     min_picks, max_picks, max_per_league = 5, 7, 3
@@ -144,8 +145,9 @@ class KokGobler(Persona):
     name = "The Kok Gobler"
     nickname = "Mother"
     tagline = "Loud, proud, and allergic to chalk. Hunts underdogs and fades the herd."
-    style = ("Contrarian dog hunter. Fades steam to buy the inflated price, looks for dogs whose record beats "
-             "the market's view, lives at +150 to +350, and presses the bet on a heater.")
+    style = ("Contrarian dog hunter. Free to bet anything from -175 to +1000, and he usually lands on +150 to "
+             "+350 underdogs. Fades steam to buy the inflated price, looks for dogs whose record beats the "
+             "market's view, and presses the bet on a heater.")
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
     min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dear diary:"

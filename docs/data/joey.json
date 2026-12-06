@@ -298,15 +298,17 @@
    "id": "joey-2026-12-06-401918078-SPREAD-home",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Clemson Tigers -26.5 -110 (52.4% implied, 50.0% no-vig). Opened -22.5 -110; market has shifted 12.0% toward this side. Records say Clemson Tigers is overvalued by ~19.8%. My number: 56.9% to cash, EV +8.6% per unit. Don't make me come down there."
+   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Clemson Tigers -26.5 -110 (52.4% implied, 50.0% no-vig). Opened -22.5 -110; market has shifted 12.0% toward this side. Records say Clemson Tigers is overvalued by ~19.8%. My number: 56.9% to cash, EV +8.6% per unit. Don't make me come down there.",
+   "final": "Le Moyne Dolphins 40, Clemson Tigers 64",
+   "graded_at": "2026-12-06T22:45:54.874380+00:00"
   },
   {
    "event_id": "401937099",
@@ -415,15 +417,17 @@
    "id": "joey-2026-12-06-401882784-SPREAD-home",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: LALIGA",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Close the door. The smart money already came through. We follow the money, we don't fight it. FanDuel NJ has Atl\u00e9tico Madrid -1.5 +144 (41.0% implied, 38.7% no-vig). Opened -0.5 -175; market has shifted 15.0% toward this side. Records say Atl\u00e9tico Madrid is overvalued by ~9.2%. My number: 45.8% to cash, EV +11.8% per unit. We collect Sunday."
+   "reasoning": "Close the door. The smart money already came through. We follow the money, we don't fight it. FanDuel NJ has Atl\u00e9tico Madrid -1.5 +144 (41.0% implied, 38.7% no-vig). Opened -0.5 -175; market has shifted 15.0% toward this side. Records say Atl\u00e9tico Madrid is overvalued by ~9.2%. My number: 45.8% to cash, EV +11.8% per unit. We collect Sunday.",
+   "final": "Real Betis 6, Atl\u00e9tico Madrid 5",
+   "graded_at": "2026-12-06T22:45:54.874380+00:00"
   }
  ],
  "brain": {
@@ -436,28 +440,94 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.55,
-   "rec": 0.25,
-   "dog": -0.1,
-   "home": 0.08,
+   "move": 0.46798,
+   "rec": 0.29643,
+   "dog": -0.1274,
+   "home": 0.0185,
    "over": 0.0,
    "long": -0.3
   },
-  "segments": {},
-  "lessons": [],
-  "graded": 0,
-  "weight_history": []
+  "segments": {
+   "League: NCAAB": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -2.0
+   },
+   "Market: SPREAD": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 3.5,
+    "pl": -3.5
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -2.0
+   },
+   "Signal: steam (line moved our way)": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 3.5,
+    "pl": -3.5
+   },
+   "League: LALIGA": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
+   },
+   "Odds: short dog (+100 to +199)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
+   }
+  },
+  "lessons": [
+   {
+    "date": "2026-12-06",
+    "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
+   }
+  ],
+  "graded": 2,
+  "weight_history": [
+   {
+    "date": "2026-12-06",
+    "w": {
+     "move": 0.46798,
+     "rec": 0.29643,
+     "dog": -0.1274,
+     "home": 0.0185,
+     "over": 0.0,
+     "long": -0.3
+    }
+   }
+  ]
  },
- "updated": "2026-12-06T17:49:56.022268+00:00",
+ "updated": "2026-12-06T22:45:54.874380+00:00",
  "summary": {
   "wins": 0,
-  "losses": 0,
+  "losses": 2,
   "pushes": 0,
   "voids": 0,
-  "pending": 7,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
+  "pending": 5,
+  "units": -3.5,
+  "risked": 3.5,
+  "roi": -1.0,
   "win_pct": 0.0
  }
 }

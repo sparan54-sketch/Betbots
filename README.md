@@ -14,7 +14,7 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 |---|---|---|
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant |
 | Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side |
-| Price zone | -175 to +150, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 |
+| Price zone | -175 to +400, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 |
 | Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins |
 | Picks/day | 5-7, max 3 per league | 5-8, max 4 per league |
 

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Book: Joey Chestnut vs The Kok Gobler</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0f1012; --surface-1: #191919; --surface-2: #222326; --line: #2e3034;
+    --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --joey: #338ced; --kok: #e76624;
+    --good: #3fb950; --bad: #f85149; --neutral: #8b8f96;
+    --radius: 10px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text-primary); font-size: 14px; line-height: 1.45; }
+  header { padding: 20px 24px 0; max-width: 1240px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: .2px; }
+  .sub { color: var(--text-secondary); margin: 0 0 16px; }
+  nav { display: flex; gap: 4px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  nav button { background: none; border: 0; color: var(--text-secondary); padding: 10px 16px; font: inherit;
+    font-weight: 600; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  nav button[aria-selected="true"] { color: var(--text-primary); border-color: var(--text-primary); }
+  nav button .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; }
+  main { max-width: 1240px; margin: 0 auto; padding: 20px 24px 48px; }
+  section[hidden] { display: none; }
+  .grid { display: grid; gap: 14px; }
+  .tiles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  .two { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .card { background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+  .card h2 { font-size: 15px; margin: 0 0 12px; }
+  .card h3 { font-size: 13px; margin: 14px 0 8px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .6px; }
+  .tile .label { color: var(--text-secondary); font-size: 12px; text-transform: uppercase; letter-spacing: .6px; }
+  .tile .value { font-size: 26px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .tile .note { color: var(--text-secondary); font-size: 12px; }
+  .persona { display: flex; gap: 14px; align-items: flex-start; }
+  .avatar { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+    font-weight: 800; font-size: 18px; color: #fff; }
+  .persona p { margin: 2px 0; }
+  .muted { color: var(--text-secondary); }
+  .chart-wrap { position: relative; }
+  svg text { fill: var(--text-secondary); font-size: 11px; }
+  .tip { position: absolute; pointer-events: none; background: var(--surface-2); border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px 10px; font-size: 12px; white-space: nowrap; display: none; z-index: 2; }
+  .legend { display: flex; gap: 16px; margin-bottom: 8px; color: var(--text-secondary); font-size: 12px; }
+  .legend span::before { content: ""; display: inline-block; width: 14px; height: 3px; border-radius: 2px;
+    background: var(--c); vertical-align: middle; margin-right: 6px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  td:first-child, th { white-space: nowrap; }
+  th, td { text-align: left; padding: 8px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--text-secondary); font-weight: 600; font-size: 12px; position: sticky; top: 0; background: var(--surface-1); }
+  td.num, th.num { text-align: right; }
+  .scroll { max-height: 640px; overflow: auto; }
+  .badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; font-size: 12px;
+    font-weight: 600; border: 1px solid var(--line); color: var(--text-primary); }
+  .badge.win::before { content: "✓"; color: var(--good); }
+  .badge.loss::before { content: "✕"; color: var(--bad); }
+  .badge.push::before, .badge.void::before { content: "–"; color: var(--neutral); }
+  .badge.pending::before { content: "●"; color: #d29922; }
+  .pos { color: var(--good); } .neg { color: var(--bad); }
+  .pick { border: 1px solid var(--line); border-radius: 8px; padding: 12px; margin-bottom: 10px; background: var(--surface-2); }
+  .pick .top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .pick .title { font-weight: 700; font-size: 15px; }
+  .pick .meta { color: var(--text-secondary); font-size: 12px; margin: 2px 0 8px; }
+  .pick .why { font-size: 13px; }
+  .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
+  select { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font: inherit; }
+  .wbar { display: grid; grid-template-columns: 120px 1fr 120px; gap: 8px; align-items: center; margin: 6px 0; font-size: 13px; }
+  .wbar .track { position: relative; height: 10px; background: var(--surface-2); border-radius: 4px; }
+  .wbar .mid { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--neutral); }
+  .wbar .fill { position: absolute; top: 0; bottom: 0; border-radius: 4px; }
+  .wbar .prior { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text-primary); }
+  .lessons { list-style: none; padding: 0; margin: 0; max-height: 300px; overflow: auto; }
+  .lessons li { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+  details summary { cursor: pointer; color: var(--text-secondary); font-size: 12px; margin-top: 8px; }
+  footer { color: var(--text-secondary); font-size: 12px; max-width: 1240px; margin: 0 auto; padding: 0 24px 32px; }
+  .empty { color: var(--text-secondary); padding: 20px 0; text-align: center; }
+  @media (max-width: 640px) { .two { grid-template-columns: 1fr; } .wbar { grid-template-columns: 90px 1fr 90px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>The Book</h1>
+  <p class="sub" id="updated">Two bots. Two philosophies. One running tab.</p>
+  <nav role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true">Head to Head</button>
+    <button role="tab" data-tab="joey" aria-selected="false"><span class="dot" style="background:var(--joey)"></span>Joey Chestnut</button>
+    <button role="tab" data-tab="kok" aria-selected="false"><span class="dot" style="background:var(--kok)"></span>The Kok Gobler</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-overview"></section>
+  <section id="tab-joey" hidden></section>
+  <section id="tab-kok" hidden></section>
+</main>
+<footer id="footer"></footer>
+
+<script>
+const COLORS = { joey: "var(--joey)", kok: "var(--kok)" };
+const DATA_DIR = new URLSearchParams(location.search).get("data") || "data";
+const state = { bots: {}, filters: { joey: {}, kok: {} } };
+
+const fmtOdds = a => (a > 0 ? "+" : "") + a;
+const fmtU = u => (u > 0 ? "+" : "") + u.toFixed(2) + "u";
+const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const timeET = s => new Date(s).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
+
+function graded(picks) {
+  return picks.filter(p => ["win", "loss", "push"].includes(p.result)).sort((a, b) => a.start.localeCompare(b.start));
+}
+function runningTotals(picks) {
+  let t = 0; const m = new Map();
+  for (const p of graded(picks)) { t += p.pl; m.set(p.id, t); }
+  return m;
+}
+function dailySeries(picks) {
+  const byDay = new Map();
+  for (const p of graded(picks)) byDay.set(p.date, (byDay.get(p.date) || 0) + p.pl);
+  let t = 0; return [...byDay.entries()].sort().map(([d, v]) => ({ d, v: (t += v), day: v }));
+}
+
+// ---------- cumulative-units line chart (hover crosshair + tooltip, table view) ----------
+function lineChart(el, series) {
+  const days = [...new Set(series.flatMap(s => s.points.map(p => p.d)))].sort();
+  if (!days.length) { el.innerHTML = '<div class="empty">No graded picks yet. The chart starts after the first results come in.</div>'; return; }
+  const W = Math.max(340, Math.round(el.clientWidth || 760)), H = 260, m = { t: 14, r: 92, b: 26, l: 44 };
+  const vals = series.flatMap(s => s.points.map(p => p.v)).concat([0]);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = Math.max(1, (hi - lo) * 0.1); lo -= pad; hi += pad;
+  const x = i => m.l + (days.length === 1 ? (W - m.l - m.r) / 2 : i * (W - m.l - m.r) / (days.length - 1));
+  const y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  const ticks = []; const step = niceStep((hi - lo) / 4); for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) ticks.push(v);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cumulative units by day">`;
+  for (const v of ticks) svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="1" ${Math.abs(v) < 1e-9 ? "" : 'stroke-dasharray="2 4"'}/>` +
+    `<text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? "+" : ""}${+v.toFixed(1)}u</text>`;
+  const every = Math.max(1, Math.ceil(days.length / 7));
+  days.forEach((d, i) => { if ((i % every === 0 && days.length - 1 - i >= every / 2) || i === days.length - 1) svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${d.slice(5)}</text>`; });
+  const labels = [];
+  for (const s of series) {
+    const pts = s.points.map(p => [x(days.indexOf(p.d)), y(p.v)]);
+    if (!pts.length) continue;
+    svg += `<polyline fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${pts.map(p => p.join(",")).join(" ")}"/>`;
+    const last = pts[pts.length - 1], lv = s.points[s.points.length - 1].v;
+    svg += `<circle cx="${last[0]}" cy="${last[1]}" r="4" fill="${s.color}" stroke="var(--surface-1)" stroke-width="2"/>`;
+    labels.push({ y: last[1], x: last[0], text: `${s.short} ${fmtU(lv)}` });
+  }
+  labels.sort((a, b) => a.y - b.y); for (let i = 1; i < labels.length; i++) if (labels[i].y - labels[i - 1].y < 14) labels[i].y = labels[i - 1].y + 14;
+  for (const l of labels) svg += `<text x="${l.x + 8}" y="${l.y + 4}" style="fill:var(--text-primary);font-weight:600">${esc(l.text)}</text>`;
+  svg += `<line class="xh" x1="0" x2="0" y1="${m.t}" y2="${H - m.b}" stroke="var(--text-secondary)" stroke-width="1" visibility="hidden"/>`;
+  svg += `<rect x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/></svg>`;
+  const legend = series.length > 1 ? `<div class="legend">${series.map(s => `<span style="--c:${s.color}">${esc(s.name)}</span>`).join("")}</div>` : "";
+  const table = `<details><summary>View as table</summary><table><thead><tr><th>Day</th>${series.map(s => `<th class="num">${esc(s.short)} day</th><th class="num">${esc(s.short)} total</th>`).join("")}</tr></thead><tbody>` +
+    days.map(d => `<tr><td>${d}</td>${series.map(s => { const p = s.points.find(q => q.d === d); return p ? `<td class="num ${cls(p.day)}">${fmtU(p.day)}</td><td class="num ${cls(p.v)}">${fmtU(p.v)}</td>` : "<td></td><td></td>"; }).join("")}</tr>`).join("") + "</tbody></table></details>";
+  el.innerHTML = `${legend}<div class="chart-wrap">${svg}<div class="tip"></div></div>${table}`;
+  const wrap = el.querySelector(".chart-wrap"), sv = wrap.querySelector("svg"), tip = wrap.querySelector(".tip"), xh = sv.querySelector(".xh");
+  sv.addEventListener("mousemove", ev => {
+    const r = sv.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
+    let i = Math.round((px - m.l) / ((W - m.l - m.r) / Math.max(1, days.length - 1))); i = Math.max(0, Math.min(days.length - 1, i));
+    const d = days[i]; xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${d}</b>` + series.map(s => { const p = s.points.find(q => q.d === d); return p ? `<div><span style="color:${s.color}">■</span> ${esc(s.short)}: ${fmtU(p.v)} (day ${fmtU(p.day)})</div>` : ""; }).join("");
+    tip.style.display = "block";
+    const tx = x(i) * r.width / W; tip.style.left = Math.min(r.width - tip.offsetWidth - 4, Math.max(0, tx + 12)) + "px"; tip.style.top = "8px";
+  });
+  sv.addEventListener("mouseleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); });
+}
+function niceStep(raw) { const p = Math.pow(10, Math.floor(Math.log10(Math.max(raw, 1e-6)))); const n = raw / p; return (n < 1.5 ? 1 : n < 3 ? 2 : n < 7 ? 5 : 10) * p; }
+
+// ---------- views ----------
+function tiles(s, pending) {
+  return `<div class="grid tiles">
+    <div class="card tile"><div class="label">Record</div><div class="value">${s.wins}-${s.losses}-${s.pushes}</div><div class="note">W-L-P · ${(s.win_pct * 100).toFixed(1)}% wins</div></div>
+    <div class="card tile"><div class="label">Units</div><div class="value ${cls(s.units)}">${fmtU(s.units)}</div><div class="note">${s.risked.toFixed(1)}u risked</div></div>
+    <div class="card tile"><div class="label">ROI</div><div class="value ${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</div><div class="note">profit / risked</div></div>
+    <div class="card tile"><div class="label">Open bets</div><div class="value">${pending}</div><div class="note">${s.voids} voided</div></div>
+  </div>`;
+}
+
+function renderOverview() {
+  const el = document.getElementById("tab-overview");
+  const bots = ["joey", "kok"].map(k => state.bots[k]).filter(Boolean);
+  if (!bots.length) { el.innerHTML = '<div class="card empty">No data yet. Run the first pick cycle.</div>'; return; }
+  el.innerHTML = `<div class="grid two">${bots.map(b => {
+    const s = b.summary, k = b.bot.slug;
+    return `<div class="card"><div class="persona"><div class="avatar" style="background:${COLORS[k]}">${k === "joey" ? "JC" : "KG"}</div>
+      <div><h2 style="margin:0">${esc(b.bot.name)} <span class="muted">"${esc(b.bot.nickname)}"</span></h2>
+      <p class="muted">${esc(b.bot.tagline)}</p>
+      <p><b>${s.wins}-${s.losses}-${s.pushes}</b> · <b class="${cls(s.units)}">${fmtU(s.units)}</b> · ROI <b class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</b> · ${s.pending} open</p></div></div></div>`;
+  }).join("")}</div>
+  <div class="card" style="margin-top:14px"><h2>Running units, head to head</h2><div id="ov-chart"></div></div>
+  <div class="card" style="margin-top:14px"><h2>Latest card</h2><div id="ov-today"></div></div>`;
+  lineChart(document.getElementById("ov-chart"), bots.map(b => ({ name: b.bot.name, short: b.bot.slug === "joey" ? "Joey" : "Kok", color: COLORS[b.bot.slug], points: dailySeries(b.picks) })));
+  const rows = bots.flatMap(b => { const last = b.picks.reduce((m, p) => p.date > m ? p.date : m, ""); return b.picks.filter(p => p.date === last).map(p => ({ ...p, who: b.bot.slug })); });
+  document.getElementById("ov-today").innerHTML = rows.length ? `<div class="scroll"><table><thead><tr><th>Bot</th><th>Pick</th><th class="num">Odds</th><th class="num">Units</th><th>Game</th><th>Status</th><th class="num">P/L</th></tr></thead><tbody>${rows.map(p => `
+    <tr><td><span style="color:${COLORS[p.who]}">■</span> ${p.who === "joey" ? "Joey" : "Kok"}</td><td><b>${esc(p.pick)}</b></td><td class="num">${fmtOdds(p.price)}</td><td class="num">${p.units}</td>
+    <td>${esc(p.league_name)} · ${esc(p.matchup)}<div class="muted">${timeET(p.start)}</div></td><td>${badge(p)}</td><td class="num ${cls(p.pl)}">${p.result ? fmtU(p.pl) : ""}</td></tr>`).join("")}</tbody></table></div>` : '<div class="empty">No picks yet.</div>';
+}
+
+function badge(p) { const r = p.result || "pending"; return `<span class="badge ${r}">${r[0].toUpperCase() + r.slice(1)}</span>`; }
+
+function renderBot(k) {
+  const b = state.bots[k], el = document.getElementById("tab-" + k);
+  if (!b) { el.innerHTML = '<div class="card empty">No data yet for this bot.</div>'; return; }
+  const s = b.summary, br = b.brain;
+  const pending = b.picks.filter(p => !p.result).sort((a, c) => a.start.localeCompare(c.start));
+  el.innerHTML = `
+    <div class="card" style="margin-bottom:14px"><div class="persona"><div class="avatar" style="background:${COLORS[k]}">${k === "joey" ? "JC" : "KG"}</div>
+      <div><h2 style="margin:0">${esc(b.bot.name)} <span class="muted">"${esc(b.bot.nickname)}"</span></h2><p class="muted">${esc(b.bot.tagline)}</p><p><b>Picking style:</b> ${esc(b.bot.style)}</p></div></div></div>
+    ${tiles(s, pending.length)}
+    <div class="grid two" style="margin-top:14px">
+      <div class="card"><h2>Running units</h2><div id="${k}-chart"></div></div>
+      <div class="card"><h2>Open bets (${pending.length})</h2><div class="scroll" style="max-height:340px">${pending.length ? pending.map(p => `
+        <div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}</span><span class="badge pending">${p.units}u</span></div>
+        <div class="meta">${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}</div><div class="why">${esc(p.reasoning)}</div></div>`).join("") : '<div class="empty">Nothing open. Waiting on the next card.</div>'}</div></div>
+    </div>
+    <div class="grid two" style="margin-top:14px">
+      <div class="card"><h2>The brain: what ${esc(b.bot.name.split(" ").slice(-1)[0])} has learned</h2>
+        <p class="muted" style="margin-top:0">Signal weights after ${br.graded} graded bets. White tick = starting personality, bar = now. Right of center = trusts it, left = fades it.</p>
+        ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], COLORS[k])).join("")}
+        <h3>Hot and cold spots</h3>${segTable(br)}</div>
+      <div class="card"><h2>Lessons log</h2><ul class="lessons">${br.lessons.length ? br.lessons.map(l => `<li><span class="muted">${esc(l.date)}</span> ${esc(l.text)}</li>`).join("") : '<li class="muted">No lessons yet. They are written after each grading run.</li>'}</ul></div>
+    </div>
+    <div class="card" style="margin-top:14px"><h2>Wager log</h2>
+      <div class="filters"><label>League <select data-f="league"><option value="">All</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select></label>
+      <label>Result <select data-f="result"><option value="">All</option><option value="win">Win</option><option value="loss">Loss</option><option value="push">Push</option><option value="void">Void</option><option value="pending">Pending</option></select></label>
+      <label>Market <select data-f="market"><option value="">All</option><option value="ML">Moneyline</option><option value="SPREAD">Spread</option><option value="TOTAL">Total</option></select></label>
+      <span class="muted" id="${k}-count"></span></div>
+      <div class="scroll" id="${k}-log"></div></div>`;
+  lineChart(document.getElementById(k + "-chart"), [{ name: b.bot.name, short: k === "joey" ? "Joey" : "Kok", color: COLORS[k], points: dailySeries(b.picks) }]);
+  el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters[k][sel.dataset.f] || ""; sel.onchange = () => { state.filters[k][sel.dataset.f] = sel.value; renderLog(k); }; });
+  renderLog(k);
+}
+
+function renderLog(k) {
+  const b = state.bots[k], f = state.filters[k], run = runningTotals(b.picks);
+  const rows = b.picks.filter(p => (!f.league || p.league_name === f.league) && (!f.market || p.market === f.market) &&
+    (!f.result || (f.result === "pending" ? !p.result : p.result === f.result))).sort((a, c) => c.start.localeCompare(a.start));
+  document.getElementById(k + "-count").textContent = `${rows.length} wagers`;
+  document.getElementById(k + "-log").innerHTML = rows.length ? `<table><thead><tr><th>Date</th><th>League</th><th>Game</th><th>Pick</th><th class="num">Odds</th><th class="num">Units</th><th>Result</th><th class="num">P/L</th><th class="num">Running</th></tr></thead><tbody>${rows.map(p => `
+    <tr title="${esc(p.reasoning)}"><td>${esc(p.date)}</td><td>${esc(p.league_name)}</td><td>${esc(p.matchup)}${p.final ? `<div class="muted">${esc(p.final)}</div>` : ""}</td>
+    <td><b>${esc(p.pick)}</b>${p.forced ? ' <span class="muted">(min. play)</span>' : ""}</td><td class="num">${fmtOdds(p.price)}</td><td class="num">${p.units}</td><td>${badge(p)}</td>
+    <td class="num ${cls(p.pl)}">${p.result && p.result !== "void" ? fmtU(p.pl) : ""}</td><td class="num ${cls(run.get(p.id) || 0)}">${run.has(p.id) ? fmtU(run.get(p.id)) : ""}</td></tr>`).join("")}</tbody></table>` : '<div class="empty">No wagers match.</div>';
+}
+
+const FEAT = { move: "Line movement", rec: "Team records", dog: "Underdogs", home: "Home side", over: "Overs", long: "Longshots" };
+function weightBar(f, w, p, color) {
+  const lim = 1, pos = v => 50 + Math.max(-lim, Math.min(lim, v)) / lim * 50;
+  const a = pos(0), b = pos(w);
+  return `<div class="wbar"><span>${FEAT[f] || f}</span><div class="track" title="now ${w.toFixed(3)}, started ${p.toFixed(3)}"><div class="mid"></div>
+    <div class="fill" style="left:${Math.min(a, b)}%;width:${Math.abs(b - a)}%;background:${color}"></div><div class="prior" style="left:calc(${pos(p)}% - 1px)"></div></div>
+    <span class="muted">${w >= 0 ? "+" : ""}${w.toFixed(3)} <span title="change since start">(${w - p >= 0 ? "+" : ""}${(w - p).toFixed(3)})</span></span></div>`;
+}
+function segTable(br) {
+  const rows = Object.entries(br.segments).filter(([, s]) => s.n >= 3).sort((a, b) => b[1].pl - a[1].pl);
+  if (!rows.length) return '<div class="muted">Needs at least 3 graded bets in a segment.</div>';
+  const pick = rows.length > 10 ? [...rows.slice(0, 5), ...rows.slice(-5)] : rows;
+  return `<table><thead><tr><th>Segment</th><th class="num">W-L-P</th><th class="num">Units</th><th class="num">ROI</th></tr></thead><tbody>${pick.map(([k, s]) =>
+    `<tr><td>${esc(k)}</td><td class="num">${s.w}-${s.l}-${s.p}</td><td class="num ${cls(s.pl)}">${fmtU(s.pl)}</td><td class="num ${cls(s.pl)}">${s.risked ? (s.pl / s.risked * 100).toFixed(1) : "0.0"}%</td></tr>`).join("")}</tbody></table>`;
+}
+
+function draw(tab) { if (tab === "overview") renderOverview(); else renderBot(tab); }
+let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => draw(state.tab), 150); });
+function show(tab) {
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
+  ["overview", "joey", "kok"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  state.tab = tab; draw(tab);
+  history.replaceState(null, "", location.search + "#" + tab);
+}
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
+
+(async function init() {
+  for (const k of ["joey", "kok"]) {
+    try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`); if (r.ok) state.bots[k] = await r.json(); } catch (e) { }
+  }
+  const any = Object.values(state.bots)[0];
+  if (any) {
+    const up = Object.values(state.bots).map(b => b.updated).sort().pop();
+    document.getElementById("updated").textContent = `Two bots. Two philosophies. One running tab. Updated ${new Date(up).toLocaleString("en-US", { timeZone: "America/New_York" })} ET` + (DATA_DIR !== "data" ? ` · dataset: ${DATA_DIR}` : "");
+    document.getElementById("footer").textContent = any.bot.disclaimer + " Lines from DraftKings via ESPN. Units are risked amounts; P/L is graded at the posted price. 21+. Gambling problem? Call 1-800-GAMBLER.";
+  }
+  show(["overview", "joey", "kok"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview");
+})();
+</script>
+</body>
+</html>

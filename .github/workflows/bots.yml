@@ -1,0 +1,53 @@
+name: Bet bots
+
+on:
+  schedule:
+    # Pick announcements. Times are UTC. Change this to your own time:
+    # 16:13 UTC = 11:13am ET (EST) / 12:13pm ET (EDT).
+    - cron: "13 16 * * *"
+    # Overnight grading sweep, after late West Coast games finish (09:17 UTC = 4:17am ET).
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "What to run"
+        type: choice
+        options: [daily, picks, grade]
+        default: daily
+
+permissions:
+  contents: write
+
+concurrency:
+  group: betbots-ledger
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decide command
+        id: cmd
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "17 9 * * *" ]; then echo "c=grade" >> "$GITHUB_OUTPUT";
+          else echo "c=daily" >> "$GITHUB_OUTPUT"; fi
+      - name: Run bots
+        env:
+          ODDS_API_IO_KEY: ${{ secrets.ODDS_API_IO_KEY }}        # optional: enables Counter-Strike
+          ODDS_API_IO_BOOKMAKER: ${{ vars.ODDS_API_IO_BOOKMAKER }} # optional, default Bet365
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}  # optional: posts announcements
+        run: python -m betbots ${{ steps.cmd.outputs.c }}
+      - name: Commit ledgers
+        run: |
+          git config user.name "betbots"
+          git config user.email "betbots@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "bots: ${{ steps.cmd.outputs.c }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1

@@ -1,0 +1,120 @@
+"""Each bot's memory: learned feature weights + per-segment track record + written lessons.
+
+Learning has two layers:
+1. Feature weights (online logistic regression). Every graded pick nudges the weights toward
+   the signals that actually won, with a pull back toward the bot's personality prior so it
+   doesn't forget who it is after one bad night.
+2. Segment memory. Results are bucketed by league, market, odds range and signal. Segments that
+   bleed units get sized down and picked less; segments that print get leaned into.
+"""
+import math
+
+from .features import FEATURES
+from .odds import decimal_from_american, logit, sigmoid
+
+LR = 0.06
+L2 = 0.02
+SEG_PRIOR_RISK = 12.0  # units of "imaginary flat history" each segment starts with
+
+
+def new_brain(prior):
+    return {
+        "prior": dict(prior),
+        "weights": dict(prior),
+        "segments": {},
+        "lessons": [],
+        "graded": 0,
+        "weight_history": [],
+    }
+
+
+MAX_SHIFT = 0.30  # most a bot may disagree with the market, in log-odds (~7% near a coin flip)
+
+
+def model_prob(brain, cand):
+    """Market's no-vig probability, nudged by the bot's learned opinion (bounded: the market is smart)."""
+    shift = sum(brain["weights"][k] * cand["features"][k] for k in FEATURES)
+    return sigmoid(logit(cand["fair"]) + MAX_SHIFT * math.tanh(shift / MAX_SHIFT))
+
+
+def ev(prob, price):
+    return prob * (decimal_from_american(price) - 1) - (1 - prob)
+
+
+def signal_of(cand):
+    f = cand["features"]
+    if f["move"] >= 0.3:
+        return "steam (line moved our way)"
+    if f["move"] <= -0.3:
+        return "fade (line moved against)"
+    if f["rec"] >= 0.25:
+        return "record edge"
+    return "no strong signal"
+
+
+def segment_keys(cand):
+    return [
+        f"League: {cand['league']}",
+        f"Market: {cand['market']}",
+        f"Odds: {cand['bucket']}",
+        f"Signal: {cand.get('signal') or signal_of(cand)}",
+    ]
+
+
+def seg_stats(brain, key):
+    return brain["segments"].get(key) or {"n": 0, "w": 0, "l": 0, "p": 0, "risked": 0.0, "pl": 0.0}
+
+
+def seg_multiplier(brain, cand):
+    """Product of shrunk-ROI multipliers over the candidate's segments (0.35 .. 1.6)."""
+    m = 1.0
+    for k in segment_keys(cand):
+        s = seg_stats(brain, k)
+        roi = s["pl"] / (s["risked"] + SEG_PRIOR_RISK)
+        m *= math.exp(max(-0.5, min(0.35, roi * 1.6)))
+    return max(0.35, min(1.6, m))
+
+
+def best_and_worst(brain, min_n=4):
+    rows = []
+    for k, s in brain["segments"].items():
+        if s["n"] >= min_n:
+            rows.append((s["pl"], k, s))
+    rows.sort()
+    return rows[-1] if rows else None, rows[0] if rows else None
+
+
+def learn(brain, pick):
+    """Update memory from one graded pick. Returns nothing; mutates brain."""
+    res = pick["result"]
+    if res not in ("win", "loss", "push"):
+        return
+    for k in pick["segments"]:
+        s = brain["segments"].setdefault(k, {"n": 0, "w": 0, "l": 0, "p": 0, "risked": 0.0, "pl": 0.0})
+        s["n"] += 1
+        s[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
+        s["risked"] = round(s["risked"] + pick["units"], 3)
+        s["pl"] = round(s["pl"] + pick["pl"], 3)
+    if res == "push":
+        return
+    y = 1.0 if res == "win" else 0.0
+    p = model_prob(brain, pick)
+    for k in FEATURES:
+        x = pick["features"][k]
+        grad = (y - p) * x - L2 * (brain["weights"][k] - brain["prior"][k])
+        brain["weights"][k] = round(brain["weights"][k] + LR * grad, 5)
+    brain["graded"] += 1
+
+
+def add_lesson(brain, date, text, keep=60):
+    brain["lessons"].insert(0, {"date": date, "text": text})
+    del brain["lessons"][keep:]
+
+
+def snapshot_weights(brain, date, keep=400):
+    h = brain["weight_history"]
+    if h and h[-1]["date"] == date:
+        h[-1]["w"] = dict(brain["weights"])
+    else:
+        h.append({"date": date, "w": dict(brain["weights"])})
+    del h[:-keep]

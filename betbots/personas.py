@@ -147,7 +147,7 @@ class KokGobler(Persona):
     style = ("Contrarian dog hunter. Fades steam to buy the inflated price, looks for dogs whose record beats "
              "the market's view, lives at +150 to +350, and presses the bet on a heater.")
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
-    min_picks, max_picks, max_per_league = 5, 8, 4
+    min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dear diary:"
     intros = ["Okay, gather 'round, darlings.", "Hunty, listen.", "Mother has spoken.", "Sweetie, I have NOTES.",
               "Grab your fan, it's getting hot.", "Pour the rosé, here's the tea."]

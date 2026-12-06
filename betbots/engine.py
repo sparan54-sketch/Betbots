@@ -33,6 +33,7 @@ def save(bot, st, data_dir, now):
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname,
                  "tagline": bot.tagline, "style": bot.style, "disclaimer": DISCLAIMER}
     st.pop("_drops", None)
+    st.pop("_equalized", None)
     st["updated"] = now.isoformat()
     st["summary"] = summarize(st["picks"])
     os.makedirs(data_dir, exist_ok=True)
@@ -164,12 +165,16 @@ def verified_candidates(games, taken):
     return out, drops
 
 
-def make_picks(bot, st, games, now, label=None):
+def choose(bot, st, games):
+    """A bot's ranked, verified selections (best first). Nothing is recorded yet."""
     taken = {p["event_id"] for p in st["picks"]}
     cands, drops = verified_candidates(games, taken)
     st["_drops"] = drops
     graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
-    chosen = bot.select(cands, st["brain"], graded)
+    return bot.select(cands, st["brain"], graded)
+
+
+def record(bot, st, chosen, now, label=None):
     label = label or now.astimezone(ET).strftime("%Y-%m-%d")
     picks = []
     for r in chosen:
@@ -186,6 +191,18 @@ def make_picks(bot, st, games, now, label=None):
     return picks
 
 
+def make_cards(states, games, now, label=None):
+    """RULE: both bots post the same number of picks. Each bot ranks its verified plays, then both
+    cards are cut to the smaller count (never padded), keeping each bot's best-ranked plays."""
+    chosen = {slug: choose(BOTS[slug], st, games) for slug, st in states.items()}
+    n = min(len(c) for c in chosen.values()) if chosen else 0
+    out = {}
+    for slug, st in states.items():
+        st["_equalized"] = len(chosen[slug]) > n
+        out[slug] = record(BOTS[slug], st, chosen[slug][:n], now, label)
+    return out
+
+
 def announcement(bot, picks, st):
     s = summarize(st["picks"])
     head = (f"**{bot.name}** ({bot.nickname}) | season {s['wins']}-{s['losses']}-{s['pushes']}, "
@@ -197,6 +214,10 @@ def announcement(bot, picks, st):
         lines.append(f"- **{p['pick']} {fmt(p['price'])}** ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
     if len(picks) < bot.min_picks:
+        if st.get("_equalized"):
+            lines.append(f"_{len(picks)} play(s) today: the other bot only had {len(picks)} verified, and both bots "
+                         f"post the same number of picks._")
+            return "\n".join(lines)
         drops = st.get("_drops") or {}
         why = ", ".join(f"{n} {r}" for r, n in sorted(drops.items(), key=lambda x: -x[1])) or "no games with posted lines"
         lines.append(f"_Only {len(picks)} verified play(s) today, under the 5-pick minimum. Not padding with "
@@ -244,16 +265,17 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False):
     games = gather_slate(now, hours)
     print(f"Slate: {len(games)} games with lines in the next {hours}h "
           f"({', '.join(sorted({g['league'] for g in games}))})")
+    today = now.astimezone(ET).strftime("%Y-%m-%d")
+    states = {b.slug: load(b, data_dir) for b in BOTS.values()}
+    if not force and any(p["date"] == today for st in states.values() for p in st["picks"]):
+        print(f"Already carded today ({today}); use --force for a second card")
+        return
+    cards = make_cards(states, games, now)
     posts = {}
     for bot in BOTS.values():
-        st = load(bot, data_dir)
-        today = now.astimezone(ET).strftime("%Y-%m-%d")
-        if not force and any(p["date"] == today for p in st["picks"]):
-            print(f"{bot.name}: already carded today ({today}); use --force for a second card")
-            continue
-        picks = make_picks(bot, st, games, now)
+        st, picks = states[bot.slug], cards[bot.slug]
         if len(picks) < bot.min_picks:
-            print(f"  ! {bot.name} only found {len(picks)} verified plays; drops: {st.get('_drops')}")
+            print(f"  ! {bot.name} only {len(picks)} verified plays; drops: {st.get('_drops')}")
         posts[bot.slug] = announcement(bot, picks, st)
         print("\n" + posts[bot.slug] + "\n")
         if not dry:
@@ -278,9 +300,9 @@ def cmd_backtest(data_dir, start, end, leagues=None):
             pick_time = first - timedelta(hours=1)
             results = {g["event_id"]: {"status": "final", "home": int(float(g["home"]["score"] or 0)),
                                        "away": int(float(g["away"]["score"] or 0))} for g in games}
+            cards = make_cards(states, games, pick_time, label=d.strftime("%Y-%m-%d"))
             for bot in BOTS.values():
-                st = states[bot.slug]
-                made = make_picks(bot, st, games, pick_time, label=d.strftime("%Y-%m-%d"))
+                st, made = states[bot.slug], cards[bot.slug]
                 grade(bot, st, pick_time + timedelta(days=1), results=results)
                 s = summarize(made)
                 print(f"{d:%Y-%m-%d} {bot.name:15s} {len(made)} picks  {s['wins']}-{s['losses']}-{s['pushes']} "

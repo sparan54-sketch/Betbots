@@ -428,67 +428,6 @@
     "Signal: fade (line moved against)"
    ],
    "reasoning": "Mother has spoken. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Tennessee Titans ML +165 (37.7% implied, 36.1% no-vig). Opened -102; market has shifted 12.8% away from this side. Records say Tennessee Titans is undervalued by ~2.6%. My number: 43.2% to cash, EV +14.4% per unit. Kisses."
-  },
-  {
-   "event_id": "401924860",
-   "source": "espn",
-   "league": "NCAAB",
-   "league_name": "College Basketball",
-   "start": "2026-12-06T19:00Z",
-   "matchup": "Siena Saints @ Quinnipiac Bobcats",
-   "market": "ML",
-   "side": "home",
-   "team": "Quinnipiac Bobcats",
-   "pick": "Quinnipiac Bobcats ML",
-   "line": 0,
-   "open_line": null,
-   "price": 164,
-   "open_price": 130,
-   "implied": 0.3788,
-   "fair": 0.3631,
-   "prob": 0.4329,
-   "ev": 0.143,
-   "units": 1.5,
-   "signal": "fade (line moved against)",
-   "bucket": "short dog (+100 to +199)",
-   "features": {
-    "move": -0.617365377536262,
-    "rec": 0.5795245405136629,
-    "dog": 1.0,
-    "home": 1.0,
-    "over": 0.0,
-    "long": 0.0
-   },
-   "forced": false,
-   "seg_mult": 1.0,
-   "book": "bet365 NJ",
-   "source_name": "Action Network",
-   "source_url": "https://www.actionnetwork.com/ncaab/odds",
-   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
-   "read_at": "2026-12-06T15:41:22+00:00",
-   "books_checked": [
-    "BetMGM NJ (Action Network)",
-    "BetRivers NJ (Action Network)",
-    "DK NJ (Action Network)",
-    "DraftKings (ESPN)",
-    "FanDuel NJ (Action Network)",
-    "Fanatics NJ (Action Network)",
-    "HardRock NJ (Action Network)",
-    "bet365 NJ (Action Network)",
-    "theScore Bet NJ (Action Network)"
-   ],
-   "id": "kok-2026-12-06-401924860-ML-home",
-   "date": "2026-12-06",
-   "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
-   "segments": [
-    "League: NCAAB",
-    "Market: ML",
-    "Odds: short dog (+100 to +199)",
-    "Signal: fade (line moved against)"
-   ],
-   "reasoning": "Grab your fan, it's getting hot. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Quinnipiac Bobcats ML +164 (37.9% implied, 36.3% no-vig). Opened +130; market has shifted 6.2% away from this side. Records say Quinnipiac Bobcats is undervalued by ~11.6%. My number: 43.3% to cash, EV +14.3% per unit. Put it on my tab."
   }
  ],
  "brain": {
@@ -513,13 +452,13 @@
   "graded": 0,
   "weight_history": []
  },
- "updated": "2026-12-06T15:41:17.744887+00:00",
+ "updated": "2026-12-06T15:43:07.944270+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,
   "pushes": 0,
   "voids": 0,
-  "pending": 8,
+  "pending": 7,
   "units": 0,
   "risked": 0,
   "roi": 0.0,

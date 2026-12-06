@@ -53,3 +53,11 @@ given, and the notes under each one explain how the code enforces it.
   unverified picks.**
   - The bot posts only verified plays. If there are fewer than 5, the announcement says so and
     lists how many plays were dropped and why.
+
+## 2. Equal cards
+
+- **Both bots post the same number of picks.**
+  - Each bot ranks its own verified plays (up to 7), and then both cards are cut to the smaller of
+    the two counts. Each bot keeps its best-ranked plays.
+  - A card is never padded to match the other bot.
+  - If that leaves fewer than 5, both announcements say why.

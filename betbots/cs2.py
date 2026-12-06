@@ -7,7 +7,7 @@ import json
 import os
 import urllib.parse
 import urllib.request
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 
 from .odds import american_from_decimal
 
@@ -74,7 +74,9 @@ def slate(now, hours):
                     "state": "pre", "status": o.get("status"), "completed": False,
                     "home": {"name": o["home"], "abbr": "", "record": None, "home_record": None, "road_record": None},
                     "away": {"name": o["away"], "abbr": "", "record": None, "home_record": None, "road_record": None},
-                    "markets": markets,
+                    "markets": markets, "book": book,
+                    "source_url": f"{BASE}/odds?eventId={o['id']}&bookmakers={book}",
+                    "read_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 })
     return games
 

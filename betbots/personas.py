@@ -74,7 +74,8 @@ class Persona:
 
     def reasoning(self, r, brain, seed):
         rnd = random.Random(seed)
-        facts = [f"DraftKings: {r['pick']} {fmt(r['price'])} ({r['implied']:.1%} implied, {r['fair']:.1%} no-vig)."]
+        book = r.get("book", "DraftKings")
+        facts = [f"{book} has {r['pick']} {fmt(r['price'])} ({r['implied']:.1%} implied, {r['fair']:.1%} no-vig)."]
         if r["open_price"] is not None and abs(r["raw_move"]) >= 0.012:
             was = f"{r['open_line']:+g} {fmt(r['open_price'])}" if r["market"] == "SPREAD" else (
                 f"{r['open_line']:g} {fmt(r['open_price'])}" if r["market"] == "TOTAL" else fmt(r["open_price"]))

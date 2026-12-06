@@ -20,8 +20,11 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 
 ## How picking works
 
-1. **Slate.** The bots pull the next 24 hours of games, with DraftKings opening and current lines
-   (moneyline, spread, total), from ESPN's public feed. Leagues covered: NFL, NBA, NHL, MLB,
+1. **Slate and verified odds.** The bots pull the next 24 hours of games from ESPN (DraftKings
+   opening and current lines), then read the league's Action Network odds page for bet365, Stake
+   and other books. Every pick follows [ODDS_POLICY.md](ODDS_POLICY.md): bet365 or Stake preferred,
+   otherwise the best price, with the book, source URL and read time recorded. Plays are dropped if
+   the sources conflict or no price can be verified. Leagues covered: NFL, NBA, NHL, MLB,
    college football and basketball, WNBA, EPL, La Liga, Serie A, Bundesliga, Ligue 1, Champions
    League and MLS. CS2 comes from odds-api.io when `ODDS_API_IO_KEY` is set.
 2. **Features.** For every side of every market the bots compute:

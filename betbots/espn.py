@@ -62,10 +62,14 @@ def get_json(url, retries=3):
     raise RuntimeError(f"fetch failed {url}: {last}")
 
 
-def scoreboard(league, date_str):
+def scoreboard_url(league, date_str):
     _, path, _, extra = LEAGUES[league]
     q = {"dates": date_str, "limit": "500", **extra}
-    return get_json(f"{BASE}/{path}/scoreboard?{urllib.parse.urlencode(q)}")
+    return f"{BASE}/{path}/scoreboard?{urllib.parse.urlencode(q)}"
+
+
+def scoreboard(league, date_str):
+    return get_json(scoreboard_url(league, date_str))
 
 
 def summary(league, event_id):
@@ -181,8 +185,11 @@ def slate(date_strs, leagues=None):
             except RuntimeError as e:
                 print(f"  ! {lg} {d}: {e}")
                 continue
+            read_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
             for ev in sb.get("events", []):
                 g = parse_event(lg, ev)
+                if g:
+                    g.update(fetched_from=scoreboard_url(lg, d), read_at=read_at)
                 if g and g["markets"] and g["event_id"] not in seen:
                     seen.add(g["event_id"])
                     out.append(g)
@@ -208,6 +215,8 @@ def historical_slate(date_str, leagues=None, sleep=0.05):
             g = parse_event(lg, ev, pc)
             if g and g["markets"]:
                 _undo_result(g)
+                g.update(historical=True, fetched_from=f"{BASE}/{LEAGUES[lg][1]}/summary?event={ev['id']}",
+                         read_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
                 out.append(g)
             time.sleep(sleep)
     return out

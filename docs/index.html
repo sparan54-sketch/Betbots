@@ -197,6 +197,11 @@ function renderOverview() {
     <td>${esc(p.league_name)} · ${esc(p.matchup)}<div class="muted">${timeET(p.start)}</div></td><td>${badge(p)}</td><td class="num ${cls(p.pl)}">${p.result ? fmtU(p.pl) : ""}</td></tr>`).join("")}</tbody></table></div>` : '<div class="empty">No picks yet.</div>';
 }
 
+function srcLine(p) {
+  if (!p.source_url) return "";
+  const t = p.read_at ? new Date(p.read_at).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" : "";
+  return `<div class="muted" style="font-size:12px;margin-top:4px">${esc(p.book || "")} · read ${t} · <a href="${esc(p.source_url)}" target="_blank" rel="noopener" style="color:inherit">${esc(p.source_name || "source")}</a></div>`;
+}
 function badge(p) { const r = p.result || "pending"; return `<span class="badge ${r}">${r[0].toUpperCase() + r.slice(1)}</span>`; }
 
 function renderBot(k) {
@@ -212,7 +217,7 @@ function renderBot(k) {
       <div class="card"><h2>Running units</h2><div id="${k}-chart"></div></div>
       <div class="card"><h2>Open bets (${pending.length})</h2><div class="scroll" style="max-height:340px">${pending.length ? pending.map(p => `
         <div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}</span><span class="badge pending">${p.units}u</span></div>
-        <div class="meta">${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}</div><div class="why">${esc(p.reasoning)}</div></div>`).join("") : '<div class="empty">Nothing open. Waiting on the next card.</div>'}</div></div>
+        <div class="meta">${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}</div><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</div>`).join("") : '<div class="empty">Nothing open. Waiting on the next card.</div>'}</div></div>
     </div>
     <div class="grid two" style="margin-top:14px">
       <div class="card"><h2>The brain: what ${esc(b.bot.name.split(" ").slice(-1)[0])} has learned</h2>
@@ -239,7 +244,7 @@ function renderLog(k) {
   document.getElementById(k + "-count").textContent = `${rows.length} wagers`;
   document.getElementById(k + "-log").innerHTML = rows.length ? `<table><thead><tr><th>Date</th><th>League</th><th>Game</th><th>Pick</th><th class="num">Odds</th><th class="num">Units</th><th>Result</th><th class="num">P/L</th><th class="num">Running</th></tr></thead><tbody>${rows.map(p => `
     <tr title="${esc(p.reasoning)}"><td>${esc(p.date)}</td><td>${esc(p.league_name)}</td><td>${esc(p.matchup)}${p.final ? `<div class="muted">${esc(p.final)}</div>` : ""}</td>
-    <td><b>${esc(p.pick)}</b>${p.forced ? ' <span class="muted">(min. play)</span>' : ""}</td><td class="num">${fmtOdds(p.price)}</td><td class="num">${p.units}</td><td>${badge(p)}</td>
+    <td><b>${esc(p.pick)}</b>${p.forced ? ' <span class="muted">(min. play)</span>' : ""}${srcLine(p)}</td><td class="num">${fmtOdds(p.price)}</td><td class="num">${p.units}</td><td>${badge(p)}</td>
     <td class="num ${cls(p.pl)}">${p.result && p.result !== "void" ? fmtU(p.pl) : ""}</td><td class="num ${cls(run.get(p.id) || 0)}">${run.has(p.id) ? fmtU(run.get(p.id)) : ""}</td></tr>`).join("")}</tbody></table>` : '<div class="empty">No wagers match.</div>';
 }
 
@@ -277,7 +282,7 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.da
   if (any) {
     const up = Object.values(state.bots).map(b => b.updated).sort().pop();
     document.getElementById("updated").textContent = `Two bots. Two philosophies. One running tab. Updated ${new Date(up).toLocaleString("en-US", { timeZone: "America/New_York" })} ET` + (DATA_DIR !== "data" ? ` · dataset: ${DATA_DIR}` : "");
-    document.getElementById("footer").textContent = any.bot.disclaimer + " Lines from DraftKings via ESPN. Units are risked amounts; P/L is graded at the posted price. 21+. Gambling problem? Call 1-800-GAMBLER.";
+    document.getElementById("footer").textContent = any.bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred). Each pick shows its book, read time and source. Units are risked amounts; P/L is graded at the recorded price. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
   show(["overview", "joey", "kok"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview");
 })();

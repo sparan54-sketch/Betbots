@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import cs2, espn
+from . import cs2, espn, pricing
 from .features import candidates
 from .odds import fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -32,6 +32,7 @@ def load(bot, data_dir):
 def save(bot, st, data_dir, now):
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname,
                  "tagline": bot.tagline, "style": bot.style, "disclaimer": DISCLAIMER}
+    st.pop("_drops", None)
     st["updated"] = now.isoformat()
     st["summary"] = summarize(st["picks"])
     os.makedirs(data_dir, exist_ok=True)
@@ -147,9 +148,26 @@ def gather_slate(now, hours):
     return [g for g in games if g["state"] == "pre" and lo <= espn.parse_time(g["start"]) <= hi]
 
 
+def verified_candidates(games, taken):
+    """Every candidate side, priced from a page we actually read. Returns (candidates, drop reasons)."""
+    out, drops = [], {}
+    for g in games:
+        if g["event_id"] in taken:
+            continue
+        quotes = pricing.gather(g)
+        for c in candidates(g):
+            v, why = pricing.verify(c, quotes)
+            if v:
+                out.append(v)
+            else:
+                drops[why] = drops.get(why, 0) + 1
+    return out, drops
+
+
 def make_picks(bot, st, games, now, label=None):
     taken = {p["event_id"] for p in st["picks"]}
-    cands = [c for g in games if g["event_id"] not in taken for c in candidates(g)]
+    cands, drops = verified_candidates(games, taken)
+    st["_drops"] = drops
     graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
     chosen = bot.select(cands, st["brain"], graded)
     label = label or now.astimezone(ET).strftime("%Y-%m-%d")
@@ -157,7 +175,8 @@ def make_picks(bot, st, games, now, label=None):
     for r in chosen:
         p = {k: r[k] for k in ("event_id", "source", "league", "league_name", "start", "matchup", "market", "side",
                                "team", "pick", "line", "open_line", "price", "open_price", "implied", "fair",
-                               "prob", "ev", "units", "signal", "bucket", "features", "forced", "seg_mult")}
+                               "prob", "ev", "units", "signal", "bucket", "features", "forced", "seg_mult",
+                               "book", "source_name", "source_url", "fetched_from", "read_at", "books_checked")}
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
                  made_at=now.isoformat(), result=None, pl=0.0,
                  segments=B.segment_keys(r),
@@ -174,8 +193,14 @@ def announcement(bot, picks, st):
     lines = [head]
     for p in picks:
         t = espn.parse_time(p["start"]).astimezone(ET).strftime("%a %-I:%M%p ET")
-        lines.append(f"- **{p['pick']} {fmt(p['price'])}** for {p['units']:g}u | {p['league_name']}: "
-                     f"{p['matchup']} ({t})\n  > {p['reasoning']}")
+        read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
+        lines.append(f"- **{p['pick']} {fmt(p['price'])}** ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
+                     f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
+    if len(picks) < bot.min_picks:
+        drops = st.get("_drops") or {}
+        why = ", ".join(f"{n} {r}" for r, n in sorted(drops.items(), key=lambda x: -x[1])) or "no games with posted lines"
+        lines.append(f"_Only {len(picks)} verified play(s) today, under the 5-pick minimum. Not padding with "
+                     f"unverified picks. Plays dropped: {why}._")
     return "\n".join(lines)
 
 
@@ -228,7 +253,7 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False):
             continue
         picks = make_picks(bot, st, games, now)
         if len(picks) < bot.min_picks:
-            print(f"  ! {bot.name} only found {len(picks)} plays (slate too thin)")
+            print(f"  ! {bot.name} only found {len(picks)} verified plays; drops: {st.get('_drops')}")
         posts[bot.slug] = announcement(bot, picks, st)
         print("\n" + posts[bot.slug] + "\n")
         if not dry:

@@ -21,12 +21,12 @@
    "pick": "Arizona Cardinals +3.5",
    "line": 3.5,
    "open_line": 8.5,
-   "price": -101,
+   "price": -103,
    "open_price": -110,
-   "implied": 0.5025,
-   "fair": 0.4805,
-   "prob": 0.555,
-   "ev": 0.1046,
+   "implied": 0.5074,
+   "fair": 0.4848,
+   "prob": 0.5593,
+   "ev": 0.1023,
    "units": 2.0,
    "signal": "steam (line moved our way)",
    "bucket": "fav (-149 to -101)",
@@ -40,9 +40,24 @@
    },
    "forced": false,
    "seg_mult": 1.0,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-06T07:11:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
    "id": "joey-2026-12-06-401873104-SPREAD-home",
    "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -51,52 +66,7 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. DraftKings: Arizona Cardinals +3.5 -101 (50.2% implied, 48.0% no-vig). Opened +8.5 -110; market has shifted 15.0% toward this side. Records say Arizona Cardinals is undervalued by ~5.2%. My number: 55.5% to cash, EV +10.5% per unit. We collect Sunday."
-  },
-  {
-   "event_id": "401873101",
-   "source": "espn",
-   "league": "NFL",
-   "league_name": "NFL",
-   "start": "2026-12-06T18:00Z",
-   "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
-   "market": "SPREAD",
-   "side": "home",
-   "team": "Tampa Bay Buccaneers",
-   "pick": "Tampa Bay Buccaneers -6",
-   "line": -6.0,
-   "open_line": 1.5,
-   "price": -107,
-   "open_price": -110,
-   "implied": 0.5169,
-   "fair": 0.4945,
-   "prob": 0.5689,
-   "ev": 0.1007,
-   "units": 2.0,
-   "signal": "steam (line moved our way)",
-   "bucket": "fav (-149 to -101)",
-   "features": {
-    "move": 2,
-    "rec": -0.4401440589828356,
-    "dog": 0.0,
-    "home": 1.0,
-    "over": 0.0,
-    "long": 0.0
-   },
-   "forced": false,
-   "seg_mult": 1.0,
-   "id": "joey-2026-12-06-401873101-SPREAD-home",
-   "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
-   "result": null,
-   "pl": 0.0,
-   "segments": [
-    "League: NFL",
-    "Market: SPREAD",
-    "Odds: fav (-149 to -101)",
-    "Signal: steam (line moved our way)"
-   ],
-   "reasoning": "The family's been watchin' this one. The smart money already came through. We follow the money, we don't fight it. DraftKings: Tampa Bay Buccaneers -6 -107 (51.7% implied, 49.5% no-vig). Opened +1.5 -110; market has shifted 22.5% toward this side. Records say Tampa Bay Buccaneers is overvalued by ~8.8%. My number: 56.9% to cash, EV +10.1% per unit. We collect Sunday."
+   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. bet365 NJ has Arizona Cardinals +3.5 -103 (50.7% implied, 48.5% no-vig). Opened +8.5 -110; market has shifted 15.0% toward this side. Records say Arizona Cardinals is undervalued by ~5.2%. My number: 55.9% to cash, EV +10.2% per unit. We collect Sunday."
   },
   {
    "event_id": "401873105",
@@ -111,18 +81,18 @@
    "pick": "Buffalo Bills -8.5",
    "line": -8.5,
    "open_line": 1.5,
-   "price": -109,
+   "price": -111,
    "open_price": -120,
-   "implied": 0.5215,
-   "fair": 0.4989,
-   "prob": 0.573,
-   "ev": 0.0986,
+   "implied": 0.5261,
+   "fair": 0.5022,
+   "prob": 0.5762,
+   "ev": 0.0953,
    "units": 2.0,
    "signal": "steam (line moved our way)",
    "bucket": "fav (-149 to -101)",
    "features": {
     "move": 2,
-    "rec": -0.5488608744505096,
+    "rec": -0.5475401156305124,
     "dog": 0.0,
     "home": -1.0,
     "over": 0.0,
@@ -130,9 +100,24 @@
    },
    "forced": false,
    "seg_mult": 1.0,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-06T07:11:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
    "id": "joey-2026-12-06-401873105-SPREAD-away",
    "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -141,7 +126,67 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Listen to me. The smart money already came through. We follow the money, we don't fight it. DraftKings: Buffalo Bills -8.5 -109 (52.1% implied, 49.9% no-vig). Opened +1.5 -120; market has shifted 30.0% toward this side. Records say Buffalo Bills is overvalued by ~11.0%. My number: 57.3% to cash, EV +9.9% per unit. Don't make me come down there."
+   "reasoning": "Listen to me. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Buffalo Bills -8.5 -111 (52.6% implied, 50.2% no-vig). Opened +1.5 -120; market has shifted 30.0% toward this side. Records say Buffalo Bills is overvalued by ~10.9%. My number: 57.6% to cash, EV +9.5% per unit. Don't make me come down there."
+  },
+  {
+   "event_id": "401873103",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-06T21:05Z",
+   "matchup": "Miami Dolphins @ Denver Broncos",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Denver Broncos",
+   "pick": "Denver Broncos -16.5",
+   "line": -16.5,
+   "open_line": -9.5,
+   "price": -119,
+   "open_price": -110,
+   "implied": 0.5434,
+   "fair": 0.5195,
+   "prob": 0.5933,
+   "ev": 0.0919,
+   "units": 2.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.3957799916918491,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-06T07:11:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "id": "joey-2026-12-06-401873103-SPREAD-home",
+   "date": "2026-12-06",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Denver Broncos -16.5 -119 (54.3% implied, 51.9% no-vig). Opened -9.5 -110; market has shifted 21.0% toward this side. Records say Denver Broncos is overvalued by ~7.9%. My number: 59.3% to cash, EV +9.2% per unit. Fuggedaboutit."
   },
   {
    "event_id": "401918078",
@@ -175,9 +220,17 @@
    },
    "forced": false,
    "seg_mult": 1.0,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918078",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&limit=500&groups=50",
+   "read_at": "2026-12-06T07:11:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
    "id": "joey-2026-12-06-401918078-SPREAD-home",
    "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -186,7 +239,7 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Close the door. Somebody important moved this number. I respect that. DraftKings: Clemson Tigers -26.5 -106 (51.5% implied, 49.1% no-vig). Opened -22.5 -110; market has shifted 12.0% toward this side. Records say Clemson Tigers is overvalued by ~19.6%. My number: 56.1% to cash, EV +9.0% per unit. Don't make me come down there."
+   "reasoning": "Close the door. Somebody important moved this number. I respect that. DraftKings has Clemson Tigers -26.5 -106 (51.5% implied, 49.1% no-vig). Opened -22.5 -110; market has shifted 12.0% toward this side. Records say Clemson Tigers is overvalued by ~19.6%. My number: 56.1% to cash, EV +9.0% per unit. Don't make me come down there."
   },
   {
    "event_id": "401911315",
@@ -220,9 +273,17 @@
    },
    "forced": false,
    "seg_mult": 1.0,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911315",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&limit=500&groups=50",
+   "read_at": "2026-12-06T07:11:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
    "id": "joey-2026-12-06-401911315-SPREAD-home",
    "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -231,7 +292,7 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "The family's been watchin' this one. The smart money already came through. We follow the money, we don't fight it. DraftKings: Central Connecticut Blue Devils +4.5 -113 (53.0% implied, 50.6% no-vig). Opened +5.5 -105; market has shifted 3.0% toward this side. Records say Central Connecticut Blue Devils is undervalued by ~18.2%. My number: 57.5% to cash, EV +8.3% per unit. Nobody leaves the table till it cashes."
+   "reasoning": "The family's been watchin' this one. The smart money already came through. We follow the money, we don't fight it. DraftKings has Central Connecticut Blue Devils +4.5 -113 (53.0% implied, 50.6% no-vig). Opened +5.5 -105; market has shifted 3.0% toward this side. Records say Central Connecticut Blue Devils is undervalued by ~18.2%. My number: 57.5% to cash, EV +8.3% per unit. Nobody leaves the table till it cashes."
   },
   {
    "event_id": "401920311",
@@ -265,9 +326,17 @@
    },
    "forced": false,
    "seg_mult": 1.0,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920311",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261206&limit=500&groups=50",
+   "read_at": "2026-12-06T07:11:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
    "id": "joey-2026-12-06-401920311-SPREAD-home",
    "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -276,7 +345,7 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Listen to me. The smart money already came through. We follow the money, we don't fight it. DraftKings: Georgia Tech Yellow Jackets +7.5 -104 (51.0% implied, 48.6% no-vig). Opened +8.5 -115; market has shifted 3.0% toward this side. Records say Georgia Tech Yellow Jackets is undervalued by ~16.5%. My number: 55.4% to cash, EV +8.6% per unit. That's business."
+   "reasoning": "Listen to me. The smart money already came through. We follow the money, we don't fight it. DraftKings has Georgia Tech Yellow Jackets +7.5 -104 (51.0% implied, 48.6% no-vig). Opened +8.5 -115; market has shifted 3.0% toward this side. Records say Georgia Tech Yellow Jackets is undervalued by ~16.5%. My number: 55.4% to cash, EV +8.6% per unit. That's business."
   },
   {
    "event_id": "401937099",
@@ -310,9 +379,17 @@
    },
    "forced": false,
    "seg_mult": 1.0,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401937099",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=500",
+   "read_at": "2026-12-06T07:11:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
    "id": "joey-2026-12-06-401937099-SPREAD-away",
    "date": "2026-12-06",
-   "made_at": "2026-12-06T06:14:15.691495+00:00",
+   "made_at": "2026-12-06T07:11:26.090491+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -321,7 +398,7 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. DraftKings: Washington Wizards +10.5 -105 (51.2% implied, 48.8% no-vig). Opened +12.5 -110; market has shifted 5.6% toward this side. Records say Washington Wizards is undervalued by ~8.7%. My number: 54.9% to cash, EV +7.1% per unit. Fuggedaboutit."
+   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. DraftKings has Washington Wizards +10.5 -105 (51.2% implied, 48.8% no-vig). Opened +12.5 -110; market has shifted 5.6% toward this side. Records say Washington Wizards is undervalued by ~8.7%. My number: 54.9% to cash, EV +7.1% per unit. Fuggedaboutit."
   }
  ],
  "brain": {
@@ -346,7 +423,7 @@
   "graded": 0,
   "weight_history": []
  },
- "updated": "2026-12-06T06:14:29.269669+00:00",
+ "updated": "2026-12-06T07:11:26.090491+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,

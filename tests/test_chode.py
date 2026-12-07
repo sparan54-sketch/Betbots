@@ -48,6 +48,18 @@ class Specials(unittest.TestCase):
         self.assertEqual((r["event_id"], r["team"]), ("1", "Dallas Cowboys"))
         self.assertIsNone(CHODE.scummer(rows([cand(2, "NFL"), cand(3, "NBA")]), set()))
 
+    def test_scummer_eagles_first_then_any_other_philly_team(self):
+        eagles, sixers = "Philadelphia Eagles @ Dallas Cowboys", "Boston Celtics @ Philadelphia 76ers"
+        flyers = "Philadelphia Flyers @ New York Rangers"
+        both = rows([cand(1, "NFL", side="home", team="Dallas Cowboys", matchup=eagles, price=100, fair=0.45),
+                     cand(2, "NBA", side="away", team="Boston Celtics", matchup=sixers, price=-150, fair=0.62)])
+        self.assertEqual(CHODE.scummer(both, set())["event_id"], "1")            # the Birds always win the spot
+        r = CHODE.scummer(rows([cand(2, "NBA", side="away", team="Boston Celtics", matchup=sixers, price=-150, fair=0.62),
+                                cand(2, "NBA", side="home", team="Philadelphia 76ers", matchup=sixers, price=130, fair=0.4),
+                                cand(3, "NHL", side="home", team="New York Rangers", matchup=flyers, price=-120, fair=0.56)]), set())
+        self.assertIn((r["event_id"], r["philly"]), (("2", "Philadelphia 76ers"), ("3", "Philadelphia Flyers")))
+        self.assertNotIn("Philadelphia", r["team"])                               # always against Philly
+
     def test_home_dog_is_a_real_home_underdog_from_the_big_four(self):
         rs = rows([cand(1, "NBA", side="home", price=105, fair=0.49),          # pick'em: not a dog
                    cand(2, "NCAAB", side="home", price=180, fair=0.35),        # not a big-four league

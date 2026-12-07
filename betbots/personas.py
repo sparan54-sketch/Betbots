@@ -10,7 +10,7 @@ THE KOK GOBLER - flamboyant, loud, proud underdog hunter. Contrarian: fades stea
 
 CHODE CITY - "The Couch". Shirtless basement degenerate who hates Philly sports. Every night: a Home Dog,
   a Kok Fade (the opposite of Kok's worst pick), a Public Fade (against the most lopsided public side), and
-  a Philly Scummer against the Eagles whenever they play. Football first; everything else rides sharp money.
+  a Philly Scummer against the Eagles whenever they play (or the Flyers, Sixers or Phillies when they don't). Football first; everything else rides sharp money.
 
 MARTY DIAMOND - lives at the LAN. CS2-only stats nerd: prices every Duel market against bo3.gg ranks and
   recent form, bets whatever the spreadsheet likes, and once a day calls whether Joey or Kok wins more units.
@@ -408,6 +408,10 @@ class MartyDiamond(Persona):
 FOOTBALL = ("NFL", "NCAAF")
 BIG4 = ("NFL", "NBA", "MLB", "NHL")
 EAGLES = "Philadelphia Eagles"
+# Philly Scummer priority: the Eagles always come first; on a day they don't play, any other Philly team will do.
+PHILLY = (EAGLES, "Philadelphia Flyers", "Philadelphia 76ers", "Philadelphia Phillies")
+PHILLY_NICK = {EAGLES: "Eagles", "Philadelphia Flyers": "Flyers", "Philadelphia 76ers": "Sixers",
+               "Philadelphia Phillies": "Phillies"}
 
 
 class ChodeCity(Persona):
@@ -417,7 +421,7 @@ class ChodeCity(Persona):
     tagline = "Lives on the couch. Hates Philly. Fades Kok, fades the public, follows the sharps."
     style = ("Football first, sharp money always. Every night he bets a Home Dog, a Kok Fade (the opposite of Kok's "
              "worst pick) and a Public Fade (against the most lopsided public side), plus the Philly Scummer against "
-             "the Eagles whenever they play. Everything else follows line movement and money that outruns tickets.")
+             "the Eagles whenever they play (any other Philly team when they don't). Everything else follows line movement and money that outruns tickets.")
     prior = {"move": 0.45, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.0, "long": -0.2, "sharp": 0.5}
     feature_names = {"sharp": "sharp money (money % vs tickets %)"}
     min_picks, max_picks, max_per_league = 5, 7, 3
@@ -449,10 +453,18 @@ class ChodeCity(Persona):
 
     # ---- the special plays ------------------------------------------------
     def scummer(self, rows, taken):
-        """Against the Eagles: the opponent's side (spread or ML). Props aren't priced or graded here yet."""
-        mine = [r for r in rows if r["event_id"] not in taken and r["market"] in ("ML", "SPREAD") and r["team"]
-                and EAGLES in r["matchup"] and r["team"] != EAGLES]
-        return mine[0] if mine else None
+        """Against a Philly team: the opponent's side (spread or ML). The Eagles always come first; when they
+        don't play, the best-rated bet against the Flyers, Sixers or Phillies takes the spot. Player props
+        aren't priced or graded here yet."""
+        def against(team):
+            return [r for r in rows if r["event_id"] not in taken and r["market"] in ("ML", "SPREAD") and r["team"]
+                    and team in r["matchup"] and r["team"] != team]
+        mine = against(EAGLES) or sorted((r for t in PHILLY[1:] for r in against(t)), key=lambda r: -r["score"])
+        if not mine:
+            return None
+        r = dict(mine[0])
+        r["philly"] = next(t for t in PHILLY if t in r["matchup"])
+        return r
 
     def home_dog(self, rows, taken):
         """His favourite home underdog from the four major US leagues. No pick'em games: the home side has to be
@@ -556,9 +568,14 @@ class ChodeCity(Persona):
     def flavor(self, r, rnd):
         t = r.get("tag")
         if t == "philly scummer":
-            return rnd.choice(["THE PHILLY SCUMMER. The Birds are frauds and I'll die on this couch saying it.",
-                               "Philly Scummer time. I'd rather watch paint dry than root for the Eagles.",
-                               "Every week the Eagles play, I bet against 'em. It's not analytics, it's a lifestyle."])
+            nick = PHILLY_NICK.get(r.get("philly") or next((t for t in PHILLY if t in r.get("matchup", "")), EAGLES))
+            if nick == "Eagles":
+                return rnd.choice(["THE PHILLY SCUMMER. The Birds are frauds and I'll die on this couch saying it.",
+                                   "Philly Scummer time. I'd rather watch paint dry than root for the Eagles.",
+                                   "Every week the Eagles play, I bet against 'em. It's not analytics, it's a lifestyle."])
+            return rnd.choice([f"THE PHILLY SCUMMER. No Birds today, so the {nick} get it. Philly is Philly.",
+                               f"Philly Scummer, {nick} edition. Different jersey, same loser energy.",
+                               f"The Eagles are off, but the {nick} still play in Philly, so I'm still against 'em."])
         if t == "kok fade":
             f = r.get("faded") or {}
             return rnd.choice([

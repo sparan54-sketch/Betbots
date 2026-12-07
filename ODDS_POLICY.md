@@ -93,7 +93,7 @@ Action Network quotes under the rules above.
   says so.
 - **Public Fade / sharp money:** public betting splits (% of tickets, % of money per side) come from Action
   Network's scoreboard data for that date; the split, the page and the read time are recorded with the pick.
-- **Philly Scummer:** spread or moneyline against the Eagles. Player props are not used until a prop price
+- **Philly Scummer:** spread or moneyline against the Eagles, or against the Flyers, Sixers or Phillies on a day the Eagles don't play. Player props are not used until a prop price
   can be verified and the result graded from a box score.
 - **Home Dog:** a home underdog in the NFL, NBA, MLB or NHL, priced like any other pick. No pick'em games.
 

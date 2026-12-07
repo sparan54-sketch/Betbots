@@ -324,7 +324,6 @@
   .slip-row .rs { justify-self: end; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 5px; font: 400 12px Bungee, sans-serif; background: #262c38; color: #ffd34d; }
   .slip-row .rs.win { background: #4ade80; color: #08260f; } .slip-row .rs.loss { background: #f87171; color: #2d0707; } .slip-row .rs.push, .slip-row .rs.void { background: #3a4150; color: #cfd6e2; }
   .slip-row.k-cs2 { --k: #de9b35; } .slip-row.k-wild { --k: #5d79ae; } .slip-row.k-fb { --k: #8b93a3; } .slip-row.k-call { --k: #f5c518; }
-  .slip-row.pulled { --k: #4a5160; opacity: .55; } .slip-row.pulled .pk b { text-decoration: line-through; color: #aab2c0; }
   .slip-row .m-only { display: none; }
   .slip-ft { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid #262c38; background: #0b0d12; }
   .slip-ft div { padding: 12px 18px; border-left: 1px solid #1f2430; } .slip-ft div:first-child { border-left: 0; }
@@ -1123,28 +1122,28 @@ function matchupCard(b) {
 function toWin(p) { return p.units * (p.price > 0 ? p.price / 100 : 100 / -p.price); }
 function martySlip(card) {
   if (!card.picks.length) return "";
-  const live = card.picks.filter(p => !p.withdrawn), now = Date.now();
-  const order = p => p.withdrawn ? 4 : p.market === "H2H" ? 3 : p.wildcard ? 2 : p.fallback ? 1 : 0;
+  const live = card.picks, now = Date.now();
+  const order = p => p.market === "H2H" ? 3 : p.wildcard ? 2 : p.fallback ? 1 : 0;
   const picks = [...card.picks].sort((a, b) => order(a) - order(b) || a.start.localeCompare(b.start));
-  const kind = p => p.withdrawn ? ["pulled", "PULLED"] : p.market === "H2H" ? ["k-call", "CALL"] : p.wildcard ? ["k-wild", "WILDCARD"] : p.fallback ? ["k-fb", "FALLBACK"] : ["k-cs2", "CS2"];
+  const kind = p => p.market === "H2H" ? ["k-call", "CALL"] : p.wildcard ? ["k-wild", "WILDCARD"] : p.fallback ? ["k-fb", "FALLBACK"] : ["k-cs2", "CS2"];
   const clock = s => new Date(s).toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }) + " ET";
   const event = p => p.market === "H2H" ? "Joey vs Kok · fixed house line · settles when both cards are graded"
     : `${esc(p.matchup)}<span class="lg"> · ${esc(String(p.league_name || "").replace(/^CS2 - /, ""))}</span> · ${clock(p.start)}`;
   let n = 0;
   const rows = picks.map(p => {
     const [k, label] = kind(p), done = p.result && p.result !== "void", r = status(p);
-    const win = p.withdrawn ? "—" : done ? fmtU(p.pl) : "+" + toWin(p).toFixed(2) + "u";
-    return `<div class="slip-row ${k}"><span class="n">${p.withdrawn ? "×" : String(++n).padStart(2, "0")}</span>
-      <div class="pk"><b>${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}</b><small><span class="chip">${label}</span>${p.withdrawn ? "Withdrawn · void, no units · " : ""}${event(p)}${p.withdrawn ? "" : `<span class="m-only"> · ${done ? "P/L" : "to win"} ${win}</span>`}</small></div>
+    const win = done ? fmtU(p.pl) : "+" + toWin(p).toFixed(2) + "u";
+    return `<div class="slip-row ${k}"><span class="n">${String(++n).padStart(2, "0")}</span>
+      <div class="pk"><b>${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}</b><small><span class="chip">${label}</span>${event(p)}<span class="m-only"> · ${done ? "P/L" : "to win"} ${win}</span></small></div>
       <span class="od">${fmtOdds(p.price)}</span><span class="sk">${p.units}u</span><span class="tw ${done ? cls(p.pl) : ""}">${win}</span>
       <span class="rs ${r}" title="${r}">${RES[r]}</span></div>`;
   }).join("");
   const risked = live.reduce((t, p) => t + p.units, 0), pays = live.reduce((t, p) => t + toWin(p), 0);
   const settled = live.filter(p => p.result), pl = settled.reduce((t, p) => t + (p.result !== "void" ? p.pl : 0), 0);
   const stamp = settled.length === live.length ? ["final", "FINAL"] : live.some(p => !p.result && Date.parse(p.start) <= now) ? ["live", "LIVE"] : ["up", "LOCKED IN"];
-  const count = f => card.picks.filter(f).length, regular = p => p.market !== "H2H" && !p.withdrawn;
+  const count = f => card.picks.filter(f).length, regular = p => p.market !== "H2H";
   const mix = [["#de9b35", count(p => regular(p) && !p.wildcard && !p.fallback), "CS2"], ["#5d79ae", count(p => regular(p) && p.wildcard), "wildcard"],
-    ["#8b93a3", count(p => regular(p) && p.fallback), "fallback"], ["#f5c518", count(p => p.market === "H2H"), "Joey-vs-Kok call"], ["#4a5160", count(p => p.withdrawn), "withdrawn"]]
+    ["#8b93a3", count(p => regular(p) && p.fallback), "fallback"], ["#f5c518", count(p => p.market === "H2H"), "Joey-vs-Kok call"]]
     .filter(m => m[1]).map(([c, v, l]) => `<span><i style="--k:${c}"></i>${v} ${l}</span>`).join("");
   return `<div class="slip">
     <div class="slip-hd"><div class="slip-brand"><span class="side ct">CT</span><b>Marty's Slip</b><span class="side t">T</span></div>
@@ -1175,7 +1174,7 @@ function renderLan() {
         <tbody><tr class="md"><td class="who"><b>${esc(b.bot.name)}</b><small>${esc(b.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
         <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
         <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr></tbody></table></div>
-        <div class="sub" style="margin-top:8px">${open.length} open · ${s.voids} voided · ${s.risked.toFixed(1)}u risked</div></div>
+        <div class="sub" style="margin-top:8px">${open.length} open · ${s.risked.toFixed(1)}u risked</div></div>
       <div class="grid2">
         <div class="card"><h2>Running Units</h2><div id="marty-chart"></div></div>
         <div class="card"><h2>Patch Notes</h2>${lessonDays(br)}</div>
@@ -1466,7 +1465,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
 
 (async function init() {
   if (window.__EMBED) Object.assign(state.bots, window.__EMBED);
-  else for (const k of ["joey", "kok", "marty", "chode"]) { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`); if (r.ok) state.bots[k] = await r.json(); } catch (e) { } }
+  else for (const k of ["joey", "kok", "marty", "chode"]) { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`); if (r.ok) { const d = await r.json(); if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; } } catch (e) { } }
   const any = Object.values(state.bots)[0];
   if (any) {
     const up = Object.values(state.bots).map(b => b.updated).sort().pop();

@@ -62,6 +62,13 @@
   .legs span { width: 10px; height: 100%; }
   .wctag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #2bd9fe; color: #04121a; vertical-align: middle; }
   .fbtag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #ff4fa3; color: #fff; vertical-align: middle; }
+  .alttag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #1b6fd1; color: #fff; vertical-align: 2px; font-style: normal; }
+  .alt-trial .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
+  .alt-trial .vs > div { border: 1px solid currentColor; border-color: rgba(127,127,127,.3); border-radius: 10px; padding: 10px; }
+  .alt-trial .vs b { display: block; font-size: 12px; opacity: .75; text-transform: uppercase; letter-spacing: .5px; }
+  .alt-trial .vs span { font-size: 20px; font-weight: 800; }
+  .alt-trial .bar { height: 8px; border-radius: 999px; background: rgba(127,127,127,.2); overflow: hidden; margin: 6px 0 2px; }
+  .alt-trial .bar i { display: block; height: 100%; background: #1b6fd1; }
   .kxtag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #00c389; color: #03261b; vertical-align: 2px; font-style: normal; }
   .support { display: block; width: 100%; height: auto; overflow: visible; }
   .scare { display: block; }
@@ -742,7 +749,7 @@ function leagueChip(p) {
 }
 function billboard(k, b) {
   const c = latestCard(b);
-  const rows = c.picks.length ? c.picks.map(p => `<div class="row">${leagueChip(p)}<span class="p">${esc(p.pick)}${fbTag(p, k)}${kxTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`).join("")
+  const rows = c.picks.length ? c.picks.map(p => `<div class="row">${leagueChip(p)}<span class="p">${esc(p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`).join("")
     : `<div class="empty">No card posted yet.</div>`;
   const title = k === "joey" ? "Joey Chestnut's Picks" : "Kok Bot's Picks";
   const board = `<div class="board">${k === "kok" ? '<div class="spot"></div>' : ""}<h3>${title}</h3><div class="date">${esc(dayLabel(c.date))}</div><div class="rows">${rows}</div></div>`;
@@ -799,9 +806,10 @@ function scarecrow() {
 // Kok Bot never labels his fallback picks on his posts; the flag stays in the data
 const fbTag = (p, k) => p.fallback && k !== "kok" ? ' <small class="fbtag">fallback</small>' : "";
 // priced on Kalshi (women's college games no sportsbook has a line on)
+const altTag = p => p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>` : "";
 const kxTag = p => p.book === "Kalshi" ? ' <small class="kxtag" title="Priced on Kalshi (exchange price, fee included)">Kalshi</small>' : "";
 function pickCard(p, k) {
-  return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}${fbTag(p, k)}${kxTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>
+  return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>
     <div class="meta">${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
     <div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</div>`;
 }
@@ -952,6 +960,7 @@ function renderHouse(k) {
         <div class="card tile"><div class="label">ROI</div><div class="value ${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</div><div class="note">profit / risked</div></div>
         <div class="card tile"><div class="label">Open bets</div><div class="value">${open.length}</div><div class="note">${s.voids} voided</div></div>
       </div>
+      ${k === "joey" ? altTrialCard(b) : ""}
       <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.res}</h2>${br.lessons[0] && lastResults.length ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(dayTakeaway(br))}</div>` : ""}
@@ -973,6 +982,34 @@ function renderHouse(k) {
   lineChart(document.getElementById(k + "-chart"), dailySeries(b.picks), k === "joey" ? "#1b6fd1" : "#c2185b");
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters[k][sel.dataset.f] || ""; sel.onchange = () => { state.filters[k][sel.dataset.f] = sel.value; renderLog(k); }; });
   renderLog(k);
+}
+function altTrialCard(b) {
+  const t = b.alt_trial;
+  if (!t) return "";
+  const a = t.alt || { w: 0, l: 0, p: 0, units: 0 }, o = t.original || { w: 0, l: 0, p: 0, units: 0 }, n = t.graded || 0, target = t.target || 20;
+  const status = t.status === "ended" ? `Ended on ${esc(dayLabel(t.ended_on))}: original lines won. ${esc(t.ended_why || "")}`
+    : !t.started ? "Starts with the next daily run."
+    : n >= target ? `Past ${target}: alt ${a.units >= o.units ? "ahead or level" : "behind"}, continuing (it ends the first time the original lines are ahead after a grading).`
+    : "Active";
+  const skipped = (t.skipped || []).length, series = t.series || [];
+  let chart = '<div class="empty">The chart starts after the first alt picks are graded.</div>';
+  if (series.length) {
+    const W = 600, H = 170, m = { t: 12, r: 70, b: 18, l: 44 }, vals = series.flatMap(s => [s.alt, s.original]).concat([0]);
+    let lo = Math.min(...vals), hi = Math.max(...vals); const pad = Math.max(1, (hi - lo) * .1); lo -= pad; hi += pad;
+    const x = i => m.l + (series.length === 1 ? (W - m.l - m.r) / 2 : i * (W - m.l - m.r) / (series.length - 1)), y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+    const line = (key, col, dash) => { const pts = series.map((s, i) => `${x(i)},${y(s[key])}`).join(" "), L = series.length - 1;
+      return `<polyline fill="none" stroke="${col}" stroke-width="2.5" ${dash ? 'stroke-dasharray="5 4"' : ""} points="${pts}"/><circle cx="${x(L)}" cy="${y(series[L][key])}" r="4" fill="${col}"/><text x="${x(L) + 8}" y="${y(series[L][key]) + 4}" style="font-weight:700;opacity:1" fill="${col}">${fmtU(series[L][key])}</text>`; };
+    chart = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Alt lines vs original lines, running units"><line x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}" stroke="currentColor" opacity=".35"/><text x="${m.l - 6}" y="${y(0) + 4}" text-anchor="end">0u</text>${line("original", "#8b93a3", true)}${line("alt", "#1b6fd1")}<text x="${m.l}" y="${H - 4}">pick 1</text><text x="${W - m.r}" y="${H - 4}" text-anchor="end">pick ${series.length}</text></svg>
+      <div class="muted" style="font-size:12px"><span style="color:#1b6fd1;font-weight:700">━ Alt lines</span> &nbsp; <span style="color:#8b93a3;font-weight:700">┅ Original lines</span></div>`;
+  }
+  return `<div class="card alt-trial" style="margin-top:14px"><h2>Alt-Line Trial</h2>
+    <p class="muted" style="margin-top:-4px;font-size:13px">Each day Joey moves his two best-ranked picks that have an alt line at +200 or better to that line, same stake. The original lines are graded alongside. After ${target} graded alt picks, the first time the original lines are ahead, the trial ends.</p>
+    <div><b>${Math.min(n, target)}/${target} graded</b>${n > target ? ` (+${n - target} more)` : ""}${t.pending ? ` · ${t.pending} pending` : ""} · ${skipped} day${skipped === 1 ? "" : "s"} skipped (no alt lines)</div>
+    <div class="bar"><i style="width:${Math.min(100, n / target * 100)}%"></i></div>
+    <div class="vs"><div><b>Alt lines (counted)</b><span class="${cls(a.units)}">${fmtU(a.units)}</span><div class="muted">${a.w}-${a.l}-${a.p}</div></div>
+      <div><b>Original lines (tracked)</b><span class="${cls(o.units)}">${fmtU(o.units)}</span><div class="muted">${o.w}-${o.l}-${o.p}</div></div></div>
+    ${chart}
+    <div style="margin-top:8px"><b>Status:</b> ${status}</div></div>`;
 }
 function preseason(b) {
   const ps = b.preseason || [];
@@ -1009,7 +1046,7 @@ function renderHood() {
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>
         <div class="today"><h4>Today's plate · ${esc(dayLabel(c.date))}</h4>
-          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${fbTag(p, k)}${kxTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
+          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
 }
@@ -1135,7 +1172,7 @@ function streak(b) {
   return (last === "win" ? "W" : "L") + n;
 }
 function martyRow(p) {
-  return `<div class="buy ${p.fallback ? "fb" : ""}"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
+  return `<div class="buy ${p.fallback ? "fb" : ""}"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}${altTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
     <div class="bm">${p.fallback ? '<small class="fbtag">fallback</small> ' : ""}${p.wildcard ? '<small class="wctag">wildcard</small> ' : ""}${esc(p.market_label || p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
     <details><summary>Marty's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
 }
@@ -1155,7 +1192,7 @@ function toWin(p) { return p.units * (p.price > 0 ? p.price / 100 : 100 / -p.pri
 function sumRows(picks, kind) {
   return picks.map(p => {
     const [lbl, col] = kind(p), name = p.market === "H2H" ? (p.side === "joey" ? "Joey over Kok" : "Kok over Joey") : p.pick;
-    return `<div class="row"><i class="k" style="--k:${col}">${lbl}</i><span class="p" title="${esc(p.pick)}">${esc(name)}${kxTag(p)}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`;
+    return `<div class="row"><i class="k" style="--k:${col}">${lbl}</i><span class="p" title="${esc(p.pick)}">${esc(name)}${kxTag(p)}${altTag(p)}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`;
   }).join("");
 }
 function sumTotals(picks) {
@@ -1426,7 +1463,7 @@ const CTAG = { "philly scummer": ["Philly Scummer", "#004c54"], "kok fade": ["Ko
 function ctag(p) { const t = CTAG[p.tag]; return t ? `<small class="ctag" style="background:${t[1]}">${t[0]}</small>` : ""; }
 function chodeRow(p) {
   const f = p.faded, pub = p.public;
-  return `<div class="buy cbuy"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
+  return `<div class="buy cbuy"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}${altTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
     <div class="bm">${ctag(p)} ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
     ${f ? `<div class="bm">Fading Kok's <b>${esc(f.pick)} ${fmtOdds(f.price)}</b></div>` : ""}${pub ? `<div class="bm">Public: ${pub.tickets}% of tickets · ${pub.money}% of money on this side</div>` : ""}
     <details><summary>Chode's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;

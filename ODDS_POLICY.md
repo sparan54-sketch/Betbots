@@ -111,6 +111,33 @@ read is recorded too. If ESPN has the game but no DraftKings line yet, the board
 line, for line movement) is taken from Action Network, and the pick is still priced and verified from the
 Action Network quotes under the rules above.
 
+## Joey's alt-line trial
+
+- Each day, after Joey's card is made, his two highest-ranked picks that have a verified alt line at **+200 or
+  better** are moved to that alt line. If a top pick has none, the next one is tried; if only one qualifies, only
+  one is moved.
+- **Which alt line:** the first one from the original line that reaches +200 (the smallest move). Spreads move to
+  a harder number for the same team; a moneyline becomes an alt spread on the same team; an over moves up and an
+  under moves down. A pick already at +200 or longer isn't moved.
+- **Source:** The Odds API (`api.the-odds-api.com/v4/sports/<sport>/events/<id>/odds`, markets
+  `alternate_spreads` and `alternate_totals`, US books: DraftKings, FanDuel, BetMGM, Caesars, BetRivers and
+  others). bet365 and Stake aren't offered there for the US, so the best price at that alt line is taken. One
+  call per game on Joey's card that is checked (2 credits each). The key is sent in a request header and never
+  appears in a URL, log or ledger.
+- Every other rule applies: real price read that run, book, source URL, read time, -175..+1000 range (so +200 to
+  +1000). An alt line without a verified price counts as unavailable, never estimated. Never Kalshi for men's
+  American sports.
+- **Same stake**, and the card keeps its size, so equal cards still hold. Joey's record and units use the alt
+  picks; Chode's and Marty's reads use his card as posted.
+- **Skip rule:** no +200 alt line on any of his picks (or no key, or the API can't be reached): he posts his
+  normal card with "No alt lines available today.", and the day doesn't count toward the trial.
+- **Shadow tracker:** the original line of every alt pick is stored on the pick and graded from the same final
+  score at the same stake. It's tracked only. Joey's brain learns from the original line (the one his model
+  rated).
+- **Exit rule:** no changes until 20 alt picks are graded (win, loss or push; voids don't count). From then on,
+  after every grading run, if the original lines' running units are higher than the alt lines', the trial ends
+  for good and Joey stops making alt picks. The state is kept in `docs/data/joey.json` under `alt_trial`.
+
 ## Chode City Bot's special plays
 
 - Every special play is a normal verified bet under these rules: real price, recorded book, source URL and

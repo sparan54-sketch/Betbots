@@ -109,6 +109,11 @@ class Persona:
         return chosen
 
     def reasoning(self, r, brain, seed):
+        if r.get("alt"):         # Joey's alt-line trial: his read on the original line, then the swap
+            o = r["alt"]["original"]
+            return (f"{r['alt']['why_original']} Alt-line trial: moved off {o['pick']} {fmt(o['price'])} "
+                    f"({o['book']}) to {r['pick']} {fmt(r['price'])} at {r['book']}, the first alt line at +200 or "
+                    f"better. Same {r['units']:g}u stake; the original line is tracked alongside.")
         rnd = random.Random(seed)
         book = r.get("book", "DraftKings")
         facts = [f"{book} has {r['pick']} {fmt(r['price'])} ({r['implied']:.1%} implied, {r['fair']:.1%} no-vig)."]

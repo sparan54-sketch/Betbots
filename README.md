@@ -99,6 +99,11 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
 the Joey-vs-Kok form numbers count from that day. Joey's and Kok's Dec 6 picks are kept as **preseason** (shown on
 their tabs, never counted); what their brains learned from them stays.
 
+**Joey's alt-line trial:** each day Joey moves his two best-ranked picks that have an alt line at +200 or better
+to that line (same stake) and tracks the original lines alongside. After 20 graded alt picks, the first time the
+original lines are ahead, the trial ends. Alt prices come from The Odds API: add the key as the GitHub Actions
+secret `ODDS_API_KEY` (without it the trial just skips each day). Rules in ODDS_POLICY.md; tracker on Joey's tab.
+
 ## Schedule (GitHub Actions)
 
 `.github/workflows/bots.yml` runs once a day:

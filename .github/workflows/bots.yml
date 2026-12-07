@@ -5,8 +5,8 @@ on:
     # One daily run at 11am ET for all four bots: grade yesterday's picks (every game is final by then), write up
     # the results and update each brain, then post today's cards (Joey and Kok first, then Chode, then Marty and
     # his Joey-vs-Kok call). 11am because college lines (men's and women's) are posted the morning of the game;
-    # Marty's CS2 board covers the 24 hours from the run, since CS2 runs around the clock and Duel posts days
-    # ahead. Cron is UTC, so it fires at 15:03 and 16:03 UTC and the job only proceeds once it's 11am in New York
+    # every pick on every card (Marty's CS2 included) is on that ET calendar date. Cron is UTC, so it fires at
+    # 15:03 and 16:03 UTC and the job only proceeds once it's 11am in New York
     # (handles EST/EDT; 11am-2:59pm accepted in case GitHub starts the job late). A second hit the same day just
     # re-grades: today is already carded.
     - cron: "3 15,16 * * *"
@@ -47,6 +47,7 @@ jobs:
         if: steps.cmd.outputs.c != 'skip'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}  # optional: posts announcements
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}  # Joey's alt-line trial (The Odds API); without it the trial skips
         run: python -m betbots ${{ steps.cmd.outputs.c }}
       - name: Commit ledgers
         if: steps.cmd.outputs.c != 'skip'

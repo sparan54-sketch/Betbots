@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import bo3, duel, espn, pricing
+from . import altlines, bo3, duel, espn, pricing
 from .features import candidates
 from .odds import fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -35,13 +35,15 @@ SEASON_START = "2026-12-07"
 
 
 def save(bot, st, data_dir, now):
-    st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname,
-                 "tagline": bot.tagline, "style": bot.style, "disclaimer": DISCLAIMER}
+    if bot.slug == "joey":   # alt-line trial: running totals and the exit rule, recomputed from the ledger
+        altlines.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
+    st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname, "tagline": bot.tagline,
+                 "style": bot.style + (altlines.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
     st.pop("_drops", None)
     st.pop("_equalized", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
-    for k in ("_withdrawn", "_no_call", "_card_total"):
+    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
@@ -145,8 +147,14 @@ def grade(bot, st, now, results=None, others=None):
             settle_direct(p, r)
         elif r["status"] == "final":
             grade_pick(p, r["home"], r["away"])
+            if p.get("alt"):     # alt-line trial: grade the original line too, same stake (tracked, never counted)
+                sh = altlines.shadow(p)
+                grade_pick(sh, r["home"], r["away"])
+                p["alt"]["original"].update(result=sh["result"], pl=sh["pl"])
         elif r["status"] == "void" or now > start + timedelta(days=6 if house else 4):
             p.update(result="void", pl=0.0, final=r.get("detail", "no result"))
+            if p.get("alt"):
+                p["alt"]["original"].update(result="void", pl=0.0)
         else:
             continue
         p["graded_at"] = now.isoformat()
@@ -154,7 +162,10 @@ def grade(bot, st, now, results=None, others=None):
     before = {"w": dict(st["brain"]["weights"]),
               "segs": {k: dict(v) for k, v in st["brain"]["segments"].items()}}
     for p in sorted(newly, key=lambda x: x["start"]):
-        B.learn(st["brain"], p)
+        # an alt pick teaches the brain from its original line: that's the line Joey's model actually rated
+        B.learn(st["brain"], {**altlines.shadow(p), "result": p["alt"]["original"].get("result"),
+                              "pl": p["alt"]["original"].get("pl") or 0.0,
+                              "segments": p["alt"]["original"]["segments"]} if p.get("alt") else p)
     if newly:
         reflect(bot, st, newly, now, before)
     return newly
@@ -300,7 +311,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded"):
+                  "tag", "public", "faded", "alt"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -336,7 +347,10 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
         if (slug == "marty" and h2h) or slug == "chode":
             continue
         st["_equalized"] = len(chosen[slug]) > n
-        out[slug] = record(BOTS[slug], st, BOTS[slug].cut(chosen[slug], n), now, label)
+        card = BOTS[slug].cut(chosen[slug], n)
+        if slug == "joey" and card and not any(g.get("historical") for g in games):
+            card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
+        out[slug] = record(BOTS[slug], st, card, now, label)
     if "chode" in states:
         st, bot = states["chode"], BOTS["chode"]
         kok_card = out.get("kok") or existing.get("kok") or []
@@ -387,7 +401,8 @@ def announcement(bot, picks, st):
         t = espn.parse_time(p["start"]).astimezone(ET).strftime("%a %-I:%M%p ET")
         read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
         tag = " [fallback]" if p.get("fallback") and bot.show_fallback else " [wildcard]" if p.get("wildcard") else \
-            " [fixed house line]" if p.get("market") == "H2H" else f" [{p['tag']}]" if p.get("tag") else ""
+            " [fixed house line]" if p.get("market") == "H2H" else f" [{p['tag']}]" if p.get("tag") else \
+            " [alt +200]" if p.get("alt") else ""
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
     if bot.focus_leagues and bot.show_fallback and picks and "_card_total" not in st:
@@ -398,6 +413,8 @@ def announcement(bot, picks, st):
                      + (f", {wc} wildcard" if wc else "") + (f", {hh} Joey-vs-Kok call" if hh else "") + "._")
         if st.get("_cs2_note"):
             lines.append(f"_{st['_cs2_note']}_")
+    if st.get("_alt_note"):
+        lines.append(f"_{st['_alt_note']}_")
     for p in st.get("_withdrawn") or []:
         lines.append(f"- ~~{p['pick']} {fmt(p['price'])}~~ withdrawn before start (void, no units) so all three "
                      f"cards stay equal.")

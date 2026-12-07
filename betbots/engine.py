@@ -222,7 +222,8 @@ def gather_slate(now, hours):
     lo, hi = now + timedelta(minutes=10), now + timedelta(hours=hours)
     games = [g for g in games if g["state"] == "pre" and lo <= espn.parse_time(g["start"]) <= hi]
     # games ESPN hasn't priced yet get their line from Action Network, or are left out
-    return [g for g in games if g["markets"] or pricing.board_from_actionnet(g)]
+    # women's college games no sportsbook has priced can take their board from Kalshi (NCAAW only)
+    return [g for g in games if g["markets"] or pricing.board_from_actionnet(g) or pricing.board_from_kalshi(g)]
 
 
 def verified_candidates(games, taken):
@@ -452,6 +453,9 @@ def cmd_grade(data_dir, now=None):
         save(bot, st, data_dir, now)
 
 
+CS2_HOURS = 24  # Marty's CS2 look-ahead from the daily run
+
+
 def day_window(day, now):
     """(hours to look ahead, start-time filter) for one ET calendar date."""
     lo = datetime(day.year, day.month, day.day, tzinfo=ET).astimezone(timezone.utc)
@@ -486,9 +490,11 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None):
         return
     cs2 = None
     if "marty" in active and not needs_call:
-        cc, cd, note = cs2_candidates(now, hours)
-        if within:
-            cc = [c for c in cc if within(c["start"])]
+        # CS2 runs around the clock and Duel posts lines days ahead, so Marty's CS2 board is the next 24 hours
+        # from the run, not the calendar day: overnight and early-morning matches go on the card the day before.
+        cc, cd, note = cs2_candidates(now, CS2_HOURS)
+        lo, hi = now + timedelta(minutes=10), now + timedelta(hours=CS2_HOURS)
+        cc = [c for c in cc if lo <= espn.parse_time(c["start"]) < hi]
         print(f"CS2 (Duel): {len(cc)} verified, gradeable sides"
               + (f"; {note}" if note else "") + (f"; dropped {cd}" if cd else ""))
         if note:

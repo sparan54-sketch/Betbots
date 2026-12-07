@@ -85,7 +85,7 @@ Requires Python 3.10+ and no packages.
 
 ```bash
 python -m betbots picks --dry-run    # see today's card without saving
-python -m betbots nightly --date 2026-12-08  # grade, write lessons, then post that day's cards (the 2am run)
+python -m betbots nightly --date 2026-12-08  # grade, write lessons, then post that day's cards (the 11am run)
 python -m betbots daily              # grade finished bets, then make today's picks
 python -m betbots grade              # grade only
 python -m betbots backtest --start 2026-11-22 --end 2026-12-05 --data-dir docs/backtest
@@ -99,24 +99,29 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
 
 `.github/workflows/bots.yml` runs once a day:
 
-- **Daily run, 2am ET** (`python -m betbots nightly --date <today>`): all four bots grade yesterday's
+- **Daily run, 11am ET** (`python -m betbots nightly --date <today>`): all four bots grade yesterday's
   bets and write their lessons (the brains learn from the wins and losses), then post **today's** cards.
   Joey Chestnut Bot and Kok Gobler Bot pick first, then Chode City Bot (his Kok Fade needs Kok's card),
   then Marty Diamond Bot: his CS2 picks and wildcards, then his Joey-vs-Kok call, made from the cards
   Joey and Kok just posted. Everyone posts in the same run, so nobody has to withdraw picks to keep the
-  cards equal. Cron is UTC, so it fires at 06:03 and 07:03 UTC and only runs once it's 2am in New York
-  (EST or EDT; 2am-5:59am accepted in case GitHub starts the job late). A second hit the same morning
-  only re-grades. A game still going at 2am is graded the next morning.
+  cards equal. Cron is UTC, so it fires at 15:03 and 16:03 UTC and only runs once it's 11am in New York
+  (EST or EDT; 11am-2:59pm accepted in case GitHub starts the job late). A second hit the same day
+  only re-grades. 11am is late enough for game-day lines (college boards, women's college basketball
+  especially) and still before nearly every US game starts.
+- **Marty's CS2 window is the next 24 hours** from the run (starting at least 10 minutes out), not the
+  calendar day, so the overnight and early-morning European/Asian CS2 matches after the run are still
+  on his card.
 
 Lines come from ESPN (DraftKings) and Action Network's board for that date. Games ESPN
-hasn't priced yet take their line from Action Network. Some lines (often women's college basketball)
-aren't posted until game day, so an early-morning card can be smaller, and every card is cut to match.
+hasn't priced yet take their line from Action Network. For **women's college basketball only**, a game
+no sportsbook has priced takes its line from **Kalshi** (fee included in the price, only sides with real
+size on offer); those picks carry a green **Kalshi** tag on the card. See ODDS_POLICY.md.
 
 If Marty already posted more picks for a date than Joey and Kok have, he withdraws his weakest CS2
 picks that haven't started (void, no units) so he can still make his call with all three cards equal.
 
 Marty can also post a card for a date ahead of time with `python -m betbots early` (or
-`--date YYYY-MM-DD`). His Joey-vs-Kok call is added in that night's run.
+`--date YYYY-MM-DD`). His Joey-vs-Kok call is added in that day's 11am run.
 
 You can also run it any time from the Actions tab (**Run workflow**). Each run commits the updated
 ledgers to `docs/data/`, which the dashboard reads.

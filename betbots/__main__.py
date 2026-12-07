@@ -1,7 +1,7 @@
 """CLI: python -m betbots {nightly|daily|picks|grade|early|backtest}
 
 nightly = grade everything, then post the cards for --date (default tomorrow, ET): Joey and Kok first, then Chode,
-then Marty and his call. The 2am ET scheduled run passes today's date."""
+then Marty and his call. The 11am ET scheduled run passes today's date."""
 import argparse
 from datetime import datetime, timedelta, timezone
 

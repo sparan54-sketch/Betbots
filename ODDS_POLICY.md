@@ -1,4 +1,4 @@
-# Odds source policy (all three bots)
+# Odds source policy (all four bots)
 
 Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot follow these rules on every pick. The rules are written as
 given, and the notes under each one explain how the code enforces it.
@@ -37,6 +37,24 @@ given, and the notes under each one explain how the code enforces it.
     - If the Duel feed can't be reached, the run log says so and Marty fills his card with
       fallback picks from the sources above.
     - Joey and Kok don't bet CS2.
+  - **Women's college basketball only: Kalshi.** Many NCAAW games have no line at any US sportsbook
+    on game morning. For an NCAAW game that neither ESPN (DraftKings) nor Action Network prices,
+    the bots read **Kalshi**'s public market data
+    (`api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME|KXNCAAWBSPREAD|KXNCAAWBTOTAL`).
+    - Kalshi is never used for any other sport, and never when a sportsbook has the game.
+    - A Kalshi game must match the ESPN game by date (within a day) and both school names.
+    - Price = the ask to buy that side (YES ask, or NO ask = 1 - YES bid) plus Kalshi's trading fee
+      (0.07 x P x (1 - P) per contract), converted to American odds. The fee is in the price, so it
+      can't flatter the number.
+    - A side is only taken when at least 10 contracts are on offer at that price and the bid/ask gap
+      is 8 cents or less. Otherwise it's dropped as not really tradable.
+    - Spread and total use Kalshi's main line: the strike priced closest to 50/50.
+    - The book is recorded as `Kalshi`, with the market page as `source_url`, the API call as
+      `fetched_from`, the read time as `read_at` and the contract ticker. The card shows a green
+      **Kalshi** tag on the pick.
+    - Graded from ESPN's final score like any other pick.
+    - Kalshi is a prediction exchange, not a sportsbook. Whether its sports contracts are available
+      depends on where you are; check before betting one.
 
 - **For every pick, open the page and read the line and odds from it. Do not rely on a search
   snippet or on memory.**
@@ -76,7 +94,7 @@ given, and the notes under each one explain how the code enforces it.
 
 ## Lines for a future date
 
-The daily run (2am ET) cards the current ET date. Action Network's odds page only shows the current day,
+The daily run (11am ET) cards the current ET date. Action Network's odds page only shows the current day,
 so when a card is made for a later date (`--date`) the bots read the same scoreboard data that page is built from, asked for that date
 (`api.actionnetwork.com/web/v2/scoreboard/<league>?date=YYYYMMDD`), for DraftKings, FanDuel, BetMGM,
 BetRivers, Fanatics, bet365 and Stake. The source URL recorded is the league's odds page; the URL actually

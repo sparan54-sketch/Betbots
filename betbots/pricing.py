@@ -4,6 +4,7 @@ For each candidate side we gather quotes from the pages we actually read:
   - Action Network odds page (many named books: bet365, Stake, DraftKings, FanDuel, BetMGM, ...); for a
     game on a later ET date, the scoreboard data behind that page, asked for that date
   - ESPN odds (DraftKings)
+  - Kalshi, for a women's college basketball game no sportsbook has priced (exchange price + fee, see kalshi.py)
 Then:
   1. Prefer bet365 or Stake. Otherwise take the best price shown, and record which book it was.
   2. Record the source URL and the time the line was read.
@@ -15,7 +16,7 @@ Then:
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-from . import actionnet, espn
+from . import actionnet, espn, kalshi
 
 ET = ZoneInfo("America/New_York")
 from .odds import implied, in_range, no_vig
@@ -100,8 +101,23 @@ def board_from_actionnet(game):
     return True
 
 
+def board_from_kalshi(game):
+    """A women's college basketball game no sportsbook has priced: take the board from Kalshi (exchange prices
+    with the fee included, see kalshi.py). Only NCAAW, and only when ESPN and Action Network have nothing."""
+    if game.get("league") != "NCAAW" or game.get("source") != "espn" or game.get("historical"):
+        return False
+    b = kalshi.board(game, espn.parse_time(game["start"]).astimezone(ET).date())
+    if not b:
+        return False
+    game.update(markets=b["markets"], lines_from="Kalshi", board_book=kalshi.BOOK, kalshi_quotes=b["quotes"],
+                fetched_from=b["fetched_from"], read_at=b["read_at"])
+    return True
+
+
 def gather(game):
     """All verified quotes for a game: list of dicts with book/market/side/price/line/source info."""
+    if game.get("lines_from") == "Kalshi":       # no sportsbook has this game: Kalshi's tradable prices only
+        return list(game.get("kalshi_quotes") or [])
     quotes = []
     for (market, side), q in (game.get("markets") or {}).items():
         if game["source"] == "espn" and not game.get("lines_from"):  # ESPN's own DraftKings line

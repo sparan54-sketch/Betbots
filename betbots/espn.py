@@ -152,6 +152,8 @@ def parse_event(league, ev, odds_obj=None):
         return {
             "name": t.get("displayName") or t.get("name"),
             "abbr": t.get("abbreviation", ""),
+            "location": t.get("location", ""),        # school name without the mascot ("Kent State")
+            "short": t.get("shortDisplayName", ""),
             "record": rec(c, "total"),
             "home_record": rec(c, "home"),
             "road_record": rec(c, "road"),

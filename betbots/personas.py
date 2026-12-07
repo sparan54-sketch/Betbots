@@ -8,6 +8,10 @@ THE KOK GOBLER - flamboyant, loud, proud underdog hunter. Contrarian: fades stea
   the inflated price on the other side, hunts dogs whose record says they're better than
   the market thinks, and presses when he's hot.
 
+CHODE CITY - "The Couch". Shirtless basement degenerate who hates Philly sports. Every night: a Home Dog,
+  a Kok Fade (the opposite of Kok's worst pick), a Public Fade (against the most lopsided public side), and
+  a Philly Scummer against the Eagles whenever they play. Football first; everything else rides sharp money.
+
 MARTY DIAMOND - lives at the LAN. CS2-only stats nerd: prices every Duel market against bo3.gg ranks and
   recent form, bets whatever the spreadsheet likes, and once a day calls whether Joey or Kok wins more units.
 """
@@ -17,7 +21,7 @@ import random
 from . import brain as B
 from .odds import fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -398,4 +402,196 @@ class MartyDiamond(Persona):
         }
 
 
-BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), MartyDiamond())}
+
+FOOTBALL = ("NFL", "NCAAF")
+BIG4 = ("NFL", "NBA", "MLB", "NHL")
+EAGLES = "Philadelphia Eagles"
+
+
+class ChodeCity(Persona):
+    slug = "chode"
+    name = "Chode City Bot"
+    nickname = "The Couch"
+    tagline = "Lives on the couch. Hates Philly. Fades Kok, fades the public, follows the sharps."
+    style = ("Football first, sharp money always. Every night he bets a Home Dog, a Kok Fade (the opposite of Kok's "
+             "worst pick) and a Public Fade (against the most lopsided public side), plus the Philly Scummer against "
+             "the Eagles whenever they play. Everything else follows line movement and money that outruns tickets.")
+    prior = {"move": 0.45, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.0, "long": -0.2, "sharp": 0.5}
+    feature_names = {"sharp": "sharp money (money % vs tickets %)"}
+    min_picks, max_picks, max_per_league = 5, 7, 3
+    lesson_prefix = "Couch notes:"
+    SPECIAL = ("philly scummer", "kok fade", "public fade", "home dog")
+    intros = ["*cracks a beer*", "Pause the game, this is important.", "Hand me the remote.", "*belly scratch*",
+              "I've been on this couch since Thursday and here's what I know.", "Listen up, nerds."]
+    outros = ["Somebody grab me another cold one.", "Couch has spoken.", "Back to the game.", "*burps*",
+              "Lock it. Then grab me a Lager.", "Wake me up when it cashes."]
+
+    def signal(self, c):
+        if c["features"].get("sharp", 0) >= 0.4:
+            return "sharp money"
+        return B.signal_of(c)
+
+    def evaluate(self, cands, brain):
+        rows = super().evaluate(cands, brain)
+        for r in rows:
+            r["signal"] = self.signal(r)
+        return rows
+
+    def stake(self, c, prob, ev, mult, recent):
+        u = (1 + max(0.0, ev) * 10) * mult ** 0.5
+        if c.get("forced"):
+            u = 1
+        if c.get("price", 0) >= 300:
+            u = min(u, 1.5)
+        return max(1.0, min(3.0, round(u * 2) / 2))
+
+    # ---- the special plays ------------------------------------------------
+    def scummer(self, rows, taken):
+        """Against the Eagles: the opponent's side (spread or ML). Props aren't priced or graded here yet."""
+        mine = [r for r in rows if r["event_id"] not in taken and r["market"] in ("ML", "SPREAD") and r["team"]
+                and EAGLES in r["matchup"] and r["team"] != EAGLES]
+        return mine[0] if mine else None
+
+    def home_dog(self, rows, taken):
+        """His favourite home underdog from the four major US leagues. No pick'em games: the home side has to be
+        a real dog (no-vig under 47% on the moneyline, or getting at least 1.5 on the spread)."""
+        def dog(r):
+            if r["league"] not in BIG4 or r["side"] != "home" or r["event_id"] in taken:
+                return False
+            return (r["market"] == "ML" and r["price"] > 0 and r["fair"] < 0.47) or \
+                   (r["market"] == "SPREAD" and (r["line"] or 0) >= 1.5)
+        mine = [r for r in rows if dog(r)]
+        return mine[0] if mine else None
+
+    def public_fade(self, rows, taken):
+        """The side the public is fading hardest: the fewest tickets (40% or less), so he's against the most
+        lopsided crowd. Ties go to the better-rated play."""
+        mine = [r for r in rows if r["event_id"] not in taken and r.get("public") and r["public"]["tickets"] <= 40]
+        mine.sort(key=lambda r: (r["public"]["tickets"], -r["score"]))
+        return mine[0] if mine else None
+
+    def kok_fade(self, rows, kok_card, brain, taken):
+        """Rate every Kok pick with his own brain and fade the worst one: the exact other side if it's in range,
+        otherwise the best in-range play on the same game that goes against Kok's side."""
+        opp = {"home": "away", "away": "home", "over": "under", "under": "over"}
+        graded = []
+        for p in kok_card:
+            if p.get("market") not in ("ML", "SPREAD", "TOTAL") or p.get("side") not in opp:
+                continue
+            prob = B.model_prob(brain, p)
+            graded.append((B.ev(prob, p["price"]), prob, p))
+        graded.sort(key=lambda t: t[0])
+        for ev, prob, k in graded:
+            if k["event_id"] in taken:
+                continue
+            against = [r for r in rows if r["event_id"] == k["event_id"] and r["side"] == opp[k["side"]]
+                       and (r["market"] == "TOTAL") == (k["market"] == "TOTAL")]
+            exact = [r for r in against if r["market"] == k["market"] and
+                     (k["line"] is None or r["line"] == (k["line"] if k["market"] == "TOTAL" else -k["line"]))]
+            pick = (exact or against or [None])[0]
+            if pick:
+                pick = dict(pick)
+                pick["faded"] = {"id": k["id"], "pick": k["pick"], "price": k["price"], "units": k["units"],
+                                 "his_prob": round(prob, 4), "his_ev": round(ev, 4), "exact": bool(exact)}
+                return pick
+        return None
+
+    def _tag(self, r, tag, recent):
+        r = dict(r)
+        r.update(tag=tag, fallback=False, forced=r["score"] <= 0)
+        r["units"] = max(1.5, self.stake(r, r["prob"], r["ev"], r["seg_mult"], recent))
+        return r
+
+    def select(self, cands, brain, recent):
+        """Specials first (Scummer, Public Fade, Home Dog; the Kok Fade is added once Kok's card is posted, so one
+        slot is saved for it), then football, then sharp money."""
+        rows = self.evaluate(cands, brain)
+        self.last_rows, self.last_recent = rows, recent
+        taken, out = set(), []
+        for tag, fn in (("philly scummer", self.scummer), ("public fade", self.public_fade), ("home dog", self.home_dog)):
+            r = fn(rows, taken)
+            if r:
+                out.append(self._tag(r, tag, recent))
+                taken.add(r["event_id"])
+        return out + self.fill(rows, recent, out, self.max_picks - 1, need=self.min_picks - 1)
+
+    def fill(self, rows, recent, already, target, need=None):
+        """Football first when there's football on; everything else is sharp money / market movement."""
+        foot = [r for r in rows if r["league"] in FOOTBALL]
+        chosen = self._fill(foot, recent, already, capped=False, target=min(target, len(already) + len(foot)))
+        rest = [r for r in rows if r["league"] not in FOOTBALL]
+        chosen += self._fill(rest, recent, already + chosen, target=target)
+        need = self.min_picks if need is None else need
+        out = []
+        for r in chosen:  # plays with no edge only to reach the daily minimum
+            if r["score"] <= 0 and len(already) + len(out) >= need:
+                continue
+            r = dict(r)
+            r.update(tag="football" if r["league"] in FOOTBALL else "sharp", fallback=False)
+            out.append(r)
+        return out
+
+    def finish(self, ranked, kok_card, brain, n):
+        """Add the Kok Fade (priority after the Scummer), then cut to n keeping the specials."""
+        rows, recent = getattr(self, "last_rows", []), getattr(self, "last_recent", [])
+        card = list(ranked)
+        scum = {r["event_id"] for r in card if r.get("tag") == "philly scummer"}
+        fade = self.kok_fade(rows, kok_card or [], brain, scum) if kok_card else None
+        if fade:
+            card = [r for r in card if r["event_id"] != fade["event_id"]]
+            at = 1 if scum else 0
+            card.insert(at, self._tag(fade, "kok fade", recent))
+        if len(card) < n:  # a special collided with the fade: top up from the board
+            card += self.fill(rows, recent, card, n, need=n)[: n - len(card)]
+        return self.cut(card, n)
+
+    def cut(self, ranked, m):
+        special = [r for r in ranked if r.get("tag") in self.SPECIAL][:m]
+        rest = [r for r in ranked if r.get("tag") not in self.SPECIAL][:max(0, m - len(special))]
+        return special + rest
+
+    # ---- the voice -----------------------------------------------------------
+    def flavor(self, r, rnd):
+        t = r.get("tag")
+        if t == "philly scummer":
+            return rnd.choice(["THE PHILLY SCUMMER. The Birds are frauds and I'll die on this couch saying it.",
+                               "Philly Scummer time. I'd rather watch paint dry than root for the Eagles.",
+                               "Every week the Eagles play, I bet against 'em. It's not analytics, it's a lifestyle."])
+        if t == "kok fade":
+            f = r.get("faded") or {}
+            return rnd.choice([
+                f"KOK FADE. Kok Bot's owner put {f.get('units', '?')}u on {f.get('pick', 'that')} "
+                f"{fmt(f['price']) if f.get('price') else ''}. My guy builds parlays like he builds IKEA furniture: "
+                f"extra pieces left over and the whole thing falls apart.",
+                f"KOK FADE. Somebody check on Kok Bot's owner, because {f.get('pick', 'that pick')} is a cry for help. "
+                f"I'm taking the other side and buying a new recliner with his money.",
+                f"KOK FADE. Kok Bot's owner picks games like he's throwing darts in the dark with oven mitts on. "
+                f"{f.get('pick', 'That')} is his worst one today, so I'm on the opposite."])
+        if t == "public fade":
+            p = r.get("public") or {}
+            return (f"PUBLIC FADE. {100 - p.get('tickets', 0)}% of the tickets are on the other side. "
+                    f"When the whole sports bar agrees, the sports bar is wrong.")
+        if t == "home dog":
+            return rnd.choice(["HOME DOG of the night. Getting points at home? The couch loves a home dog.",
+                               "Home underdog. Their fans are louder than the books think."])
+        if r["features"].get("sharp", 0) >= 0.4:
+            return "The money's on this side even though the tickets aren't. Follow the big wallets."
+        if t == "football":
+            return rnd.choice(["Football's on, so football comes first.", "It's a football night. Everything else can wait."])
+        return rnd.choice(["The line's moving and so am I (to the fridge).", "Market says go. Couch says go."])
+
+    def reasoning(self, r, brain, seed):
+        text = super().reasoning(r, brain, seed)
+        extra = []
+        p = r.get("public")
+        if p:
+            extra.append(f"Public split: {p['tickets']}% of tickets, {p['money']}% of the money on this side "
+                         f"(Action Network).")
+        f = r.get("faded")
+        if f:
+            extra.append(f"Faded Kok's {f['pick']} {fmt(f['price'])}: my number on it was {f['his_prob']:.1%}, "
+                         f"EV {f['his_ev']:+.1%}" + ("" if f["exact"] else "; the exact other side was out of range, "
+                                                       "so this is the in-range fade of the same game") + ".")
+        return text + (" " + " ".join(extra) if extra else "")
+
+BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond())}

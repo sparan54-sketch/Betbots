@@ -51,6 +51,25 @@ def an_page(game):
     return actionnet.read_page(game["league"]) if day == today else actionnet.read_date(game["league"], day)
 
 
+def public(game):
+    """Action Network's public betting split for this game: {"ML|home": {"tickets": 71, "money": 72}, ...}."""
+    if game.get("source") != "espn" or game.get("historical"):
+        return {}, None
+    page = an_page(game)
+    g = actionnet.match(page, game, espn.parse_time) if page else None
+    return (g.get("public") or {}) if g else {}, page
+
+
+def sharp_score(pub, raw_move):
+    """Sharp-money read for one side, -2..2: money % running ahead of ticket % (bigger bettors on it), plus
+    reverse line movement (the line moved toward this side while most tickets were on the other)."""
+    if not pub:
+        return 0.0
+    div = (pub["money"] - pub["tickets"]) / 100
+    rlm = 0.15 if (pub["tickets"] < 45 and raw_move > 0.01) else -0.15 if (pub["tickets"] > 55 and raw_move < -0.01) else 0
+    return round(max(-2.0, min(2.0, (div + rlm) * 5)), 3)
+
+
 BOARD_BOOKS = ("dk", "draftkings", "bet365", "fanduel", "betmgm", "betrivers", "fanatics", "stake")
 
 

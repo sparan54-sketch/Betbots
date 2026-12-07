@@ -1,6 +1,6 @@
 # Odds source policy (all three bots)
 
-Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot follow these rules on every pick. The rules are written as
+Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot follow these rules on every pick. The rules are written as
 given, and the notes under each one explain how the code enforces it.
 
 ## 1. ODDS SOURCE (mandatory)
@@ -84,6 +84,19 @@ read is recorded too. If ESPN has the game but no DraftKings line yet, the board
 line, for line movement) is taken from Action Network, and the pick is still priced and verified from the
 Action Network quotes under the rules above.
 
+## Chode City Bot's special plays
+
+- Every special play is a normal verified bet under these rules: real price, recorded book, source URL and
+  read time, -175..+1000, one bet per game.
+- **Kok Fade:** the opposite side of Kok's worst pick, at its own verified price. If that exact side is out of
+  range, the fade is the best in-range play on the same game that goes against Kok's side, and the write-up
+  says so.
+- **Public Fade / sharp money:** public betting splits (% of tickets, % of money per side) come from Action
+  Network's scoreboard data for that date; the split, the page and the read time are recorded with the pick.
+- **Philly Scummer:** spread or moneyline against the Eagles. Player props are not used until a prop price
+  can be verified and the result graded from a box score.
+- **Home Dog:** a home underdog in the NFL, NBA, MLB or NHL, priced like any other pick. No pick'em games.
+
 ## 1a. The one exception: Marty's Joey-vs-Kok call
 
 - Each day Marty makes one pick on which bot, Joey or Kok, wins more units on that day's card.
@@ -94,7 +107,7 @@ Action Network quotes under the rules above.
 
 ## 2. Equal cards
 
-- **All three bots post the same number of picks.**
+- **All four bots post the same number of picks.**
   - Each bot ranks its own verified plays (up to 7), and then every card is cut to the smallest
     count. Each bot keeps its best-ranked plays.
   - Marty's count includes his Joey-vs-Kok call and his 2 wildcard picks (his two favourite plays

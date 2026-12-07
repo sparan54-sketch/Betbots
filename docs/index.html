@@ -243,6 +243,19 @@
   .t-chode .card { background: #1d1813ee; color: #efe8de; border: 1px solid #3a2d22; }
   .t-chode .card h2 { font: 400 18px Bungee, sans-serif; color: #7fd3c0; margin: 0 0 10px; }
   .t-chode .empty { color: #c9bfae; }
+  .t-chode .grid2 { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); margin-top: 18px; }
+  .t-chode .below > .grid2:first-child { margin-top: 0; }
+  .t-chode .muted, .t-chode .sub { color: #a99f8f; } .t-chode .ch3 { font: 400 14px Bungee, sans-serif; color: #7fd3c0; margin: 16px 0 6px; }
+  .t-chode .cbuy { border-color: #3a2d22; background: linear-gradient(#251e17, #1c1712); }
+  .t-chode .cbuy .nm { color: #fff; } .t-chode .cbuy .od { color: #7fd3c0; } .t-chode .cbuy details summary { color: #7fd3c0; } .t-chode .cbuy .why { color: #e3dacb; }
+  .t-chode .cbuy .bm b { color: #f3b6cf; }
+  .t-chode .src a { color: #7fd3c0; } .t-chode .src { color: #a99f8f; font-size: 11px; margin-top: 4px; }
+  .t-chode .pill.win { color: #4ade80; } .t-chode .pill.loss { color: #f87171; } .t-chode .pill.pending { color: #7fd3c0; }
+  .t-chode .log-row { border-bottom: 1px solid #3a2d22; } .t-chode .lday { border-bottom-color: #3a2d22; }
+  .t-chode .filters select { max-width: 100%; background: #2a221b; color: #efe8de; border: 1px solid #3a2d22; border-radius: 6px; padding: 4px 6px; }
+  .t-chode .sb th { color: #a99f8f; } .t-chode .sb td { border-color: #3a2d22; } .sb tr.cc td:first-child { border-left: 4px solid #1b9aa0; }
+  .ctab td, .ctab th { padding: 6px 8px; text-align: left; }
+  .ctag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 6px; border-radius: 999px; color: #fff; vertical-align: middle; }
   .t-lan { background: linear-gradient(#1a1712, #121419 30%); }
   .t-lan .scene-title { top: auto; bottom: 4%; } /* title sits on the floor so it never covers the duck race */
   .t-lan .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Bungee, sans-serif; color: #fff3c4; text-shadow: 0 2px 0 #7a4a22, 0 4px 14px #0008; letter-spacing: 1px; }
@@ -325,6 +338,11 @@
   .p-kok .nm { color: #750787; } .p-kok .tr { border-bottom: 1px dashed #d9b8f0; }
   .p-kok .deco { opacity: .25; }
   /* Marty: Bronx pinstripes. Navy on white, baseball stitching */
+  .p-chode { background: #f7e7b5 linear-gradient(#fffdf3 0 22px, transparent 22px); color: #2b1c0c; }
+  .p-chode .cloth { height: 18px; background: repeating-linear-gradient(90deg, #004c54 0 18px, #0a6b75 18px 36px); }
+  .p-chode .stat { background: #ffd970; border: 2px solid #c98a12; }
+  .p-chode .today h4, .p-chode .nm { color: #004c54; } .p-chode .tr { border-bottom: 1px dashed #d1a640; }
+  .p-chode .deco { opacity: .3; }
   .p-marty { background: #fbfcff repeating-linear-gradient(90deg, transparent 0 22px, #1c2c5b22 22px 24px); color: #0c2340; }
   .p-marty .cloth { height: 18px; background: #0c2340 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='18'%3E%3Cpath d='M4 5 l4 4 l-4 4 M14 5 l4 4 l-4 4' stroke='%23e4002b' stroke-width='2' fill='none'/%3E%3C/svg%3E") repeat-x; }
   .p-marty .stat { background: #fff; border: 2px solid #0c2340; }
@@ -358,8 +376,8 @@
 const PARAMS = new URLSearchParams(location.search);
 const DATA_DIR = PARAMS.get("data") || "data";
 const FORCE_MOOD = PARAMS.get("mood");
-const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518" };
-const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {} }, tab: "joey" };
+const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0" };
+const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {} }, tab: "joey" };
 
 const fmtOdds = a => (a > 0 ? "+" : "") + a;
 const fmtU = u => (u > 0 ? "+" : "") + (+u).toFixed(2) + "u";
@@ -898,23 +916,23 @@ function renderLog(k) {
 
 // ---------------------------------------------------------------- neighborhood
 function renderHood() {
-  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty"].map(k => state.bots[k]).filter(Boolean);
+  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "chode"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>
         <div class="today"><h4>Today's plate · ${esc(dayLabel(c.date))}</h4>
-          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${p.fallback ? ' <small class="fbtag">fallback</small>' : ""}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
+          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${p.fallback ? ' <small class="fbtag">fallback</small>' : ""}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
 }
@@ -1261,10 +1279,63 @@ function chodeScene() {
   </g>
 </svg>`;
 }
+const CHODE_LOGO = `<svg class="chode-logo" viewBox="0 0 120 84" aria-hidden="true"><defs><linearGradient id="saus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cf7642"/><stop offset=".45" stop-color="#a14a22"/><stop offset="1" stop-color="#5a230e"/></linearGradient><linearGradient id="forkc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b939b"/><stop offset=".5" stop-color="#f4f6f8"/><stop offset="1" stop-color="#8b939b"/></linearGradient></defs><ellipse cx="60" cy="78" rx="34" ry="5" fill="#0006"/><g transform="rotate(24 66 40)"><rect x="63" y="-6" width="7" height="34" rx="3.5" fill="url(#forkc)" stroke="#5f676f" stroke-width=".8"/><path d="M57 26 h19 v6 q0 7 -9.5 9 q-9.5 -2 -9.5 -9z" fill="url(#forkc)" stroke="#5f676f" stroke-width=".8"/><g fill="url(#forkc)" stroke="#5f676f" stroke-width=".6"><rect x="57.5" y="38" width="3" height="16"/><rect x="62.5" y="38" width="3" height="18"/><rect x="67.5" y="38" width="3" height="18"/><rect x="72.5" y="38" width="3" height="16"/></g></g><path d="M30 56 q-7 2 -10 -3 m0 0 l-4 -2 m4 2 l-3 4" stroke="#7a3214" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M90 56 q7 2 10 -3 m0 0 l4 -2 m-4 2 l3 4" stroke="#7a3214" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="28" y="34" width="64" height="44" rx="22" fill="url(#saus)" stroke="#4a1d0b" stroke-width="2"/><g stroke="#3d1608" stroke-width="3.4" stroke-linecap="round" opacity=".8"><path d="M44 40 l-6 30"/><path d="M60 39 l-6 34"/><path d="M76 40 l-6 30"/></g><path d="M38 41 q22 -7 44 0" stroke="#ffd7b0" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"/><g fill="#3a1206">${[0, 1, 2, 3].map(k => `<ellipse cx="${58.6 + k * 4.6}" cy="${36.6 - k * 2.05}" rx="1.9" ry="1.1" transform="rotate(24 ${58.6 + k * 4.6} ${36.6 - k * 2.05})"/>`).join("")}</g><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M40 28 q-4 -6 0 -12 q4 -6 0 -10" style="animation:rise 3s ease-out infinite"/><path d="M84 28 q-4 -6 0 -12" style="animation:rise 3s ease-out 1.4s infinite"/></g></svg>`;
+const CTAG = { "philly scummer": ["Philly Scummer", "#004c54"], "kok fade": ["Kok Fade", "#c2185b"], "public fade": ["Public Fade", "#6a3fb5"],
+  "home dog": ["Home Dog", "#b8641b"], "football": ["Football", "#2e7d32"], "sharp": ["Sharp", "#37474f"] };
+function ctag(p) { const t = CTAG[p.tag]; return t ? `<small class="ctag" style="background:${t[1]}">${t[0]}</small>` : ""; }
+function chodeRow(p) {
+  const f = p.faded, pub = p.public;
+  return `<div class="buy cbuy"><div class="bt"><span class="nm">${esc(p.pick)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
+    <div class="bm">${ctag(p)} ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
+    ${f ? `<div class="bm">Fading Kok's <b>${esc(f.pick)} ${fmtOdds(f.price)}</b></div>` : ""}${pub ? `<div class="bm">Public: ${pub.tickets}% of tickets · ${pub.money}% of money on this side</div>` : ""}
+    <details><summary>The Couch's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
+}
+function tagRecord(picks, tag) {
+  const g = graded(picks.filter(p => p.tag === tag)), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
+  return { w, l, p: g.length - w - l, u: g.reduce((t, p) => t + p.pl, 0), open: picks.filter(p => p.tag === tag && !p.result).length };
+}
 function renderChode() {
-  const el = document.getElementById("tab-chode");
-  el.innerHTML = `<div class="scene">${chodeScene()}<div class="scene-title"><svg class="chode-logo" viewBox="0 0 120 84" aria-hidden="true"><defs><linearGradient id="saus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cf7642"/><stop offset=".45" stop-color="#a14a22"/><stop offset="1" stop-color="#5a230e"/></linearGradient><linearGradient id="forkc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b939b"/><stop offset=".5" stop-color="#f4f6f8"/><stop offset="1" stop-color="#8b939b"/></linearGradient></defs><ellipse cx="60" cy="78" rx="34" ry="5" fill="#0006"/><g transform="rotate(24 66 40)"><rect x="63" y="-6" width="7" height="34" rx="3.5" fill="url(#forkc)" stroke="#5f676f" stroke-width=".8"/><path d="M57 26 h19 v6 q0 7 -9.5 9 q-9.5 -2 -9.5 -9z" fill="url(#forkc)" stroke="#5f676f" stroke-width=".8"/><g fill="url(#forkc)" stroke="#5f676f" stroke-width=".6"><rect x="57.5" y="38" width="3" height="16"/><rect x="62.5" y="38" width="3" height="18"/><rect x="67.5" y="38" width="3" height="18"/><rect x="72.5" y="38" width="3" height="16"/></g></g><path d="M30 56 q-7 2 -10 -3 m0 0 l-4 -2 m4 2 l-3 4" stroke="#7a3214" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M90 56 q7 2 10 -3 m0 0 l4 -2 m-4 2 l3 4" stroke="#7a3214" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="28" y="34" width="64" height="44" rx="22" fill="url(#saus)" stroke="#4a1d0b" stroke-width="2"/><g stroke="#3d1608" stroke-width="3.4" stroke-linecap="round" opacity=".8"><path d="M44 40 l-6 30"/><path d="M60 39 l-6 34"/><path d="M76 40 l-6 30"/></g><path d="M38 41 q22 -7 44 0" stroke="#ffd7b0" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"/><g fill="#3a1206">${[0, 1, 2, 3].map(k => `<ellipse cx="${58.6 + k * 4.6}" cy="${36.6 - k * 2.05}" rx="1.9" ry="1.1" transform="rotate(24 ${58.6 + k * 4.6} ${36.6 - k * 2.05})"/>`).join("")}</g><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M40 28 q-4 -6 0 -12 q4 -6 0 -10" style="animation:rise 3s ease-out infinite"/><path d="M84 28 q-4 -6 0 -12" style="animation:rise 3s ease-out 1.4s infinite"/></g></svg><b>Chode City</b><span>Home of Chode City Bot</span></div></div>
-    <div class="below"><div class="card"><h2>Chode City Bot</h2><div class="empty">No bets yet. He's still looking for the remote.</div></div></div>`;
+  const el = document.getElementById("tab-chode"), b = state.bots.chode;
+  const head = `<div class="scene">${chodeScene()}<div class="scene-title">${CHODE_LOGO}<b>Chode City</b><span>Home of Chode City Bot</span></div></div>`;
+  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Chode City Bot</h2><div class="empty">No bets yet. He's still looking for the remote.</div></div></div>`; return; }
+  const s = b.summary, br = b.brain, card = latestCard(b), last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result);
+  const kokPicks = new Map(((state.bots.kok || {}).picks || []).map(p => [p.id, p]));
+  const recs = ["philly scummer", "kok fade", "public fade", "home dog"].map(t => [t, tagRecord(b.picks, t)]);
+  const fades = b.picks.filter(p => p.tag === "kok fade" && p.faded);
+  const kokOnFaded = graded(fades.map(p => kokPicks.get(p.faded.id)).filter(Boolean));
+  el.innerHTML = head + `<div class="below">
+      <div class="grid2">
+        <div class="card"><h2>Today's Picks · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
+          ${card.picks.map(chodeRow).join("")}</div>
+        <div class="card"><h2>The Specials</h2>
+          <table class="sb ctab"><thead><tr><th>Play</th><th>W-L-P</th><th>Units</th><th>Open</th></tr></thead><tbody>
+          ${recs.map(([t, r]) => `<tr><td>${ctag({ tag: t })}</td><td>${r.w}-${r.l}-${r.p}</td><td class="${cls(r.u)}">${fmtU(r.u)}</td><td>${r.open}</td></tr>`).join("")}</tbody></table>
+          <h3 class="ch3">Chode vs Kok</h3>
+          <p class="muted" style="font-size:13px;margin:0">On the Kok picks he faded: <b>Chode ${recs[1][1].w}-${recs[1][1].l}</b> · Kok ${kokOnFaded.filter(p => p.result === "win").length}-${kokOnFaded.filter(p => p.result === "loss").length} on those same picks.</p>
+          ${recs[0][1].w + recs[0][1].l + recs[0][1].open === 0 ? `<p class="muted" style="font-size:12px;margin-top:10px">The Philly Scummer drops on Eagles game days.</p>` : ""}</div>
+      </div>
+      <div class="card" style="margin-top:18px"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
+        <tbody><tr class="cc"><td class="who"><b>${esc(b.bot.name)}</b><small>${esc(b.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
+        <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
+        <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr></tbody></table></div>
+        <div class="sub" style="margin-top:8px">${open.length} open · ${s.voids} voided · ${s.risked.toFixed(1)}u risked</div></div>
+      <div class="grid2">
+        <div class="card"><h2>Running Units</h2><div id="chode-chart"></div></div>
+        <div class="card"><h2>Couch Notes</h2>${lessonDays(br)}</div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h2>The Brain (what's left of it)</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
+          ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#1b9aa0", f === "sharp" ? "Sharp money" : null)).join("")}<h3 class="ch3">Hot and cold spots</h3>${segTable(br)}</div>
+        <div class="card"><h2>Bet History</h2>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+            <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
+            <span class="muted" id="chode-count" style="font-size:13px"></span></div>
+          <div class="scroll" id="chode-log"></div></div>
+      </div>
+    </div>`;
+  lineChart(document.getElementById("chode-chart"), dailySeries(b.picks), "#1b9aa0");
+  el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.chode[sel.dataset.f] || ""; sel.onchange = () => { state.filters.chode[sel.dataset.f] = sel.value; renderLog("chode"); }; });
+  renderLog("chode");
 }
 function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else renderHouse(tab); }
 function show(tab) {
@@ -1277,12 +1348,12 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
 
 (async function init() {
   if (window.__EMBED) Object.assign(state.bots, window.__EMBED);
-  else for (const k of ["joey", "kok", "marty"]) { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`); if (r.ok) state.bots[k] = await r.json(); } catch (e) { } }
+  else for (const k of ["joey", "kok", "marty", "chode"]) { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`); if (r.ok) state.bots[k] = await r.json(); } catch (e) { } }
   const any = Object.values(state.bots)[0];
   if (any) {
     const up = Object.values(state.bots).map(b => b.updated).sort().pop();
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
-    document.getElementById("footer").textContent = any.bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
+    document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
   const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "hood"].includes(h) ? h : "joey");
 })();

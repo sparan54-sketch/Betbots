@@ -1,11 +1,11 @@
-# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot
+# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot
 
-Three independent sports-betting bots with their own personalities, picking styles and memories.
+Four independent sports-betting bots with their own personalities, picking styles and memories.
 Each bot posts **at least 5 wagers a day**: Joey and Kok from the major sports, Marty from
 Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000**. A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
-> Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot are fictional bot characters, not affiliated with any real
+> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not affiliated with any real
 > person who shares the name. The picks are for entertainment only.
 
 ## The bots
@@ -21,8 +21,26 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 | Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
 | Picks/day | 5-7, max 3 per league | 5-7, all NCAAW when possible | 5-7: 2-4 CS2 + 2 wildcards + the Joey-vs-Kok call |
 
-**Equal cards:** all three bots always post the same number of picks. Marty's count includes his 2 wildcards
+**Equal cards:** all four bots always post the same number of picks. Marty's count includes his 2 wildcards
 and his call; when the cards are cut to match, his CS2 plays give way first and the wildcards stay.
+
+### Chode City Bot, "The Couch" (tab: Chode City Bot)
+
+Shirtless basement degenerate who hates Philly sports. Same shared rules (5-7 picks, 1u-3u, -175 to +1000,
+verified prices, equal cards). His card, in priority order:
+
+| Play | What it is |
+|---|---|
+| **Philly Scummer** | Whenever the Eagles play: a bet against them (the opponent's spread or ML). Player props aren't priced or graded yet, so none for now. |
+| **Kok Fade** | He rates every pick on Kok Gobler Bot's card with his own brain and takes the opposite of the worst one. If the exact other side is outside -175..+1000, he fades the same game in range (e.g. the favorite's spread). The write-up roasts "Kok Bot's owner". |
+| **Public Fade** | Against the most lopsided public side: the play with the fewest tickets (40% or less) on Action Network. |
+| **Home Dog** | His favorite home underdog from the NFL, NBA, MLB or NHL. No pick'em games. If there isn't one, the slot goes to his best other play. |
+| Football | On NFL / college football days, the rest of the card is football first. |
+| Sharp | Everything else follows market signals: line movement and **sharp money** (money % running ahead of ticket %, reverse line movement), read from Action Network's public betting splits. |
+
+He picks after Kok (the Kok Fade needs Kok's card); Marty's Joey-vs-Kok call still comes last. His special
+plays are kept when cards are cut to equal size. Each special has its own segment in his memory, so his
+"Couch Notes" show which gimmick actually makes money.
 
 ## How picking works
 

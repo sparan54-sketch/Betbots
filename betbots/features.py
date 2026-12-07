@@ -5,6 +5,8 @@ from .espn import POINT_VALUE, win_pct
 from .odds import implied, in_range, no_vig, odds_bucket
 
 FEATURES = ["move", "rec", "dog", "home", "over", "long"]
+# "sharp" (money % vs ticket %, reverse line movement) is filled in from Action Network's public betting data
+# after pricing; only bots whose prior includes it (Chode City Bot) weigh it.
 GROUPS = {"ML": ["home", "away", "draw"], "SPREAD": ["home", "away"], "TOTAL": ["over", "under"]}
 
 
@@ -82,6 +84,7 @@ def candidates(game):
                 "home": 1.0 if (side == "home" and market != "TOTAL") else (-1.0 if side == "away" else 0.0),
                 "over": 1.0 if side == "over" else (-1.0 if side == "under" else 0.0),
                 "long": 1.0 if price >= 300 else 0.0,
+                "sharp": 0.0,
             }
             out.append({
                 "event_id": game["event_id"], "source": game["source"], "league": game["league"],

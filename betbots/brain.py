@@ -33,7 +33,8 @@ MAX_SHIFT = 0.30  # most a bot may disagree with the market, in log-odds (~7% ne
 
 def model_prob(brain, cand):
     """Market's no-vig probability, nudged by the bot's learned opinion (bounded: the market is smart)."""
-    shift = sum(brain["weights"][k] * cand["features"][k] for k in FEATURES)
+    # each bot weighs only the signals in its own brain (older picks may lack newer signals: they count as 0)
+    shift = sum(w * cand["features"].get(k, 0.0) for k, w in brain["weights"].items())
     return sigmoid(logit(cand["fair"]) + MAX_SHIFT * math.tanh(shift / MAX_SHIFT))
 
 
@@ -52,10 +53,17 @@ def signal_of(cand):
     return "no strong signal"
 
 
+PLAY_TAGS = {"philly scummer": "Philly Scummer", "kok fade": "Kok Fade", "public fade": "Public Fade",
+             "home dog": "Home Dog"}
+
+
 def segment_keys(cand):
     if cand.get("market") == "H2H":  # Marty's daily Joey-vs-Kok call is its own category
         who = {"joey": "Joey", "kok": "Kok"}.get(cand.get("side"), cand.get("side"))
         return ["Market: Joey vs Kok", f"Matchup: backed {who}"]
+    if cand.get("tag") in PLAY_TAGS:  # Chode City Bot's special plays get their own memory
+        return [f"Play: {PLAY_TAGS[cand['tag']]}", f"League: {cand['league']}", f"Market: {cand['market']}",
+                f"Odds: {cand['bucket']}"]
     if cand.get("league") == "CS2":
         return [
             "League: CS2",
@@ -115,8 +123,8 @@ def learn(brain, pick):
         return  # the matchup call carries no betting features; it only teaches segment memory
     y = 1.0 if res == "win" else 0.0
     p = model_prob(brain, pick)
-    for k in FEATURES:
-        x = pick["features"][k]
+    for k in list(brain["weights"]):
+        x = pick["features"].get(k, 0.0)
         grad = (y - p) * x - L2 * (brain["weights"][k] - brain["prior"][k])
         brain["weights"][k] = round(brain["weights"][k] + LR * grad, 5)
     brain["graded"] += 1

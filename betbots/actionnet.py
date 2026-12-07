@@ -62,8 +62,14 @@ def _games(scoreboard, books):
         home, away = teams.get(g.get("home_team_id")), teams.get(g.get("away_team_id"))
         if not home or not away:
             continue
-        quotes, opens = [], []
+        quotes, opens, public = [], [], {}
         for book_id, mk in (g.get("markets") or {}).items():
+            for mtype, market in (("moneyline", "ML"), ("spread", "SPREAD"), ("total", "TOTAL")):
+                for o in (mk.get("event") or {}).get(mtype) or []:  # public betting: % of tickets and of money
+                    bi = o.get("bet_info") or {}
+                    t, m = (bi.get("tickets") or {}).get("percent"), (bi.get("money") or {}).get("percent")
+                    if t is not None and m is not None and (t or m) and f"{market}|{o.get('side')}" not in public:
+                        public[f"{market}|{o.get('side')}"] = {"tickets": t, "money": m}
             book = books.get(str(book_id), str(book_id))
             is_open = book.lower().startswith("open")
             if any(book.lower().startswith(x) for x in NOT_BOOKS) and not is_open:
@@ -76,7 +82,7 @@ def _games(scoreboard, books):
                                                            "price": int(o["odds"]), "line": o.get("value")})
         games.append({"status": g.get("status"), "start": g.get("start_time"),
                       "home": home.get("full_name"), "away": away.get("full_name"), "quotes": quotes,
-                      "opens": opens})
+                      "opens": opens, "public": public})
     return games
 
 

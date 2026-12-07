@@ -31,6 +31,7 @@
   nav button[aria-selected="true"] { color: #fff; }
   nav button[data-tab="joey"][aria-selected="true"] { background: linear-gradient(90deg, #ff4fa3, #19d3c5); color: #111; }
   nav button[data-tab="kok"][aria-selected="true"] { background: #8a5a2b; color: #fff3d6; }
+  nav button[data-tab="lan"][aria-selected="true"] { background: linear-gradient(#e8cf98, #c9a364); color: #2a1d0a; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   main section[hidden] { display: none; }
 
@@ -41,8 +42,8 @@
   .board-wrap { position: absolute; right: 3%; top: 6%; width: 40%; z-index: 4; }
   .plaque { position: absolute; left: 3%; bottom: 5%; z-index: 4; }
   @media (max-width: 760px) {
-    nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
-    nav button { padding: 8px 6px; font-size: 12.5px; line-height: 1.15; white-space: normal; }
+    nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
+    nav button { padding: 7px 3px; font-size: 11px; line-height: 1.15; white-space: normal; }
     .scene { height: 72vw; min-height: 300px; }
     .board-wrap { position: relative; right: auto; top: auto; width: auto; margin: -34px 12px 0; }
     .plaque { left: 12px; bottom: 44px; }
@@ -122,6 +123,9 @@
   @keyframes roll { from { transform: translateX(-160px) rotate(0); } to { transform: translateX(1400px) rotate(1080deg); } }
   @keyframes buzz { 0% { transform: translate(0,0); } 25% { transform: translate(9px,-6px); } 50% { transform: translate(-5px,-11px); } 75% { transform: translate(-10px,2px); } 100% { transform: translate(0,0); } }
   @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes typing { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+  @keyframes rage { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+  @keyframes shake { 0%,100% { transform: translate(0,0); } 25% { transform: translate(-1.5px,1px); } 75% { transform: translate(1.5px,-1px); } }
   @keyframes flame { 0%,100% { transform: scaleY(1) skewX(0deg); } 50% { transform: scaleY(1.18) skewX(5deg); } }
   .flames path { transform-box: fill-box; transform-origin: 50% 100%; }
   @keyframes smoke { 0% { transform: translate(0,0) scale(.5); opacity: .55; } 100% { transform: translate(24px,-120px) scale(2.2); opacity: 0; } }
@@ -211,6 +215,26 @@
   .t-kok .pill.win { color: #1f6b2a; } .t-kok .pill.loss { color: #a11d1d; } .t-kok .pill.pending { color: #8a5a00; }
 
   /* ================= THE NEIGHBORHOOD ================= */
+  .t-lan { background: linear-gradient(#1a1712, #121419 30%); }
+  .t-lan .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Bungee, sans-serif; color: #fff3c4; text-shadow: 0 2px 0 #7a4a22, 0 4px 14px #0008; letter-spacing: 1px; }
+  .t-lan .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) "JetBrains Mono", ui-monospace, monospace; color: #1b1b1b; background: #ffd34d; padding: 2px 8px; border-radius: 3px; }
+  .t-lan .card { background: #171a21ee; color: #e8ecf2; border: 1px solid #2c3340; box-shadow: 0 8px 24px #0008; }
+  .t-lan .card h2 { font: 400 18px Bungee, sans-serif; color: #ffd34d; margin: 0 0 12px; letter-spacing: 1px; }
+  .sb { width: 100%; border-collapse: collapse; font: 600 14px ui-monospace, "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
+  .sb th { font: 700 10px Inter, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #8b93a3; text-align: right; padding: 6px 8px; border-bottom: 1px solid #2c3340; }
+  .sb th:first-child, .sb td:first-child { text-align: left; }
+  .sb td { padding: 10px 8px; text-align: right; border-bottom: 1px solid #222833; white-space: nowrap; }
+  .sb tr.ct td:first-child { border-left: 4px solid #338ced; } .sb tr.tt td:first-child { border-left: 4px solid #e76624; }
+  .sb .who b { font: 400 15px Bungee, sans-serif; } .sb .who small { display: block; color: #8b93a3; font: 600 11px Inter; }
+  .sb .pos { color: #4ade80; } .sb .neg { color: #f87171; }
+  .sb .l10 { display: inline-flex; gap: 2px; } .sb .l10 i { width: 8px; height: 14px; border-radius: 2px; background: #3a4150; } .sb .l10 i.win { background: #4ade80; } .sb .l10 i.loss { background: #f87171; } .sb .l10 i.push { background: #9ca3af; }
+  .sbwrap { overflow-x: auto; }
+  @media (max-width: 560px) { .sb .hide-m { display: none; } .sb { font-size: 13px; } .sb td, .sb th { padding: 8px 5px; } .sb .who b { font-size: 12px; } }
+  .cs-row { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid #222833; }
+  .cs-row .bot { font: 400 11px Bungee; padding: 3px 7px; border-radius: 4px; color: #fff; }
+  .cs-row .sub { color: #8b93a3; font-size: 12px; margin-top: 2px; }
+  .t-lan .empty { color: #aab2c0; line-height: 1.5; }
+  .t-lan .grid2 { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); margin-top: 18px; }
   .t-hood { background: #2f5d23; }
   .t-hood .scene-title { left: 50%; transform: translateX(-50%); top: 3%; text-align: center; width: 92%; }
   .t-hood .scene-title b { display: inline-block; font: 400 clamp(16px, 3.6cqw, 40px) Bungee, sans-serif; color: #fff; background: #d7263d; padding: 4px 16px; border-radius: 6px; border: 3px solid #fff; box-shadow: 0 4px 0 #8f1526, 0 8px 18px #0006; transform: rotate(-1deg); }
@@ -244,12 +268,14 @@
   <nav role="tablist">
     <button role="tab" data-tab="joey" aria-selected="true">The "U" Boulevard</button>
     <button role="tab" data-tab="kok" aria-selected="false">Chiquito Kok Drive</button>
+    <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
     <button role="tab" data-tab="hood" aria-selected="false">The Neighborhood</button>
   </nav>
 </div></div>
 <main>
   <section id="tab-joey" class="t-joey"></section>
   <section id="tab-kok" class="t-kok" hidden></section>
+  <section id="tab-lan" class="t-lan" hidden></section>
   <section id="tab-hood" class="t-hood" hidden></section>
 </main>
 <footer id="footer"></footer>
@@ -737,10 +763,132 @@ function renderHood() {
 }
 
 // ---------------------------------------------------------------- tabs
-function draw(tab) { if (tab === "hood") renderHood(); else renderHouse(tab); }
+// ---------------------------------------------------------------- LAN party
+function nerd(x, o) {
+  const s = o.s || 1, hair = {
+    mop: `<path d="M-19 -6 q-2 -26 19 -28 q21 2 19 28 q-6 -14 -19 -14 q-13 0 -19 14z" fill="${o.hc}"/>`,
+    buzz: `<path d="M-17 -12 q17 -20 34 0 q-17 -8 -34 0z" fill="${o.hc}"/>`,
+    pony: `<path d="M-18 -4 q-2 -26 18 -26 q20 0 18 26 q-4 -12 -18 -14 q-14 2 -18 14z" fill="${o.hc}"/><path d="M14 -18 q16 6 10 30 q-6 -10 -12 -16z" fill="${o.hc}"/>`,
+    afro: `<circle cx="0" cy="-16" r="24" fill="${o.hc}"/>`,
+    beanie: `<path d="M-19 -8 q0 -26 19 -26 q19 0 19 26z" fill="${o.hc}"/><rect x="-20" y="-10" width="40" height="7" rx="3" fill="${o.hc}" opacity=".8"/><circle cx="0" cy="-36" r="5" fill="${o.hc}"/>`,
+  }[o.hair];
+  const mouth = o.rage ? `<ellipse cx="0" cy="12" rx="6" ry="7" fill="#3a0d0d"/>` : o.grin ? `<path d="M-7 9 q7 7 14 0z" fill="#3a0d0d"/>` : `<path d="M-5 11 h10" stroke="#3a0d0d" stroke-width="2"/>`;
+  const arms = o.rage
+    ? `<g style="animation:rage .5s ease-in-out infinite;transform-box:view-box;transform-origin:0 40px"><path d="M-22 40 L-40 -8 M22 40 L40 -8" stroke="${o.shirt}" stroke-width="12" stroke-linecap="round"/><circle cx="-40" cy="-12" r="7" fill="${o.skin}"/><circle cx="40" cy="-12" r="7" fill="${o.skin}"/></g>`
+    : `<g style="animation:typing .${3 + (o.d || 0)}s ease-in-out infinite alternate;transform-box:fill-box"><path d="M-22 42 L-26 70 L-6 78 M22 42 L26 70 L8 78" stroke="${o.shirt}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+       <circle cx="-4" cy="78" r="6" fill="${o.skin}"/><circle cx="8" cy="78" r="6" fill="${o.skin}"/></g>`;
+  return `<g transform="translate(${x} 302) scale(${(o.s || 1) * 1.12})">
+    <path d="M-34 96 V-18 q0 -18 18 -18 h32 q18 0 18 18 V96z" fill="${o.chair}"/><path d="M-26 -26 h52 v10 h-52z" fill="#111" opacity=".5"/>
+    <path d="M-26 96 V40 q0 -16 26 -18 q26 2 26 18 V96z" fill="${o.shirt}"/>${o.logo ? `<text x="0" y="62" text-anchor="middle" font-family="Bungee" font-size="11" fill="#fff" opacity=".85">${o.logo}</text>` : ""}
+    <rect x="-6" y="16" width="12" height="10" fill="${o.skin}"/>
+    <g ${o.rage ? `style="animation:shake .25s linear infinite"` : ""}>${o.hair === "afro" ? hair : ""}<circle cx="0" cy="0" r="19" fill="${o.skin}"/>${o.hair !== "afro" ? hair : ""}
+      <ellipse cx="0" cy="2" rx="17" ry="9" fill="${o.glow}" opacity=".22"/>
+      <g fill="none" stroke="#111" stroke-width="2.4"><circle cx="-7" cy="0" r="6" fill="#fff" fill-opacity=".25"/><circle cx="7" cy="0" r="6" fill="#fff" fill-opacity=".25"/><path d="M-1 0 h2"/></g>
+      <circle cx="-7" cy="0" r="1.8" fill="#111"/><circle cx="7" cy="0" r="1.8" fill="#111"/>${mouth}
+      <path d="M-21 -2 q0 -26 21 -26 q21 0 21 26" stroke="#222" stroke-width="4" fill="none"/><rect x="-25" y="-8" width="8" height="16" rx="3" fill="${o.cup}"/><rect x="17" y="-8" width="8" height="16" rx="3" fill="${o.cup}"/>
+      <path d="M-22 6 q-4 12 10 14" stroke="#222" stroke-width="2.5" fill="none"/><circle cx="-11" cy="20" r="2.5" fill="#222"/></g>
+    ${arms}
+    ${o.say ? `<g transform="translate(${o.sayx || 30} -46)"><path d="M0 0 h${o.say.length * 9 + 18} v24 h-${o.say.length * 9 + 4} l-10 8 v-8 h-4z" fill="#fff" stroke="#111" stroke-width="2"/><text x="${(o.say.length * 9 + 18) / 2}" y="17" text-anchor="middle" font-family="Bungee" font-size="12" fill="#111">${o.say}</text></g>` : ""}
+  </g>`;
+}
+function lanScene() {
+  const crate = (x, y, w) => `<g transform="translate(${x} ${y})"><rect width="${w}" height="${w}" fill="#b07a3c" stroke="#7a4a22" stroke-width="4"/><path d="M4 4 L${w - 4} ${w - 4} M${w - 4} 4 L4 ${w - 4}" stroke="#8a5a2b" stroke-width="6"/><rect x="0" y="0" width="${w}" height="${w}" fill="none" stroke="#6b3e1a" stroke-width="2"/></g>`;
+  const laptop = (x, c) => `<g transform="translate(${x} 378)"><path d="M-30 -2 L-27 -34 H27 L30 -2Z" fill="#2a2e36"/><circle cx="0" cy="-18" r="5" fill="${c}" opacity=".85" style="animation:twinkle 2s infinite"/><rect x="-36" y="-2" width="72" height="5" rx="2" fill="#3a3f49"/></g>`;
+  const tower = (x, c) => `<g transform="translate(${x} 330)"><rect width="30" height="50" rx="3" fill="#1d2027"/><rect x="4" y="6" width="22" height="38" rx="2" fill="#111"/><path d="M6 8 v34" stroke="${c}" stroke-width="3" style="animation:twinkle 1.4s infinite"/><circle cx="18" cy="16" r="6" fill="none" stroke="${c}" stroke-width="2"/><circle cx="18" cy="32" r="6" fill="none" stroke="${c}" stroke-width="2"/></g>`;
+  const can = (x, c) => `<g transform="translate(${x} 362)"><rect width="10" height="18" rx="2" fill="${c}"/><rect y="2" width="10" height="3" fill="#fff" opacity=".6"/></g>`;
+  const nerds = [
+    [240, { skin: SKIN[5], hair: "mop", hc: "#6b4a2b", shirt: "#3b4252", chair: "#c42b2b", cup: "#33d17a", glow: "#33d17a", logo: "GG", d: 1, say: "rush B", sayx: 26 }],
+    [380, { skin: SKIN[0], hair: "afro", hc: "#1a1110", shirt: "#5b2a86", chair: "#222", cup: "#ff4fa3", glow: "#ff4fa3", grin: true, d: 3, say: "CLUTCH!", sayx: 28 }],
+    [520, { skin: SKIN[2], hair: "beanie", hc: "#d7263d", shirt: "#1d3557", chair: "#33a1ff", cup: "#ffd34d", glow: "#33a1ff", rage: true, say: "LAG!!", sayx: 30 }],
+    [680, { skin: SKIN[4], hair: "pony", hc: "#e3b04b", shirt: "#2f5d3a", chair: "#ff7a33", cup: "#19d3c5", glow: "#19d3c5", grin: true, d: 2 }],
+    [820, { skin: SKIN[3], hair: "buzz", hc: "#2a1a10", shirt: "#7a1f1f", chair: "#222", cup: "#b45cff", glow: "#b45cff", d: 4, say: "gg ez", sayx: 28 }],
+    [960, { skin: SKIN[6], hair: "mop", hc: "#111", shirt: "#444c5c", chair: "#33d17a", cup: "#ff7a33", glow: "#ff7a33", logo: "AFK", d: 0 }],
+  ];
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="lsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8e0"/><stop offset=".7" stop-color="#e9dcb8"/></linearGradient>
+    <linearGradient id="lwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c48c"/><stop offset="1" stop-color="#c9a364"/></linearGradient>
+    <linearGradient id="lsand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6cb92"/><stop offset="1" stop-color="#cfae6e"/></linearGradient>
+    <pattern id="brick" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 20 H40 M20 0 V10 M0 10 H40 M40 10 V20" stroke="#b08a52" stroke-width="1.2" opacity=".45" fill="none"/></pattern>
+  </defs>
+  <rect width="1200" height="560" fill="url(#lsky)"/>
+  <circle cx="1040" cy="70" r="34" fill="#fff6d6" opacity=".9"/>
+  <!-- distant desert town -->
+  <g fill="#d6b77e">${[[60, 150, 120, 70], [200, 120, 90, 100], [300, 160, 140, 60], [900, 130, 110, 90], [1020, 150, 150, 70]].map(([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join("")}<path d="M930 130 a40 40 0 0 1 80 0z"/></g>
+  <g fill="#8a6a3a" opacity=".55">${[[90, 172], [130, 172], [230, 140], [935, 160], [975, 160], [1060, 170], [1110, 170]].map(([x, y]) => `<rect x="${x}" y="${y}" width="14" height="18"/>`).join("")}</g>
+  <!-- main sandstone wall -->
+  <rect x="0" y="200" width="1200" height="150" fill="url(#lwall)"/><rect x="0" y="200" width="1200" height="150" fill="url(#brick)"/>
+  <rect x="0" y="192" width="1200" height="12" fill="#d4b47a"/>
+  <!-- big screen on the wall showing the match -->
+  <g transform="translate(250 118)">
+    <rect x="-8" y="-8" width="316" height="186" rx="6" fill="#1b1d22"/>
+    <rect width="300" height="170" fill="#e2c48c"/>
+    <path d="M0 170 L110 70 H190 L300 170Z" fill="#c9a364"/><path d="M110 70 V20 H190 V70" fill="#9fc6e3"/><path d="M0 0 L110 20 V70 L0 170Z" fill="#d9b77a"/><path d="M300 0 L190 20 V70 L300 170Z" fill="#cfa868"/>
+    <rect x="128" y="40" width="44" height="30" fill="#7a4a22"/><path d="M150 40 V70" stroke="#5a3418" stroke-width="2"/>
+    <g stroke="#3cff7a" stroke-width="2.5"><path d="M150 84 v-8 M150 94 v8 M140 89 h-8 M160 89 h8"/></g>
+    <rect x="6" y="148" width="54" height="16" rx="2" fill="#0008"/><text x="12" y="160" font-family="Bungee" font-size="11" fill="#fff">+ 100</text>
+    <rect x="236" y="148" width="58" height="16" rx="2" fill="#0008"/><text x="242" y="160" font-family="Bungee" font-size="11" fill="#fff">30 / 90</text>
+    <rect x="112" y="4" width="76" height="16" rx="2" fill="#0008"/><text x="150" y="16" text-anchor="middle" font-family="Bungee" font-size="11" fill="#fff"><tspan fill="#59b8ff">12</tspan> 1:42 <tspan fill="#ffb21a">11</tspan></text>
+    <path d="M232 112 l30 -4 v12 l-30 4z" fill="#333"/><path d="M262 108 h10 v6 h-10z" fill="#222"/>
+    <rect y="0" width="300" height="170" fill="#fff" opacity=".06" style="animation:twinkle 3s infinite"/>
+    <rect x="148" y="170" width="4" height="30" fill="#333"/>
+  </g>
+  <!-- arched gateway with double doors -->
+  <g transform="translate(700 210)">
+    <path d="M0 140 V50 a70 70 0 0 1 140 0 V140z" fill="#b48c55"/><path d="M12 140 V54 a58 58 0 0 1 116 0 V140z" fill="#3a2410"/>
+    <path d="M14 140 V56 a56 56 0 0 1 54 -56 V140z" fill="#7a4a22"/><path d="M72 140 V0 a56 56 0 0 1 54 56 V140z" fill="#6b3e1a" transform="rotate(-6 126 140)"/>
+    <path d="M22 70 h40 M22 100 h40" stroke="#5a3418" stroke-width="3"/><circle cx="60" cy="96" r="3" fill="#d4af37"/>
+  </g>
+  <!-- painted site markers, crates, barrel, tarp -->
+  <g font-family="Bungee" font-size="64" fill="none" stroke="#c42b2b" stroke-width="5" opacity=".75"><text x="90" y="310">A</text><text x="1060" y="310">B</text></g>
+  ${crate(870, 270, 80)}${crate(950, 300, 50)}${crate(890, 220, 50)}
+  <g transform="translate(1010 290)"><rect width="40" height="60" rx="6" fill="#4a6b8a"/><path d="M0 14 h40 M0 46 h40" stroke="#2f4a62" stroke-width="4"/></g>
+  <path d="M560 210 h110 l-10 34 h-90z" fill="#3f7aa6"/><path d="M560 210 h110" stroke="#2c5a7e" stroke-width="4"/>
+  <!-- sand floor -->
+  <rect y="350" width="1200" height="210" fill="url(#lsand)"/>
+  <g stroke="#b9975e" stroke-width="2" opacity=".5" fill="none">${Array.from({ length: 14 }, (_, i) => `<path d="M${(i * 173) % 1200} ${470 + (i * 29) % 80} q20 -6 40 0"/>`).join("")}</g>
+  <!-- the LAN: power strip cables, nerds, folding table -->
+  <path d="M120 540 q200 -30 380 6 t420 -10" stroke="#111" stroke-width="4" fill="none"/>
+  ${nerds.map(([x, o]) => nerd(x, o)).join("")}
+  <rect x="150" y="380" width="900" height="14" rx="3" fill="#e9e5dc"/><rect x="150" y="394" width="900" height="6" fill="#b9b3a6"/>
+  <g stroke="#6b6b6b" stroke-width="6"><path d="M190 400 L170 520 M190 400 L215 520 M1010 400 L985 520 M1010 400 L1035 520 M600 400 L585 520 M600 400 L615 520"/></g>
+  ${[240, 380, 520, 680, 820, 960].map((x, i) => laptop(x, ["#33d17a", "#ff4fa3", "#33a1ff", "#19d3c5", "#b45cff", "#ff7a33"][i])).join("")}
+  ${tower(160, "#ff4fa3")}${tower(1010, "#33d17a")}
+  ${can(296, "#33d17a")}${can(306, "#1d3557")}${can(452, "#ff4fa3")}${can(748, "#ffd34d")}${can(890, "#33a1ff")}
+  <g transform="translate(560 368)"><rect width="56" height="10" fill="#c98a3a"/><path d="M4 0 l20 -10 l30 6z" fill="#e8b04a"/><circle cx="20" cy="-4" r="3" fill="#c42b2b"/><circle cx="34" cy="-3" r="3" fill="#c42b2b"/></g>
+  </svg>`;
+}
+function streak(b) {
+  const g = graded(b.picks).filter(p => p.result !== "push"); if (!g.length) return "-";
+  const last = g[g.length - 1].result; let n = 0;
+  for (let i = g.length - 1; i >= 0 && g[i].result === last; i--) n++;
+  return (last === "win" ? "W" : "L") + n;
+}
+function renderLan() {
+  const el = document.getElementById("tab-lan"), bots = ["joey", "kok"].map(k => state.bots[k]).filter(Boolean);
+  const rows = bots.map(b => {
+    const k = b.bot.slug, s = b.summary, last10 = graded(b.picks).slice(-10);
+    return `<tr class="${k === "joey" ? "ct" : "tt"}"><td class="who"><b>${esc(b.bot.name)}</b><small>${k === "joey" ? "Team Don" : "Team Mother"}</small></td>
+      <td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td><td class="${cls(s.units)}">${fmtU(s.units)}</td>
+      <td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
+      <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr>`;
+  }).join("");
+  const cs = bots.flatMap(b => b.picks.filter(p => p.league === "CS2").map(p => ({ ...p, slug: b.bot.slug, who: b.bot.name })))
+    .sort((a, c) => c.start.localeCompare(a.start)).slice(0, 20);
+  el.innerHTML = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Counter-Strike night · bring your own PC</span></div></div>
+    <div class="below">
+      <div class="card"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+      <div class="grid2"><div class="card"><h2>Counter-Strike Picks</h2>${cs.length ? cs.map(p => `<div class="cs-row"><span class="bot" style="background:${COLORS[p.slug]}">${p.slug === "joey" ? "JC" : "KG"}</span>
+          <div><b>${esc(p.pick)} ${fmtOdds(p.price)}</b> · ${p.units}u<div class="sub">${esc(p.matchup)} · ${timeET(p.start)}${p.book ? ` · ${esc(p.book)}` : ""}</div></div>
+          <span class="pill ${status(p)}">${status(p)}</span></div>`).join("")
+          : `<div class="empty">No Counter-Strike picks yet. CS2 matches join the board once the odds-api.io key is saved in GitHub as <b>ODDS_API_IO_KEY</b>. Until then the nerds are just playing for fun.</div>`}</div>
+        <div class="card"><h2>How the Server Works</h2><div class="empty">Joey bets Counter-Strike like anything else: he follows the money. Kok only plays it as a fallback when there aren't 5 women's college basketball plays that day. Every CS2 price comes from a named book with the source and read time recorded, same rules as every other pick.</div></div></div>
+    </div>`;
+}
+function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -755,7 +903,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
     document.getElementById("footer").textContent = any.bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred). Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
-  const h = location.hash.slice(1); show(["joey", "kok", "hood"].includes(h) ? h : "joey");
+  const h = location.hash.slice(1); show(["joey", "kok", "lan", "hood"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

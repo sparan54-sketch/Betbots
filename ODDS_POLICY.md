@@ -87,9 +87,12 @@ given, and the notes under each one explain how the code enforces it.
 - **All three bots post the same number of picks.**
   - Each bot ranks its own verified plays (up to 7), and then every card is cut to the smallest
     count. Each bot keeps its best-ranked plays.
-  - Marty's count includes his Joey-vs-Kok call, so his regular plays fill one fewer slot.
-  - CS2 lines go up a day ahead, so Marty may post his CS2 card for a date early, at the floor of
-    4 plays. When Joey and Kok card that day, their cards are cut to his count plus the call, and
+  - Marty's count includes his Joey-vs-Kok call and his 2 wildcard picks (his two favourite plays
+    that day from any sport, each verified under the same rules as any other pick). His CS2 plays fill
+    the remaining slots, and when cards are cut to match, his CS2 plays give way first.
+  - CS2 lines go up a day ahead, so Marty may post his card for a date early, at the floor of
+    4 plays (2 CS2 + 2 wildcards; the Dec 7, 2026 card went up as 4 CS2 before wildcards existed and
+    had its 2 wildcards added after). When Joey and Kok card that day, their cards are cut to his count plus the call, and
     the call is added to his card.
   - A card is never padded to match the other bot.
   - If that leaves fewer than 5, both announcements say why.

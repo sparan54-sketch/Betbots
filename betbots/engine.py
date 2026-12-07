@@ -282,6 +282,7 @@ def record(bot, st, chosen, now, label=None):
                                "prob", "ev", "units", "signal", "bucket", "features", "forced", "seg_mult",
                                "book", "source_name", "source_url", "fetched_from", "read_at", "books_checked")}
         p["fallback"] = bool(r.get("fallback"))
+        p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h"):
             if r.get(k) is not None:
                 p[k] = r[k]
@@ -312,7 +313,7 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None):
         if slug == "marty" and h2h:
             continue
         st["_equalized"] = len(chosen[slug]) > n
-        out[slug] = record(BOTS[slug], st, chosen[slug][:n], now, label)
+        out[slug] = record(BOTS[slug], st, BOTS[slug].cut(chosen[slug], n), now, label)
     if h2h:
         st, bot = states["marty"], BOTS["marty"]
         wants_call = n >= 1 and out["joey"] and out["kok"]
@@ -324,7 +325,7 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None):
             call = [bot.matchup(out, states, st["brain"], now, label)] if wants_call else []
             out["marty"] = record(bot, st, call, now, label)
             return out
-        regular = chosen["marty"][:max(0, n - 1)]
+        regular = bot.cut(chosen["marty"], max(0, n - 1))
         st["_equalized"] = len(chosen["marty"]) > max(0, n - 1)
         call = [bot.matchup(out, states, st["brain"], now, label)] if wants_call else []
         out["marty"] = record(bot, st, regular + call, now, label)
@@ -339,19 +340,21 @@ def announcement(bot, picks, st):
     for p in picks:
         t = espn.parse_time(p["start"]).astimezone(ET).strftime("%a %-I:%M%p ET")
         read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
-        tag = " [fallback]" if p.get("fallback") else " [fixed house line]" if p.get("market") == "H2H" else ""
+        tag = " [fallback]" if p.get("fallback") else " [wildcard]" if p.get("wildcard") else \
+            " [fixed house line]" if p.get("market") == "H2H" else ""
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
     if bot.focus_leagues and picks:
         fb = sum(1 for p in picks if p.get("fallback"))
         hh = sum(1 for p in picks if p.get("market") == "H2H")
-        lines.append(f"_{len(picks) - fb - hh} {'/'.join(bot.focus_leagues)} play(s), {fb} fallback"
-                     + (f", {hh} Joey-vs-Kok call" if hh else "") + "._")
+        wc = sum(1 for p in picks if p.get("wildcard"))
+        lines.append(f"_{len(picks) - fb - hh - wc} {'/'.join(bot.focus_leagues)} play(s), {fb} fallback"
+                     + (f", {wc} wildcard" if wc else "") + (f", {hh} Joey-vs-Kok call" if hh else "") + "._")
         if st.get("_cs2_note"):
             lines.append(f"_{st['_cs2_note']}_")
     if st.get("_early"):
         lines.append("_Posted early: the Joey-vs-Kok call (fixed -110, 2u) joins this card once Joey's and Kok's "
-                     "cards are up, and every card is cut to the same count._")
+                     "cards are up. Every bot posts the same number of picks._")
         return "\n".join(lines)
     if len(picks) < bot.min_picks:
         if st.get("_equalized"):
@@ -453,7 +456,8 @@ def cmd_early(data_dir, day, now=None, dry=False):
     bot = BOTS["marty"]
     st = load(bot, data_dir)
     label = day.strftime("%Y-%m-%d")
-    if any(p["date"] == label for p in st["picks"]):
+    existing = [p for p in st["picks"] if p["date"] == label]
+    if existing and any(p.get("wildcard") or p["market"] == "H2H" for p in existing):
         print(f"Marty already has a card for {label}")
         return
     lo = datetime(day.year, day.month, day.day, tzinfo=ET).astimezone(timezone.utc)
@@ -467,8 +471,19 @@ def cmd_early(data_dir, day, now=None, dry=False):
           + (f"; {note}" if note else ""))
     if note:
         st["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
+    if existing:  # card posted before wildcards existed: add his two favourite plays from any sport
+        cands, drops = verified_candidates(games, {p["event_id"] for p in st["picks"]})
+        cands += [c for c in cc if c["event_id"] not in {p["event_id"] for p in st["picks"]}]
+        st["_drops"] = drops
+        graded_ = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
+        wild = bot.wildcards(bot.evaluate(cands, st["brain"]), graded_, [])
+        added = record(bot, st, wild, now, label)
+        st["_early"] = True
+        print(f"Added {len(added)} wildcard(s) to Marty's {label} card")
+        _publish({"marty": st}, {"marty": existing + added}, data_dir, now, dry)
+        return
     ranked = choose(bot, st, games, (cc, cd))
-    picks = record(bot, st, ranked[:bot.min_picks - 1], now, label)
+    picks = record(bot, st, bot.cut(ranked, bot.min_picks - 1), now, label)
     st["_early"] = True
     _publish({"marty": st}, {"marty": picks}, data_dir, now, dry)
 

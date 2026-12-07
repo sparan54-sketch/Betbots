@@ -104,15 +104,19 @@ def grade(bot, st, now, results=None):
             continue
         p["graded_at"] = now.isoformat()
         newly.append(p)
+    before = {"w": dict(st["brain"]["weights"]),
+              "segs": {k: dict(v) for k, v in st["brain"]["segments"].items()}}
     for p in sorted(newly, key=lambda x: x["start"]):
         B.learn(st["brain"], p)
     if newly:
-        reflect(bot, st, newly, now)
+        reflect(bot, st, newly, now, before)
     return newly
 
 
-def reflect(bot, st, newly, now):
-    """Write the bot's takeaways from the latest results into its lesson log."""
+def reflect(bot, st, newly, now, before=None):
+    """Write the bot's takeaways from the latest results into its lesson log: a one-line summary plus a
+    structured list of every adjustment (results, each signal weight that moved, sizing changes, hot/cold
+    spots) that the dashboard turns into explained bullet points."""
     br = st["brain"]
     date = now.astimezone(ET).strftime("%Y-%m-%d")
     g = [p for p in newly if p["result"] != "void"]
@@ -135,7 +139,36 @@ def reflect(bot, st, newly, now):
     if best and best[0] > 2:
         s = best[2]
         parts.append(f"Hot spot: {best[1]} ({s['w']}-{s['l']}, {s['pl']:+.1f}u). Leaning in.")
-    B.add_lesson(br, date, f"{bot.lesson_prefix} " + " ".join(parts))
+    items = [{"kind": "results", "n": len(g), "w": w, "l": l, "p": len(g) - w - l, "pl": round(pl, 2),
+              "picks": [{"pick": p["pick"], "price": p["price"], "units": p["units"], "result": p["result"],
+                         "pl": round(p["pl"], 2), "final": p.get("final", "")} for p in g]}]
+    if before:
+        moved = sorted(((k, before["w"].get(k, 0), br["weights"][k]) for k in br["weights"]),
+                       key=lambda t: -abs(t[2] - t[1]))
+        for k, old, new in moved:
+            if abs(new - old) < 0.002:
+                continue
+            carrying = [p for p in g if abs(p["features"].get(k, 0)) > 1e-9]
+            items.append({"kind": "weight", "feature": k, "name": names[k], "old": round(old, 4), "new": round(new, 4),
+                          "n": len(carrying), "w": sum(p["result"] == "win" for p in carrying),
+                          "l": sum(p["result"] == "loss" for p in carrying)})
+        touched = {k for p in g for k in p.get("segments", [])}
+        segs = []
+        for k in touched:
+            s0 = before["segs"].get(k) or {"n": 0, "w": 0, "l": 0, "p": 0, "risked": 0.0, "pl": 0.0}
+            s1 = B.seg_stats(br, k)
+            f0, f1 = B.seg_factor(s0), B.seg_factor(s1)
+            if abs(f1 - f0) >= 0.02:
+                segs.append((abs(f1 - f0), {"kind": "segment", "key": k, "w": s1["w"], "l": s1["l"], "p": s1["p"],
+                                            "pl": round(s1["pl"], 2), "before": round(f0, 3), "after": round(f1, 3)}))
+        items += [it for _, it in sorted(segs, key=lambda t: -t[0])[:5]]
+    if worst and worst[0] < -2:
+        s = worst[2]
+        items.append({"kind": "cold", "key": worst[1], "w": s["w"], "l": s["l"], "pl": round(s["pl"], 2)})
+    if best and best[0] > 2:
+        s = best[2]
+        items.append({"kind": "hot", "key": best[1], "w": s["w"], "l": s["l"], "pl": round(s["pl"], 2)})
+    B.add_lesson(br, date, f"{bot.lesson_prefix} " + " ".join(parts), items=items)
     B.snapshot_weights(br, date)
 
 

@@ -65,6 +65,12 @@ def seg_stats(brain, key):
     return brain["segments"].get(key) or {"n": 0, "w": 0, "l": 0, "p": 0, "risked": 0.0, "pl": 0.0}
 
 
+def seg_factor(s):
+    """Sizing/ranking multiplier one segment contributes (shrunk ROI, capped)."""
+    roi = s["pl"] / (s["risked"] + SEG_PRIOR_RISK)
+    return math.exp(max(-0.5, min(0.35, roi * 1.6)))
+
+
 def seg_multiplier(brain, cand):
     """Product of shrunk-ROI multipliers over the candidate's segments (0.35 .. 1.6)."""
     m = 1.0
@@ -106,8 +112,11 @@ def learn(brain, pick):
     brain["graded"] += 1
 
 
-def add_lesson(brain, date, text, keep=60):
-    brain["lessons"].insert(0, {"date": date, "text": text})
+def add_lesson(brain, date, text, keep=60, items=None):
+    entry = {"date": date, "text": text}
+    if items:
+        entry["items"] = items
+    brain["lessons"].insert(0, entry)
     del brain["lessons"][keep:]
 
 

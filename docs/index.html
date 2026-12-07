@@ -93,6 +93,15 @@
   .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; align-items: center; }
   select { border-radius: 8px; padding: 7px 9px; font: inherit; font-size: 14px; }
   .scroll { max-height: 640px; overflow: auto; -webkit-overflow-scrolling: touch; }
+  .ldays { max-height: 520px; overflow: auto; }
+  .lday { border-bottom: 1px dashed currentColor; border-bottom-color: #0003; }
+  .lday summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 11px 2px; font-size: 14px; flex-wrap: wrap; }
+  .lday summary::-webkit-details-marker { display: none; }
+  .lday summary b::before { content: "▸"; display: inline-block; width: 16px; transition: transform .15s; }
+  .lday[open] summary b::before { transform: rotate(90deg); }
+  .lday ul { margin: 0 0 12px; padding-left: 22px; font-size: 14px; line-height: 1.45; }
+  .lday li { margin: 0 0 10px; } .lday li > div { opacity: .85; margin-top: 2px; }
+  .lday ul.sub { margin: 4px 0 0; padding-left: 18px; } .lday ul.sub li { margin: 2px 0; }
   .lessons { list-style: none; padding: 0; margin: 0; max-height: 360px; overflow: auto; }
   .lessons li { padding: 9px 0; font-size: 14px; }
   .learned { border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; font-size: 14px; }
@@ -492,7 +501,7 @@ function kokScene(m) {
       <g fill="#222" style="animation:buzz 1.1s linear infinite"><circle cx="90" cy="-10" r="2"/><circle cx="116" cy="-16" r="2"/></g><g fill="#222" style="animation:buzz 1.4s linear infinite reverse"><circle cx="104" cy="-4" r="2"/></g>
     </g>`; })()}
   <!-- dumpster fire: old football gear and junk -->
-  <g transform="translate(696 346) scale(1.3)">
+  <g transform="translate(752 346) scale(1.3)">
     <ellipse cx="54" cy="58" rx="66" ry="7" fill="#000" opacity=".25"/>
     <circle cx="54" cy="-16" r="74" fill="url(#fireglow)"/>
     <g>${[[24, 0], [58, 1.2], [40, 2.4], [80, 3.1]].map(([x, d]) => `<circle cx="${x}" cy="-60" r="13" fill="#5a5a5a" opacity=".5" style="animation:smoke 4s ${d}s ease-out infinite;transform-box:fill-box;transform-origin:center"/>`).join("")}</g>
@@ -713,6 +722,62 @@ function segTable(br) {
 }
 
 // ---------------------------------------------------------------- house tabs
+// ---------------------------------------------------------------- lessons: one collapsible line per day
+const FEAT_NOTE = {
+  move: "Line movement is how far the betting market moved toward or away from a side since the line opened.",
+  rec: "Team records is the gap between what the two teams' records suggest and what the price says.",
+  dog: "This is the underdog flag (plus-money sides).", home: "This is the home-team flag.",
+  over: "This is the over/under flag for game totals.", long: "Longshots are prices of +400 or bigger.",
+};
+const FEAT_NAME = { move: "line movement", rec: "team records", dog: "underdogs", home: "home teams", over: "overs", long: "longshots" };
+function parseLegacy(text) {
+  const out = [], t = text.replace(/->/g, "→");
+  let m = t.match(/Graded (\d+): (\d+)-(\d+)-(\d+), ([+-]?[\d.]+)u/);
+  if (m) out.push({ kind: "results", n: +m[1], w: +m[2], l: +m[3], p: +m[4], pl: +m[5] });
+  m = t.match(/Trusting ([\w ]+?) (more|less) now \(weight ([+-][\d.]+) → ([+-][\d.]+)\)/);
+  if (m) { const k = Object.keys(FEAT_NAME).find(f => FEAT_NAME[f] === m[1]) || "rec"; out.push({ kind: "weight", feature: k, name: m[1], old: +m[3], new: +m[4] }); }
+  for (const [kind, re] of [["cold", /Cold spot: (.+?) \((\d+)-(\d+), ([+-]?[\d.]+)u\)/], ["hot", /Hot spot: (.+?) \((\d+)-(\d+), ([+-]?[\d.]+)u\)/]]) {
+    m = t.match(re); if (m) out.push({ kind, key: m[1], w: +m[2], l: +m[3], pl: +m[4] });
+  }
+  return out;
+}
+const RESULT_WORD = { win: "won", loss: "lost", push: "pushed" };
+function explain(it) {
+  const f2 = v => (v >= 0 ? "+" : "") + (+v).toFixed(3);
+  if (it.kind === "results") return {
+    t: `Graded ${it.n} bet${it.n === 1 ? "" : "s"}: ${it.w}-${it.l}-${it.p}, ${fmtU(it.pl)}`,
+    d: it.picks ? `<ul class="sub">${it.picks.map(p => `<li>${esc(p.pick)} ${fmtOdds(p.price)} · ${p.units}u · ${RESULT_WORD[p.result] || p.result} <span class="${cls(p.pl)}">${fmtU(p.pl)}</span>${p.final ? ` <span class="muted">(${esc(p.final)})</span>` : ""}</li>`).join("")}</ul>`
+      : "These are the results this update learned from." };
+  if (it.kind === "weight") {
+    const up = it.new > it.old, k = it.feature, nm = it.name || FEAT_NAME[k];
+    const t = ["move", "rec"].includes(k) ? `Trusting ${nm} ${up ? "more" : "less"}` : `${up ? "Warming up to" : "Cooling on"} ${nm}`;
+    return { t, d: `Signal weight ${f2(it.old)} → ${f2(it.new)}. ${it.n ? `${it.n} of the graded bets leaned on this signal and went ${it.w}-${it.l}. ` : ""}` +
+      `The results argued for giving it ${up ? "more" : "less"} say, so it now ${up ? "pushes the bot's win-probability estimates harder" : "counts for less when the bot prices a game"}. ` +
+      `${FEAT_NOTE[k] || ""} A pull back toward the bot's starting personality keeps one night from rewriting who it is.` };
+  }
+  if (it.kind === "segment") {
+    const down = it.after < it.before;
+    return { t: `${it.key}: now ${it.w}-${it.l}${it.p ? "-" + it.p : ""}, ${fmtU(it.pl)}`,
+      d: `Sizing multiplier for this kind of bet moved from ×${(+it.before).toFixed(2)} to ×${(+it.after).toFixed(2)}, so it will bet these ${down ? "a little smaller and rank them lower" : "a little bigger and rank them higher"}. Below ×1 means smaller and less often; above ×1 means it leans in.` };
+  }
+  if (it.kind === "cold") return { t: `Cold spot: ${it.key} (${it.w}-${it.l}, ${fmtU(it.pl)})`,
+    d: "Its worst kind of bet so far. Bets in this group get sized down and ranked lower until they start cashing again." };
+  if (it.kind === "hot") return { t: `Hot spot: ${it.key} (${it.w}-${it.l}, ${fmtU(it.pl)})`,
+    d: "Its best kind of bet so far. Bets in this group get sized up a little and ranked higher." };
+  return { t: it.kind, d: "" };
+}
+function lessonDays(br) {
+  if (!br.lessons.length) return '<div class="muted">No lessons yet. They get written after each grading run.</div>';
+  const days = new Map();
+  for (const l of br.lessons) { if (!days.has(l.date)) days.set(l.date, []); days.get(l.date).push(...(l.items || parseLegacy(l.text))); }
+  return `<div class="ldays">${[...days.entries()].map(([d, items]) => {
+    const res = items.filter(i => i.kind === "results"), adj = items.filter(i => i.kind !== "results");
+    const w = res.reduce((a, i) => a + i.w, 0), l = res.reduce((a, i) => a + i.l, 0), p = res.reduce((a, i) => a + i.p, 0), pl = res.reduce((a, i) => a + i.pl, 0);
+    return `<details class="lday"><summary><b>${esc(dayLabel(d))}</b><span>${w}-${l}-${p} · <span class="${cls(pl)}">${fmtU(pl)}</span> · ${adj.length} adjustment${adj.length === 1 ? "" : "s"}</span></summary>
+      <ul>${items.map(it => { const e = explain(it); return `<li><b>${esc(e.t)}</b><div>${e.d}</div></li>`; }).join("")}</ul></details>`;
+  }).join("")}</div>`;
+}
+
 function renderHouse(k) {
   const b = state.bots[k], el = document.getElementById("tab-" + k);
   if (!b) { el.innerHTML = '<div class="below"><div class="card empty">No data yet.</div></div>'; return; }
@@ -745,7 +810,7 @@ function renderHouse(k) {
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.brain}</h2><p class="muted" style="margin-top:-4px;font-size:13px">Signal weights after ${br.graded} graded bets. Tick = starting personality, bar = now.</p>
           ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], color)).join("")}<h3 style="font-size:14px;margin:14px 0 6px">Hot and cold spots</h3>${segTable(br)}</div>
-        <div class="card"><h2>${room.lessons}</h2><ul class="lessons">${br.lessons.length ? br.lessons.map(l => `<li><b>${esc(l.date)}</b> · ${esc(l.text)}</li>`).join("") : '<li class="muted">No lessons yet. They get written after each grading run.</li>'}</ul></div>
+        <div class="card"><h2>${room.lessons}</h2>${lessonDays(br)}</div>
       </div>
       <div class="card" style="margin-top:14px"><h2>${room.log}</h2>
         <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
@@ -801,10 +866,13 @@ function nerd(x, o) {
   const arms = o.rage
     ? `<g style="animation:rage .5s ease-in-out infinite;transform-box:view-box;transform-origin:0 40px"><path d="M-22 40 L-40 -8 M22 40 L40 -8" stroke="${o.shirt}" stroke-width="12" stroke-linecap="round"/><circle cx="-40" cy="-12" r="7" fill="${o.skin}"/><circle cx="40" cy="-12" r="7" fill="${o.skin}"/></g>`
     : `<g style="animation:typing .${3 + (o.d || 0)}s ease-in-out infinite alternate;transform-box:fill-box"><path d="M-22 42 L-26 70 L-6 78 M22 42 L26 70 L8 78" stroke="${o.shirt}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-       <circle cx="-4" cy="78" r="6" fill="${o.skin}"/><circle cx="8" cy="78" r="6" fill="${o.skin}"/></g>`;
-  return `<g transform="translate(${x} 302) scale(${(o.s || 1) * 1.12})">
+       ${o.trim ? `<path d="M-25 64 l-1 6 M25 64 l1 6" stroke="${o.trim}" stroke-width="12" fill="none"/>` : ""}<circle cx="-4" cy="78" r="6" fill="${o.skin}"/><circle cx="8" cy="78" r="6" fill="${o.skin}"/></g>`;
+  return `<g transform="translate(${x} 290) scale(${(o.s || 1) * 1.12})">
     <path d="M-34 96 V-18 q0 -18 18 -18 h32 q18 0 18 18 V96z" fill="${o.chair}"/><path d="M-26 -26 h52 v10 h-52z" fill="#111" opacity=".5"/>
-    <path d="M-26 96 V40 q0 -16 26 -18 q26 2 26 18 V96z" fill="${o.shirt}"/>${o.logo ? `<text x="0" y="62" text-anchor="middle" font-family="Bungee" font-size="11" fill="#fff" opacity=".85">${o.logo}</text>` : ""}
+    <path d="M-26 96 V40 q0 -16 26 -18 q26 2 26 18 V96z" fill="${o.shirt}"/>
+    ${o.trim ? `<path d="M-26 40 q0 -16 26 -18 q26 2 26 18 v5 q-2 -12 -26 -13 q-24 1 -26 13z" fill="${o.trim}"/><path d="M-8 22 L0 32 L8 22" stroke="${o.trim}" stroke-width="3.5" fill="none" stroke-linejoin="round"/>` : ""}
+    ${o.team ? `<text x="0" y="${o.ty || 47}" text-anchor="middle" font-family="Bungee" font-size="${o.tfs || 9}" fill="${o.tc || "#fff"}" ${o.team.length > 4 ? `textLength="30" lengthAdjust="spacingAndGlyphs"` : ""}>${o.team}</text>` : ""}
+    ${o.team2 ? `<text x="0" y="${o.ty2 || 39}" text-anchor="middle" font-family="Bungee" font-size="6.5" fill="${o.tc || "#fff"}">${o.team2}</text>` : ""}
     <rect x="-6" y="16" width="12" height="10" fill="${o.skin}"/>
     <g ${o.rage ? `style="animation:shake .25s linear infinite"` : ""}>${o.hair === "afro" ? hair : ""}<circle cx="0" cy="0" r="19" fill="${o.skin}"/>${o.hair !== "afro" ? hair : ""}
       <ellipse cx="0" cy="2" rx="17" ry="9" fill="${o.glow}" opacity=".22"/>
@@ -818,16 +886,18 @@ function nerd(x, o) {
 }
 function lanScene() {
   const crate = (x, y, w) => `<g transform="translate(${x} ${y})"><rect width="${w}" height="${w}" fill="#b07a3c" stroke="#7a4a22" stroke-width="4"/><path d="M4 4 L${w - 4} ${w - 4} M${w - 4} 4 L4 ${w - 4}" stroke="#8a5a2b" stroke-width="6"/><rect x="0" y="0" width="${w}" height="${w}" fill="none" stroke="#6b3e1a" stroke-width="2"/></g>`;
-  const laptop = (x, c) => `<g transform="translate(${x} 378)"><path d="M-30 -2 L-27 -34 H27 L30 -2Z" fill="#2a2e36"/><circle cx="0" cy="-18" r="5" fill="${c}" opacity=".85" style="animation:twinkle 2s infinite"/><rect x="-36" y="-2" width="72" height="5" rx="2" fill="#3a3f49"/></g>`;
+  const laptop = (x, c) => `<g transform="translate(${x} 378)"><path d="M-30 -2 L-28 -22 H28 L30 -2Z" fill="#2a2e36"/><circle cx="0" cy="-12" r="4" fill="${c}" opacity=".85" style="animation:twinkle 2s infinite"/><rect x="-36" y="-2" width="72" height="5" rx="2" fill="#3a3f49"/></g>`;
   const tower = (x, c) => `<g transform="translate(${x} 330)"><rect width="30" height="50" rx="3" fill="#1d2027"/><rect x="4" y="6" width="22" height="38" rx="2" fill="#111"/><path d="M6 8 v34" stroke="${c}" stroke-width="3" style="animation:twinkle 1.4s infinite"/><circle cx="18" cy="16" r="6" fill="none" stroke="${c}" stroke-width="2"/><circle cx="18" cy="32" r="6" fill="none" stroke="${c}" stroke-width="2"/></g>`;
   const can = (x, c) => `<g transform="translate(${x} 362)"><rect width="10" height="18" rx="2" fill="${c}"/><rect y="2" width="10" height="3" fill="#fff" opacity=".6"/></g>`;
+  // seven fans in team kits (names only, colours approximate)
   const nerds = [
-    [240, { skin: SKIN[5], hair: "mop", hc: "#6b4a2b", shirt: "#3b4252", chair: "#c42b2b", cup: "#33d17a", glow: "#33d17a", logo: "GG", d: 1, say: "rush B", sayx: 26 }],
-    [380, { skin: SKIN[0], hair: "afro", hc: "#1a1110", shirt: "#5b2a86", chair: "#222", cup: "#ff4fa3", glow: "#ff4fa3", grin: true, d: 3, say: "CLUTCH!", sayx: 28 }],
-    [520, { skin: SKIN[2], hair: "beanie", hc: "#d7263d", shirt: "#1d3557", chair: "#33a1ff", cup: "#ffd34d", glow: "#33a1ff", rage: true, say: "LAG!!", sayx: 30 }],
-    [680, { skin: SKIN[4], hair: "pony", hc: "#e3b04b", shirt: "#2f5d3a", chair: "#ff7a33", cup: "#19d3c5", glow: "#19d3c5", grin: true, d: 2 }],
-    [820, { skin: SKIN[3], hair: "buzz", hc: "#2a1a10", shirt: "#7a1f1f", chair: "#222", cup: "#b45cff", glow: "#b45cff", d: 4, say: "gg ez", sayx: 28 }],
-    [960, { skin: SKIN[6], hair: "mop", hc: "#111", shirt: "#444c5c", chair: "#33d17a", cup: "#ff7a33", glow: "#ff7a33", logo: "AFK", d: 0 }],
+    [225, { skin: SKIN[5], hair: "mop", hc: "#6b4a2b", shirt: "#0c2340", trim: "#3fa9f5", team: "LIQUID", chair: "#3fa9f5", cup: "#3fa9f5", glow: "#3fa9f5", d: 1, say: "rush B", sayx: 26 }],
+    [350, { skin: SKIN[0], hair: "afro", hc: "#1a1110", shirt: "#ffe100", trim: "#111", team: "NAVI", tc: "#111", tfs: 11, chair: "#222", cup: "#ffe100", glow: "#ffe100", grin: true, d: 3, say: "CLUTCH!", sayx: 28 }],
+    [475, { skin: SKIN[2], hair: "beanie", hc: "#d7263d", shirt: "#141414", trim: "#e4002b", team: "FaZe", tc: "#e4002b", tfs: 11, chair: "#e4002b", cup: "#ff4f4f", glow: "#e4002b", rage: true, say: "LAG!!", sayx: 30 }],
+    [600, { skin: SKIN[4], hair: "pony", hc: "#e3b04b", shirt: "#111", trim: "#ffe500", team: "VITALITY", tc: "#ffe500", chair: "#ffe500", cup: "#ffe500", glow: "#ffe500", grin: true, d: 2 }],
+    [725, { skin: SKIN[3], hair: "buzz", hc: "#2a1a10", shirt: "#f2f2f2", trim: "#e30613", team: "G2", tc: "#111", tfs: 13, ty: 49, chair: "#222", cup: "#e30613", glow: "#e30613", d: 4, say: "gg ez", sayx: 28 }],
+    [850, { skin: SKIN[6], hair: "mop", hc: "#111", shirt: "#d8001c", trim: "#fff", team: "ASTRALIS", chair: "#fff", cup: "#ff7a33", glow: "#ff3b3b", d: 0 }],
+    [975, { skin: SKIN[1], hair: "pony", hc: "#7a3a1a", shirt: "#f26b21", trim: "#1a1a1a", team: "FLAMES", team2: "CPH", tc: "#1a1a1a", tfs: 8, ty: 48, chair: "#1a1a1a", cup: "#f26b21", glow: "#f26b21", grin: true, d: 1 }],
   ];
   return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs>
@@ -874,13 +944,15 @@ function lanScene() {
   <g stroke="#b9975e" stroke-width="2" opacity=".5" fill="none">${Array.from({ length: 14 }, (_, i) => `<path d="M${(i * 173) % 1200} ${470 + (i * 29) % 80} q20 -6 40 0"/>`).join("")}</g>
   <!-- the LAN: power strip cables, nerds, folding table -->
   <path d="M120 540 q200 -30 380 6 t420 -10" stroke="#111" stroke-width="4" fill="none"/>
+  <g ${window.innerWidth < 761 ? 'transform="translate(600 400) scale(.8) translate(-600 -400)"' : ""}>
   ${nerds.map(([x, o]) => nerd(x, o)).join("")}
   <rect x="150" y="380" width="900" height="14" rx="3" fill="#e9e5dc"/><rect x="150" y="394" width="900" height="6" fill="#b9b3a6"/>
   <g stroke="#6b6b6b" stroke-width="6"><path d="M190 400 L170 520 M190 400 L215 520 M1010 400 L985 520 M1010 400 L1035 520 M600 400 L585 520 M600 400 L615 520"/></g>
-  ${[240, 380, 520, 680, 820, 960].map((x, i) => laptop(x, ["#33d17a", "#ff4fa3", "#33a1ff", "#19d3c5", "#b45cff", "#ff7a33"][i])).join("")}
-  ${tower(160, "#ff4fa3")}${tower(1010, "#33d17a")}
-  ${can(296, "#33d17a")}${can(306, "#1d3557")}${can(452, "#ff4fa3")}${can(748, "#ffd34d")}${can(890, "#33a1ff")}
-  <g transform="translate(560 368)"><rect width="56" height="10" fill="#c98a3a"/><path d="M4 0 l20 -10 l30 6z" fill="#e8b04a"/><circle cx="20" cy="-4" r="3" fill="#c42b2b"/><circle cx="34" cy="-3" r="3" fill="#c42b2b"/></g>
+  ${nerds.map(([x, o]) => laptop(x, o.glow)).join("")}
+  ${tower(152, "#3fa9f5")}${tower(1018, "#f26b21")}
+  ${can(272, "#3fa9f5")}${can(286, "#ffe100")}${can(408, "#e4002b")}${can(778, "#e30613")}${can(906, "#ff7a33")}
+  <g transform="translate(638 368) scale(.85)"><rect width="56" height="10" fill="#c98a3a"/><path d="M4 0 l20 -10 l30 6z" fill="#e8b04a"/><circle cx="20" cy="-4" r="3" fill="#c42b2b"/><circle cx="34" cy="-3" r="3" fill="#c42b2b"/></g>
+  </g>
   </svg>`;
 }
 function streak(b) {

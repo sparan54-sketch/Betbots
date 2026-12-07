@@ -33,6 +33,7 @@
   nav button[data-tab="kok"][aria-selected="true"] { background: #8a5a2b; color: #fff3d6; }
   nav button[data-tab="lan"][aria-selected="true"] { background: linear-gradient(#e8cf98, #c9a364); color: #2a1d0a; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
+  nav button[data-tab="chode"][aria-selected="true"] { background: linear-gradient(#00606b, #004c54); color: #fff; }
   main section[hidden] { display: none; }
 
   /* ---------- scene + billboard ---------- */
@@ -42,8 +43,8 @@
   .board-wrap { position: absolute; right: 3%; top: 6%; width: 40%; z-index: 4; }
   .plaque { position: absolute; left: 3%; bottom: 5%; z-index: 4; }
   @media (max-width: 760px) {
-    nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
-    nav button { padding: 7px 3px; font-size: 11px; line-height: 1.15; white-space: normal; }
+    nav { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; }
+    nav button { padding: 7px 2px; font-size: 10.5px; line-height: 1.15; white-space: normal; }
     .scene { height: 72vw; min-height: 300px; }
     .board-wrap { position: relative; right: auto; top: auto; width: auto; margin: -34px 12px 0; }
     .plaque { left: 12px; bottom: 44px; }
@@ -132,6 +133,13 @@
   @keyframes flash { 0%, 92%, 100% { opacity: 0; } 93%, 95% { opacity: .55; } }
   @keyframes roll { from { transform: translateX(-160px) rotate(0); } to { transform: translateX(1400px) rotate(1080deg); } }
   @keyframes buzz { 0% { transform: translate(0,0); } 25% { transform: translate(9px,-6px); } 50% { transform: translate(-5px,-11px); } 75% { transform: translate(-10px,2px); } 100% { transform: translate(0,0); } }
+  @keyframes pass { 0% { transform: translate(0,0); } 45% { transform: translate(80px,-40px); } 55% { transform: translate(110px,-30px); } 100% { transform: translate(150px,0); } }
+  @keyframes sip { 0%,60%,100% { transform: rotate(0deg); } 70%,85% { transform: rotate(-38deg); } }
+  @keyframes flip { 0%,50%,100% { transform: translate(0,0) rotate(0); } 70% { transform: translate(-6px,-46px) rotate(200deg); } 85% { transform: translate(-10px,-20px) rotate(330deg); } }
+  @keyframes flipper { 0%,48%,100% { transform: rotate(0deg); } 55% { transform: rotate(28deg); } }
+  @keyframes kidrun { 0% { transform: translateX(0) scaleX(1); } 49% { transform: translateX(560px) scaleX(1); } 50% { transform: translateX(560px) scaleX(-1); } 99% { transform: translateX(0) scaleX(-1); } 100% { transform: translateX(0) scaleX(1); } }
+  @keyframes kleg { 0%,100% { transform: rotate(-22deg); } 50% { transform: rotate(22deg); } }
+  .kleg1, .kleg2 { transform-box: fill-box; transform-origin: 50% 0; animation: kleg .32s ease-in-out infinite; } .kleg2 { animation-delay: -.16s; }
   @keyframes spin { to { transform: rotate(360deg); } }
   @keyframes duckrace { from { transform: translateX(-30px); } to { transform: translateX(300px); } }
   @keyframes duckbob { from { transform: translateY(-1.5px) rotate(-4deg); } to { transform: translateY(1.5px) rotate(4deg); } }
@@ -228,6 +236,12 @@
   .t-kok .pill.win { color: #1f6b2a; } .t-kok .pill.loss { color: #a11d1d; } .t-kok .pill.pending { color: #8a5a00; }
 
   /* ================= THE NEIGHBORHOOD ================= */
+  .t-chode { background: linear-gradient(#2a1d13, #15110d 40%); }
+  .t-chode .scene-title b { display: block; font: 400 clamp(22px, 4.6cqw, 48px) Bungee, sans-serif; color: #fff; text-shadow: 0 3px 0 #004c54, 0 6px 14px #000a; letter-spacing: 1px; }
+  .t-chode .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) Inter, sans-serif; color: #fff; background: #004c54; padding: 2px 8px; border-radius: 3px; }
+  .t-chode .card { background: #1d1813ee; color: #efe8de; border: 1px solid #3a2d22; }
+  .t-chode .card h2 { font: 400 18px Bungee, sans-serif; color: #7fd3c0; margin: 0 0 10px; }
+  .t-chode .empty { color: #c9bfae; }
   .t-lan { background: linear-gradient(#1a1712, #121419 30%); }
   .t-lan .scene-title { top: auto; bottom: 4%; } /* title sits on the floor so it never covers the duck race */
   .t-lan .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Bungee, sans-serif; color: #fff3c4; text-shadow: 0 2px 0 #7a4a22, 0 4px 14px #0008; letter-spacing: 1px; }
@@ -326,6 +340,7 @@
     <button role="tab" data-tab="joey" aria-selected="true">The "U" Boulevard</button>
     <button role="tab" data-tab="kok" aria-selected="false">Chiquito Kok Drive</button>
     <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
+    <button role="tab" data-tab="chode" aria-selected="false">Chode City Bot</button>
     <button role="tab" data-tab="hood" aria-selected="false">The Neighborhood</button>
   </nav>
 </div></div>
@@ -333,6 +348,7 @@
   <section id="tab-joey" class="t-joey"></section>
   <section id="tab-kok" class="t-kok" hidden></section>
   <section id="tab-lan" class="t-lan" hidden></section>
+  <section id="tab-chode" class="t-chode" hidden></section>
   <section id="tab-hood" class="t-hood" hidden></section>
 </main>
 <footer id="footer"></footer>
@@ -1076,10 +1092,142 @@ function renderLan() {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.marty[sel.dataset.f] || ""; sel.onchange = () => { state.filters.marty[sel.dataset.f] = sel.value; renderLog("marty"); }; });
   renderLog("marty");
 }
-function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else renderHouse(tab); }
+// ---------------------------------------------------------------- Chode City
+function chodeScene() {
+  const S = SKIN[5];
+  // the urinal wall: one urinal per Philly team (team names and colours only, no logos)
+  const urinal = (x, team, c1, c2, extra = "") => `<g transform="translate(${x} 0)">
+    <rect x="-4" y="206" width="48" height="20" rx="3" fill="${c2}"/><text x="20" y="220" text-anchor="middle" font-family="Bungee" font-size="9" fill="#fff">${team}</text>
+    <rect x="17" y="232" width="6" height="22" fill="#b8bec6"/><circle cx="20" cy="234" r="5" fill="#d9dee4"/>
+    <path d="M2 254 h36 v30 q0 34 -18 40 q-18 -6 -18 -40z" fill="${c1}" stroke="#0005" stroke-width="2"/>
+    <path d="M8 262 h24 v22 q0 24 -12 30 q-12 -6 -12 -30z" fill="#fff" opacity=".9"/>
+    <ellipse cx="20" cy="304" rx="6" ry="3" fill="${c2}"/>
+    <rect x="17" y="324" width="6" height="34" fill="#b8bec6"/>
+    <circle cx="20" cy="318" r="1.6" fill="#7fd3ff"><animate attributeName="cy" values="316;346" dur="1.4s" begin="${(x % 7) / 5}s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.4s" begin="${(x % 7) / 5}s" repeatCount="indefinite"/></circle>${extra}</g>`;
+  const can = (x, y, r, c = "#c9d2dc", crushed = false) => `<g transform="translate(${x} ${y}) rotate(${r})">${crushed
+    ? `<path d="M-6 -7 h12 l-3 5 l3 4 l-3 5 h-6 l3 -5 l-3 -4z" fill="${c}" stroke="#0004"/>`
+    : `<rect x="-5" y="-9" width="10" height="18" rx="2" fill="${c}" stroke="#0004"/><rect x="-5" y="-5" width="10" height="5" fill="#1e4fa0"/>`}</g>`;
+  const cans = [[430, 476, 80], [470, 492, -20, "#c9d2dc", true], [402, 455, 15], [610, 486, 95, "#d8c25a"], [662, 470, -60, "#c9d2dc", true],
+    [700, 496, 30], [520, 500, 100, "#c9d2dc", true], [588, 452, 0], [740, 462, -85, "#d8c25a", true], [380, 500, 40], [636, 509, 70]]
+    .map(a => can(...a)).join("");
+  // a kid: centred on (0,0) at the hips
+  const kid = (shirt, face, armsUp) => `
+    <rect x="-9" y="0" width="7" height="22" rx="3" fill="#2c3e63" class="kleg1"/><rect x="2" y="0" width="7" height="22" rx="3" fill="#2c3e63" class="kleg2"/>
+    <rect x="-12" y="-26" width="24" height="28" rx="7" fill="${shirt}"/>
+    <circle cx="0" cy="-38" r="12" fill="${SKIN[3]}"/><path d="M-12 -41 q2 -14 12 -13 q12 0 12 12 q-6 -6 -12 -5 q-6 0 -12 6z" fill="#5a3a1a"/>${face}${armsUp}`;
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="cwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3424"/><stop offset="1" stop-color="#3a281b"/></linearGradient>
+    <linearGradient id="cfloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5a3c"/><stop offset="1" stop-color="#54452d"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8d0" stop-opacity=".35"/><stop offset="1" stop-color="#fff8d0" stop-opacity="0"/></linearGradient>
+    <pattern id="panel" width="36" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 V10" stroke="#2c1e14" stroke-width="3"/><path d="M18 0 V10" stroke="#5b4130" stroke-width="1" opacity=".6"/></pattern>
+    <pattern id="tile" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#e9eef1"/><path d="M0 0 H22 M0 0 V22" stroke="#b9c4ca" stroke-width="2"/></pattern>
+    <pattern id="carpet" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#000" opacity=".12"/><circle cx="6" cy="6" r="1" fill="#fff" opacity=".05"/></pattern>
+  </defs>
+  <!-- basement: wood panelling, drop ceiling, carpet -->
+  <rect width="1200" height="400" fill="url(#cwall)"/><rect width="1200" height="400" fill="url(#panel)" opacity=".55"/>
+  <rect width="1200" height="34" fill="#c9c2b0"/><path d="M0 34 H1200" stroke="#8c8576" stroke-width="3"/>
+  <g stroke="#a39c8a" stroke-width="2">${[120, 280, 440, 600, 760, 920, 1080].map(x => `<path d="M${x} 0 V34"/>`).join("")}</g>
+  <rect y="390" width="1200" height="170" fill="url(#cfloor)"/><rect y="390" width="1200" height="170" fill="url(#carpet)"/>
+  <rect y="386" width="1200" height="8" fill="#2a1d13"/>
+  <!-- desktop extras: mini fridge, neon, pizza boxes, dartboard -->
+  <g transform="translate(60 266)"><rect width="96" height="124" rx="6" fill="#004c54"/><rect x="6" y="6" width="84" height="40" rx="3" fill="#00606b"/><rect x="78" y="56" width="6" height="40" rx="3" fill="#a5acaf"/>
+    <text x="48" y="32" text-anchor="middle" font-family="Bungee" font-size="11" fill="#a5acaf">COLD ONES</text></g>
+  <text x="108" y="150" text-anchor="middle" font-family="Monoton, cursive" font-size="30" fill="#ffe14d" style="filter:drop-shadow(0 0 6px #ffe14d);animation:flicker 5s infinite">BEER</text>
+  <g transform="translate(1030 340)">${[0, 12, 24, 36].map((y, i) => `<rect x="${i % 2 ? 6 : 0}" y="${-y}" width="110" height="12" rx="2" fill="#e8dcc0" stroke="#b9a77f"/>`).join("")}<text x="60" y="-40" text-anchor="middle" font-family="Bungee" font-size="9" fill="#c0392b">PIZZA</text></g>
+  <g transform="translate(1100 160)"><circle r="40" fill="#111"/><circle r="32" fill="#e8d9b0"/><circle r="20" fill="#c0392b"/><circle r="9" fill="#1b7a3b"/><circle r="3" fill="#c0392b"/><path d="M6 -6 l22 -22" stroke="#777" stroke-width="2"/></g>
+  <g transform="translate(600 390) scale(.92) translate(-600 -390)"><!-- main scene, pulled in so phones see all of it -->
+  <!-- the urinal wall: Eagles, Flyers, Sixers, Phillies -->
+  <rect x="214" y="196" width="206" height="194" fill="url(#tile)"/><rect x="214" y="190" width="206" height="8" fill="#9aa6ad"/>
+  ${urinal(224, "EAGLES", "#004c54", "#004c54")}
+  ${urinal(274, "FLYERS", "#f74902", "#111")}
+  ${urinal(324, "SIXERS", "#006bb6", "#ed174c")}
+  ${urinal(374, "PHILLIES", "#e81828", "#002d72", `<rect x="-2" y="240" width="44" height="12" fill="#fffbe6" transform="rotate(-6 20 246)"/><text x="20" y="249" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="7" fill="#c00" transform="rotate(-6 20 246)">OUT OF ORDER</text>`)}
+  <!-- ceiling projector and its beam -->
+  <polygon points="636,48 690,118 980,118 980,300 690,300" fill="url(#beam)"/>
+  <g transform="translate(612 30)"><rect x="18" y="-30" width="6" height="20" fill="#333"/><rect width="44" height="20" rx="4" fill="#2a2a2a"/><circle cx="38" cy="12" r="6" fill="#fffbe0" style="animation:twinkle 3s infinite"/></g>
+  <!-- giant projector screen: the game -->
+  <g transform="translate(682 112)">
+    <rect x="-8" y="-6" width="312" height="200" fill="#ddd"/><rect x="-8" y="-12" width="312" height="8" rx="3" fill="#888"/>
+    <svg width="296" height="186" viewBox="0 0 296 186">
+      <rect width="296" height="186" fill="#2f8f3a"/>
+      ${[...Array(9)].map((_, i) => `<rect x="${i * 37}" width="18" height="186" fill="#349c40"/>`).join("")}
+      <g stroke="#fff" stroke-width="2" opacity=".8">${[...Array(9)].map((_, i) => `<path d="M${10 + i * 34} 22 V176"/>`).join("")}</g>
+      <rect x="0" y="22" width="12" height="154" fill="#004c54"/><rect x="284" y="22" width="12" height="154" fill="#8a1c1c"/>
+      <g>${[[90, 70], [100, 100], [94, 130], [80, 90], [84, 120]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="5" fill="#004c54" stroke="#fff" stroke-width="1.5" style="animation:shake ${0.5 + i * 0.1}s infinite"/>`).join("")}
+        ${[[122, 75], [128, 104], [120, 134], [150, 92], [156, 120]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="5" fill="#fff" stroke="#8a1c1c" stroke-width="1.5" style="animation:shake ${0.6 + i * 0.1}s infinite"/>`).join("")}</g>
+      <g style="animation:pass 3.2s ease-in-out infinite"><ellipse cx="96" cy="100" rx="5" ry="3" fill="#7a3e12" stroke="#fff" stroke-width=".6"/></g>
+      <rect width="296" height="22" fill="#000c"/>
+      <text x="8" y="15" font-family="Bungee" font-size="10" fill="#fff"><tspan fill="#7fd3c0">BIRDS</tspan> 24  <tspan fill="#ff8a8a">AWAY</tspan> 21</text>
+      <text x="288" y="15" text-anchor="end" font-family="Bungee" font-size="10" fill="#ffd34d">4TH · 0:42 · 3RD &amp; 7</text>
+      <rect y="168" width="296" height="18" fill="#000a"/><text x="8" y="181" font-family="Bungee" font-size="9" fill="#fff">LIVE · PARLAY STILL ALIVE (BARELY)</text>
+    </svg>
+  </g>
+  <!-- the couch and the man on it -->
+  <g transform="translate(560 0)">
+    <rect x="-130" y="330" width="260" height="70" rx="20" fill="#6b7a3a"/>
+    <rect x="-150" y="360" width="40" height="80" rx="14" fill="#5c6a30"/><rect x="110" y="360" width="40" height="80" rx="14" fill="#5c6a30"/>
+    <rect x="-118" y="392" width="236" height="44" rx="10" fill="#7c8b45"/><path d="M-60 400 l18 10 M40 404 l14 -8" stroke="#3d4720" stroke-width="3"/>
+    <rect x="-140" y="436" width="12" height="16" fill="#2a1d13"/><rect x="128" y="436" width="12" height="16" fill="#2a1d13"/>
+    ${can(-128, 352, 8, "#d8c25a")}
+    <!-- sweatpants + socks -->
+    <rect x="-34" y="400" width="30" height="60" rx="12" fill="#8d9096"/><rect x="6" y="400" width="30" height="60" rx="12" fill="#8d9096"/>
+    <ellipse cx="-22" cy="466" rx="18" ry="9" fill="#f2f2f2"/><ellipse cx="22" cy="466" rx="18" ry="9" fill="#f2f2f2"/>
+    <!-- torso, the belly, the hair -->
+    <path d="M-44 326 q-6 -40 44 -44 q50 4 44 44 v40 q0 40 -44 44 q-44 -4 -44 -44z" fill="${S}" stroke="#0003" stroke-width="2"/>
+    <ellipse cx="0" cy="378" rx="52" ry="44" fill="${S}" stroke="#0003" stroke-width="2" style="animation:bob 2.4s ease-in-out infinite"/>
+    <circle cx="0" cy="388" r="3" fill="#b7835a"/>
+    <g stroke="#6b4a2b" stroke-width="1.6" fill="none" opacity=".8"><path d="M-14 318 q3 -4 6 0 q3 4 6 0"/><path d="M2 318 q3 -4 6 0 q3 4 6 0"/><path d="M-6 330 q3 -4 6 0"/><path d="M-4 400 q2 5 0 10"/></g>
+    <circle cx="-18" cy="326" r="3" fill="#c98c6a"/><circle cx="18" cy="326" r="3" fill="#c98c6a"/>
+    <!-- left arm resting on the belly, right arm holding the can up -->
+    <path d="M-44 312 q-20 30 -4 62 q14 10 30 -2" fill="none" stroke="${S}" stroke-width="18" stroke-linecap="round"/>
+    <g style="animation:sip 4s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%">
+      <path d="M44 312 q26 10 22 -24" fill="none" stroke="${S}" stroke-width="18" stroke-linecap="round"/>
+      <g transform="translate(66 276)"><rect x="-7" y="-16" width="14" height="24" rx="3" fill="#c9d2dc" stroke="#0005"/><rect x="-7" y="-10" width="14" height="7" fill="#1e4fa0"/><circle cx="0" cy="4" r="8" fill="${S}"/></g>
+    </g>
+    <!-- head: buzz cut, stubble, eyes on the game -->
+    <rect x="-9" y="276" width="18" height="12" fill="${S}"/>
+    <circle cx="2" cy="258" r="26" fill="${S}" stroke="#0003" stroke-width="2"/>
+    <path d="M-24 250 q2 -24 26 -24 q24 0 26 22 q-10 -10 -26 -10 q-16 0 -26 12z" fill="#3a2a1a"/>
+    <path d="M-18 268 q20 18 40 0 q-4 16 -20 16 q-16 0 -20 -16z" fill="#6b4a2b" opacity=".35"/>
+    <circle cx="10" cy="254" r="3.2" fill="#fff"/><circle cx="22" cy="254" r="3.2" fill="#fff"/><circle cx="11.5" cy="254" r="1.6" fill="#111"/><circle cx="23.5" cy="254" r="1.6" fill="#111"/>
+    <path d="M8 268 q8 6 16 0" stroke="#5a2a1a" stroke-width="2.5" fill="none"/>
+    <g transform="translate(70 214)"><path d="M-6 -22 h92 a8 8 0 0 1 8 8 v18 a8 8 0 0 1 -8 8 h-80 l-12 12 l2 -12 a8 8 0 0 1 -10 -8 v-18 a8 8 0 0 1 8 -8z" fill="#fff" stroke="#111" stroke-width="2"/>
+      <text x="40" y="-3" text-anchor="middle" font-family="Bungee" font-size="11" fill="#004c54">GO BIRDS!!</text></g>
+  </g>
+  ${cans}
+  <!-- the grill kid, flipping (and flinging) burgers -->
+  <g transform="translate(262 452)">
+    <ellipse cx="40" cy="62" rx="62" ry="8" fill="#0003"/>
+    <path d="M8 40 l-8 24 M72 40 l8 24 M40 40 v24" stroke="#222" stroke-width="5"/>
+    <rect x="0" y="16" width="80" height="26" rx="6" fill="#1e1e1e"/><rect x="4" y="12" width="72" height="6" fill="#ff5a1f" opacity=".85" style="animation:flicker 2.6s infinite"/>
+    <g style="transform-box:fill-box;transform-origin:50% 100%">${[14, 32, 50, 66].map((x, i) => `<path d="M${x} 12 q-5 -12 0 -20 q5 8 0 20z" fill="#ffb31f" style="animation:flame ${0.5 + i * 0.12}s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%"/>`).join("")}</g>
+    <ellipse cx="22" cy="10" rx="11" ry="4" fill="#5a2e12"/><ellipse cx="58" cy="10" rx="11" ry="4" fill="#3b1d0a"/>
+    <g style="animation:flip 2.2s ease-in-out infinite"><ellipse cx="40" cy="6" rx="11" ry="4" fill="#6b3a18"/></g>
+    ${[0, 1, 2].map(i => `<circle cx="${30 + i * 12}" cy="-6" r="7" fill="#9aa" opacity=".5" style="animation:smoke 4s linear ${i * 1.3}s infinite"/>`).join("")}
+    <g transform="translate(108 18)">${kid("#ffd34d", `<circle cx="-4" cy="-40" r="1.8" fill="#111"/><circle cx="5" cy="-40" r="1.8" fill="#111"/><ellipse cx="1" cy="-32" rx="3" ry="2.5" fill="#7a1f1f"/>
+      <rect x="-12" y="-62" width="24" height="10" rx="3" fill="#fff"/><ellipse cx="0" cy="-64" rx="14" ry="8" fill="#fff"/>`,
+      `<g style="animation:flipper 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:100% 100%"><path d="M-10 -20 l-26 -6" stroke="${SKIN[3]}" stroke-width="6" stroke-linecap="round"/><path d="M-36 -26 l-14 -2" stroke="#999" stroke-width="3"/><rect x="-62" y="-34" width="14" height="9" rx="2" fill="#bbb"/></g>`)}</g>
+  </g>
+  <!-- the knife kid, sprinting laps of the basement -->
+  <g transform="translate(400 488)"><g style="animation:kidrun 6s linear infinite;transform-box:fill-box;transform-origin:50% 50%"><g style="animation:bob .32s ease-in-out infinite">
+    ${kid("#e81828", `<circle cx="3" cy="-41" r="2" fill="#111"/><circle cx="9" cy="-41" r="2" fill="#111"/><ellipse cx="6" cy="-31" rx="4" ry="4" fill="#5a0f0f"/>`,
+      `<path d="M-10 -22 l-12 -22" stroke="${SKIN[3]}" stroke-width="6" stroke-linecap="round"/><path d="M10 -22 l12 -22" stroke="${SKIN[3]}" stroke-width="6" stroke-linecap="round"/>
+      <g transform="translate(-23 -46) rotate(-20)"><rect x="-3" y="0" width="6" height="12" rx="2" fill="#5a3418"/><path d="M-4 0 V-40 q4 -4 8 2 V0z" fill="#d8dde2" stroke="#7a8288"/></g>
+      <g transform="translate(23 -46) rotate(20)"><rect x="-3" y="0" width="6" height="12" rx="2" fill="#5a3418"/><path d="M-4 0 V-40 q4 -4 8 2 V0z" fill="#d8dde2" stroke="#7a8288"/></g>`)}
+  </g></g></g>
+  </g>
+</svg>`;
+}
+function renderChode() {
+  const el = document.getElementById("tab-chode");
+  el.innerHTML = `<div class="scene">${chodeScene()}<div class="scene-title"><b>Chode City</b><span>Home of Chode City Bot</span></div></div>
+    <div class="below"><div class="card"><h2>Chode City Bot</h2><div class="empty">No bets yet. He's still looking for the remote.</div></div></div>`;
+}
+function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "lan", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "chode", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -1094,7 +1242,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
     document.getElementById("footer").textContent = any.bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
-  const h = location.hash.slice(1); show(["joey", "kok", "lan", "hood"].includes(h) ? h : "joey");
+  const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "hood"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

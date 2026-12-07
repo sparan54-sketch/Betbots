@@ -379,11 +379,11 @@ def announcement(bot, picks, st):
     for p in picks:
         t = espn.parse_time(p["start"]).astimezone(ET).strftime("%a %-I:%M%p ET")
         read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
-        tag = " [fallback]" if p.get("fallback") else " [wildcard]" if p.get("wildcard") else \
+        tag = " [fallback]" if p.get("fallback") and bot.show_fallback else " [wildcard]" if p.get("wildcard") else \
             " [fixed house line]" if p.get("market") == "H2H" else f" [{p['tag']}]" if p.get("tag") else ""
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
-    if bot.focus_leagues and picks and "_card_total" not in st:
+    if bot.focus_leagues and bot.show_fallback and picks and "_card_total" not in st:
         fb = sum(1 for p in picks if p.get("fallback"))
         hh = sum(1 for p in picks if p.get("market") == "H2H")
         wc = sum(1 for p in picks if p.get("wildcard"))

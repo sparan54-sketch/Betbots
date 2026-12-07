@@ -130,5 +130,17 @@ class Card(unittest.TestCase):
         self.assertGreater(B.model_prob(brain(), c), B.model_prob(brain(), dict(c, features={**c["features"], "sharp": 0})))
 
 
+class KokPosts(unittest.TestCase):
+    def test_kok_never_labels_fallback_picks_but_marty_still_does(self):
+        kok, marty = BOTS["kok"], BOTS["marty"]
+        r = dict(rows([cand(1, "NHL")])[0], fallback=True)
+        p = dict(r, units=1, reasoning=kok.reasoning(r, B.new_brain(kok.prior), "s"))
+        self.assertNotIn("allback", p["reasoning"])
+        post = engine.announcement(kok, [p], {"picks": []})
+        self.assertNotIn("allback", post)
+        self.assertIn("[fallback]", engine.announcement(marty, [p], {"picks": []}))
+        self.assertTrue(p["fallback"])          # still tracked in the data
+
+
 if __name__ == "__main__":
     unittest.main()

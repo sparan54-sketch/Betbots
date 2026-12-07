@@ -40,6 +40,7 @@ class Persona:
     # other sports are used only to reach min_picks when the specialty has too few verified plays.
     focus_leagues = ()
     exclude_leagues = ()  # leagues this bot never bets
+    show_fallback = True  # False: fallback picks are still tracked, but never labelled as such in posts
 
     def fit(self, cand):
         return 1.0
@@ -128,7 +129,7 @@ class Persona:
                          f" (sizing x{r['seg_mult']:.2f}).")
         if r.get("forced"):
             facts.append("Thin board: no true edge here; this is the daily-minimum play, kept small.")
-        if r.get("fallback"):
+        if r.get("fallback") and self.show_fallback:
             facts.append(f"Fallback play: not enough verified {'/'.join(self.focus_leagues)} plays today, "
                          f"so this one comes from outside the specialty.")
         if r.get("wildcard"):
@@ -191,6 +192,7 @@ class KokGobler(Persona):
              "-175 to +1000, usually lands on +150 to +350 underdogs, fades steam to buy the inflated price, "
              "looks for dogs whose record beats the market's view, and presses the bet on a heater.")
     focus_leagues = ("NCAAW",)
+    show_fallback = False
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
     min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dear diary:"

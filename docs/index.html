@@ -962,24 +962,12 @@ function streak(b) {
   return (last === "win" ? "W" : "L") + n;
 }
 function renderLan() {
-  const el = document.getElementById("tab-lan"), bots = ["joey", "kok"].map(k => state.bots[k]).filter(Boolean);
-  const rows = bots.map(b => {
-    const k = b.bot.slug, s = b.summary, last10 = graded(b.picks).slice(-10);
-    return `<tr class="${k === "joey" ? "ct" : "tt"}"><td class="who"><b>${esc(b.bot.name)}</b><small>${k === "joey" ? "Team Don" : "Team Mother"}</small></td>
-      <td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td><td class="${cls(s.units)}">${fmtU(s.units)}</td>
-      <td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
-      <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr>`;
-  }).join("");
-  const cs = bots.flatMap(b => b.picks.filter(p => p.league === "CS2").map(p => ({ ...p, slug: b.bot.slug, who: b.bot.name })))
-    .sort((a, c) => c.start.localeCompare(a.start)).slice(0, 20);
-  el.innerHTML = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Counter-Strike night · bring your own PC</span></div></div>
+  // The LAN Party belongs to Marty Diamond alone. Joey and Kok live on their own tabs.
+  const el = document.getElementById("tab-lan");
+  el.innerHTML = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Home of Marty Diamond · Counter-Strike night</span></div></div>
     <div class="below">
-      <div class="card"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead><tbody>${rows}</tbody></table></div></div>
-      <div class="grid2"><div class="card"><h2>Counter-Strike Picks</h2>${cs.length ? cs.map(p => `<div class="cs-row"><span class="bot" style="background:${COLORS[p.slug]}">${p.slug === "joey" ? "JC" : "KG"}</span>
-          <div><b>${esc(p.pick)} ${fmtOdds(p.price)}</b> · ${p.units}u<div class="sub">${esc(p.matchup)} · ${timeET(p.start)}${p.book ? ` · ${esc(p.book)}` : ""}</div></div>
-          <span class="pill ${status(p)}">${status(p)}</span></div>`).join("")
-          : `<div class="empty">No Counter-Strike picks yet. CS2 matches join the board once the odds-api.io key is saved in GitHub as <b>ODDS_API_IO_KEY</b>. Until then the nerds are just playing for fun.</div>`}</div>
-        <div class="card"><h2>How the Server Works</h2><div class="empty">Joey bets Counter-Strike like anything else: he follows the money. Kok only plays it as a fallback when there aren't 5 women's college basketball plays that day. Every CS2 price comes from a named book with the source and read time recorded, same rules as every other pick.</div></div></div>
+      <div class="grid2"><div class="card"><h2>Marty Diamond's Picks</h2><div class="empty">Marty hasn't logged in yet. His CS2 picks will show up here once he's set up.</div></div>
+      <div class="card"><h2>How Marty Works</h2><div class="empty">Marty is a Counter-Strike 2 bettor. Match winners, map winners, map and round handicaps, round totals and player props, priced from Duel. He follows the same house rules as everyone else: at least 5 picks a day, 1u to 3u, odds from -175 to +1000, and every price shows its book, source and read time.</div></div></div>
     </div>`;
 }
 function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else renderHouse(tab); }

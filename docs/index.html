@@ -736,7 +736,7 @@ function hoodScene() {
 // ---------------------------------------------------------------- shared widgets
 // sport tag at the front of each row on Joey's and Kok's signs: [label, neon (Joey), paint (Kok)]
 const LEAGUE_CHIP = { NFL: ["NFL", "#4da3ff", "#2c4a7a"], NCAAF: ["CFB", "#ffd34d", "#7a4a22"], NBA: ["NBA", "#ff4f6d", "#8a2b2b"],
-  NCAAB: ["CBB", "#ffa24d", "#b8641b"], NCAAW: ["WCBB", "#ff4fa3", "#a8326e"], NHL: ["NHL", "#c8d3e0", "#3d4650"], MLB: ["MLB", "#7ab8ff", "#24406b"] };
+  NCAAB: ["CBB", "#ffa24d", "#b8641b"], NCAAW: ["WCBB", "#ff4fa3", "#e0569f"], NHL: ["NHL", "#c8d3e0", "#3d4650"], MLB: ["MLB", "#7ab8ff", "#24406b"] };
 function leagueChip(p) {
   const c = LEAGUE_CHIP[p.league] || [/SOCCER|LIGA|EPL|SERIE|BUNDES|LIGUE|UEFA|MLS/i.test(p.league + p.league_name) ? "SOC" : String(p.league || "").slice(0, 4), "#4dff9a", "#3b6b2e"];
   return `<i class="k" style="--neon:${c[1]};--paint:${c[2]}" title="${esc(p.league_name || p.league)}">${esc(c[0])}</i>`;

@@ -62,6 +62,7 @@
   .legs span { width: 10px; height: 100%; }
   .wctag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #2bd9fe; color: #04121a; vertical-align: middle; }
   .fbtag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #ff4fa3; color: #fff; vertical-align: middle; }
+  .altfrom { display: block; font: 500 11px/1.3 Inter, sans-serif; letter-spacing: 0; text-transform: none; opacity: .78; margin-top: 2px; white-space: normal; overflow-wrap: anywhere; text-shadow: none; }
   .alttag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #1b6fd1; color: #fff; vertical-align: 2px; font-style: normal; }
   .alt-trial .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
   .alt-trial .vs > div { border: 1px solid currentColor; border-color: rgba(127,127,127,.3); border-radius: 10px; padding: 10px; }
@@ -806,7 +807,9 @@ function scarecrow() {
 // Kok Bot never labels his fallback picks on his posts; the flag stays in the data
 const fbTag = (p, k) => p.fallback && k !== "kok" ? ' <small class="fbtag">fallback</small>' : "";
 // priced on Kalshi (women's college games no sportsbook has a line on)
-const altTag = p => p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>` : "";
+// Joey's alt-line trial: the pick shown is the alt line actually bet; the line it moved off is always visible under it
+const altFrom = p => p.alt ? `<small class="altfrom">from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}${p.alt.original.book ? ` (${esc(p.alt.original.book)})` : ""}</small>` : "";
+const altTag = p => p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>${altFrom(p)}` : "";
 const kxTag = p => p.book === "Kalshi" ? ' <small class="kxtag" title="Priced on Kalshi (exchange price, fee included)">Kalshi</small>' : "";
 function pickCard(p, k) {
   return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>
@@ -964,7 +967,7 @@ function renderHouse(k) {
       <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.res}</h2>${br.lessons[0] && lastResults.length ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(dayTakeaway(br))}</div>` : ""}
-          ${lastResults.length ? lastResults.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u<div class="sub">${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${p.result}">${p.result}</span><div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div></div></div>`).join("") : '<div class="empty">No graded results yet. Tonight’s games get graded overnight.</div>'}</div>
+          ${lastResults.length ? lastResults.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u${altFrom(p)}<div class="sub">${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${p.result}">${p.result}</span><div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div></div></div>`).join("") : '<div class="empty">No graded results yet. Tonight’s games get graded overnight.</div>'}</div>
         <div class="card"><h2>Running Units</h2><div id="${k}-chart"></div></div>
       </div>
       <div class="grid two" style="margin-top:14px">
@@ -1017,13 +1020,13 @@ function preseason(b) {
   const g = ps.filter(p => ["win", "loss", "push"].includes(p.result)), pl = g.reduce((t, p) => t + p.pl, 0);
   const w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
   return `<div class="card" style="margin-top:14px"><details><summary style="font-size:14px;opacity:1"><b>Preseason</b> · ${w}-${l}-${g.length - w - l}, <span class="${cls(pl)}">${fmtU(pl)}</span> · not counted (the competition started ${esc(dayLabel(b.season_start))})</summary>
-    ${ps.slice().sort((a, c) => c.start.localeCompare(a.start)).map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u<div class="sub">${esc(p.date)} · ${esc(p.league_name)} · ${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${status(p)}">${status(p)}</span>${p.result && p.result !== "void" ? `<div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div>` : ""}</div></div>`).join("")}</details></div>`;
+    ${ps.slice().sort((a, c) => c.start.localeCompare(a.start)).map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u${altFrom(p)}<div class="sub">${esc(p.date)} · ${esc(p.league_name)} · ${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${status(p)}">${status(p)}</span>${p.result && p.result !== "void" ? `<div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div>` : ""}</div></div>`).join("")}</details></div>`;
 }
 function renderLog(k) {
   const b = state.bots[k], f = state.filters[k], run = runningTotals(b.picks);
   const rows = b.picks.filter(p => (!f.league || p.league_name === f.league) && (!f.result || (f.result === "pending" ? !p.result : p.result === f.result))).sort((a, c) => c.start.localeCompare(a.start));
   document.getElementById(k + "-count").textContent = `${rows.length} wagers`;
-  document.getElementById(k + "-log").innerHTML = rows.length ? rows.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u
+  document.getElementById(k + "-log").innerHTML = rows.length ? rows.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u${altFrom(p)}
       <div class="sub">${esc(p.date)} · ${esc(p.league_name)} · ${esc(p.final || p.matchup)}${p.book ? ` · ${esc(p.book)}` : ""}</div></div>
       <div class="r"><span class="pill ${status(p)}">${status(p)}</span>${p.result && p.result !== "void" ? `<div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div>` : ""}${run.has(p.id) ? `<div class="sub">run ${fmtU(run.get(p.id))}</div>` : ""}</div></div>`).join("") : '<div class="empty">No wagers match.</div>';
 }

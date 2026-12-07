@@ -311,17 +311,17 @@
    "start": "2026-12-08T02:00Z",
    "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
    "market": "H2H",
-   "side": "joey",
-   "team": "Joey Chestnut Bot",
-   "pick": "Joey to win more units",
+   "side": "kok",
+   "team": "Kok Gobler Bot",
+   "pick": "Kok to win more units",
    "line": null,
    "open_line": null,
    "price": -110,
    "open_price": null,
    "implied": 0.5238,
    "fair": 0.5,
-   "prob": 0.62,
-   "ev": 0.1836,
+   "prob": 0.5135,
+   "ev": -0.0198,
    "units": 2.0,
    "signal": "matchup read",
    "bucket": "fav (-149 to -101)",
@@ -339,7 +339,7 @@
    "source_name": "House",
    "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
    "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
-   "read_at": "2026-12-07T14:45:30+00:00",
+   "read_at": "2026-12-07T14:50:58+00:00",
    "books_checked": [],
    "fallback": false,
    "wildcard": false,
@@ -359,18 +359,18 @@
      "kok-2026-12-07-401923483-ML-home",
      "kok-2026-12-07-401920144-ML-away"
     ],
-    "why": "Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.77u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what."
+    "why": "Kok's card projects +0.77u (5 picks, 5.5u risked) vs Joey's +0.61u. Last 7 days: Joey +0.00u, Kok +0.00u; season ROI +0.0% vs +0.0%. Fixed house line: -110, 2u, no matter what."
    },
-   "id": "marty-2026-12-07-h2h-2026-12-07-H2H-joey",
+   "id": "marty-2026-12-07-h2h-2026-12-07-H2H-kok",
    "date": "2026-12-07",
-   "made_at": "2026-12-07T14:45:30.849103+00:00",
+   "made_at": "2026-12-07T14:50:58.486284+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Market: Joey vs Kok",
-    "Matchup: backed Joey"
+    "Matchup: backed Kok"
    ],
-   "reasoning": "Respectfully, the model has spoken. Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.77u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
+   "reasoning": "Respectfully, the model has spoken. Kok's card projects +0.77u (5 picks, 5.5u risked) vs Joey's +0.61u. Last 7 days: Joey +0.00u, Kok +0.00u; season ROI +0.0% vs +0.0%. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
   }
  ],
  "brain": {
@@ -395,7 +395,7 @@
   "graded": 0,
   "weight_history": []
  },
- "updated": "2026-12-07T14:45:30.849103+00:00",
+ "updated": "2026-12-07T14:50:58.486284+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,
@@ -406,5 +406,7 @@
   "risked": 0,
   "roi": 0.0,
   "win_pct": 0.0
- }
+ },
+ "preseason": [],
+ "season_start": "2026-12-07"
 }

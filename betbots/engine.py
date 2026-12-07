@@ -29,6 +29,11 @@ def load(bot, data_dir):
     return {"bot": {}, "picks": [], "brain": B.new_brain(bot.prior)}
 
 
+# Day one of the competition: every bot's record counts from here. Picks made before it are kept in "preseason"
+# (shown, never counted in records, units, standings or the Joey-vs-Kok form numbers).
+SEASON_START = "2026-12-07"
+
+
 def save(bot, st, data_dir, now):
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname,
                  "tagline": bot.tagline, "style": bot.style, "disclaimer": DISCLAIMER}
@@ -39,6 +44,7 @@ def save(bot, st, data_dir, now):
     for k in ("_withdrawn", "_no_call", "_card_total"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
+    st["season_start"] = SEASON_START
     st["summary"] = summarize(st["picks"])
     os.makedirs(data_dir, exist_ok=True)
     with open(os.path.join(data_dir, f"{bot.slug}.json"), "w") as f:

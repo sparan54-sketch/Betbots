@@ -95,6 +95,10 @@ python -m unittest tests.test_grading
 Open `docs/index.html` through any static server (`python -m http.server -d docs`). Add
 `?data=backtest` to view a backtest dataset.
 
+**Season:** the competition started **Dec 7, 2026**, with every bot at 0-0. Records, units, ROI, standings and
+the Joey-vs-Kok form numbers count from that day. Joey's and Kok's Dec 6 picks are kept as **preseason** (shown on
+their tabs, never counted); what their brains learned from them stays.
+
 ## Schedule (GitHub Actions)
 
 `.github/workflows/bots.yml` runs once a day:

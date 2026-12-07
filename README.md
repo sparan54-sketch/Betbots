@@ -1,16 +1,16 @@
-# The Book: Joey Chestnut vs The Kok Gobler
+# The Book: Joey Chestnut Bot vs Kok Gobler Bot
 
 Two independent sports-betting bots with their own personalities, picking styles and memories.
 Each bot posts **at least 5 wagers a day** from the major sports (plus Counter-Strike 2 when a key
 is added). Every bet is staked at **1u to 3u** and priced between **-175 and +1000**. A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
-> Joey Chestnut and The Kok Gobler are fictional bot characters, not affiliated with any real
+> Joey Chestnut Bot and Kok Gobler Bot are fictional bot characters, not affiliated with any real
 > person who shares the name. The picks are for entertainment only.
 
 ## The bots
 
-| | Joey Chestnut, "The Don" | The Kok Gobler, "Mother" |
+| | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Mother" |
 |---|---|---|
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant |
 | Sports | All covered sports except women's college basketball | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" |

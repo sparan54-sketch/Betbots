@@ -13,7 +13,7 @@ import random
 from . import brain as B
 from .odds import fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut and The Kok Gobler are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot and Kok Gobler Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -128,7 +128,7 @@ class Persona:
 
 class JoeyChestnut(Persona):
     slug = "joey"
-    name = "Joey Chestnut"
+    name = "Joey Chestnut Bot"
     nickname = "The Don"
     tagline = "Former boss of the family. Follows the money, collects on favorites, never chases."
     style = ("Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on "
@@ -169,7 +169,7 @@ class JoeyChestnut(Persona):
 
 class KokGobler(Persona):
     slug = "kok"
-    name = "The Kok Gobler"
+    name = "Kok Gobler Bot"
     nickname = "Mother"
     tagline = "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd."
     style = ("Women's college basketball specialist. Bets only NCAAW, and falls back to other sports only when "

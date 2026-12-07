@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Book: Joey Chestnut vs The Kok Gobler</title>
+<title>The Book: Joey Chestnut Bot vs Kok Gobler Bot</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Monoton&family=Permanent+Marker&family=Playfair+Display:wght@600;800&family=Rye&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -785,7 +785,7 @@ function renderHouse(k) {
   const card = latestCard(b), open = b.picks.filter(p => !p.result).sort((a, c) => a.start.localeCompare(c.start));
   const lastGradedDay = dailySeries(b.picks).slice(-1)[0];
   const lastResults = lastGradedDay ? graded(b.picks).filter(p => p.date === lastGradedDay.d) : [];
-  const title = k === "joey" ? ["The “U” Boulevard", "Estate of Joey Chestnut · Miami"] : ["Chiquito Kok Drive", "Home of The Kok Gobler · Middle of Nowhere"];
+  const title = k === "joey" ? ["The “U” Boulevard", "Estate of Joey Chestnut Bot · Miami"] : ["Chiquito Kok Drive", "Home of Kok Gobler Bot · Middle of Nowhere"];
   const room = k === "joey" ? { card: "Today's Card — Inside the Estate", res: "Last Night's Results", brain: "The Study: What Joey Has Learned", lessons: "Notes to the Family", log: "The Ledger" }
     : { card: "Today's Card — Inside the Trailer", res: "Last Night's Results", brain: "The Brain: What Mother Has Learned", lessons: "Dear Diary", log: "The Receipts" };
   el.innerHTML = `
@@ -964,10 +964,10 @@ function streak(b) {
 function renderLan() {
   // The LAN Party belongs to Marty Diamond alone. Joey and Kok live on their own tabs.
   const el = document.getElementById("tab-lan");
-  el.innerHTML = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Home of Marty Diamond · Counter-Strike night</span></div></div>
+  el.innerHTML = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Home of Marty Diamond Bot · Counter-Strike night</span></div></div>
     <div class="below">
-      <div class="grid2"><div class="card"><h2>Marty Diamond's Picks</h2><div class="empty">Marty hasn't logged in yet. His CS2 picks will show up here once he's set up.</div></div>
-      <div class="card"><h2>How Marty Works</h2><div class="empty">Marty is a Counter-Strike 2 bettor. Match winners, map winners, map and round handicaps, round totals and player props, priced from Duel. He follows the same house rules as everyone else: at least 5 picks a day, 1u to 3u, odds from -175 to +1000, and every price shows its book, source and read time.</div></div></div>
+      <div class="grid2"><div class="card"><h2>Marty Diamond Bot's Picks</h2><div class="empty">Marty Diamond Bot hasn't logged in yet. His CS2 picks will show up here once he's set up.</div></div>
+      <div class="card"><h2>How Marty Diamond Bot Works</h2><div class="empty">Marty is a Counter-Strike 2 bettor. Match winners, map winners, map and round handicaps, round totals and player props, priced from Duel. He follows the same house rules as everyone else: at least 5 picks a day, 1u to 3u, odds from -175 to +1000, and every price shows its book, source and read time.</div></div></div>
     </div>`;
 }
 function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else renderHouse(tab); }

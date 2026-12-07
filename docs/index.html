@@ -846,6 +846,28 @@ const FEAT_NOTE = {
   over: "This is the over/under flag for game totals.", long: "Longshots are prices of +400 or bigger.",
 };
 const FEAT_NAME = { move: "line movement", rec: "team records", dog: "underdogs", home: "home teams", over: "overs", long: "longshots" };
+// One takeaway for the whole day: a day's picks can be graded over several runs (late games settle later),
+// so add up every run for the latest date instead of showing only the last run.
+function dayTakeaway(br) {
+  const day = br.lessons[0].date, ls = br.lessons.filter(l => l.date === day);   // newest first
+  if (ls.length === 1) return ls[0].text.replace(/->/g, "→");
+  const items = ls.map(l => l.items || parseLegacy(l.text)), all = items.flat();
+  const res = all.filter(i => i.kind === "results"), sum = f => res.reduce((t, i) => t + i[f], 0);
+  const prefix = (ls[0].text.match(/^(.*?)\s*Graded/) || ["", ""])[1];
+  const out = [`${prefix} Graded ${sum("n")}: ${sum("w")}-${sum("l")}-${sum("p")}, ${fmtU(sum("pl"))}.`.trim()];
+  const wt = new Map();                                    // net move per weight across the day's runs
+  for (const it of items.slice().reverse().flat()) if (it.kind === "weight") {
+    const e = wt.get(it.feature) || { name: it.name, old: it.old }; e.new = it.new; wt.set(it.feature, e);
+  }
+  const top = [...wt.values()].sort((a, b) => Math.abs(b.new - b.old) - Math.abs(a.new - a.old))[0];
+  const f3 = v => (v >= 0 ? "+" : "") + (+v).toFixed(3);
+  if (top && Math.abs(top.new - top.old) > 0.004) out.push(`Trusting ${top.name} ${top.new > top.old ? "more" : "less"} now (weight ${f3(top.old)} → ${f3(top.new)}).`);
+  for (const [kind, end] of [["cold", "Sizing it down."], ["hot", "Leaning in."]]) {
+    const sp = items.flat().find(i => i.kind === kind);   // newest run's spot is the current one
+    if (sp) out.push(`${kind === "cold" ? "Cold" : "Hot"} spot: ${sp.key} (${sp.w}-${sp.l}, ${sp.pl >= 0 ? "+" : ""}${(+sp.pl).toFixed(1)}u). ${end}`);
+  }
+  return out.join(" ");
+}
 function parseLegacy(text) {
   const out = [], t = text.replace(/->/g, "→");
   let m = t.match(/Graded (\d+): (\d+)-(\d+)-(\d+), ([+-]?[\d.]+)u/);
@@ -919,7 +941,7 @@ function renderHouse(k) {
       </div>
       <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
-        <div class="card"><h2>${room.res}</h2>${br.lessons[0] ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(br.lessons[0].text)}</div>` : ""}
+        <div class="card"><h2>${room.res}</h2>${br.lessons[0] ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(dayTakeaway(br))}</div>` : ""}
           ${lastResults.length ? lastResults.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u<div class="sub">${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${p.result}">${p.result}</span><div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div></div></div>`).join("") : '<div class="empty">No graded results yet. Tonight’s games get graded overnight.</div>'}</div>
         <div class="card"><h2>Running Units</h2><div id="${k}-chart"></div></div>
       </div>

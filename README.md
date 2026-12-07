@@ -113,9 +113,10 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
   on his card.
 
 Lines come from ESPN (DraftKings) and Action Network's board for that date. Games ESPN
-hasn't priced yet take their line from Action Network. For **women's college basketball only**, a game
-no sportsbook has priced takes its line from **Kalshi** (fee included in the price, only sides with real
-size on offer); those picks carry a green **Kalshi** tag on the card. See ODDS_POLICY.md.
+hasn't priced yet take their line from Action Network. **Kalshi** is one more book in every league: its
+game-line prices (fee included, only sides with real size on offer) compete with the sportsbooks', and a game
+no sportsbook has priced yet (often women's college basketball) can take its line from Kalshi. Picks priced on
+Kalshi carry a green **Kalshi** tag on the card. No futures, from anyone. See ODDS_POLICY.md.
 
 If Marty already posted more picks for a date than Joey and Kok have, he withdraws his weakest CS2
 picks that haven't started (void, no units) so he can still make his call with all three cards equal.

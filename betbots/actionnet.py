@@ -17,7 +17,8 @@ PAGES = {
     "EPL": "soccer", "LALIGA": "soccer", "SERIEA": "soccer", "BUNDESLIGA": "soccer",
     "LIGUE1": "soccer", "UCL": "soccer", "MLS": "soccer",
 }
-# Not sportsbooks you can bet at a posted price: consensus/opening lines, prediction markets.
+# Skipped here: consensus/opening lines (not a book), and exchange prices shown without their fee or size.
+# Kalshi is read directly from Kalshi instead (fee included, size checked; see kalshi.py).
 NOT_BOOKS = ("consensus", "open", "polymarket", "kalshi", "novig", "prophetx", "sporttrade")
 _cache = {}
 # For a future date the odds page can't be asked for that day, so we read the same scoreboard data the page is

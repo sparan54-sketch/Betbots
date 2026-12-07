@@ -222,7 +222,7 @@ def gather_slate(now, hours):
     lo, hi = now + timedelta(minutes=10), now + timedelta(hours=hours)
     games = [g for g in games if g["state"] == "pre" and lo <= espn.parse_time(g["start"]) <= hi]
     # games ESPN hasn't priced yet get their line from Action Network, or are left out
-    # women's college games no sportsbook has priced can take their board from Kalshi (NCAAW only)
+    # a game no sportsbook has priced (mostly women's college basketball) can take its board from Kalshi
     return [g for g in games if g["markets"] or pricing.board_from_actionnet(g) or pricing.board_from_kalshi(g)]
 
 

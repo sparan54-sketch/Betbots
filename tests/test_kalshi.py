@@ -26,8 +26,24 @@ ESPN = {"league": "NCAAW", "source": "espn", "start": "2026-12-08T00:00Z",
         "away": {"name": "Kent State Golden Flashes", "location": "Kent State", "short": "Kent State"}}
 
 
-def fake_read(market):
-    return {**BOOK, "markets": GAME[market]}
+NBA = {"ML": [mk("KXNBAGAME-26DEC07LACLAL-LAC", "Los Angeles C wins", "Los Angeles C", 0.45, 0.42),
+              mk("KXNBAGAME-26DEC07LACLAL-LAL", "Los Angeles L wins", "Los Angeles L", 0.57, 0.54)],
+       "SPREAD": [], "TOTAL": []}
+EPL = {"ML": [mk("KXEPLGAME-26DEC07CFCAVL-CFC", "Chelsea wins", "Chelsea", 0.50, 0.47),
+              mk("KXEPLGAME-26DEC07CFCAVL-AVL", "Aston Villa wins", "Aston Villa", 0.28, 0.25),
+              mk("KXEPLGAME-26DEC07CFCAVL-TIE", "Tie is the result", "Tie", 0.26, 0.22)],
+       "SPREAD": [mk("KXEPLSPREAD-26DEC07CFCAVL-CFC2", "Chelsea wins by more than 1.5 goals?",
+                     "Chelsea wins by more than 1.5 goals", 0.25, 0.22, strike=1.5)],
+       "TOTAL": []}
+BY = {"NCAAWB": GAME, "NBA": NBA, "EPL": EPL}
+
+
+def fake_read(ticker):
+    for prefix, book in BY.items():
+        for market, kind in kalshi.KINDS.items():
+            if ticker == f"KX{prefix}{kind}":
+                return {**BOOK, "markets": book[market]}
+    return None
 
 
 class Prices(unittest.TestCase):
@@ -70,9 +86,43 @@ class Board(unittest.TestCase):
         with mock.patch.object(kalshi, "read", side_effect=fake_read):
             self.assertIsNone(kalshi.board(other, date(2026, 12, 7)))
 
-    def test_only_womens_college_games_and_verified_like_any_book(self):
+    def test_same_city_teams_by_nickname_letter(self):
+        game = {"league": "NBA", "source": "espn", "start": "2026-12-08T03:30Z",
+                "home": {"name": "Los Angeles Lakers", "location": "Los Angeles", "short": "Lakers"},
+                "away": {"name": "LA Clippers", "location": "LA", "short": "Clippers"}}
         with mock.patch.object(kalshi, "read", side_effect=fake_read):
-            self.assertFalse(pricing.board_from_kalshi({**ESPN, "league": "NCAAB"}))
+            q = {x["side"]: x["price"] for x in kalshi.quotes(game, date(2026, 12, 7)) if x["market"] == "ML"}
+        self.assertEqual(q, {"home": kalshi.american(0.57), "away": kalshi.american(0.45)})
+
+    def test_soccer_draw_and_more_than_spreads(self):
+        game = {"league": "EPL", "source": "espn", "start": "2026-12-07T17:30Z",
+                "home": {"name": "Chelsea", "location": "Chelsea", "short": "Chelsea"},
+                "away": {"name": "Aston Villa", "location": "Aston Villa", "short": "Aston Villa"}}
+        with mock.patch.object(kalshi, "read", side_effect=fake_read):
+            qs = kalshi.quotes(game, date(2026, 12, 7))
+        self.assertIn(("ML", "draw"), {(q["market"], q["side"]) for q in qs})
+        self.assertIn(("SPREAD", "home", -1.5), {(q["market"], q["side"], q["line"]) for q in qs})
+        self.assertIn(("SPREAD", "away", 1.5), {(q["market"], q["side"], q["line"]) for q in qs})
+
+    def test_kalshi_competes_with_sportsbooks(self):
+        game = {**ESPN, "event_id": "1", "markets": {("ML", "away"): {"price": 200, "line": None},
+                                                     ("ML", "home"): {"price": -250, "line": None}}}
+        with mock.patch.object(kalshi, "read", side_effect=fake_read), \
+                mock.patch.object(pricing, "an_page", return_value=None):
+            quotes = pricing.gather(game)
+        self.assertEqual({q["book"] for q in quotes}, {"DraftKings", "Kalshi"})
+        c = {"market": "ML", "side": "away", "line": None, "fair": 0.3, "team": "Kent State Golden Flashes",
+             "pick": "Kent State Golden Flashes ML"}
+        v, _ = pricing.verify(c, quotes)
+        self.assertEqual(v["book"], "Kalshi")                   # +218 beats DraftKings' +200
+        quotes.append({"book": "bet365 NJ", "market": "ML", "side": "away", "price": 190, "line": None,
+                       "source_url": "u", "source_name": "Action Network", "fetched_from": "u", "read_at": "t"})
+        v, _ = pricing.verify(c, quotes)
+        self.assertEqual(v["book"], "bet365 NJ")                # bet365/Stake still come first
+
+    def test_board_when_no_sportsbook_and_verified_like_any_book(self):
+        with mock.patch.object(kalshi, "read", side_effect=fake_read):
+            self.assertFalse(pricing.board_from_kalshi({**ESPN, "league": "CS2"}))
             g = dict(ESPN)
             self.assertTrue(pricing.board_from_kalshi(g))
         self.assertEqual(g["lines_from"], "Kalshi")

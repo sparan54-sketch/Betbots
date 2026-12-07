@@ -4,7 +4,8 @@ For each candidate side we gather quotes from the pages we actually read:
   - Action Network odds page (many named books: bet365, Stake, DraftKings, FanDuel, BetMGM, ...); for a
     game on a later ET date, the scoreboard data behind that page, asked for that date
   - ESPN odds (DraftKings)
-  - Kalshi, for a women's college basketball game no sportsbook has priced (exchange price + fee, see kalshi.py)
+  - Kalshi, for every league it lists: game winner, spread and total contracts at their tradable ask plus
+    Kalshi's fee (see kalshi.py). It competes like any other book, and can be the board when no sportsbook has the game
 Then:
   1. Prefer bet365 or Stake. Otherwise take the best price shown, and record which book it was.
   2. Record the source URL and the time the line was read.
@@ -102,9 +103,9 @@ def board_from_actionnet(game):
 
 
 def board_from_kalshi(game):
-    """A women's college basketball game no sportsbook has priced: take the board from Kalshi (exchange prices
-    with the fee included, see kalshi.py). Only NCAAW, and only when ESPN and Action Network have nothing."""
-    if game.get("league") != "NCAAW" or game.get("source") != "espn" or game.get("historical"):
+    """A game no sportsbook has priced (most often women's college basketball): take the board from Kalshi's main
+    lines (exchange prices with the fee included, see kalshi.py), any league Kalshi lists."""
+    if game.get("source") != "espn" or game.get("historical") or game.get("league") not in kalshi.LEAGUES:
         return False
     b = kalshi.board(game, espn.parse_time(game["start"]).astimezone(ET).date())
     if not b:
@@ -112,6 +113,13 @@ def board_from_kalshi(game):
     game.update(markets=b["markets"], lines_from="Kalshi", board_book=kalshi.BOOK, kalshi_quotes=b["quotes"],
                 fetched_from=b["fetched_from"], read_at=b["read_at"])
     return True
+
+
+def kalshi_quotes(game):
+    if "kalshi_quotes" not in game:
+        game["kalshi_quotes"] = kalshi.quotes(game, espn.parse_time(game["start"]).astimezone(ET).date()) \
+            if game.get("league") in kalshi.LEAGUES else []
+    return game["kalshi_quotes"]
 
 
 def gather(game):
@@ -131,6 +139,7 @@ def gather(game):
             for q in g["quotes"]:
                 quotes.append({**q, "source_url": page["url"], "source_name": "Action Network",
                                "fetched_from": page.get("fetched_from", page["url"]), "read_at": page["read_at"]})
+        quotes += kalshi_quotes(game)            # Kalshi is one more book in the comparison
     return quotes
 
 

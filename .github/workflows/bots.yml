@@ -2,13 +2,12 @@ name: Bet bots
 
 on:
   schedule:
-    # Nightly run at 10pm ET: grade + write-ups, then tomorrow's cards (Joey and Kok first, then Marty
-    # and his Joey-vs-Kok call). Cron is UTC, so it fires at both 02:02 and 03:02 UTC and the job only
-    # proceeds when it's 10pm-11:59pm in New York (handles EST/EDT). A second hit the same night just
-    # re-grades: tomorrow is already carded.
-    - cron: "2 2,3 * * *"
-    # Overnight grading sweep, after late West Coast games finish (09:17 UTC = 4:17am ET).
-    - cron: "17 9 * * *"
+    # One daily run at 2am ET for all four bots: grade yesterday's picks, write up the results and update
+    # each brain, then post today's cards (Joey and Kok first, then Chode, then Marty and his Joey-vs-Kok
+    # call). Cron is UTC, so it fires at 06:03 and 07:03 UTC and the job only proceeds once it's 2am in
+    # New York (handles EST/EDT; 2am-5:59am accepted in case GitHub starts the job late). A second hit
+    # the same morning just re-grades: today is already carded.
+    - cron: "3 6,7 * * *"
   workflow_dispatch:
     inputs:
       command:
@@ -37,11 +36,10 @@ jobs:
         id: cmd
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT";
-          elif [ "${{ github.event.schedule }}" = "17 9 * * *" ]; then echo "c=grade" >> "$GITHUB_OUTPUT";
           else
             h=$(TZ=America/New_York date +%H)
-            if [ "$h" = "22" ] || [ "$h" = "23" ]; then echo "c=nightly --date $(TZ=America/New_York date -d tomorrow +%F)" >> "$GITHUB_OUTPUT";
-            else echo "Not 10pm in New York yet ($h:xx ET); skipping"; echo "c=skip" >> "$GITHUB_OUTPUT"; fi
+            if [ "$h" -ge 2 ] && [ "$h" -le 5 ]; then echo "c=nightly --date $(TZ=America/New_York date +%F)" >> "$GITHUB_OUTPUT";
+            else echo "Not 2am in New York yet ($h:xx ET); skipping"; echo "c=skip" >> "$GITHUB_OUTPUT"; fi
           fi
       - name: Run bots
         if: steps.cmd.outputs.c != 'skip'

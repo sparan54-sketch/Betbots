@@ -85,7 +85,7 @@ Requires Python 3.10+ and no packages.
 
 ```bash
 python -m betbots picks --dry-run    # see today's card without saving
-python -m betbots nightly            # grade, write lessons, then post tomorrow's cards (the 10pm run)
+python -m betbots nightly --date 2026-12-08  # grade, write lessons, then post that day's cards (the 2am run)
 python -m betbots daily              # grade finished bets, then make today's picks
 python -m betbots grade              # grade only
 python -m betbots backtest --start 2026-11-22 --end 2026-12-05 --data-dir docs/backtest
@@ -97,19 +97,20 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
 
 ## Schedule (GitHub Actions)
 
-`.github/workflows/bots.yml` runs two jobs:
+`.github/workflows/bots.yml` runs once a day:
 
-- **Nightly run, 10pm ET** (`python -m betbots nightly`): every bot grades its finished bets and writes
-  its lessons, then Joey Chestnut Bot and Kok Gobler Bot post **tomorrow's** cards. Marty Diamond Bot
-  goes last: his CS2 picks and wildcards, then his Joey-vs-Kok call, made from the cards Joey and Kok
-  just posted. Cron is UTC, so it fires at 02:02 and 03:02 UTC and only runs when it's 10pm-11:59pm in
-  New York (EST or EDT). GitHub can start scheduled jobs a few minutes late.
-- **Overnight grading:** `17 9 * * *` (UTC, 4:17am ET). Settles games that were still going at 10pm
-  and writes those lessons.
+- **Daily run, 2am ET** (`python -m betbots nightly --date <today>`): all four bots grade yesterday's
+  bets and write their lessons (the brains learn from the wins and losses), then post **today's** cards.
+  Joey Chestnut Bot and Kok Gobler Bot pick first, then Chode City Bot (his Kok Fade needs Kok's card),
+  then Marty Diamond Bot: his CS2 picks and wildcards, then his Joey-vs-Kok call, made from the cards
+  Joey and Kok just posted. Everyone posts in the same run, so nobody has to withdraw picks to keep the
+  cards equal. Cron is UTC, so it fires at 06:03 and 07:03 UTC and only runs once it's 2am in New York
+  (EST or EDT; 2am-5:59am accepted in case GitHub starts the job late). A second hit the same morning
+  only re-grades. A game still going at 2am is graded the next morning.
 
-Tomorrow's lines come from ESPN (DraftKings) and Action Network's board for that date. Games ESPN
+Lines come from ESPN (DraftKings) and Action Network's board for that date. Games ESPN
 hasn't priced yet take their line from Action Network. Some lines (often women's college basketball)
-aren't posted until game day, so a night-before card can be smaller, and every card is cut to match.
+aren't posted until game day, so an early-morning card can be smaller, and every card is cut to match.
 
 If Marty already posted more picks for a date than Joey and Kok have, he withdraws his weakest CS2
 picks that haven't started (void, no units) so he can still make his call with all three cards equal.

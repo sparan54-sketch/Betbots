@@ -74,10 +74,10 @@ given, and the notes under each one explain how the code enforces it.
   - The bot posts only verified plays. If there are fewer than 5, the announcement says so and
     lists how many plays were dropped and why.
 
-## Lines for tomorrow's games
+## Lines for a future date
 
-The nightly run (10pm ET) cards the next ET date. Action Network's odds page only shows the current day,
-so for a later date the bots read the same scoreboard data that page is built from, asked for that date
+The daily run (2am ET) cards the current ET date. Action Network's odds page only shows the current day,
+so when a card is made for a later date (`--date`) the bots read the same scoreboard data that page is built from, asked for that date
 (`api.actionnetwork.com/web/v2/scoreboard/<league>?date=YYYYMMDD`), for DraftKings, FanDuel, BetMGM,
 BetRivers, Fanatics, bet365 and Stake. The source URL recorded is the league's odds page; the URL actually
 read is recorded too. If ESPN has the game but no DraftKings line yet, the board line (and the opening

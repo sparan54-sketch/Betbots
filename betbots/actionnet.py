@@ -20,11 +20,64 @@ PAGES = {
 # Not sportsbooks you can bet at a posted price: consensus/opening lines, prediction markets.
 NOT_BOOKS = ("consensus", "open", "polymarket", "kalshi", "novig", "prophetx", "sporttrade")
 _cache = {}
+# For a future date the odds page can't be asked for that day, so we read the same scoreboard data the page is
+# built from (Action Network's v2 scoreboard, by ET date) for these books. Names are Action Network's own.
+API = "https://api.actionnetwork.com/web/v2/scoreboard"
+BOOKS = {"15": "Consensus", "30": "Open", "68": "DK NJ", "69": "FanDuel NJ", "71": "BetRivers NJ",
+         "75": "BetMGM NJ", "79": "bet365 NJ", "2988": "Fanatics NJ", "4455": "Stake"}
 
 
 def page_url(league):
     slug = PAGES.get(league)
     return f"https://www.actionnetwork.com/{slug}/odds" if slug else None
+
+
+def read_date(league, day):
+    """Odds for one ET date (YYYYMMDD) from the scoreboard data behind the odds page. Same shape as read_page;
+    'url' is the odds page a person opens (pick the date there), 'fetched_from' is what the bot read."""
+    page = page_url(league)
+    if not page:
+        return None
+    api = f"{API}/{PAGES[league]}?period=game&bookIds={','.join(BOOKS)}&date={day}"
+    if api in _cache:
+        return _cache[api]
+    try:
+        req = urllib.request.Request(api, headers={"User-Agent": UA, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.load(r)
+        read_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    except Exception as e:
+        print(f"  ! Action Network {api}: {e}")
+        _cache[api] = None
+        return None
+    out = {"url": page, "fetched_from": api, "read_at": read_at, "games": _games(data, BOOKS)}
+    _cache[api] = out
+    return out
+
+
+def _games(scoreboard, books):
+    games = []
+    for g in (scoreboard or {}).get("games", []):
+        teams = {t["id"]: t for t in g.get("teams", [])}
+        home, away = teams.get(g.get("home_team_id")), teams.get(g.get("away_team_id"))
+        if not home or not away:
+            continue
+        quotes, opens = [], []
+        for book_id, mk in (g.get("markets") or {}).items():
+            book = books.get(str(book_id), str(book_id))
+            is_open = book.lower().startswith("open")
+            if any(book.lower().startswith(x) for x in NOT_BOOKS) and not is_open:
+                continue
+            for mtype, market in (("moneyline", "ML"), ("spread", "SPREAD"), ("total", "TOTAL")):
+                for o in (mk.get("event") or {}).get(mtype) or []:
+                    if o.get("is_live") or o.get("odds") is None:
+                        continue
+                    (opens if is_open else quotes).append({"book": book, "market": market, "side": o.get("side"),
+                                                           "price": int(o["odds"]), "line": o.get("value")})
+        games.append({"status": g.get("status"), "start": g.get("start_time"),
+                      "home": home.get("full_name"), "away": away.get("full_name"), "quotes": quotes,
+                      "opens": opens})
+    return games
 
 
 def read_page(league):
@@ -46,26 +99,8 @@ def read_page(league):
         _cache[url] = None
         return None
     books = {str(k): (v.get("display_name") or str(k)) for k, v in (pp.get("allBooks") or {}).items()}
-    games = []
-    for g in (pp.get("scoreboardResponse") or {}).get("games", []):
-        teams = {t["id"]: t for t in g.get("teams", [])}
-        home, away = teams.get(g.get("home_team_id")), teams.get(g.get("away_team_id"))
-        if not home or not away:
-            continue
-        quotes = []
-        for book_id, mk in (g.get("markets") or {}).items():
-            book = books.get(str(book_id), str(book_id))
-            if any(book.lower().startswith(x) for x in NOT_BOOKS):
-                continue
-            for mtype, market in (("moneyline", "ML"), ("spread", "SPREAD"), ("total", "TOTAL")):
-                for o in (mk.get("event") or {}).get(mtype) or []:
-                    if o.get("is_live") or o.get("odds") is None:
-                        continue
-                    quotes.append({"book": book, "market": market, "side": o.get("side"),
-                                   "price": int(o["odds"]), "line": o.get("value")})
-        games.append({"status": g.get("status"), "start": g.get("start_time"),
-                      "home": home.get("full_name"), "away": away.get("full_name"), "quotes": quotes})
-    out = {"url": url, "read_at": read_at, "games": games}
+    games = _games(pp.get("scoreboardResponse"), books)
+    out = {"url": url, "fetched_from": url, "read_at": read_at, "games": games}
     _cache[url] = out
     return out
 

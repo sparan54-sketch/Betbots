@@ -229,6 +229,26 @@ class Matchup(unittest.TestCase):
         self.assertEqual([p["market"] for p in cards["marty"]], ["H2H"])
         self.assertEqual(len(states["marty"]["picks"]), 5)
 
+    def test_big_early_card_withdraws_weakest_unstarted_cs2_to_make_the_call(self):
+        ranked = {"joey": [row(i) for i in range(5)], "kok": [row(100 + i) for i in range(6)]}
+        states = self.states()
+        posted = [card_row("marty", 200 + i) for i in range(6)]
+        later = (NOW + timedelta(hours=5)).isoformat()
+        for i, p in enumerate(posted):
+            p.update(start=later, ev=0.10 - i * 0.01, wildcard=i >= 4)
+        posted[0]["start"] = (NOW - timedelta(hours=1)).isoformat()   # already started: never withdrawn
+        posted[0]["ev"] = -1
+        states["marty"]["picks"] = list(posted)
+        with mock.patch.object(engine, "choose", side_effect=lambda bot, st, g, *a: ranked[bot.slug]), \
+                mock.patch.object(engine.BOTS["joey"], "reasoning", return_value="r"), \
+                mock.patch.object(engine.BOTS["kok"], "reasoning", return_value="r"):
+            cards = engine.make_cards(states, [], NOW, posted=posted)
+        self.assertEqual([p["market"] for p in cards["marty"]], ["H2H"])
+        gone = [p["id"] for p in posted if p.get("withdrawn")]
+        self.assertEqual(gone, ["marty-202", "marty-203"])        # weakest unstarted CS2, wildcards kept
+        self.assertTrue(all(p["result"] == "void" and p["pl"] == 0 for p in posted if p.get("withdrawn")))
+        self.assertEqual(sum(1 for p in states["marty"]["picks"] if not p.get("withdrawn")), 5)  # = Joey's 5
+
     def test_call_is_fixed_and_built_from_posted_cards(self):
         cards, _ = self.make((5, 5, 6))
         call = cards["marty"][-1]

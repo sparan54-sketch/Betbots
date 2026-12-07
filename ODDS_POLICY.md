@@ -74,6 +74,16 @@ given, and the notes under each one explain how the code enforces it.
   - The bot posts only verified plays. If there are fewer than 5, the announcement says so and
     lists how many plays were dropped and why.
 
+## Lines for tomorrow's games
+
+The nightly run (10pm ET) cards the next ET date. Action Network's odds page only shows the current day,
+so for a later date the bots read the same scoreboard data that page is built from, asked for that date
+(`api.actionnetwork.com/web/v2/scoreboard/<league>?date=YYYYMMDD`), for DraftKings, FanDuel, BetMGM,
+BetRivers, Fanatics, bet365 and Stake. The source URL recorded is the league's odds page; the URL actually
+read is recorded too. If ESPN has the game but no DraftKings line yet, the board line (and the opening
+line, for line movement) is taken from Action Network, and the pick is still priced and verified from the
+Action Network quotes under the rules above.
+
 ## 1a. The one exception: Marty's Joey-vs-Kok call
 
 - Each day Marty makes one pick on which bot, Joey or Kok, wins more units on that day's card.
@@ -94,5 +104,8 @@ given, and the notes under each one explain how the code enforces it.
     4 plays (2 CS2 + 2 wildcards; the Dec 7, 2026 card went up as 4 CS2 before wildcards existed and
     had its 2 wildcards added after). When Joey and Kok card that day, their cards are cut to his count plus the call, and
     the call is added to his card.
+  - Marty always makes his call once Joey and Kok have carded. If his early card is already too big for
+    that, he withdraws his weakest CS2 picks that haven't started (voided, no units, shown as withdrawn)
+    until the cards can be equal. Wildcards and games already started are never withdrawn.
   - A card is never padded to match the other bot.
   - If that leaves fewer than 5, both announcements say why.

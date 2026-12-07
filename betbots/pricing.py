@@ -1,7 +1,8 @@
 """ODDS SOURCE policy (see ODDS_POLICY.md). Every candidate must carry a verified, read-from-page price.
 
 For each candidate side we gather quotes from the pages we actually read:
-  - Action Network odds page (many named books: bet365, Stake, DraftKings, FanDuel, BetMGM, ...)
+  - Action Network odds page (many named books: bet365, Stake, DraftKings, FanDuel, BetMGM, ...); for a
+    game on a later ET date, the scoreboard data behind that page, asked for that date
   - ESPN odds (DraftKings)
 Then:
   1. Prefer bet365 or Stake. Otherwise take the best price shown, and record which book it was.
@@ -11,7 +12,12 @@ Then:
   4. No verified price -> drop. Odds are never estimated.
   5. The -175..+1000 range is checked against the price actually recorded.
 """
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
 from . import actionnet, espn
+
+ET = ZoneInfo("America/New_York")
 from .odds import implied, in_range, no_vig
 
 PREFERRED = ("bet365", "stake")
@@ -38,21 +44,58 @@ def _opposite(market, side):
     return {"home": "away", "away": "home", "over": "under", "under": "over"}.get(side)
 
 
+def an_page(game):
+    """The Action Network odds for this game's ET date (the live page for today, the dated board otherwise)."""
+    day = espn.parse_time(game["start"]).astimezone(ET).strftime("%Y%m%d")
+    today = datetime.now(timezone.utc).astimezone(ET).strftime("%Y%m%d")
+    return actionnet.read_page(game["league"]) if day == today else actionnet.read_date(game["league"], day)
+
+
+BOARD_BOOKS = ("dk", "draftkings", "bet365", "fanduel", "betmgm", "betrivers", "fanatics", "stake")
+
+
+def board_from_actionnet(game):
+    """ESPN lists the game but has no DraftKings line yet (common the night before). Build the board line from
+    Action Network instead: one book's two-way prices (DraftKings first) and Action Network's opening line.
+    Every pick on such a game is still priced and verified from the Action Network quotes in gather()."""
+    page = an_page(game)
+    g = actionnet.match(page, game, espn.parse_time) if page else None
+    if not g:
+        return False
+    for pref in BOARD_BOOKS:
+        mine = [q for q in g["quotes"] if q["book"].lower().startswith(pref)]
+        if mine:
+            break
+    else:
+        return False
+    opens = {(q["market"], q["side"]): q for q in g.get("opens") or []}
+    m = {}
+    for q in mine:
+        o = opens.get((q["market"], q["side"])) or {}
+        m[(q["market"], q["side"])] = {"price": q["price"], "line": q["line"], "open_price": o.get("price"),
+                                        "open_line": o.get("line")}
+    if not m:
+        return False
+    game.update(markets=m, lines_from="Action Network", board_book=mine[0]["book"],
+                fetched_from=page.get("fetched_from", page["url"]), read_at=page["read_at"])
+    return True
+
+
 def gather(game):
     """All verified quotes for a game: list of dicts with book/market/side/price/line/source info."""
     quotes = []
     for (market, side), q in (game.get("markets") or {}).items():
-        if game["source"] == "espn":
+        if game["source"] == "espn" and not game.get("lines_from"):  # ESPN's own DraftKings line
             quotes.append({"book": "DraftKings", "market": market, "side": side, "price": q["price"],
                            "line": q["line"], "source_url": espn_page(game), "source_name": "ESPN",
                            "fetched_from": game.get("fetched_from"), "read_at": game.get("read_at")})
     if game["source"] == "espn" and not game.get("historical"):
-        page = actionnet.read_page(game["league"])
+        page = an_page(game)
         g = actionnet.match(page, game, espn.parse_time)
         if g:
             for q in g["quotes"]:
                 quotes.append({**q, "source_url": page["url"], "source_name": "Action Network",
-                               "fetched_from": page["url"], "read_at": page["read_at"]})
+                               "fetched_from": page.get("fetched_from", page["url"]), "read_at": page["read_at"]})
     return quotes
 
 

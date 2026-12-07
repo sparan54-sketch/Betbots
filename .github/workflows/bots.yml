@@ -2,9 +2,11 @@ name: Bet bots
 
 on:
   schedule:
-    # Pick announcements. Times are UTC. Change this to your own time:
-    # 16:13 UTC = 11:13am ET (EST) / 12:13pm ET (EDT).
-    - cron: "13 16 * * *"
+    # Nightly run at 10pm ET: grade + write-ups, then tomorrow's cards (Joey and Kok first, then Marty
+    # and his Joey-vs-Kok call). Cron is UTC, so it fires at both 02:02 and 03:02 UTC and the job only
+    # proceeds when it's 10pm-11:59pm in New York (handles EST/EDT). A second hit the same night just
+    # re-grades: tomorrow is already carded.
+    - cron: "2 2,3 * * *"
     # Overnight grading sweep, after late West Coast games finish (09:17 UTC = 4:17am ET).
     - cron: "17 9 * * *"
   workflow_dispatch:
@@ -12,8 +14,8 @@ on:
       command:
         description: "What to run"
         type: choice
-        options: [daily, picks, grade]
-        default: daily
+        options: [nightly, daily, picks, grade]
+        default: nightly
 
 permissions:
   contents: write
@@ -36,16 +38,22 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event.schedule }}" = "17 9 * * *" ]; then echo "c=grade" >> "$GITHUB_OUTPUT";
-          else echo "c=daily" >> "$GITHUB_OUTPUT"; fi
+          else
+            h=$(TZ=America/New_York date +%H)
+            if [ "$h" = "22" ] || [ "$h" = "23" ]; then echo "c=nightly --date $(TZ=America/New_York date -d tomorrow +%F)" >> "$GITHUB_OUTPUT";
+            else echo "Not 10pm in New York yet ($h:xx ET); skipping"; echo "c=skip" >> "$GITHUB_OUTPUT"; fi
+          fi
       - name: Run bots
+        if: steps.cmd.outputs.c != 'skip'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}  # optional: posts announcements
         run: python -m betbots ${{ steps.cmd.outputs.c }}
       - name: Commit ledgers
+        if: steps.cmd.outputs.c != 'skip'
         run: |
           git config user.name "betbots"
           git config user.email "betbots@users.noreply.github.com"
           git add docs/data
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "bots: ${{ steps.cmd.outputs.c }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "bots: ${{ steps.cmd.outputs.c }} ($(date -u +%Y-%m-%dT%H:%MZ))"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1

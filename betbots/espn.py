@@ -176,8 +176,9 @@ def parse_event(league, ev, odds_obj=None):
     }
 
 
-def slate(date_strs, leagues=None):
-    """Upcoming games with lines for the given ESPN date strings (YYYYMMDD)."""
+def slate(date_strs, leagues=None, unpriced=False):
+    """Upcoming games with lines for the given ESPN date strings (YYYYMMDD). With `unpriced`, games ESPN has
+    no line for yet are kept too (markets None) so their line can be read from Action Network."""
     out, seen = [], set()
     for lg in leagues or LEAGUES:
         for d in date_strs:
@@ -191,7 +192,7 @@ def slate(date_strs, leagues=None):
                 g = parse_event(lg, ev)
                 if g:
                     g.update(fetched_from=scoreboard_url(lg, d), read_at=read_at)
-                if g and g["markets"] and g["event_id"] not in seen:
+                if g and (g["markets"] or unpriced) and g["event_id"] not in seen:
                     seen.add(g["event_id"])
                     out.append(g)
     return out

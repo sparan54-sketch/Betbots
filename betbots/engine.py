@@ -36,6 +36,8 @@ def save(bot, st, data_dir, now):
     st.pop("_equalized", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
+    for k in ("_withdrawn", "_no_call", "_card_total"):
+        st.pop(k, None)
     st["updated"] = now.isoformat()
     st["summary"] = summarize(st["picks"])
     os.makedirs(data_dir, exist_ok=True)
@@ -216,9 +218,11 @@ def reflect(bot, st, newly, now, before=None):
 def gather_slate(now, hours):
     local = now.astimezone(ET)
     dates = sorted({(local + timedelta(days=i)).strftime("%Y%m%d") for i in range(0, 1 + hours // 24 + 1)})
-    games = espn.slate(dates)
+    games = espn.slate(dates, unpriced=True)
     lo, hi = now + timedelta(minutes=10), now + timedelta(hours=hours)
-    return [g for g in games if g["state"] == "pre" and lo <= espn.parse_time(g["start"]) <= hi]
+    games = [g for g in games if g["state"] == "pre" and lo <= espn.parse_time(g["start"]) <= hi]
+    # games ESPN hasn't priced yet get their line from Action Network, or are left out
+    return [g for g in games if g["markets"] or pricing.board_from_actionnet(g)]
 
 
 def verified_candidates(games, taken):
@@ -318,12 +322,29 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None):
         st, bot = states["marty"], BOTS["marty"]
         wants_call = n >= 1 and out["joey"] and out["kok"]
         if posted:
-            # his picks are already public; the call goes on only if that keeps the cards equal
-            wants_call = wants_call and n == len(posted) + 1
-            if n < len(posted):
-                print(f"  ! Marty posted {len(posted)} early but Joey/Kok only have {n}; posted picks stand")
+            # His picks are already public. He always makes his call once Joey and Kok have carded; if his early
+            # card leaves no room for it, he withdraws his weakest CS2 plays that haven't started (voided, never
+            # graded) so all three cards stay equal. Wildcards and started games are never withdrawn.
+            live = [p for p in posted if not p.get("withdrawn")]
+            need = len(live) - (n - 1)
+            if wants_call and need > 0:
+                spare = sorted([p for p in live if not p.get("wildcard") and p["market"] != "H2H"
+                                and espn.parse_time(p["start"]) > now + timedelta(minutes=10)],
+                               key=lambda p: (p.get("ev") or 0, p.get("units") or 0))
+                if len(spare) >= need:
+                    for p in spare[:need]:
+                        p.update(result="void", pl=0.0, withdrawn=True,
+                                 final="Withdrawn before start so all three cards stay equal")
+                    st["_withdrawn"] = spare[:need]
+                    live = [p for p in live if not p.get("withdrawn")]
+            wants_call = wants_call and n == len(live) + 1
+            if not wants_call:
+                st["_no_call"] = (f"No Joey-vs-Kok call today: Joey and Kok have {n} pick(s) and Marty's posted "
+                                  f"card can't be cut to make room, so cards stay as equal as they can.")
+                print(f"  ! {st['_no_call']}")
             call = [bot.matchup(out, states, st["brain"], now, label)] if wants_call else []
             out["marty"] = record(bot, st, call, now, label)
+            st["_card_total"] = len(live) + len(call)
             return out
         regular = bot.cut(chosen["marty"], max(0, n - 1))
         st["_equalized"] = len(chosen["marty"]) > max(0, n - 1)
@@ -344,7 +365,7 @@ def announcement(bot, picks, st):
             " [fixed house line]" if p.get("market") == "H2H" else ""
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
-    if bot.focus_leagues and picks:
+    if bot.focus_leagues and picks and "_card_total" not in st:
         fb = sum(1 for p in picks if p.get("fallback"))
         hh = sum(1 for p in picks if p.get("market") == "H2H")
         wc = sum(1 for p in picks if p.get("wildcard"))
@@ -352,6 +373,15 @@ def announcement(bot, picks, st):
                      + (f", {wc} wildcard" if wc else "") + (f", {hh} Joey-vs-Kok call" if hh else "") + "._")
         if st.get("_cs2_note"):
             lines.append(f"_{st['_cs2_note']}_")
+    for p in st.get("_withdrawn") or []:
+        lines.append(f"- ~~{p['pick']} {fmt(p['price'])}~~ withdrawn before start (void, no units) so all three "
+                     f"cards stay equal.")
+    if st.get("_no_call"):
+        lines.append(f"_{st['_no_call']}_")
+    if "_card_total" in st:
+        lines.append(f"_Marty's card for the day: {st['_card_total']} picks, matching Joey and Kok._"
+                     if not st.get("_no_call") else f"_Marty's card for the day: {st['_card_total']} picks._")
+        return "\n".join(lines)
     if st.get("_early"):
         lines.append("_Posted early: the Joey-vs-Kok call (fixed -110, 2u) joins this card once Joey's and Kok's "
                      "cards are up. Every bot posts the same number of picks._")
@@ -404,12 +434,27 @@ def cmd_grade(data_dir, now=None):
         save(bot, st, data_dir, now)
 
 
-def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False):
+def day_window(day, now):
+    """(hours to look ahead, start-time filter) for one ET calendar date."""
+    lo = datetime(day.year, day.month, day.day, tzinfo=ET).astimezone(timezone.utc)
+    hi = lo + timedelta(days=1)
+    hours = max(1, int((hi - now).total_seconds() // 3600) + 1)
+    return hours, (lambda t: max(lo, now) <= espn.parse_time(t) < hi)
+
+
+def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None):
+    """Make the day's cards. With `day` (an ET date) the cards are for that date's games only, so the nightly
+    run can post tomorrow's cards. Joey and Kok pick first; Marty's Joey-vs-Kok call is made from their cards."""
     now = now or datetime.now(timezone.utc)
+    within = None
+    if day:
+        hours, within = day_window(day, now)
     games = gather_slate(now, hours)
-    print(f"Slate: {len(games)} games with lines in the next {hours}h "
-          f"({', '.join(sorted({g['league'] for g in games}))})")
-    today = now.astimezone(ET).strftime("%Y-%m-%d")
+    if within:
+        games = [g for g in games if within(g["start"])]
+    print(f"Slate: {len(games)} games with lines " + (f"on {day}" if day else f"in the next {hours}h")
+          + f" ({', '.join(sorted({g['league'] for g in games}))})")
+    today = day.strftime("%Y-%m-%d") if day else now.astimezone(ET).strftime("%Y-%m-%d")
     states = {b.slug: load(b, data_dir) for b in BOTS.values()}
     done = {s for s, st in states.items() if any(p["date"] == today for p in st["picks"])}
     early = [p for p in states.get("marty", {}).get("picks", []) if p["date"] == today]
@@ -424,12 +469,14 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False):
     cs2 = None
     if "marty" in active and not needs_call:
         cc, cd, note = cs2_candidates(now, hours)
+        if within:
+            cc = [c for c in cc if within(c["start"])]
         print(f"CS2 (Duel): {len(cc)} verified, gradeable sides"
               + (f"; {note}" if note else "") + (f"; dropped {cd}" if cd else ""))
         if note:
             states["marty"]["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
         cs2 = (cc, cd)
-    cards = make_cards(active, games, now, cs2=cs2, posted=early if needs_call else None)
+    cards = make_cards(active, games, now, label=today, cs2=cs2, posted=early if needs_call else None)
     _publish(active, cards, data_dir, now, dry)
 
 
@@ -437,7 +484,7 @@ def _publish(active, cards, data_dir, now, dry):
     posts = {}
     for slug, st in active.items():
         bot, picks = BOTS[slug], cards[slug]
-        if len(picks) < bot.min_picks and not st.get("_early") and not (slug == "marty" and any(p["market"] == "H2H" for p in picks)):
+        if len(picks) < bot.min_picks and not st.get("_early") and "_card_total" not in st and not (slug == "marty" and any(p["market"] == "H2H" for p in picks)):
             print(f"  ! {bot.name} only {len(picks)} verified plays; drops: {st.get('_drops')}")
         posts[slug] = announcement(bot, picks, st)
         print("\n" + posts[slug] + "\n")
@@ -460,10 +507,7 @@ def cmd_early(data_dir, day, now=None, dry=False):
     if existing and any(p.get("wildcard") or p["market"] == "H2H" for p in existing):
         print(f"Marty already has a card for {label}")
         return
-    lo = datetime(day.year, day.month, day.day, tzinfo=ET).astimezone(timezone.utc)
-    hi = lo + timedelta(days=1)
-    hours = max(1, int((hi - now).total_seconds() // 3600) + 1)
-    within = lambda t: max(lo, now) <= espn.parse_time(t) < hi
+    hours, within = day_window(day, now)
     games = [g for g in gather_slate(now, hours) if within(g["start"])]
     cc, cd, note = cs2_candidates(now, hours)
     cc = [c for c in cc if within(c["start"])]

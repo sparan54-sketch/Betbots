@@ -2,7 +2,7 @@
 import math
 
 from .espn import POINT_VALUE, win_pct
-from .odds import implied, in_range, no_vig, odds_bucket
+from .odds import MAX_ODDS, MIN_ODDS, implied, in_range, no_vig, odds_bucket
 
 FEATURES = ["move", "rec", "dog", "home", "over", "long"]
 # "sharp" (money % vs ticket %, reverse line movement) is filled in from Action Network's public betting data
@@ -34,7 +34,7 @@ def record_prob(game, side):
     return 1 / (1 + math.exp(-lg))
 
 
-def candidates(game):
+def candidates(game, lo=MIN_ODDS, hi=MAX_ODDS):
     mk = game.get("markets") or {}
     fam = game["family"]
     pv_spread, pv_total = POINT_VALUE.get(fam, (0.03, 0.01))
@@ -51,7 +51,7 @@ def candidates(game):
         for i, side in enumerate(present):
             q = mk[(market, side)]
             price = q["price"]
-            if not in_range(price):
+            if not in_range(price, lo, hi):
                 continue
             # line movement, expressed as win-probability shift toward this side
             move = 0.0

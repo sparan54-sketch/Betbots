@@ -19,7 +19,7 @@ import math
 import random
 
 from . import brain as B
-from .odds import fmt, profit_per_unit
+from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
 DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
@@ -41,6 +41,8 @@ class Persona:
     focus_leagues = ()
     exclude_leagues = ()  # leagues this bot never bets
     show_fallback = True  # False: fallback picks are still tracked, but never labelled as such in posts
+    odds_range = (MIN_ODDS, MAX_ODDS)  # checked on the price actually recorded, after the book is chosen
+    prop_fallback = False  # Kok: NHL shots props are the first fallback when his specialty is thin
 
     def fit(self, cand):
         return 1.0
@@ -80,15 +82,23 @@ class Persona:
             r["fallback"] = False
         if len(chosen) >= self.min_picks:
             return chosen
-        # not enough specialty plays: top up to the daily minimum from other sports, ranked after them
-        rest = [r for r in rows if r["league"] not in self.focus_leagues]
-        extra = self._fill(rest, recent, chosen, target=self.min_picks)
-        for r in extra:
-            r["fallback"] = True
-        return chosen + extra
+        # not enough specialty plays: top up to the daily minimum from the fallback tiers, in order, ranked after them
+        for tier in self.fallback_tiers([r for r in rows if r["league"] not in self.focus_leagues]):
+            if len(chosen) >= self.min_picks:
+                break
+            extra = self._fill(tier, recent, chosen, target=self.min_picks)
+            for r in extra:
+                r["fallback"] = True
+            chosen = chosen + extra
+        return chosen
+
+    def fallback_tiers(self, rest):
+        """Non-specialty plays, grouped in the order they may fill the card."""
+        return [rest]
 
     def _fill(self, rows, recent, already, capped=True, target=None):
         chosen, games, per_league = [], {r["event_id"] for r in already}, {}
+        players = {r["player"] for r in already if r.get("player")}  # props: one per player as well as per game
         positive = sum(1 for r in rows if r["score"] > 0)
         if target is None:
             target = max(self.min_picks, min(self.max_picks, positive))
@@ -97,7 +107,7 @@ class Persona:
             for r in rows:
                 if len(chosen) >= target:
                     break
-                if r["event_id"] in games:
+                if r["event_id"] in games or (r.get("player") and r["player"] in players):
                     continue
                 if strict and per_league.get(r["league"], 0) >= self.max_per_league:
                     continue
@@ -105,6 +115,8 @@ class Persona:
                 r["units"] = self.stake(r, r["prob"], r["ev"], r["seg_mult"], recent)
                 chosen.append(r)
                 games.add(r["event_id"])
+                if r.get("player"):
+                    players.add(r["player"])
                 per_league[r["league"]] = per_league.get(r["league"], 0) + 1
         return chosen
 
@@ -192,12 +204,15 @@ class KokGobler(Persona):
     name = "Kok Gobler Bot"
     nickname = "Kok Bot"
     tagline = "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd."
-    style = ("Women's college basketball specialist. Bets only NCAAW, and falls back to other sports only when "
-             "there aren't 5 verified NCAAW plays that day. Contrarian dog hunter: free to bet anything from "
-             "-175 to +1000, usually lands on +150 to +350 underdogs, fades steam to buy the inflated price, "
-             "looks for dogs whose record beats the market's view, and presses the bet on a heater.")
+    style = ("Women's college basketball specialist. Bets NCAAW first, every time. When the women's board is thin "
+             "(fewer than 5 verified NCAAW plays), he falls back to NHL player shots on goal over/unders, and only "
+             "then to his other sports. Contrarian dog hunter: bets from -250 to +250, leans toward plus-money "
+             "underdogs, fades steam to buy the inflated price, looks for dogs whose record beats the market's "
+             "view, and presses the bet on a heater.")
     focus_leagues = ("NCAAW",)
     show_fallback = False
+    odds_range = (-250, 250)
+    prop_fallback = True
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
     min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dear diary:"
@@ -209,7 +224,11 @@ class KokGobler(Persona):
     def fit(self, c):
         a = c["price"]
         f = 0.35 if a < 0 else 0.9 if a < 150 else 1.2 if a <= 350 else 0.85 if a <= 500 else 0.6
-        return f * {"ML": 1.1, "SPREAD": 0.85, "TOTAL": 1.0}[c["market"]]
+        return f * {"ML": 1.1, "SPREAD": 0.85, "TOTAL": 1.0, "SHOTS": 1.0}.get(c["market"], 1.0)
+
+    def fallback_tiers(self, rest):
+        # NHL shots props first, then the other sports he already covers
+        return [[r for r in rest if r["market"] == "SHOTS"], [r for r in rest if r["market"] != "SHOTS"]]
 
     def stake(self, c, prob, ev, mult, recent):
         u = (1 + ev * 5) * mult ** 0.5
@@ -225,6 +244,13 @@ class KokGobler(Persona):
         return max(1.0, min(3.0, round(u * 2) / 2))
 
     def flavor(self, r, rnd):
+        if r["market"] == "SHOTS":
+            name = r["player"].split()[-1]
+            if r["side"] == "over":
+                return rnd.choice([f"{name} shoots like he's got a reservation to make. I'm counting every puck.",
+                                   f"Volume, darling. {name} doesn't do shy."])
+            return rnd.choice([f"Everyone thinks {name} is lighting up the net tonight. Bless their hearts.",
+                               f"{name} under the number. Sometimes the quiet ones are quiet."])
         if r["features"]["move"] <= -0.3:
             return rnd.choice(["The herd stampeded the other way and left this price on the clearance rack. I'm shopping.",
                                "Everyone piled on the other side. Cute. I'll take the discount."])

@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 from . import actionnet, espn, kalshi
 
 ET = ZoneInfo("America/New_York")
-from .odds import implied, in_range, no_vig
+from .odds import MAX_ODDS, MIN_ODDS, fmt, implied, in_range, no_vig
 
 PREFERRED = ("bet365", "stake")
 ESPN_PAGES = {"NFL": "nfl", "NCAAF": "college-football", "NBA": "nba", "WNBA": "wnba",
@@ -155,8 +155,8 @@ def pick_text(c, line):
     return f"{c['team']} ML" if c["market"] == "ML" else f"{c['team']} {line:+g}"
 
 
-def verify(c, quotes):
-    """Return (verified candidate, None) or (None, reason)."""
+def verify(c, quotes, lo=MIN_ODDS, hi=MAX_ODDS):
+    """Return (verified candidate, None) or (None, reason). lo..hi is the bot's odds range."""
     mine = [q for q in quotes if q["market"] == c["market"] and q["side"] == c["side"]
             and q.get("price") is not None and q.get("source_url") and q.get("read_at")]
     if not mine:
@@ -193,8 +193,8 @@ def verify(c, quotes):
     elif not _same_line(best["line"], c["line"]):
         return None, "no two-way price at the recorded line"
     # 5. range check on what we actually recorded
-    if not in_range(best["price"]):
-        return None, "recorded price outside -175..+1000"
+    if not in_range(best["price"], lo, hi):
+        return None, f"recorded price outside {fmt(lo)}..{fmt(hi)}"
     v = dict(c)
     v.update(price=best["price"], line=best["line"], implied=round(implied(best["price"]), 4), fair=round(fair, 4),
              book=best["book"], source_name=best["source_name"], source_url=best["source_url"],

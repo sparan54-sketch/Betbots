@@ -6,9 +6,9 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bo3, duel, espn, pricing
+from . import altlines, bo3, duel, espn, pricing, props
 from .features import candidates
-from .odds import fmt, profit_per_unit
+from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
 
 ET = ZoneInfo("America/New_York")
@@ -43,7 +43,7 @@ def save(bot, st, data_dir, now):
     st.pop("_equalized", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
-    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note"):
+    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
@@ -91,6 +91,8 @@ def grade_pick(p, home, away):
 def fetch_result(p):
     if p["source"] == "duel":
         return bo3.result(p)
+    if p.get("market") == "SHOTS":   # Kok's NHL shots props: the player's shots on goal from ESPN's box score
+        return props.result(p)
     return espn.result(p["league"], p["event_id"])
 
 
@@ -243,16 +245,17 @@ def gather_slate(now, hours):
     return [g for g in games if g["markets"] or pricing.board_from_actionnet(g) or pricing.board_from_kalshi(g)]
 
 
-def verified_candidates(games, taken):
-    """Every candidate side, priced from a page we actually read. Returns (candidates, drop reasons)."""
+def verified_candidates(games, taken, lo=MIN_ODDS, hi=MAX_ODDS):
+    """Every candidate side, priced from a page we actually read, inside the bot's odds range lo..hi.
+    Returns (candidates, drop reasons)."""
     out, drops = [], {}
     for g in games:
         if g["event_id"] in taken:
             continue
         quotes = pricing.gather(g)
         pub, page = pricing.public(g)
-        for c in candidates(g):
-            v, why = pricing.verify(c, quotes)
+        for c in candidates(g, lo, hi):
+            v, why = pricing.verify(c, quotes, lo, hi)
             if v:
                 p = pub.get(f"{v['market']}|{v['side']}")
                 if p:
@@ -289,7 +292,18 @@ def choose(bot, st, games, extra=None):
     """A bot's ranked, verified selections (best first). Nothing is recorded yet.
     `extra` is a list of already-verified candidates (Marty's CS2 board) and their drop reasons."""
     taken = {p["event_id"] for p in st["picks"]}
-    cands, drops = verified_candidates(games, taken)
+    lo, hi = bot.odds_range
+    cands, drops = verified_candidates(games, taken, lo, hi)
+    st.pop("_props_note", None)
+    if bot.prop_fallback and len({c["event_id"] for c in cands if c["league"] in bot.focus_leagues}) < bot.min_picks:
+        # Kok: fewer than 5 verified NCAAW plays, so price NHL shots props before any other sport
+        pc, pd, note = props.candidates(games, taken, lo, hi)
+        cands += pc
+        for k, v in pd.items():
+            drops[f"NHL shots: {k}"] = drops.get(f"NHL shots: {k}", 0) + v
+        if note:
+            st["_props_note"] = note
+            print(f"  {note}")
     if extra:
         ec, ed = extra
         cands += [c for c in ec if c["event_id"] not in taken]
@@ -311,7 +325,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt"):
+                  "tag", "public", "faded", "alt", "player"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,

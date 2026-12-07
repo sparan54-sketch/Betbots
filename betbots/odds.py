@@ -64,8 +64,9 @@ def no_vig(prices):
     return [r / s for r in raw]
 
 
-def in_range(a):
-    return a is not None and MIN_ODDS <= a <= MAX_ODDS and not (-100 < a < 100)
+def in_range(a, lo=MIN_ODDS, hi=MAX_ODDS):
+    """Is a recorded price inside a bot's range? Default -175..+1000; Kok Gobler Bot uses -250..+250."""
+    return a is not None and lo <= a <= hi and not (-100 < a < 100)
 
 
 def fmt(a):
@@ -82,6 +83,8 @@ def sigmoid(x):
 
 
 def odds_bucket(a):
+    if a < -175:
+        return "heavy fav (-250 to -176)"
     if a <= -150:
         return "big fav (-175 to -150)"
     if a < 0:

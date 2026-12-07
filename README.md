@@ -2,7 +2,8 @@
 
 Four independent sports-betting bots with their own personalities, picking styles and memories.
 Each bot posts **at least 5 wagers a day**: Joey and Kok from the major sports, Marty from
-Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000**. A dashboard
+Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
+**-250 to +250**). A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
 > Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not affiliated with any real
@@ -14,15 +15,23 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 |---|---|---|---|
 | Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party |
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant | CS2-obsessed stats nerd |
-| Sports | All covered sports except women's college basketball and CS2 | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Every slot except the Joey-vs-Kok call goes to CS2; falls back to other sports (tagged "fallback") only when there aren't enough verified CS2 plays |
+| Sports | All covered sports except women's college basketball and CS2 | **Women's college basketball (NCAAW) first.** When there aren't 5 verified NCAAW plays that day he falls back, in order, to **NHL player shots on goal over/unders**, then to his other sports. Fallback picks are tracked as fallback in his data but never labelled that way in his posts or on his tab | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Every slot except the Joey-vs-Kok call goes to CS2; falls back to other sports (tagged "fallback") only when there aren't enough verified CS2 plays |
 | Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side | **Stats first.** Prices every match against bo3.gg world ranks and each team's last 10 series |
-| Price zone | -175 to +400, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 | Mostly -150 to +220; longshots capped at 1.5u |
+| Price zone | -175 to +400, mostly spreads and short moneylines | **-250 to +250** (his range only), leaning to plus-money underdogs | Mostly -150 to +220; longshots capped at 1.5u |
 | Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins | 1-3u by edge; caps at 2u when tilted |
 | Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
-| Picks/day | 5-7, max 3 per league | 5-7, all NCAAW when possible | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
+| Picks/day | 5-7, max 3 per league | 5-7: NCAAW first, then NHL shots props, then other sports | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
 
 **Equal cards:** all four bots always post the same number of picks. Marty's count includes his
 call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
+
+**Kok's NHL shots props:** priced from The Odds API (`player_shots_on_goal`, per game, US books), only on days
+NCAAW comes up short. A prop pick reads like "Cale Makar Over 3.5 shots" with the NHL chip. One prop per player
+and no two picks on the same game. It's graded from the player's shots on goal (the "S" column) in ESPN's NHL box
+score; if he doesn't play, the pick is void. Props have their own memory segments ("Market: NHL player shots",
+over vs under, odds) and don't move the signal weights he uses for women's hoops. With no `ODDS_API_KEY` or no
+reachable API, no props are added and he falls straight back to his other sports. Chode's Kok Fade skips props
+(it fades game lines only); Marty's Joey-vs-Kok call reads Kok's card as posted.
 
 ### Chode City Bot, "The Couch" (tab: Chode City Bot)
 

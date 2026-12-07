@@ -92,9 +92,11 @@ given, and the notes under each one explain how the code enforces it.
 - **If you cannot find a verified price for a play, drop it. Never estimate odds.**
   - A play with no quote that has a source URL and a read time is dropped (`no verified price`).
 
-- **Re-check the -175 to +1000 range against the price you actually recorded.**
+- **Re-check the bot's odds range against the price you actually recorded.**
+  - Joey Chestnut Bot, Marty Diamond Bot and Chode City Bot: **-175 to +1000**.
+  - Kok Gobler Bot: **-250 to +250** (his only). Stakes stay 1u-3u.
   - The range check runs on the final recorded price after the book is chosen, not on the
-    screening line.
+    screening line. If the preferred book's price is outside the range, the play is dropped.
 
 - **If you can't find enough verified plays to make 5, make fewer and say why. Do not pad with
   unverified picks.**
@@ -110,6 +112,30 @@ BetRivers, Fanatics, bet365 and Stake. The source URL recorded is the league's o
 read is recorded too. If ESPN has the game but no DraftKings line yet, the board line (and the opening
 line, for line movement) is taken from Action Network, and the pick is still priced and verified from the
 Action Network quotes under the rules above.
+
+## Kok's fallback order and NHL shots props
+
+- **Order:** every verified NCAAW play ranks first. Only when NCAAW gives fewer than 5 verified plays that day does
+  Kok price **NHL player shots on goal over/unders** ("Player Total Shots O/U") for that day's NHL games. Only if
+  he's still short does he use his other sports. Fallback picks are tracked as `fallback` in `docs/data/kok.json`
+  but never labelled "fallback" in his posts or on his tab.
+- **Source:** The Odds API (`api.the-odds-api.com/v4/sports/icehockey_nhl/events/<id>/odds`, market
+  `player_shots_on_goal`, region `us`), read game by game in that run (1 credit per game). The key is read from
+  `ODDS_API_KEY` (a GitHub Actions secret for the daily run) and sent in the `x-api-key` header, so it never appears
+  in a URL, log or ledger. Each game must match the ESPN game by both team names and start time.
+- **Which line and book:** per player, the line most books post with both an over and an under. bet365 or Stake
+  if either posts it (neither is in The Odds API's US region today), otherwise the best price at that line. The
+  book, the API URL read (`source_url` and `fetched_from`), the read time and every book seen are recorded. The fair
+  probability is that book's own over/under at that line with the vig removed. Never estimated.
+- **Range:** Kok's -250..+250, checked on the recorded price.
+- **One prop per player, and never two picks on the same game.**
+- **Grading:** the player's shots on goal from ESPN's NHL box score for that game (the skater column `S`; ESPN's
+  `SOG` column isn't filled in). Over/under against the line; a whole-number line can push. If the player doesn't
+  play (not in the box score, or marked did-not-play), or the game is postponed or cancelled, the pick is void.
+- **If there's no verified price source** (no key, API down, no props posted) **or no gradeable box score**, no
+  props are added and Kok falls back to his other sports. The run log says why.
+- **Memory:** props learn only in their own segments (`Market: NHL player shots`, `NHL shots: Over/Under`,
+  `NHL shots odds: <bucket>`); they don't move the signal weights Kok uses for NCAAW.
 
 ## Joey's alt-line trial
 
@@ -142,6 +168,7 @@ Action Network quotes under the rules above.
 
 - Every special play is a normal verified bet under these rules: real price, recorded book, source URL and
   read time, -175..+1000, one bet per game.
+- The Kok Fade only fades Kok's game lines (moneyline, spread, total); his NHL shots props are skipped.
 - **Kok Fade:** the opposite side of Kok's worst pick, at its own verified price. If that exact side is out of
   range, the fade is the best in-range play on the same game that goes against Kok's side, and the write-up
   says so.

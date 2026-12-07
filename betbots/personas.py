@@ -425,7 +425,7 @@ class ChodeCity(Persona):
     prior = {"move": 0.45, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.0, "long": -0.2, "sharp": 0.5}
     feature_names = {"sharp": "sharp money (money % vs tickets %)"}
     min_picks, max_picks, max_per_league = 5, 7, 3
-    lesson_prefix = "Couch notes:"
+    lesson_prefix = "Chode notes:"
     SPECIAL = ("philly scummer", "kok fade", "public fade", "home dog")
     intros = ["*cracks a beer*", "Pause the game, this is important.", "Hand me the remote.", "*belly scratch*",
               "I've been on this couch since Thursday and here's what I know.", "Listen up, nerds."]

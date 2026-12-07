@@ -1442,13 +1442,13 @@ function renderChode() {
 </div>
       </div>
       <div class="card" style="margin-top:18px"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
-        <tbody><tr class="cc"><td class="who"><b>${esc(b.bot.name)}</b><small>${esc(b.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
+        <tbody><tr class="cc"><td class="who"><b>${esc(b.bot.name)}</b></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
         <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
         <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr></tbody></table></div>
         <div class="sub" style="margin-top:8px">${open.length} open · ${s.voids} voided · ${s.risked.toFixed(1)}u risked</div></div>
       <div class="grid2">
         <div class="card"><h2>Running Units</h2><div id="chode-chart"></div></div>
-        <div class="card"><h2>Couch Notes</h2>${lessonDays(br)}</div>
+        <div class="card"><h2>Chode Notes</h2>${lessonDays(br)}</div>
       </div>
       <div class="grid2">
         <div class="card"><h2>The Brain (what's left of it)</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>

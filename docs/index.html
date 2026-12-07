@@ -745,7 +745,7 @@ function billboard(k, b) {
   const c = latestCard(b);
   const rows = c.picks.length ? c.picks.map(p => `<div class="row">${leagueChip(p)}<span class="p">${esc(p.pick)}${fbTag(p, k)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`).join("")
     : `<div class="empty">No card posted yet.</div>`;
-  const title = k === "joey" ? "The Don's Card" : "Kok Bot's Picks";
+  const title = k === "joey" ? "Joey Chestnut's Picks" : "Kok Bot's Picks";
   const board = `<div class="board">${k === "kok" ? '<div class="spot"></div>' : ""}<h3>${title}</h3><div class="date">${esc(dayLabel(c.date))}</div><div class="rows">${rows}</div></div>`;
   return k === "joey" ? `<div class="board-wrap">${board}${jetSkis()}</div>`
     : `<div class="board-wrap"><div class="bcol">${board}<div class="legs"><span></span><span></span></div></div>${scarecrow()}</div>`;

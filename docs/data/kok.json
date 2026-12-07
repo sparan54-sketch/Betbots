@@ -2,7 +2,7 @@
  "bot": {
   "slug": "kok",
   "name": "Kok Gobler Bot",
-  "nickname": "Mother",
+  "nickname": "Kok Bot",
   "tagline": "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd.",
   "style": "Women's college basketball specialist. Bets only NCAAW, and falls back to other sports only when there aren't 5 verified NCAAW plays that day. Contrarian dog hunter: free to bet anything from -175 to +1000, usually lands on +150 to +350 underdogs, fades steam to buy the inflated price, looks for dogs whose record beats the market's view, and presses the bet on a heater.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
@@ -67,7 +67,7 @@
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Mother has spoken. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Canisius Golden Griffins ML +175 (36.4% implied, 34.9% no-vig). Opened +130; market has shifted 6.2% away from this side. Records say Canisius Golden Griffins is undervalued by ~23.1%. My number: 42.0% to cash, EV +15.5% per unit. Slay or lay, babe.",
+   "reasoning": "Kok Bot has spoken. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Canisius Golden Griffins ML +175 (36.4% implied, 34.9% no-vig). Opened +130; market has shifted 6.2% away from this side. Records say Canisius Golden Griffins is undervalued by ~23.1%. My number: 42.0% to cash, EV +15.5% per unit. Slay or lay, babe.",
    "final": "Mount St. Mary's Mountaineers 68, Canisius Golden Griffins 65",
    "graded_at": "2026-12-06T22:45:54.874380+00:00"
   },
@@ -251,7 +251,7 @@
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Mother has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. bet365 NJ has Fairfield Stags ML +235 (29.8% implied, 28.6% no-vig). Opened +260; market has shifted 2.4% toward this side. Records say Fairfield Stags is undervalued by ~32.9%. My number: 35.1% to cash, EV +17.6% per unit. Serve.",
+   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. bet365 NJ has Fairfield Stags ML +235 (29.8% implied, 28.6% no-vig). Opened +260; market has shifted 2.4% toward this side. Records say Fairfield Stags is undervalued by ~32.9%. My number: 35.1% to cash, EV +17.6% per unit. Serve.",
    "final": "Fairfield Stags 60, Merrimack Warriors 67",
    "graded_at": "2026-12-06T22:45:54.874380+00:00"
   },
@@ -437,7 +437,7 @@
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Mother has spoken. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Tennessee Titans ML +165 (37.7% implied, 36.1% no-vig). Opened -102; market has shifted 12.8% away from this side. Records say Tennessee Titans is undervalued by ~2.6%. My number: 43.2% to cash, EV +14.4% per unit. Kisses.",
+   "reasoning": "Kok Bot has spoken. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Tennessee Titans ML +165 (37.7% implied, 36.1% no-vig). Opened -102; market has shifted 12.8% away from this side. Records say Tennessee Titans is undervalued by ~2.6%. My number: 43.2% to cash, EV +14.4% per unit. Kisses.",
    "final": "Washington Commanders 20, Tennessee Titans 27",
    "graded_at": "2026-12-06T22:45:54.874380+00:00"
   }

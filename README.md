@@ -10,7 +10,7 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 
 ## The bots
 
-| | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Mother" | Marty Diamond Bot, "The Spreadsheet" |
+| | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Kok Bot" | Marty Diamond Bot, "The Spreadsheet" |
 |---|---|---|---|
 | Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party |
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant | CS2-obsessed stats nerd |

@@ -667,7 +667,7 @@ function billboard(k, b) {
   const c = latestCard(b);
   const rows = c.picks.length ? c.picks.map(p => `<div class="row"><span class="p">${esc(p.pick)}${p.fallback ? ' <small class="fbtag">fallback</small>' : ""}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`).join("")
     : `<div class="empty">No card posted yet.</div>`;
-  const title = k === "joey" ? "The Don's Card" : "Mother's Picks";
+  const title = k === "joey" ? "The Don's Card" : "Kok Bot's Picks";
   const board = `<div class="board">${k === "kok" ? '<div class="spot"></div>' : ""}<h3>${title}</h3><div class="date">${esc(dayLabel(c.date))}</div><div class="rows">${rows}</div></div>`;
   return k === "joey" ? `<div class="board-wrap">${board}${jetSkis()}</div>`
     : `<div class="board-wrap"><div class="bcol">${board}<div class="legs"><span></span><span></span></div></div>${scarecrow()}</div>`;
@@ -700,7 +700,7 @@ function jetSkis() {
       hairBack: '<path d="M8 26 q16 4 14 26 q-6 -10 -12 -14z" fill="#e8c15a"/>', hairFront: '<path d="M-13 32 q2 -16 14 -15 q12 0 12 14 q-10 -9 -26 1z" fill="#e8c15a"/>' })}
   </svg>`;
 }
-// a raggedy scarecrow (with a feather boa, it's Mother's field) standing by the sign
+// a raggedy scarecrow (with a feather boa, it's Kok Bot's field) standing by the sign
 function scarecrow() {
   return `<svg class="scare" viewBox="0 0 140 240" aria-hidden="true"><g class="sway-s">
     <rect x="66" y="58" width="8" height="182" fill="#6b4a2b"/><rect x="8" y="98" width="124" height="7" fill="#7a5532"/>
@@ -835,7 +835,7 @@ function renderHouse(k) {
   const lastResults = lastGradedDay ? graded(b.picks).filter(p => p.date === lastGradedDay.d) : [];
   const title = k === "joey" ? ["The “U” Boulevard", "Estate of Joey Chestnut Bot · Miami"] : ["Chiquito Kok Drive", "Home of Kok Gobler Bot · Middle of Nowhere"];
   const room = k === "joey" ? { card: "Today's Card — Inside the Estate", res: "Last Night's Results", brain: "The Study: What Joey Has Learned", lessons: "Notes to the Family", log: "The Ledger" }
-    : { card: "Today's Card — Inside the Trailer", res: "Last Night's Results", brain: "The Brain: What Mother Has Learned", lessons: "Dear Diary", log: "The Receipts" };
+    : { card: "Today's Card — Inside the Trailer", res: "Last Night's Results", brain: "The Brain: What Kok Bot Has Learned", lessons: "Dear Diary", log: "The Receipts" };
   el.innerHTML = `
     <div class="scene">${k === "joey" ? joeyScene(md) : kokScene(md)}
       <div class="scene-title"><b>${title[0]}</b><span>${title[1]}</span></div>
@@ -851,7 +851,7 @@ function renderHouse(k) {
       </div>
       <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${card.picks.length ? card.picks.map(pickCard).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
-        <div class="card"><h2>${room.res}</h2>${br.lessons[0] ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Mother"} took from it:</b> ${esc(br.lessons[0].text)}</div>` : ""}
+        <div class="card"><h2>${room.res}</h2>${br.lessons[0] ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(br.lessons[0].text)}</div>` : ""}
           ${lastResults.length ? lastResults.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u<div class="sub">${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${p.result}">${p.result}</span><div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div></div></div>`).join("") : '<div class="empty">No graded results yet. Tonight’s games get graded overnight.</div>'}</div>
         <div class="card"><h2>Running Units</h2><div id="${k}-chart"></div></div>
       </div>

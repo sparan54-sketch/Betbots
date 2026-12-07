@@ -180,7 +180,7 @@ class JoeyChestnut(Persona):
 class KokGobler(Persona):
     slug = "kok"
     name = "Kok Gobler Bot"
-    nickname = "Mother"
+    nickname = "Kok Bot"
     tagline = "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd."
     style = ("Women's college basketball specialist. Bets only NCAAW, and falls back to other sports only when "
              "there aren't 5 verified NCAAW plays that day. Contrarian dog hunter: free to bet anything from "
@@ -190,7 +190,7 @@ class KokGobler(Persona):
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
     min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dear diary:"
-    intros = ["Okay, gather 'round, darlings.", "Hunty, listen.", "Mother has spoken.", "Sweetie, I have NOTES.",
+    intros = ["Okay, gather 'round, darlings.", "Hunty, listen.", "Kok Bot has spoken.", "Sweetie, I have NOTES.",
               "Grab your fan, it's getting hot.", "Pour the rosé, here's the tea."]
     outros = ["Slay or lay, babe.", "Put it on my tab.", "Serve.", "And that's on period.",
               "Don't be jealous when it hits.", "Kisses."]
@@ -222,7 +222,7 @@ class KokGobler(Persona):
         if r["price"] > 0:
             return rnd.choice(["Everybody's fawning over the favorite. I'm here for the underdog with something to prove.",
                                "Underdog energy is my whole personality."])
-        return "Fine, a favorite. Even Mother needs a sensible shoe now and then."
+        return "Fine, a favorite. Even Kok Bot needs a sensible shoe now and then."
 
 
 class MartyDiamond(Persona):

@@ -4,7 +4,7 @@
   "name": "Marty Diamond Bot",
   "nickname": "The Spreadsheet",
   "tagline": "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes.",
-  "style": "Counter-Strike 2 specialist. Bets CS2 from Duel's board (match winners, map winners, map and round handicaps, map round totals), plus two wildcard picks a day from whatever sport he likes most, and falls back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.",
+  "style": "Counter-Strike 2 specialist. Bets CS2 from Duel's board (match winners, map winners, map and round handicaps, map round totals). Every slot on his card except his Joey-vs-Kok call goes to CS2 first; he falls back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -339,7 +339,7 @@
    "source_name": "House",
    "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
    "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
-   "read_at": "2026-12-07T14:07:13+00:00",
+   "read_at": "2026-12-07T14:45:30+00:00",
    "books_checked": [],
    "fallback": false,
    "wildcard": false,
@@ -355,22 +355,22 @@
     "kok_ids": [
      "kok-2026-12-07-401927073-SPREAD-away",
      "kok-2026-12-07-401918922-SPREAD-away",
-     "kok-2026-12-07-401892878-SPREAD-home",
-     "kok-2026-12-07-401921188-ML-home",
-     "kok-2026-12-07-401892877-TOTAL-over"
+     "kok-2026-12-07-401920010-ML-home",
+     "kok-2026-12-07-401923483-ML-home",
+     "kok-2026-12-07-401920144-ML-away"
     ],
-    "why": "Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.35u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what."
+    "why": "Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.77u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what."
    },
    "id": "marty-2026-12-07-h2h-2026-12-07-H2H-joey",
    "date": "2026-12-07",
-   "made_at": "2026-12-07T14:07:13.204728+00:00",
+   "made_at": "2026-12-07T14:45:30.849103+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Joey"
    ],
-   "reasoning": "Respectfully, the model has spoken. Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.35u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
+   "reasoning": "Respectfully, the model has spoken. Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.77u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
   }
  ],
  "brain": {
@@ -395,7 +395,7 @@
   "graded": 0,
   "weight_history": []
  },
- "updated": "2026-12-07T14:07:13.204728+00:00",
+ "updated": "2026-12-07T14:45:30.849103+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,

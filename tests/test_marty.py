@@ -94,31 +94,22 @@ class MartySelection(unittest.TestCase):
     def brain(self):
         return B.new_brain(BOTS["marty"].prior)
 
-    def test_cs2_core_plus_two_wildcards(self):
+    def test_cs2_fills_every_slot_but_the_call(self):
         picks = BOTS["marty"].select([cs(i) for i in range(8)] + [nba(i) for i in range(6)], self.brain(), [])
-        core = [p for p in picks if not p.get("wildcard")]
-        wild = [p for p in picks if p.get("wildcard")]
-        self.assertEqual(len(wild), 2)                      # two favourite plays from any sport
-        self.assertTrue(2 <= len(core) <= 4)               # slots saved for 2 wildcards + the call
-        self.assertTrue(all(p["league"] == "CS2" and not p["fallback"] for p in core))
-        self.assertFalse(any(p["fallback"] for p in wild))
+        self.assertTrue(4 <= len(picks) <= 6)                # one slot saved for the call
+        self.assertTrue(all(p["league"] == "CS2" and not p["fallback"] for p in picks))
+        self.assertFalse(any(p.get("wildcard") for p in picks))
         self.assertEqual(len({p["event_id"] for p in picks}), len(picks))
 
-    def test_fallback_tops_up_core_and_is_tagged(self):
-        picks = BOTS["marty"].select([cs(0)] + [nba(i) for i in range(6)], self.brain(), [])
+    def test_fallback_only_when_cs2_runs_short(self):
+        picks = BOTS["marty"].select([cs(0), cs(1)] + [nba(i) for i in range(6)], self.brain(), [])
         self.assertEqual(len(picks), 4)
-        self.assertEqual([(p["league"], p["fallback"], bool(p.get("wildcard"))) for p in picks[:2]],
-                         [("CS2", False, False), ("NBA", True, False)])
-        self.assertTrue(all(p.get("wildcard") for p in picks[2:]))
+        self.assertEqual([(p["league"], p["fallback"]) for p in picks],
+                         [("CS2", False), ("CS2", False), ("NBA", True), ("NBA", True)])
 
-    def test_wildcards_can_be_any_sport(self):
-        picks = BOTS["marty"].select([cs(i) for i in range(2)] + [nba(i) for i in range(6)], self.brain(), [])
-        self.assertEqual([p["league"] for p in picks if p.get("wildcard")], ["NBA", "NBA"])
-
-    def test_equal_cards_cut_keeps_wildcards(self):
-        ranked = [{"event_id": i, "wildcard": i >= 4} for i in range(6)]
-        kept = BOTS["marty"].cut(ranked, 4)
-        self.assertEqual([r["event_id"] for r in kept], [0, 1, 4, 5])
+    def test_equal_cards_cut_drops_fallback_first(self):
+        ranked = [{"event_id": i, "fallback": i in (1, 2)} for i in range(6)]
+        self.assertEqual([r["event_id"] for r in BOTS["marty"].cut(ranked, 4)], [0, 3, 4, 5])
         self.assertEqual([r["event_id"] for r in BOTS["joey"].cut(ranked, 4)], [0, 1, 2, 3])
 
     def test_segments_and_signal(self):

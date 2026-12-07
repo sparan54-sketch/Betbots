@@ -14,15 +14,15 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 |---|---|---|---|
 | Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party |
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant | CS2-obsessed stats nerd |
-| Sports | All covered sports except women's college basketball and CS2 | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Plus **2 wildcard picks a day** from whatever sport he likes most (tagged "wildcard"). Falls back to other sports (tagged "fallback") when there aren't enough verified CS2 plays |
+| Sports | All covered sports except women's college basketball and CS2 | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Every slot except the Joey-vs-Kok call goes to CS2; falls back to other sports (tagged "fallback") only when there aren't enough verified CS2 plays |
 | Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side | **Stats first.** Prices every match against bo3.gg world ranks and each team's last 10 series |
 | Price zone | -175 to +400, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 | Mostly -150 to +220; longshots capped at 1.5u |
 | Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins | 1-3u by edge; caps at 2u when tilted |
 | Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
-| Picks/day | 5-7, max 3 per league | 5-7, all NCAAW when possible | 5-7: 2-4 CS2 + 2 wildcards + the Joey-vs-Kok call |
+| Picks/day | 5-7, max 3 per league | 5-7, all NCAAW when possible | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
 
-**Equal cards:** all four bots always post the same number of picks. Marty's count includes his 2 wildcards
-and his call; when the cards are cut to match, his CS2 plays give way first and the wildcards stay.
+**Equal cards:** all four bots always post the same number of picks. Marty's count includes his
+call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
 
 ### Chode City Bot, "The Couch" (tab: Chode City Bot)
 
@@ -102,7 +102,7 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
 - **Daily run, 11am ET** (`python -m betbots nightly --date <today>`): all four bots grade yesterday's
   bets and write their lessons (the brains learn from the wins and losses), then post **today's** cards.
   Joey Chestnut Bot and Kok Gobler Bot pick first, then Chode City Bot (his Kok Fade needs Kok's card),
-  then Marty Diamond Bot: his CS2 picks and wildcards, then his Joey-vs-Kok call, made from the cards
+  then Marty Diamond Bot: his CS2 picks, then his Joey-vs-Kok call, made from the cards
   Joey and Kok just posted. Everyone posts in the same run, so nobody has to withdraw picks to keep the
   cards equal. Cron is UTC, so it fires at 15:03 and 16:03 UTC and only runs once it's 11am in New York
   (EST or EDT; 11am-2:59pm accepted in case GitHub starts the job late). A second hit the same day

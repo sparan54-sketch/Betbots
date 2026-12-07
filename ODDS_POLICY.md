@@ -137,15 +137,14 @@ Action Network quotes under the rules above.
 - **All four bots post the same number of picks.**
   - Each bot ranks its own verified plays (up to 7), and then every card is cut to the smallest
     count. Each bot keeps its best-ranked plays.
-  - Marty's count includes his Joey-vs-Kok call and his 2 wildcard picks (his two favourite plays
-    that day from any sport, each verified under the same rules as any other pick). His CS2 plays fill
-    the remaining slots, and when cards are cut to match, his CS2 plays give way first.
+  - Marty's count includes his Joey-vs-Kok call. Every other slot goes to CS2 first; other sports
+    (fallback) only fill slots when there aren't enough verified CS2 plays. When cards are cut to match,
+    his fallback plays go first, then his weakest CS2 plays.
   - CS2 lines go up a day ahead, so Marty may post his card for a date early, at the floor of
-    4 plays (2 CS2 + 2 wildcards; the Dec 7, 2026 card went up as 4 CS2 before wildcards existed and
-    had its 2 wildcards added after). When Joey and Kok card that day, their cards are cut to his count plus the call, and
+    4 plays. When Joey and Kok card that day, their cards are cut to his count plus the call, and
     the call is added to his card.
   - Marty always makes his call once Joey and Kok have carded. If his early card is already too big for
     that, he withdraws his weakest CS2 picks that haven't started (voided, no units, shown as withdrawn)
-    until the cards can be equal. Wildcards and games already started are never withdrawn.
+    until the cards can be equal. Games already started are never withdrawn.
   - A card is never padded to match the other bot.
   - If that leaves fewer than 5, both announcements say why.

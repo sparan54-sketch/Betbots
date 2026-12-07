@@ -237,8 +237,8 @@ class MartyDiamond(Persona):
     nickname = "The Spreadsheet"
     tagline = "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes."
     style = ("Counter-Strike 2 specialist. Bets CS2 from Duel's board (match winners, map winners, map and round "
-             "handicaps, map round totals), plus two wildcard picks a day from whatever sport he likes most, and falls "
-             "back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs "
+             "handicaps, map round totals). Every slot on his card except his Joey-vs-Kok call goes to CS2 first; "
+             "he falls back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs "
              "the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.")
     focus_leagues = ("CS2",)
     prior = {"move": 0.0, "rec": 0.55, "dog": 0.04, "home": 0.0, "over": 0.02, "long": -0.15}
@@ -268,16 +268,13 @@ class MartyDiamond(Persona):
             u = min(u, 2)  # tilt protection
         return max(1.0, min(3.0, round(u * 2) / 2))
 
-    WILDCARDS = 2
-
     def select(self, cands, brain, recent):
-        """Card = CS2 core + 2 wildcards (+ the Joey-vs-Kok call, added later). One slot is saved for the call
-        and two for wildcards, so the CS2 core aims for min_picks-3 .. max_picks-3; other sports only top the
-        core up to its minimum (tagged fallback). Wildcards are the two plays he likes most from any sport,
-        CS2 included, among what's left."""
+        """Card = CS2 plays (+ the Joey-vs-Kok call, added later). One slot is saved for the call, so CS2 fills
+        min_picks-1 .. max_picks-1; other sports only top it up to min_picks-1 when there aren't enough verified
+        CS2 plays (tagged fallback)."""
         rows = self.evaluate(cands, brain)
         focus = [r for r in rows if r["league"] in self.focus_leagues]
-        lo, hi = self.min_picks - 1 - self.WILDCARDS, self.max_picks - 1 - self.WILDCARDS
+        lo, hi = self.min_picks - 1, self.max_picks - 1
         target = max(lo, min(hi, sum(1 for r in focus if r["score"] > 0)))
         chosen = self._fill(focus, recent, [], capped=False, target=target)
         for r in chosen:
@@ -288,20 +285,11 @@ class MartyDiamond(Persona):
             for r in extra:
                 r["fallback"] = True
             chosen += extra
-        return chosen + self.wildcards(rows, recent, chosen)
-
-    def wildcards(self, rows, recent, chosen, n=None):
-        n = self.WILDCARDS if n is None else n
-        wild = self._fill(rows, recent, chosen, capped=False, target=len(chosen) + n)
-        for r in wild:
-            r["fallback"], r["wildcard"] = False, True
-        return wild
+        return chosen
 
     def cut(self, ranked, m):
-        """Equal-cards cut that always keeps the wildcards: the CS2 core gives up its weakest plays first."""
-        wild = [r for r in ranked if r.get("wildcard")][:m]
-        core = [r for r in ranked if not r.get("wildcard")][:max(0, m - len(wild))]
-        return core + wild
+        """Equal-cards cut: fallback plays go first, then the weakest CS2 plays."""
+        return sorted(ranked, key=lambda r: bool(r.get("fallback")))[:m]
 
     def flavor(self, r, rnd):
         if r["league"] != "CS2" and r.get("wildcard"):

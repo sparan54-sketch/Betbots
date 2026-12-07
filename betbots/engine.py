@@ -526,7 +526,7 @@ def cmd_early(data_dir, day, now=None, dry=False):
     st = load(bot, data_dir)
     label = day.strftime("%Y-%m-%d")
     existing = [p for p in st["picks"] if p["date"] == label]
-    if existing and any(p.get("wildcard") or p["market"] == "H2H" for p in existing):
+    if existing:
         print(f"Marty already has a card for {label}")
         return
     hours, within = day_window(day, now)
@@ -537,17 +537,6 @@ def cmd_early(data_dir, day, now=None, dry=False):
           + (f"; {note}" if note else ""))
     if note:
         st["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
-    if existing:  # card posted before wildcards existed: add his two favourite plays from any sport
-        cands, drops = verified_candidates(games, {p["event_id"] for p in st["picks"]})
-        cands += [c for c in cc if c["event_id"] not in {p["event_id"] for p in st["picks"]}]
-        st["_drops"] = drops
-        graded_ = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
-        wild = bot.wildcards(bot.evaluate(cands, st["brain"]), graded_, [])
-        added = record(bot, st, wild, now, label)
-        st["_early"] = True
-        print(f"Added {len(added)} wildcard(s) to Marty's {label} card")
-        _publish({"marty": st}, {"marty": existing + added}, data_dir, now, dry)
-        return
     ranked = choose(bot, st, games, (cc, cd))
     picks = record(bot, st, bot.cut(ranked, bot.min_picks - 1), now, label)
     st["_early"] = True

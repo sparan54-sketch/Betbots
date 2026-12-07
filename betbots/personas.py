@@ -1,4 +1,4 @@
-"""The two handicappers. Same data, different philosophies, separate memories.
+"""The handicappers. Same rules, different philosophies, separate memories.
 
 JOEY CHESTNUT - "The Don". Retired (allegedly) from the family business. Market-follower:
   backs the side the sharp money has moved toward, lives on favorites and short prices,
@@ -7,13 +7,17 @@ JOEY CHESTNUT - "The Don". Retired (allegedly) from the family business. Market-
 THE KOK GOBLER - flamboyant, loud, proud underdog hunter. Contrarian: fades steam to buy
   the inflated price on the other side, hunts dogs whose record says they're better than
   the market thinks, and presses when he's hot.
+
+MARTY DIAMOND - lives at the LAN. CS2-only stats nerd: prices every Duel market against bo3.gg ranks and
+  recent form, bets whatever the spreadsheet likes, and once a day calls whether Joey or Kok wins more units.
 """
+import math
 import random
 
 from . import brain as B
 from .odds import fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot and Kok Gobler Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -215,4 +219,155 @@ class KokGobler(Persona):
         return "Fine, a favorite. Even Mother needs a sensible shoe now and then."
 
 
-BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler())}
+class MartyDiamond(Persona):
+    slug = "marty"
+    name = "Marty Diamond Bot"
+    nickname = "The Spreadsheet"
+    tagline = "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes."
+    style = ("Counter-Strike 2 specialist. Bets only CS2 from Duel's board (match winners, map winners, map and round "
+             "handicaps, map round totals) and falls back to other sports only when there aren't enough verified CS2 "
+             "plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs "
+             "the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.")
+    focus_leagues = ("CS2",)
+    prior = {"move": 0.0, "rec": 0.55, "dog": 0.04, "home": 0.0, "over": 0.02, "long": -0.15}
+    min_picks, max_picks, max_per_league = 5, 7, 3  # counts include the daily Joey-vs-Kok call
+    lesson_prefix = "Patch notes:"
+    feature_names = {"rec": "team form (bo3.gg ranks + last 10 series)"}
+    intros = ["Ran the numbers. Twice.", "Okay, chat, look at this.", "Spreadsheet's open, headset's on.",
+              "Alt-tabbed out of a ranked game for this.", "Pulled the last ten series. Here's the tea, nerd edition.",
+              "Respectfully, the model has spoken."]
+    outros = ["GG, go next.", "Ez money (it's never ez).", "Trust the spreadsheet.", "No tilt, just math.",
+              "If it misses I'm blaming 128-tick.", "Stats don't lie, teams do."]
+    FIT = {"ML": 1.0, "MAP_ML": 1.0, "MAPS": 1.05, "MAP_RHCP": 0.9, "RHCP": 0.85, "MAP_TOTAL": 0.8,
+           "SPREAD": 0.9, "TOTAL": 0.8}
+
+    def fit(self, c):
+        a = c["price"]
+        f = 0.85 if a < -150 else 1.0 if a < 0 else 1.1 if a <= 220 else 0.8 if a <= 400 else 0.45
+        return f * self.FIT.get(c["market"], 0.8)
+
+    def stake(self, c, prob, ev, mult, recent):
+        u = (1 + ev * 8) * mult ** 0.5
+        if c.get("forced"):
+            u = 1
+        if c["price"] >= 300:
+            u = min(u, 1.5)
+        if sum(p["pl"] for p in recent[-12:]) < -8:
+            u = min(u, 2)  # tilt protection
+        return max(1.0, min(3.0, round(u * 2) / 2))
+
+    def select(self, cands, brain, recent):
+        """CS2 first, uncapped; one slot is always saved for the Joey-vs-Kok call, so the regular card aims
+        for min_picks-1 .. max_picks-1 and other sports only top it up to min_picks-1."""
+        rows = self.evaluate(cands, brain)
+        focus = [r for r in rows if r["league"] in self.focus_leagues]
+        lo, hi = self.min_picks - 1, self.max_picks - 1
+        target = max(lo, min(hi, sum(1 for r in focus if r["score"] > 0)))
+        chosen = self._fill(focus, recent, [], capped=False, target=target)
+        for r in chosen:
+            r["fallback"] = False
+        if len(chosen) >= lo:
+            return chosen
+        rest = [r for r in rows if r["league"] not in self.focus_leagues]
+        extra = self._fill(rest, recent, chosen, target=lo)
+        for r in extra:
+            r["fallback"] = True
+        return chosen + extra
+
+    def flavor(self, r, rnd):
+        if r["league"] != "CS2":
+            return "Not CS2, I know. The board was thin, so I'm touching grass for one pick."
+        if r["features"]["rec"] >= 0.25:
+            return rnd.choice(["The form numbers and the price don't agree. When that happens, I side with the numbers.",
+                               "This is a pricing bug and I'm reporting it with my wallet."])
+        if r["market"] in ("MAPS", "MAP_RHCP", "RHCP"):
+            return "Handicaps are where the books get lazy. I'm not lazy. I'm unemployed, which is different."
+        if r["market"] == "MAP_TOTAL":
+            return "Round totals: overtime is my love language."
+        return rnd.choice(["Clean read, no copium.", "Eco round for the book, full buy for me."])
+
+    def reasoning(self, r, brain, seed):
+        if r["league"] != "CS2" and r.get("market") != "H2H":
+            return super().reasoning(r, brain, seed)
+        rnd = random.Random(seed)
+        if r.get("market") == "H2H":
+            return f"{rnd.choice(self.intros)} {r['h2h']['why']} {rnd.choice(self.outros)}"
+        facts = [f"Duel has {r['pick']} {fmt(r['price'])} ({r['market_label']}, {r['implied']:.1%} implied, "
+                 f"{r['fair']:.1%} no-vig)."]
+        st = r.get("stats")
+        if st and st[0] and st[1]:
+            def line(s):
+                rk = f"#{s['rank']}" if s.get("rank") else "unranked"
+                return f"{s['name']} ({rk}, {s['w']}-{s['l']} last {s['n']}, maps {s['maps']})"
+            facts.append(f"bo3.gg: {line(st[0])} vs {line(st[1])}.")
+        if abs(r["raw_rec"]) >= 0.02 and r["side"] in ("home", "away"):
+            facts.append(f"Ranks and form make this side {'better' if r['raw_rec'] > 0 else 'worse'} than the price by "
+                         f"~{abs(r['raw_rec']):.1%}.")
+        facts.append(f"My number: {r['prob']:.1%} to cash, EV {r['ev']:+.1%} per unit.")
+        mem = [k for k in B.segment_keys(r) if B.seg_stats(brain, k)["n"] >= 3]
+        if mem:
+            k = max(mem, key=lambda k: abs(B.seg_stats(brain, k)["pl"]))
+            s = B.seg_stats(brain, k)
+            facts.append(f"Memory: {k.split(': ', 1)[1]} plays are {s['w']}-{s['l']}-{s['p']}, {s['pl']:+.1f}u"
+                         f" (sizing x{r['seg_mult']:.2f}).")
+        if r.get("forced"):
+            facts.append("Thin board: no real edge, this is the daily-minimum play, kept small.")
+        return f"{rnd.choice(self.intros)} {self.flavor(r, rnd)} " + " ".join(facts) + f" {rnd.choice(self.outros)}"
+
+    # ---- the daily Joey-vs-Kok call --------------------------------------
+    H2H_PRICE, H2H_UNITS = -110, 2.0
+    SHORT = {"joey": "Joey", "kok": "Kok"}
+
+    def matchup(self, cards, states, brain, now, label):
+        """One fixed -110 / 2u pick on which bot wins more units on today's card. Built only from the cards
+        Joey and Kok actually posted, their recent form, and Marty's own record on these calls."""
+        from datetime import timedelta
+        from .odds import implied, odds_bucket
+        rows, why = {}, []
+        for k in ("joey", "kok"):
+            card = cards[k]
+            exp = sum(p["units"] * p["ev"] for p in card)
+            since = (now - timedelta(days=7)).isoformat()
+            wk = [p for p in states[k]["picks"] if p["result"] in ("win", "loss", "push") and p["made_at"] >= since]
+            form = sum(p["pl"] for p in wk)
+            g = [p for p in states[k]["picks"] if p["result"] in ("win", "loss", "push")]
+            risked = sum(p["units"] for p in g)
+            roi = sum(p["pl"] for p in g) / risked if risked else 0.0
+            mem = B.seg_stats(brain, f"Matchup: backed {self.SHORT[k]}")
+            memf = math.log(B.seg_factor(mem))
+            rows[k] = {"exp": exp, "form": form, "roi": roi, "mem": mem, "n": len(card), "risk": sum(p["units"] for p in card),
+                       "score": exp + 0.15 * form + 2.0 * roi + 3.0 * memf}
+        side = "joey" if (rows["joey"]["score"], rows["joey"]["exp"]) >= (rows["kok"]["score"], rows["kok"]["exp"]) else "kok"
+        other = "kok" if side == "joey" else "joey"
+        a, b = rows[side], rows[other]
+        why.append(f"{self.SHORT[side]}'s card projects {a['exp']:+.2f}u ({a['n']} picks, {a['risk']:g}u risked) vs "
+                   f"{self.SHORT[other]}'s {b['exp']:+.2f}u.")
+        why.append(f"Last 7 days: {self.SHORT['joey']} {rows['joey']['form']:+.2f}u, {self.SHORT['kok']} {rows['kok']['form']:+.2f}u; "
+                   f"season ROI {rows['joey']['roi']:+.1%} vs {rows['kok']['roi']:+.1%}.")
+        m = a["mem"]
+        if m["n"]:
+            why.append(f"My calls backing {self.SHORT[side]}: {m['w']}-{m['l']}-{m['p']}, {m['pl']:+.2f}u.")
+        why.append("Fixed house line: -110, 2u, no matter what.")
+        prob = 1 / (1 + math.exp(-(a["score"] - b["score"]) / 3))
+        prob = max(0.5, min(0.62, prob))
+        price = self.H2H_PRICE
+        ev = prob * (100 / 110) - (1 - prob)
+        start = max([p["start"] for c in cards.values() for p in c] or [now.isoformat()])
+        return {
+            "event_id": f"h2h-{label}", "source": "house", "league": "H2H", "league_name": "Joey vs Kok",
+            "start": start, "matchup": "Joey Chestnut Bot vs Kok Gobler Bot", "market": "H2H", "side": side,
+            "team": states[side]["bot"].get("name") or self.SHORT[side], "pick": f"{self.SHORT[side]} to win more units",
+            "line": None, "open_line": None, "price": price, "open_price": None,
+            "implied": round(implied(price), 4), "fair": 0.5, "prob": round(prob, 4), "ev": round(ev, 4),
+            "units": self.H2H_UNITS, "signal": "matchup read", "bucket": odds_bucket(price),
+            "features": {k: 0.0 for k in ("move", "rec", "dog", "home", "over", "long")}, "forced": False,
+            "seg_mult": 1.0, "book": "House line (fixed)", "source_name": "House",
+            "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+            "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+            "read_at": now.isoformat(timespec="seconds"), "books_checked": [], "fallback": False,
+            "h2h": {"date": label, "joey_ids": [p["id"] for p in cards["joey"]], "kok_ids": [p["id"] for p in cards["kok"]],
+                    "why": " ".join(why)},
+        }
+
+
+BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), MartyDiamond())}

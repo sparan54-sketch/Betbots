@@ -46,11 +46,6 @@ def gather(game):
             quotes.append({"book": "DraftKings", "market": market, "side": side, "price": q["price"],
                            "line": q["line"], "source_url": espn_page(game), "source_name": "ESPN",
                            "fetched_from": game.get("fetched_from"), "read_at": game.get("read_at")})
-        else:  # CS2 via odds-api.io
-            quotes.append({"book": game.get("book", "bookmaker"), "market": market, "side": side,
-                           "price": q["price"], "line": q["line"], "source_url": game.get("source_url"),
-                           "source_name": "odds-api.io", "fetched_from": game.get("source_url"),
-                           "read_at": game.get("read_at")})
     if game["source"] == "espn" and not game.get("historical"):
         page = actionnet.read_page(game["league"])
         g = actionnet.match(page, game, espn.parse_time)

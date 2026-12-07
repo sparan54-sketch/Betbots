@@ -1,6 +1,6 @@
-# Odds source policy (both bots)
+# Odds source policy (all three bots)
 
-Both Joey Chestnut and The Kok Gobler follow these rules on every pick. The rules are written as
+Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot follow these rules on every pick. The rules are written as
 given, and the notes under each one explain how the code enforces it.
 
 ## 1. ODDS SOURCE (mandatory)
@@ -14,9 +14,29 @@ given, and the notes under each one explain how the code enforces it.
     - **ESPN** odds (DraftKings).
   - Covers, Oddsshark and VegasInsider are listed as acceptable sources but aren't read yet; the
     two sources above already give a named book and a cross-check.
-  - **Counter-Strike:** HLTV and Oddspedia refuse automated readers (HTTP 403), so no CS2 line can
-    be verified from them. CS2 is skipped unless an `ODDS_API_IO_KEY` is configured, in which case
-    the named bookmaker's price is read from odds-api.io and recorded the same way.
+  - **Counter-Strike 2 (Marty Diamond Bot only):** HLTV and Oddspedia refuse automated readers
+    (HTTP 403), so CS2 lines come from **Duel** (duel.com), the same book the CS2 page at
+    sparan54-sketch.github.io/cs2 reads. Duel's sportsbook is run by Betby, and its prematch board
+    is a public JSON feed:
+    - `s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/0` lists the live version
+      chunks. Each chunk is fetched, and events with sport `109` (Counter-Strike) are kept.
+    - Market names come from `s2.cprx.online/api/v3/descriptions/brand/2482975601191952386/markets/en`.
+    - Prices are decimal and are converted to American. The book is recorded as `Duel`.
+    - `source_url` is the Duel match page a person can open
+      (`duel.com/sports?bt-path=/counter-strike/<category>/<tournament>/<match>-<id>`).
+      `fetched_from` is the feed chunk the bot read, and `read_at` is the read time.
+    - Markets Marty may bet: match winner (186), map handicap (327), single-map winner (330), map
+      round handicap (331), map total rounds (332) and rounds handicap (1000317). Outrights and
+      futures are skipped. Player props are skipped too, because bo3.gg's public data has no
+      per-player stats to grade them with.
+    - Duel is the only CS2 source, so there is no second page to cross-check. A suspended match
+      or a missing or zero price is dropped.
+    - Every CS2 pick must match a bo3.gg match (by team names and start time) so it can be graded
+      from bo3.gg's series, map and round scores. A play with no bo3.gg match is dropped. A forfeit
+      or cancelled match voids the pick, and so does a map that wasn't played.
+    - If the Duel feed can't be reached, the run log says so and Marty fills his card with
+      fallback picks from the sources above.
+    - Joey and Kok don't bet CS2.
 
 - **For every pick, open the page and read the line and odds from it. Do not rely on a search
   snippet or on memory.**
@@ -54,10 +74,22 @@ given, and the notes under each one explain how the code enforces it.
   - The bot posts only verified plays. If there are fewer than 5, the announcement says so and
     lists how many plays were dropped and why.
 
+## 1a. The one exception: Marty's Joey-vs-Kok call
+
+- Each day Marty makes one pick on which bot, Joey or Kok, wins more units on that day's card.
+  It is a **fixed house line: always -110 and 2u**. It is not a sportsbook price, and it is
+  labelled that way everywhere it appears.
+- It is made only after Joey's and Kok's cards are posted, and graded only after every pick on
+  both cards has settled. More units wins. Equal units, including both cards fully voided, is a push.
+
 ## 2. Equal cards
 
-- **Both bots post the same number of picks.**
-  - Each bot ranks its own verified plays (up to 7), and then both cards are cut to the smaller of
-    the two counts. Each bot keeps its best-ranked plays.
+- **All three bots post the same number of picks.**
+  - Each bot ranks its own verified plays (up to 7), and then every card is cut to the smallest
+    count. Each bot keeps its best-ranked plays.
+  - Marty's count includes his Joey-vs-Kok call, so his regular plays fill one fewer slot.
+  - CS2 lines go up a day ahead, so Marty may post his CS2 card for a date early, at the floor of
+    4 plays. When Joey and Kok card that day, their cards are cut to his count plus the call, and
+    the call is added to his card.
   - A card is never padded to match the other bot.
   - If that leaves fewer than 5, both announcements say why.

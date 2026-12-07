@@ -19,7 +19,7 @@ class EqualCards(unittest.TestCase):
     def test_both_bots_cut_to_smaller_count_keeping_best(self):
         ranked = {"joey": [row(i) for i in range(7)], "kok": [row(100 + i) for i in range(4)]}
         states = {s: {"picks": [], "brain": {}} for s in ("joey", "kok")}
-        with mock.patch.object(engine, "choose", side_effect=lambda bot, st, g: ranked[bot.slug]), \
+        with mock.patch.object(engine, "choose", side_effect=lambda bot, st, g, *a: ranked[bot.slug]), \
                 mock.patch.object(engine.BOTS["joey"], "reasoning", return_value="r"), \
                 mock.patch.object(engine.BOTS["kok"], "reasoning", return_value="r"):
             cards = engine.make_cards(states, [], datetime.now(timezone.utc))

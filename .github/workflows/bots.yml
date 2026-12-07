@@ -39,8 +39,6 @@ jobs:
           else echo "c=daily" >> "$GITHUB_OUTPUT"; fi
       - name: Run bots
         env:
-          ODDS_API_IO_KEY: ${{ secrets.ODDS_API_IO_KEY }}        # optional: enables Counter-Strike
-          ODDS_API_IO_BOOKMAKER: ${{ vars.ODDS_API_IO_BOOKMAKER }} # optional, default Bet365
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}  # optional: posts announcements
         run: python -m betbots ${{ steps.cmd.outputs.c }}
       - name: Commit ledgers

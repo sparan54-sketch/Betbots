@@ -48,11 +48,21 @@ def signal_of(cand):
     if f["move"] <= -0.3:
         return "fade (line moved against)"
     if f["rec"] >= 0.25:
-        return "record edge"
+        return "form edge (bo3.gg)" if cand.get("league") == "CS2" else "record edge"
     return "no strong signal"
 
 
 def segment_keys(cand):
+    if cand.get("market") == "H2H":  # Marty's daily Joey-vs-Kok call is its own category
+        who = {"joey": "Joey", "kok": "Kok"}.get(cand.get("side"), cand.get("side"))
+        return ["Market: Joey vs Kok", f"Matchup: backed {who}"]
+    if cand.get("league") == "CS2":
+        return [
+            "League: CS2",
+            f"Market: {cand.get('market_label') or cand['market']}",
+            f"Odds: {cand['bucket']}",
+            f"Signal: {cand.get('signal') or signal_of(cand)}",
+        ]
     return [
         f"League: {cand['league']}",
         f"Market: {cand['market']}",
@@ -101,8 +111,8 @@ def learn(brain, pick):
         s[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
         s["risked"] = round(s["risked"] + pick["units"], 3)
         s["pl"] = round(s["pl"] + pick["pl"], 3)
-    if res == "push":
-        return
+    if res == "push" or pick.get("market") == "H2H":
+        return  # the matchup call carries no betting features; it only teaches segment memory
     y = 1.0 if res == "win" else 0.0
     p = model_prob(brain, pick)
     for k in FEATURES:

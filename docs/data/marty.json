@@ -1,0 +1,403 @@
+{
+ "bot": {
+  "slug": "marty",
+  "name": "Marty Diamond Bot",
+  "nickname": "The Spreadsheet",
+  "tagline": "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes.",
+  "style": "Counter-Strike 2 specialist. Bets only CS2 from Duel's board (match winners, map winners, map and round handicaps, map round totals) and falls back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.",
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+ },
+ "picks": [
+  {
+   "event_id": "duel-2741513085603852321",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: Europe - Cup #14",
+   "start": "2026-12-07T14:00:00Z",
+   "matchup": "KOI vs Team QUAZAR",
+   "market": "ML",
+   "side": "away",
+   "team": "Team QUAZAR",
+   "pick": "Team QUAZAR ML",
+   "line": null,
+   "open_line": null,
+   "price": 192,
+   "open_price": null,
+   "implied": 0.3425,
+   "fair": 0.3256,
+   "prob": 0.3906,
+   "ev": 0.1406,
+   "units": 2.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.8987309801374623,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-europe---cup-14%2Fkoi-team-quazar-2741513085603852321",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393534, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393535, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393536, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393537",
+   "read_at": "2026-12-07T01:20:52+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2741513085603852321",
+   "competitors": [
+    "KOI",
+    "Team QUAZAR"
+   ],
+   "bo3": {
+    "slug": "quazar-vs-koi-cs-07-12-2026",
+    "flipped": true,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "KOI",
+     "rank": null,
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "maps": "13-14",
+     "form": 0.5,
+     "map_form": 0.48484848484848486
+    },
+    {
+     "name": "QUAZAR",
+     "rank": 74,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "14-10",
+     "form": 0.5714285714285714,
+     "map_form": 0.5666666666666667
+    }
+   ],
+   "id": "marty-2026-12-07-duel-2741513085603852321-ML-away",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T01:20:44.069220+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: short dog (+100 to +199)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Okay, chat, look at this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team QUAZAR ML +192 (Match winner, 34.2% implied, 32.6% no-vig). bo3.gg: KOI (unranked, 5-5 last 10, maps 13-14) vs QUAZAR (#74, 6-4 last 10, maps 14-10). Ranks and form make this side better than the price by ~30.0%. My number: 39.1% to cash, EV +14.1% per unit. GG, go next."
+  },
+  {
+   "event_id": "duel-2741447142404042776",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: Europe - Cup #14",
+   "start": "2026-12-07T14:00:00Z",
+   "matchup": "Team Nemesis vs Inner Circle Academy",
+   "market": "ML",
+   "side": "away",
+   "team": "Inner Circle Academy",
+   "pick": "Inner Circle Academy ML",
+   "line": null,
+   "open_line": null,
+   "price": 215,
+   "open_price": null,
+   "implied": 0.3175,
+   "fair": 0.3015,
+   "prob": 0.3602,
+   "ev": 0.1347,
+   "units": 2.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.6922044193204636,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-europe---cup-14%2Fteam-nemesis-inner-circle-academy-2741447142404042776",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393534, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393535, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393536, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393537",
+   "read_at": "2026-12-07T01:20:52+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2741447142404042776",
+   "competitors": [
+    "Team Nemesis",
+    "Inner Circle Academy"
+   ],
+   "bo3": {
+    "slug": "team-nemesis-cs-vs-inner-circle-academy-07-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Nemesis",
+     "rank": 39,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "9-14",
+     "form": 0.42857142857142855,
+     "map_form": 0.41379310344827586
+    },
+    {
+     "name": "Inner Circle Academy",
+     "rank": 110,
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "maps": "16-7",
+     "form": 0.6428571428571429,
+     "map_form": 0.6551724137931034
+    }
+   ],
+   "id": "marty-2026-12-07-duel-2741447142404042776-ML-away",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T01:20:44.069220+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: dog (+200 to +399)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Inner Circle Academy ML +215 (Match winner, 31.8% implied, 30.1% no-vig). bo3.gg: Nemesis (#39, 4-6 last 10, maps 9-14) vs Inner Circle Academy (#110, 7-3 last 10, maps 16-7). Ranks and form make this side better than the price by ~23.1%. My number: 36.0% to cash, EV +13.5% per unit. Trust the spreadsheet."
+  },
+  {
+   "event_id": "duel-2741447142404042777",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: Europe - Cup #14",
+   "start": "2026-12-07T14:00:00Z",
+   "matchup": "Private vs 33 Team",
+   "market": "MAPS",
+   "side": "home",
+   "team": "Private",
+   "pick": "Private -1.5 maps",
+   "line": -1.5,
+   "open_line": null,
+   "price": 192,
+   "open_price": null,
+   "implied": 0.3425,
+   "fair": 0.3256,
+   "prob": 0.3763,
+   "ev": 0.0988,
+   "units": 2.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.44937708212294314,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-europe---cup-14%2Fprivate-33-team-2741447142404042777",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393534, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393535, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393536, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393537",
+   "read_at": "2026-12-07T01:20:52+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "market_label": "Map handicap",
+   "market_id": "327",
+   "spec": "hcp=-1.5",
+   "duel_id": "2741447142404042777",
+   "competitors": [
+    "Private",
+    "33 Team"
+   ],
+   "bo3": {
+    "slug": "private-vs-tpudcatb-tpu-07-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "PRIVATE",
+     "rank": 46,
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "maps": "14-9",
+     "form": 0.6428571428571429,
+     "map_form": 0.5862068965517241
+    },
+    {
+     "name": "33",
+     "rank": 98,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "15-9",
+     "form": 0.5714285714285714,
+     "map_form": 0.6
+    }
+   ],
+   "id": "marty-2026-12-07-duel-2741447142404042777-MAPS-home",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T01:20:44.069220+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map handicap",
+    "Odds: short dog (+100 to +199)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Private -1.5 maps +192 (Map handicap, 34.2% implied, 32.6% no-vig). bo3.gg: PRIVATE (#46, 7-3 last 10, maps 14-9) vs 33 (#98, 6-4 last 10, maps 15-9). Ranks and form make this side better than the price by ~15.0%. My number: 37.6% to cash, EV +9.9% per unit. GG, go next."
+  },
+  {
+   "event_id": "duel-2741513085603852323",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - CCT Europe 2026 Series #15",
+   "start": "2026-12-07T11:00:00Z",
+   "matchup": "Nuclear TigeRES vs Xmeta",
+   "market": "MAP_ML",
+   "side": "away",
+   "team": "Xmeta",
+   "pick": "Xmeta to win Map 1",
+   "line": null,
+   "open_line": null,
+   "price": 180,
+   "open_price": null,
+   "implied": 0.3571,
+   "fair": 0.3397,
+   "prob": 0.3913,
+   "ev": 0.0957,
+   "units": 2.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.4493213972245743,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fcct-europe-2026-series-15%2Fnuclear-tigeres-xmeta-2741513085603852323",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393534, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393535, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393536, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796606393537",
+   "read_at": "2026-12-07T01:20:52+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "market_label": "Map winner",
+   "market_id": "330",
+   "spec": "mapnr=1",
+   "mapnr": 1,
+   "duel_id": "2741513085603852323",
+   "competitors": [
+    "Nuclear TigeRES",
+    "Xmeta"
+   ],
+   "bo3": {
+    "slug": "nuclear-tigeres-vs-xmeta-07-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Nuclear TigeRES",
+     "rank": 58,
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "maps": "12-12",
+     "form": 0.5,
+     "map_form": 0.5
+    },
+    {
+     "name": "XMETA",
+     "rank": null,
+     "n": 6,
+     "w": 5,
+     "l": 1,
+     "maps": "11-5",
+     "form": 0.7,
+     "map_form": 0.6363636363636364
+    }
+   ],
+   "id": "marty-2026-12-07-duel-2741513085603852323-MAP_ML-away",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T01:20:44.069220+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map winner",
+    "Odds: short dog (+100 to +199)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Xmeta to win Map 1 +180 (Map winner, 35.7% implied, 34.0% no-vig). bo3.gg: Nuclear TigeRES (#58, 5-5 last 10, maps 12-12) vs XMETA (unranked, 5-1 last 6, maps 11-5). Ranks and form make this side better than the price by ~15.0%. My number: 39.1% to cash, EV +9.6% per unit. If it misses I'm blaming 128-tick."
+  }
+ ],
+ "brain": {
+  "prior": {
+   "move": 0.0,
+   "rec": 0.55,
+   "dog": 0.04,
+   "home": 0.0,
+   "over": 0.02,
+   "long": -0.15
+  },
+  "weights": {
+   "move": 0.0,
+   "rec": 0.55,
+   "dog": 0.04,
+   "home": 0.0,
+   "over": 0.02,
+   "long": -0.15
+  },
+  "segments": {},
+  "lessons": [],
+  "graded": 0,
+  "weight_history": []
+ },
+ "updated": "2026-12-07T01:20:44.069220+00:00",
+ "summary": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "voids": 0,
+  "pending": 4,
+  "units": 0,
+  "risked": 0,
+  "roi": 0.0,
+  "win_pct": 0.0
+ }
+}

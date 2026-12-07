@@ -1,23 +1,27 @@
-# The Book: Joey Chestnut Bot vs Kok Gobler Bot
+# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot
 
-Two independent sports-betting bots with their own personalities, picking styles and memories.
-Each bot posts **at least 5 wagers a day** from the major sports (plus Counter-Strike 2 when a key
-is added). Every bet is staked at **1u to 3u** and priced between **-175 and +1000**. A dashboard
+Three independent sports-betting bots with their own personalities, picking styles and memories.
+Each bot posts **at least 5 wagers a day**: Joey and Kok from the major sports, Marty from
+Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000**. A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
-> Joey Chestnut Bot and Kok Gobler Bot are fictional bot characters, not affiliated with any real
+> Joey Chestnut Bot, Kok Gobler Bot and Marty Diamond Bot are fictional bot characters, not affiliated with any real
 > person who shares the name. The picks are for entertainment only.
 
 ## The bots
 
-| | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Mother" |
-|---|---|---|
-| Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant |
-| Sports | All covered sports except women's college basketball | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" |
-| Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side |
-| Price zone | -175 to +400, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 |
-| Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins |
-| Picks/day | 5-7, max 3 per league. **Always the same count as Kok** | 5-7, all NCAAW when possible. **Always the same count as Joey** |
+| | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Mother" | Marty Diamond Bot, "The Spreadsheet" |
+|---|---|---|---|
+| Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party |
+| Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant | CS2-obsessed stats nerd |
+| Sports | All covered sports except women's college basketball and CS2 | **Women's college basketball (NCAAW) only.** Falls back to other sports only when there aren't 5 verified NCAAW plays that day; those picks are tagged "fallback" | **Counter-Strike 2 only**, from Duel: match and map winners, map and round handicaps, map round totals. Falls back to other sports (tagged "fallback") when there aren't enough verified CS2 plays |
+| Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side | **Stats first.** Prices every match against bo3.gg world ranks and each team's last 10 series |
+| Price zone | -175 to +400, mostly spreads and short moneylines | +150 to +350 underdog moneylines, occasional longshots up to +1000 | Mostly -150 to +220; longshots capped at 1.5u |
+| Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins | 1-3u by edge; caps at 2u when tilted |
+| Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
+| Picks/day | 5-7, max 3 per league | 5-7, all NCAAW when possible | 5-7 including the Joey-vs-Kok call |
+
+**Equal cards:** all three bots always post the same number of picks. Marty's count includes his call.
 
 ## How picking works
 
@@ -27,7 +31,8 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
    otherwise the best price, with the book, source URL and read time recorded. Plays are dropped if
    the sources conflict or no price can be verified. Leagues covered: NFL, NBA, NHL, MLB,
    college football, men's and women's college basketball, WNBA, EPL, La Liga, Serie A, Bundesliga, Ligue 1, Champions
-   League and MLS. CS2 comes from odds-api.io when `ODDS_API_IO_KEY` is set.
+   League and MLS. Marty's CS2 lines come from Duel's public sportsbook feed, and his CS2 picks are graded
+   with bo3.gg match data (see ODDS_POLICY.md).
 2. **Features.** For every side of every market the bots compute:
    - the no-vig market probability;
    - **line movement** (how far the market moved toward or away from that side since open);
@@ -78,6 +83,9 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
   the ledger and posts the announcement. **Change this cron to the time you want.**
 - **Overnight grading:** `17 9 * * *` (UTC). Settles late games and updates the brains.
 
+Marty can also post a CS2 card for tomorrow ahead of time with `python -m betbots early` (or
+`--date YYYY-MM-DD`). His Joey-vs-Kok call is added in that day's regular run.
+
 You can also run it any time from the Actions tab (**Run workflow**). Each run commits the updated
 ledgers to `docs/data/`, which the dashboard reads.
 
@@ -86,8 +94,6 @@ Optional secrets (Settings → Secrets and variables → Actions):
 | Name | What it does |
 |---|---|
 | `DISCORD_WEBHOOK_URL` | Posts each pick announcement to a Discord channel |
-| `ODDS_API_IO_KEY` | Enables Counter-Strike 2 match picks (odds-api.io) |
-| `ODDS_API_IO_BOOKMAKER` (variable) | Bookmaker used for CS2 prices, default `Bet365` |
 
 **Dashboard hosting:** Settings → Pages → Deploy from branch → `main` / `/docs`.
 

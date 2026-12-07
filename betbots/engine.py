@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import cs2, espn, pricing
+from . import bo3, duel, espn, pricing
 from .features import candidates
 from .odds import fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -34,6 +34,8 @@ def save(bot, st, data_dir, now):
                  "tagline": bot.tagline, "style": bot.style, "disclaimer": DISCLAIMER}
     st.pop("_drops", None)
     st.pop("_equalized", None)
+    st.pop("_cs2_note", None)
+    st.pop("_early", None)
     st["updated"] = now.isoformat()
     st["summary"] = summarize(st["picks"])
     os.makedirs(data_dir, exist_ok=True)
@@ -77,28 +79,65 @@ def grade_pick(p, home, away):
 
 
 def fetch_result(p):
-    if p["source"] == "oddsapiio":
-        return cs2.result(p["event_id"])
+    if p["source"] == "duel":
+        return bo3.result(p)
     return espn.result(p["league"], p["event_id"])
 
 
-def grade(bot, st, now, results=None):
-    """Grade pending picks whose games should be over. Returns newly graded picks."""
+def h2h_result(p, others):
+    """Marty's Joey-vs-Kok call: settles only once every pick on both bots' cards for that day has settled.
+    More units wins; equal units (including both cards fully voided) is a push."""
+    h = p["h2h"]
+    tot = {}
+    for k in ("joey", "kok"):
+        ids = set(h[f"{k}_ids"])
+        mine = [x for x in (others.get(k) or {}).get("picks", []) if x["id"] in ids]
+        if len(mine) < len(ids):
+            return {"status": "void", "detail": f"{k} card missing from the ledger"}
+        if any(x["result"] is None for x in mine):
+            return {"status": "pending", "detail": f"waiting on {k}'s card"}
+        tot[k] = round(sum(x["pl"] for x in mine if x["result"] != "void"), 2)
+    d = tot["joey"] - tot["kok"]
+    d = d if p["side"] == "joey" else -d
+    return {"status": "final", "outcome": "win" if d > 0.004 else "loss" if d < -0.004 else "push",
+            "detail": f"Joey {tot['joey']:+.2f}u, Kok {tot['kok']:+.2f}u"}
+
+
+def settle_direct(p, r):
+    """Apply a result that already says win/loss/push (CS2 from bo3.gg, the matchup call)."""
+    res = r["outcome"]
+    p["result"] = res
+    p["pl"] = round(p["units"] * profit_per_unit(p["price"]), 3) if res == "win" else (
+        -p["units"] if res == "loss" else 0.0)
+    p["final"] = r.get("detail", "")
+
+
+def grade(bot, st, now, results=None, others=None):
+    """Grade pending picks whose games should be over. Returns newly graded picks.
+    `others` holds the other bots' ledgers, needed to settle Marty's Joey-vs-Kok call."""
     newly = []
     for p in st["picks"]:
         if p["result"] is not None:
             continue
         start = espn.parse_time(p["start"])
-        if results is None and now < start + timedelta(hours=2):
+        house = p.get("source") == "house"
+        if house and others is None:
+            continue
+        if not house and results is None and now < start + timedelta(hours=2):
             continue
         try:
-            r = results[p["event_id"]] if results is not None else fetch_result(p)
+            if house:
+                r = h2h_result(p, others)
+            else:
+                r = results[p["event_id"]] if results is not None else fetch_result(p)
         except Exception as e:
             print(f"  ! could not grade {p['pick']}: {e}")
             continue
-        if r["status"] == "final":
+        if r["status"] == "final" and "outcome" in r:
+            settle_direct(p, r)
+        elif r["status"] == "final":
             grade_pick(p, r["home"], r["away"])
-        elif r["status"] == "void" or now > start + timedelta(days=4):
+        elif r["status"] == "void" or now > start + timedelta(days=6 if house else 4):
             p.update(result="void", pl=0.0, final=r.get("detail", "no result"))
         else:
             continue
@@ -129,6 +168,7 @@ def reflect(bot, st, newly, now, before=None):
     d = br["weights"][k] - prev.get(k, 0)
     names = {"move": "line movement", "rec": "team records", "dog": "underdogs", "home": "home teams",
              "over": "overs", "long": "longshots"}
+    names.update(getattr(bot, "feature_names", {}))
     if abs(d) > 0.004:
         parts.append(f"Trusting {names[k]} {'more' if d > 0 else 'less'} now "
                      f"(weight {prev.get(k, 0):+.3f} -> {br['weights'][k]:+.3f}).")
@@ -177,7 +217,6 @@ def gather_slate(now, hours):
     local = now.astimezone(ET)
     dates = sorted({(local + timedelta(days=i)).strftime("%Y%m%d") for i in range(0, 1 + hours // 24 + 1)})
     games = espn.slate(dates)
-    games += cs2.slate(now, hours)
     lo, hi = now + timedelta(minutes=10), now + timedelta(hours=hours)
     return [g for g in games if g["state"] == "pre" and lo <= espn.parse_time(g["start"]) <= hi]
 
@@ -198,10 +237,37 @@ def verified_candidates(games, taken):
     return out, drops
 
 
-def choose(bot, st, games):
-    """A bot's ranked, verified selections (best first). Nothing is recorded yet."""
+def cs2_candidates(now, hours):
+    """Marty's CS2 board: every gradeable Duel market in the window, with bo3.gg stats attached.
+    Returns (candidates, drop reasons, problem note or None). Never raises: a dead feed means fallback."""
+    games, problem = duel.slate(now, hours)
+    if problem:
+        return [], {}, problem
+    cands, drops = [], {}
+    for g in games:
+        c, d = duel.candidates(g)
+        cands += c
+        for k, v in d.items():
+            drops[k] = drops.get(k, 0) + v
+    note = bo3.annotate(cands, games, now, hours) if cands else None
+    if note:
+        return [], drops, note
+    keep = [c for c in cands if c.get("bo3")]
+    if len(keep) < len(cands):
+        drops["no bo3.gg match to grade it"] = drops.get("no bo3.gg match to grade it", 0) + len(cands) - len(keep)
+    return keep, drops, None
+
+
+def choose(bot, st, games, extra=None):
+    """A bot's ranked, verified selections (best first). Nothing is recorded yet.
+    `extra` is a list of already-verified candidates (Marty's CS2 board) and their drop reasons."""
     taken = {p["event_id"] for p in st["picks"]}
     cands, drops = verified_candidates(games, taken)
+    if extra:
+        ec, ed = extra
+        cands += [c for c in ec if c["event_id"] not in taken]
+        for k, v in ed.items():
+            drops[f"CS2: {k}"] = drops.get(f"CS2: {k}", 0) + v
     st["_drops"] = drops
     graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
     return bot.select(cands, st["brain"], graded)
@@ -216,6 +282,9 @@ def record(bot, st, chosen, now, label=None):
                                "prob", "ev", "units", "signal", "bucket", "features", "forced", "seg_mult",
                                "book", "source_name", "source_url", "fetched_from", "read_at", "books_checked")}
         p["fallback"] = bool(r.get("fallback"))
+        for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h"):
+            if r.get(k) is not None:
+                p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
                  made_at=now.isoformat(), result=None, pl=0.0,
                  segments=B.segment_keys(r),
@@ -225,15 +294,40 @@ def record(bot, st, chosen, now, label=None):
     return picks
 
 
-def make_cards(states, games, now, label=None):
-    """RULE: both bots post the same number of picks. Each bot ranks its verified plays, then both
-    cards are cut to the smaller count (never padded), keeping each bot's best-ranked plays."""
-    chosen = {slug: choose(BOTS[slug], st, games) for slug, st in states.items()}
-    n = min(len(c) for c in chosen.values()) if chosen else 0
+def make_cards(states, games, now, label=None, cs2=None, posted=None):
+    """RULE: every bot posts the same number of picks. Each bot ranks its verified plays, then every card is
+    cut to the smallest count (never padded), keeping each bot's best-ranked plays.
+    Marty's count includes his daily Joey-vs-Kok call, so his regular plays fill n-1 slots and the call is
+    made last, from the cards Joey and Kok actually posted.
+    `posted` is Marty's card for this date if he already posted it early (CS2 lines go up a day ahead): those
+    picks stand as they are and only the Joey-vs-Kok call is added."""
+    label = label or now.astimezone(ET).strftime("%Y-%m-%d")
+    chosen = {slug: (list(posted) if (slug == "marty" and posted) else choose(BOTS[slug], st, games, cs2 if slug == "marty" else None))
+              for slug, st in states.items()}
+    h2h = "marty" in states and "joey" in states and "kok" in states
+    sizes = [len(c) + (1 if (h2h and slug == "marty") else 0) for slug, c in chosen.items()]
+    n = min(sizes) if sizes else 0
     out = {}
     for slug, st in states.items():
+        if slug == "marty" and h2h:
+            continue
         st["_equalized"] = len(chosen[slug]) > n
         out[slug] = record(BOTS[slug], st, chosen[slug][:n], now, label)
+    if h2h:
+        st, bot = states["marty"], BOTS["marty"]
+        wants_call = n >= 1 and out["joey"] and out["kok"]
+        if posted:
+            # his picks are already public; the call goes on only if that keeps the cards equal
+            wants_call = wants_call and n == len(posted) + 1
+            if n < len(posted):
+                print(f"  ! Marty posted {len(posted)} early but Joey/Kok only have {n}; posted picks stand")
+            call = [bot.matchup(out, states, st["brain"], now, label)] if wants_call else []
+            out["marty"] = record(bot, st, call, now, label)
+            return out
+        regular = chosen["marty"][:max(0, n - 1)]
+        st["_equalized"] = len(chosen["marty"]) > max(0, n - 1)
+        call = [bot.matchup(out, states, st["brain"], now, label)] if wants_call else []
+        out["marty"] = record(bot, st, regular + call, now, label)
     return out
 
 
@@ -245,16 +339,24 @@ def announcement(bot, picks, st):
     for p in picks:
         t = espn.parse_time(p["start"]).astimezone(ET).strftime("%a %-I:%M%p ET")
         read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
-        tag = " [fallback]" if p.get("fallback") else ""
+        tag = " [fallback]" if p.get("fallback") else " [fixed house line]" if p.get("market") == "H2H" else ""
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
     if bot.focus_leagues and picks:
         fb = sum(1 for p in picks if p.get("fallback"))
-        lines.append(f"_{len(picks) - fb} {'/'.join(bot.focus_leagues)} play(s), {fb} fallback._")
+        hh = sum(1 for p in picks if p.get("market") == "H2H")
+        lines.append(f"_{len(picks) - fb - hh} {'/'.join(bot.focus_leagues)} play(s), {fb} fallback"
+                     + (f", {hh} Joey-vs-Kok call" if hh else "") + "._")
+        if st.get("_cs2_note"):
+            lines.append(f"_{st['_cs2_note']}_")
+    if st.get("_early"):
+        lines.append("_Posted early: the Joey-vs-Kok call (fixed -110, 2u) joins this card once Joey's and Kok's "
+                     "cards are up, and every card is cut to the same count._")
+        return "\n".join(lines)
     if len(picks) < bot.min_picks:
         if st.get("_equalized"):
-            lines.append(f"_{len(picks)} play(s) today: the other bot only had {len(picks)} verified, and both bots "
-                         f"post the same number of picks._")
+            lines.append(f"_{len(picks)} play(s) today: another bot only had {len(picks)} verified, and every bot "
+                         f"posts the same number of picks._")
             return "\n".join(lines)
         drops = st.get("_drops") or {}
         why = ", ".join(f"{n} {r}" for r, n in sorted(drops.items(), key=lambda x: -x[1])) or "no games with posted lines"
@@ -291,9 +393,10 @@ def write_announcements(data_dir, now, posts):
 # ---------------------------------------------------------------- commands
 def cmd_grade(data_dir, now=None):
     now = now or datetime.now(timezone.utc)
-    for bot in BOTS.values():
-        st = load(bot, data_dir)
-        n = grade(bot, st, now)
+    states = {b.slug: load(b, data_dir) for b in BOTS.values()}
+    for bot in BOTS.values():  # Joey and Kok first, so Marty's matchup call sees their latest results
+        st = states[bot.slug]
+        n = grade(bot, st, now, others=states)
         print(f"{bot.name}: graded {len(n)}")
         save(bot, st, data_dir, now)
 
@@ -305,22 +408,69 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False):
           f"({', '.join(sorted({g['league'] for g in games}))})")
     today = now.astimezone(ET).strftime("%Y-%m-%d")
     states = {b.slug: load(b, data_dir) for b in BOTS.values()}
-    if not force and any(p["date"] == today for st in states.values() for p in st["picks"]):
+    done = {s for s, st in states.items() if any(p["date"] == today for p in st["picks"])}
+    early = [p for p in states.get("marty", {}).get("picks", []) if p["date"] == today]
+    needs_call = bool(early) and not any(p["market"] == "H2H" for p in early)
+    if force:
+        done, needs_call, early = set(), False, []
+    active = {s: st for s, st in states.items() if s not in done or (s == "marty" and needs_call and
+                                                                    not {"joey", "kok"} & done)}
+    if not active or set(active) == {"marty"} and needs_call:
         print(f"Already carded today ({today}); use --force for a second card")
         return
-    cards = make_cards(states, games, now)
+    cs2 = None
+    if "marty" in active and not needs_call:
+        cc, cd, note = cs2_candidates(now, hours)
+        print(f"CS2 (Duel): {len(cc)} verified, gradeable sides"
+              + (f"; {note}" if note else "") + (f"; dropped {cd}" if cd else ""))
+        if note:
+            states["marty"]["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
+        cs2 = (cc, cd)
+    cards = make_cards(active, games, now, cs2=cs2, posted=early if needs_call else None)
+    _publish(active, cards, data_dir, now, dry)
+
+
+def _publish(active, cards, data_dir, now, dry):
     posts = {}
-    for bot in BOTS.values():
-        st, picks = states[bot.slug], cards[bot.slug]
-        if len(picks) < bot.min_picks:
+    for slug, st in active.items():
+        bot, picks = BOTS[slug], cards[slug]
+        if len(picks) < bot.min_picks and not st.get("_early") and not (slug == "marty" and any(p["market"] == "H2H" for p in picks)):
             print(f"  ! {bot.name} only {len(picks)} verified plays; drops: {st.get('_drops')}")
-        posts[bot.slug] = announcement(bot, picks, st)
-        print("\n" + posts[bot.slug] + "\n")
+        posts[slug] = announcement(bot, picks, st)
+        print("\n" + posts[slug] + "\n")
         if not dry:
             save(bot, st, data_dir, now)
     if not dry and posts:
         write_announcements(data_dir, now, posts)
         post_discord("\n\n".join(posts.values()))
+
+
+def cmd_early(data_dir, day, now=None, dry=False):
+    """Marty posts his CS2 card for a future ET date before Joey and Kok card that day. He posts the floor
+    (min_picks - 1 regular plays) so the cards can still be equal; his Joey-vs-Kok call is added in that
+    day's regular run, once their cards are up."""
+    now = now or datetime.now(timezone.utc)
+    bot = BOTS["marty"]
+    st = load(bot, data_dir)
+    label = day.strftime("%Y-%m-%d")
+    if any(p["date"] == label for p in st["picks"]):
+        print(f"Marty already has a card for {label}")
+        return
+    lo = datetime(day.year, day.month, day.day, tzinfo=ET).astimezone(timezone.utc)
+    hi = lo + timedelta(days=1)
+    hours = max(1, int((hi - now).total_seconds() // 3600) + 1)
+    within = lambda t: max(lo, now) <= espn.parse_time(t) < hi
+    games = [g for g in gather_slate(now, hours) if within(g["start"])]
+    cc, cd, note = cs2_candidates(now, hours)
+    cc = [c for c in cc if within(c["start"])]
+    print(f"{label}: CS2 (Duel) {len(cc)} verified, gradeable sides; other sports {len(games)} games"
+          + (f"; {note}" if note else ""))
+    if note:
+        st["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
+    ranked = choose(bot, st, games, (cc, cd))
+    picks = record(bot, st, ranked[:bot.min_picks - 1], now, label)
+    st["_early"] = True
+    _publish({"marty": st}, {"marty": picks}, data_dir, now, dry)
 
 
 def cmd_backtest(data_dir, start, end, leagues=None):
@@ -341,7 +491,7 @@ def cmd_backtest(data_dir, start, end, leagues=None):
             cards = make_cards(states, games, pick_time, label=d.strftime("%Y-%m-%d"))
             for bot in BOTS.values():
                 st, made = states[bot.slug], cards[bot.slug]
-                grade(bot, st, pick_time + timedelta(days=1), results=results)
+                grade(bot, st, pick_time + timedelta(days=1), results=results, others=states)
                 s = summarize(made)
                 print(f"{d:%Y-%m-%d} {bot.name:15s} {len(made)} picks  {s['wins']}-{s['losses']}-{s['pushes']} "
                       f"{s['units']:+6.2f}u   season {summarize(st['picks'])['units']:+7.2f}u")

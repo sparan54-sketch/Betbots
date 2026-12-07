@@ -37,9 +37,10 @@ given, and the notes under each one explain how the code enforces it.
     - If the Duel feed can't be reached, the run log says so and Marty fills his card with
       fallback picks from the sources above.
     - Joey and Kok don't bet CS2.
-  - **Kalshi** (prediction exchange) is used like any other book, in every league the bots bet:
-    NFL, college football, NBA, WNBA, men's and women's college basketball, NHL, MLB and the soccer
-    leagues. The bots read Kalshi's public market data
+  - **Kalshi** (prediction exchange) is used like any other book for **women's college basketball,
+    the WNBA and the European soccer leagues** (Premier League, La Liga, Serie A, Bundesliga, Ligue 1,
+    Champions League). It is **never used for men's American sports** (NFL, college football, NBA,
+    men's college basketball, NHL, MLB, MLS): the sportsbooks cover those. The bots read Kalshi's public market data
     (`api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KX<league>GAME|SPREAD|TOTAL`).
     - Game lines only: winner, spread and total contracts for that game. No futures.
     - Its quotes go into the same comparison as the sportsbooks': bet365 or Stake first, otherwise the
@@ -47,7 +48,7 @@ given, and the notes under each one explain how the code enforces it.
     - For a game no sportsbook has priced yet (common in women's college basketball), Kalshi's main
       lines become the board: for spread and total, the line priced closest to 50/50.
     - A Kalshi game must match the ESPN game by date (within a day) and both team names. Two teams
-      from the same city are told apart by Kalshi's letter ("Los Angeles C" = Clippers or Chargers).
+      from the same city are told apart by Kalshi's letter (e.g. "Los Angeles C" vs "Los Angeles L").
     - Price = the ask to buy that side (YES ask, or NO ask = 1 - YES bid) plus Kalshi's trading fee
       (0.07 x P x (1 - P) per contract), converted to American odds. The fee is in the price, so it
       can't flatter the number.

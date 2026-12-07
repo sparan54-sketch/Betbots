@@ -1,4 +1,4 @@
-"""Kalshi prices for game lines, in every league the bots bet.
+"""Kalshi prices for game lines: women's college basketball, the WNBA and the European soccer leagues.
 
 Kalshi (a CFTC-regulated exchange) lists winner, spread and total contracts on most games, days ahead. The bots treat
 it as one more book (see ODDS_POLICY.md): its quotes go into the same comparison as the sportsbooks' (bet365/Stake
@@ -22,10 +22,11 @@ import urllib.request
 from datetime import datetime, timezone, date
 
 API = "https://api.elections.kalshi.com/trade-api/v2/markets"
-# league -> Kalshi series prefix; each has KX<prefix>GAME (winner), KX<prefix>SPREAD and KX<prefix>TOTAL
-LEAGUES = {"NFL": "NFL", "NCAAF": "NCAAF", "NBA": "NBA", "WNBA": "WNBA", "NCAAB": "NCAAMB", "NCAAW": "NCAAWB",
-           "NHL": "NHL", "MLB": "MLB", "EPL": "EPL", "LALIGA": "LALIGA", "SERIEA": "SERIEA",
-           "BUNDESLIGA": "BUNDESLIGA", "LIGUE1": "LIGUE1", "UCL": "UCL", "MLS": "MLS"}
+# league -> Kalshi series prefix; each has KX<prefix>GAME (winner), KX<prefix>SPREAD and KX<prefix>TOTAL.
+# Not used for men's American sports (NFL, college football, NBA, men's college basketball, NHL, MLB, MLS):
+# the sportsbooks cover those well.
+LEAGUES = {"NCAAW": "NCAAWB", "WNBA": "WNBA", "EPL": "EPL", "LALIGA": "LALIGA", "SERIEA": "SERIEA",
+           "BUNDESLIGA": "BUNDESLIGA", "LIGUE1": "LIGUE1", "UCL": "UCL"}
 KINDS = {"ML": "GAME", "SPREAD": "SPREAD", "TOTAL": "TOTAL"}
 FEE = 0.07
 MIN_SIZE = 10

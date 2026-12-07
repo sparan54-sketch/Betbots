@@ -26,8 +26,8 @@ ESPN = {"league": "NCAAW", "source": "espn", "start": "2026-12-08T00:00Z",
         "away": {"name": "Kent State Golden Flashes", "location": "Kent State", "short": "Kent State"}}
 
 
-NBA = {"ML": [mk("KXNBAGAME-26DEC07LACLAL-LAC", "Los Angeles C wins", "Los Angeles C", 0.45, 0.42),
-              mk("KXNBAGAME-26DEC07LACLAL-LAL", "Los Angeles L wins", "Los Angeles L", 0.57, 0.54)],
+WNBA = {"ML": [mk("KXWNBAGAME-26DEC07LACLAL-LAC", "Los Angeles C wins", "Los Angeles C", 0.45, 0.42),
+              mk("KXWNBAGAME-26DEC07LACLAL-LAL", "Los Angeles L wins", "Los Angeles L", 0.57, 0.54)],
        "SPREAD": [], "TOTAL": []}
 EPL = {"ML": [mk("KXEPLGAME-26DEC07CFCAVL-CFC", "Chelsea wins", "Chelsea", 0.50, 0.47),
               mk("KXEPLGAME-26DEC07CFCAVL-AVL", "Aston Villa wins", "Aston Villa", 0.28, 0.25),
@@ -35,7 +35,7 @@ EPL = {"ML": [mk("KXEPLGAME-26DEC07CFCAVL-CFC", "Chelsea wins", "Chelsea", 0.50,
        "SPREAD": [mk("KXEPLSPREAD-26DEC07CFCAVL-CFC2", "Chelsea wins by more than 1.5 goals?",
                      "Chelsea wins by more than 1.5 goals", 0.25, 0.22, strike=1.5)],
        "TOTAL": []}
-BY = {"NCAAWB": GAME, "NBA": NBA, "EPL": EPL}
+BY = {"NCAAWB": GAME, "WNBA": WNBA, "EPL": EPL, "NBA": WNBA}
 
 
 def fake_read(ticker):
@@ -87,12 +87,16 @@ class Board(unittest.TestCase):
             self.assertIsNone(kalshi.board(other, date(2026, 12, 7)))
 
     def test_same_city_teams_by_nickname_letter(self):
-        game = {"league": "NBA", "source": "espn", "start": "2026-12-08T03:30Z",
+        game = {"league": "WNBA", "source": "espn", "start": "2026-12-08T03:30Z",
                 "home": {"name": "Los Angeles Lakers", "location": "Los Angeles", "short": "Lakers"},
                 "away": {"name": "LA Clippers", "location": "LA", "short": "Clippers"}}
         with mock.patch.object(kalshi, "read", side_effect=fake_read):
             q = {x["side"]: x["price"] for x in kalshi.quotes(game, date(2026, 12, 7)) if x["market"] == "ML"}
-        self.assertEqual(q, {"home": kalshi.american(0.57), "away": kalshi.american(0.45)})
+            self.assertEqual(q, {"home": kalshi.american(0.57), "away": kalshi.american(0.45)})
+            # never for men's American sports, even when Kalshi lists the game
+            for league in ("NFL", "NCAAF", "NBA", "NCAAB", "NHL", "MLB", "MLS"):
+                self.assertEqual(kalshi.quotes({**game, "league": league}, date(2026, 12, 7)), [])
+                self.assertFalse(pricing.board_from_kalshi({**game, "league": league}))
 
     def test_soccer_draw_and_more_than_spreads(self):
         game = {"league": "EPL", "source": "espn", "start": "2026-12-07T17:30Z",

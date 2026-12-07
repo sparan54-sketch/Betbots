@@ -112,10 +112,12 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
   included: on the 11am run that means CS2 matches from about 11am to midnight ET that day.
 
 Lines come from ESPN (DraftKings) and Action Network's board for that date. Games ESPN
-hasn't priced yet take their line from Action Network. **Kalshi** is one more book in every league: its
-game-line prices (fee included, only sides with real size on offer) compete with the sportsbooks', and a game
-no sportsbook has priced yet (often women's college basketball) can take its line from Kalshi. Picks priced on
-Kalshi carry a green **Kalshi** tag on the card. No futures, from anyone. See ODDS_POLICY.md.
+hasn't priced yet take their line from Action Network. **Kalshi** is one more book for women's college
+basketball, the WNBA and European soccer, never for men's American sports (NFL, college football, NBA, men's
+college basketball, NHL, MLB, MLS). Its game-line prices (fee included, only sides with real size on offer)
+compete with the sportsbooks', and a game no sportsbook has priced yet (often women's college basketball) can
+take its line from Kalshi. Picks priced on Kalshi carry a green **Kalshi** tag on the card. No futures, from
+anyone. See ODDS_POLICY.md.
 
 If Marty already posted more picks for a date than Joey and Kok have, he withdraws his weakest CS2
 picks that haven't started (void, no units) so he can still make his call with all three cards equal.

@@ -453,9 +453,6 @@ def cmd_grade(data_dir, now=None):
         save(bot, st, data_dir, now)
 
 
-CS2_HOURS = 24  # Marty's CS2 look-ahead from the daily run
-
-
 def day_window(day, now):
     """(hours to look ahead, start-time filter) for one ET calendar date."""
     lo = datetime(day.year, day.month, day.day, tzinfo=ET).astimezone(timezone.utc)
@@ -490,11 +487,10 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None):
         return
     cs2 = None
     if "marty" in active and not needs_call:
-        # CS2 runs around the clock and Duel posts lines days ahead, so Marty's CS2 board is the next 24 hours
-        # from the run, not the calendar day: overnight and early-morning matches go on the card the day before.
-        cc, cd, note = cs2_candidates(now, CS2_HOURS)
-        lo, hi = now + timedelta(minutes=10), now + timedelta(hours=CS2_HOURS)
-        cc = [c for c in cc if lo <= espn.parse_time(c["start"]) < hi]
+        # Marty's CS2 matches are on the card's ET calendar date, like every other pick on every card
+        cc, cd, note = cs2_candidates(now, hours)
+        soon = now + timedelta(minutes=10)
+        cc = [c for c in cc if espn.parse_time(c["start"]) >= soon and (not within or within(c["start"]))]
         print(f"CS2 (Duel): {len(cc)} verified, gradeable sides"
               + (f"; {note}" if note else "") + (f"; dropped {cd}" if cd else ""))
         if note:

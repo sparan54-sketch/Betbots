@@ -108,9 +108,8 @@ Open `docs/index.html` through any static server (`python -m http.server -d docs
   (EST or EDT; 11am-2:59pm accepted in case GitHub starts the job late). A second hit the same day
   only re-grades. 11am is late enough for game-day lines (college boards, women's college basketball
   especially) and still before nearly every US game starts.
-- **Marty's CS2 window is the next 24 hours** from the run (starting at least 10 minutes out), not the
-  calendar day, so the overnight and early-morning European/Asian CS2 matches after the run are still
-  on his card.
+- **Every pick on every card is on that card's calendar date (Eastern time)**, Marty's CS2 matches
+  included: on the 11am run that means CS2 matches from about 11am to midnight ET that day.
 
 Lines come from ESPN (DraftKings) and Action Network's board for that date. Games ESPN
 hasn't priced yet take their line from Action Network. **Kalshi** is one more book in every league: its

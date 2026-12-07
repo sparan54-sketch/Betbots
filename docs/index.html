@@ -1406,7 +1406,7 @@ function chodeRow(p) {
   return `<div class="buy cbuy"><div class="bt"><span class="nm">${esc(p.pick)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
     <div class="bm">${ctag(p)} ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
     ${f ? `<div class="bm">Fading Kok's <b>${esc(f.pick)} ${fmtOdds(f.price)}</b></div>` : ""}${pub ? `<div class="bm">Public: ${pub.tickets}% of tickets · ${pub.money}% of money on this side</div>` : ""}
-    <details><summary>The Couch's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
+    <details><summary>Chode's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
 }
 function tagRecord(picks, tag) {
   const g = graded(picks.filter(p => p.tag === tag)), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;

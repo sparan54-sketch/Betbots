@@ -425,7 +425,7 @@ class ChodeCity(Persona):
     SPECIAL = ("philly scummer", "kok fade", "public fade", "home dog")
     intros = ["*cracks a beer*", "Pause the game, this is important.", "Hand me the remote.", "*belly scratch*",
               "I've been on this couch since Thursday and here's what I know.", "Listen up, nerds."]
-    outros = ["Somebody grab me another cold one.", "Couch has spoken.", "Back to the game.", "*burps*",
+    outros = ["Somebody grab me another cold one.", "Chode has spoken.", "Back to the game.", "*burps*",
               "Lock it. Then grab me a Lager.", "Wake me up when it cashes."]
 
     def signal(self, c):
@@ -580,7 +580,7 @@ class ChodeCity(Persona):
             return "The money's on this side even though the tickets aren't. Follow the big wallets."
         if t == "football":
             return rnd.choice(["Football's on, so football comes first.", "It's a football night. Everything else can wait."])
-        return rnd.choice(["The line's moving and so am I (to the fridge).", "Market says go. Couch says go."])
+        return rnd.choice(["The line's moving and so am I (to the fridge).", "Market says go. Chode says go."])
 
     def reasoning(self, r, brain, seed):
         text = super().reasoning(r, brain, seed)

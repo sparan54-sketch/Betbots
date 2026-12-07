@@ -305,15 +305,17 @@
    "id": "kok-2026-12-06-401920311-ML-home",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Hunty, listen. Underdog energy is my whole personality. bet365 NJ has Georgia Tech Yellow Jackets ML +320 (23.8% implied, 22.9% no-vig). Records say Georgia Tech Yellow Jackets is undervalued by ~29.0%. My number: 28.6% to cash, EV +20.3% per unit. Slay or lay, babe."
+   "reasoning": "Hunty, listen. Underdog energy is my whole personality. bet365 NJ has Georgia Tech Yellow Jackets ML +320 (23.8% implied, 22.9% no-vig). Records say Georgia Tech Yellow Jackets is undervalued by ~29.0%. My number: 28.6% to cash, EV +20.3% per unit. Slay or lay, babe.",
+   "final": "Murray State Racers 88, Georgia Tech Yellow Jackets 77",
+   "graded_at": "2026-12-07T00:23:20.309828+00:00"
   },
   {
    "event_id": "401873098",
@@ -450,29 +452,29 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.42112,
-   "rec": 0.41692,
-   "dog": 0.0671,
-   "home": -0.00892,
+   "move": -0.41966,
+   "rec": 0.39211,
+   "dog": 0.05,
+   "home": -0.02612,
    "over": 0.08,
-   "long": 0.1
+   "long": 0.08284
   },
   "segments": {
    "League: NCAAB": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 6.0,
+    "pl": -6.0
    },
    "Market: ML": {
-    "n": 5,
+    "n": 6,
     "w": 1,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 9.5,
-    "pl": -5.525
+    "risked": 11.5,
+    "pl": -7.525
    },
    "Odds: short dog (+100 to +199)": {
     "n": 2,
@@ -499,53 +501,57 @@
     "pl": -1.525
    },
    "Odds: dog (+200 to +399)": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 6.0,
-    "pl": -6.0
+    "risked": 8.0,
+    "pl": -8.0
    },
    "Signal: record edge": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 4.0,
+    "pl": -4.0
    }
   },
   "lessons": [
    {
     "date": "2026-12-06",
+    "text": "Dear diary: Graded 1: 0-1-0, -2.00u. Trusting team records less now (weight +0.417 -> +0.392). Cold spot: Odds: dog (+200 to +399) (0-4, -8.0u). Sizing it down."
+   },
+   {
+    "date": "2026-12-06",
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 5,
+  "graded": 6,
   "weight_history": [
    {
     "date": "2026-12-06",
     "w": {
-     "move": -0.42112,
-     "rec": 0.41692,
-     "dog": 0.0671,
-     "home": -0.00892,
+     "move": -0.41966,
+     "rec": 0.39211,
+     "dog": 0.05,
+     "home": -0.02612,
      "over": 0.08,
-     "long": 0.1
+     "long": 0.08284
     }
    }
   ]
  },
- "updated": "2026-12-06T22:45:54.874380+00:00",
+ "updated": "2026-12-07T00:23:20.309828+00:00",
  "summary": {
   "wins": 1,
-  "losses": 4,
+  "losses": 5,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": -5.53,
-  "risked": 9.5,
-  "roi": -0.5821,
-  "win_pct": 0.2
+  "pending": 1,
+  "units": -7.53,
+  "risked": 11.5,
+  "roi": -0.6548,
+  "win_pct": 0.1667
  }
 }

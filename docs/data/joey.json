@@ -58,15 +58,17 @@
    "id": "joey-2026-12-06-401873104-SPREAD-home",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.98,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. bet365 NJ has Arizona Cardinals +3.5 -101 (50.2% implied, 48.0% no-vig). Opened +8.5 -110; market has shifted 15.0% toward this side. Records say Arizona Cardinals is undervalued by ~5.3%. My number: 55.5% to cash, EV +10.5% per unit. We collect Sunday."
+   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. bet365 NJ has Arizona Cardinals +3.5 -101 (50.2% implied, 48.0% no-vig). Opened +8.5 -110; market has shifted 15.0% toward this side. Records say Arizona Cardinals is undervalued by ~5.3%. My number: 55.5% to cash, EV +10.5% per unit. We collect Sunday.",
+   "final": "Philadelphia Eagles 38, Arizona Cardinals 39",
+   "graded_at": "2026-12-07T00:23:20.309828+00:00"
   },
   {
    "event_id": "401873103",
@@ -118,15 +120,17 @@
    "id": "joey-2026-12-06-401873103-SPREAD-home",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.923,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Denver Broncos -17.5 -104 (51.0% implied, 48.7% no-vig). Opened -9.5 -110; market has shifted 24.0% toward this side. Records say Denver Broncos is overvalued by ~8.3%. My number: 56.1% to cash, EV +10.1% per unit. Fuggedaboutit."
+   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Denver Broncos -17.5 -104 (51.0% implied, 48.7% no-vig). Opened -9.5 -110; market has shifted 24.0% toward this side. Records say Denver Broncos is overvalued by ~8.3%. My number: 56.1% to cash, EV +10.1% per unit. Fuggedaboutit.",
+   "final": "Miami Dolphins 10, Denver Broncos 41",
+   "graded_at": "2026-12-07T00:23:20.309828+00:00"
   },
   {
    "event_id": "401873105",
@@ -440,10 +444,10 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.46798,
-   "rec": 0.29643,
-   "dog": -0.1274,
-   "home": 0.0185,
+   "move": 0.5609,
+   "rec": 0.29255,
+   "dog": -0.101,
+   "home": 0.07168,
    "over": 0.0,
    "long": -0.3
   },
@@ -457,28 +461,28 @@
     "pl": -2.0
    },
    "Market: SPREAD": {
-    "n": 2,
-    "w": 0,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 7.5,
+    "pl": 0.403
    },
    "Odds: fav (-149 to -101)": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 4.0,
+    "pl": -0.02
    },
    "Signal: steam (line moved our way)": {
-    "n": 2,
-    "w": 0,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 7.5,
+    "pl": 0.403
    },
    "League: LALIGA": {
     "n": 1,
@@ -489,45 +493,57 @@
     "pl": -1.5
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 3.5,
+    "pl": 0.423
+   },
+   "League: NFL": {
+    "n": 2,
+    "w": 2,
+    "l": 0,
+    "p": 0,
+    "risked": 4.0,
+    "pl": 3.903
    }
   },
   "lessons": [
    {
     "date": "2026-12-06",
+    "text": "Note to the family: Graded 2: 2-0-0, +3.90u. Trusting line movement more now (weight +0.468 -> +0.561)."
+   },
+   {
+    "date": "2026-12-06",
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 2,
+  "graded": 4,
   "weight_history": [
    {
     "date": "2026-12-06",
     "w": {
-     "move": 0.46798,
-     "rec": 0.29643,
-     "dog": -0.1274,
-     "home": 0.0185,
+     "move": 0.5609,
+     "rec": 0.29255,
+     "dog": -0.101,
+     "home": 0.07168,
      "over": 0.0,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-06T22:45:54.874380+00:00",
+ "updated": "2026-12-07T00:23:20.309828+00:00",
  "summary": {
-  "wins": 0,
+  "wins": 2,
   "losses": 2,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -3.5,
-  "risked": 3.5,
-  "roi": -1.0,
-  "win_pct": 0.0
+  "pending": 3,
+  "units": 0.4,
+  "risked": 7.5,
+  "roi": 0.0533,
+  "win_pct": 0.5
  }
 }

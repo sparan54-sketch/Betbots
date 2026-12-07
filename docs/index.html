@@ -700,7 +700,6 @@ function renderHouse(k) {
   el.innerHTML = `
     <div class="scene">${k === "joey" ? joeyScene(md) : kokScene(md)}
       <div class="scene-title"><b>${title[0]}</b><span>${title[1]}</span></div>
-      <div class="plaque"><small>${k === "joey" ? "Season" : "season record (sorta)"}</small>${rec(s)} · ${fmtU(s.units)}</div>
       ${window.innerWidth > 760 ? billboard(k, b) : ""}
     </div>
     ${window.innerWidth <= 760 ? billboard(k, b) : ""}

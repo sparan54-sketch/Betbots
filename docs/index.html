@@ -1041,7 +1041,7 @@ function matchupCard(b) {
 function renderLan() {
   // The LAN Party belongs to Marty Diamond Bot. Joey and Kok only show up as the subject of his daily call.
   const el = document.getElementById("tab-lan"), b = state.bots.marty;
-  const head = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Home of Marty Diamond Bot · Counter-Strike night</span></div></div>`;
+  const head = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Home of Marty Diamond Bot · Live LAN Event at Dust 2</span></div></div>`;
   if (!b) { el.innerHTML = head + `<div class="below"><div class="card"><div class="empty">Marty Diamond Bot hasn't logged in yet.</div></div></div>`; return; }
   const s = b.summary, br = b.brain, card = latestCard(b), open = b.picks.filter(p => !p.result);
   const regular = card.picks.filter(p => p.market !== "H2H"), last10 = graded(b.picks).slice(-10);

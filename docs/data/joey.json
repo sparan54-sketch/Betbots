@@ -182,15 +182,17 @@
    "id": "joey-2026-12-06-401873105-SPREAD-away",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Listen to me. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Buffalo Bills -8.5 -110 (52.4% implied, 50.0% no-vig). Opened +1.5 -120; market has shifted 30.0% toward this side. Records say Buffalo Bills is overvalued by ~11.1%. My number: 57.4% to cash, EV +9.6% per unit. Don't make me come down there."
+   "reasoning": "Listen to me. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Buffalo Bills -8.5 -110 (52.4% implied, 50.0% no-vig). Opened +1.5 -120; market has shifted 30.0% toward this side. Records say Buffalo Bills is overvalued by ~11.1%. My number: 57.4% to cash, EV +9.6% per unit. Don't make me come down there.",
+   "final": "Buffalo Bills 24, New England Patriots 26",
+   "graded_at": "2026-12-07T03:57:26.156573+00:00"
   },
   {
    "event_id": "401937101",
@@ -241,15 +243,17 @@
    "id": "joey-2026-12-06-401937101-SPREAD-home",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Sit down, I'm only sayin' this once. Somebody important moved this number. I respect that. bet365 NJ has Oklahoma City Thunder -1.5 -105 (51.2% implied, 48.9% no-vig). Opened +2.5 -115; market has shifted 11.2% toward this side. Records say Oklahoma City Thunder is overvalued by ~6.0%. My number: 56.1% to cash, EV +9.6% per unit. Fuggedaboutit."
+   "reasoning": "Sit down, I'm only sayin' this once. Somebody important moved this number. I respect that. bet365 NJ has Oklahoma City Thunder -1.5 -105 (51.2% implied, 48.9% no-vig). Opened +2.5 -115; market has shifted 11.2% toward this side. Records say Oklahoma City Thunder is overvalued by ~6.0%. My number: 56.1% to cash, EV +9.6% per unit. Fuggedaboutit.",
+   "final": "Los Angeles Lakers 117, Oklahoma City Thunder 113",
+   "graded_at": "2026-12-07T03:57:26.156573+00:00"
   },
   {
    "event_id": "401918078",
@@ -363,15 +367,17 @@
    "id": "joey-2026-12-06-401937099-SPREAD-away",
    "date": "2026-12-06",
    "made_at": "2026-12-06T15:41:17.744887+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.818,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. bet365 NJ has Washington Wizards +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +12.5 -110; market has shifted 8.4% toward this side. Records say Washington Wizards is undervalued by ~8.0%. My number: 56.9% to cash, EV +8.6% per unit. Fuggedaboutit."
+   "reasoning": "Capisce? Here's the play. Somebody important moved this number. I respect that. bet365 NJ has Washington Wizards +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +12.5 -110; market has shifted 8.4% toward this side. Records say Washington Wizards is undervalued by ~8.0%. My number: 56.9% to cash, EV +8.6% per unit. Fuggedaboutit.",
+   "final": "Washington Wizards 115, New York Knicks 112",
+   "graded_at": "2026-12-07T03:57:26.156573+00:00"
   },
   {
    "event_id": "401882784",
@@ -432,6 +438,308 @@
    "reasoning": "Close the door. The smart money already came through. We follow the money, we don't fight it. FanDuel NJ has Atl\u00e9tico Madrid -1.5 +144 (41.0% implied, 38.7% no-vig). Opened -0.5 -175; market has shifted 15.0% toward this side. Records say Atl\u00e9tico Madrid is overvalued by ~9.2%. My number: 45.8% to cash, EV +11.8% per unit. We collect Sunday.",
    "final": "Real Betis 6, Atl\u00e9tico Madrid 5",
    "graded_at": "2026-12-06T22:45:54.874380+00:00"
+  },
+  {
+   "event_id": "401919832",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-08T00:00Z",
+   "matchup": "Mercyhurst Lakers @ Coppin State Eagles",
+   "market": "ML",
+   "side": "home",
+   "team": "Coppin State Eagles",
+   "pick": "Coppin State Eagles ML",
+   "line": null,
+   "open_line": null,
+   "price": 142,
+   "open_price": 154,
+   "implied": 0.4132,
+   "fair": 0.3962,
+   "prob": 0.4536,
+   "ev": 0.0978,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.18709580918995883,
+    "rec": 0.8512021971856607,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.831,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919832",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261207&limit=500&groups=50",
+   "read_at": "2026-12-07T03:57:27+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-07-401919832-ML-home",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T03:57:26.886326+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Close the door. Every now and then the dog gets a seat at the table. DraftKings has Coppin State Eagles ML +142 (41.3% implied, 39.6% no-vig). Opened +154; market has shifted 1.9% toward this side. Records say Coppin State Eagles is undervalued by ~17.0%. My number: 45.4% to cash, EV +9.8% per unit. We collect Sunday."
+  },
+  {
+   "event_id": "401918458",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-08T01:00Z",
+   "matchup": "William & Mary Tribe @ Ole Miss Rebels",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "William & Mary Tribe",
+   "pick": "William & Mary Tribe +21.5",
+   "line": 21.5,
+   "open_line": 24.5,
+   "price": -105,
+   "open_price": -111,
+   "implied": 0.5122,
+   "fair": 0.4892,
+   "prob": 0.5623,
+   "ev": 0.0978,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8999999999999999,
+    "rec": 0.9053595291768867,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.542,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261207",
+   "read_at": "2026-12-07T03:57:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-07-401918458-SPREAD-away",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T03:57:26.886326+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Listen to me. Somebody important moved this number. I respect that. bet365 NJ has William & Mary Tribe +21.5 -105 (51.2% implied, 48.9% no-vig). Opened +24.5 -111; market has shifted 9.0% toward this side. Records say William & Mary Tribe is undervalued by ~18.1%. My number: 56.2% to cash, EV +9.8% per unit. Memory: fav (-149 to -101) plays are 2-3-0, -2.2u (sizing x0.54). Tell the boys."
+  },
+  {
+   "event_id": "401892878",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-08T00:00Z",
+   "matchup": "Columbus Blue Jackets @ Tampa Bay Lightning",
+   "market": "TOTAL",
+   "side": "under",
+   "team": null,
+   "pick": "Under 5.5",
+   "line": 5.5,
+   "open_line": 6.5,
+   "price": 112,
+   "open_price": -130,
+   "implied": 0.4717,
+   "fair": 0.4533,
+   "prob": 0.5081,
+   "ev": 0.0771,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.8,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.934,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nhl?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261207",
+   "read_at": "2026-12-07T03:57:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-07-401892878-TOTAL-under",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T03:57:26.886326+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NHL",
+    "Market: TOTAL",
+    "Odds: short dog (+100 to +199)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Capisce? Here's the play. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Under 5.5 +112 (47.2% implied, 45.3% no-vig). Opened 6.5 -130; market has shifted 8.0% toward this side. My number: 50.8% to cash, EV +7.7% per unit. Memory: steam (line moved our way) plays are 3-4-0, -1.8u (sizing x0.93). Don't make me come down there."
+  },
+  {
+   "event_id": "401921188",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-08T00:00Z",
+   "matchup": "Pennsylvania Quakers @ Lafayette Leopards",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Lafayette Leopards",
+   "pick": "Lafayette Leopards +3.5",
+   "line": 3.5,
+   "open_line": 4.5,
+   "price": -105,
+   "open_price": -112,
+   "implied": 0.5122,
+   "fair": 0.4892,
+   "prob": 0.5522,
+   "ev": 0.0782,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 0.5429768886387784,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.542,
+   "book": "BetMGM NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/ncaab?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261207",
+   "read_at": "2026-12-07T03:57:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-07-401921188-SPREAD-home",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T03:57:26.886326+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Sit down, I'm only sayin' this once. The smart money already came through. We follow the money, we don't fight it. BetMGM NJ has Lafayette Leopards +3.5 -105 (51.2% implied, 48.9% no-vig). Opened +4.5 -112; market has shifted 3.0% toward this side. Records say Lafayette Leopards is undervalued by ~10.9%. My number: 55.2% to cash, EV +7.8% per unit. Memory: fav (-149 to -101) plays are 2-3-0, -2.2u (sizing x0.54). We collect Sunday."
+  },
+  {
+   "event_id": "401892880",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-08T02:00Z",
+   "matchup": "Washington Capitals @ Vancouver Canucks",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Vancouver Canucks",
+   "pick": "Vancouver Canucks +1.5",
+   "line": 1.5,
+   "open_line": 1.5,
+   "price": -112,
+   "open_price": 105,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5588,
+   "ev": 0.0578,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.43301768653881356,
+    "rec": 0.07935998509810926,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.682,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nhl?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261207",
+   "read_at": "2026-12-07T03:57:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-07-401892880-SPREAD-home",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T03:57:26.886326+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NHL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "The family's been watchin' this one. Somebody important moved this number. I respect that. bet365 NJ has Vancouver Canucks +1.5 -112 (52.8% implied, 50.4% no-vig). Opened +1.5 +105; market has shifted 4.3% toward this side. My number: 55.9% to cash, EV +5.8% per unit. Memory: fav (-149 to -101) plays are 2-3-0, -2.2u (sizing x0.68). Fuggedaboutit."
   }
  ],
  "brain": {
@@ -444,10 +752,10 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.5609,
-   "rec": 0.29255,
+   "move": 0.4763,
+   "rec": 0.33184,
    "dog": -0.101,
-   "home": 0.07168,
+   "home": 0.04647,
    "over": 0.0,
    "long": -0.3
   },
@@ -461,28 +769,28 @@
     "pl": -2.0
    },
    "Market: SPREAD": {
-    "n": 4,
-    "w": 2,
-    "l": 2,
+    "n": 7,
+    "w": 3,
+    "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": 0.403
+    "risked": 13.5,
+    "pl": -1.779
    },
    "Odds: fav (-149 to -101)": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
+    "n": 5,
+    "w": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.02
+    "risked": 10.0,
+    "pl": -2.202
    },
    "Signal: steam (line moved our way)": {
-    "n": 4,
-    "w": 2,
-    "l": 2,
+    "n": 7,
+    "w": 3,
+    "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": 0.403
+    "risked": 13.5,
+    "pl": -1.779
    },
    "League: LALIGA": {
     "n": 1,
@@ -501,15 +809,140 @@
     "pl": 0.423
    },
    "League: NFL": {
-    "n": 2,
+    "n": 3,
     "w": 2,
-    "l": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 6.0,
+    "pl": 1.903
+   },
+   "League: NBA": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
     "p": 0,
     "risked": 4.0,
-    "pl": 3.903
+    "pl": -0.182
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-06",
+    "text": "Note to the family: Graded 3: 1-2-0, -2.18u. Trusting line movement less now (weight +0.561 -> +0.476). Cold spot: Odds: fav (-149 to -101) (2-3, -2.2u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -2.18,
+      "picks": [
+       {
+        "pick": "Buffalo Bills -8.5",
+        "price": -110,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Buffalo Bills 24, New England Patriots 26"
+       },
+       {
+        "pick": "Oklahoma City Thunder -1.5",
+        "price": -105,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Los Angeles Lakers 117, Oklahoma City Thunder 113"
+       },
+       {
+        "pick": "Washington Wizards +10.5",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Washington Wizards 115, New York Knicks 112"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.5609,
+      "new": 0.4763,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2925,
+      "new": 0.3318,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0717,
+      "new": 0.0465,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.9,
+      "before": 1.419,
+      "after": 1.184
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -2.2,
+      "before": 0.998,
+      "after": 0.852
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.78,
+      "before": 1.034,
+      "after": 0.894
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.78,
+      "before": 1.034,
+      "after": 0.894
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 3,
+      "pl": -2.2
+     }
+    ]
+   },
    {
     "date": "2026-12-06",
     "text": "Note to the family: Graded 2: 2-0-0, +3.90u. Trusting line movement more now (weight +0.468 -> +0.561)."
@@ -519,31 +952,31 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 4,
+  "graded": 7,
   "weight_history": [
    {
     "date": "2026-12-06",
     "w": {
-     "move": 0.5609,
-     "rec": 0.29255,
+     "move": 0.4763,
+     "rec": 0.33184,
      "dog": -0.101,
-     "home": 0.07168,
+     "home": 0.04647,
      "over": 0.0,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-07T00:23:20.309828+00:00",
+ "updated": "2026-12-07T03:57:26.886326+00:00",
  "summary": {
-  "wins": 2,
-  "losses": 2,
+  "wins": 3,
+  "losses": 4,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 0.4,
-  "risked": 7.5,
-  "roi": 0.0533,
-  "win_pct": 0.5
+  "pending": 5,
+  "units": -1.78,
+  "risked": 13.5,
+  "roi": -0.1319,
+  "win_pct": 0.4286
  }
 }

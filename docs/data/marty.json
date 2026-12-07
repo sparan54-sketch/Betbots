@@ -265,7 +265,7 @@
    "id": "marty-2026-12-07-duel-2741447142404042777-MAPS-home",
    "date": "2026-12-07",
    "made_at": "2026-12-07T01:20:44.069220+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: CS2",
@@ -273,7 +273,9 @@
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Private -1.5 maps +192 (Map handicap, 34.2% implied, 32.6% no-vig). bo3.gg: PRIVATE (#46, 7-3 last 10, maps 14-9) vs 33 (#98, 6-4 last 10, maps 15-9). Ranks and form make this side better than the price by ~15.0%. My number: 37.6% to cash, EV +9.9% per unit. GG, go next."
+   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Private -1.5 maps +192 (Map handicap, 34.2% implied, 32.6% no-vig). bo3.gg: PRIVATE (#46, 7-3 last 10, maps 14-9) vs 33 (#98, 6-4 last 10, maps 15-9). Ranks and form make this side better than the price by ~15.0%. My number: 37.6% to cash, EV +9.9% per unit. GG, go next.",
+   "withdrawn": true,
+   "final": "Withdrawn before start so all three cards stay equal"
   },
   {
    "event_id": "duel-2741513085603852323",
@@ -355,7 +357,7 @@
    "id": "marty-2026-12-07-duel-2741513085603852323-MAP_ML-away",
    "date": "2026-12-07",
    "made_at": "2026-12-07T01:20:44.069220+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: CS2",
@@ -363,7 +365,9 @@
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Xmeta to win Map 1 +180 (Map winner, 35.7% implied, 34.0% no-vig). bo3.gg: Nuclear TigeRES (#58, 5-5 last 10, maps 12-12) vs XMETA (unranked, 5-1 last 6, maps 11-5). Ranks and form make this side better than the price by ~15.0%. My number: 39.1% to cash, EV +9.6% per unit. If it misses I'm blaming 128-tick."
+   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Xmeta to win Map 1 +180 (Map winner, 35.7% implied, 34.0% no-vig). bo3.gg: Nuclear TigeRES (#58, 5-5 last 10, maps 12-12) vs XMETA (unranked, 5-1 last 6, maps 11-5). Ranks and form make this side better than the price by ~15.0%. My number: 39.1% to cash, EV +9.6% per unit. If it misses I'm blaming 128-tick.",
+   "withdrawn": true,
+   "final": "Withdrawn before start so all three cards stay equal"
   },
   {
    "event_id": "401937103",
@@ -481,6 +485,75 @@
     "Signal: fade (line moved against)"
    ],
    "reasoning": "Alt-tabbed out of a ranked game for this. Off-meta pick. The spreadsheet has a tab for this too. bet365 NJ has Dallas Cowboys ML +265 (27.4% implied, 26.3% no-vig). Opened +185; market has shifted 7.4% away from this side. Records say Dallas Cowboys is undervalued by ~16.3%. My number: 32.0% to cash, EV +16.9% per unit. Wildcard: one of the two plays I liked most today from any sport. If it misses I'm blaming 128-tick."
+  },
+  {
+   "event_id": "h2h-2026-12-07",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-08T02:00Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "joey",
+   "team": "Joey Chestnut Bot",
+   "pick": "Joey to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.62,
+   "ev": 0.1836,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-07T03:57:26+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-07",
+    "joey_ids": [
+     "joey-2026-12-07-401919832-ML-home",
+     "joey-2026-12-07-401918458-SPREAD-away",
+     "joey-2026-12-07-401892878-TOTAL-under",
+     "joey-2026-12-07-401921188-SPREAD-home",
+     "joey-2026-12-07-401892880-SPREAD-home"
+    ],
+    "kok_ids": [
+     "kok-2026-12-07-401921188-ML-home",
+     "kok-2026-12-07-401873108-ML-away",
+     "kok-2026-12-07-401917562-ML-away",
+     "kok-2026-12-07-401892877-TOTAL-over",
+     "kok-2026-12-07-401892878-SPREAD-home"
+    ],
+    "why": "Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.54u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-07-h2h-2026-12-07-H2H-joey",
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T03:57:26.886326+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Joey"
+   ],
+   "reasoning": "Respectfully, the model has spoken. Joey's card projects +0.61u (5 picks, 7.5u risked) vs Kok's +0.54u. Last 7 days: Joey -1.78u, Kok -9.53u; season ROI -13.2% vs -70.6%. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
   }
  ],
  "brain": {
@@ -505,13 +578,13 @@
   "graded": 0,
   "weight_history": []
  },
- "updated": "2026-12-07T01:29:44.287170+00:00",
+ "updated": "2026-12-07T03:57:26.886326+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "voids": 0,
-  "pending": 6,
+  "voids": 2,
+  "pending": 5,
   "units": 0,
   "risked": 0,
   "roi": 0.0,

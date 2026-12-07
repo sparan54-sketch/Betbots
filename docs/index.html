@@ -296,49 +296,37 @@
   .vs-pick .why { font-size: 13px; color: #cfd6e2; margin-top: 6px; line-height: 1.45; }
   .t-lan .log-row { border-bottom: 1px solid #222833; } .t-lan .filters select { max-width: 100%; background: #20242c; color: #e8ecf2; border: 1px solid #2c3340; border-radius: 6px; padding: 4px 6px; }
   .t-lan .lday { border-bottom-color: #2c3340; }
-  /* Marty's slip: the day's card as one CS2-scoreboard-style summary sheet */
-  .slip { position: relative; border-radius: 14px; overflow: hidden; color: #e8ecf2; border: 1px solid #2c3340; box-shadow: 0 10px 30px #000a;
-    background: repeating-linear-gradient(135deg, #ffffff05 0 2px, transparent 2px 9px), linear-gradient(#141821, #0e1117); }
-  .slip::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, #5d79ae 0 50%, #de9b35 50% 100%); }
-  .slip-hd { display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; align-items: center; padding: 18px 18px 12px; border-bottom: 1px solid #262c38;
-    background: radial-gradient(120% 140% at 0 0, #5d79ae2e, transparent 55%), radial-gradient(120% 140% at 100% 0, #de9b352e, transparent 55%); }
-  .slip-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .slip-brand b { font: 400 clamp(20px, 3.4vw, 28px) Bungee, sans-serif; letter-spacing: 1px; color: #fff3c4; text-shadow: 0 2px 0 #0008; white-space: nowrap; }
-  .slip-brand .side { font: 400 11px Bungee, sans-serif; padding: 4px 6px; border-radius: 4px; color: #0e1117; }
-  .slip-brand .side.ct { background: #5d79ae; color: #fff; } .slip-brand .side.t { background: #de9b35; }
-  .slip-meta { grid-column: 1; color: #9aa3b4; font: 600 12px "JetBrains Mono", ui-monospace, monospace; letter-spacing: .3px; }
-  .slip-stamp { grid-column: 2; grid-row: 1 / span 2; font: 400 13px Bungee, sans-serif; letter-spacing: 2px; padding: 8px 12px; border: 2px solid currentColor; border-radius: 6px; transform: rotate(-4deg); }
-  .slip-stamp.up { color: #ffd34d; } .slip-stamp.live { color: #ff5d5d; animation: flicker 3s infinite; } .slip-stamp.final { color: #4ade80; }
-  .slip-cols, .slip-row { display: grid; grid-template-columns: 34px minmax(0, 1fr) 64px 50px 76px 30px; gap: 10px; align-items: center; padding: 0 18px; }
-  .slip-cols { font: 700 10px Inter, sans-serif; letter-spacing: 1.2px; text-transform: uppercase; color: #6f7889; padding-top: 10px; padding-bottom: 6px; }
-  .slip-cols span:nth-child(n+3), .slip-row > :nth-child(n+3) { text-align: right; }
-  .slip-row { position: relative; padding-top: 11px; padding-bottom: 11px; border-top: 1px solid #1f2430; font: 600 14px "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
-  .slip-row:nth-child(odd of .slip-row) { background: #ffffff05; }
-  .slip-row::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--k); }
-  .slip-row .n { font: 400 15px Bungee, sans-serif; color: var(--k); }
-  .slip-row .pk b { display: block; color: #fff3c4; font-weight: 700; overflow-wrap: anywhere; }
-  .slip-row .pk small { display: block; margin-top: 3px; color: #8b93a3; font: 500 11.5px Inter, sans-serif; line-height: 1.4; }
-  .slip-row .chip { display: inline-block; font: 700 9.5px Inter, sans-serif; letter-spacing: .8px; padding: 1px 6px; border-radius: 3px; margin-right: 6px; color: #0e1117; background: var(--k); vertical-align: 1px; }
-  .slip-row .od { color: #ffd34d; } .slip-row .sk { color: #e8ecf2; font: inherit; } .slip-row .tw { color: #cfd6e2; }
-  .slip-row .tw.pos { color: #4ade80; } .slip-row .tw.neg { color: #f87171; }
-  .slip-row .rs { justify-self: end; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 5px; font: 400 12px Bungee, sans-serif; background: #262c38; color: #ffd34d; }
-  .slip-row .rs.win { background: #4ade80; color: #08260f; } .slip-row .rs.loss { background: #f87171; color: #2d0707; } .slip-row .rs.push, .slip-row .rs.void { background: #3a4150; color: #cfd6e2; }
-  .slip-row.k-cs2 { --k: #de9b35; } .slip-row.k-wild { --k: #5d79ae; } .slip-row.k-fb { --k: #8b93a3; } .slip-row.k-call { --k: #f5c518; }
-  .slip-row .m-only { display: none; }
-  .slip-ft { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid #262c38; background: #0b0d12; }
-  .slip-ft div { padding: 12px 18px; border-left: 1px solid #1f2430; } .slip-ft div:first-child { border-left: 0; }
-  .slip-ft small { display: block; font: 700 10px Inter, sans-serif; letter-spacing: 1.2px; text-transform: uppercase; color: #6f7889; }
-  .slip-ft b { display: block; margin-top: 3px; font: 400 20px Bungee, sans-serif; color: #fff3c4; } .slip-ft b.pos { color: #4ade80; } .slip-ft b.neg { color: #f87171; }
-  .slip-mix { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 10px 18px 14px; background: #0b0d12; color: #8b93a3; font: 600 11.5px "JetBrains Mono", ui-monospace, monospace; }
-  .slip-mix i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; background: var(--k); }
-  @media (max-width: 600px) {
-    .slip-hd { padding: 16px 12px 10px; } .slip-stamp { font-size: 11px; padding: 6px 8px; }
-    .slip-cols, .slip-row { grid-template-columns: 24px minmax(0, 1fr) 46px 30px 24px; gap: 7px; padding-left: 12px; padding-right: 12px; }
-    .slip-cols .tw, .slip-row .tw, .slip-row .lg { display: none; } .slip-row .m-only { display: inline; }
-    .slip-row { font-size: 13px; } .slip-row .n { font-size: 13px; }
-    .slip-ft { grid-template-columns: 1fr 1fr; } .slip-ft div:nth-child(3) { border-left: 0; } .slip-ft div:nth-child(n+3) { border-top: 1px solid #1f2430; }
-    .slip-ft div { padding: 10px 12px; } .slip-ft b { font-size: 17px; } .slip-mix { padding: 10px 12px 12px; }
-  }
+  /* summary boards (Marty, Chode): one clean line per pick, like the Don's card */
+  .sumb { max-width: 680px; margin: 0 auto 18px; border-radius: 12px; padding: 16px 18px 12px; position: relative; overflow: hidden; }
+  .sumb h3 { margin: 0; text-align: center; }
+  .sumb .date { text-align: center; margin: 2px 0 10px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+  .sumb .rows { display: grid; gap: 2px; }
+  .sumb .row { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto auto 22px; gap: 10px; align-items: center; font-size: 14px; padding: 6px 0; }
+  .sumb .row .k { font: 700 9px Inter, sans-serif; letter-spacing: .5px; text-align: center; padding: 3px 0; border-radius: 3px; color: #fff; background: var(--k); }
+  .sumb .row .p { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sumb .row .o, .sumb .row .u { font-variant-numeric: tabular-nums; text-align: right; }
+  .sumb .tot { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; margin-top: 10px; padding-top: 9px; font-size: 12px; }
+  .sumb .tot b { font-weight: 700; } .sumb .tot .pos { color: #4ade80; } .sumb .tot .neg { color: #f87171; }
+  @media (max-width: 520px) { .sumb .tot { font-size: 11px; gap: 4px 10px; } .sumb { padding: 14px 12px 10px; } .sumb .row { grid-template-columns: 30px minmax(0, 1fr) auto auto 20px; gap: 7px; font-size: 13px; } }
+  /* Marty: CS2 in-game scoreboard (the TAB screen) */
+  .sumb.mb { background: linear-gradient(#141821f2, #0d1015f2); border: 1px solid #2c3340; box-shadow: 0 10px 30px #000a; color: #e8ecf2; font-family: "JetBrains Mono", ui-monospace, monospace; }
+  .sumb.mb::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, #5d79ae 0 50%, #de9b35 50% 100%); }
+  .sumb.mb h3 { font: 400 clamp(20px, 3.2vw, 26px) Bungee, sans-serif; color: #fff3c4; letter-spacing: 1px; }
+  .sumb.mb h3 small { font: 400 11px Bungee, sans-serif; padding: 3px 5px; border-radius: 3px; vertical-align: 4px; margin: 0 8px; }
+  .sumb.mb .date { color: #de9b35; font-family: "JetBrains Mono", monospace; }
+  .sumb.mb .row { border-top: 1px solid #222833; } .sumb.mb .row:nth-child(odd) { background: linear-gradient(90deg, transparent, #ffffff06, transparent); }
+  .sumb.mb .row .k { color: #0d1015; } .sumb.mb .row .p { color: #fff3c4; } .sumb.mb .row .o { color: #ffd34d; }
+  .sumb.mb .tot { border-top: 2px solid #262c38; color: #8b93a3; }
+  /* Chode: Chode City Sports Network on-screen graphic */
+  .sumb.cb { background: linear-gradient(#0b3d2cf0, #062319f0); border: 2px solid #1b9aa0; box-shadow: 0 0 0 3px #0a1712, 0 0 22px #1b9aa066, inset 0 0 30px #1b9aa026; color: #eef7f3; padding-top: 0; }
+  .sumb.cb .bar { display: flex; align-items: center; gap: 10px; margin: 0 -18px 10px; padding: 8px 14px; background: linear-gradient(90deg, #0a1712, #11352b 60%, #0a1712); border-bottom: 2px solid #1b9aa0; }
+  .sumb.cb .bar .net { font: 400 12px Bungee, sans-serif; background: #ffd21f; color: #0a1712; padding: 2px 6px; border-radius: 3px; }
+  .sumb.cb .bar h3 { flex: 1; text-align: left; font: 400 clamp(17px, 2.8vw, 22px) Bungee, sans-serif; color: #fff; letter-spacing: 1px; }
+  .sumb.cb .bar .live { font: 700 11px Inter, sans-serif; color: #fff; letter-spacing: 1px; } .sumb.cb .bar .live::before { content: "● "; color: #ff3b3b; animation: flicker 3s infinite; }
+  .sumb.cb .date { text-align: left; color: #7fd3c0; margin-top: 0; }
+  .sumb.cb .row { border-bottom: 1px solid #1b9aa033; } .sumb.cb .row .p { color: #fff; } .sumb.cb .row .o { color: #7fd3c0; }
+  .sumb.cb .tot { justify-content: flex-start; margin: 10px -18px -12px; padding: 8px 18px; background: #0a1712; color: #a9c9be; font-family: "JetBrains Mono", monospace; }
+  @media (max-width: 520px) { .sumb.cb .bar { margin: 0 -12px 8px; } .sumb.cb .tot { margin: 8px -12px -10px; padding: 8px 12px; } }
   .t-lan .grid2 { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); margin-top: 18px; }
   .t-hood { background: #2f5d23; }
   .t-hood .scene-title { left: 50%; transform: translateX(-50%); top: 3%; text-align: center; width: 92%; }
@@ -1118,42 +1106,34 @@ function matchupCard(b) {
     : `<div class="empty">${c.picks.length ? `Marty's ${esc(dayLabel(c.date))} card is up early. His call on who wins more units drops once Joey's and Kok's cards post.` : "No call yet."}</div>`}
     <div class="sub" style="margin-top:8px">Marty's calls so far: ${w}-${l}</div></div>`;
 }
-// Marty's slip: one summary sheet for the whole day's card, styled like a CS2 scoreboard
+// summary boards: the day's card at a glance, one line per pick (styled per bot)
 function toWin(p) { return p.units * (p.price > 0 ? p.price / 100 : 100 / -p.price); }
-function martySlip(card) {
-  if (!card.picks.length) return "";
-  const live = card.picks, now = Date.now();
-  const order = p => p.market === "H2H" ? 3 : p.wildcard ? 2 : p.fallback ? 1 : 0;
-  const picks = [...card.picks].sort((a, b) => order(a) - order(b) || a.start.localeCompare(b.start));
-  const kind = p => p.market === "H2H" ? ["k-call", "CALL"] : p.wildcard ? ["k-wild", "WILDCARD"] : p.fallback ? ["k-fb", "FALLBACK"] : ["k-cs2", "CS2"];
-  const clock = s => new Date(s).toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }) + " ET";
-  const event = p => p.market === "H2H" ? "Joey vs Kok · fixed house line · settles when both cards are graded"
-    : `${esc(p.matchup)}<span class="lg"> · ${esc(String(p.league_name || "").replace(/^CS2 - /, ""))}</span> · ${clock(p.start)}`;
-  let n = 0;
-  const rows = picks.map(p => {
-    const [k, label] = kind(p), done = p.result && p.result !== "void", r = status(p);
-    const win = done ? fmtU(p.pl) : "+" + toWin(p).toFixed(2) + "u";
-    return `<div class="slip-row ${k}"><span class="n">${String(++n).padStart(2, "0")}</span>
-      <div class="pk"><b>${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}</b><small><span class="chip">${label}</span>${event(p)}<span class="m-only"> · ${done ? "P/L" : "to win"} ${win}</span></small></div>
-      <span class="od">${fmtOdds(p.price)}</span><span class="sk">${p.units}u</span><span class="tw ${done ? cls(p.pl) : ""}">${win}</span>
-      <span class="rs ${r}" title="${r}">${RES[r]}</span></div>`;
+function sumRows(picks, kind) {
+  return picks.map(p => {
+    const [lbl, col] = kind(p), name = p.market === "H2H" ? (p.side === "joey" ? "Joey over Kok" : "Kok over Joey") : p.pick;
+    return `<div class="row"><i class="k" style="--k:${col}">${lbl}</i><span class="p" title="${esc(p.pick)}">${esc(name)}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}" title="${status(p)}">${RES[status(p)]}</span></div>`;
   }).join("");
-  const risked = live.reduce((t, p) => t + p.units, 0), pays = live.reduce((t, p) => t + toWin(p), 0);
-  const settled = live.filter(p => p.result), pl = settled.reduce((t, p) => t + (p.result !== "void" ? p.pl : 0), 0);
-  const stamp = settled.length === live.length ? ["final", "FINAL"] : live.some(p => !p.result && Date.parse(p.start) <= now) ? ["live", "LIVE"] : ["up", "LOCKED IN"];
-  const count = f => card.picks.filter(f).length, regular = p => p.market !== "H2H";
-  const mix = [["#de9b35", count(p => regular(p) && !p.wildcard && !p.fallback), "CS2"], ["#5d79ae", count(p => regular(p) && p.wildcard), "wildcard"],
-    ["#8b93a3", count(p => regular(p) && p.fallback), "fallback"], ["#f5c518", count(p => p.market === "H2H"), "Joey-vs-Kok call"]]
-    .filter(m => m[1]).map(([c, v, l]) => `<span><i style="--k:${c}"></i>${v} ${l}</span>`).join("");
-  return `<div class="slip">
-    <div class="slip-hd"><div class="slip-brand"><span class="side ct">CT</span><b>Marty's Slip</b><span class="side t">T</span></div>
-      <div class="slip-stamp ${stamp[0]}">${stamp[1]}</div>
-      <div class="slip-meta">${esc(dayLabel(card.date))} · ${live.length} plays · Marty Diamond Bot</div></div>
-    <div class="slip-cols"><span>#</span><span>Play</span><span>Odds</span><span>Stake</span><span class="tw">To win</span><span></span></div>
-    ${rows}
-    <div class="slip-ft"><div><small>Risked</small><b>${risked.toFixed(1)}u</b></div><div><small>If all hit</small><b class="pos">+${pays.toFixed(2)}u</b></div>
-      <div><small>Today</small><b class="${cls(pl)}">${fmtU(pl)}</b></div><div><small>Graded</small><b>${settled.length}/${live.length}</b></div></div>
-    <div class="slip-mix">${mix}</div></div>`;
+}
+function sumTotals(picks) {
+  const risk = picks.reduce((t, p) => t + p.units, 0), pays = picks.reduce((t, p) => t + toWin(p), 0);
+  const done = picks.filter(p => p.result), pl = done.reduce((t, p) => t + (p.result !== "void" ? p.pl : 0), 0);
+  return `<div class="tot"><span>Risk <b>${risk.toFixed(1)}u</b></span><span>All hit <b class="pos">+${pays.toFixed(2)}u</b></span><span>Today <b class="${cls(pl)}">${fmtU(pl)}</b></span><span>Graded <b>${done.length}/${picks.length}</b></span></div>`;
+}
+function martyBoard(card) {
+  if (!card.picks.length) return "";
+  const order = p => p.market === "H2H" ? 2 : p.wildcard ? 1 : 0;
+  const picks = [...card.picks].sort((a, b) => order(a) - order(b) || a.start.localeCompare(b.start));
+  const kind = p => p.market === "H2H" ? ["CALL", "#f5c518"] : p.wildcard ? ["WILD", "#5d79ae"] : p.fallback ? ["ALT", "#8b93a3"] : ["CS2", "#de9b35"];
+  return `<div class="sumb mb"><h3><small style="background:#5d79ae;color:#fff">CT</small>Marty's Card<small style="background:#de9b35;color:#0d1015">T</small></h3>
+    <div class="date">${esc(dayLabel(card.date))}</div><div class="rows">${sumRows(picks, kind)}</div>${sumTotals(picks)}</div>`;
+}
+function chodeBoard(card) {
+  if (!card.picks.length) return "";
+  const short = { "philly scummer": "SCUM", "kok fade": "FADE", "public fade": "PUB", "home dog": "DOG", "football": "FB", "sharp": "SHRP" };
+  const kind = p => [short[p.tag] || "PLAY", (CTAG[p.tag] || [0, "#37474f"])[1]];
+  const live = card.picks.some(p => !p.result && Date.parse(p.start) <= Date.now());
+  return `<div class="sumb cb"><div class="bar"><span class="net">CCSN</span><h3>Chode's Card</h3><span class="live">${live ? "LIVE" : card.picks.every(p => p.result) ? "FINAL" : "TONIGHT"}</span></div>
+    <div class="date">${esc(dayLabel(card.date))} · live from the couch</div><div class="rows">${sumRows(card.picks, kind)}</div>${sumTotals(card.picks)}</div>`;
 }
 function renderLan() {
   // The LAN Party belongs to Marty Diamond Bot. Joey and Kok only show up as the subject of his daily call.
@@ -1163,7 +1143,7 @@ function renderLan() {
   const s = b.summary, br = b.brain, card = latestCard(b), open = b.picks.filter(p => !p.result);
   const regular = card.picks.filter(p => p.market !== "H2H"), last10 = graded(b.picks).slice(-10);
   el.innerHTML = head + `<div class="below">
-      ${martySlip(card)}
+      ${martyBoard(card)}
       <div class="grid2">
         <div class="card"><h2>Marty's Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
           ${regular.length ? regular.map(martyRow).join("") : '<div class="empty">No card yet.</div>'}
@@ -1421,8 +1401,9 @@ function renderChode() {
   const fades = b.picks.filter(p => p.tag === "kok fade" && p.faded);
   const kokOnFaded = graded(fades.map(p => kokPicks.get(p.faded.id)).filter(Boolean));
   el.innerHTML = head + `<div class="below">
+      ${chodeBoard(card)}
       <div class="grid2">
-        <div class="card"><h2>Today's Picks · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
+        <div class="card"><h2>Chode's Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
           ${card.picks.map(chodeRow).join("")}</div>
         <div class="card"><h2>The Specials</h2>
           <table class="sb ctab"><thead><tr><th>Play</th><th>W-L-P</th><th>Units</th><th>Open</th></tr></thead><tbody>

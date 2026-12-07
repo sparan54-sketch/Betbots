@@ -291,6 +291,29 @@
   .plate .day { display: flex; justify-content: space-between; font-size: 13px; padding-top: 8px; font-weight: 700; }
   .plate .crown { display: table; margin: 10px 14px -6px auto; font: 400 11px Bungee; background: #ffd34d; color: #3b2a00; padding: 4px 8px; border-radius: 999px; }
   .plate .crown.cold { background: #e3e7ee; color: #3a4250; }
+  .plate .deco { position: absolute; right: 12px; bottom: 10px; font-size: 54px; opacity: .12; pointer-events: none; transform: rotate(-12deg); }
+  .plate .head, .plate .stats, .plate .today, .plate .crown { position: relative; z-index: 1; }
+  /* Joey: hot dog stand. Bun-colored paper, ketchup and mustard squiggles */
+  .p-joey { background: #fde9c4; color: #3a1d0c; }
+  .p-joey .cloth { height: 18px; background: #c0392b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='18'%3E%3Cpath d='M0 9 q5 -7 10 0 t10 0 t10 0 t10 0' stroke='%23ffcc00' stroke-width='4' fill='none'/%3E%3C/svg%3E") repeat-x; }
+  .p-joey .stat { background: #f6d38f; border: 2px solid #e0a43a; }
+  .p-joey .today h4 { color: #c0392b; } .p-joey .nm { color: #8a2216; }
+  .p-joey .tr { border-bottom: 2px dashed #e7b54a; }
+  .p-joey .deco { opacity: .2; font-size: 64px; }
+  /* Kok: pride. Rainbow banner and frame */
+  .p-kok { background: #fff; color: #23122e; border: 4px solid transparent; background-image: linear-gradient(#fff, #fff), linear-gradient(90deg, #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787); background-origin: border-box; background-clip: padding-box, border-box; }
+  .p-kok .cloth { height: 18px; background: linear-gradient(#e40303 0 16.6%, #ff8c00 0 33.3%, #ffed00 0 50%, #008026 0 66.6%, #004dff 0 83.3%, #750787 0); }
+  .p-kok .stat { background: linear-gradient(135deg, #ffe0ef, #e8e0ff 50%, #dff5ff); }
+  .p-kok .today h4 { background: linear-gradient(90deg, #e40303, #ff8c00, #c9a800, #008026, #004dff, #750787); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .p-kok .nm { color: #750787; } .p-kok .tr { border-bottom: 1px dashed #d9b8f0; }
+  .p-kok .deco { opacity: .25; }
+  /* Marty: Bronx pinstripes. Navy on white, baseball stitching */
+  .p-marty { background: #fbfcff repeating-linear-gradient(90deg, transparent 0 22px, #1c2c5b22 22px 24px); color: #0c2340; }
+  .p-marty .cloth { height: 18px; background: #0c2340 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='18'%3E%3Cpath d='M4 5 l4 4 l-4 4 M14 5 l4 4 l-4 4' stroke='%23e4002b' stroke-width='2' fill='none'/%3E%3C/svg%3E") repeat-x; }
+  .p-marty .stat { background: #fff; border: 2px solid #0c2340; }
+  .p-marty .today h4, .p-marty .nm { color: #0c2340; }
+  .p-marty .tr { border-bottom: 1px solid #c4cbdb; }
+  .p-marty .av { box-shadow: 0 0 0 3px #0c2340; }
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
 </style>
 </head>
@@ -865,9 +888,9 @@ function renderHood() {
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate ${leader === k ? "leader" : ""}"><div class="cloth"></div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
-        <div class="head"><div class="av" style="background:${COLORS[k]}${k === "marty" ? ";color:#1b1b1b" : ""}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
+        <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>

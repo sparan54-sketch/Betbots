@@ -393,6 +393,33 @@
   .p-marty .tr { border-bottom: 1px solid #c4cbdb; }
   .p-marty .av { box-shadow: 0 0 0 3px #0c2340; }
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
+  /* Season race: cumulative units / record for all four bots (palette validated for this dark surface, adjacent order) */
+  .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
+    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05;
+    background: var(--surface); color: var(--ink); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 22px #0007; margin-bottom: 18px; }
+  .race .cloth { height: 14px; background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/14px 14px; }
+  .race .in { padding: 14px 16px 12px; }
+  .race h3 { margin: 0; font: 400 clamp(17px, 4.6vw, 22px) Bungee, sans-serif; letter-spacing: .3px; }
+  .race .sub { color: var(--ink2); font-size: 13px; margin: 2px 0 10px; }
+  .race .ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin-bottom: 6px; }
+  .race .seg { display: inline-flex; border: 1px solid #3a3a3a; border-radius: 999px; padding: 2px; }
+  .race .seg button { all: unset; cursor: pointer; font-size: 12.5px; font-weight: 700; padding: 5px 12px; border-radius: 999px; color: var(--ink2); }
+  .race .seg button[aria-pressed="true"] { background: #efefef; color: #111; }
+  .race .seg button:focus-visible { outline: 2px solid #efefef; outline-offset: 2px; }
+  .race .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--ink); }
+  .race .legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .race .legend svg { width: 12px; height: 12px; }
+  .race .chart-wrap svg text { fill: var(--ink2); opacity: 1; }
+  .race .chart-wrap svg text.end { fill: var(--ink); font-weight: 700; }
+  .race .tip { background: #232323; border-color: #3a3a3a; }
+  .race .tip .r { display: grid; grid-template-columns: 12px auto auto auto; gap: 8px; align-items: center; }
+  .race .tip .r b { font-weight: 700; } .race .tip .muted { color: var(--ink2); }
+  .race details { margin-top: 8px; font-size: 13px; } .race summary { cursor: pointer; color: var(--ink2); }
+  .race table { width: 100%; border-collapse: collapse; margin-top: 8px; font-variant-numeric: tabular-nums; }
+  .race th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--ink2); font-weight: 700; padding: 4px 6px; border-bottom: 1px solid #3a3a3a; }
+  .race td { padding: 6px; border-bottom: 1px solid #2a2a2a; } .race td.n, .race th.n { text-align: right; }
+  .race .pos { color: #3fb950; } .race .neg { color: #f85149; }
+  .race .empty { color: var(--ink2); padding: 18px 0; }
 </style>
 </head>
 <body>
@@ -1040,7 +1067,7 @@ function renderHood() {
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
   const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
-    <div class="below"><div class="plates">${bots.map(b => {
+    <div class="below"><div class="race" id="race"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
       return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
@@ -1052,6 +1079,101 @@ function renderHood() {
           ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
+  seasonRace(document.getElementById("race"), bots);
+}
+
+// Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.
+// Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
+const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
+  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty", shape: "diamond" } };
+const RACE_ORDER = ["joey", "kok", "chode", "marty"];  // fixed order = the validated palette order
+function raceMark(shape, cx, cy, r, fill, ring) {
+  const st = ring ? ` stroke="${ring}" stroke-width="2"` : "";
+  if (shape === "circle") return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${st}/>`;
+  if (shape === "square") return `<rect x="${cx - r * .9}" y="${cy - r * .9}" width="${r * 1.8}" height="${r * 1.8}" rx="1.5" fill="${fill}"${st}/>`;
+  if (shape === "triangle") return `<path d="M${cx} ${cy - r * 1.15} L${cx + r * 1.1} ${cy + r * .8} L${cx - r * 1.1} ${cy + r * .8}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
+  return `<path d="M${cx} ${cy - r * 1.2} L${cx + r * 1.2} ${cy} L${cx} ${cy + r * 1.2} L${cx - r * 1.2} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
+}
+function raceData(bots) {
+  const keys = RACE_ORDER.filter(k => bots.some(b => b.bot.slug === k));
+  const by = Object.fromEntries(bots.map(b => [b.bot.slug, b]));
+  const days = [...new Set(keys.flatMap(k => graded(by[k].picks).map(p => p.date)))].sort();
+  const series = Object.fromEntries(keys.map(k => {
+    let u = 0, w = 0, l = 0, ps = 0, risk = 0;
+    const g = graded(by[k].picks), pts = [{ d: null, u: 0, w: 0, l: 0, p: 0, risk: 0, day: 0 }];
+    for (const d of days) {
+      const today = g.filter(p => p.date === d), dayPl = today.reduce((t, p) => t + p.pl, 0);
+      u += dayPl; risk += today.reduce((t, p) => t + p.units, 0);
+      w += today.filter(p => p.result === "win").length; l += today.filter(p => p.result === "loss").length; ps += today.filter(p => p.result === "push").length;
+      pts.push({ d, u, w, l, p: ps, risk, day: dayPl });
+    }
+    return [k, pts];
+  }));
+  return { keys, days: [null, ...days], series };
+}
+function seasonRace(el, bots) {
+  if (!el) return;
+  const metric = state.raceMetric || "units", { keys, days, series } = raceData(bots);
+  const start = (bots.find(b => b.season_start) || {}).season_start;
+  const val = pt => metric === "units" ? pt.u : pt.w - pt.l;
+  const fmtV = v => metric === "units" ? fmtU(v) : (v > 0 ? "+" : "") + v;
+  const color = k => `var(--s-${k})`;
+  const legend = keys.map(k => `<span><svg viewBox="-7 -7 14 14" aria-hidden="true">${raceMark(RACE[k].shape, 0, 0, 5, color(k))}</svg>${esc(state.bots[k].bot.name)}</span>`).join("");
+  el.innerHTML = `<div class="cloth"></div><div class="in">
+    <h3>Season Race</h3><div class="sub">Every bot, cumulative${start ? ` since ${esc(dayLabel(start))}` : ""}. Graded picks only; voids don't count.</div>
+    <div class="ctl"><div class="legend">${legend}</div>
+      <div class="seg" role="group" aria-label="Compare by"><button type="button" data-m="units" aria-pressed="${metric === "units"}">Units</button><button type="button" data-m="record" aria-pressed="${metric === "record"}">Record (W − L)</button></div></div>
+    <div class="plot"></div>
+    <details><summary>Standings table</summary><table><tr><th>Bot</th><th class="n">Record</th><th class="n">Win %</th><th class="n">Units</th><th class="n">ROI</th></tr>
+      ${keys.map(k => series[k].at(-1)).map((pt, i) => [keys[i], pt]).sort((a, b) => b[1].u - a[1].u).map(([k, pt]) => `<tr><td>${esc(state.bots[k].bot.name)}</td><td class="n">${pt.w}-${pt.l}-${pt.p}</td>
+        <td class="n">${pt.w + pt.l ? Math.round(pt.w / (pt.w + pt.l) * 100) + "%" : "–"}</td><td class="n ${cls(pt.u)}">${fmtU(pt.u)}</td><td class="n">${pt.risk ? (pt.u / pt.risk * 100).toFixed(1) + "%" : "–"}</td></tr>`).join("")}</table></details></div>`;
+  el.querySelectorAll(".seg button").forEach(b => b.onclick = () => { state.raceMetric = b.dataset.m; seasonRace(el, bots); });
+  const plot = el.querySelector(".plot");
+  if (days.length < 2) { plot.innerHTML = '<div class="empty">The race starts once the first picks of the season are graded.</div>'; return; }
+  const W = Math.max(300, Math.round(plot.clientWidth || 640)), narrow = W < 480, H = narrow ? 250 : 290;
+  const m = { t: 14, r: narrow ? 84 : 104, b: 26, l: 40 };
+  const all = keys.flatMap(k => series[k].map(val)).concat([0]);
+  let lo = Math.min(...all), hi = Math.max(...all); const pad = Math.max(metric === "units" ? 1 : 1, (hi - lo) * .12); lo -= pad; hi += pad;
+  const n = days.length, x = i => m.l + i * (W - m.l - m.r) / (n - 1), y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  const step = Math.max(metric === "units" ? 0.5 : 1, niceStep((hi - lo) / 4));
+  let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${metric === "units" ? "Cumulative units" : "Wins minus losses"} by day for each bot">`;
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) {
+    const z = Math.abs(v) < 1e-9;
+    svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${z ? "#ffffff66" : "var(--grid)"}" ${z ? "" : 'stroke-dasharray="2 4"'}/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${metric === "units" ? (v > 0 ? "+" : "") + +v.toFixed(1) : (v > 0 ? "+" : "") + Math.round(v)}</text>`;
+  }
+  const every = Math.max(1, Math.ceil(n / (narrow ? 4 : 7)));
+  days.forEach((d, i) => { if (i % every === 0 || i === n - 1) svg += `<text x="${x(i)}" y="${H - 7}" text-anchor="${i === 0 ? "start" : i === n - 1 ? "end" : "middle"}">${d ? esc(dayLabel(d).replace(/^\w+, /, "")) : "Start"}</text>`; });
+  // W − L is a whole number, so bots tie a lot: nudge each line a few pixels apart so a tie never hides one.
+  const dy = k => metric === "record" ? (keys.indexOf(k) - (keys.length - 1) / 2) * 3 : 0;
+  const marks = n <= 21;  // markers on every day while the season is short; ends only after that
+  for (const k of keys) {
+    const pts = series[k].map((pt, i) => [x(i), y(val(pt)) + dy(k)]);
+    svg += `<polyline fill="none" stroke="${color(k)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${pts.map(q => q.join(",")).join(" ")}"/>`;
+    pts.forEach((q, i) => { if (marks || i === n - 1) svg += raceMark(RACE[k].shape, q[0], q[1], 4, color(k), "#191919"); });
+  }
+  // end labels: name + value, nudged apart so they never overlap
+  const ends = keys.map(k => ({ k, v: val(series[k].at(-1)), y: y(val(series[k].at(-1))) })).sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) ends[i].y = Math.max(ends[i].y, ends[i - 1].y + 15);
+  const over = ends.length ? ends.at(-1).y - (H - m.b) : 0; if (over > 0) ends.forEach(e => e.y -= over);
+  for (const e of ends) svg += `<text class="end" x="${x(n - 1) + 10}" y="${e.y + 4}">${RACE[e.k].nm} ${fmtV(e.v)}</text>`;
+  svg += `<line class="xh" y1="${m.t}" y2="${H - m.b}" stroke="#ffffff80" visibility="hidden"/><g class="hl"></g><rect class="hit" x="0" y="0" width="${W}" height="${H}" fill="transparent"/></svg>`;
+  plot.innerHTML = `<div class="chart-wrap">${svg}<div class="tip" role="status"></div></div>`;
+  const wrap = plot.querySelector(".chart-wrap"), sv = wrap.querySelector("svg"), tip = wrap.querySelector(".tip"), xh = sv.querySelector(".xh"), hl = sv.querySelector(".hl");
+  const show = i => {
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible");
+    hl.innerHTML = keys.map(k => raceMark(RACE[k].shape, x(i), y(val(series[k][i])) + dy(k), 6, color(k), "#191919")).join("");
+    const rows = keys.map(k => [k, series[k][i]]).sort((a, b) => val(b[1]) - val(a[1]));
+    tip.innerHTML = `<b>${days[i] ? esc(dayLabel(days[i])) : "Season start"}</b>` + rows.map(([k, pt]) => `<div class="r"><svg viewBox="-7 -7 14 14" width="12" height="12">${raceMark(RACE[k].shape, 0, 0, 5, color(k))}</svg><b>${RACE[k].nm}</b><span>${pt.w}-${pt.l}-${pt.p}</span><span class="${cls(pt.u)}">${fmtU(pt.u)}</span></div>`).join("")
+      + (days[i] ? `<div class="muted" style="margin-top:4px">Record W-L-P · units to date</div>` : "");
+    tip.style.display = "block";
+    const r = sv.getBoundingClientRect(), px = x(i) * r.width / W;
+    tip.style.left = (px + 12 + tip.offsetWidth > r.width ? Math.max(0, px - 12 - tip.offsetWidth) : px + 12) + "px"; tip.style.top = "8px";
+  };
+  const move = ev => { const r = sv.getBoundingClientRect(), cx = ev.touches ? ev.touches[0].clientX : ev.clientX;
+    show(Math.max(0, Math.min(n - 1, Math.round(((cx - r.left) * W / r.width - m.l) / ((W - m.l - m.r) / (n - 1)))))); };
+  const hide = () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); hl.innerHTML = ""; };
+  sv.addEventListener("mousemove", move); sv.addEventListener("touchstart", move, { passive: true }); sv.addEventListener("touchmove", move, { passive: true });
+  sv.addEventListener("mouseleave", hide);
 }
 
 // ---------------------------------------------------------------- tabs

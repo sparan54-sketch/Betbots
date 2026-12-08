@@ -1525,7 +1525,16 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
 
 (async function init() {
   if (window.__EMBED) Object.assign(state.bots, window.__EMBED);
-  else for (const k of ["joey", "kok", "marty", "chode"]) { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`); if (r.ok) { const d = await r.json(); if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; } } catch (e) { } }
+  else {
+    // never use a saved copy: phones and GitHub's servers can hand back an old data file (the ?ts= is ignored by
+    // GitHub's cache), so ask for a fresh read, and re-read any bot whose data is older than the newest one
+    const load = async (k, mode) => { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`, { cache: mode }); if (r.ok) { const d = await r.json(); if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; } } catch (e) { } };
+    const ks = ["joey", "kok", "marty", "chode"];
+    await Promise.all(ks.map(k => load(k, "no-store")));
+    const newest = ks.map(k => state.bots[k] && state.bots[k].updated).filter(Boolean).sort().pop();
+    const stale = ks.filter(k => state.bots[k] && newest && Date.parse(newest) - Date.parse(state.bots[k].updated) > 120000);
+    if (stale.length) await Promise.all(stale.map(k => load(k, "reload")));
+  }
   const any = Object.values(state.bots)[0];
   if (any) {
     const up = Object.values(state.bots).map(b => b.updated).sort().pop();

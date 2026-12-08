@@ -57,15 +57,17 @@
    "id": "kok-2026-12-07-401927073-SPREAD-away",
    "date": "2026-12-07",
    "made_at": "2026-12-07T14:07:13.204728+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Grab your fan, it's getting hot. Everyone piled on the other side. Cute. I'll take the discount. DraftKings has Kent State Golden Flashes +56.5 -110 (52.4% implied, 50.0% no-vig). Opened +52.5 -110; market has shifted 12.0% away from this side. My number: 56.9% to cash, EV +8.6% per unit. Memory: fade (line moved against) plays are 1-4-0, -5.5u (sizing x0.66). Slay or lay, babe."
+   "reasoning": "Grab your fan, it's getting hot. Everyone piled on the other side. Cute. I'll take the discount. DraftKings has Kent State Golden Flashes +56.5 -110 (52.4% implied, 50.0% no-vig). Opened +52.5 -110; market has shifted 12.0% away from this side. My number: 56.9% to cash, EV +8.6% per unit. Memory: fade (line moved against) plays are 1-4-0, -5.5u (sizing x0.66). Slay or lay, babe.",
+   "final": "Kent State Golden Flashes 33, Michigan Wolverines 109",
+   "graded_at": "2026-12-08T12:59:18.888580+00:00"
   },
   {
    "event_id": "401918922",
@@ -116,15 +118,17 @@
    "id": "kok-2026-12-07-401918922-SPREAD-away",
    "date": "2026-12-07",
    "made_at": "2026-12-07T14:07:13.204728+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Kok Bot has spoken. Everyone piled on the other side. Cute. I'll take the discount. Parx NJ has Lehigh Mountain Hawks +32.5 -108 (51.9% implied, 49.0% no-vig). Opened +29.5 -110; market has shifted 9.0% away from this side. My number: 55.2% to cash, EV +6.4% per unit. Memory: fade (line moved against) plays are 1-4-0, -5.5u (sizing x0.66). And that's on period."
+   "reasoning": "Kok Bot has spoken. Everyone piled on the other side. Cute. I'll take the discount. Parx NJ has Lehigh Mountain Hawks +32.5 -108 (51.9% implied, 49.0% no-vig). Opened +29.5 -110; market has shifted 9.0% away from this side. My number: 55.2% to cash, EV +6.4% per unit. Memory: fade (line moved against) plays are 1-4-0, -5.5u (sizing x0.66). And that's on period.",
+   "final": "Lehigh Mountain Hawks 39, Maryland Terrapins 88",
+   "graded_at": "2026-12-08T12:59:18.888580+00:00"
   },
   {
    "event_id": "401920010",
@@ -172,15 +176,17 @@
    "id": "kok-2026-12-07-401920010-ML-home",
    "date": "2026-12-07",
    "made_at": "2026-12-07T14:45:30.849103+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.08,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has SIU Edwardsville Cougars ML +208 (32.5% implied, 31.5% no-vig). Records say SIU Edwardsville Cougars is undervalued by ~24.7%. My number: 37.8% to cash, EV +16.5% per unit. Memory: dog (+200 to +399) plays are 0-5-0, -10.0u (sizing x0.35). And that's on period."
+   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has SIU Edwardsville Cougars ML +208 (32.5% implied, 31.5% no-vig). Records say SIU Edwardsville Cougars is undervalued by ~24.7%. My number: 37.8% to cash, EV +16.5% per unit. Memory: dog (+200 to +399) plays are 0-5-0, -10.0u (sizing x0.35). And that's on period.",
+   "final": "Southern Illinois Salukis 64, SIU Edwardsville Cougars 72",
+   "graded_at": "2026-12-08T12:59:18.888580+00:00"
   },
   {
    "event_id": "401923483",
@@ -228,15 +234,17 @@
    "id": "kok-2026-12-07-401923483-ML-home",
    "date": "2026-12-07",
    "made_at": "2026-12-07T14:45:30.849103+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Kok Bot has spoken. Underdog energy is my whole personality. Kalshi has Houston Cougars ML +109 (47.9% implied, 45.8% no-vig). Records say Houston Cougars is undervalued by ~26.0%. My number: 52.8% to cash, EV +10.3% per unit. Memory: ML plays are 1-6-0, -9.5u (sizing x0.43). And that's on period."
+   "reasoning": "Kok Bot has spoken. Underdog energy is my whole personality. Kalshi has Houston Cougars ML +109 (47.9% implied, 45.8% no-vig). Records say Houston Cougars is undervalued by ~26.0%. My number: 52.8% to cash, EV +10.3% per unit. Memory: ML plays are 1-6-0, -9.5u (sizing x0.43). And that's on period.",
+   "final": "Montana State Bobcats 89, Houston Cougars 79",
+   "graded_at": "2026-12-08T12:59:18.888580+00:00"
   },
   {
    "event_id": "401920144",
@@ -284,15 +292,297 @@
    "id": "kok-2026-12-07-401920144-ML-away",
    "date": "2026-12-07",
    "made_at": "2026-12-07T14:45:30.849103+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: longshot (+400 to +1000)",
     "Signal: record edge"
    ],
-   "reasoning": "Kok Bot has spoken. Underdog energy is my whole personality. Kalshi has Holy Cross Crusaders ML +490 (17.0% implied, 16.5% no-vig). Records say Holy Cross Crusaders is undervalued by ~35.5%. My number: 21.0% to cash, EV +23.8% per unit. Memory: ML plays are 1-6-0, -9.5u (sizing x0.41). And that's on period."
+   "reasoning": "Kok Bot has spoken. Underdog energy is my whole personality. Kalshi has Holy Cross Crusaders ML +490 (17.0% implied, 16.5% no-vig). Records say Holy Cross Crusaders is undervalued by ~35.5%. My number: 21.0% to cash, EV +23.8% per unit. Memory: ML plays are 1-6-0, -9.5u (sizing x0.41). And that's on period.",
+   "final": "Holy Cross Crusaders 62, Massachusetts Minutewomen 79",
+   "graded_at": "2026-12-08T12:59:18.888580+00:00"
+  },
+  {
+   "event_id": "401903562",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-09T02:00Z",
+   "matchup": "Eastern Washington Eagles @ Washington State Cougars",
+   "market": "ML",
+   "side": "away",
+   "team": "Eastern Washington Eagles",
+   "pick": "Eastern Washington Eagles ML",
+   "line": null,
+   "open_line": null,
+   "price": 218,
+   "open_price": null,
+   "implied": 0.3145,
+   "fair": 0.3027,
+   "prob": 0.3477,
+   "ev": 0.1055,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.8448669514392299,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-08T12:59:25+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-08-401903562-ML-away",
+   "date": "2026-12-08",
+   "made_at": "2026-12-08T12:59:22.134022+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Eastern Washington Eagles ML +218 (31.4% implied, 30.3% no-vig). Records say Eastern Washington Eagles is undervalued by ~16.9%. My number: 34.8% to cash, EV +10.5% per unit. Memory: ML plays are 2-8-0, -9.9u (sizing x0.35). Serve."
+  },
+  {
+   "event_id": "401918789",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-08T19:00Z",
+   "matchup": "Omaha Mavericks @ Cal State Bakersfield Roadrunners",
+   "market": "ML",
+   "side": "home",
+   "team": "Cal State Bakersfield Roadrunners",
+   "pick": "Cal State Bakersfield Roadrunners ML",
+   "line": null,
+   "open_line": null,
+   "price": 129,
+   "open_price": null,
+   "implied": 0.4367,
+   "fair": 0.407,
+   "prob": 0.4689,
+   "ev": 0.0738,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.7326881949799926,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-08T12:59:25+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-08-401918789-ML-home",
+   "date": "2026-12-08",
+   "made_at": "2026-12-08T12:59:22.134022+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Grab your fan, it's getting hot. Underdog energy is my whole personality. Kalshi has Cal State Bakersfield Roadrunners ML +129 (43.7% implied, 40.7% no-vig). Records say Cal State Bakersfield Roadrunners is undervalued by ~14.6%. My number: 46.9% to cash, EV +7.4% per unit. Memory: ML plays are 2-8-0, -9.9u (sizing x0.35). Don't be jealous when it hits."
+  },
+  {
+   "event_id": "401906991",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-08T23:30Z",
+   "matchup": "Western Illinois Leathernecks @ Kansas State Wildcats",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Western Illinois Leathernecks",
+   "pick": "Western Illinois Leathernecks +19.5",
+   "line": 19.5,
+   "open_line": null,
+   "price": 101,
+   "open_price": null,
+   "implied": 0.4975,
+   "fair": 0.4761,
+   "prob": 0.5311,
+   "ev": 0.0675,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.9293532988873934,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.422,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-08T12:59:26+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-08-401906991-SPREAD-away",
+   "date": "2026-12-08",
+   "made_at": "2026-12-08T12:59:22.134022+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Hunty, listen. Underdog energy is my whole personality. Kalshi has Western Illinois Leathernecks +19.5 +101 (49.8% implied, 47.6% no-vig). Records say Western Illinois Leathernecks is undervalued by ~18.6%. My number: 53.1% to cash, EV +6.8% per unit. Memory: record edge plays are 1-4-0, -4.4u (sizing x0.42). And that's on period."
+  },
+  {
+   "event_id": "401913671",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-08T23:00Z",
+   "matchup": "Loyola Maryland Greyhounds @ George Washington Revolutionaries",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Loyola Maryland Greyhounds",
+   "pick": "Loyola Maryland Greyhounds +15.5",
+   "line": 15.5,
+   "open_line": null,
+   "price": -142,
+   "open_price": null,
+   "implied": 0.5868,
+   "fair": 0.5412,
+   "prob": 0.5929,
+   "ev": 0.0105,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.9411942462402235,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.353,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-08T12:59:26+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-08-401913671-SPREAD-away",
+   "date": "2026-12-08",
+   "made_at": "2026-12-08T12:59:22.134022+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Kok Bot has spoken. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Loyola Maryland Greyhounds +15.5 -142 (58.7% implied, 54.1% no-vig). Records say Loyola Maryland Greyhounds is undervalued by ~18.8%. My number: 59.3% to cash, EV +1.1% per unit. Memory: record edge plays are 1-4-0, -4.4u (sizing x0.35). Kisses."
+  },
+  {
+   "event_id": "401926037",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-08T16:00Z",
+   "matchup": "Stony Brook Seawolves @ Florida Atlantic Owls",
+   "market": "ML",
+   "side": "home",
+   "team": "Florida Atlantic Owls",
+   "pick": "Florida Atlantic Owls ML",
+   "line": null,
+   "open_line": null,
+   "price": 101,
+   "open_price": null,
+   "implied": 0.4975,
+   "fair": 0.4673,
+   "prob": 0.4982,
+   "ev": 0.0014,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.08321404490581552,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.462,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-08T12:59:25+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-08-401926037-ML-home",
+   "date": "2026-12-08",
+   "made_at": "2026-12-08T12:59:22.134022+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Hunty, listen. Underdog energy is my whole personality. Kalshi has Florida Atlantic Owls ML +101 (49.8% implied, 46.7% no-vig). My number: 49.8% to cash, EV +0.1% per unit. Memory: ML plays are 2-8-0, -9.9u (sizing x0.46). Put it on my tab."
   }
  ],
  "brain": {
@@ -305,12 +595,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.4003,
-   "rec": 0.37803,
-   "dog": 0.03034,
-   "home": -0.00639,
+   "move": -0.33046,
+   "rec": 0.361,
+   "dog": 0.02368,
+   "home": 0.07787,
    "over": 0.08,
-   "long": 0.08286
+   "long": 0.07045
   },
   "segments": {
    "League: NCAAB": {
@@ -322,28 +612,28 @@
     "pl": -6.0
    },
    "Market: ML": {
+    "n": 10,
+    "w": 2,
+    "l": 8,
+    "p": 0,
+    "risked": 17.0,
+    "pl": -9.945
+   },
+   "Odds: short dog (+100 to +199)": {
+    "n": 3,
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "risked": 4.5,
+    "pl": -0.525
+   },
+   "Signal: fade (line moved against)": {
     "n": 7,
     "w": 1,
     "l": 6,
     "p": 0,
-    "risked": 13.5,
-    "pl": -9.525
-   },
-   "Odds: short dog (+100 to +199)": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
-    "p": 0,
-    "risked": 3.5,
-    "pl": 0.475
-   },
-   "Signal: fade (line moved against)": {
-    "n": 5,
-    "w": 1,
-    "l": 4,
-    "p": 0,
-    "risked": 9.5,
-    "pl": -5.525
+    "risked": 11.5,
+    "pl": -7.525
    },
    "League: NFL": {
     "n": 4,
@@ -354,23 +644,218 @@
     "pl": -3.525
    },
    "Odds: dog (+200 to +399)": {
-    "n": 5,
-    "w": 0,
+    "n": 6,
+    "w": 1,
     "l": 5,
     "p": 0,
-    "risked": 10.0,
-    "pl": -10.0
+    "risked": 11.0,
+    "pl": -7.92
    },
    "Signal: record edge": {
+    "n": 5,
+    "w": 1,
+    "l": 4,
+    "p": 0,
+    "risked": 7.5,
+    "pl": -4.42
+   },
+   "League: NCAAW": {
+    "n": 5,
+    "w": 1,
+    "l": 4,
+    "p": 0,
+    "risked": 5.5,
+    "pl": -2.42
+   },
+   "Odds: longshot (+400 to +1000)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
+   },
+   "Market: SPREAD": {
     "n": 2,
     "w": 0,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 2.0,
+    "pl": -2.0
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -2.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-08",
+    "text": "Dear diary: Graded 5: 1-4-0, -2.42u. Trusting home teams more now (weight -0.006 -> +0.078). Cold spot: Market: ML (2-8, -9.9u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -2.42,
+      "picks": [
+       {
+        "pick": "Kent State Golden Flashes +56.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Kent State Golden Flashes 33, Michigan Wolverines 109"
+       },
+       {
+        "pick": "Lehigh Mountain Hawks +32.5",
+        "price": -108,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Lehigh Mountain Hawks 39, Maryland Terrapins 88"
+       },
+       {
+        "pick": "SIU Edwardsville Cougars ML",
+        "price": 208,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.08,
+        "final": "Southern Illinois Salukis 64, SIU Edwardsville Cougars 72"
+       },
+       {
+        "pick": "Houston Cougars ML",
+        "price": 109,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Montana State Bobcats 89, Houston Cougars 79"
+       },
+       {
+        "pick": "Holy Cross Crusaders ML",
+        "price": 490,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Holy Cross Crusaders 62, Massachusetts Minutewomen 79"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0064,
+      "new": 0.0779,
+      "n": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.4003,
+      "new": -0.3305,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.378,
+      "new": 0.361,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0829,
+      "new": 0.0704,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0303,
+      "new": 0.0237,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 1.0,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 1.0,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -2.42,
+      "before": 1.0,
+      "after": 0.802
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "before": 1.0,
+      "after": 0.837
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -0.53,
+      "before": 1.05,
+      "after": 0.95
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 8,
+      "pl": -9.95
+     }
+    ]
+   },
    {
     "date": "2026-12-06",
     "text": "Dear diary: Graded 1: 0-1-0, -2.00u. Trusting home teams more now (weight -0.026 -> -0.006). Cold spot: Odds: dog (+200 to +399) (0-5, -10.0u). Sizing it down.",
@@ -471,7 +956,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 7,
+  "graded": 12,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -483,20 +968,31 @@
      "over": 0.08,
      "long": 0.08286
     }
+   },
+   {
+    "date": "2026-12-08",
+    "w": {
+     "move": -0.33046,
+     "rec": 0.361,
+     "dog": 0.02368,
+     "home": 0.07787,
+     "over": 0.08,
+     "long": 0.07045
+    }
    }
   ]
  },
- "updated": "2026-12-07T14:50:58.486284+00:00",
+ "updated": "2026-12-08T12:59:22.134022+00:00",
  "summary": {
-  "wins": 0,
-  "losses": 0,
+  "wins": 1,
+  "losses": 4,
   "pushes": 0,
   "voids": 0,
   "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "units": -2.42,
+  "risked": 5.5,
+  "roi": -0.44,
+  "win_pct": 0.2
  },
  "preseason": [
   {

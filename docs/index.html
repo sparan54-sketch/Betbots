@@ -1526,14 +1526,17 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
 (async function init() {
   if (window.__EMBED) Object.assign(state.bots, window.__EMBED);
   else {
-    // never use a saved copy: phones and GitHub's servers can hand back an old data file (the ?ts= is ignored by
-    // GitHub's cache), so ask for a fresh read, and re-read any bot whose data is older than the newest one
-    const load = async (k, mode) => { try { const r = await fetch(`${DATA_DIR}/${k}.json?ts=${Date.now()}`, { cache: mode }); if (r.ok) { const d = await r.json(); if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; } } catch (e) { } };
-    const ks = ["joey", "kok", "marty", "chode"];
-    await Promise.all(ks.map(k => load(k, "no-store")));
-    const newest = ks.map(k => state.bots[k] && state.bots[k].updated).filter(Boolean).sort().pop();
-    const stale = ks.filter(k => state.bots[k] && newest && Date.parse(newest) - Date.parse(state.bots[k].updated) > 120000);
-    if (stale.length) await Promise.all(stale.map(k => load(k, "reload")));
+    // never show an old copy. GitHub Pages' cache ignores ?ts= and has served phones stale bot files, so on the live
+    // site each bot is also read straight from the repo (raw.githubusercontent.com, which honours ?ts=), and the newer
+    // of the two copies wins
+    const RAW = location.hostname.endsWith("github.io") && DATA_DIR === "data"
+      ? "https://raw.githubusercontent.com/sparan54-sketch/Betbots/main/docs/data" : null;
+    const get = async url => { try { const r = await fetch(`${url}?ts=${Date.now()}`, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
+    await Promise.all(["joey", "kok", "marty", "chode"].map(async k => {
+      const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
+      const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
+      if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; }
+    }));
   }
   const any = Object.values(state.bots)[0];
   if (any) {

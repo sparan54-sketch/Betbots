@@ -420,6 +420,8 @@
   .race td { padding: 6px; border-bottom: 1px solid #2a2a2a; } .race td.n, .race th.n { text-align: right; }
   .race .pos { color: #3fb950; } .race .neg { color: #f85149; }
   .race .empty { color: var(--ink2); padding: 18px 0; }
+  table.seg.splits th.n, table.seg.splits td.n { white-space: nowrap; }
+  table.seg.splits td small { display: block; font-size: 11px; opacity: .7; font-weight: 400; }
 </style>
 </head>
 <body>
@@ -888,6 +890,26 @@ function segTable(br) {
   return `<table class="seg"><tr><th>Segment</th><th class="n">W-L-P</th><th class="n">Units</th></tr>${pick.map(([k, s]) => `<tr><td>${esc(k)}</td><td class="n">${s.w}-${s.l}-${s.p}</td><td class="n ${cls(s.pl)}">${fmtU(s.pl)}</td></tr>`).join("")}</table>`;
 }
 
+// Joey's spread-side and over/under splits. Display only (nothing here feeds his learning or sizing), and
+// regular season only: b.picks, never b.preseason. Spread side is the sign of the line actually bet (alt line
+// included); a pick'em line counts in neither row; moneylines count in neither section.
+function sideSplits(b) {
+  const rows = { minus: "Minus spread<small>laying points</small>", plus: "Plus spread<small>getting points</small>", over: "Overs", under: "Unders" };
+  const t = Object.fromEntries(Object.keys(rows).map(r => [r, { w: 0, l: 0, p: 0, pl: 0, risk: 0 }]));
+  for (const p of b.picks || []) {
+    if (!["win", "loss", "push"].includes(p.result)) continue;
+    const r = p.market === "SPREAD" && +p.line ? (+p.line < 0 ? "minus" : "plus")
+      : p.market === "TOTAL" && (p.side === "over" || p.side === "under") ? p.side : null;
+    if (!r) continue;
+    const x = t[r]; x[p.result[0]]++; x.pl += p.pl || 0; x.risk += p.units || 0;
+  }
+  const table = keys => `<table class="seg splits"><tr><th></th><th class="n">W-L-P</th><th class="n">Win %</th><th class="n">Units</th><th class="n">ROI</th></tr>${keys.map(r => { const x = t[r], n = x.w + x.l + x.p;
+    return `<tr><td>${rows[r]}</td><td class="n">${x.w}-${x.l}-${x.p}</td><td class="n">${x.w + x.l ? Math.round(x.w / (x.w + x.l) * 100) + "%" : "–"}</td><td class="n ${n ? cls(x.pl) : ""}">${n ? fmtU(x.pl) : "–"}</td><td class="n ${n ? cls(x.pl) : ""}">${x.risk ? (x.pl / x.risk * 100).toFixed(1) + "%" : "–"}</td></tr>`; }).join("")}</table>`;
+  const note = `<p class="muted" style="font-size:12px;margin:-2px 0 6px">Regular season only${b.season_start ? ` (since ${esc(dayLabel(b.season_start).replace(/^\w+, /, ""))})` : ""}</p>`;
+  return `<h3 style="font-size:14px;margin:16px 0 4px">Spreads: Favorite vs Underdog</h3>${note}${table(["minus", "plus"])}
+    <h3 style="font-size:14px;margin:16px 0 4px">Totals: Overs vs Unders</h3>${note}${table(["over", "under"])}`;
+}
+
 // ---------------------------------------------------------------- house tabs
 // ---------------------------------------------------------------- lessons: one collapsible line per day
 const FEAT_NOTE = {
@@ -999,7 +1021,7 @@ function renderHouse(k) {
       </div>
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.brain}</h2><p class="muted" style="margin-top:-4px;font-size:13px">Signal weights after ${br.graded} graded bets. Tick = starting personality, bar = now.</p>
-          ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], color)).join("")}<h3 style="font-size:14px;margin:14px 0 6px">Hot and cold spots</h3>${segTable(br)}</div>
+          ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], color)).join("")}<h3 style="font-size:14px;margin:14px 0 6px">Hot and cold spots</h3>${segTable(br)}${k === "joey" ? sideSplits(b) : ""}</div>
         <div class="card"><h2>${room.lessons}</h2>${lessonDays(br, b.season_start)}</div>
       </div>
       <div class="card" style="margin-top:14px"><h2>${room.log}</h2>

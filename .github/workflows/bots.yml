@@ -6,10 +6,12 @@ on:
     # the results and update each brain, then post today's cards (Joey and Kok first, then Chode, then Marty and
     # his Joey-vs-Kok call). 11am because college lines (men's and women's) are posted the morning of the game;
     # every pick on every card (Marty's CS2 included) is on that ET calendar date. Cron is UTC, so it fires at
-    # 15:03 and 16:03 UTC and the job only proceeds once it's 11am in New York
-    # (handles EST/EDT; 11am-2:59pm accepted in case GitHub starts the job late). A second hit the same day just
-    # re-grades: today is already carded.
-    - cron: "3 15,16 * * *"
+    # several times between 15:03 and 02:03 UTC, and the job proceeds any time from 11am to 11:59pm New York time
+    # (handles EST/EDT). GitHub's scheduler often starts jobs hours late or drops them (on Dec 7-8 2026 it fired at
+    # 8-11pm ET), so the window is wide and the triggers are many. A late run only cards games that start 10+
+    # minutes later. Every hit after the first on the same day just re-grades: today is already carded.
+    - cron: "3 15,16,17,18,20,22 * * *"
+    - cron: "3 0,2 * * *"
   workflow_dispatch:
     inputs:
       command:
@@ -40,7 +42,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "c=${{ inputs.command }}" >> "$GITHUB_OUTPUT";
           else
             h=$(TZ=America/New_York date +%H)
-            if [ "$h" -ge 11 ] && [ "$h" -le 14 ]; then echo "c=nightly --date $(TZ=America/New_York date +%F)" >> "$GITHUB_OUTPUT";
+            if [ "$h" -ge 11 ] && [ "$h" -le 23 ]; then echo "c=nightly --date $(TZ=America/New_York date +%F)" >> "$GITHUB_OUTPUT";
             else echo "Not 11am in New York yet ($h:xx ET); skipping"; echo "c=skip" >> "$GITHUB_OUTPUT"; fi
           fi
       - name: Run bots

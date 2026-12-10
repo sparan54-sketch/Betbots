@@ -42,14 +42,28 @@ def api_key():
     return os.environ.get("ODDS_API_KEY", "").strip()
 
 
+# Credits this run: `left` is what The Odds API reported on the last response, `used` adds up what each call cost.
+CREDITS = {"left": None, "used": 0}
+
+
+def _num(v):
+    try:
+        return int(float(v))
+    except (TypeError, ValueError):
+        return None
+
+
 def _get(url):
     req = urllib.request.Request(url, headers={"Accept": "application/json", "x-api-key": api_key(),
                                                "User-Agent": "betbots/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        left = r.headers.get("x-requests-remaining")
+        left, last = _num(r.headers.get("x-requests-remaining")), _num(r.headers.get("x-requests-last"))
         data = json.load(r)
     if left is not None:
-        print(f"  The Odds API: {left} credits left")
+        CREDITS["left"] = left
+    CREDITS["used"] += last or 0
+    if left is not None:
+        print(f"  The Odds API: {left} credits left ({CREDITS['used']} used this run)")
     return data
 
 

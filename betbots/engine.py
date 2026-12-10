@@ -41,6 +41,7 @@ def save(bot, st, data_dir, now):
                  "style": bot.style + (altlines.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
     st.pop("_drops", None)
     st.pop("_equalized", None)
+    st.pop("_mix", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
     for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note"):
@@ -288,6 +289,32 @@ def cs2_candidates(now, hours):
     return keep, drops, None
 
 
+def house_pick(bot, games, taken):
+    """Kok's Devils rule: (verified Devils play or None, note for his write-up or None). Moneyline when it's inside his
+    range; the -1.5 puck line when the moneyline is worse than his floor; nothing when it's above his ceiling.
+    The Devils' prices are read with no range limit first, so the rule can see a -280 moneyline."""
+    team = bot.HOUSE_TEAM
+    g = next((g for g in games if g["league"] == "NHL" and g["event_id"] not in taken and not g.get("historical")
+              and team in (g["away"]["name"], g["home"]["name"])), None)
+    if not g:
+        return None, None
+    mine = [c for c in verified_candidates([g], taken, -100000, 100000)[0] if c.get("team") == team]
+    ml = next((c for c in mine if c["market"] == "ML"), None)
+    lo, hi = bot.odds_range
+    if not ml:
+        return None, "The Devils play tonight, but there's no verified Devils moneyline, so no Devils bet."
+    if lo <= ml["price"] <= hi:
+        return ml, None
+    if ml["price"] < lo:
+        pl = next((c for c in mine if c["market"] == "SPREAD" and c["line"] == -1.5), None)
+        if pl:
+            return pl, None
+        return None, (f"Devils moneyline is {fmt(ml['price'])}, past {fmt(lo)}, and there's no verified Devils -1.5 "
+                      f"puck line, so no Devils bet tonight.")
+    return None, (f"The Devils are {fmt(ml['price'])} tonight, above Kok's {fmt(hi)} ceiling, so no Devils bet; that "
+                  f"slot goes back to women's college basketball.")
+
+
 def choose(bot, st, games, extra=None):
     """A bot's ranked, verified selections (best first). Nothing is recorded yet.
     `extra` is a list of already-verified candidates (Marty's CS2 board) and their drop reasons."""
@@ -295,8 +322,11 @@ def choose(bot, st, games, extra=None):
     lo, hi = bot.odds_range
     cands, drops = verified_candidates(games, taken, lo, hi)
     st.pop("_props_note", None)
-    if bot.prop_fallback and len({c["event_id"] for c in cands if c["league"] in bot.focus_leagues}) < bot.min_picks:
-        # Kok: fewer than 5 verified NCAAW plays, so price NHL shots props before any other sport
+    if bot.plan:
+        # Kok: women's college basketball + NHL shots props every night, plus the Devils when they play.
+        # Nothing from his other sports: only NCAAW plays, props and the Devils pick reach his card.
+        house, house_note = house_pick(bot, games, taken)
+        cands = [c for c in cands if c["league"] in bot.focus_leagues]
         pc, pd, note = props.candidates(games, taken, lo, hi)
         cands += pc
         for k, v in pd.items():
@@ -304,6 +334,11 @@ def choose(bot, st, games, extra=None):
         if note:
             st["_props_note"] = note
             print(f"  {note}")
+        st["_drops"] = drops
+        graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
+        card = bot.select(cands, st["brain"], graded, house=house, paused=props.paused(note))
+        st["_mix"] = dict(bot.last_mix, house_note=house_note, props_note=note)
+        return card
     if extra:
         ec, ed = extra
         cands += [c for c in ec if c["event_id"] not in taken]
@@ -325,7 +360,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "player"):
+                  "tag", "public", "faded", "alt", "player", "house"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -365,6 +400,11 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
         if slug == "joey" and card and not any(g.get("historical") for g in games):
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
+        if st.get("_mix") is not None:
+            notes = card_notes(st["_mix"], out[slug], st["_equalized"])
+            st["_mix"]["notes"] = notes
+            st.setdefault("card_notes", {})[label] = notes
+            st["card_notes"] = dict(sorted(st["card_notes"].items())[-30:])
     if "chode" in states:
         st, bot = states["chode"], BOTS["chode"]
         kok_card = out.get("kok") or existing.get("kok") or []
@@ -406,6 +446,26 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
     return out
 
 
+def card_notes(mix, card, equalized):
+    """Why Kok's card looks the way it does tonight: shown under his card on the dashboard and in his post."""
+    notes = []
+    if mix.get("house_note"):
+        notes.append(mix["house_note"])
+    if mix.get("paused"):
+        notes.append(f"{mix['props_note']} Tonight's card is women's college basketball only.")
+    n_side = sum(p["market"] != "SHOTS" for p in card)
+    n_prop = len(card) - n_side
+    if len(card) < 7 and not equalized:
+        women = f"{mix['ncaaw']} women's college basketball play{'s' if mix['ncaaw'] != 1 else ''}"
+        avail = women + (" plus the Devils" if mix.get("devils") else "")
+        if mix.get("paused"):
+            notes.append(f"Short card: {avail} available, so {len(card)} pick{'s' if len(card) != 1 else ''}.")
+        else:
+            notes.append(f"Short card: {avail} and {mix['props']} NHL shots prop{'s' if mix['props'] != 1 else ''} "
+                         f"available, so it's {n_side} + {n_prop} (keeping the 5-to-2 mix; no other sports).")
+    return notes
+
+
 def announcement(bot, picks, st):
     s = summarize(st["picks"])
     head = (f"**{bot.name}** ({bot.nickname}) | season {s['wins']}-{s['losses']}-{s['pushes']}, "
@@ -429,6 +489,9 @@ def announcement(bot, picks, st):
             lines.append(f"_{st['_cs2_note']}_")
     if st.get("_alt_note"):
         lines.append(f"_{st['_alt_note']}_")
+    kok_notes = (st.get("_mix") or {}).get("notes")
+    for note in kok_notes or []:
+        lines.append(f"_{note}_")
     for p in st.get("_withdrawn") or []:
         lines.append(f"- ~~{p['pick']} {fmt(p['price'])}~~ withdrawn before start (void, no units) so all three "
                      f"cards stay equal.")
@@ -443,6 +506,8 @@ def announcement(bot, picks, st):
                      "cards are up. Every bot posts the same number of picks._")
         return "\n".join(lines)
     if len(picks) < bot.min_picks:
+        if kok_notes and not st.get("_equalized"):
+            return "\n".join(lines)
         if st.get("_equalized"):
             lines.append(f"_{len(picks)} play(s) today: another bot only had {len(picks)} verified, and every bot "
                          f"posts the same number of picks._")

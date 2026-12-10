@@ -422,6 +422,7 @@
   .race .empty { color: var(--ink2); padding: 18px 0; }
   table.seg.splits th.n, table.seg.splits td.n { white-space: nowrap; }
   table.seg.splits td small { display: block; font-size: 11px; opacity: .7; font-weight: 400; }
+  .cardnote { margin: 0 0 8px; padding: 7px 10px; border-left: 3px solid #ff4fa3; background: #ff4fa31a; border-radius: 6px; font-size: 13px; }
 </style>
 </head>
 <body>
@@ -1013,7 +1014,7 @@ function renderHouse(k) {
         <div class="card tile"><div class="label">Open bets</div><div class="value">${open.length}</div><div class="note">${s.voids} voided</div></div>
       </div>
       ${k === "joey" ? altTrialCard(b) : ""}
-      <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
+      <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${((b.card_notes || {})[card.date] || []).map(n => `<p class="cardnote">${esc(n)}</p>`).join("")}${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.res}</h2>${br.lessons[0] && lastResults.length ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(dayTakeaway(br))}</div>` : ""}
           ${lastResults.length ? lastResults.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u${altFrom(p)}<div class="sub">${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${p.result}">${p.result}</span><div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div></div></div>`).join("") : '<div class="empty">No graded results yet. Tonight’s games get graded overnight.</div>'}</div>

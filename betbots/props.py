@@ -1,8 +1,7 @@
 """Kok Gobler Bot's NHL player shots-on-goal props (see ODDS_POLICY.md).
 
-Kok's card is women's college basketball first. Only when NCAAW gives fewer than 5 verified plays does he look at
-NHL player shots on goal over/unders ("Player Total Shots O/U"), and only if he is still short after that does he
-fall back to his other sports.
+Kok's nightly card is 5 women's college basketball picks + 2 NHL player shots on goal over/unders ("Player Total
+Shots O/U"). The props are a fixed part of every card, not a fallback (see personas.KokGobler).
 
 Prices: The Odds API (the-odds-api.com), market `player_shots_on_goal`, read event by event (player props are only
 offered per event), US sportsbooks. One call per NHL game checked, 1 credit each. The key comes from the
@@ -10,6 +9,10 @@ ODDS_API_KEY environment variable and is sent in the x-api-key header, so it nev
 ledger. Per player, the line is the one most books post; bet365 or Stake is taken when either posts it (neither is in
 The Odds API's US regions today), otherwise the best price at that line. The fair probability is the same book's
 over/under at that line with the vig removed. The range check runs on the price actually recorded.
+
+Credits: games are priced soonest first, and pricing stops once props are on the board from ENOUGH_GAMES different
+games (or after MAX_GAMES calls), so a night costs at most MAX_GAMES credits. Below MIN_CREDITS left, props are
+paused for the night (no calls at all) and Kok posts his NCAAW side only.
 
 Grading: the player's shots on goal ("S") from ESPN's NHL box score for that game. A player who doesn't play (not
 in the box score, or marked did-not-play) voids the pick; a postponed or cancelled game voids it too.
@@ -24,6 +27,14 @@ from .odds import MAX_ODDS, MIN_ODDS, fmt, implied, in_range, no_vig, odds_bucke
 MARKET = "player_shots_on_goal"
 LEAGUE = "NHL"
 SOURCE = "The Odds API"
+MAX_GAMES = 6      # most NHL games priced in one night (1 credit each)
+ENOUGH_GAMES = 4   # stop once props are priced from this many different games: plenty to choose 2 from
+MIN_CREDITS = 50   # below this, props are paused for the night
+PAUSED = "props paused: out of Odds API credits"
+
+
+def paused(note):
+    return bool(note) and note.startswith(PAUSED)
 
 
 def event_odds(event_id):
@@ -113,8 +124,9 @@ def pick_text(player, side, line):
 
 def candidates(games, taken=(), lo=MIN_ODDS, hi=MAX_ODDS, fetch=None, list_events=None):
     """Kok's NHL shots-prop board for that day's NHL games. Returns (candidates, drop reasons, problem note or None).
-    Never raises: no key or no reachable API means no props, and Kok falls back to his other sports."""
-    nhl = [g for g in games if g["league"] == LEAGUE and g["event_id"] not in taken and not g.get("historical")]
+    Never raises: no key or no reachable API means no props that night (his card shrinks; see KokGobler)."""
+    nhl = sorted([g for g in games if g["league"] == LEAGUE and g["event_id"] not in taken and not g.get("historical")],
+                 key=lambda g: g["start"])
     if not nhl:
         return [], {}, "No NHL games on the slate for shots props."
     fetch = fetch or event_odds
@@ -126,16 +138,22 @@ def candidates(games, taken=(), lo=MIN_ODDS, hi=MAX_ODDS, fetch=None, list_event
         evs = list_events()
     except Exception as e:
         return [], {}, f"NHL shots props skipped: The Odds API couldn't be read ({type(e).__name__})."
-    out, drops = [], {}
+    left = altlines.CREDITS["left"]
+    if left is not None and left < MIN_CREDITS:
+        return [], {}, f"{PAUSED} ({left} left, {MIN_CREDITS} needed)."
+    out, drops, calls, with_props, used0 = [], {}, 0, set(), altlines.CREDITS["used"]
 
     def drop(k, n=1):
         drops[k] = drops.get(k, 0) + n
     for g in nhl:
+        if len(with_props) >= ENOUGH_GAMES or calls >= MAX_GAMES:
+            break
         matchup = f"{g['away']['name']} @ {g['home']['name']}"
         e = altlines.match_event(evs, {"matchup": matchup, "start": g["start"]})
         if not e:
             drop("NHL game not on The Odds API")
             continue
+        calls += 1
         try:
             odds = fetch(e["id"])
         except Exception as ex:
@@ -164,6 +182,10 @@ def candidates(games, taken=(), lo=MIN_ODDS, hi=MAX_ODDS, fetch=None, list_event
                     "book": q["book"], "source_name": SOURCE, "source_url": odds["url"],
                     "fetched_from": odds["url"], "read_at": odds["read_at"], "books_checked": q["books_checked"],
                 })
+                with_props.add(g["event_id"])
+    left = altlines.CREDITS["left"]
+    print(f"  NHL shots props: read {calls} of {len(nhl)} NHL game(s), {altlines.CREDITS['used'] - used0} credit(s) "
+          f"charged, props from {len(with_props)} game(s)" + (f"; {left} credits left" if left is not None else ""))
     return out, drops, None
 
 

@@ -1,4 +1,4 @@
-"""Kok Gobler Bot: -250..+250 range, NCAAW -> NHL shots props -> other sports, prop pricing and grading."""
+"""Kok Gobler Bot: -250..+250 range, prop pricing and grading. His nightly card mix: tests/test_kok_card.py."""
 import os
 import unittest
 from datetime import datetime, timezone
@@ -93,55 +93,10 @@ class KokRange(unittest.TestCase):
         self.assertEqual({c["price"] for c in candidates(g, *KOK.odds_range)}, {-220, 180})
 
 
-# ------------------------------------------------------------------ 2. fallback order
-class FallbackOrder(unittest.TestCase):
+# ------------------------------------------------------------------ 2. voice (the new card is tested in test_kok_card)
+class KokVoice(unittest.TestCase):
     def brain(self):
         return B.new_brain(KOK.prior)
-
-    def test_ncaaw_then_shots_then_other(self):
-        cands = [cand(f"w{i}", "NCAAW", price=150, fair=0.42) for i in range(2)] + \
-                [shots_row(i, f"Skater {i}") for i in range(2)] + \
-                [cand(f"n{i}", "NBA", price=150, fair=0.6) for i in range(6)]   # NBA scores best, still ranks last
-        picks = KOK.select(cands, self.brain(), [])
-        self.assertEqual([p["league"] for p in picks], ["NCAAW", "NCAAW", "NHL", "NHL", "NBA"])
-        self.assertEqual([p["market"] for p in picks][2:4], ["SHOTS", "SHOTS"])
-        self.assertEqual([p["fallback"] for p in picks], [False, False, True, True, True])
-
-    def test_shots_fill_before_any_other_sport(self):
-        cands = [cand(f"w{i}", "NCAAW", price=150, fair=0.42) for i in range(3)] + \
-                [shots_row(i, f"Skater {i}") for i in range(4)] + [cand(f"n{i}", "NBA", fair=0.6) for i in range(6)]
-        picks = KOK.select(cands, self.brain(), [])
-        self.assertEqual([p["market"] for p in picks], ["ML"] * 3 + ["SHOTS"] * 2)
-
-    def test_no_fallback_when_ncaaw_has_five(self):
-        cands = [cand(f"w{i}", "NCAAW", price=150, fair=0.42) for i in range(5)] + \
-                [shots_row(i, f"Skater {i}", fair=0.7) for i in range(4)]
-        picks = KOK.select(cands, self.brain(), [])
-        self.assertTrue(picks and all(p["league"] == "NCAAW" for p in picks))
-
-    def test_one_prop_per_game(self):
-        cands = [shots_row(1, "Cale Makar"), shots_row(1, "Nathan MacKinnon"), shots_row(1, "Cale Makar", "under"),
-                 shots_row(2, "Jason Robertson")]
-        picks = KOK.select(cands, self.brain(), [])
-        shots = [p for p in picks if p["market"] == "SHOTS"]
-        self.assertEqual(len(shots), 2)
-        self.assertEqual(len({p["event_id"] for p in shots}), 2)
-
-    def test_props_priced_only_when_ncaaw_is_short(self):
-        nc = [dict(cand(f"w{i}", "NCAAW"), event_id=f"w{i}") for i in range(5)]
-        st = {"picks": [], "brain": self.brain()}
-        with mock.patch.object(engine, "verified_candidates", return_value=(nc, {})), \
-                mock.patch.object(props, "candidates", return_value=([], {}, None)) as m:
-            engine.choose(KOK, st, [])
-            self.assertFalse(m.called)                                   # 5 NCAAW plays: no prop calls at all
-        with mock.patch.object(engine, "verified_candidates", return_value=(nc[:4], {})), \
-                mock.patch.object(props, "candidates", return_value=([], {}, None)) as m:
-            engine.choose(KOK, st, [])
-            self.assertEqual(m.call_args[0][2:], (-250, 250))
-        with mock.patch.object(engine, "verified_candidates", return_value=([], {})), \
-                mock.patch.object(props, "candidates", return_value=([], {}, None)) as m:
-            engine.choose(BOTS["joey"], {"picks": [], "brain": B.new_brain(BOTS["joey"].prior)}, [])
-            self.assertFalse(m.called)                                   # props are Kok's only
 
     def test_kok_reasoning_and_post_never_say_fallback(self):
         r = dict(KOK.evaluate([shots_row(1, "Cale Makar")], self.brain())[0], fallback=True, units=1)
@@ -268,43 +223,6 @@ class PropGrading(unittest.TestCase):
         self.assertEqual(kok_brain["weights"], weights)                  # NCAAW weights untouched
         self.assertEqual(kok_brain["segments"]["Market: NHL player shots"]["w"], 1)
         self.assertNotIn("League: NCAAW", kok_brain["segments"])
-
-
-# ------------------------------------------------------------------ 5. equal cards, four bots
-class FourBotCards(unittest.TestCase):
-    def test_equal_cards_with_kok_props(self):
-        nba = [cand(f"n{i}", "NBA", price=120, fair=0.5, matchup=f"Away {i} @ Home {i}") for i in range(8)]
-        ncaaw = [cand(f"w{i}", "NCAAW", price=150, fair=0.42) for i in range(2)]
-        teams = [("Colorado Avalanche", "Dallas Stars"), ("Boston Bruins", "Ottawa Senators"),
-                 ("Seattle Kraken", "Vegas Golden Knights")]
-        games = [nhl_game(i, a, h) for i, (a, h) in enumerate(teams)]
-        events = [api_event(i, a, h) for i, (a, h) in enumerate(teams)]
-        names = {"ev0": "Cale Makar", "ev1": "Jason Robertson", "ev2": "Brady Tkachuk"}
-
-        def board(eid):
-            n = names[eid]
-            return odds(book("DraftKings", outcome("Over", n, 3.5, -115), outcome("Under", n, 3.5, -105)),
-                        book("FanDuel", outcome("Over", n, 3.5, -110), outcome("Under", n, 3.5, -110)), eid=eid)
-
-        def vc(games, taken, lo, hi):
-            return ([dict(c) for c in (ncaaw + nba if (lo, hi) == (-250, 250) else nba)], {})
-        real = props.candidates
-        states = {s: {"picks": [], "brain": B.new_brain(BOTS[s].prior), "bot": {"name": BOTS[s].name}}
-                  for s in ("joey", "kok", "chode", "marty")}
-        with mock.patch.object(engine, "verified_candidates", side_effect=vc), \
-                mock.patch.object(props, "candidates", side_effect=lambda g, t, lo, hi: real(
-                    g, t, lo, hi, fetch=board, list_events=lambda: events)), \
-                mock.patch.dict(os.environ, {"ODDS_API_KEY": ""}):
-            cards = engine.make_cards(states, games, NOW)
-        self.assertEqual({s: len(c) for s, c in cards.items()}, {"joey": 5, "kok": 5, "chode": 5, "marty": 5})
-        kok = cards["kok"]
-        self.assertEqual([p["league"] for p in kok], ["NCAAW", "NCAAW", "NHL", "NHL", "NHL"])
-        self.assertTrue(all(p["market"] == "SHOTS" and p["fallback"] and p["pick"].startswith(p["player"] + " ")
-                            and p["pick"].endswith(" 3.5 shots") for p in kok[2:]))
-        self.assertEqual({p["player"] for p in kok[2:]}, set(names.values()))
-        self.assertIn("Market: NHL player shots", kok[2]["segments"])
-        self.assertEqual(sum(p["market"] == "H2H" for p in cards["marty"]), 1)
-        self.assertNotIn("allback", engine.announcement(KOK, kok, states["kok"]))
 
 
 if __name__ == "__main__":

@@ -16,18 +16,11 @@ def brain():
 
 
 class KokFocus(unittest.TestCase):
-    def test_all_ncaaw_when_five_or_more(self):
-        cands = [cand(i, "NCAAW") for i in range(6)] + [cand(i, "NBA", 0.2) for i in range(6)]
-        picks = BOTS["kok"].select(cands, brain(), [])
-        self.assertGreaterEqual(len(picks), 5)
-        self.assertTrue(all(p["league"] == "NCAAW" and not p["fallback"] for p in picks))
-
-    def test_fallback_tops_up_to_five_and_ranks_after(self):
+    def test_other_sports_never_reach_kok(self):
         cands = [cand(i, "NCAAW") for i in range(3)] + [cand(i, "NBA", 0.2) for i in range(6)]
-        picks = BOTS["kok"].select(cands, brain(), [])
-        self.assertEqual(len(picks), 5)
-        self.assertEqual([p["league"] for p in picks], ["NCAAW"] * 3 + ["NBA"] * 2)
-        self.assertEqual([p["fallback"] for p in picks], [False] * 3 + [True] * 2)
+        picks = BOTS["kok"].select(cands, brain(), [], paused=True)
+        self.assertEqual([p["league"] for p in picks], ["NCAAW"] * 3)
+        self.assertFalse(any(p["fallback"] for p in picks))
 
     def test_joey_never_bets_ncaaw(self):
         cands = [cand(i, "NCAAW", 0.2) for i in range(6)] + [cand(i, "NBA") for i in range(6)]

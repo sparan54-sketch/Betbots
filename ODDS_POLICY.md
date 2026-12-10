@@ -113,12 +113,20 @@ read is recorded too. If ESPN has the game but no DraftKings line yet, the board
 line, for line movement) is taken from Action Network, and the pick is still priced and verified from the
 Action Network quotes under the rules above.
 
-## Kok's fallback order and NHL shots props
+## Kok's nightly card: NCAAW, NHL shots props and the Devils
 
-- **Order:** every verified NCAAW play ranks first. Only when NCAAW gives fewer than 5 verified plays that day does
-  Kok price **NHL player shots on goal over/unders** ("Player Total Shots O/U") for that day's NHL games. Only if
-  he's still short does he use his other sports. Fallback picks are tracked as `fallback` in `docs/data/kok.json`
-  but never labelled "fallback" in his posts or on his tab.
+- **Card:** 5 women's college basketball (NCAAW) picks + 2 NHL player shots on goal over/unders ("Player Total
+  Shots O/U") every night. Props are a fixed part of the card, not a fallback. Kok never bets any other sport.
+- **Devils rule:** when the New Jersey Devils play, the best verified sportsbook price on the Devils takes one NCAAW
+  slot: moneyline when it's -250..+250; the -1.5 puck line, at its verified price, when the moneyline is worse
+  than -250; no Devils bet when the moneyline is above +250 (the slot goes back to NCAAW and his post says so).
+  NHL isn't on Kalshi. The pick is marked `forced` (a rule, not an edge) and staked 1u-3u by his normal sizing.
+- **Short nights:** the card takes the biggest size the night's plays can fill, keeping the mix (NCAAW side, which
+  includes the Devils pick, + props): 7 = 5+2, 6 = 4+2, 5 = 4+1, 4 = 3+1, 3 = 2+1, 2 = 1+1, 1 = 1+0. Never padded
+  with extra props, extra NCAAW or other sports. All four cards stay equal, so a short Kok night shortens everyone's.
+- **Credits:** games are priced soonest first; pricing stops once props are on the board for 4 games, or after 6
+  calls (1 credit each). Credits used and left are logged each run. Below 50 credits left, props pause for the
+  night ("props paused: out of Odds API credits") and the card is the NCAAW side only, up to 5.
 - **Source:** The Odds API (`api.the-odds-api.com/v4/sports/icehockey_nhl/events/<id>/odds`, market
   `player_shots_on_goal`, region `us`), read game by game in that run (1 credit per game). The key is read from
   `ODDS_API_KEY` (a GitHub Actions secret for the daily run) and sent in the `x-api-key` header, so it never appears
@@ -128,12 +136,12 @@ Action Network quotes under the rules above.
   book, the API URL read (`source_url` and `fetched_from`), the read time and every book seen are recorded. The fair
   probability is that book's own over/under at that line with the vig removed. Never estimated.
 - **Range:** Kok's -250..+250, checked on the recorded price.
-- **One prop per player, and never two picks on the same game.**
+- **One prop per player and one per game; two different players a night.**
 - **Grading:** the player's shots on goal from ESPN's NHL box score for that game (the skater column `S`; ESPN's
   `SOG` column isn't filled in). Over/under against the line; a whole-number line can push. If the player doesn't
   play (not in the box score, or marked did-not-play), or the game is postponed or cancelled, the pick is void.
 - **If there's no verified price source** (no key, API down, no props posted) **or no gradeable box score**, no
-  props are added and Kok falls back to his other sports. The run log says why.
+  props are added that night and the card shrinks by the mix table. The run log says why.
 - **Memory:** props learn only in their own segments (`Market: NHL player shots`, `NHL shots: Over/Under`,
   `NHL shots odds: <bucket>`); they don't move the signal weights Kok uses for NCAAW.
 
@@ -168,7 +176,7 @@ Action Network quotes under the rules above.
 
 - Every special play is a normal verified bet under these rules: real price, recorded book, source URL and
   read time, -175..+1000, one bet per game.
-- The Kok Fade only fades Kok's game lines (moneyline, spread, total); his NHL shots props are skipped.
+- The Kok Fade only fades Kok's game lines (moneyline, spread, total, the Devils pick included); his NHL shots props are skipped.
 - **Kok Fade:** the opposite side of Kok's worst pick, at its own verified price. If that exact side is out of
   range, the fade is the best in-range play on the same game that goes against Kok's side, and the write-up
   says so.

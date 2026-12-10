@@ -640,15 +640,17 @@
    "id": "kok-2026-12-09-401911744-ML-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.54,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. DraftKings has Notre Dame Fighting Irish ML +154 (39.4% implied, 37.8% no-vig). Records say Notre Dame Fighting Irish is undervalued by ~29.1%. My number: 44.4% to cash, EV +12.8% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). Slay or lay, babe."
+   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. DraftKings has Notre Dame Fighting Irish ML +154 (39.4% implied, 37.8% no-vig). Records say Notre Dame Fighting Irish is undervalued by ~29.1%. My number: 44.4% to cash, EV +12.8% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). Slay or lay, babe.",
+   "final": "UConn Huskies 70, Notre Dame Fighting Irish 74",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "401913819",
@@ -696,15 +698,17 @@
    "id": "kok-2026-12-09-401913819-ML-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.52,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Okay, gather 'round, darlings. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has UMass Lowell River Hawks ML +152 (39.7% implied, 38.0% no-vig). Records say UMass Lowell River Hawks is undervalued by ~16.2%. My number: 43.2% to cash, EV +9.0% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). Serve."
+   "reasoning": "Okay, gather 'round, darlings. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has UMass Lowell River Hawks ML +152 (39.7% implied, 38.0% no-vig). Records say UMass Lowell River Hawks is undervalued by ~16.2%. My number: 43.2% to cash, EV +9.0% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). Serve.",
+   "final": "Dartmouth Big Green 51, UMass Lowell River Hawks 52",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "401911666",
@@ -752,15 +756,17 @@
    "id": "kok-2026-12-09-401911666-ML-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.24,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Hunty, listen. Underdog energy is my whole personality. Kalshi has New Hampshire Wildcats ML +124 (44.6% implied, 42.4% no-vig). Records say New Hampshire Wildcats is undervalued by ~19.8%. My number: 48.4% to cash, EV +8.3% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). Serve."
+   "reasoning": "Hunty, listen. Underdog energy is my whole personality. Kalshi has New Hampshire Wildcats ML +124 (44.6% implied, 42.4% no-vig). Records say New Hampshire Wildcats is undervalued by ~19.8%. My number: 48.4% to cash, EV +8.3% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). Serve.",
+   "final": "Brown Bears 62, New Hampshire Wildcats 70",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "401921583",
@@ -808,15 +814,17 @@
    "id": "kok-2026-12-09-401921583-ML-away",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. Underdog energy is my whole personality. Kalshi has Pepperdine Waves ML +166 (37.6% implied, 36.1% no-vig). Records say Pepperdine Waves is undervalued by ~11.5%. My number: 38.6% to cash, EV +2.6% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). And that's on period."
+   "reasoning": "Pour the ros\u00e9, here's the tea. Underdog energy is my whole personality. Kalshi has Pepperdine Waves ML +166 (37.6% implied, 36.1% no-vig). Records say Pepperdine Waves is undervalued by ~11.5%. My number: 38.6% to cash, EV +2.6% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). And that's on period.",
+   "final": "Pepperdine Waves 66, California Baptist Lancers 75",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "401919328",
@@ -864,15 +872,17 @@
    "id": "kok-2026-12-09-401919328-ML-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Saint Joseph's Hawks ML +134 (42.7% implied, 40.9% no-vig). Records say Saint Joseph's Hawks is undervalued by ~6.2%. My number: 43.7% to cash, EV +2.2% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). And that's on period."
+   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Saint Joseph's Hawks ML +134 (42.7% implied, 40.9% no-vig). Records say Saint Joseph's Hawks is undervalued by ~6.2%. My number: 43.7% to cash, EV +2.2% per unit. Memory: ML plays are 3-10-0, -9.8u (sizing x0.35). And that's on period.",
+   "final": "Columbia Lions 62, Saint Joseph's Hawks 60",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "401918836",
@@ -920,15 +930,17 @@
    "id": "kok-2026-12-09-401918836-SPREAD-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.676,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Davidson Wildcats +20.5 -148 (59.7% implied, 55.5% no-vig). Records say Davidson Wildcats is undervalued by ~23.9%. My number: 61.9% to cash, EV +3.8% per unit. Memory: record edge plays are 2-7-0, -5.2u (sizing x0.35). Slay or lay, babe."
+   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Davidson Wildcats +20.5 -148 (59.7% implied, 55.5% no-vig). Records say Davidson Wildcats is undervalued by ~23.9%. My number: 61.9% to cash, EV +3.8% per unit. Memory: record edge plays are 2-7-0, -5.2u (sizing x0.35). Slay or lay, babe.",
+   "final": "Vanderbilt Commodores 82, Davidson Wildcats 66",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "401918535",
@@ -976,15 +988,353 @@
    "id": "kok-2026-12-09-401918535-SPREAD-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: big fav (-175 to -150)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab your fan, it's getting hot. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Bellarmine Knights +22.5 -161 (61.7% implied, 55.8% no-vig). Records say Bellarmine Knights is undervalued by ~25.7%. My number: 62.4% to cash, EV +1.1% per unit. Memory: record edge plays are 2-7-0, -5.2u (sizing x0.35). Put it on my tab."
+   "reasoning": "Grab your fan, it's getting hot. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Bellarmine Knights +22.5 -161 (61.7% implied, 55.8% no-vig). Records say Bellarmine Knights is undervalued by ~25.7%. My number: 62.4% to cash, EV +1.1% per unit. Memory: record edge plays are 2-7-0, -5.2u (sizing x0.35). Put it on my tab.",
+   "final": "Austin Peay Governors 68, Bellarmine Knights 34",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
+  },
+  {
+   "event_id": "401906061",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-10T16:00Z",
+   "matchup": "Bryant Bulldogs @ Boston College Eagles",
+   "market": "ML",
+   "side": "away",
+   "team": "Bryant Bulldogs",
+   "pick": "Bryant Bulldogs ML",
+   "line": null,
+   "open_line": null,
+   "price": 240,
+   "open_price": null,
+   "implied": 0.2941,
+   "fair": 0.2834,
+   "prob": 0.3408,
+   "ev": 0.1588,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.415027201331189,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.368,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-10T12:04:51+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-10-401906061-ML-away",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Sweetie, I have NOTES. Underdog energy is my whole personality. Kalshi has Bryant Bulldogs ML +240 (29.4% implied, 28.3% no-vig). Records say Bryant Bulldogs is undervalued by ~28.3%. My number: 34.1% to cash, EV +15.9% per unit. Memory: ML plays are 6-12-0, -7.5u (sizing x0.37). Put it on my tab."
+  },
+  {
+   "event_id": "401919497",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-10T23:00Z",
+   "matchup": "Army Black Knights @ Penn State Lady Lions",
+   "market": "ML",
+   "side": "home",
+   "team": "Penn State Lady Lions",
+   "pick": "Penn State Lady Lions ML",
+   "line": null,
+   "open_line": null,
+   "price": 198,
+   "open_price": null,
+   "implied": 0.3356,
+   "fair": 0.3225,
+   "prob": 0.3653,
+   "ev": 0.0885,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.19269635544632902,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.523,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-10T12:04:51+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-10-401919497-ML-home",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Grab your fan, it's getting hot. Underdog energy is my whole personality. Kalshi has Penn State Lady Lions ML +198 (33.6% implied, 32.2% no-vig). Records say Penn State Lady Lions is undervalued by ~3.9%. My number: 36.5% to cash, EV +8.8% per unit. Memory: ML plays are 6-12-0, -7.5u (sizing x0.52). Serve."
+  },
+  {
+   "event_id": "401923118",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-11T02:00Z",
+   "matchup": "Villanova Wildcats @ Marquette Golden Eagles",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Marquette Golden Eagles",
+   "pick": "Marquette Golden Eagles +4.5",
+   "line": 4.5,
+   "open_line": null,
+   "price": 166,
+   "open_price": null,
+   "implied": 0.3759,
+   "fair": 0.3387,
+   "prob": 0.4025,
+   "ev": 0.0708,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.8366259673302855,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.468,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-10T12:04:51+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-10-401923118-SPREAD-home",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Hunty, listen. Underdog energy is my whole personality. Kalshi has Marquette Golden Eagles +4.5 +166 (37.6% implied, 33.9% no-vig). Records say Marquette Golden Eagles is undervalued by ~16.7%. My number: 40.2% to cash, EV +7.1% per unit. Memory: SPREAD plays are 1-5-0, -4.3u (sizing x0.47). And that's on period."
+  },
+  {
+   "event_id": "401918731",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-10T22:00Z",
+   "matchup": "Grand Canyon Lopes @ St. Thomas Tommies",
+   "market": "ML",
+   "side": "home",
+   "team": "St. Thomas Tommies",
+   "pick": "St. Thomas Tommies ML",
+   "line": null,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4899,
+   "prob": 0.5527,
+   "ev": 0.0893,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.6411556979237434,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.428,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-10T12:04:51+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-10-401918731-ML-home",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has St. Thomas Tommies ML -103 (50.7% implied, 49.0% no-vig). Records say St. Thomas Tommies is undervalued by ~12.8%. My number: 55.3% to cash, EV +8.9% per unit. Memory: ML plays are 6-12-0, -7.5u (sizing x0.43). And that's on period."
+  },
+  {
+   "event_id": "401923120",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-10T16:00Z",
+   "matchup": "Seton Hall Pirates @ Providence Friars",
+   "market": "TOTAL",
+   "side": "over",
+   "team": null,
+   "pick": "Over 125.5",
+   "line": 125.5,
+   "open_line": null,
+   "price": 229,
+   "open_price": null,
+   "implied": 0.304,
+   "fair": 0.2849,
+   "prob": 0.306,
+   "ev": 0.0067,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.533,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbtotal",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBTOTAL&status=open&limit=1000",
+   "read_at": "2026-12-10T12:04:51+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-10-401923120-TOTAL-over",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: TOTAL",
+    "Odds: dog (+200 to +399)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Kok Bot has spoken. I like my games like my brunches: high scoring and over the limit. Kalshi has Over 125.5 +229 (30.4% implied, 28.5% no-vig). My number: 30.6% to cash, EV +0.7% per unit. Memory: dog (+200 to +399) plays are 2-5-0, -5.7u (sizing x0.53). Put it on my tab."
+  },
+  {
+   "event_id": "401917747",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-11T02:00Z",
+   "matchup": "Loyola Marymount Lions @ Gonzaga Bulldogs",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Loyola Marymount Lions",
+   "pick": "Loyola Marymount Lions +8.5",
+   "line": 8.5,
+   "open_line": null,
+   "price": -112,
+   "open_price": null,
+   "implied": 0.5283,
+   "fair": 0.4959,
+   "prob": 0.5399,
+   "ev": 0.022,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.8735069804407548,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.402,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-10T12:04:51+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-10-401917747-SPREAD-away",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Loyola Marymount Lions +8.5 -112 (52.8% implied, 49.6% no-vig). Records say Loyola Marymount Lions is undervalued by ~17.5%. My number: 54.0% to cash, EV +2.2% per unit. Memory: SPREAD plays are 1-5-0, -4.3u (sizing x0.40). Serve."
   }
  ],
  "brain": {
@@ -997,12 +1347,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.33116,
-   "rec": 0.31099,
-   "dog": -0.02349,
-   "home": 0.04572,
+   "move": -0.33214,
+   "rec": 0.37567,
+   "dog": 0.02547,
+   "home": 0.12568,
    "over": 0.08,
-   "long": 0.07065
+   "long": 0.07091
   },
   "segments": {
    "League: NCAAB": {
@@ -1014,20 +1364,20 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 13,
-    "w": 3,
-    "l": 10,
+    "n": 18,
+    "w": 6,
+    "l": 12,
     "p": 0,
-    "risked": 20.0,
-    "pl": -9.765
+    "risked": 25.0,
+    "pl": -7.465
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 6,
-    "w": 1,
-    "l": 5,
+    "n": 11,
+    "w": 4,
+    "l": 7,
     "p": 0,
-    "risked": 7.5,
-    "pl": -3.525
+    "risked": 12.5,
+    "pl": -1.225
    },
    "Signal: fade (line moved against)": {
     "n": 7,
@@ -1054,20 +1404,20 @@
     "pl": -5.74
    },
    "Signal: record edge": {
-    "n": 9,
-    "w": 2,
-    "l": 7,
+    "n": 16,
+    "w": 6,
+    "l": 10,
     "p": 0,
-    "risked": 11.5,
-    "pl": -5.24
+    "risked": 18.5,
+    "pl": -3.264
    },
    "League: NCAAW": {
-    "n": 10,
-    "w": 2,
-    "l": 8,
+    "n": 17,
+    "w": 6,
+    "l": 11,
     "p": 0,
-    "risked": 10.5,
-    "pl": -4.24
+    "risked": 17.5,
+    "pl": -2.264
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -1078,22 +1428,30 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 4,
-    "w": 0,
-    "l": 4,
+    "n": 6,
+    "w": 1,
+    "l": 5,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 6.0,
+    "pl": -4.324
    },
    "Odds: fav (-149 to -101)": {
-    "n": 3,
-    "w": 0,
+    "n": 4,
+    "w": 1,
     "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 4.0,
+    "pl": -2.324
    },
    "Signal: no strong signal": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Odds: big fav (-175 to -150)": {
     "n": 1,
     "w": 0,
     "l": 1,
@@ -1103,6 +1461,165 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-10",
+    "text": "Dear diary: Graded 7: 4-3-0, +1.98u. Trusting home teams more now (weight +0.046 -> +0.126). Cold spot: Signal: fade (line moved against) (1-6, -7.5u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 7,
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": 1.98,
+      "picks": [
+       {
+        "pick": "Notre Dame Fighting Irish ML",
+        "price": 154,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.54,
+        "final": "UConn Huskies 70, Notre Dame Fighting Irish 74"
+       },
+       {
+        "pick": "UMass Lowell River Hawks ML",
+        "price": 152,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.52,
+        "final": "Dartmouth Big Green 51, UMass Lowell River Hawks 52"
+       },
+       {
+        "pick": "New Hampshire Wildcats ML",
+        "price": 124,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.24,
+        "final": "Brown Bears 62, New Hampshire Wildcats 70"
+       },
+       {
+        "pick": "Pepperdine Waves ML",
+        "price": 166,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Pepperdine Waves 66, California Baptist Lancers 75"
+       },
+       {
+        "pick": "Saint Joseph's Hawks ML",
+        "price": 134,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Columbia Lions 62, Saint Joseph's Hawks 60"
+       },
+       {
+        "pick": "Davidson Wildcats +20.5",
+        "price": -148,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.68,
+        "final": "Vanderbilt Commodores 82, Davidson Wildcats 66"
+       },
+       {
+        "pick": "Bellarmine Knights +22.5",
+        "price": -161,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Austin Peay Governors 68, Bellarmine Knights 34"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0457,
+      "new": 0.1257,
+      "n": 7,
+      "w": 4,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.311,
+      "new": 0.3757,
+      "n": 7,
+      "w": 4,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0235,
+      "new": 0.0255,
+      "n": 5,
+      "w": 3,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 4,
+      "l": 7,
+      "p": 0,
+      "pl": -1.23,
+      "before": 0.749,
+      "after": 0.923
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 6,
+      "l": 11,
+      "p": 0,
+      "pl": -2.26,
+      "before": 0.74,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 6,
+      "l": 10,
+      "p": 0,
+      "pl": -3.26,
+      "before": 0.7,
+      "after": 0.843
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 6,
+      "l": 12,
+      "p": 0,
+      "pl": -7.46,
+      "before": 0.614,
+      "after": 0.724
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: fade (line moved against)",
+      "w": 1,
+      "l": 6,
+      "pl": -7.53
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "text": "Dear diary: Graded 5: 1-4-0, -1.82u. Trusting team records less now (weight +0.361 -> +0.311). Cold spot: Market: ML (3-10, -9.8u). Sizing it down.",
@@ -1509,7 +2026,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 17,
+  "graded": 24,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -1543,20 +2060,31 @@
      "over": 0.08,
      "long": 0.07065
     }
+   },
+   {
+    "date": "2026-12-10",
+    "w": {
+     "move": -0.33214,
+     "rec": 0.37567,
+     "dog": 0.02547,
+     "home": 0.12568,
+     "over": 0.08,
+     "long": 0.07091
+    }
    }
   ]
  },
- "updated": "2026-12-09T12:45:14.842540+00:00",
+ "updated": "2026-12-10T12:04:47.736896+00:00",
  "summary": {
-  "wins": 2,
-  "losses": 8,
+  "wins": 6,
+  "losses": 11,
   "pushes": 0,
   "voids": 0,
-  "pending": 7,
-  "units": -4.24,
-  "risked": 10.5,
-  "roi": -0.4038,
-  "win_pct": 0.2
+  "pending": 6,
+  "units": -2.26,
+  "risked": 17.5,
+  "roi": -0.1291,
+  "win_pct": 0.3529
  },
  "preseason": [
   {

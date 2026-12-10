@@ -902,15 +902,17 @@
    "id": "marty-2026-12-09-duel-2742328939216146478-MAPS-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 3.8,
    "segments": [
     "League: CS2",
     "Market: Map handicap",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -1.5 maps +190 (Map handicap, 34.5% implied, 32.7% no-vig). bo3.gg: Voca (#65, 9-1 last 10, maps 20-3) vs Marsborne (#126, 8-2 last 10, maps 18-8). Ranks and form make this side better than the price by ~17.0%. My number: 37.6% to cash, EV +9.1% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x1.06). No tilt, just math."
+   "reasoning": "Spreadsheet's open, headset's on. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -1.5 maps +190 (Map handicap, 34.5% implied, 32.7% no-vig). bo3.gg: Voca (#65, 9-1 last 10, maps 20-3) vs Marsborne (#126, 8-2 last 10, maps 18-8). Ranks and form make this side better than the price by ~17.0%. My number: 37.6% to cash, EV +9.1% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x1.06). No tilt, just math.",
+   "final": "Team Voca 2-0 Marsborne",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "duel-2742245936238481435",
@@ -992,15 +994,17 @@
    "id": "marty-2026-12-09-duel-2742245936238481435-ML-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. This is a pricing bug and I'm reporting it with my wallet. Duel has WBT Academy ML +180 (Match winner, 35.7% implied, 34.0% no-vig). bo3.gg: WBT Academy (#93, 8-2 last 10, maps 17-7) vs Nemesis (#46, 5-5 last 10, maps 11-11). Ranks and form make this side better than the price by ~20.6%. My number: 39.5% to cash, EV +10.6% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x0.89). Stats don't lie, teams do."
+   "reasoning": "Spreadsheet's open, headset's on. This is a pricing bug and I'm reporting it with my wallet. Duel has WBT Academy ML +180 (Match winner, 35.7% implied, 34.0% no-vig). bo3.gg: WBT Academy (#93, 8-2 last 10, maps 17-7) vs Nemesis (#46, 5-5 last 10, maps 11-11). Ranks and form make this side better than the price by ~20.6%. My number: 39.5% to cash, EV +10.6% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x0.89). Stats don't lie, teams do.",
+   "final": "WBT Academy 0-2 Team Nemesis",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "duel-2742218521990696971",
@@ -1082,15 +1086,17 @@
    "id": "marty-2026-12-09-duel-2742218521990696971-MAPS-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: CS2",
     "Market: Map handicap",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Magic -1.5 maps +122 (Map handicap, 45.1% implied, 42.8% no-vig). bo3.gg: magic (#32, 9-1 last 10, maps 18-6) vs 33 (#77, 6-4 last 10, maps 14-11). Ranks and form make this side better than the price by ~14.3%. My number: 47.5% to cash, EV +5.5% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x1.06). If it misses I'm blaming 128-tick."
+   "reasoning": "Spreadsheet's open, headset's on. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Magic -1.5 maps +122 (Map handicap, 45.1% implied, 42.8% no-vig). bo3.gg: magic (#32, 9-1 last 10, maps 18-6) vs 33 (#77, 6-4 last 10, maps 14-11). Ranks and form make this side better than the price by ~14.3%. My number: 47.5% to cash, EV +5.5% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x1.06). If it misses I'm blaming 128-tick.",
+   "final": "Magic 2-1 33 Team",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "duel-2742237888581263394",
@@ -1172,15 +1178,17 @@
    "id": "marty-2026-12-09-duel-2742237888581263394-MAPS-home",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: CS2",
     "Market: Map handicap",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Johnny Speeds -1.5 maps +178 (Map handicap, 36.0% implied, 34.1% no-vig). bo3.gg: Johnny Speeds (#112, 4-6 last 10, maps 9-13) vs Spectre Esports (unranked, 3-3 last 6, maps 7-7). Ranks and form make this side better than the price by ~10.9%. My number: 37.8% to cash, EV +5.2% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x1.06). No tilt, just math."
+   "reasoning": "Spreadsheet's open, headset's on. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Johnny Speeds -1.5 maps +178 (Map handicap, 36.0% implied, 34.1% no-vig). bo3.gg: Johnny Speeds (#112, 4-6 last 10, maps 9-13) vs Spectre Esports (unranked, 3-3 last 6, maps 7-7). Ranks and form make this side better than the price by ~10.9%. My number: 37.8% to cash, EV +5.2% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x1.06). No tilt, just math.",
+   "final": "Johnny Speeds 2-1 Spectre",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "duel-2742314218685509656",
@@ -1262,15 +1270,17 @@
    "id": "marty-2026-12-09-duel-2742314218685509656-ML-away",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: longshot (+400 to +1000)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Al Ahli ML +400 (Match winner, 20.0% implied, 19.1% no-vig). bo3.gg: OLDBOYS PL (#289, 5-5 last 10, maps 7-7) vs Al Ahli (unranked, 5-5 last 10, maps 8-9). Ranks and form make this side better than the price by ~31.6%. My number: 23.1% to cash, EV +15.7% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x0.74). No tilt, just math."
+   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Al Ahli ML +400 (Match winner, 20.0% implied, 19.1% no-vig). bo3.gg: OLDBOYS PL (#289, 5-5 last 10, maps 7-7) vs Al Ahli (unranked, 5-5 last 10, maps 8-9). Ranks and form make this side better than the price by ~31.6%. My number: 23.1% to cash, EV +15.7% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x0.74). No tilt, just math.",
+   "final": "OLDBOYS  2-0 Al Ahli",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "duel-2742328941539790879",
@@ -1353,15 +1363,17 @@
    "id": "marty-2026-12-09-duel-2742328941539790879-MAP_RHCP-away",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: CS2",
     "Market: Map round handicap",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Respectfully, the model has spoken. This is a pricing bug and I'm reporting it with my wallet. Duel has DENDELE CS -5.5 rounds (Map 2) +182 (Map round handicap, 35.5% implied, 33.6% no-vig). bo3.gg: paiN (#58, 6-4 last 10, maps 12-13) vs DENDELE (#34, 6-4 last 10, maps 14-7). Ranks and form make this side better than the price by ~10.5%. My number: 37.2% to cash, EV +4.9% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x0.94). Ez money (it's never ez)."
+   "reasoning": "Respectfully, the model has spoken. This is a pricing bug and I'm reporting it with my wallet. Duel has DENDELE CS -5.5 rounds (Map 2) +182 (Map round handicap, 35.5% implied, 33.6% no-vig). bo3.gg: paiN (#58, 6-4 last 10, maps 12-13) vs DENDELE (#34, 6-4 last 10, maps 14-7). Ranks and form make this side better than the price by ~10.5%. My number: 37.2% to cash, EV +4.9% per unit. Memory: CS2 plays are 2-4-0, -1.9u (sizing x0.94). Ez money (it's never ez).",
+   "final": "paiN Gaming 1-2 DENDELE CS; map 2 16-19",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
   },
   {
    "event_id": "h2h-2026-12-09",
@@ -1428,13 +1440,539 @@
    "id": "marty-2026-12-09-h2h-2026-12-09-H2H-kok",
    "date": "2026-12-09",
    "made_at": "2026-12-09T12:45:14.842540+00:00",
+   "result": "win",
+   "pl": 1.818,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Kok"
+   ],
+   "reasoning": "Spreadsheet's open, headset's on. Kok's card projects +0.40u (7 picks, 7u risked) vs Joey's +0.44u. Last 7 days: Joey -10.39u, Kok -4.24u; season ROI -63.0% vs -40.4%. My calls backing Kok: 0-1-0, -2.00u. Fixed house line: -110, 2u, no matter what. Trust the spreadsheet.",
+   "final": "Joey -0.11u, Kok +1.98u",
+   "graded_at": "2026-12-10T12:04:42.847234+00:00"
+  },
+  {
+   "event_id": "duel-2742617055403491363",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - CROSSFIRE Season 7",
+   "start": "2026-12-10T23:00:00Z",
+   "matchup": "Marsborne vs Detonate",
+   "market": "MAP_ML",
+   "side": "away",
+   "team": "Detonate",
+   "pick": "Detonate to win Map 1",
+   "line": null,
+   "open_line": null,
+   "price": 255,
+   "open_price": null,
+   "implied": 0.2817,
+   "fair": 0.2681,
+   "prob": 0.3122,
+   "ev": 0.1082,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.6895600211994526,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fcrossfire-season-7%2Fmarsborne-detonate-2742617055403491363",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268138, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268139, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268140, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268141, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268142, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268143",
+   "read_at": "2026-12-10T12:04:54+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map winner",
+   "market_id": "330",
+   "spec": "mapnr=1",
+   "mapnr": 1,
+   "duel_id": "2742617055403491363",
+   "competitors": [
+    "Marsborne",
+    "Detonate"
+   ],
+   "bo3": {
+    "slug": "marsborne-vs-detonate-10-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Marsborne",
+     "rank": 126,
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "maps": "16-10",
+     "form": 0.6428571428571429,
+     "map_form": 0.59375
+    },
+    {
+     "name": "DETONATE",
+     "rank": 211,
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "maps": "17-8",
+     "form": 0.7142857142857143,
+     "map_form": 0.6451612903225806
+    }
+   ],
+   "id": "marty-2026-12-10-duel-2742617055403491363-MAP_ML-away",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map winner",
+    "Odds: dog (+200 to +399)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Okay, chat, look at this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Detonate to win Map 1 +255 (Map winner, 28.2% implied, 26.8% no-vig). bo3.gg: Marsborne (#126, 7-3 last 10, maps 16-10) vs DETONATE (#211, 8-2 last 10, maps 17-8). Ranks and form make this side better than the price by ~23.0%. My number: 31.2% to cash, EV +10.8% per unit. Memory: dog (+200 to +399) plays are 1-4-0, -6.2u (sizing x0.35). Stats don't lie, teams do."
+  },
+  {
+   "event_id": "duel-2742617055403491362",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: SA - Cup #4",
+   "start": "2026-12-10T22:00:00Z",
+   "matchup": "ShindeN vs DENDELE CS",
+   "market": "MAPS",
+   "side": "away",
+   "team": "DENDELE CS",
+   "pick": "DENDELE CS -1.5 maps",
+   "line": -1.5,
+   "open_line": null,
+   "price": 152,
+   "open_price": null,
+   "implied": 0.3968,
+   "fair": 0.3776,
+   "prob": 0.4045,
+   "ev": 0.0193,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.36849421702497387,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.681,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-sa---cup-4%2Fshinden-dendele-cs-2742617055403491362",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268138, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268139, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268140, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268141, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268142, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268143",
+   "read_at": "2026-12-10T12:04:54+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map handicap",
+   "market_id": "327",
+   "spec": "hcp=1.5",
+   "duel_id": "2742617055403491362",
+   "competitors": [
+    "ShindeN",
+    "DENDELE CS"
+   ],
+   "bo3": {
+    "slug": "shinden-vs-dendele-cs-10-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "ShindeN",
+     "rank": 98,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "15-10",
+     "form": 0.5714285714285714,
+     "map_form": 0.5806451612903226
+    },
+    {
+     "name": "DENDELE",
+     "rank": 34,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "14-8",
+     "form": 0.5714285714285714,
+     "map_form": 0.6071428571428571
+    }
+   ],
+   "id": "marty-2026-12-10-duel-2742617055403491362-MAPS-away",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map handicap",
+    "Odds: short dog (+100 to +199)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Respectfully, the model has spoken. This is a pricing bug and I'm reporting it with my wallet. Duel has DENDELE CS -1.5 maps +152 (Map handicap, 39.7% implied, 37.8% no-vig). bo3.gg: ShindeN (#98, 6-4 last 10, maps 15-10) vs DENDELE (#34, 6-4 last 10, maps 14-8). Ranks and form make this side better than the price by ~12.3%. My number: 40.5% to cash, EV +1.9% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.68). GG, go next."
+  },
+  {
+   "event_id": "duel-2742583900185333785",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - CCT Europe 2026 Series #16",
+   "start": "2026-12-10T15:00:12Z",
+   "matchup": "Team Envy vs Johnny Speeds",
+   "market": "MAP_RHCP",
+   "side": "home",
+   "team": "Team Envy",
+   "pick": "Team Envy -5.5 rounds (Map 3)",
+   "line": -5.5,
+   "open_line": null,
+   "price": 192,
+   "open_price": null,
+   "implied": 0.3425,
+   "fair": 0.3256,
+   "prob": 0.3545,
+   "ev": 0.035,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.4085112537304227,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.489,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fcct-europe-2026-series-16%2Fteam-envy-johnny-speeds-2742583900185333785",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268138, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268139, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268140, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268141, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268142, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268143",
+   "read_at": "2026-12-10T12:04:54+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map round handicap",
+   "market_id": "331",
+   "spec": "mapnr=3|hcp=-5.5",
+   "mapnr": 3,
+   "duel_id": "2742583900185333785",
+   "competitors": [
+    "Team Envy",
+    "Johnny Speeds"
+   ],
+   "bo3": {
+    "slug": "envyus-vs-johnny-speeds-10-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Envy",
+     "rank": 37,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "15-13",
+     "form": 0.5714285714285714,
+     "map_form": 0.5294117647058824
+    },
+    {
+     "name": "Johnny Speeds",
+     "rank": 112,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "9-14",
+     "form": 0.42857142857142855,
+     "map_form": 0.41379310344827586
+    }
+   ],
+   "id": "marty-2026-12-10-duel-2742583900185333785-MAP_RHCP-home",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map round handicap",
+    "Odds: short dog (+100 to +199)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Respectfully, the model has spoken. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Envy -5.5 rounds (Map 3) +192 (Map round handicap, 34.2% implied, 32.6% no-vig). bo3.gg: Envy (#37, 6-4 last 10, maps 15-13) vs Johnny Speeds (#112, 4-6 last 10, maps 9-14). Ranks and form make this side better than the price by ~13.6%. My number: 35.4% to cash, EV +3.5% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.49). Stats don't lie, teams do."
+  },
+  {
+   "event_id": "duel-2742583900185333786",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - CCT Europe 2026 Series #16",
+   "start": "2026-12-10T18:00:12Z",
+   "matchup": "Betclic vs ex-Astral esports",
+   "market": "MAP_RHCP",
+   "side": "home",
+   "team": "Betclic",
+   "pick": "Betclic -5.5 rounds (Map 3)",
+   "line": -5.5,
+   "open_line": null,
+   "price": 192,
+   "open_price": null,
+   "implied": 0.3425,
+   "fair": 0.3256,
+   "prob": 0.3527,
+   "ev": 0.0299,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.38856421833129534,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.489,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fcct-europe-2026-series-16%2Fbetclic-ex-astral-esports-2742583900185333786",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268138, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268139, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268140, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268141, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268142, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268143",
+   "read_at": "2026-12-10T12:04:54+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map round handicap",
+   "market_id": "331",
+   "spec": "mapnr=3|hcp=-5.5",
+   "mapnr": 3,
+   "duel_id": "2742583900185333786",
+   "competitors": [
+    "Betclic",
+    "ex-Astral esports"
+   ],
+   "bo3": {
+    "slug": "betclic-apogee-esports-vs-ex-astral-10-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Betclic",
+     "rank": 47,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "13-10",
+     "form": 0.5714285714285714,
+     "map_form": 0.5517241379310345
+    },
+    {
+     "name": "ex-ASTRAL",
+     "rank": null,
+     "n": 5,
+     "w": 3,
+     "l": 2,
+     "maps": "7-6",
+     "form": 0.5555555555555556,
+     "map_form": 0.5263157894736842
+    }
+   ],
+   "id": "marty-2026-12-10-duel-2742583900185333786-MAP_RHCP-home",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map round handicap",
+    "Odds: short dog (+100 to +199)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Betclic -5.5 rounds (Map 3) +192 (Map round handicap, 34.2% implied, 32.6% no-vig). bo3.gg: Betclic (#47, 6-4 last 10, maps 13-10) vs ex-ASTRAL (unranked, 3-2 last 5, maps 7-6). Ranks and form make this side better than the price by ~13.0%. My number: 35.3% to cash, EV +3.0% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.49). Trust the spreadsheet."
+  },
+  {
+   "event_id": "duel-2742663203044503584",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: NA - Cup #4",
+   "start": "2026-12-11T02:00:00Z",
+   "matchup": "LAG Gaming vs Team Voca",
+   "market": "RHCP",
+   "side": "away",
+   "team": "Team Voca",
+   "pick": "Team Voca -11.5 rounds",
+   "line": -11.5,
+   "open_line": null,
+   "price": 285,
+   "open_price": null,
+   "implied": 0.2597,
+   "fair": 0.2406,
+   "prob": 0.2766,
+   "ev": 0.0648,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.5864146478107075,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.401,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-na---cup-4%2Flag-gaming-team-voca-2742663203044503584",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268138, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268139, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268140, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268141, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268142, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1796904268143",
+   "read_at": "2026-12-10T12:04:54+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Rounds handicap",
+   "market_id": "1000317",
+   "spec": "hcp=11.5",
+   "duel_id": "2742663203044503584",
+   "competitors": [
+    "LAG Gaming",
+    "Team Voca"
+   ],
+   "bo3": {
+    "slug": "lag-gaming-vs-voca-11-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "LAG",
+     "rank": 92,
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "maps": "14-12",
+     "form": 0.6428571428571429,
+     "map_form": 0.53125
+    },
+    {
+     "name": "Voca",
+     "rank": 65,
+     "n": 10,
+     "w": 9,
+     "l": 1,
+     "maps": "20-3",
+     "form": 0.7857142857142857,
+     "map_form": 0.7931034482758621
+    }
+   ],
+   "id": "marty-2026-12-10-duel-2742663203044503584-RHCP-away",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Rounds handicap",
+    "Odds: dog (+200 to +399)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -11.5 rounds +285 (Rounds handicap, 26.0% implied, 24.1% no-vig). bo3.gg: LAG (#92, 7-3 last 10, maps 14-12) vs Voca (#65, 9-1 last 10, maps 20-3). Ranks and form make this side better than the price by ~19.6%. My number: 27.7% to cash, EV +6.5% per unit. Memory: dog (+200 to +399) plays are 1-4-0, -6.2u (sizing x0.40). GG, go next."
+  },
+  {
+   "event_id": "h2h-2026-12-10",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-11T03:00Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "kok",
+   "team": "Kok Gobler Bot",
+   "pick": "Kok to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.62,
+   "ev": 0.1836,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-10T12:04:47+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-10",
+    "joey_ids": [
+     "joey-2026-12-10-401873109-SPREAD-away",
+     "joey-2026-12-10-401937111-SPREAD-home",
+     "joey-2026-12-10-401920852-SPREAD-away",
+     "joey-2026-12-10-401892894-ML-away",
+     "joey-2026-12-10-401911206-SPREAD-away",
+     "joey-2026-12-10-401918060-SPREAD-away"
+    ],
+    "kok_ids": [
+     "kok-2026-12-10-401906061-ML-away",
+     "kok-2026-12-10-401919497-ML-home",
+     "kok-2026-12-10-401923118-SPREAD-home",
+     "kok-2026-12-10-401918731-ML-home",
+     "kok-2026-12-10-401923120-TOTAL-over",
+     "kok-2026-12-10-401917747-SPREAD-away"
+    ],
+    "why": "Kok's card projects +0.44u (6 picks, 6u risked) vs Joey's +0.41u. Last 7 days: Joey -10.50u, Kok -2.26u; season ROI -44.7% vs -12.9%. My calls backing Kok: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-10-h2h-2026-12-10-H2H-kok",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T12:04:47.736896+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Kok"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. Kok's card projects +0.40u (7 picks, 7u risked) vs Joey's +0.44u. Last 7 days: Joey -10.39u, Kok -4.24u; season ROI -63.0% vs -40.4%. My calls backing Kok: 0-1-0, -2.00u. Fixed house line: -110, 2u, no matter what. Trust the spreadsheet."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Kok's card projects +0.44u (6 picks, 6u risked) vs Joey's +0.41u. Last 7 days: Joey -10.50u, Kok -2.26u; season ROI -44.7% vs -12.9%. My calls backing Kok: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
   }
  ],
  "brain": {
@@ -1447,45 +1985,45 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.01406,
-   "rec": 0.5001,
-   "dog": 0.01596,
-   "home": 0.05206,
+   "move": 0.01394,
+   "rec": 0.46711,
+   "dog": -0.05329,
+   "home": 0.0517,
    "over": 0.02,
-   "long": -0.15
+   "long": -0.16334
   },
   "segments": {
    "League: CS2": {
-    "n": 6,
-    "w": 2,
-    "l": 4,
+    "n": 12,
+    "w": 3,
+    "l": 9,
     "p": 0,
-    "risked": 14.0,
-    "pl": -1.94
+    "risked": 23.5,
+    "pl": -5.64
    },
    "Market: Match winner": {
-    "n": 3,
+    "n": 5,
     "w": 1,
-    "l": 2,
-    "p": 0,
-    "risked": 7.0,
-    "pl": -0.7
-   },
-   "Odds: short dog (+100 to +199)": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
-    "p": 0,
-    "risked": 4.0,
-    "pl": 1.76
-   },
-   "Signal: form edge (bo3.gg)": {
-    "n": 6,
-    "w": 2,
     "l": 4,
     "p": 0,
-    "risked": 14.0,
-    "pl": -1.94
+    "risked": 10.0,
+    "pl": -3.7
+   },
+   "Odds: short dog (+100 to +199)": {
+    "n": 7,
+    "w": 2,
+    "l": 5,
+    "p": 0,
+    "risked": 12.0,
+    "pl": -0.44
+   },
+   "Signal: form edge (bo3.gg)": {
+    "n": 12,
+    "w": 3,
+    "l": 9,
+    "p": 0,
+    "risked": 23.5,
+    "pl": -5.64
    },
    "Odds: dog (+200 to +399)": {
     "n": 5,
@@ -1544,28 +2082,28 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 6.0,
+    "pl": -2.182
    },
    "Matchup: backed Kok": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
-   },
-   "Market: Map handicap": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 4.5,
-    "pl": 1.26
+    "risked": 4.0,
+    "pl": -0.182
+   },
+   "Market: Map handicap": {
+    "n": 5,
+    "w": 2,
+    "l": 3,
+    "p": 0,
+    "risked": 9.5,
+    "pl": 2.06
    },
    "Market: Map winner": {
     "n": 1,
@@ -1582,9 +2120,191 @@
     "p": 0,
     "risked": 2.0,
     "pl": -2.0
+   },
+   "Odds: longshot (+400 to +1000)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
+   },
+   "Market: Map round handicap": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-10",
+    "text": "Patch notes: Graded 7: 2-5-0, -1.88u. Trusting underdogs less now (weight +0.016 -> -0.053). Cold spot: Odds: dog (+200 to +399) (1-4, -6.2u). Sizing it down. Hot spot: Market: Map handicap (2-3, +2.1u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 7,
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -1.88,
+      "picks": [
+       {
+        "pick": "Team Voca -1.5 maps",
+        "price": 190,
+        "units": 2.0,
+        "result": "win",
+        "pl": 3.8,
+        "final": "Team Voca 2-0 Marsborne"
+       },
+       {
+        "pick": "WBT Academy ML",
+        "price": 180,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "WBT Academy 0-2 Team Nemesis"
+       },
+       {
+        "pick": "Magic -1.5 maps",
+        "price": 122,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Magic 2-1 33 Team"
+       },
+       {
+        "pick": "Johnny Speeds -1.5 maps",
+        "price": 178,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Johnny Speeds 2-1 Spectre"
+       },
+       {
+        "pick": "Al Ahli ML",
+        "price": 400,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "OLDBOYS  2-0 Al Ahli"
+       },
+       {
+        "pick": "DENDELE CS -5.5 rounds (Map 2)",
+        "price": 182,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "paiN Gaming 1-2 DENDELE CS; map 2 16-19"
+       },
+       {
+        "pick": "Kok to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Joey -0.11u, Kok +1.98u"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.016,
+      "new": -0.0533,
+      "n": 6,
+      "w": 1,
+      "l": 5
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team form (bo3.gg ranks + last 10 series)",
+      "old": 0.5001,
+      "new": 0.4671,
+      "n": 6,
+      "w": 1,
+      "l": 5
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.15,
+      "new": -0.1633,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -0.44,
+      "before": 1.192,
+      "after": 0.971
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Kok",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.18,
+      "before": 0.796,
+      "after": 0.982
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Match winner",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -3.7,
+      "before": 0.943,
+      "after": 0.764
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "before": 1.0,
+      "after": 0.837
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Map round handicap",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "before": 1.0,
+      "after": 0.837
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 4,
+      "pl": -6.2
+     },
+     {
+      "kind": "hot",
+      "key": "Market: Map handicap",
+      "w": 2,
+      "l": 3,
+      "pl": 2.06
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "text": "Patch notes: Graded 5: 1-4-0, -6.24u. Trusting underdogs less now (weight +0.036 -> +0.016). Cold spot: Odds: dog (+200 to +399) (1-4, -6.2u). Sizing it down.",
@@ -1865,7 +2585,7 @@
     ]
    }
   ],
-  "graded": 8,
+  "graded": 14,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -1888,20 +2608,31 @@
      "over": 0.02,
      "long": -0.15
     }
+   },
+   {
+    "date": "2026-12-10",
+    "w": {
+     "move": 0.01394,
+     "rec": 0.46711,
+     "dog": -0.05329,
+     "home": 0.0517,
+     "over": 0.02,
+     "long": -0.16334
+    }
    }
   ]
  },
- "updated": "2026-12-09T12:45:14.842540+00:00",
+ "updated": "2026-12-10T12:04:47.736896+00:00",
  "summary": {
-  "wins": 2,
-  "losses": 8,
+  "wins": 4,
+  "losses": 13,
   "pushes": 0,
   "voids": 0,
-  "pending": 7,
-  "units": -9.94,
-  "risked": 22.0,
-  "roi": -0.4518,
-  "win_pct": 0.2
+  "pending": 6,
+  "units": -11.82,
+  "risked": 33.5,
+  "roi": -0.3528,
+  "win_pct": 0.2353
  },
  "preseason": [],
  "season_start": "2026-12-07"

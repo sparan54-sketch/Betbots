@@ -1531,15 +1531,17 @@
    "id": "marty-2026-12-10-duel-2742617055403491363-MAP_ML-away",
    "date": "2026-12-10",
    "made_at": "2026-12-10T12:04:47.736896+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Map winner",
     "Odds: dog (+200 to +399)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Okay, chat, look at this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Detonate to win Map 1 +255 (Map winner, 28.2% implied, 26.8% no-vig). bo3.gg: Marsborne (#126, 7-3 last 10, maps 16-10) vs DETONATE (#211, 8-2 last 10, maps 17-8). Ranks and form make this side better than the price by ~23.0%. My number: 31.2% to cash, EV +10.8% per unit. Memory: dog (+200 to +399) plays are 1-4-0, -6.2u (sizing x0.35). Stats don't lie, teams do."
+   "reasoning": "Okay, chat, look at this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Detonate to win Map 1 +255 (Map winner, 28.2% implied, 26.8% no-vig). bo3.gg: Marsborne (#126, 7-3 last 10, maps 16-10) vs DETONATE (#211, 8-2 last 10, maps 17-8). Ranks and form make this side better than the price by ~23.0%. My number: 31.2% to cash, EV +10.8% per unit. Memory: dog (+200 to +399) plays are 1-4-0, -6.2u (sizing x0.35). Stats don't lie, teams do.",
+   "final": "Marsborne 2-1 Detonate; map 1 to Marsborne",
+   "graded_at": "2026-12-11T22:51:43.596406+00:00"
   },
   {
    "event_id": "duel-2742617055403491362",
@@ -1621,15 +1623,17 @@
    "id": "marty-2026-12-10-duel-2742617055403491362-MAPS-away",
    "date": "2026-12-10",
    "made_at": "2026-12-10T12:04:47.736896+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Map handicap",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Respectfully, the model has spoken. This is a pricing bug and I'm reporting it with my wallet. Duel has DENDELE CS -1.5 maps +152 (Map handicap, 39.7% implied, 37.8% no-vig). bo3.gg: ShindeN (#98, 6-4 last 10, maps 15-10) vs DENDELE (#34, 6-4 last 10, maps 14-8). Ranks and form make this side better than the price by ~12.3%. My number: 40.5% to cash, EV +1.9% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.68). GG, go next."
+   "reasoning": "Respectfully, the model has spoken. This is a pricing bug and I'm reporting it with my wallet. Duel has DENDELE CS -1.5 maps +152 (Map handicap, 39.7% implied, 37.8% no-vig). bo3.gg: ShindeN (#98, 6-4 last 10, maps 15-10) vs DENDELE (#34, 6-4 last 10, maps 14-8). Ranks and form make this side better than the price by ~12.3%. My number: 40.5% to cash, EV +1.9% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.68). GG, go next.",
+   "final": "ShindeN 1-2 DENDELE CS",
+   "graded_at": "2026-12-11T22:51:43.596406+00:00"
   },
   {
    "event_id": "duel-2742583900185333785",
@@ -1712,7 +1716,7 @@
    "id": "marty-2026-12-10-duel-2742583900185333785-MAP_RHCP-home",
    "date": "2026-12-10",
    "made_at": "2026-12-10T12:04:47.736896+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: CS2",
@@ -1720,7 +1724,9 @@
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Respectfully, the model has spoken. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Envy -5.5 rounds (Map 3) +192 (Map round handicap, 34.2% implied, 32.6% no-vig). bo3.gg: Envy (#37, 6-4 last 10, maps 15-13) vs Johnny Speeds (#112, 4-6 last 10, maps 9-14). Ranks and form make this side better than the price by ~13.6%. My number: 35.4% to cash, EV +3.5% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.49). Stats don't lie, teams do."
+   "reasoning": "Respectfully, the model has spoken. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Envy -5.5 rounds (Map 3) +192 (Map round handicap, 34.2% implied, 32.6% no-vig). bo3.gg: Envy (#37, 6-4 last 10, maps 15-13) vs Johnny Speeds (#112, 4-6 last 10, maps 9-14). Ranks and form make this side better than the price by ~13.6%. My number: 35.4% to cash, EV +3.5% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.49). Stats don't lie, teams do.",
+   "final": "Team Envy 2-0 Johnny Speeds; map 3 not played",
+   "graded_at": "2026-12-11T22:51:43.596406+00:00"
   },
   {
    "event_id": "duel-2742583900185333786",
@@ -1803,15 +1809,17 @@
    "id": "marty-2026-12-10-duel-2742583900185333786-MAP_RHCP-home",
    "date": "2026-12-10",
    "made_at": "2026-12-10T12:04:47.736896+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Map round handicap",
     "Odds: short dog (+100 to +199)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Betclic -5.5 rounds (Map 3) +192 (Map round handicap, 34.2% implied, 32.6% no-vig). bo3.gg: Betclic (#47, 6-4 last 10, maps 13-10) vs ex-ASTRAL (unranked, 3-2 last 5, maps 7-6). Ranks and form make this side better than the price by ~13.0%. My number: 35.3% to cash, EV +3.0% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.49). Trust the spreadsheet."
+   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Betclic -5.5 rounds (Map 3) +192 (Map round handicap, 34.2% implied, 32.6% no-vig). bo3.gg: Betclic (#47, 6-4 last 10, maps 13-10) vs ex-ASTRAL (unranked, 3-2 last 5, maps 7-6). Ranks and form make this side better than the price by ~13.0%. My number: 35.3% to cash, EV +3.0% per unit. Memory: CS2 plays are 3-9-0, -5.6u (sizing x0.49). Trust the spreadsheet.",
+   "final": "Betclic 2-1 ex-Astral esports; map 3 13-11",
+   "graded_at": "2026-12-11T22:51:43.596406+00:00"
   },
   {
    "event_id": "duel-2742663203044503584",
@@ -1893,15 +1901,17 @@
    "id": "marty-2026-12-10-duel-2742663203044503584-RHCP-away",
    "date": "2026-12-10",
    "made_at": "2026-12-10T12:04:47.736896+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Rounds handicap",
     "Odds: dog (+200 to +399)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -11.5 rounds +285 (Rounds handicap, 26.0% implied, 24.1% no-vig). bo3.gg: LAG (#92, 7-3 last 10, maps 14-12) vs Voca (#65, 9-1 last 10, maps 20-3). Ranks and form make this side better than the price by ~19.6%. My number: 27.7% to cash, EV +6.5% per unit. Memory: dog (+200 to +399) plays are 1-4-0, -6.2u (sizing x0.40). GG, go next."
+   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -11.5 rounds +285 (Rounds handicap, 26.0% implied, 24.1% no-vig). bo3.gg: LAG (#92, 7-3 last 10, maps 14-12) vs Voca (#65, 9-1 last 10, maps 20-3). Ranks and form make this side better than the price by ~19.6%. My number: 27.7% to cash, EV +6.5% per unit. Memory: dog (+200 to +399) plays are 1-4-0, -6.2u (sizing x0.40). GG, go next.",
+   "final": "LAG Gaming 1-2 Team Voca, rounds 34-35",
+   "graded_at": "2026-12-11T22:51:43.596406+00:00"
   },
   {
    "event_id": "h2h-2026-12-10",
@@ -1966,13 +1976,348 @@
    "id": "marty-2026-12-10-h2h-2026-12-10-H2H-kok",
    "date": "2026-12-10",
    "made_at": "2026-12-10T12:04:47.736896+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Kok"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Kok's card projects +0.44u (6 picks, 6u risked) vs Joey's +0.41u. Last 7 days: Joey -10.50u, Kok -2.26u; season ROI -44.7% vs -12.9%. My calls backing Kok: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Kok's card projects +0.44u (6 picks, 6u risked) vs Joey's +0.41u. Last 7 days: Joey -10.50u, Kok -2.26u; season ROI -44.7% vs -12.9%. My calls backing Kok: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez).",
+   "final": "Joey +2.39u, Kok -6.00u",
+   "graded_at": "2026-12-11T22:51:43.596406+00:00"
+  },
+  {
+   "event_id": "401911710",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-12T00:00Z",
+   "matchup": "Tennessee State Tigers @ Western Illinois Leathernecks",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Western Illinois Leathernecks",
+   "pick": "Western Illinois Leathernecks +11.5",
+   "line": 11.5,
+   "open_line": 11.5,
+   "price": -113,
+   "open_price": -117,
+   "implied": 0.5305,
+   "fair": 0.5065,
+   "prob": 0.5764,
+   "ev": 0.0864,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.10853968978922657,
+    "rec": 1.097956716044925,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.05
+   },
+   "forced": false,
+   "seg_mult": 0.701,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-11T22:51:52+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 35,
+    "money": 34,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-11T22:51:52+00:00"
+   },
+   "id": "marty-2026-12-11-401911710-SPREAD-home",
+   "date": "2026-12-11",
+   "made_at": "2026-12-11T22:51:48.362596+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Respectfully, the model has spoken. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Western Illinois Leathernecks +11.5 -113 (53.0% implied, 50.6% no-vig). Records say Western Illinois Leathernecks is undervalued by ~22.0%. My number: 57.6% to cash, EV +8.6% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet."
+  },
+  {
+   "event_id": "401921855",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-12T00:00Z",
+   "matchup": "Michigan Wolverines @ Maryland Terrapins",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Maryland Terrapins",
+   "pick": "Maryland Terrapins +8.5",
+   "line": 8.5,
+   "open_line": 8.5,
+   "price": -102,
+   "open_price": -115,
+   "implied": 0.505,
+   "fair": 0.4826,
+   "prob": 0.5484,
+   "ev": 0.086,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.2819836190261915,
+    "rec": 0.8502559113246438,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.701,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921855",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261211&limit=500&groups=50",
+   "read_at": "2026-12-11T22:51:49+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "id": "marty-2026-12-11-401921855-SPREAD-home",
+   "date": "2026-12-11",
+   "made_at": "2026-12-11T22:51:48.362596+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Respectfully, the model has spoken. Not CS2, I know. The board was thin, so I'm touching grass for one pick. DraftKings has Maryland Terrapins +8.5 -102 (50.5% implied, 48.3% no-vig). Opened +8.5 -115; market has shifted 2.8% away from this side. Records say Maryland Terrapins is undervalued by ~17.0%. My number: 54.8% to cash, EV +8.6% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. GG, go next."
+  },
+  {
+   "event_id": "401912236",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-12T00:00Z",
+   "matchup": "Army Black Knights @ Columbia Lions",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Army Black Knights",
+   "pick": "Army Black Knights +10.5",
+   "line": 10.5,
+   "open_line": 12.5,
+   "price": -110,
+   "open_price": -105,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5547,
+   "ev": 0.059,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.6,
+    "rec": 0.754444118497688,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.3
+   },
+   "forced": false,
+   "seg_mult": 0.837,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-11T22:51:52+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 39,
+    "money": 30,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-11T22:51:52+00:00"
+   },
+   "id": "marty-2026-12-11-401912236-SPREAD-away",
+   "date": "2026-12-11",
+   "made_at": "2026-12-11T22:51:48.362596+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Army Black Knights +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +12.5 -105; market has shifted 6.0% toward this side. Records say Army Black Knights is undervalued by ~15.1%. My number: 55.5% to cash, EV +5.9% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. No tilt, just math."
+  },
+  {
+   "event_id": "401918963",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-12T00:00Z",
+   "matchup": "UNC Greensboro Spartans @ NC State Wolfpack",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "UNC Greensboro Spartans",
+   "pick": "UNC Greensboro Spartans +23.5",
+   "line": 23.5,
+   "open_line": 24.5,
+   "price": -108,
+   "open_price": -105,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5488,
+   "ev": 0.0569,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 0.7312567294595552,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.5
+   },
+   "forced": false,
+   "seg_mult": 0.837,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-11T22:51:52+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 42,
+    "money": 37,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-11T22:51:52+00:00"
+   },
+   "id": "marty-2026-12-11-401918963-SPREAD-away",
+   "date": "2026-12-11",
+   "made_at": "2026-12-11T22:51:48.362596+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Spreadsheet's open, headset's on. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has UNC Greensboro Spartans +23.5 -108 (51.9% implied, 49.6% no-vig). Opened +24.5 -105; market has shifted 3.0% toward this side. Records say UNC Greensboro Spartans is undervalued by ~14.6%. My number: 54.9% to cash, EV +5.7% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet."
+  },
+  {
+   "event_id": "h2h-2026-12-11",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-12T03:00Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "joey",
+   "team": "Joey Chestnut Bot",
+   "pick": "Joey to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5152,
+   "ev": -0.0164,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-11T22:51:48+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-11",
+    "joey_ids": [
+     "joey-2026-12-11-401911710-SPREAD-home",
+     "joey-2026-12-11-401925883-SPREAD-away",
+     "joey-2026-12-11-401912236-SPREAD-away",
+     "joey-2026-12-11-401892906-SPREAD-away",
+     "joey-2026-12-11-401892907-TOTAL-over"
+    ],
+    "kok_ids": [
+     "kok-2026-12-11-401917748-ML-home",
+     "kok-2026-12-11-401921855-SPREAD-home",
+     "kok-2026-12-11-401918900-SPREAD-home",
+     "kok-2026-12-11-401927519-TOTAL-over",
+     "kok-2026-12-11-401892905-SHOTS-over"
+    ],
+    "why": "Joey's card projects +0.31u (5 picks, 5.5u risked) vs Kok's +0.21u. Last 7 days: Joey -8.11u, Kok -8.26u; season ROI -27.0% vs -35.2%. My calls backing Joey: 0-1-0, -2.00u. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-11-h2h-2026-12-11-H2H-joey",
+   "date": "2026-12-11",
+   "made_at": "2026-12-11T22:51:48.362596+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Joey"
+   ],
+   "reasoning": "Okay, chat, look at this. Joey's card projects +0.31u (5 picks, 5.5u risked) vs Kok's +0.21u. Last 7 days: Joey -8.11u, Kok -8.26u; season ROI -27.0% vs -35.2%. My calls backing Joey: 0-1-0, -2.00u. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
   }
  ],
  "brain": {
@@ -1985,21 +2330,21 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.01394,
-   "rec": 0.46711,
-   "dog": -0.05329,
-   "home": 0.0517,
+   "move": 0.01386,
+   "rec": 0.42855,
+   "dog": -0.13206,
+   "home": 0.05146,
    "over": 0.02,
-   "long": -0.16334
+   "long": -0.16326
   },
   "segments": {
    "League: CS2": {
-    "n": 12,
+    "n": 16,
     "w": 3,
-    "l": 9,
+    "l": 13,
     "p": 0,
-    "risked": 23.5,
-    "pl": -5.64
+    "risked": 27.5,
+    "pl": -9.64
    },
    "Market: Match winner": {
     "n": 5,
@@ -2010,28 +2355,28 @@
     "pl": -3.7
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 7,
+    "n": 9,
     "w": 2,
-    "l": 5,
+    "l": 7,
     "p": 0,
-    "risked": 12.0,
-    "pl": -0.44
+    "risked": 14.0,
+    "pl": -2.44
    },
    "Signal: form edge (bo3.gg)": {
-    "n": 12,
+    "n": 16,
     "w": 3,
-    "l": 9,
+    "l": 13,
     "p": 0,
-    "risked": 23.5,
-    "pl": -5.64
+    "risked": 27.5,
+    "pl": -9.64
    },
    "Odds: dog (+200 to +399)": {
-    "n": 5,
+    "n": 7,
     "w": 1,
-    "l": 4,
+    "l": 6,
     "p": 0,
-    "risked": 12.5,
-    "pl": -6.2
+    "risked": 14.5,
+    "pl": -8.2
    },
    "League: NBA": {
     "n": 1,
@@ -2082,6 +2427,14 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
+    "n": 4,
+    "w": 1,
+    "l": 3,
+    "p": 0,
+    "risked": 8.0,
+    "pl": -4.182
+   },
+   "Matchup: backed Kok": {
     "n": 3,
     "w": 1,
     "l": 2,
@@ -2089,29 +2442,21 @@
     "risked": 6.0,
     "pl": -2.182
    },
-   "Matchup: backed Kok": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
-    "p": 0,
-    "risked": 4.0,
-    "pl": -0.182
-   },
    "Market: Map handicap": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 9.5,
-    "pl": 2.06
+    "risked": 10.5,
+    "pl": 1.06
    },
    "Market: Map winner": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.5,
-    "pl": -2.5
+    "risked": 3.5,
+    "pl": -3.5
    },
    "Matchup: backed Joey": {
     "n": 1,
@@ -2130,15 +2475,156 @@
     "pl": -1.5
    },
    "Market: Map round handicap": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 2.5,
+    "pl": -2.5
+   },
+   "Market: Rounds handicap": {
     "n": 1,
     "w": 0,
     "l": 1,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-11",
+    "text": "Patch notes: Graded 5: 0-5-0, -6.00u. Trusting underdogs less now (weight -0.053 -> -0.132). Cold spot: League: CS2 (3-13, -9.6u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -6.0,
+      "picks": [
+       {
+        "pick": "Detonate to win Map 1",
+        "price": 255,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Marsborne 2-1 Detonate; map 1 to Marsborne"
+       },
+       {
+        "pick": "DENDELE CS -1.5 maps",
+        "price": 152,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "ShindeN 1-2 DENDELE CS"
+       },
+       {
+        "pick": "Betclic -5.5 rounds (Map 3)",
+        "price": 192,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Betclic 2-1 ex-Astral esports; map 3 13-11"
+       },
+       {
+        "pick": "Team Voca -11.5 rounds",
+        "price": 285,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "LAG Gaming 1-2 Team Voca, rounds 34-35"
+       },
+       {
+        "pick": "Kok to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Joey +2.39u, Kok -6.00u"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0533,
+      "new": -0.1321,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team form (bo3.gg ranks + last 10 series)",
+      "old": 0.4671,
+      "new": 0.4285,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Kok",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -2.18,
+      "before": 0.982,
+      "after": 0.824
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Rounds handicap",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -2.44,
+      "before": 0.971,
+      "after": 0.861
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Joey vs Kok",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -4.18,
+      "before": 0.824,
+      "after": 0.716
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: form edge (bo3.gg)",
+      "w": 3,
+      "l": 13,
+      "p": 0,
+      "pl": -9.64,
+      "before": 0.776,
+      "after": 0.677
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 3,
+      "l": 13,
+      "pl": -9.64
+     }
+    ]
+   },
    {
     "date": "2026-12-10",
     "text": "Patch notes: Graded 7: 2-5-0, -1.88u. Trusting underdogs less now (weight +0.016 -> -0.053). Cold spot: Odds: dog (+200 to +399) (1-4, -6.2u). Sizing it down. Hot spot: Market: Map handicap (2-3, +2.1u). Leaning in.",
@@ -2585,7 +3071,7 @@
     ]
    }
   ],
-  "graded": 14,
+  "graded": 18,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -2619,20 +3105,31 @@
      "over": 0.02,
      "long": -0.16334
     }
+   },
+   {
+    "date": "2026-12-11",
+    "w": {
+     "move": 0.01386,
+     "rec": 0.42855,
+     "dog": -0.13206,
+     "home": 0.05146,
+     "over": 0.02,
+     "long": -0.16326
+    }
    }
   ]
  },
- "updated": "2026-12-10T12:04:47.736896+00:00",
+ "updated": "2026-12-11T22:51:48.362596+00:00",
  "summary": {
   "wins": 4,
-  "losses": 13,
+  "losses": 18,
   "pushes": 0,
-  "voids": 0,
-  "pending": 6,
-  "units": -11.82,
-  "risked": 33.5,
-  "roi": -0.3528,
-  "win_pct": 0.2353
+  "voids": 1,
+  "pending": 5,
+  "units": -17.82,
+  "risked": 39.5,
+  "roi": -0.4511,
+  "win_pct": 0.1818
  },
  "preseason": [],
  "season_start": "2026-12-07"

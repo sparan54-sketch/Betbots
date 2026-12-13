@@ -2045,15 +2045,17 @@
    "id": "marty-2026-12-11-401911710-SPREAD-home",
    "date": "2026-12-11",
    "made_at": "2026-12-11T22:51:48.362596+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Respectfully, the model has spoken. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Western Illinois Leathernecks +11.5 -113 (53.0% implied, 50.6% no-vig). Records say Western Illinois Leathernecks is undervalued by ~22.0%. My number: 57.6% to cash, EV +8.6% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet."
+   "reasoning": "Respectfully, the model has spoken. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Western Illinois Leathernecks +11.5 -113 (53.0% implied, 50.6% no-vig). Records say Western Illinois Leathernecks is undervalued by ~22.0%. My number: 57.6% to cash, EV +8.6% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet.",
+   "final": "Tennessee State Tigers 70, Western Illinois Leathernecks 56",
+   "graded_at": "2026-12-13T14:54:56.681945+00:00"
   },
   {
    "event_id": "401921855",
@@ -2102,15 +2104,17 @@
    "id": "marty-2026-12-11-401921855-SPREAD-home",
    "date": "2026-12-11",
    "made_at": "2026-12-11T22:51:48.362596+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Respectfully, the model has spoken. Not CS2, I know. The board was thin, so I'm touching grass for one pick. DraftKings has Maryland Terrapins +8.5 -102 (50.5% implied, 48.3% no-vig). Opened +8.5 -115; market has shifted 2.8% away from this side. Records say Maryland Terrapins is undervalued by ~17.0%. My number: 54.8% to cash, EV +8.6% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. GG, go next."
+   "reasoning": "Respectfully, the model has spoken. Not CS2, I know. The board was thin, so I'm touching grass for one pick. DraftKings has Maryland Terrapins +8.5 -102 (50.5% implied, 48.3% no-vig). Opened +8.5 -115; market has shifted 2.8% away from this side. Records say Maryland Terrapins is undervalued by ~17.0%. My number: 54.8% to cash, EV +8.6% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. GG, go next.",
+   "final": "Michigan Wolverines 93, Maryland Terrapins 51",
+   "graded_at": "2026-12-13T14:54:56.681945+00:00"
   },
   {
    "event_id": "401912236",
@@ -2171,15 +2175,17 @@
    "id": "marty-2026-12-11-401912236-SPREAD-away",
    "date": "2026-12-11",
    "made_at": "2026-12-11T22:51:48.362596+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.364,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Army Black Knights +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +12.5 -105; market has shifted 6.0% toward this side. Records say Army Black Knights is undervalued by ~15.1%. My number: 55.5% to cash, EV +5.9% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. No tilt, just math."
+   "reasoning": "Alt-tabbed out of a ranked game for this. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Army Black Knights +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +12.5 -105; market has shifted 6.0% toward this side. Records say Army Black Knights is undervalued by ~15.1%. My number: 55.5% to cash, EV +5.9% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. No tilt, just math.",
+   "final": "Army Black Knights 82, Columbia Lions 88",
+   "graded_at": "2026-12-13T14:54:56.681945+00:00"
   },
   {
    "event_id": "401918963",
@@ -2240,15 +2246,17 @@
    "id": "marty-2026-12-11-401918963-SPREAD-away",
    "date": "2026-12-11",
    "made_at": "2026-12-11T22:51:48.362596+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has UNC Greensboro Spartans +23.5 -108 (51.9% implied, 49.6% no-vig). Opened +24.5 -105; market has shifted 3.0% toward this side. Records say UNC Greensboro Spartans is undervalued by ~14.6%. My number: 54.9% to cash, EV +5.7% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet."
+   "reasoning": "Spreadsheet's open, headset's on. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has UNC Greensboro Spartans +23.5 -108 (51.9% implied, 49.6% no-vig). Opened +24.5 -105; market has shifted 3.0% toward this side. Records say UNC Greensboro Spartans is undervalued by ~14.6%. My number: 54.9% to cash, EV +5.7% per unit. Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet.",
+   "final": "UNC Greensboro Spartans 49, NC State Wolfpack 80",
+   "graded_at": "2026-12-13T14:54:56.681945+00:00"
   },
   {
    "event_id": "h2h-2026-12-11",
@@ -2311,13 +2319,328 @@
    "id": "marty-2026-12-11-h2h-2026-12-11-H2H-joey",
    "date": "2026-12-11",
    "made_at": "2026-12-11T22:51:48.362596+00:00",
+   "result": "win",
+   "pl": 1.818,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Joey"
+   ],
+   "reasoning": "Okay, chat, look at this. Joey's card projects +0.31u (5 picks, 5.5u risked) vs Kok's +0.21u. Last 7 days: Joey -8.11u, Kok -8.26u; season ROI -27.0% vs -35.2%. My calls backing Joey: 0-1-0, -2.00u. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez).",
+   "final": "Joey -3.59u, Kok -5.00u",
+   "graded_at": "2026-12-13T14:54:56.681945+00:00"
+  },
+  {
+   "event_id": "401912218",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-13T19:00Z",
+   "matchup": "American University Eagles @ Maryland Eastern Shore Hawks",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Maryland Eastern Shore Hawks",
+   "pick": "Maryland Eastern Shore Hawks +13.5",
+   "line": 13.5,
+   "open_line": 13.5,
+   "price": -110,
+   "open_price": -113,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5655,
+   "ev": 0.0796,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 1.1395160362929495,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.435,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-13T14:55:02+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "id": "marty-2026-12-13-401912218-SPREAD-home",
+   "date": "2026-12-13",
+   "made_at": "2026-12-13T14:54:59.284187+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Maryland Eastern Shore Hawks +13.5 -110 (52.4% implied, 50.0% no-vig). Opened +13.5 -113; market has shifted 3.0% toward this side. Records say Maryland Eastern Shore Hawks is undervalued by ~22.8%. My number: 56.5% to cash, EV +8.0% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.43). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. No tilt, just math."
+  },
+  {
+   "event_id": "401918732",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-13T18:00Z",
+   "matchup": "St. Thomas Tommies @ Detroit Mercy Titans",
+   "market": "ML",
+   "side": "home",
+   "team": "Detroit Mercy Titans",
+   "pick": "Detroit Mercy Titans ML",
+   "line": null,
+   "open_line": null,
+   "price": 218,
+   "open_price": null,
+   "implied": 0.3145,
+   "fair": 0.2972,
+   "prob": 0.3528,
+   "ev": 0.1218,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.4272139240583372,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-13T14:55:03+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "id": "marty-2026-12-13-401918732-ML-home",
+   "date": "2026-12-13",
+   "made_at": "2026-12-13T14:54:59.284187+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. Kalshi has Detroit Mercy Titans ML +218 (31.4% implied, 29.7% no-vig). Records say Detroit Mercy Titans is undervalued by ~28.5%. My number: 35.3% to cash, EV +12.2% per unit. Memory: dog (+200 to +399) plays are 1-6-0, -8.2u (sizing x0.35). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet."
+  },
+  {
+   "event_id": "401903564",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-13T21:15Z",
+   "matchup": "Washington State Cougars @ San Diego Toreros",
+   "market": "ML",
+   "side": "home",
+   "team": "San Diego Toreros",
+   "pick": "San Diego Toreros ML",
+   "line": null,
+   "open_line": null,
+   "price": -107,
+   "open_price": null,
+   "implied": 0.5169,
+   "fair": 0.4945,
+   "prob": 0.558,
+   "ev": 0.0794,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.0728434424969868,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-13T14:55:03+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "id": "marty-2026-12-13-401903564-ML-home",
+   "date": "2026-12-13",
+   "made_at": "2026-12-13T14:54:59.284187+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. Kalshi has San Diego Toreros ML -107 (51.7% implied, 49.5% no-vig). Records say San Diego Toreros is undervalued by ~21.5%. My number: 55.8% to cash, EV +7.9% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.35). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. If it misses I'm blaming 128-tick."
+  },
+  {
+   "event_id": "401920432",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-13T17:00Z",
+   "matchup": "Western Carolina Catamounts @ Virginia Cavaliers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Western Carolina Catamounts",
+   "pick": "Western Carolina Catamounts +27.5",
+   "line": 27.5,
+   "open_line": 28.5,
+   "price": -113,
+   "open_price": -105,
+   "implied": 0.5305,
+   "fair": 0.5065,
+   "prob": 0.5625,
+   "ev": 0.0603,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 0.7631549255757295,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.4
+   },
+   "forced": false,
+   "seg_mult": 0.435,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-13T14:55:02+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 41,
+    "money": 18,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-13T14:55:02+00:00"
+   },
+   "id": "marty-2026-12-13-401920432-SPREAD-away",
+   "date": "2026-12-13",
+   "made_at": "2026-12-13T14:54:59.284187+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Ran the numbers. Twice. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Western Carolina Catamounts +27.5 -113 (53.0% implied, 50.6% no-vig). Opened +28.5 -105; market has shifted 3.0% toward this side. Records say Western Carolina Catamounts is undervalued by ~15.3%. My number: 56.2% to cash, EV +6.0% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.43). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Stats don't lie, teams do."
+  },
+  {
+   "event_id": "h2h-2026-12-13",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-13T23:00Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "joey",
+   "team": "Joey Chestnut Bot",
+   "pick": "Joey to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5956,
+   "ev": 0.137,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-13T14:54:59+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-13",
+    "joey_ids": [
+     "joey-2026-12-13-401873118-SPREAD-home",
+     "joey-2026-12-13-401873110-SPREAD-home",
+     "joey-2026-12-13-401873120-SPREAD-home",
+     "joey-2026-12-13-401912218-SPREAD-home",
+     "joey-2026-12-13-401917972-SPREAD-away"
+    ],
+    "kok_ids": [
+     "kok-2026-12-13-401918732-ML-home",
+     "kok-2026-12-13-401919688-SPREAD-away",
+     "kok-2026-12-13-401923186-SPREAD-away",
+     "kok-2026-12-13-401918907-SPREAD-home",
+     "kok-2026-12-13-401892923-SHOTS-over"
+    ],
+    "why": "Joey's card projects +0.42u (5 picks, 6u risked) vs Kok's +0.29u. Last 7 days: Joey -11.70u, Kok -13.26u; season ROI -33.0% vs -46.5%. My calls backing Joey: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-13-h2h-2026-12-13-H2H-joey",
+   "date": "2026-12-13",
+   "made_at": "2026-12-13T14:54:59.284187+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Joey"
    ],
-   "reasoning": "Okay, chat, look at this. Joey's card projects +0.31u (5 picks, 5.5u risked) vs Kok's +0.21u. Last 7 days: Joey -8.11u, Kok -8.26u; season ROI -27.0% vs -35.2%. My calls backing Joey: 0-1-0, -2.00u. Fixed house line: -110, 2u, no matter what. Ez money (it's never ez)."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Joey's card projects +0.42u (5 picks, 6u risked) vs Kok's +0.29u. Last 7 days: Joey -11.70u, Kok -13.26u; season ROI -33.0% vs -46.5%. My calls backing Joey: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what. Trust the spreadsheet."
   }
  ],
  "brain": {
@@ -2330,12 +2653,12 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.01386,
-   "rec": 0.42855,
-   "dog": -0.13206,
-   "home": 0.05146,
+   "move": 0.03262,
+   "rec": 0.35925,
+   "dog": -0.13122,
+   "home": -0.00894,
    "over": 0.02,
-   "long": -0.16326
+   "long": -0.16318
   },
   "segments": {
    "League: CS2": {
@@ -2395,20 +2718,20 @@
     "pl": -4.0
    },
    "Odds: fav (-149 to -101)": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
+    "n": 5,
+    "w": 1,
+    "l": 4,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 7.5,
+    "pl": -4.636
    },
    "Signal: record edge": {
-    "n": 1,
+    "n": 3,
     "w": 0,
-    "l": 1,
+    "l": 3,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 4.5,
+    "pl": -4.5
    },
    "League: NFL": {
     "n": 1,
@@ -2427,12 +2750,12 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 8.0,
-    "pl": -4.182
+    "risked": 10.0,
+    "pl": -2.364
    },
    "Matchup: backed Kok": {
     "n": 3,
@@ -2459,12 +2782,12 @@
     "pl": -3.5
    },
    "Matchup: backed Joey": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 4.0,
+    "pl": -0.182
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2489,9 +2812,184 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "League: NCAAB": {
+    "n": 3,
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "risked": 4.5,
+    "pl": -1.636
+   },
+   "Market: SPREAD": {
+    "n": 4,
+    "w": 1,
+    "l": 3,
+    "p": 0,
+    "risked": 6.0,
+    "pl": -3.136
+   },
+   "League: NCAAW": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
+   },
+   "Signal: steam (line moved our way)": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 3.0,
+    "pl": -0.136
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-13",
+    "text": "Patch notes: Graded 5: 2-3-0, -1.32u. Trusting team form (bo3.gg ranks + last 10 series) less now (weight +0.429 -> +0.359). Cold spot: League: CS2 (3-13, -9.6u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.32,
+      "picks": [
+       {
+        "pick": "Western Illinois Leathernecks +11.5",
+        "price": -113,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Tennessee State Tigers 70, Western Illinois Leathernecks 56"
+       },
+       {
+        "pick": "Maryland Terrapins +8.5",
+        "price": -102,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Michigan Wolverines 93, Maryland Terrapins 51"
+       },
+       {
+        "pick": "Army Black Knights +10.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.36,
+        "final": "Army Black Knights 82, Columbia Lions 88"
+       },
+       {
+        "pick": "UNC Greensboro Spartans +23.5",
+        "price": -108,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "UNC Greensboro Spartans 49, NC State Wolfpack 80"
+       },
+       {
+        "pick": "Joey to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Joey -3.59u, Kok -5.00u"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team form (bo3.gg ranks + last 10 series)",
+      "old": 0.4285,
+      "new": 0.3593,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0515,
+      "new": -0.0089,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0139,
+      "new": 0.0326,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -3.14,
+      "before": 1.0,
+      "after": 0.757
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -4.5,
+      "before": 0.837,
+      "after": 0.646
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Joey",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.18,
+      "before": 0.796,
+      "after": 0.982
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "before": 1.0,
+      "after": 0.837
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -4.64,
+      "before": 0.837,
+      "after": 0.684
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 3,
+      "l": 13,
+      "pl": -9.64
+     }
+    ]
+   },
    {
     "date": "2026-12-11",
     "text": "Patch notes: Graded 5: 0-5-0, -6.00u. Trusting underdogs less now (weight -0.053 -> -0.132). Cold spot: League: CS2 (3-13, -9.6u). Sizing it down.",
@@ -3071,7 +3569,7 @@
     ]
    }
   ],
-  "graded": 18,
+  "graded": 22,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -3116,20 +3614,31 @@
      "over": 0.02,
      "long": -0.16326
     }
+   },
+   {
+    "date": "2026-12-13",
+    "w": {
+     "move": 0.03262,
+     "rec": 0.35925,
+     "dog": -0.13122,
+     "home": -0.00894,
+     "over": 0.02,
+     "long": -0.16318
+    }
    }
   ]
  },
- "updated": "2026-12-11T22:51:48.362596+00:00",
+ "updated": "2026-12-13T14:54:59.284187+00:00",
  "summary": {
-  "wins": 4,
-  "losses": 18,
+  "wins": 6,
+  "losses": 21,
   "pushes": 0,
   "voids": 1,
   "pending": 5,
-  "units": -17.82,
-  "risked": 39.5,
-  "roi": -0.4511,
-  "win_pct": 0.1818
+  "units": -19.14,
+  "risked": 47.5,
+  "roi": -0.4029,
+  "win_pct": 0.2222
  },
  "preseason": [],
  "season_start": "2026-12-07"

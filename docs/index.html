@@ -165,6 +165,8 @@
   @keyframes flicker { 0%,100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: .2; } 44% { opacity: 1; } 71% { opacity: .3; } 72% { opacity: 1; } }
   @keyframes rise { 0% { transform: translate(0,0) scale(.6); opacity: .7; } 100% { transform: translate(14px,-90px) scale(1.6); opacity: 0; } }
   @keyframes dance { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-7px) rotate(3deg); } }
+  @keyframes kokfan { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+  @keyframes kokflap { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-14deg); } }
   @keyframes wave-arm { 0%,100% { transform: rotate(-20deg); } 50% { transform: rotate(25deg); } }
   @keyframes note { 0% { transform: translate(0,0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(-30px,-70px); opacity: 0; } }
   @keyframes glow { 0%,100% { box-shadow: 0 0 0 2px #ffd34d, 0 0 18px #ffd34d88; } 50% { box-shadow: 0 0 0 2px #ffd34d, 0 0 32px #ffd34dcc; } }
@@ -729,6 +731,40 @@ function person(x, s, o) {
     ${o.hat === "cap" ? `<path d="M-17 -78 q17 -20 34 0z" fill="${o.capc}"/><rect x="0" y="-80" width="24" height="5" rx="2" fill="${o.capc}"/>` : ""}
   </g></g>`;
 }
+// Kok Gobler Bot at the cookout: a riveted robot turkey, ground point at (0,0)
+function kokBot(x, y, s) {
+  const cu = ["#b07a66", "#97604f"], rim = "#6b3e31", shell = "#dccfb2", seam = "#b3a585", metal = "#a3a6aa";
+  const tail = Array.from({ length: 11 }, (_, i) => -80 + i * 16).map((a, i) =>
+    `<path transform="rotate(${a})" d="M-7 -18 L-12 -60 Q0 -70 12 -60 L7 -18z" fill="${cu[i % 2]}" stroke="${rim}" stroke-width="1.5"/>`).join("");
+  const crest = [-42, -21, 0, 21, 42].map((a, i) =>
+    `<path transform="rotate(${a})" d="M0 0 Q-6 -10 0 -${i === 2 ? 22 : 18} Q6 -10 0 0z" fill="${cu[i % 2]}" stroke="${rim}" stroke-width="1"/>`).join("");
+  const wing = side => `<g transform="translate(${side * 33} -64)"><g style="animation:kokflap 1.6s ease-in-out ${side > 0 ? .8 : 0}s infinite;transform-box:view-box;transform-origin:0 0">
+      <g transform="scale(${side} 1)">${[0, 1, 2, 3].map(i => `<path d="M${2 + i * 3} ${2 + i * 5} Q${10 + i * 4} ${20 + i * 6} ${8 + i * 2} ${34 + i * 4} Q${2 + i * 2} ${22 + i * 4} ${-2 + i * 2} ${6 + i * 5}z" fill="${cu[i % 2]}" stroke="${rim}" stroke-width="1"/>`).join("")}</g>
+      <circle r="5" fill="${metal}" stroke="#6f7378" stroke-width="1.5"/></g></g>`;
+  const foot = side => `<g transform="translate(${side * 12} 0)"><path d="M0 -24 L${side * 2} -4" stroke="${metal}" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="0" cy="-14" r="3" fill="#7d8186"/><path d="M${side * 2} -3 l-9 5 M${side * 2} -3 l2 7 M${side * 2} -3 l10 4" stroke="#a5683f" stroke-width="3.5" stroke-linecap="round"/>
+      <g fill="#d9dde2"><circle cx="${side * 2 - 9}" cy="2" r="1.6"/><circle cx="${side * 2 + 2}" cy="4" r="1.6"/><circle cx="${side * 2 + 10}" cy="1" r="1.6"/></g></g>`;
+  const rivets = [[-24, -90], [24, -90], [-33, -52], [33, -52], [-20, -32], [0, -31], [20, -32], [-30, -66], [30, -66]]
+    .map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="1.4" fill="#8c816a"/>`).join("");
+  return `<g transform="translate(${x} ${y}) scale(${s})" role="img" aria-label="Kok Gobler Bot, a robot turkey">
+    <ellipse cx="0" cy="2" rx="40" ry="6" fill="#000" opacity=".18"/>
+    <g style="animation:dance 1.5s ease-in-out .25s infinite;transform-box:fill-box;transform-origin:50% 100%">
+    <g transform="translate(0 -60)"><g style="animation:kokfan 2.2s ease-in-out infinite;transform-box:view-box;transform-origin:0 0">${tail}<circle r="20" fill="${rim}"/></g></g>
+    ${foot(-1)}${foot(1)}
+    <clipPath id="kokshell"><path d="M0 -106 C25 -106 37 -72 37 -50 C37 -27 21 -18 0 -18 C-21 -18 -37 -27 -37 -50 C-37 -72 -25 -106 0 -106Z"/></clipPath>
+    <path d="M0 -106 C25 -106 37 -72 37 -50 C37 -27 21 -18 0 -18 C-21 -18 -37 -27 -37 -50 C-37 -72 -25 -106 0 -106Z" fill="${shell}" stroke="#9c8f72" stroke-width="2"/>
+    <g clip-path="url(#kokshell)"><rect x="-40" y="-41" width="80" height="11" fill="#a8a08c"/><path d="M-40 -41 h80 M-40 -30 h80 M-14 -41 v11 M14 -41 v11" stroke="#857d69" stroke-width="1.2"/>
+      <path d="M-26 -98 Q-40 -70 -30 -44 M26 -98 Q40 -70 30 -44 M-38 -60 Q0 -54 38 -60" stroke="${seam}" stroke-width="1.3" fill="none"/>
+      <ellipse cx="-14" cy="-86" rx="7" ry="11" fill="#fff" opacity=".22"/></g>
+    ${rivets}
+    <text x="0" y="-43" text-anchor="middle" font-family="Bungee, sans-serif" font-size="7.5" fill="#6d624c" letter-spacing=".3">KOK GOBLER</text>
+    ${wing(-1)}${wing(1)}
+    <g transform="translate(0 -104)">${crest}</g>
+    ${[-12, 12].map(cx => `<circle cx="${cx}" cy="-80" r="9.5" fill="#c9c1ad"/><circle cx="${cx}" cy="-80" r="8" fill="#111"/><circle cx="${cx - 3}" cy="-83" r="2.6" fill="#fff"/><circle cx="${cx + 3}" cy="-77" r="1" fill="#fff" opacity=".7"/>`).join("")}
+    <g fill="#c94a42" stroke="#93302b" stroke-width=".8"><ellipse cx="1" cy="-63" rx="3.6" ry="4.5"/><ellipse cx="3.5" cy="-56.5" rx="4" ry="4.5"/><ellipse cx="-1.8" cy="-58" rx="2.8" ry="3.6"/></g>
+    <path d="M-8 -73 Q0 -78 9 -72 Q9 -64 3 -61 Q1 -67 -8 -73Z" fill="#e08a2e" stroke="#a85a14" stroke-width="1"/>
+    </g></g>`;
+}
 function hoodScene() {
   const lights = Array.from({ length: 22 }, (_, i) => { const t = i / 21, x = 20 + t * 1160, y = 92 + Math.sin(t * Math.PI * 3) ** 2 * 26;
     return `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 8}" stroke="#333"/><circle cx="${x}" cy="${y + 13}" r="6" fill="${["#ffd34d", "#ff7a59", "#7ee081", "#59b8ff"][i % 4]}" style="animation:twinkle 1.${i % 8 + 2}s ${i * .1}s infinite"/>`; }).join("");
@@ -766,6 +802,7 @@ function hoodScene() {
   <g transform="translate(700 470)"><rect x="0" y="0" width="70" height="44" rx="6" fill="#2a7bd4"/><rect x="0" y="0" width="70" height="12" rx="6" fill="#fff"/></g>
   <g transform="translate(790 440)"><rect x="0" y="0" width="48" height="74" rx="8" fill="#222"/><circle cx="24" cy="24" r="12" fill="#444"/><circle cx="24" cy="54" r="14" fill="#444"/>
     ${[0, .8, 1.6].map((d, i) => `<text x="40" y="0" font-size="26" fill="${["#d7263d", "#2a7bd4", "#7a2fd0"][i]}" style="animation:note 2.4s ${d}s ease-out infinite">♪</text>`).join("")}</g>
+  ${kokBot(612, 536, 1.12)}
   ${people.map(([x, s, o]) => person(x, s, o)).join("")}
   </svg>`;
 }

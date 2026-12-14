@@ -56,7 +56,7 @@ verified prices, equal cards). His card, in priority order:
 |---|---|
 | **Philly Scummer** | A bet against a Philly team (the opponent's spread or ML). The Eagles always come first; on a day they don't play, the best-rated bet against the Flyers, Sixers or Phillies takes the spot. Player props aren't priced or graded yet, so none for now. |
 | **Kok Fade** | He rates every pick on Kok Gobler Bot's card with his own brain and takes the opposite of the worst one. If the exact other side is outside -175..+1000, he fades the same game in range (e.g. the favorite's spread). The write-up roasts "Kok Bot's owner". |
-| **Public Fade** | Against the most lopsided public side: the play with the fewest tickets (40% or less) on Action Network. |
+| **Public Fade** | Finds a side with more than 75% of the money on it (Action Network) and takes the other side. Point spreads or moneylines only, priced +200 or shorter; the most lopsided money goes first. |
 | **Home Dog** | His favorite home underdog from the NFL, NBA, MLB or NHL. No pick'em games. If there isn't one, the slot goes to his best other play. |
 | Football | On NFL / college football days, the rest of the card is football first. |
 | Sharp | Everything else follows market signals: line movement and **sharp money** (money % running ahead of ticket %, reverse line movement), read from Action Network's public betting splits. |

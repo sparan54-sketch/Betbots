@@ -27,6 +27,8 @@ def cand(eid, league="NBA", market="ML", side="home", price=-110, fair=0.5, team
          "read_at": "2026-12-07T12:00:00+00:00", "books_checked": []}
     if public:
         c["public"] = {"tickets": public[0], "money": public[1]}
+        if len(public) > 2:
+            c["public"]["other"] = {"tickets": 100 - public[0], "money": public[2]}
     return c
 
 
@@ -69,10 +71,22 @@ class Specials(unittest.TestCase):
         self.assertIn(CHODE.home_dog(rs, set())["event_id"], ("4", "5"))
         self.assertIsNone(CHODE.home_dog(rows([cand(1, "NBA", side="home", price=105, fair=0.49)]), set()))
 
-    def test_public_fade_takes_the_side_with_the_fewest_tickets(self):
-        rs = rows([cand(1, public=(35, 50)), cand(2, public=(12, 30)), cand(3, public=(55, 60)), cand(4)])
-        self.assertEqual(CHODE.public_fade(rs, set())["event_id"], "2")
-        self.assertIsNone(CHODE.public_fade(rows([cand(1, public=(55, 60))]), set()))
+    def test_public_fade_needs_over_75_percent_of_the_money_on_the_other_side(self):
+        rs = rows([cand(1, public=(35, 30, 70)), cand(2, public=(20, 18, 82)), cand(3, public=(10, 9, 91)), cand(4)])
+        self.assertEqual(CHODE.public_fade(rs, set())["event_id"], "3")   # most lopsided money first
+        self.assertIsNone(CHODE.public_fade(rows([cand(1, public=(10, 25, 75))]), set()))  # 75% isn't over 75
+        self.assertIsNone(CHODE.public_fade(rows([cand(1, public=(5, 30, 70))]), set()))   # tickets don't count
+
+    def test_public_fade_is_spreads_or_moneylines_up_to_plus_200(self):
+        total = cand(1, market="TOTAL", side="under", line=2.5, price=110, public=(8, 7, 93))
+        long_ml = cand(2, price=250, public=(8, 7, 93))
+        self.assertIsNone(CHODE.public_fade(rows([total, long_ml]), set()))
+        ok_ml = cand(3, price=200, public=(15, 12, 88))
+        spread = cand(4, market="SPREAD", line=6.5, price=-110, public=(20, 20))   # two-way: 80% on the other side
+        rs = rows([total, long_ml, ok_ml, spread])
+        self.assertEqual(CHODE.public_fade(rs, set())["event_id"], "3")
+        self.assertEqual(CHODE.public_fade(rs, {"3"})["event_id"], "4")
+        self.assertIsNone(CHODE.public_fade(rows([cand(5, price=150, public=(20, 20))]), set()))  # ML needs the other side's split
 
     def test_kok_fade_takes_the_exact_opposite_of_his_worst_pick(self):
         kok = [dict(cand(1, side="away", price=150, fair=0.40), id="kok-1", units=1),

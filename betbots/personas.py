@@ -10,7 +10,7 @@ THE KOK GOBLER - flamboyant, loud, proud underdog hunter. Contrarian: fades stea
   2 NHL player shots props, and the New Jersey Devils whenever they play (in place of one NCAAW pick).
 
 CHODE CITY - "The Couch". Shirtless basement degenerate who hates Philly sports. Every night: a Home Dog,
-  a Kok Fade (the opposite of Kok's worst pick), a Public Fade (against the most lopsided public side), and
+  a Kok Fade (the opposite of Kok's worst pick), a Public Fade (against a side with over 75% of the money: spreads or moneylines, +200 max), and
   a Philly Scummer against the Eagles whenever they play (or the Flyers, Sixers or Phillies when they don't). Football first; everything else rides sharp money.
 
 MARTY DIAMOND - lives at the LAN. CS2-only stats nerd: prices every Duel market against bo3.gg ranks and
@@ -501,7 +501,7 @@ class ChodeCity(Persona):
     nickname = "The Couch"
     tagline = "Lives on the couch. Hates Philly. Fades Kok, fades the public, follows the sharps."
     style = ("Football first, sharp money always. Every night he bets a Home Dog, a Kok Fade (the opposite of Kok's "
-             "worst pick) and a Public Fade (against the most lopsided public side), plus the Philly Scummer against "
+             "worst pick) and a Public Fade (against a side with over 75% of the money: spreads or moneylines, +200 max), plus the Philly Scummer against "
              "the Eagles whenever they play (any other Philly team when they don't). Everything else follows line movement and money that outruns tickets.")
     prior = {"move": 0.45, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.0, "long": -0.2, "sharp": 0.5}
     feature_names = {"sharp": "sharp money (money % vs tickets %)"}
@@ -558,12 +558,32 @@ class ChodeCity(Persona):
         mine = [r for r in rows if dog(r)]
         return mine[0] if mine else None
 
+    PUBLIC_MONEY = 75   # the side being faded holds more than this % of the money
+    PUBLIC_MAX_PRICE = 200
+
+    @staticmethod
+    def public_against(r):
+        """% of the money on the other side of this play (the side being faded), or None when unknown."""
+        p = r.get("public") or {}
+        if p.get("other") and p["other"].get("money") is not None:
+            return p["other"]["money"]
+        if r["market"] == "SPREAD" and p.get("money") is not None:  # spreads are two-way
+            return 100 - p["money"]
+        return None
+
     def public_fade(self, rows, taken):
-        """The side the public is fading hardest: the fewest tickets (40% or less), so he's against the most
-        lopsided crowd. Ties go to the better-rated play."""
-        mine = [r for r in rows if r["event_id"] not in taken and r.get("public") and r["public"]["tickets"] <= 40]
-        mine.sort(key=lambda r: (r["public"]["tickets"], -r["score"]))
-        return mine[0] if mine else None
+        """Find the side with more than 75% of the money on it and take the other side. Point spreads and
+        moneylines only (no totals or props), priced +200 or shorter. The most lopsided money goes first; ties
+        go to the better-rated play."""
+        mine = []
+        for r in rows:
+            if r["event_id"] in taken or r["market"] not in ("SPREAD", "ML") or r["price"] > self.PUBLIC_MAX_PRICE:
+                continue
+            against = self.public_against(r)
+            if against is not None and against > self.PUBLIC_MONEY:
+                mine.append((against, r))
+        mine.sort(key=lambda t: (-t[0], -t[1]["score"]))
+        return mine[0][1] if mine else None
 
     def kok_fade(self, rows, kok_card, brain, taken):
         """Rate every Kok pick with his own brain and fade the worst one: the exact other side if it's in range,
@@ -668,8 +688,8 @@ class ChodeCity(Persona):
                 f"KOK FADE. Kok Bot's owner picks games like he's throwing darts in the dark with oven mitts on. "
                 f"{f.get('pick', 'That')} is his worst one today, so I'm on the opposite."])
         if t == "public fade":
-            p = r.get("public") or {}
-            return (f"PUBLIC FADE. {100 - p.get('tickets', 0)}% of the tickets are on the other side. "
+            against = self.public_against(r)
+            return (f"PUBLIC FADE. {against if against is not None else 'Over 75'}% of the money is on the other side. "
                     f"When the whole sports bar agrees, the sports bar is wrong.")
         if t == "home dog":
             return rnd.choice(["HOME DOG of the night. Getting points at home? The couch loves a home dog.",

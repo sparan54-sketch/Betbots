@@ -246,6 +246,9 @@ def gather_slate(now, hours):
     return [g for g in games if g["markets"] or pricing.board_from_actionnet(g) or pricing.board_from_kalshi(g)]
 
 
+OPPOSITE = {"home": "away", "away": "home", "over": "under", "under": "over"}
+
+
 def verified_candidates(games, taken, lo=MIN_ODDS, hi=MAX_ODDS):
     """Every candidate side, priced from a page we actually read, inside the bot's odds range lo..hi.
     Returns (candidates, drop reasons)."""
@@ -261,6 +264,9 @@ def verified_candidates(games, taken, lo=MIN_ODDS, hi=MAX_ODDS):
                 p = pub.get(f"{v['market']}|{v['side']}")
                 if p:
                     v["public"] = {**p, "source_url": page["url"], "read_at": page["read_at"]}
+                    o = pub.get(f"{v['market']}|{OPPOSITE.get(v['side'])}")
+                    if o:  # the other side's split, for the Public Fade (soccer moneylines also have a draw)
+                        v["public"]["other"] = {"tickets": o["tickets"], "money": o["money"]}
                 v["features"] = {**v["features"], "sharp": pricing.sharp_score(p, v.get("raw_move", 0.0))}
                 out.append(v)
             else:

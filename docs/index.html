@@ -1056,7 +1056,7 @@ function altTrialCard(b) {
       <div class="muted" style="font-size:12px"><span style="color:#1b6fd1;font-weight:700">━ Alt lines</span> &nbsp; <span style="color:#8b93a3;font-weight:700">┅ Original lines</span></div>`;
   }
   return `<div class="card alt-trial" style="margin-top:14px"><h2>Alt-Line Trial</h2>
-    <p class="muted" style="margin-top:-4px;font-size:13px">Each day Joey moves his two best-ranked picks that have an alt line at +200 or better to that line, same stake. The original lines are graded alongside. After ${target} graded alt picks, the first time the original lines are ahead, the trial ends.</p>
+    <p class="muted" style="margin-top:-4px;font-size:13px">Each day Joey moves his three best-ranked picks that have an alt line at +200 or better to that line, same stake. The original lines are graded alongside. After ${target} graded alt picks, the first time the original lines are ahead, the trial ends.</p>
     <div><b>${Math.min(n, target)}/${target} graded</b>${n > target ? ` (+${n - target} more)` : ""}${t.pending ? ` · ${t.pending} pending` : ""} · ${skipped} day${skipped === 1 ? "" : "s"} skipped (no alt lines)</div>
     <div class="bar"><i style="width:${Math.min(100, n / target * 100)}%"></i></div>
     <div class="vs"><div><b>Alt lines (counted)</b><span class="${cls(a.units)}">${fmtU(a.units)}</span><div class="muted">${a.w}-${a.l}-${a.p}</div></div>

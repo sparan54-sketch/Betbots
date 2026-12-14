@@ -62,16 +62,23 @@ class Apply(unittest.TestCase):
             out, note = altlines.apply(engine.BOTS["joey"], st, card, datetime.now(timezone.utc), "2026-12-08", look)
         return out, note, st
 
-    def test_two_best_ranked_with_an_alt_line_and_skips(self):
+    def test_three_best_ranked_with_an_alt_line_and_skips(self):
         card = [row(i) for i in range(5)]
         out, note, st = self.apply(card, {"1": odds(HEAT), "2": odds(HEAT), "3": odds(HEAT)})   # pick 0 has none
         self.assertIsNone(note)
-        self.assertEqual([bool(p.get("alt")) for p in out], [False, True, True, False, False])
+        self.assertEqual([bool(p.get("alt")) for p in out], [False, True, True, True, False])
         self.assertEqual(len(out), 5)                                     # card size unchanged
         p = out[1]
         self.assertEqual((p["pick"], p["price"], p["units"], p["book"]), ("Miami Heat -8.5", 205, 2.0, "FanDuel"))
         self.assertEqual(p["alt"]["original"]["pick"], "Miami Heat -3.5")
         self.assertNotIn("apiKey", p["source_url"])
+
+    def test_never_more_than_three_a_day(self):
+        card = [row(i) for i in range(7)]
+        out, note, st = self.apply(card, {str(i): odds(HEAT) for i in range(7)})
+        self.assertEqual([bool(p.get("alt")) for p in out], [True, True, True, False, False, False, False])
+        out, note, st = self.apply([row(i) for i in range(5)], {"4": odds(HEAT)})   # only one qualifies
+        self.assertEqual(sum(bool(p.get("alt")) for p in out), 1)
 
     def test_skip_rule(self):
         card = [row(i) for i in range(5)]
@@ -96,7 +103,7 @@ class Apply(unittest.TestCase):
                 mock.patch.object(engine.BOTS["kok"], "reasoning", return_value="r"):
             cards = engine.make_cards(states, [], datetime.now(timezone.utc), label="2026-12-08")
         self.assertEqual((len(cards["joey"]), len(cards["kok"])), (5, 5))
-        self.assertEqual(sum(1 for p in cards["joey"] if p.get("alt")), 2)
+        self.assertEqual(sum(1 for p in cards["joey"] if p.get("alt")), 3)
         self.assertIn("Alt-line trial: moved off Miami Heat -3.5", cards["joey"][0]["reasoning"])
 
 

@@ -147,9 +147,9 @@ Action Network quotes under the rules above.
 
 ## Joey's alt-line trial
 
-- Each day, after Joey's card is made, his two highest-ranked picks that have a verified alt line at **+200 or
-  better** are moved to that alt line. If a top pick has none, the next one is tried; if only one qualifies, only
-  one is moved.
+- Each day, after Joey's card is made, his three highest-ranked picks that have a verified alt line at **+200 or
+  better** are moved to that alt line (two a day until Dec 14, 2026). If a top pick has none, the next one is
+  tried; if fewer qualify, only those are moved.
 - **Which alt line:** the first one from the original line that reaches +200 (the smallest move). Spreads move to
   a harder number for the same team; a moneyline becomes an alt spread on the same team; an over moves up and an
   under moves down. A pick already at +200 or longer isn't moved.

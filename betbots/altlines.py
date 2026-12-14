@@ -1,6 +1,6 @@
 """Joey Chestnut Bot's alt-line trial (see ODDS_POLICY.md).
 
-After Joey's card is made, his two highest-ranked picks that have a verified alt line at +200 or better are swapped
+After Joey's card is made, his three highest-ranked picks that have a verified alt line at +200 or better are swapped
 for that alt line: the first one from the original line that reaches +200 (the smallest move), same team or same
 over/under side, same stake. The alt picks are what get posted and graded. The original line of every swapped pick is
 kept on the pick and graded alongside it at the same stake (the "shadow"), never counted in Joey's record.
@@ -32,7 +32,7 @@ MARKETS = "alternate_spreads,alternate_totals"
 REGIONS = "us"
 PREFERRED = ("bet365", "stake")
 MIN_PRICE = 200
-SWAPS = 2
+SWAPS = 3  # alt lines a day (2 until Dec 14, 2026)
 TRIAL_SIZE = 20
 SOURCE = "The Odds API"
 _cache = {}
@@ -195,7 +195,7 @@ def trial(st):
 
 
 def apply(bot, st, card, now, label, lookup=None):
-    """Swap up to two of Joey's picks (best-ranked first) for their +200 alt line. Returns (card, note);
+    """Swap up to three of Joey's picks (best-ranked first) for their +200 alt line. Returns (card, note);
     the note is posted with his card when the day is skipped."""
     t = trial(st)
     if t["status"] != "active":
@@ -268,7 +268,7 @@ def tracker(st, today=None):
     return t
 
 
-STYLE = (" Alt-line trial: each day his two best-ranked picks with a +200 alt line are moved to that alt line (same "
+STYLE = (" Alt-line trial: each day his three best-ranked picks with a +200 alt line are moved to that alt line (same "
          "stake), and the original lines are tracked alongside until at least 20 have been graded.")
 
 

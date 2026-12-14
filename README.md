@@ -34,6 +34,15 @@ Props have their own memory segments ("Market: player props") and don't move his
 credit per market per game, with a 6-credit daily cap; below 50 credits left, or when no props are posted yet, there
 is no prop that day and his card stays as it was (the post says why). The alt-line trial never touches the prop.
 
+**Joey's Taco Tuesday special** (from Dec 15, 2026): every Tuesday another of Joey's picks is the Taco Tuesday
+special, his favorite player prop (highest chance to hit) on a Mexican or Spanish-speaking player. Who qualifies comes
+from data, never from a name: the player's birthplace on his ESPN roster is a Spanish-speaking country (Mexico, Spain,
+Puerto Rico, the Dominican Republic and the rest of Latin America), or he's on the short `TACO_PLAYERS` list in
+`betbots/joeyprops.py` (US-born players with public Mexican or Spanish-speaking roots; add names there). Only games
+with a qualifying player are read (up to 6 more credits). It replaces his lowest-ranked game pick, so the card size
+doesn't change, and it's tagged TACO TUESDAY with its own memory segment ("Play: Taco Tuesday"). No qualifying prop
+posted: no special that Tuesday, and his post says why.
+
 **Kok's nightly card** (from Dec 11, 2026):
 
 - **5 NCAAW + 2 NHL player shots props.** The props are a fixed part of every card, priced from The Odds API

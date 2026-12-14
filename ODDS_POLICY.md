@@ -166,6 +166,21 @@ Action Network quotes under the rules above.
 - **Memory:** props learn only in their own segments (`Market: player props`, `Prop: <league> <stat>`,
   `Prop odds: <bucket>`); they don't move Joey's signal weights. The alt-line trial only swaps game lines.
 
+## Joey's Taco Tuesday special
+
+- **Card:** every Tuesday (the card's ET date), from Dec 15, 2026, one more of Joey's picks is the Taco Tuesday
+  special: the player prop he thinks is most likely to hit among Mexican or Spanish-speaking players. It replaces his
+  lowest-ranked game pick, before the prop of the day takes the next one; the card size never changes.
+- **Who qualifies:** the player's birthplace on his ESPN team roster is a Spanish-speaking country (Mexico, Spain,
+  Argentina, Bolivia, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Equatorial Guinea,
+  Guatemala, Honduras, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Uruguay, Venezuela), or he's listed in
+  `TACO_PLAYERS` (US-born players with publicly documented Mexican or Spanish-speaking roots). Never inferred from
+  a name.
+- **Prices, markets, grading, credits:** as for the prop of the day (same markets, same main-line rule, same box-score
+  grading), but only games with a qualifying player are read, up to 6 more credits. Below 50 credits left, no reads.
+- **None available:** no special that Tuesday; the card keeps its game pick and the post says why.
+- **Memory:** its own segment, `Play: Taco Tuesday`; it doesn't move his signal weights.
+
 ## Joey's alt-line trial
 
 - Each day, after Joey's card is made, his three highest-ranked picks that have a verified alt line at **+200 or

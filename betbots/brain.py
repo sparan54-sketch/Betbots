@@ -67,6 +67,8 @@ def segment_keys(cand):
     if cand.get("market") == "SHOTS":  # Kok's NHL shots props: their own memory, apart from NCAAW
         return ["Market: NHL player shots", f"NHL shots: {'Over' if cand['side'] == 'over' else 'Under'}",
                 f"NHL shots odds: {cand['bucket']}"]
+    if cand.get("market") == "PROP" and cand.get("taco"):  # Joey's Taco Tuesday special
+        return ["Market: player props", "Play: Taco Tuesday", f"Prop odds: {cand['bucket']}"]
     if cand.get("market") == "PROP":  # Joey's player prop of the day: its own memory
         return ["Market: player props", f"Prop: {cand['league']} {(cand.get('prop') or {}).get('label', 'prop')}",
                 f"Prop odds: {cand['bucket']}"]

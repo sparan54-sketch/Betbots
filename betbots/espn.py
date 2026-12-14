@@ -150,6 +150,7 @@ def parse_event(league, ev, odds_obj=None):
     def team(c):
         t = c["team"]
         return {
+            "id": t.get("id"),
             "name": t.get("displayName") or t.get("name"),
             "abbr": t.get("abbreviation", ""),
             "location": t.get("location", ""),        # school name without the mascot ("Kent State")

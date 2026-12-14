@@ -368,7 +368,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool"):
+                  "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -406,8 +406,9 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
         st["_equalized"] = len(chosen[slug]) > n
         card = BOTS[slug].cut(chosen[slug], n)
         if slug == "joey" and card and not any(g.get("historical") for g in games):
-            # one pick a day is his player prop (the one he thinks is likeliest to hit), then the alt-line trial
-            card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now)
+            # one pick a day is his player prop (the one he thinks is likeliest to hit), on Tuesdays another is the
+            # Taco Tuesday special, then the alt-line trial
+            card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
         if st.get("_mix") is not None:

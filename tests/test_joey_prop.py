@@ -138,7 +138,7 @@ class EndToEnd(unittest.TestCase):
         from betbots import engine
         from tests.test_equal_cards import row
         r = lambda i: dict(row(i), raw_move=0.0, raw_rec=0.0, team="B")
-        ranked = {"joey": [r(i) for i in range(6)], "kok": [r(100 + i) for i in range(5)]}
+        ranked = {"joey": [r(10 + i) for i in range(6)], "kok": [r(100 + i) for i in range(5)]}
         states = {s: {"picks": [], "brain": B.new_brain(BOTS[s].prior)} for s in ranked}
         board = {"oa2": odds([("player_rebounds", "Glass Man", 9.5, -160, 125)])}
         cands = joeyprops.candidates([game(2, hour=20)], now=NOW, fetch=lambda lg, e: board[e], list_events=evs)[0]
@@ -153,6 +153,65 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("Player prop of the day", prop["reasoning"])
         self.assertEqual(prop["segments"][0], "Market: player props")
         self.assertFalse(any(p["market"] == "PROP" for p in cards["kok"]))
+
+
+class TacoTuesday(unittest.TestCase):
+    ROSTERS = {"A2": [("Pau Ramos", {"city": "Madrid", "country": "Spain"}), ("Joe Smith", {"country": "USA"})],
+               "H2": [("Jaime Jaquez Jr.", {"city": "Irvine", "state": "CA", "country": "USA"})],
+               "A3": [("Lars Berg", {"country": "SWE"})], "H3": [("Luis Cruz", {"country": "MEX"})]}
+
+    def roster_of(self, league, tid):
+        return self.ROSTERS.get(tid, [])
+
+    def games(self):
+        out = []
+        for i in (2, 3):
+            g = game(i, hour=18 + i)
+            g["away"]["id"], g["home"]["id"] = f"A{i}", f"H{i}"
+            out.append(g)
+        return out
+
+    def cands(self):
+        board = {"oa2": odds([("player_points", "Pau Ramos", 14.5, -125, -105), ("player_points", "Joe Smith", 20.5, -170, 130),
+                              ("player_rebounds", "Jaime Jaquez Jr.", 5.5, -140, 110)]),
+                 "oa3": odds([("player_assists", "Luis Cruz", 4.5, 125, -155)])}
+        return joeyprops.candidates(self.games(), now=NOW, fetch=lambda lg, e: board[e], list_events=evs)[0]
+
+    def test_who_qualifies_comes_from_birthplace_or_the_list(self):
+        self.assertTrue(joeyprops.is_tuesday("2026-12-15"))
+        self.assertFalse(joeyprops.is_tuesday("2026-12-14"))
+        self.assertEqual(joeyprops.spanish_country({"country": "MEX"}), "Mexico")
+        self.assertIsNone(joeyprops.spanish_country({"country": "USA"}))
+        names = joeyprops.taco_players(self.games()[0], self.roster_of)
+        self.assertEqual(names, {"Pau Ramos": "born in Madrid, Spain", "Jaime Jaquez Jr.": "Mexican-American"})
+
+    def test_tuesday_card_has_the_taco_special_and_the_prop_of_the_day(self):
+        st = {"picks": [], "brain": B.new_brain(JOEY.prior)}
+        card = [pick(10, "A -3"), pick(11, "B +2"), pick(12, "C -1"), pick(13, "D +4")]
+        c = self.cands()
+        out, note = joeyprops.apply(JOEY, st, card, self.games(), NOW, cands=c, label="2026-12-15", taco_cands=c,
+                                    roster_of=self.roster_of)
+        self.assertIsNone(note)
+        self.assertEqual(len(out), 4)
+        self.assertEqual([p["pick"] for p in out[:2]], ["A -3", "B +2"])
+        taco = out[-1]
+        self.assertTrue(taco["taco"])
+        self.assertEqual(taco["player"], "Luis Cruz")       # Under 4.5 assists -155: likeliest of the eligible props
+        self.assertEqual(taco["taco_origin"], "born in Mexico")
+        self.assertEqual(B.segment_keys(taco)[1], "Play: Taco Tuesday")
+        self.assertTrue(out[2]["prop_of_day"])
+        self.assertEqual(out[2]["player"], "Joe Smith")     # the overall favorite, from a different game
+
+    def test_other_days_and_empty_tuesdays(self):
+        st = {"picks": [], "brain": B.new_brain(JOEY.prior)}
+        card = [pick(10, "A -3"), pick(11, "B +2")]
+        out, _ = joeyprops.apply(JOEY, st, card, self.games(), NOW, cands=self.cands(), label="2026-12-16",
+                                 roster_of=self.roster_of)
+        self.assertFalse(any(p.get("taco") for p in out))
+        out, note = joeyprops.apply(JOEY, st, card, self.games(), NOW, cands=self.cands(), label="2026-12-15",
+                                    taco_cands=[], roster_of=lambda lg, t: [])
+        self.assertIn("No Taco Tuesday special today", note)
+        self.assertTrue(out[-1]["prop_of_day"])
 
 
 if __name__ == "__main__":

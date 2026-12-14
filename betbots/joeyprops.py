@@ -131,29 +131,142 @@ def candidates(games, taken=(), lo=-175, hi=1000, now=None, fetch=None, list_eve
     return out, None
 
 
-def apply(bot, st, card, games, now, cands=None):
-    """Replace Joey's lowest-ranked pick with the prop he thinks is most likely to hit. Returns (card, note)."""
+# ---- Taco Tuesday ----------------------------------------------------------------------------------------------
+# Every Tuesday (by the card's ET date) one of Joey's picks is the Taco Tuesday special: his favorite player prop
+# (highest chance to hit) on a Mexican or Spanish-speaking player. Eligibility comes from data, never from a name:
+# the player's birthplace on his ESPN team roster is a Spanish-speaking country, or he is on TACO_PLAYERS below.
+SPANISH_COUNTRIES = {
+    "Mexico": "MEX", "Spain": "ESP", "Argentina": "ARG", "Bolivia": "BOL", "Chile": "CHI", "Colombia": "COL",
+    "Costa Rica": "CRC", "Cuba": "CUB", "Dominican Republic": "DOM", "Ecuador": "ECU", "El Salvador": "ESA",
+    "Equatorial Guinea": "GEQ", "Guatemala": "GUA", "Honduras": "HON", "Nicaragua": "NCA", "Panama": "PAN",
+    "Paraguay": "PAR", "Peru": "PER", "Puerto Rico": "PUR", "Uruguay": "URU", "Venezuela": "VEN"}
+_CODES = {code: name for name, code in SPANISH_COUNTRIES.items()} | {"CHL": "Chile", "CRI": "Costa Rica",
+          "SLV": "El Salvador", "GNQ": "Equatorial Guinea", "GTM": "Guatemala", "HND": "Honduras", "NIC": "Nicaragua",
+          "PRY": "Paraguay", "PRI": "Puerto Rico", "URY": "Uruguay"}
+# US-born players whose Mexican or Spanish-speaking roots are on the public record (their birthplace alone won't
+# show it). Add names here to widen the pool: "Full Name": "how they qualify".
+TACO_PLAYERS = {"Jaime Jaquez Jr.": "Mexican-American"}
+TACO_BUDGET = 6     # most credits the Taco Tuesday reads spend (on top of the prop of the day's)
+_rosters = {}
+
+
+def is_tuesday(label):
+    return datetime.strptime(label, "%Y-%m-%d").weekday() == 1
+
+
+def spanish_country(place):
+    c = (place or {}).get("country") or ""
+    return c if c in SPANISH_COUNTRIES else _CODES.get(c.upper())
+
+
+def roster(league, team_id):
+    """[(name, birthPlace)] for one team from ESPN (free). Cached per run; [] when it can't be read."""
+    key = (league, team_id)
+    if key not in _rosters:
+        try:
+            d = espn.get_json(f"{espn.BASE}/{espn.LEAGUES[league][1]}/teams/{team_id}/roster")
+            ath = d.get("athletes") or []
+            if ath and isinstance(ath[0], dict) and "items" in ath[0]:
+                ath = [a for grp in ath for a in grp.get("items") or []]
+            _rosters[key] = [(a.get("displayName") or a.get("fullName"), a.get("birthPlace") or {}) for a in ath]
+        except Exception as e:
+            print(f"  ! {league} roster {team_id} unreadable ({type(e).__name__})")
+            _rosters[key] = []
+    return _rosters[key]
+
+
+def taco_players(game, roster_of=None):
+    """{player: why he qualifies} on either team in this game."""
+    roster_of = roster_of or roster
+    out = {}
+    for side in ("away", "home"):
+        tid = (game.get(side) or {}).get("id")
+        for name, place in (roster_of(game["league"], tid) if tid else []):
+            country = spanish_country(place)
+            if country:
+                where = ", ".join(x for x in (place.get("city"), country) if x)
+                out[name] = f"born in {where}"
+            elif any(props.same_player(name, n) for n in TACO_PLAYERS):
+                out[name] = next(v for n, v in TACO_PLAYERS.items() if props.same_player(name, n))
+    return out
+
+
+def _best(bot, st, rows):
+    graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
+    best = max(rows, key=lambda r: (r["prob"], r["ev"], r["fair"]))
+    best = dict(best, forced=False, fallback=False)
+    best["units"] = bot.stake(best, best["prob"], best["ev"], best["seg_mult"], graded)
+    return best
+
+
+def taco_special(bot, st, games, now, taken, cands=None, roster_of=None):
+    """Joey's favorite prop on a Mexican or Spanish-speaking player today. Returns (pick or None, note)."""
+    lo, hi = bot.odds_range
+    eligible = {g["event_id"]: taco_players(g, roster_of) for g in games
+                if g["league"] in MARKETS and g["event_id"] not in taken and not g.get("historical")}
+    eligible = {k: v for k, v in eligible.items() if v}
+    if not eligible:
+        return None, "no Mexican or Spanish-speaking player is in an NBA, NFL or NHL game today"
+    if cands is None:
+        cands, note = candidates([g for g in games if g["event_id"] in eligible], taken, lo, hi, now,
+                                 budget=TACO_BUDGET)
+        if note and not cands:
+            return None, note
+    mine = []
+    for c in cands:
+        names = eligible.get(c["event_id"]) or {}
+        who = next((n for n in names if props.same_player(n, c["player"])), None)
+        if who and c["event_id"] not in taken:
+            mine.append(dict(c, taco=True, taco_origin=names[who]))
+    if not mine:
+        return None, (f"no prop posted in his range for {', '.join(sorted({n for v in eligible.values() for n in v})[:6])}"
+                      if eligible else "no eligible player")
+    best = _best(bot, st, bot.evaluate(mine, st["brain"]))
+    best["taco_pool"] = len(mine)
+    print(f"  Taco Tuesday special: {best['pick']} {fmt(best['price'])} ({best['prob']:.1%} to hit; "
+          f"{best['player']}, {best['taco_origin']})")
+    return best, None
+
+
+def apply(bot, st, card, games, now, cands=None, label=None, taco_cands=None, roster_of=None):
+    """One pick a day is the prop he thinks is most likely to hit; on Tuesdays another is the Taco Tuesday special.
+    Each replaces his lowest-ranked remaining game pick, so the card size never changes. Returns (card, note)."""
     if not card:
         return card, None
-    keep = card[:-1]
-    taken = {p["event_id"] for p in st["picks"]} | {r["event_id"] for r in keep}
+    notes = []
+    taken0 = {p["event_id"] for p in st["picks"]}
+    if label and is_tuesday(label):
+        taken = taken0 | {r["event_id"] for r in card[:-1]}
+        taco, why = taco_special(bot, st, games, now, taken, taco_cands, roster_of)
+        if taco:
+            print(f"    (in place of {card[-1]['pick']})")
+            card = card[:-1] + [taco]
+        else:
+            print(f"  Taco Tuesday special skipped: {why}")
+            notes.append(f"No Taco Tuesday special today: {why}.")
+    special = [r for r in card if r.get("taco")]
+    base = [r for r in card if not r.get("taco")]
+    if not base:
+        return card, " ".join(notes) or None
+    keep = base[:-1]
+    taken = taken0 | {r["event_id"] for r in keep + special}
+    players = {r["player"] for r in special}
     lo, hi = bot.odds_range
     if cands is None:
         cands, note = candidates(games, taken, lo, hi, now)
     else:
-        cands, note = [c for c in cands if c["event_id"] not in taken], None
+        note = None
+    cands = [c for c in cands if c["event_id"] not in taken and c["player"] not in players]
     if not cands:
         why = note or "no player prop was priced in his range today"
         print(f"  Joey prop of the day skipped: {why}")
-        return card, f"No player prop today: {why}."
+        notes.append(f"No player prop today: {why}.")
+        return card, " ".join(notes)
     rows = bot.evaluate(cands, st["brain"])
-    best = max(rows, key=lambda r: (r["prob"], r["ev"], r["fair"]))
-    graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
-    best = dict(best, forced=False, fallback=False, prop_of_day=True, prop_pool=len(rows))
-    best["units"] = bot.stake(best, best["prob"], best["ev"], best["seg_mult"], graded)
+    best = dict(_best(bot, st, rows), prop_of_day=True, prop_pool=len(rows))
     print(f"  Joey prop of the day: {best['pick']} {fmt(best['price'])} ({best['prob']:.1%} to hit, "
-          f"best of {len(rows)}), in place of {card[-1]['pick']}")
-    return keep + [best], None
+          f"best of {len(rows)}), in place of {base[-1]['pick']}")
+    return keep + [best] + special, " ".join(notes) or None
 
 
 # ---- grading ---------------------------------------------------------------------------------------------------

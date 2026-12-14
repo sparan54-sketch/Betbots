@@ -152,6 +152,10 @@ class Persona:
                          f"so this one comes from outside the specialty.")
         if r.get("wildcard"):
             facts.append("Wildcard: one of the two plays I liked most today from any sport.")
+        if r.get("taco"):
+            facts.append(f"Taco Tuesday special: my favorite prop today on a Mexican or Spanish-speaking player "
+                         f"({r['player']}, {r.get('taco_origin', 'eligible')}), out of {r.get('taco_pool', 'the')} "
+                         f"I priced.")
         if r.get("prop_of_day"):
             facts.append(f"Player prop of the day: the likeliest to hit of the {r.get('prop_pool', 'priced')} "
                          f"player prop sides I priced today.")
@@ -171,7 +175,8 @@ class JoeyChestnut(Persona):
              "favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, "
              "stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: "
              "the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or "
-             "receiving yards; NHL shots on goal).")
+             "receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his "
+             "favorite player prop on a Mexican or Spanish-speaking player.")
     prior = {"move": 0.55, "rec": 0.25, "dog": -0.10, "home": 0.08, "over": 0.0, "long": -0.30}
     min_picks, max_picks, max_per_league = 5, 7, 3
     exclude_leagues = ("NCAAW",)  # Joey's board is unchanged by Kok's women's-hoops specialty
@@ -196,6 +201,10 @@ class JoeyChestnut(Persona):
         return max(1.0, min(3.0, round(u * 2) / 2))
 
     def flavor(self, r, rnd):
+        if r.get("taco"):
+            name = r["player"]
+            return rnd.choice([f"TACO TUESDAY SPECIAL. Every Tuesday the family saves a seat for one player, and tonight it's {name}.",
+                               f"It's Taco Tuesday, so the Don orders the special: {name}. Extra guac, extra conviction."])
         if r.get("market") == "PROP":
             name = r["player"].split()[-1]
             return rnd.choice([f"Prop of the day. Out of every player prop on the board, {name} is the one I trust most.",

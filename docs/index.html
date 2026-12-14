@@ -732,6 +732,43 @@ function person(x, s, o) {
     ${o.hat === "cap" ? `<path d="M-17 -78 q17 -20 34 0z" fill="${o.capc}"/><rect x="0" y="-80" width="24" height="5" rx="2" fill="${o.capc}"/>` : ""}
   </g></g>`;
 }
+// Marty Diamond Bot at the cookout: pinstripes, gold and two tickets, ground point at (0,0)
+function martyBot(x, y, s) {
+  const sk = "#c99069", sh = "#9e6a48", suit = "url(#pinstripe)", gold = "#d9aa2b", gold2 = "#8a6a12", sleeve = "#1e1f27";
+  const ticket = side => `<g transform="translate(${side * 38} -119) rotate(${side * 6})">
+      <rect x="-12" y="-8" width="24" height="15" rx="1.5" fill="#fbfbf7" stroke="#c9ccd6" stroke-width=".8"/><rect x="-12" y="-8" width="24" height="4" fill="#1f3a68"/>
+      <text x="0" y="-4.9" text-anchor="middle" font-size="2.6" font-weight="700" fill="#fff" font-family="sans-serif">STADIUM</text>
+      <text x="-3" y="2" text-anchor="middle" font-size="3.6" font-style="italic" font-weight="700" fill="#1f3a68" font-family="serif">Admit One</text>
+      <circle cx="7.5" cy="1" r="3" fill="none" stroke="#c8102e" stroke-width=".9"/><path d="M-11 4.5 h22" stroke="#1f3a68" stroke-width=".5"/></g>`;
+  const arm = side => `<path d="M${side * 22} -126 Q${side * 34} -104 ${side * 30} -94 Q${side * 30} -106 ${side * 29} -112" stroke="${sleeve}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <ellipse cx="${side * 28}" cy="-115" rx="5" ry="5.5" fill="${sk}" stroke="${sh}" stroke-width="1"/>${ticket(side)}
+      ${side < 0 ? `<circle cx="-30" cy="-114" r="1.8" fill="${gold}" stroke="${gold2}" stroke-width=".6"/>` : `<path d="M25 -110 q4 2 7 0" stroke="${gold}" stroke-width="1.6" fill="none"/>`}`;
+  return `<g transform="translate(${x} ${y}) scale(${s})" role="img" aria-label="Marty Diamond Bot at the cookout">
+    <ellipse cx="0" cy="2" rx="30" ry="5" fill="#000" opacity=".2"/>
+    <g style="animation:dance 1.7s ease-in-out .9s infinite;transform-box:fill-box;transform-origin:50% 100%">
+    <ellipse cx="-11" cy="-3" rx="11" ry="5" fill="#0d0d0f"/><ellipse cx="11" cy="-3" rx="11" ry="5" fill="#0d0d0f"/>
+    <path d="M-15 -5 q4 -2 7 0 M8 -5 q4 -2 7 0" stroke="#666" stroke-width="1.2" fill="none"/>
+    <path d="M-19 -74 L-21 -5 H-3 L-1 -60 H1 L3 -5 H21 L19 -74Z" fill="${suit}"/>
+    <path d="M-24 -128 Q-27 -100 -25 -64 H25 Q27 -100 24 -128 Q12 -133 0 -133 Q-12 -133 -24 -128Z" fill="${suit}"/>
+    <path d="M-10 -130 L10 -130 L8 -76 L-8 -76Z" fill="url(#paisley)"/>
+    <path d="M-10 -131 L-3 -104 L-14 -114Z M10 -131 L3 -104 L14 -114Z" fill="#14151b"/><path d="M-9 -78 V-66 M9 -78 V-66" stroke="#14151b" stroke-width="2"/>
+    <path d="M-8 -129 Q-7 -112 0 -108 Q7 -112 8 -129" stroke="${gold}" stroke-width="1.4" fill="none"/>
+    <circle cx="0" cy="-105" r="3.6" fill="${gold}" stroke="${gold2}" stroke-width=".8"/>
+    <rect x="-20" y="-76" width="40" height="7" fill="#111"/>
+    <rect x="-12" y="-80" width="24" height="15" rx="2.5" fill="${gold}" stroke="${gold2}" stroke-width="1.2"/>
+    <text x="0" y="-73.6" text-anchor="middle" font-size="4.6" font-weight="700" fill="#3b2a05" font-family="Georgia, serif">MARTY</text>
+    <text x="0" y="-68" text-anchor="middle" font-size="4.6" font-weight="700" fill="#3b2a05" font-family="Georgia, serif">DIAMOND</text>
+    <rect x="-5" y="-138" width="10" height="9" fill="${sk}"/>
+    ${arm(-1)}${arm(1)}
+    <circle cx="0" cy="-148" r="14.5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/>
+    <path d="M-15 -149 Q-17 -167 0 -166 Q17 -167 15 -149 Q13 -158 0 -159 Q-13 -158 -15 -149Z" fill="#17120f"/>
+    <path d="M-14.5 -150 q-1 4 0 7 M14.5 -150 q1 4 0 7" stroke="#8d8d8d" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-9 -152 l6 1 M9 -152 l-6 1" stroke="#17120f" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="-5.5" cy="-148" r="1.7" fill="#111"/><circle cx="5.5" cy="-148" r="1.7" fill="#111"/>
+    <path d="M0 -147 q2 4 -1 5" stroke="${sh}" stroke-width="1.2" fill="none"/>
+    <path d="M-5 -139 Q1 -137 6 -141" stroke="#6b3a2a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g></g>`;
+}
 // Chode City Bot at the cookout: big shirtless guy, ground point at (0,0)
 function chodeBot(x, y, s) {
   const sk = "#e2ad86", sh = "#c38a63", hair = "#1d1511", fur = "#6b4a35";
@@ -814,6 +851,8 @@ function hoodScene() {
   ];
   return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs><pattern id="check" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#fff"/><rect width="12" height="12" fill="#d7263d"/><rect x="12" y="12" width="12" height="12" fill="#d7263d"/></pattern>
+  <pattern id="pinstripe" width="5" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="#1c1d24"/><rect x="2" width=".6" height="10" fill="#4a4f5c"/></pattern>
+  <pattern id="paisley" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#a8843f"/><path d="M1 6 q0 -4 3 -4 q2 0 2 2 q0 2 -2 1" stroke="#231a10" stroke-width="1.1" fill="none"/><circle cx="6.5" cy="6.5" r=".9" fill="#231a10"/></pattern>
   <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ec3ff"/><stop offset="1" stop-color="#d4f0ff"/></linearGradient></defs>
   <rect width="1200" height="560" fill="url(#hsky)"/><circle cx="1080" cy="70" r="40" fill="#fff3b0"/>
   ${[[180, 60], [620, 40]].map(([x, y]) => `<g fill="#fff" opacity=".9"><ellipse cx="${x}" cy="${y}" rx="50" ry="18"/><ellipse cx="${x + 34}" cy="${y - 8}" rx="34" ry="18"/><ellipse cx="${x - 30}" cy="${y + 2}" rx="28" ry="14"/></g>`).join("")}
@@ -839,6 +878,7 @@ function hoodScene() {
     ${[0, .8, 1.6].map((d, i) => `<text x="40" y="0" font-size="26" fill="${["#d7263d", "#2a7bd4", "#7a2fd0"][i]}" style="animation:note 2.4s ${d}s ease-out infinite">♪</text>`).join("")}</g>
   ${chodeBot(468, 546, 1)}
   ${kokBot(624, 536, 1.12)}
+  ${martyBot(774, 550, 1.24)}
   ${people.map(([x, s, o]) => person(x, s, o)).join("")}
   </svg>`;
 }

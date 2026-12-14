@@ -2046,15 +2046,17 @@
    "id": "chode-2026-12-13-401873114-ML-away",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.89,
    "segments": [
     "Play: Philly Scummer",
     "League: NFL",
     "Market: ML",
     "Odds: short dog (+100 to +199)"
    ],
-   "reasoning": "Hand me the remote. THE PHILLY SCUMMER. The Birds are frauds and I'll die on this couch saying it. bet365 NJ has Indianapolis Colts ML +126 (44.2% implied, 42.4% no-vig). Opened +200; market has shifted 10.6% toward this side. My number: 49.0% to cash, EV +10.8% per unit. Memory: ML plays are 4-8-0, -7.9u (sizing x0.35). Back to the game. Public split: 11% of tickets, 14% of the money on this side (Action Network)."
+   "reasoning": "Hand me the remote. THE PHILLY SCUMMER. The Birds are frauds and I'll die on this couch saying it. bet365 NJ has Indianapolis Colts ML +126 (44.2% implied, 42.4% no-vig). Opened +200; market has shifted 10.6% toward this side. My number: 49.0% to cash, EV +10.8% per unit. Memory: ML plays are 4-8-0, -7.9u (sizing x0.35). Back to the game. Public split: 11% of tickets, 14% of the money on this side (Action Network).",
+   "final": "Indianapolis Colts 27, Philadelphia Eagles 0",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401919688",
@@ -2112,15 +2114,17 @@
    "id": "chode-2026-12-13-401919688-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Hand me the remote. KOK FADE. Kok Bot's owner picks games like he's throwing darts in the dark with oven mitts on. Evansville Purple Aces +52.5 is his worst one today, so I'm on the opposite. DraftKings has Illinois Fighting Illini -52.5 -110 (52.4% implied, 50.0% no-vig). Opened -45.5 -110; market has shifted 21.0% toward this side. My number: 57.4% to cash, EV +9.5% per unit. Memory: SPREAD plays are 5-9-0, -7.6u (sizing x0.47). Lock it. Then grab me a Lager. Faded Kok's Evansville Purple Aces +52.5 -110: my number on it was 42.6%, EV -18.6%."
+   "reasoning": "Hand me the remote. KOK FADE. Kok Bot's owner picks games like he's throwing darts in the dark with oven mitts on. Evansville Purple Aces +52.5 is his worst one today, so I'm on the opposite. DraftKings has Illinois Fighting Illini -52.5 -110 (52.4% implied, 50.0% no-vig). Opened -45.5 -110; market has shifted 21.0% toward this side. My number: 57.4% to cash, EV +9.5% per unit. Memory: SPREAD plays are 5-9-0, -7.6u (sizing x0.47). Lock it. Then grab me a Lager. Faded Kok's Evansville Purple Aces +52.5 -110: my number on it was 42.6%, EV -18.6%.",
+   "final": "Evansville Purple Aces 40, Illinois Fighting Illini 91",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401927376",
@@ -2182,15 +2186,17 @@
    "id": "chode-2026-12-13-401927376-ML-away",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Public Fade",
     "League: NCAAB",
     "Market: ML",
     "Odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "I've been on this couch since Thursday and here's what I know. PUBLIC FADE. 98% of the tickets are on the other side. When the whole sports bar agrees, the sports bar is wrong. bet365 NJ has North Dakota State Bison ML +700 (12.5% implied, 12.0% no-vig). Opened +573; market has shifted 2.0% away from this side. Records say North Dakota State Bison is undervalued by ~17.3%. My number: 9.3% to cash, EV -25.6% per unit. Memory: NCAAB plays are 2-8-0, -10.2u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Lock it. Then grab me a Lager. Public split: 2% of tickets, 1% of the money on this side (Action Network)."
+   "reasoning": "I've been on this couch since Thursday and here's what I know. PUBLIC FADE. 98% of the tickets are on the other side. When the whole sports bar agrees, the sports bar is wrong. bet365 NJ has North Dakota State Bison ML +700 (12.5% implied, 12.0% no-vig). Opened +573; market has shifted 2.0% away from this side. Records say North Dakota State Bison is undervalued by ~17.3%. My number: 9.3% to cash, EV -25.6% per unit. Memory: NCAAB plays are 2-8-0, -10.2u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Lock it. Then grab me a Lager. Public split: 2% of tickets, 1% of the money on this side (Action Network).",
+   "final": "North Dakota State Bison 73, Illinois State Redbirds 94",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401910101",
@@ -2250,15 +2256,17 @@
    "id": "chode-2026-12-13-401910101-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.364,
    "segments": [
     "Play: Home Dog",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "I've been on this couch since Thursday and here's what I know. HOME DOG of the night. Getting points at home? The couch loves a home dog. bet365 NJ has Chicago Bulls +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +11.5 -110; market has shifted 2.8% toward this side. Records say Chicago Bulls is undervalued by ~6.8%. My number: 56.3% to cash, EV +7.5% per unit. Memory: SPREAD plays are 5-9-0, -7.6u (sizing x0.59). Chode has spoken. Public split: 49% of tickets, 64% of the money on this side (Action Network)."
+   "reasoning": "I've been on this couch since Thursday and here's what I know. HOME DOG of the night. Getting points at home? The couch loves a home dog. bet365 NJ has Chicago Bulls +10.5 -110 (52.4% implied, 50.0% no-vig). Opened +11.5 -110; market has shifted 2.8% toward this side. Records say Chicago Bulls is undervalued by ~6.8%. My number: 56.3% to cash, EV +7.5% per unit. Memory: SPREAD plays are 5-9-0, -7.6u (sizing x0.59). Chode has spoken. Public split: 49% of tickets, 64% of the money on this side (Action Network).",
+   "final": "Houston Rockets 107, Chicago Bulls 115",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401873119",
@@ -2320,15 +2328,17 @@
    "id": "chode-2026-12-13-401873119-TOTAL-over",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.917,
    "segments": [
     "League: NFL",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: sharp money"
    ],
-   "reasoning": "Hand me the remote. The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ has Over 49.5 -109 (52.1% implied, 49.8% no-vig). Opened 48.5 -110; market has shifted 1.5% toward this side. My number: 55.9% to cash, EV +7.2% per unit. Memory: sharp money plays are 3-6-0, -5.7u (sizing x0.52). Lock it. Then grab me a Lager. Public split: 61% of tickets, 77% of the money on this side (Action Network)."
+   "reasoning": "Hand me the remote. The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ has Over 49.5 -109 (52.1% implied, 49.8% no-vig). Opened 48.5 -110; market has shifted 1.5% toward this side. My number: 55.9% to cash, EV +7.2% per unit. Memory: sharp money plays are 3-6-0, -5.7u (sizing x0.52). Lock it. Then grab me a Lager. Public split: 61% of tickets, 77% of the money on this side (Action Network).",
+   "final": "Kansas City Chiefs 20, Cincinnati Bengals 30",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   }
  ],
  "brain": {
@@ -2342,94 +2352,94 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.35712,
-   "rec": -0.0432,
-   "dog": -0.13713,
-   "home": 0.06874,
-   "over": 0.06138,
-   "long": -0.22926,
-   "sharp": 0.29427
+   "move": 0.33354,
+   "rec": -0.03909,
+   "dog": -0.11152,
+   "home": 0.03554,
+   "over": 0.08725,
+   "long": -0.23471,
+   "sharp": 0.36391
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 5,
+    "n": 6,
     "w": 3,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 8.0,
-    "pl": 1.538
+    "risked": 9.5,
+    "pl": 0.038
    },
    "League: NCAAW": {
-    "n": 5,
+    "n": 6,
     "w": 3,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 8.0,
-    "pl": 1.538
+    "risked": 9.5,
+    "pl": 0.038
    },
    "Market: SPREAD": {
+    "n": 16,
+    "w": 6,
+    "l": 10,
+    "p": 0,
+    "risked": 27.5,
+    "pl": -7.726
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 16,
+    "w": 8,
+    "l": 8,
+    "p": 0,
+    "risked": 24.5,
+    "pl": -2.319
+   },
+   "League: NCAAB": {
+    "n": 11,
+    "w": 2,
+    "l": 9,
+    "p": 0,
+    "risked": 20.0,
+    "pl": -11.664
+   },
+   "Market: ML": {
     "n": 14,
     "w": 5,
     "l": 9,
     "p": 0,
     "risked": 24.5,
-    "pl": -7.59
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 13,
-    "w": 6,
-    "l": 7,
-    "p": 0,
-    "risked": 20.5,
-    "pl": -3.1
-   },
-   "League: NCAAB": {
-    "n": 10,
-    "w": 2,
-    "l": 8,
-    "p": 0,
-    "risked": 18.5,
-    "pl": -10.164
-   },
-   "Market: ML": {
-    "n": 12,
-    "w": 4,
-    "l": 8,
-    "p": 0,
-    "risked": 21.5,
-    "pl": -7.94
+    "pl": -7.55
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 10,
-    "w": 3,
+    "n": 11,
+    "w": 4,
     "l": 7,
     "p": 0,
-    "risked": 19.5,
-    "pl": -6.43
+    "risked": 21.0,
+    "pl": -4.54
    },
    "Signal: sharp money": {
-    "n": 9,
-    "w": 3,
+    "n": 10,
+    "w": 4,
     "l": 6,
     "p": 0,
-    "risked": 18.5,
-    "pl": -5.744
+    "risked": 19.5,
+    "pl": -4.827
    },
    "Play: Public Fade": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 7.5,
-    "pl": -7.5
+    "risked": 9.0,
+    "pl": -9.0
    },
    "Market: TOTAL": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 4.0,
+    "pl": -2.083
    },
    "Odds: dog (+200 to +399)": {
     "n": 1,
@@ -2440,12 +2450,12 @@
     "pl": -3.0
    },
    "Play: Home Dog": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": -3.696
+    "risked": 8.0,
+    "pl": -2.332
    },
    "League: NHL": {
     "n": 7,
@@ -2472,39 +2482,229 @@
     "pl": -4.0
    },
    "Play: Philly Scummer": {
+    "n": 4,
+    "w": 3,
+    "l": 1,
+    "p": 0,
+    "risked": 6.0,
+    "pl": 2.762
+   },
+   "League: NBA": {
+    "n": 5,
+    "w": 3,
+    "l": 2,
+    "p": 0,
+    "risked": 7.5,
+    "pl": 0.961
+   },
+   "Odds: longshot (+400 to +1000)": {
+    "n": 5,
+    "w": 0,
+    "l": 5,
+    "p": 0,
+    "risked": 7.5,
+    "pl": -7.5
+   },
+   "League: NFL": {
     "n": 3,
     "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 4.5,
-    "pl": 0.872
-   },
-   "League: NBA": {
-    "n": 4,
-    "w": 2,
-    "l": 2,
-    "p": 0,
-    "risked": 6.0,
-    "pl": -0.403
-   },
-   "Odds: longshot (+400 to +1000)": {
-    "n": 4,
-    "w": 0,
-    "l": 4,
-    "p": 0,
-    "risked": 6.0,
-    "pl": -6.0
-   },
-   "League: NFL": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 4.0,
+    "pl": 1.307
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-13",
+    "text": "Chode notes: Graded 5: 3-2-0, +1.17u. Trusting sharp money (money % vs tickets %) more now (weight +0.294 -> +0.364). Cold spot: League: NCAAB (2-9, -11.7u). Sizing it down. Hot spot: Play: Philly Scummer (3-1, +2.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 1.17,
+      "picks": [
+       {
+        "pick": "Indianapolis Colts ML",
+        "price": 126,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.89,
+        "final": "Indianapolis Colts 27, Philadelphia Eagles 0"
+       },
+       {
+        "pick": "Illinois Fighting Illini -52.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Evansville Purple Aces 40, Illinois Fighting Illini 91"
+       },
+       {
+        "pick": "North Dakota State Bison ML",
+        "price": 700,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "North Dakota State Bison 73, Illinois State Redbirds 94"
+       },
+       {
+        "pick": "Chicago Bulls +10.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.36,
+        "final": "Houston Rockets 107, Chicago Bulls 115"
+       },
+       {
+        "pick": "Over 49.5",
+        "price": -109,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.92,
+        "final": "Kansas City Chiefs 20, Cincinnati Bengals 30"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.2943,
+      "new": 0.3639,
+      "n": 4,
+      "w": 3,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0687,
+      "new": 0.0355,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0614,
+      "new": 0.0872,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1371,
+      "new": -0.1115,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3571,
+      "new": 0.3335,
+      "n": 5,
+      "w": 3,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.2293,
+      "new": -0.2347,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0432,
+      "new": -0.0391,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.31,
+      "before": 0.837,
+      "after": 1.14
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly Scummer",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 2.76,
+      "before": 1.088,
+      "after": 1.278
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Kok Fade",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": 0.04,
+      "before": 1.131,
+      "after": 1.003
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": 0.04,
+      "before": 1.131,
+      "after": 1.003
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 0.96,
+      "before": 0.965,
+      "after": 1.082
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 9,
+      "pl": -11.66
+     },
+     {
+      "kind": "hot",
+      "key": "Play: Philly Scummer",
+      "w": 3,
+      "l": 1,
+      "pl": 2.76
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "Chode notes: Graded 5: 1-4-0, -4.70u. Trusting home teams more now (weight -0.016 -> +0.069). Cold spot: League: NCAAB (2-8, -10.2u). Sizing it down.",
@@ -3395,7 +3595,7 @@
     ]
    }
   ],
-  "graded": 28,
+  "graded": 33,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -3448,28 +3648,28 @@
    {
     "date": "2026-12-13",
     "w": {
-     "move": 0.35712,
-     "rec": -0.0432,
-     "dog": -0.13713,
-     "home": 0.06874,
-     "over": 0.06138,
-     "long": -0.22926,
-     "sharp": 0.29427
+     "move": 0.33354,
+     "rec": -0.03909,
+     "dog": -0.11152,
+     "home": 0.03554,
+     "over": 0.08725,
+     "long": -0.23471,
+     "sharp": 0.36391
     }
    }
   ]
  },
- "updated": "2026-12-13T14:54:59.284187+00:00",
+ "updated": "2026-12-14T02:07:13.554751+00:00",
  "summary": {
-  "wins": 9,
-  "losses": 19,
+  "wins": 12,
+  "losses": 21,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -18.53,
-  "risked": 49.0,
-  "roi": -0.3782,
-  "win_pct": 0.3214
+  "pending": 0,
+  "units": -17.36,
+  "risked": 56.0,
+  "roi": -0.31,
+  "win_pct": 0.3636
  },
  "preseason": [],
  "season_start": "2026-12-07"

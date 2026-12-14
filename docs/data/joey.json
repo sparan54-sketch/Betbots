@@ -4,7 +4,7 @@
   "name": "Joey Chestnut Bot",
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
-  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. Alt-line trial: each day his two best-ranked picks with a +200 alt line are moved to that alt line (same stake), and the original lines are tracked alongside until at least 20 have been graded.",
+  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. Alt-line trial: each day his three best-ranked picks with a +200 alt line are moved to that alt line (same stake), and the original lines are tracked alongside until at least 20 have been graded.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -2231,22 +2231,26 @@
       "Market: ML",
       "Odds: big fav (-175 to -150)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Las Vegas Raiders ML -165 (62.3% implied, 59.9% no-vig). Opened +200; market has shifted 28.2% toward this side. Records say Las Vegas Raiders is undervalued by ~2.7%. My number: 66.6% to cash, EV +7.0% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.62). Fuggedaboutit."
    },
    "id": "joey-2026-12-13-401873118-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Las Vegas Raiders ML -165 (62.3% implied, 59.9% no-vig). Opened +200; market has shifted 28.2% toward this side. Records say Las Vegas Raiders is undervalued by ~2.7%. My number: 66.6% to cash, EV +7.0% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.62). Fuggedaboutit. Alt-line trial: moved off Las Vegas Raiders ML -165 (bet365 NJ) to Las Vegas Raiders -7.5 +205 at Bovada, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+   "reasoning": "Close the door. Somebody important moved this number. I respect that. bet365 NJ has Las Vegas Raiders ML -165 (62.3% implied, 59.9% no-vig). Opened +200; market has shifted 28.2% toward this side. Records say Las Vegas Raiders is undervalued by ~2.7%. My number: 66.6% to cash, EV +7.0% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.62). Fuggedaboutit. Alt-line trial: moved off Las Vegas Raiders ML -165 (bet365 NJ) to Las Vegas Raiders -7.5 +205 at Bovada, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside.",
+   "final": "Los Angeles Chargers 41, Las Vegas Raiders 18",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401873110",
@@ -2335,22 +2339,26 @@
       "Market: ML",
       "Odds: big fav (-175 to -150)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.872
     },
     "why_original": "I got a guy who knows a guy. Somebody important moved this number. I respect that. bet365 NJ has Cleveland Browns ML -172 (63.2% implied, 60.9% no-vig). Opened -118; market has shifted 8.8% toward this side. Records say Cleveland Browns is undervalued by ~6.9%. My number: 66.6% to cash, EV +5.3% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.62). Don't make me come down there."
    },
    "id": "joey-2026-12-13-401873110-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 3.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "I got a guy who knows a guy. Somebody important moved this number. I respect that. bet365 NJ has Cleveland Browns ML -172 (63.2% implied, 60.9% no-vig). Opened -118; market has shifted 8.8% toward this side. Records say Cleveland Browns is undervalued by ~6.9%. My number: 66.6% to cash, EV +5.3% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.62). Don't make me come down there. Alt-line trial: moved off Cleveland Browns ML -172 (bet365 NJ) to Cleveland Browns -7.5 +200 at FanDuel, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+   "reasoning": "I got a guy who knows a guy. Somebody important moved this number. I respect that. bet365 NJ has Cleveland Browns ML -172 (63.2% implied, 60.9% no-vig). Opened -118; market has shifted 8.8% toward this side. Records say Cleveland Browns is undervalued by ~6.9%. My number: 66.6% to cash, EV +5.3% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.62). Don't make me come down there. Alt-line trial: moved off Cleveland Browns ML -172 (bet365 NJ) to Cleveland Browns -7.5 +200 at FanDuel, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside.",
+   "final": "Atlanta Falcons 13, Cleveland Browns 27",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401873120",
@@ -2411,15 +2419,17 @@
    "id": "joey-2026-12-13-401873120-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.952,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Sit down, I'm only sayin' this once. Somebody important moved this number. I respect that. bet365 NJ has San Francisco 49ers -5.5 -105 (51.2% implied, 48.9% no-vig). Opened +1.5 -115; market has shifted 21.0% toward this side. My number: 55.9% to cash, EV +9.2% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.39). We collect Sunday."
+   "reasoning": "Sit down, I'm only sayin' this once. Somebody important moved this number. I respect that. bet365 NJ has San Francisco 49ers -5.5 -105 (51.2% implied, 48.9% no-vig). Opened +1.5 -115; market has shifted 21.0% toward this side. My number: 55.9% to cash, EV +9.2% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.39). We collect Sunday.",
+   "final": "Los Angeles Rams 12, San Francisco 49ers 27",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401912218",
@@ -2474,15 +2484,17 @@
    "id": "joey-2026-12-13-401912218-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "I got a guy who knows a guy. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Maryland Eastern Shore Hawks +13.5 -110 (52.4% implied, 50.0% no-vig). Opened +13.5 -113; market has shifted 3.0% toward this side. Records say Maryland Eastern Shore Hawks is undervalued by ~22.8%. My number: 56.8% to cash, EV +8.5% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.35). Nobody leaves the table till it cashes."
+   "reasoning": "I got a guy who knows a guy. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Maryland Eastern Shore Hawks +13.5 -110 (52.4% implied, 50.0% no-vig). Opened +13.5 -113; market has shifted 3.0% toward this side. Records say Maryland Eastern Shore Hawks is undervalued by ~22.8%. My number: 56.8% to cash, EV +8.5% per unit. Memory: steam (line moved our way) plays are 9-16-0, -12.6u (sizing x0.35). Nobody leaves the table till it cashes.",
+   "final": "American University Eagles 75, Maryland Eastern Shore Hawks 42",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401917972",
@@ -2537,15 +2549,17 @@
    "id": "joey-2026-12-13-401917972-SPREAD-away",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.877,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Listen to me. We don't chase longshots. We collect. bet365 NJ has Abilene Christian Wildcats +12.5 -114 (53.3% implied, 50.9% no-vig). Opened +11.5 -105; market has shifted 3.0% away from this side. Records say Abilene Christian Wildcats is undervalued by ~20.8%. My number: 56.5% to cash, EV +6.2% per unit. Memory: SPREAD plays are 10-16-0, -9.4u (sizing x0.46). Nobody leaves the table till it cashes."
+   "reasoning": "Listen to me. We don't chase longshots. We collect. bet365 NJ has Abilene Christian Wildcats +12.5 -114 (53.3% implied, 50.9% no-vig). Opened +11.5 -105; market has shifted 3.0% away from this side. Records say Abilene Christian Wildcats is undervalued by ~20.8%. My number: 56.5% to cash, EV +6.2% per unit. Memory: SPREAD plays are 10-16-0, -9.4u (sizing x0.46). Nobody leaves the table till it cashes.",
+   "final": "Abilene Christian Wildcats 96, Utah Utes 100",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   }
  ],
  "brain": {
@@ -2558,45 +2572,45 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.27398,
-   "rec": 0.35462,
-   "dog": -0.23625,
-   "home": -0.01361,
-   "over": -0.00815,
+   "move": 0.25019,
+   "rec": 0.34271,
+   "dog": -0.23545,
+   "home": -0.06581,
+   "over": -0.0081,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 13,
-    "w": 6,
-    "l": 7,
+    "n": 15,
+    "w": 7,
+    "l": 8,
     "p": 0,
-    "risked": 16.0,
-    "pl": -3.432
+    "risked": 18.0,
+    "pl": -3.555
    },
    "Market: SPREAD": {
-    "n": 26,
-    "w": 10,
-    "l": 16,
+    "n": 29,
+    "w": 12,
+    "l": 17,
     "p": 0,
-    "risked": 35.5,
-    "pl": -9.442
+    "risked": 38.5,
+    "pl": -8.613
    },
    "Odds: fav (-149 to -101)": {
-    "n": 25,
-    "w": 11,
-    "l": 14,
+    "n": 28,
+    "w": 13,
+    "l": 15,
     "p": 0,
-    "risked": 33.0,
-    "pl": -7.238
+    "risked": 36.0,
+    "pl": -6.409
    },
    "Signal: steam (line moved our way)": {
-    "n": 25,
-    "w": 9,
-    "l": 16,
+    "n": 29,
+    "w": 11,
+    "l": 18,
     "p": 0,
-    "risked": 38.0,
-    "pl": -12.623
+    "risked": 43.0,
+    "pl": -13.299
    },
    "League: LALIGA": {
     "n": 1,
@@ -2615,12 +2629,12 @@
     "pl": -7.897
    },
    "League: NFL": {
-    "n": 4,
-    "w": 2,
-    "l": 2,
+    "n": 7,
+    "w": 4,
+    "l": 3,
     "p": 0,
-    "risked": 7.5,
-    "pl": 0.403
+    "risked": 11.5,
+    "pl": 0.727
    },
    "League: NBA": {
     "n": 4,
@@ -2631,12 +2645,12 @@
     "pl": -0.888
    },
    "Market: ML": {
-    "n": 3,
-    "w": 2,
-    "l": 1,
+    "n": 5,
+    "w": 3,
+    "l": 2,
     "p": 0,
-    "risked": 3.5,
-    "pl": 0.127
+    "risked": 6.5,
+    "pl": -0.501
    },
    "Signal: record edge": {
     "n": 8,
@@ -2671,23 +2685,146 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.091
+    "risked": 3.0,
+    "pl": 0.786
    },
    "Odds: big fav (-175 to -150)": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
+    "n": 3,
+    "w": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 4.0,
+    "pl": -1.628
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-13",
+    "text": "Note to the family: Graded 5: 3-2-0, +2.33u. Trusting home teams less now (weight -0.014 -> -0.066). Cold spot: Signal: steam (line moved our way) (11-18, -13.3u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 2.33,
+      "picks": [
+       {
+        "pick": "Las Vegas Raiders -7.5",
+        "price": 205,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Los Angeles Chargers 41, Las Vegas Raiders 18"
+       },
+       {
+        "pick": "Cleveland Browns -7.5",
+        "price": 200,
+        "units": 1.5,
+        "result": "win",
+        "pl": 3.0,
+        "final": "Atlanta Falcons 13, Cleveland Browns 27"
+       },
+       {
+        "pick": "San Francisco 49ers -5.5",
+        "price": -105,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.95,
+        "final": "Los Angeles Rams 12, San Francisco 49ers 27"
+       },
+       {
+        "pick": "Maryland Eastern Shore Hawks +13.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "American University Eagles 75, Maryland Eastern Shore Hawks 42"
+       },
+       {
+        "pick": "Abilene Christian Wildcats +12.5",
+        "price": -114,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.88,
+        "final": "Abilene Christian Wildcats 96, Utah Utes 100"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0136,
+      "new": -0.0658,
+      "n": 5,
+      "w": 3,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.274,
+      "new": 0.2502,
+      "n": 5,
+      "w": 3,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3546,
+      "new": 0.3427,
+      "n": 5,
+      "w": 3,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.79,
+      "before": 0.99,
+      "after": 1.087
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 13,
+      "l": 15,
+      "p": 0,
+      "pl": -6.41,
+      "before": 0.773,
+      "after": 0.808
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 17,
+      "p": 0,
+      "pl": -8.61,
+      "before": 0.728,
+      "after": 0.761
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 11,
+      "l": 18,
+      "pl": -13.3
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "Note to the family: Graded 5: 1-4-0, -3.59u. Trusting team records less now (weight +0.414 -> +0.355). Cold spot: Signal: steam (line moved our way) (9-16, -12.6u). Sizing it down.",
@@ -3603,7 +3740,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 35,
+  "graded": 40,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -3663,27 +3800,27 @@
    {
     "date": "2026-12-13",
     "w": {
-     "move": 0.27398,
-     "rec": 0.35462,
-     "dog": -0.23625,
-     "home": -0.01361,
-     "over": -0.00815,
+     "move": 0.25019,
+     "rec": 0.34271,
+     "dog": -0.23545,
+     "home": -0.06581,
+     "over": -0.0081,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-13T14:54:59.284187+00:00",
+ "updated": "2026-12-14T02:07:13.554751+00:00",
  "summary": {
-  "wins": 10,
-  "losses": 18,
+  "wins": 13,
+  "losses": 20,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -11.7,
-  "risked": 35.5,
-  "roi": -0.3296,
-  "win_pct": 0.3571
+  "pending": 0,
+  "units": -9.37,
+  "risked": 41.5,
+  "roi": -0.2258,
+  "win_pct": 0.3939
  },
  "preseason": [
   {
@@ -4123,18 +4260,18 @@
   "status": "active",
   "target": 20,
   "skipped": [],
-  "graded": 8,
+  "graded": 10,
   "alt": {
-   "w": 2,
-   "l": 6,
+   "w": 3,
+   "l": 7,
    "p": 0,
-   "units": -4.6
+   "units": -3.1
   },
   "original": {
-   "w": 2,
-   "l": 6,
+   "w": 3,
+   "l": 7,
    "p": 0,
-   "units": -7.254
+   "units": -7.882
   },
   "series": [
    {
@@ -4184,9 +4321,21 @@
     "date": "2026-12-11",
     "alt": -4.6,
     "original": -7.254
+   },
+   {
+    "id": "joey-2026-12-13-401873110-SPREAD-home",
+    "date": "2026-12-13",
+    "alt": -1.6,
+    "original": -6.382
+   },
+   {
+    "id": "joey-2026-12-13-401873118-SPREAD-home",
+    "date": "2026-12-13",
+    "alt": -3.1,
+    "original": -7.882
    }
   ],
-  "pending": 2,
+  "pending": 0,
   "started": "2026-12-08"
  }
 }

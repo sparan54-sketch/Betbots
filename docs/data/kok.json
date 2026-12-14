@@ -1689,15 +1689,17 @@
    "id": "kok-2026-12-13-401918732-ML-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Detroit Mercy Titans ML +218 (31.4% implied, 29.7% no-vig). Records say Detroit Mercy Titans is undervalued by ~28.5%. My number: 34.1% to cash, EV +8.5% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). Don't be jealous when it hits."
+   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Detroit Mercy Titans ML +218 (31.4% implied, 29.7% no-vig). Records say Detroit Mercy Titans is undervalued by ~28.5%. My number: 34.1% to cash, EV +8.5% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). Don't be jealous when it hits.",
+   "final": "St. Thomas Tommies 71, Detroit Mercy Titans 61",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401919688",
@@ -1745,15 +1747,17 @@
    "id": "kok-2026-12-13-401919688-SPREAD-away",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Evansville Purple Aces +52.5 -110 (52.4% implied, 50.0% no-vig). Opened +45.5 -110; market has shifted 21.0% away from this side. My number: 57.2% to cash, EV +9.3% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). Don't be jealous when it hits."
+   "reasoning": "Pour the ros\u00e9, here's the tea. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Evansville Purple Aces +52.5 -110 (52.4% implied, 50.0% no-vig). Opened +45.5 -110; market has shifted 21.0% away from this side. My number: 57.2% to cash, EV +9.3% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). Don't be jealous when it hits.",
+   "final": "Evansville Purple Aces 40, Illinois Fighting Illini 91",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401923186",
@@ -1802,15 +1806,17 @@
    "id": "kok-2026-12-13-401923186-SPREAD-away",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Sweetie, I have NOTES. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Bowling Green Falcons +47.5 -110 (52.4% implied, 50.0% no-vig). Opened +42.5 -110; market has shifted 15.0% away from this side. My number: 56.8% to cash, EV +8.5% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). And that's on period."
+   "reasoning": "Sweetie, I have NOTES. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Bowling Green Falcons +47.5 -110 (52.4% implied, 50.0% no-vig). Opened +42.5 -110; market has shifted 15.0% away from this side. My number: 56.8% to cash, EV +8.5% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). And that's on period.",
+   "final": "Bowling Green Falcons 58, Notre Dame Fighting Irish 103",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401918907",
@@ -1858,15 +1864,17 @@
    "id": "kok-2026-12-13-401918907-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Grab your fan, it's getting hot. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Oregon State Beavers +9.5 -110 (52.4% implied, 50.0% no-vig). Opened +7.5 -110; market has shifted 6.0% away from this side. Records say Oregon State Beavers is undervalued by ~18.9%. My number: 56.6% to cash, EV +8.0% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). Serve."
+   "reasoning": "Grab your fan, it's getting hot. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Oregon State Beavers +9.5 -110 (52.4% implied, 50.0% no-vig). Opened +7.5 -110; market has shifted 6.0% away from this side. Records say Oregon State Beavers is undervalued by ~18.9%. My number: 56.6% to cash, EV +8.0% per unit. Memory: NCAAW plays are 6-21-0, -12.3u (sizing x0.35). Serve.",
+   "final": "Oregon Ducks 72, Oregon State Beavers 74",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401892923",
@@ -1918,14 +1926,16 @@
    "id": "kok-2026-12-13-401892923-SHOTS-over",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.917,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Kok Bot has spoken. Provorov shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Ivan Provorov Over 1.5 shots -109 (52.1% implied, 49.0% no-vig). My number: 49.7% to cash, EV -4.8% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab."
+   "reasoning": "Kok Bot has spoken. Provorov shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Ivan Provorov Over 1.5 shots -109 (52.1% implied, 49.0% no-vig). My number: 49.7% to cash, EV -4.8% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab.",
+   "final": "Ivan Provorov: 4 shots on goal",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   }
  ],
  "brain": {
@@ -1938,12 +1948,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.32428,
-   "rec": 0.21609,
-   "dog": -0.07731,
-   "home": 0.01402,
-   "over": 0.02799,
-   "long": 0.07121
+   "move": -0.43043,
+   "rec": 0.21341,
+   "dog": -0.09658,
+   "home": -0.03159,
+   "over": 0.02823,
+   "long": 0.07133
   },
   "segments": {
    "League: NCAAB": {
@@ -1955,12 +1965,12 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 22,
+    "n": 23,
     "w": 6,
-    "l": 16,
+    "l": 17,
     "p": 0,
-    "risked": 29.0,
-    "pl": -11.465
+    "risked": 30.0,
+    "pl": -12.465
    },
    "Odds: short dog (+100 to +199)": {
     "n": 13,
@@ -1971,12 +1981,12 @@
     "pl": -3.225
    },
    "Signal: fade (line moved against)": {
-    "n": 7,
-    "w": 1,
+    "n": 10,
+    "w": 4,
     "l": 6,
     "p": 0,
-    "risked": 11.5,
-    "pl": -7.525
+    "risked": 14.5,
+    "pl": -4.798
    },
    "League: NFL": {
     "n": 4,
@@ -1987,28 +1997,28 @@
     "pl": -3.525
    },
    "Odds: dog (+200 to +399)": {
-    "n": 10,
+    "n": 11,
     "w": 2,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 15.0,
-    "pl": -8.74
+    "risked": 16.0,
+    "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 22,
+    "n": 23,
     "w": 6,
-    "l": 16,
+    "l": 17,
     "p": 0,
-    "risked": 24.5,
-    "pl": -9.264
+    "risked": 25.5,
+    "pl": -10.264
    },
    "League: NCAAW": {
-    "n": 27,
-    "w": 6,
-    "l": 21,
+    "n": 31,
+    "w": 9,
+    "l": 22,
     "p": 0,
-    "risked": 27.5,
-    "pl": -12.264
+    "risked": 31.5,
+    "pl": -10.537
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2019,20 +2029,20 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 10,
-    "w": 1,
+    "n": 13,
+    "w": 4,
     "l": 9,
     "p": 0,
-    "risked": 10.0,
-    "pl": -8.324
+    "risked": 13.0,
+    "pl": -5.597
    },
    "Odds: fav (-149 to -101)": {
-    "n": 9,
-    "w": 1,
+    "n": 12,
+    "w": 4,
     "l": 8,
     "p": 0,
-    "risked": 9.0,
-    "pl": -7.324
+    "risked": 12.0,
+    "pl": -4.597
    },
    "Signal: no strong signal": {
     "n": 5,
@@ -2059,31 +2069,184 @@
     "pl": -2.0
    },
    "Market: NHL player shots": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.083
    },
    "NHL shots: Over": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.083
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.083
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-13",
+    "text": "Dear diary: Graded 5: 4-1-0, +2.64u. Trusting line movement less now (weight -0.324 -> -0.430). Cold spot: Market: ML (6-17, -12.5u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 4,
+      "l": 1,
+      "p": 0,
+      "pl": 2.64,
+      "picks": [
+       {
+        "pick": "Detroit Mercy Titans ML",
+        "price": 218,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "St. Thomas Tommies 71, Detroit Mercy Titans 61"
+       },
+       {
+        "pick": "Evansville Purple Aces +52.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Evansville Purple Aces 40, Illinois Fighting Illini 91"
+       },
+       {
+        "pick": "Bowling Green Falcons +47.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Bowling Green Falcons 58, Notre Dame Fighting Irish 103"
+       },
+       {
+        "pick": "Oregon State Beavers +9.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Oregon Ducks 72, Oregon State Beavers 74"
+       },
+       {
+        "pick": "Ivan Provorov Over 1.5 shots",
+        "price": -109,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.92,
+        "final": "Ivan Provorov: 4 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.3243,
+      "new": -0.4304,
+      "n": 3,
+      "w": 3,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.014,
+      "new": -0.0316,
+      "n": 4,
+      "w": 3,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0773,
+      "new": -0.0966,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2161,
+      "new": 0.2134,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -4.8,
+      "before": 0.607,
+      "after": 0.748
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 8,
+      "p": 0,
+      "pl": -4.6,
+      "before": 0.607,
+      "after": 0.736
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.08,
+      "before": 0.884,
+      "after": 0.991
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots: Over",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.08,
+      "before": 0.884,
+      "after": 0.991
+     },
+     {
+      "kind": "segment",
+      "key": "Market: NHL player shots",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.08,
+      "before": 0.884,
+      "after": 0.991
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 6,
+      "l": 17,
+      "pl": -12.46
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "Dear diary: Graded 5: 0-5-0, -5.00u. Trusting home teams less now (weight +0.099 -> +0.014). Cold spot: League: NCAAW (6-21, -12.3u). Sizing it down.",
@@ -2973,7 +3136,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 34,
+  "graded": 38,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -3033,27 +3196,27 @@
    {
     "date": "2026-12-13",
     "w": {
-     "move": -0.32428,
-     "rec": 0.21609,
-     "dog": -0.07731,
-     "home": 0.01402,
-     "over": 0.02799,
-     "long": 0.07121
+     "move": -0.43043,
+     "rec": 0.21341,
+     "dog": -0.09658,
+     "home": -0.03159,
+     "over": 0.02823,
+     "long": 0.07133
     }
    }
   ]
  },
- "updated": "2026-12-13T14:54:59.284187+00:00",
+ "updated": "2026-12-14T02:07:13.554751+00:00",
  "summary": {
-  "wins": 6,
-  "losses": 22,
+  "wins": 10,
+  "losses": 23,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -13.26,
-  "risked": 28.5,
-  "roi": -0.4653,
-  "win_pct": 0.2143
+  "pending": 0,
+  "units": -10.62,
+  "risked": 33.5,
+  "roi": -0.317,
+  "win_pct": 0.303
  },
  "preseason": [
   {

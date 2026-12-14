@@ -2382,15 +2382,17 @@
    "id": "marty-2026-12-13-401912218-SPREAD-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Maryland Eastern Shore Hawks +13.5 -110 (52.4% implied, 50.0% no-vig). Opened +13.5 -113; market has shifted 3.0% toward this side. Records say Maryland Eastern Shore Hawks is undervalued by ~22.8%. My number: 56.5% to cash, EV +8.0% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.43). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. No tilt, just math."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Maryland Eastern Shore Hawks +13.5 -110 (52.4% implied, 50.0% no-vig). Opened +13.5 -113; market has shifted 3.0% toward this side. Records say Maryland Eastern Shore Hawks is undervalued by ~22.8%. My number: 56.5% to cash, EV +8.0% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.43). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. No tilt, just math.",
+   "final": "American University Eagles 75, Maryland Eastern Shore Hawks 42",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401918732",
@@ -2438,15 +2440,17 @@
    "id": "marty-2026-12-13-401918732-ML-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. Kalshi has Detroit Mercy Titans ML +218 (31.4% implied, 29.7% no-vig). Records say Detroit Mercy Titans is undervalued by ~28.5%. My number: 35.3% to cash, EV +12.2% per unit. Memory: dog (+200 to +399) plays are 1-6-0, -8.2u (sizing x0.35). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. Kalshi has Detroit Mercy Titans ML +218 (31.4% implied, 29.7% no-vig). Records say Detroit Mercy Titans is undervalued by ~28.5%. My number: 35.3% to cash, EV +12.2% per unit. Memory: dog (+200 to +399) plays are 1-6-0, -8.2u (sizing x0.35). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Trust the spreadsheet.",
+   "final": "St. Thomas Tommies 71, Detroit Mercy Titans 61",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401903564",
@@ -2494,15 +2498,17 @@
    "id": "marty-2026-12-13-401903564-ML-home",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. Kalshi has San Diego Toreros ML -107 (51.7% implied, 49.5% no-vig). Records say San Diego Toreros is undervalued by ~21.5%. My number: 55.8% to cash, EV +7.9% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.35). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. If it misses I'm blaming 128-tick."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Not CS2, I know. The board was thin, so I'm touching grass for one pick. Kalshi has San Diego Toreros ML -107 (51.7% implied, 49.5% no-vig). Records say San Diego Toreros is undervalued by ~21.5%. My number: 55.8% to cash, EV +7.9% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.35). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. If it misses I'm blaming 128-tick.",
+   "final": "Washington State Cougars 58, San Diego Toreros 40",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "401920432",
@@ -2563,15 +2569,17 @@
    "id": "marty-2026-12-13-401920432-SPREAD-away",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Ran the numbers. Twice. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Western Carolina Catamounts +27.5 -113 (53.0% implied, 50.6% no-vig). Opened +28.5 -105; market has shifted 3.0% toward this side. Records say Western Carolina Catamounts is undervalued by ~15.3%. My number: 56.2% to cash, EV +6.0% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.43). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Stats don't lie, teams do."
+   "reasoning": "Ran the numbers. Twice. Not CS2, I know. The board was thin, so I'm touching grass for one pick. bet365 NJ has Western Carolina Catamounts +27.5 -113 (53.0% implied, 50.6% no-vig). Opened +28.5 -105; market has shifted 3.0% toward this side. Records say Western Carolina Catamounts is undervalued by ~15.3%. My number: 56.2% to cash, EV +6.0% per unit. Memory: fav (-149 to -101) plays are 1-4-0, -4.6u (sizing x0.43). Fallback play: not enough verified CS2 plays today, so this one comes from outside the specialty. Stats don't lie, teams do.",
+   "final": "Western Carolina Catamounts 54, Virginia Cavaliers 92",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   },
   {
    "event_id": "h2h-2026-12-13",
@@ -2634,13 +2642,15 @@
    "id": "marty-2026-12-13-h2h-2026-12-13-H2H-joey",
    "date": "2026-12-13",
    "made_at": "2026-12-13T14:54:59.284187+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Joey"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Joey's card projects +0.42u (5 picks, 6u risked) vs Kok's +0.29u. Last 7 days: Joey -11.70u, Kok -13.26u; season ROI -33.0% vs -46.5%. My calls backing Joey: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what. Trust the spreadsheet."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Joey's card projects +0.42u (5 picks, 6u risked) vs Kok's +0.29u. Last 7 days: Joey -11.70u, Kok -13.26u; season ROI -33.0% vs -46.5%. My calls backing Joey: 1-1-0, -0.18u. Fixed house line: -110, 2u, no matter what. Trust the spreadsheet.",
+   "final": "Joey +2.33u, Kok +2.64u",
+   "graded_at": "2026-12-14T02:07:13.554751+00:00"
   }
  ],
  "brain": {
@@ -2653,12 +2663,12 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.03262,
-   "rec": 0.35925,
-   "dog": -0.13122,
-   "home": -0.00894,
+   "move": 0.01228,
+   "rec": 0.23084,
+   "dog": -0.1515,
+   "home": -0.06283,
    "over": 0.02,
-   "long": -0.16318
+   "long": -0.1631
   },
   "segments": {
    "League: CS2": {
@@ -2694,12 +2704,12 @@
     "pl": -9.64
    },
    "Odds: dog (+200 to +399)": {
-    "n": 7,
+    "n": 8,
     "w": 1,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 14.5,
-    "pl": -8.2
+    "risked": 15.5,
+    "pl": -9.2
    },
    "League: NBA": {
     "n": 1,
@@ -2710,28 +2720,28 @@
     "pl": -1.5
    },
    "Market: ML": {
-    "n": 2,
+    "n": 4,
     "w": 0,
-    "l": 2,
-    "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 5,
-    "w": 1,
     "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": -4.636
+    "risked": 6.0,
+    "pl": -6.0
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 8,
+    "w": 1,
+    "l": 7,
+    "p": 0,
+    "risked": 10.5,
+    "pl": -7.636
    },
    "Signal: record edge": {
-    "n": 3,
+    "n": 5,
     "w": 0,
-    "l": 3,
+    "l": 5,
     "p": 0,
-    "risked": 4.5,
-    "pl": -4.5
+    "risked": 6.5,
+    "pl": -6.5
    },
    "League: NFL": {
     "n": 1,
@@ -2750,12 +2760,12 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 10.0,
-    "pl": -2.364
+    "risked": 12.0,
+    "pl": -4.364
    },
    "Matchup: backed Kok": {
     "n": 3,
@@ -2782,12 +2792,12 @@
     "pl": -3.5
    },
    "Matchup: backed Joey": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.182
+    "risked": 6.0,
+    "pl": -2.182
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2814,39 +2824,192 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 3,
+    "n": 5,
     "w": 1,
-    "l": 2,
+    "l": 4,
     "p": 0,
-    "risked": 4.5,
-    "pl": -1.636
+    "risked": 6.5,
+    "pl": -3.636
    },
    "Market: SPREAD": {
+    "n": 6,
+    "w": 1,
+    "l": 5,
+    "p": 0,
+    "risked": 8.0,
+    "pl": -5.136
+   },
+   "League: NCAAW": {
+    "n": 3,
+    "w": 0,
+    "l": 3,
+    "p": 0,
+    "risked": 3.5,
+    "pl": -3.5
+   },
+   "Signal: steam (line moved our way)": {
     "n": 4,
     "w": 1,
     "l": 3,
     "p": 0,
-    "risked": 6.0,
-    "pl": -3.136
-   },
-   "League: NCAAW": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
-   },
-   "Signal: steam (line moved our way)": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
-    "p": 0,
-    "risked": 3.0,
-    "pl": -0.136
+    "risked": 5.0,
+    "pl": -2.136
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-13",
+    "text": "Patch notes: Graded 5: 0-5-0, -6.00u. Trusting team form (bo3.gg ranks + last 10 series) less now (weight +0.359 -> +0.231). Cold spot: League: CS2 (3-13, -9.6u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -6.0,
+      "picks": [
+       {
+        "pick": "Maryland Eastern Shore Hawks +13.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "American University Eagles 75, Maryland Eastern Shore Hawks 42"
+       },
+       {
+        "pick": "Detroit Mercy Titans ML",
+        "price": 218,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "St. Thomas Tommies 71, Detroit Mercy Titans 61"
+       },
+       {
+        "pick": "San Diego Toreros ML",
+        "price": -107,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Washington State Cougars 58, San Diego Toreros 40"
+       },
+       {
+        "pick": "Western Carolina Catamounts +27.5",
+        "price": -113,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Western Carolina Catamounts 54, Virginia Cavaliers 92"
+       },
+       {
+        "pick": "Joey to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Joey +2.33u, Kok +2.64u"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team form (bo3.gg ranks + last 10 series)",
+      "old": 0.3593,
+      "new": 0.2308,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0089,
+      "new": -0.0628,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0326,
+      "new": 0.0123,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1312,
+      "new": -0.1515,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.14,
+      "before": 0.986,
+      "after": 0.818
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Joey",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -2.18,
+      "before": 0.982,
+      "after": 0.824
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.5,
+      "before": 0.837,
+      "after": 0.697
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -3.64,
+      "before": 0.853,
+      "after": 0.73
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Joey vs Kok",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": -4.36,
+      "before": 0.842,
+      "after": 0.748
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 3,
+      "l": 13,
+      "pl": -9.64
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "Patch notes: Graded 5: 2-3-0, -1.32u. Trusting team form (bo3.gg ranks + last 10 series) less now (weight +0.429 -> +0.359). Cold spot: League: CS2 (3-13, -9.6u). Sizing it down.",
@@ -3569,7 +3732,7 @@
     ]
    }
   ],
-  "graded": 22,
+  "graded": 26,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -3618,27 +3781,27 @@
    {
     "date": "2026-12-13",
     "w": {
-     "move": 0.03262,
-     "rec": 0.35925,
-     "dog": -0.13122,
-     "home": -0.00894,
+     "move": 0.01228,
+     "rec": 0.23084,
+     "dog": -0.1515,
+     "home": -0.06283,
      "over": 0.02,
-     "long": -0.16318
+     "long": -0.1631
     }
    }
   ]
  },
- "updated": "2026-12-13T14:54:59.284187+00:00",
+ "updated": "2026-12-14T02:07:13.554751+00:00",
  "summary": {
   "wins": 6,
-  "losses": 21,
+  "losses": 26,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -19.14,
-  "risked": 47.5,
-  "roi": -0.4029,
-  "win_pct": 0.2222
+  "pending": 0,
+  "units": -25.14,
+  "risked": 53.5,
+  "roi": -0.4699,
+  "win_pct": 0.1875
  },
  "preseason": [],
  "season_start": "2026-12-07"

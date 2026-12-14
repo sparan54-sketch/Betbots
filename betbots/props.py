@@ -65,13 +65,13 @@ def same_player(a, b):
     return len(pa) >= 2 and len(pb) >= 2 and pa[-1] == pb[-1] and (pa[0].startswith(pb[0]) or pb[0].startswith(pa[0]))
 
 
-def quotes(odds):
-    """{player: {book: {point: {'over': price, 'under': price}}}} from one event's odds."""
+def quotes(odds, market=MARKET):
+    """{player: {book: {point: {'over': price, 'under': price}}}} for one prop market from one event's odds."""
     out = {}
     for bm in odds.get("bookmakers") or []:
         book = bm.get("title") or bm.get("key") or ""
         for m in bm.get("markets") or []:
-            if m.get("key") != MARKET:
+            if m.get("key") != market:
                 continue
             for o in m.get("outcomes") or []:
                 side, player, pt, price = (o.get("name") or "").lower(), o.get("description"), o.get("point"), o.get("price")

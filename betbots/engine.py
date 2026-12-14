@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bo3, duel, espn, pricing, props
+from . import altlines, bo3, duel, espn, joeyprops, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -44,7 +44,7 @@ def save(bot, st, data_dir, now):
     st.pop("_mix", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
-    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note"):
+    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
@@ -94,6 +94,8 @@ def fetch_result(p):
         return bo3.result(p)
     if p.get("market") == "SHOTS":   # Kok's NHL shots props: the player's shots on goal from ESPN's box score
         return props.result(p)
+    if p.get("market") == "PROP":    # Joey's player prop of the day: the player's stat from ESPN's box score
+        return joeyprops.result(p)
     return espn.result(p["league"], p["event_id"])
 
 
@@ -366,7 +368,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "player", "house"):
+                  "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -404,6 +406,8 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
         st["_equalized"] = len(chosen[slug]) > n
         card = BOTS[slug].cut(chosen[slug], n)
         if slug == "joey" and card and not any(g.get("historical") for g in games):
+            # one pick a day is his player prop (the one he thinks is likeliest to hit), then the alt-line trial
+            card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now)
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
         if st.get("_mix") is not None:
@@ -493,6 +497,8 @@ def announcement(bot, picks, st):
                      + (f", {wc} wildcard" if wc else "") + (f", {hh} Joey-vs-Kok call" if hh else "") + "._")
         if st.get("_cs2_note"):
             lines.append(f"_{st['_cs2_note']}_")
+    if st.get("_prop_note"):
+        lines.append(f"_{st['_prop_note']}_")
     if st.get("_alt_note"):
         lines.append(f"_{st['_alt_note']}_")
     kok_notes = (st.get("_mix") or {}).get("notes")

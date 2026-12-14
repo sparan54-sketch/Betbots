@@ -25,6 +25,15 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 **Equal cards:** all four bots always post the same number of picks. Marty's count includes his
 call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
 
+**Joey's player prop of the day** (from Dec 15, 2026): one of Joey's picks each day is a player prop, the one he
+thinks is most likely to hit. After his card is cut to the equal-cards size, his lowest-ranked pick is replaced by
+the prop with the highest model chance to cash, inside his -175..+1000 range, from a game not already on his card.
+Markets: NBA points, rebounds and assists; NFL passing, rushing and receiving yards; NHL shots on goal (main line per
+player, priced from The Odds API like Kok's props). Graded from ESPN's box score; a player who doesn't play voids it.
+Props have their own memory segments ("Market: player props") and don't move his signal weights. Reads cost 1
+credit per market per game, with a 6-credit daily cap; below 50 credits left, or when no props are posted yet, there
+is no prop that day and his card stays as it was (the post says why). The alt-line trial never touches the prop.
+
 **Kok's nightly card** (from Dec 11, 2026):
 
 - **5 NCAAW + 2 NHL player shots props.** The props are a fixed part of every card, priced from The Odds API

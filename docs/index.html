@@ -63,6 +63,7 @@
   .wctag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #2bd9fe; color: #04121a; vertical-align: middle; }
   .fbtag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #ff4fa3; color: #fff; vertical-align: middle; }
   .altfrom { display: block; font: 500 11px/1.3 Inter, sans-serif; letter-spacing: 0; text-transform: none; opacity: .78; margin-top: 2px; white-space: normal; overflow-wrap: anywhere; text-shadow: none; }
+  .alttag.proptag { background: #7a3fd0; }
   .alttag { display: inline-block; font: 700 9px Inter, sans-serif; letter-spacing: .6px; text-transform: uppercase; padding: 1px 5px; border-radius: 999px; background: #1b6fd1; color: #fff; vertical-align: 2px; font-style: normal; }
   .alt-trial .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
   .alt-trial .vs > div { border: 1px solid currentColor; border-color: rgba(127,127,127,.3); border-radius: 10px; padding: 10px; }
@@ -952,7 +953,7 @@ const fbTag = (p, k) => p.fallback && k !== "kok" ? ' <small class="fbtag">fallb
 // priced on Kalshi (women's college games no sportsbook has a line on)
 // Joey's alt-line trial: the pick shown is the alt line actually bet; the line it moved off is always visible under it
 const altFrom = p => p.alt ? `<small class="altfrom">from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}${p.alt.original.book ? ` (${esc(p.alt.original.book)})` : ""}</small>` : "";
-const altTag = p => p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>${altFrom(p)}` : "";
+const altTag = p => (p.prop_of_day ? ` <small class="alttag proptag" title="Joey's player prop of the day: the one he thinks is most likely to hit">PROP</small>` : "") + (p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>${altFrom(p)}` : "");
 const kxTag = p => p.book === "Kalshi" ? ' <small class="kxtag" title="Priced on Kalshi (exchange price, fee included)">Kalshi</small>' : "";
 function pickCard(p, k) {
   return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>

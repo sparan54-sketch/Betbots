@@ -4,7 +4,7 @@
   "name": "Joey Chestnut Bot",
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
-  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. Alt-line trial: each day his three best-ranked picks with a +200 alt line are moved to that alt line (same stake), and the original lines are tracked alongside until at least 20 have been graded.",
+  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Alt-line trial: each day his three best-ranked picks with a +200 alt line are moved to that alt line (same stake), and the original lines are tracked alongside until at least 20 have been graded.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [

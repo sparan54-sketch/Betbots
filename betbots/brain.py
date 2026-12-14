@@ -67,6 +67,9 @@ def segment_keys(cand):
     if cand.get("market") == "SHOTS":  # Kok's NHL shots props: their own memory, apart from NCAAW
         return ["Market: NHL player shots", f"NHL shots: {'Over' if cand['side'] == 'over' else 'Under'}",
                 f"NHL shots odds: {cand['bucket']}"]
+    if cand.get("market") == "PROP":  # Joey's player prop of the day: its own memory
+        return ["Market: player props", f"Prop: {cand['league']} {(cand.get('prop') or {}).get('label', 'prop')}",
+                f"Prop odds: {cand['bucket']}"]
     if cand.get("league") == "CS2":
         return [
             "League: CS2",
@@ -122,9 +125,10 @@ def learn(brain, pick):
         s[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
         s["risked"] = round(s["risked"] + pick["units"], 3)
         s["pl"] = round(s["pl"] + pick["pl"], 3)
-    if res == "push" or pick.get("market") in ("H2H", "SHOTS"):
+    if res == "push" or pick.get("market") in ("H2H", "SHOTS", "PROP"):
         # the matchup call carries no betting features, and Kok's NHL shots props learn only in their own
-        # memory segments, so they never move the weights he uses for women's college basketball
+        # memory segments, so they never move the weights he uses for women's college basketball (Joey's player
+        # prop of the day likewise learns only in its own segments)
         return
     y = 1.0 if res == "win" else 0.0
     p = model_prob(brain, pick)

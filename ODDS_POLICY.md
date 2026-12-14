@@ -145,6 +145,27 @@ Action Network quotes under the rules above.
 - **Memory:** props learn only in their own segments (`Market: NHL player shots`, `NHL shots: Over/Under`,
   `NHL shots odds: <bucket>`); they don't move the signal weights Kok uses for NCAAW.
 
+## Joey's player prop of the day
+
+- **Card:** from Dec 15, 2026, one of Joey's picks each day is a player prop: the one he believes is most likely to
+  hit. After the equal-cards cut, his lowest-ranked pick is replaced by the prop with his highest model probability
+  to cash (ties: higher EV). Same card size, so equal cards hold. Never from a game already on his card or already bet.
+- **Markets:** NBA `player_points`, `player_rebounds`, `player_assists`; NFL `player_pass_yds`, `player_rush_yds`,
+  `player_reception_yds`; NHL `player_shots_on_goal` (the same read as Kok's props).
+- **Price source:** The Odds API, event by event, region `us`, key from `ODDS_API_KEY` in the `x-api-key` header.
+  Per player, the main line is the point most books post with both sides; bet365 or Stake when either posts it,
+  otherwise the best price at that line. Fair probability is that book's over/under at that line with the vig
+  removed. The price recorded must be inside Joey's -175..+1000 range.
+- **Credits:** 1 credit per market per game read (an empty read costs nothing). Soonest games first, stopping at 6
+  credits a day. An NHL game Kok's props already read costs nothing more. Below 50 credits left, no reads.
+- **No verified price** (no key, API down, props not posted yet, nothing in range): no prop that day, his card stays
+  as it was, and the post says why.
+- **Grading:** the player's stat from ESPN's box score (NBA `PTS`/`REB`/`AST`; NFL passing/rushing/receiving `YDS`;
+  NHL `S`). Not in the box score or did-not-play: void. In the NFL, a player who played but has no line in that stat
+  group (no carries, no catches) counts as 0. Postponed or cancelled: void.
+- **Memory:** props learn only in their own segments (`Market: player props`, `Prop: <league> <stat>`,
+  `Prop odds: <bucket>`); they don't move Joey's signal weights. The alt-line trial only swaps game lines.
+
 ## Joey's alt-line trial
 
 - Each day, after Joey's card is made, his three highest-ranked picks that have a verified alt line at **+200 or

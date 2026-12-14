@@ -152,6 +152,9 @@ class Persona:
                          f"so this one comes from outside the specialty.")
         if r.get("wildcard"):
             facts.append("Wildcard: one of the two plays I liked most today from any sport.")
+        if r.get("prop_of_day"):
+            facts.append(f"Player prop of the day: the likeliest to hit of the {r.get('prop_pool', 'priced')} "
+                         f"player prop sides I priced today.")
         flavor = self.flavor(r, rnd)
         return f"{rnd.choice(self.intros)} {flavor} " + " ".join(facts) + f" {rnd.choice(self.outros)}"
 
@@ -166,7 +169,9 @@ class JoeyChestnut(Persona):
     tagline = "Former boss of the family. Follows the money, collects on favorites, never chases."
     style = ("Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on "
              "favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, "
-             "stakes by fractional Kelly, and cuts his sizing hard during a drawdown.")
+             "stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: "
+             "the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or "
+             "receiving yards; NHL shots on goal).")
     prior = {"move": 0.55, "rec": 0.25, "dog": -0.10, "home": 0.08, "over": 0.0, "long": -0.30}
     min_picks, max_picks, max_per_league = 5, 7, 3
     exclude_leagues = ("NCAAW",)  # Joey's board is unchanged by Kok's women's-hoops specialty
@@ -179,7 +184,7 @@ class JoeyChestnut(Persona):
     def fit(self, c):
         a = c["price"]
         f = 1.0 if a < 0 else 0.9 if a <= 150 else 0.45 if a <= 300 else 0.12
-        return f * {"ML": 1.0, "SPREAD": 1.0, "TOTAL": 0.8}[c["market"]]
+        return f * {"ML": 1.0, "SPREAD": 1.0, "TOTAL": 0.8}.get(c["market"], 1.0)
 
     def stake(self, c, prob, ev, mult, recent):
         kelly = max(0.0, ev / profit_per_unit(c["price"]))
@@ -191,6 +196,10 @@ class JoeyChestnut(Persona):
         return max(1.0, min(3.0, round(u * 2) / 2))
 
     def flavor(self, r, rnd):
+        if r.get("market") == "PROP":
+            name = r["player"].split()[-1]
+            return rnd.choice([f"Prop of the day. Out of every player prop on the board, {name} is the one I trust most.",
+                               f"Every day the family takes one player prop, the surest thing on the board. Today it's {name}."])
         if r["features"]["move"] >= 0.3:
             return rnd.choice(["The smart money already came through. We follow the money, we don't fight it.",
                                "Somebody important moved this number. I respect that."])

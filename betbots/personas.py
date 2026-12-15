@@ -23,8 +23,8 @@ GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and 
   blind in the other.
 
 WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: player props on the heaviest rostered player in each game,
-  plus a daily prop on a Philadelphia-college grad and one on a Russian-born NHL player. A daily opening-tip pick joins
-  once a book we read prices the tip. Tops up with the big side (the team with the heavier big man) when props run thin.
+  plus a daily prop on a Philadelphia-college grad, one on a Russian-born NHL player and an NBA first-basket scorer.
+  Tops up with the big side (the team with the heavier big man) when props run thin.
 """
 import math
 import random
@@ -917,12 +917,12 @@ class WeLikeBigBoys(Persona):
     name = "We Like Big Boys Bot"
     nickname = "The Yokozuna"
     tagline = ("Sumo-loving props man who bets on the biggest body in the building. Every day he backs a Philly-college "
-               "grad and a Russian hockey player too, and he'll take the opening tip the day a book prices it.")
+               "grad, a Russian hockey player and a first-basket scorer too.")
     style = ("Player props on the heaviest rostered player: in each NBA, NFL and NHL game he reads, the heaviest player on "
              "either roster with a prop posted (weights from ESPN rosters). Every day one pick is a prop on a graduate of a "
              "Philadelphia university (Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel) and one is a prop on a "
-             "Russian-born NHL player. One pick will be an opening-tip winner once a book we read prices the tip; none does "
-             "yet, so for now that pick is skipped. When too few props are priced he tops up with the big side: the team "
+             "Russian-born NHL player, and one is an NBA first-basket scorer (size counts: big men win tips and score at the "
+             "rim). When too few props are priced he tops up with the big side: the team "
              "whose heaviest player outweighs the other team's. Past those rules he learns from his results like every bot: "
              "how much weight to give size, the Philly grads and the Russians, and which props cash.")
     prior = {"move": 0.05, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.05, "long": 0.0,
@@ -930,7 +930,7 @@ class WeLikeBigBoys(Persona):
     feature_names = {"heavy": "the bigger the better", "philly": "Philly-college grads", "russian": "Russian hockey players"}
     min_picks, max_picks, max_per_league = 5, 7, 4
     lesson_prefix = "Dojo notes:"
-    TAGS = {"philly grad": "Philly grad", "russian": "Russian hockey"}
+    TAGS = {"philly grad": "Philly grad", "russian": "Russian hockey", "first basket": "First basket"}
     intros = ["Ladies and gentlemen, the heavyweights have entered the ring.", "Clear the dohyo, the big boys are here.",
               "Weigh-in's done. Here's who tipped the scale.", "Stomp the ring, throw the salt.",
               "Chanko's on the stove and the card's on the board.", "Big bodies, big bets. Let's eat."]
@@ -953,6 +953,8 @@ class WeLikeBigBoys(Persona):
             return "Philly grad"
         if r.get("tag") == "russian":
             return "Russian hockey"
+        if r.get("first_basket"):
+            return "first basket"
         if r.get("big_side"):
             return "the big side"
         if r.get("heaviest"):
@@ -967,8 +969,8 @@ class WeLikeBigBoys(Persona):
 
     def stake(self, c, prob, ev, mult, recent):
         u = (1 + max(0.0, ev) * 4 + 0.5 * c["features"].get("heavy", 0.0)) * mult ** 0.5
-        if c.get("forced"):
-            u = 1
+        if c.get("forced") or c.get("first_basket"):
+            u = 1   # first basket is a longshot: always 1u
         return max(1.0, min(3.0, round(u * 2) / 2))
 
     def _special(self, rows, flag, tag, recent, used_players, used_games):
@@ -981,16 +983,21 @@ class WeLikeBigBoys(Persona):
         return r
 
     def select(self, cands, brain, recent):
-        """His Philly-grad prop and his Russian hockey prop first, then the heaviest player's props, one per game; if
-        that's short of a full card, the big side's game lines top it up."""
+        """His Philly-grad prop, his Russian hockey prop and his first-basket pick first, then the heaviest player's
+        props, one per game; if that's short of a full card, the big side's game lines top it up."""
         rows = self.evaluate(cands, brain)
-        prop_rows = [r for r in rows if r["market"] == "PROP"]
+        prop_rows = [r for r in rows if r["market"] == "PROP" and not r.get("first_basket")]
         specials = []   # (why one is missing goes in the card note: bigboys.special_notes)
         for flag, tag in (("school", "philly grad"), ("birthplace", "russian")):
             r = self._special(prop_rows, flag, tag, recent, {x["player"] for x in specials},
                               {x["event_id"] for x in specials})
             if r:
                 specials.append(r)
+        # first basket: his favorite of the priced players (it may share a game with another special: different bet)
+        fb = self._special([r for r in rows if r.get("first_basket")], "first_basket", "first basket", recent,
+                           {x["player"] for x in specials}, set())
+        if fb:
+            specials.append(fb)
         positive = sum(1 for r in rows if r["score"] > 0)
         target = max(self.min_picks, min(self.max_picks, positive))
         main = self._fill([r for r in prop_rows if r.get("heaviest")], recent, specials, capped=False,
@@ -1025,6 +1032,10 @@ class WeLikeBigBoys(Persona):
                                      f"January.",
                                      f"From {r['birthplace']} to my card. Russian hockey players don't get pushed off "
                                      f"the puck, they get pushed onto my card."]))
+        if r.get("first_basket"):
+            lines.append(rnd.choice([f"First basket: {r['player']}. Big men win the tip and big men live at the rim.",
+                                     f"Somebody has to score first tonight. Bet on the one who takes up the most room: "
+                                     f"{name}."]))
         if r.get("weight") and r.get("market") == "PROP":
             lines.append(rnd.choice([f"{name} weighs in at {r['weight']:g} pounds" + (", the heaviest man in this game "
                                      f"with a prop on the board." if r.get("heaviest") else "."),
@@ -1049,6 +1060,12 @@ class WeLikeBigBoys(Persona):
             extra.append(f"Philly grad: played college ball at {r['school']} (ESPN roster).")
         if r.get("tag") == "russian":
             extra.append(f"Russian hockey: born in {r['birthplace']} (ESPN roster).")
+        if r.get("first_basket"):
+            pr = r.get("prop") or {}
+            extra.append(f"First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the "
+                         f"whole board ({pr.get('listed', 'every')} players listed, implied chances adding to "
+                         f"{pr.get('board_total', 0) * 100:.0f}%), the book's margin taken out in proportion. Graded on the "
+                         f"first made field goal (free throws don't count); void if he doesn't play.")
         if r.get("big_side"):
             b = r["big_side"]
             extra.append(f"Big side: {b['player']} ({b['weight']:g} lbs) vs {b['vs']} ({b['vs_weight']:g} lbs), "

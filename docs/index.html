@@ -2190,13 +2190,14 @@ function dojoScene(big) {
       <text x="0" y="-150" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="${who.length > 18 ? 9 : 11}" fill="#fde9a8">${esc(who)}</text></g>
   </svg>`;
 }
-const BB_KIND = { philly: ["PHL", "#1f4e9c"], russian: ["RUS", "#c9302c"], heavy: ["HVY", "#6b4423"], side: ["BIG", "#4b5563"], prop: ["PROP", "#5b3a8c"] };
+const BB_KIND = { philly: ["PHL", "#1f4e9c"], russian: ["RUS", "#c9302c"], first: ["1ST", "#b45309"], heavy: ["HVY", "#6b4423"], side: ["BIG", "#4b5563"], prop: ["PROP", "#5b3a8c"] };
 function bbKind(p) {
-  const k = p.tag === "philly grad" ? "philly" : p.tag === "russian" ? "russian" : p.big_side ? "side" : p.heaviest ? "heavy" : "prop";
+  const k = p.tag === "philly grad" ? "philly" : p.tag === "russian" ? "russian" : p.first_basket ? "first" : p.big_side ? "side" : p.heaviest ? "heavy" : "prop";
   return BB_KIND[k];
 }
 const BBTAGS = [["heavy", "Heaviest player", "#6b4423", p => p.heaviest && !p.tag], ["philly", "Philly grad", "#1f4e9c", p => p.tag === "philly grad"],
-  ["russian", "Russian hockey", "#c9302c", p => p.tag === "russian"], ["side", "The big side", "#4b5563", p => !!p.big_side]];
+  ["russian", "Russian hockey", "#c9302c", p => p.tag === "russian"], ["first", "First basket", "#b45309", p => !!p.first_basket],
+  ["side", "The big side", "#4b5563", p => !!p.big_side]];
 const bbtags = p => BBTAGS.filter(t => t[3](p)).map(t => `<small class="ctag" style="background:${t[2]}">${t[1]}</small>`).join(" ");
 function bbWeigh(p) {
   if (p.big_side) { const b = p.big_side; return `<div class="bm">Weigh-in: ${esc(b.player)} ${Math.round(b.weight)} lbs vs ${esc(b.vs)} ${Math.round(b.vs_weight)} lbs</div>`; }
@@ -2222,7 +2223,7 @@ function renderBigBoys() {
   const card = b && b.picks.length ? latestCard(b) : { date: "", picks: [] };
   const weighed = card.picks.filter(p => p.weight).sort((x, y) => y.weight - x.weight)[0];
   const head = `<div class="scene">${dojoScene(weighed)}<div class="scene-title"><b>The Big Boys Dojo</b><span>Home of We Like Big Boys Bot</span></div></div>`;
-  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>We Like Big Boys Bot</h2><p class="muted">${esc(b ? b.bot.style : "Player props on the heaviest rostered player in each game, plus a daily prop on a Philly-college grad and one on a Russian hockey player. The opening tip joins his card once a book we read prices it.")}</p><div class="empty">No weigh-in yet. His first card posts with the next scheduled run.</div></div></div>`; return; }
+  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>We Like Big Boys Bot</h2><p class="muted">${esc(b ? b.bot.style : "Player props on the heaviest rostered player in each game, plus a daily prop on a Philly-college grad, one on a Russian hockey player and an NBA first-basket scorer.")}</p><div class="empty">No weigh-in yet. His first card posts with the next scheduled run.</div></div></div>`; return; }
   const s = b.summary, br = b.brain, last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result);
   const notes = ((b.card_notes || {})[card.date] || []).map(n => `<div class="bbnote">${esc(n)}</div>`).join("");
   const recs = BBTAGS.map(([k, nm, col, fn]) => { const ps = b.picks.filter(fn), g = graded(ps), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
@@ -2235,7 +2236,7 @@ function renderBigBoys() {
         <div class="card"><h2>The Weigh-In</h2>
           <table class="sb ctab"><thead><tr><th>Play</th><th>W-L-P</th><th>Units</th><th>Open</th></tr></thead><tbody>
           ${recs.map(([nm, col, w, l, p, u, o]) => `<tr><td><small class="ctag" style="background:${col}">${nm}</small></td><td>${w}-${l}-${p}</td><td class="${cls(u)}">${fmtU(u)}</td><td>${o}</td></tr>`).join("")}</tbody></table>
-          <p class="muted" style="font-size:12px;margin-bottom:0">Every day: props on the heaviest player in each game, one Philly-college grad and one Russian hockey player. The big side tops up a thin props board. The opening tip joins once a book we read prices it.</p></div>
+          <p class="muted" style="font-size:12px;margin-bottom:0">Every day: props on the heaviest player in each game, one Philly-college grad, one Russian hockey player and one NBA first-basket scorer. The big side tops up a thin props board.</p></div>
       </div>
       <div class="card" style="margin-top:18px"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
         <tbody><tr class="bbr"><td class="who"><b>${esc(b.bot.name)}</b><small>${esc(b.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>

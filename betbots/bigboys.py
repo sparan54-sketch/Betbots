@@ -7,9 +7,9 @@ He loves player props on the heaviest rostered player. Every day:
   * Philly grad: one pick is a prop on a player who went to college at a Philadelphia university (Villanova, Temple,
     Penn, Saint Joseph's, La Salle or Drexel), from the college on his ESPN roster page. Penn State is not in Philly.
   * Russian hockey: one pick is a prop on a Russian-born NHL player (birthplace country on his ESPN roster page).
-  * Tip-off: one pick will be an opening-tip winner once a book we read prices one. None does today (The Odds API has
-    no tip-off market and Kalshi has no tip-off series), so each day a free Kalshi check looks for one, and the card
-    notes it's skipped until then.
+  * First basket: one pick is an NBA first-basket scorer (The Odds API `player_first_basket`, FanDuel and DraftKings
+    post it), his favorite of the priced players: size counts. Graded on the game's first made field goal in ESPN's
+    play-by-play (free throws don't count, as at the books).
 
 Prices: The Odds API, event by event, US sportsbooks: the same reads as Joey's prop of the day (NBA points, rebounds,
 assists; NFL passing, rushing, receiving yards) and Kok's NHL shots on goal, through the same functions, so a game
@@ -20,13 +20,17 @@ no key, no props that day and his card is game lines only (see below).
 If fewer props are priced than his card needs, he tops up with game lines (moneylines or spreads) on the "big side":
 the team whose heaviest rostered player outweighs the other team's.
 
+First basket prices are "Yes" only: one price per player, every starter listed. The fair chance is the player's
+implied chance divided by the sum over every player that book lists (the book's margin taken out in proportion), never
+more than the price's own implied chance. A board listing fewer than MIN_LISTED players isn't used (too incomplete to
+spread the margin over). 1 credit per NBA game, soonest first, at most FB_BUDGET credits a day.
+
 Grading: the player's stat from ESPN's box score, exactly as Joey's props (joeyprops.result). A player who doesn't
-play voids the pick, as does a postponed or cancelled game.
+play voids the pick, as does a postponed or cancelled game. First basket: the scorer of the first made field goal in
+ESPN's play-by-play; a player who doesn't play voids it.
 """
-import json
-import time
-import urllib.request
-from datetime import timedelta
+import urllib.parse
+from datetime import datetime, timedelta, timezone
 
 from . import altlines, espn, joeyprops, props
 from .odds import implied, odds_bucket
@@ -41,9 +45,9 @@ PHILLY = {"villanova": "Villanova", "temple": "Temple", "penn": "Penn", "pennsyl
 RUSSIA = {"RUS", "Russia"}
 # how heavy counts as heavy, per league: (pounds where "heavy" starts, pounds where it tops out at 1.0)
 HEAVY = {"NBA": (235, 285), "NFL": (230, 330), "NHL": (205, 245)}
-KALSHI_SERIES = "https://api.elections.kalshi.com/trade-api/v2/series?tags=Basketball"
-TIPOFF_WORDS = ("tip-off", "tipoff", "tip off", "opening tip", "jump ball")
-NO_TIPOFF = "No tip-off pick today: no book we read prices the opening tip yet (it joins his card once one does)."
+FB_MARKET = "player_first_basket"
+FB_BUDGET = 3      # most NBA games read for first-basket prices a day (1 credit each)
+MIN_LISTED = 8     # a first-basket board must list at least this many players to be used
 _rosters = {}
 
 
@@ -94,40 +98,6 @@ def heavy(weight, league):
 
 def find(roster_rows, name):
     return next((p for p in roster_rows if props.same_player(p["name"], name)), None)
-
-
-# ---- tip-off ---------------------------------------------------------------------------------------------------
-def tipoff_market(fetch=None):
-    """A tip-off series a book we read prices (Kalshi, free), or None. Never raises."""
-    series = None
-    for attempt in range(3):
-        try:
-            if fetch:
-                series = fetch()
-            else:
-                req = urllib.request.Request(KALSHI_SERIES, headers={"User-Agent": espn.UA, "Accept": "application/json"})
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    series = json.load(r).get("series") or []
-            break
-        except Exception as e:
-            print(f"  tip-off check failed ({type(e).__name__})" + ("; retrying" if attempt < 2 and not fetch else ""))
-            if fetch:
-                return None
-            time.sleep(2 * (attempt + 1))
-    if series is None:
-        return None
-    for s in series:
-        t = f"{s.get('title') or ''} {s.get('ticker') or ''}".lower()
-        if any(w in t for w in TIPOFF_WORDS):
-            return s.get("ticker")
-    return None
-
-
-def tipoff_note(found):
-    if not found:
-        return NO_TIPOFF
-    return (f"No tip-off pick today: Kalshi now lists a tip-off series ({found}), but it isn't wired into his card yet "
-            f"(it needs its own price and grading reads).")
 
 
 # ---- props -----------------------------------------------------------------------------------------------------
@@ -226,6 +196,159 @@ def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CRED
     return out, None
 
 
+# ---- first basket ----------------------------------------------------------------------------------------------
+def fb_odds(event_id):
+    """First-basket prices for one NBA event: {'url', 'read_at', 'bookmakers'}. 1 credit (none when nothing's posted)."""
+    q = urllib.parse.urlencode({"regions": altlines.REGIONS, "markets": FB_MARKET, "oddsFormat": "american",
+                                "dateFormat": "iso"})
+    url = f"{altlines.API}/sports/{altlines.SPORTS['NBA']}/events/{event_id}/odds?{q}"
+    if url not in altlines._cache:
+        d = altlines._get(url)
+        altlines._cache[url] = {"url": url, "read_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                "bookmakers": d.get("bookmakers") or []}
+    return altlines._cache[url]
+
+
+def fb_quotes(odds, lo, hi):
+    """{player: best quote} from every book's first-basket board. Per book the fair chance is the player's implied
+    chance over the sum of every listed player's (never above his own implied); bet365/Stake first when in range."""
+    by = {}
+    for b in odds.get("bookmakers") or []:
+        for m in b.get("markets") or []:
+            if m.get("key") != FB_MARKET:
+                continue
+            outs = [o for o in m.get("outcomes") or [] if o.get("price") is not None and (o.get("description") or o.get("name"))]
+            if len(outs) < MIN_LISTED:
+                continue
+            total = sum(implied(o["price"]) for o in outs)
+            for o in outs:
+                player = o.get("description") or o.get("name")
+                imp = implied(o["price"])
+                by.setdefault(player, []).append({"price": o["price"], "book": b.get("title"),
+                                                  "fair": round(min(imp, imp / total), 4), "listed": len(outs),
+                                                  "total": round(total, 3)})
+    out = {}
+    for player, qs in by.items():
+        ok = [q for q in qs if lo <= q["price"] <= hi]
+        if not ok:
+            continue
+        pref = [q for q in ok if props._preferred(q["book"])]
+        best = dict(max(pref or ok, key=lambda q: q["price"]))
+        best["books_checked"] = [f"{q['book']} (The Odds API)" for q in qs]
+        out[player] = best
+    return out
+
+
+def first_basket_candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=FB_BUDGET, fetch=None,
+                            list_events=None, roster_of=None):
+    """His first-basket options today: NBA games soonest first, players he can weigh on an ESPN roster.
+    Returns (candidates, note or None). Never raises."""
+    ok_time = ok_time or (lambda t: espn.parse_time(t) > now + timedelta(minutes=10))
+    pool = sorted([g for g in games if g["league"] == "NBA" and g["event_id"] not in taken and not g.get("historical")
+                   and ok_time(g["start"])], key=lambda g: g["start"])
+    if not pool:
+        return [], "no NBA games left today"
+    fetch = fetch or fb_odds
+    if list_events is None:
+        if not altlines.api_key():
+            return [], "no ODDS_API_KEY, so there's no verified first-basket price"
+        list_events = altlines.events
+    left = altlines.CREDITS["left"]
+    if left is not None and left < props.MIN_CREDITS:
+        return [], f"{props.PAUSED} ({left} left, {props.MIN_CREDITS} needed)"
+    out, read, evs = [], 0, None
+    for g in pool:
+        if read >= budget:
+            break
+        try:
+            evs = evs if evs is not None else list_events("NBA")
+            matchup = f"{g['away']['name']} @ {g['home']['name']}"
+            e = altlines.match_event(evs, {"matchup": matchup, "start": g["start"]})
+            if not e:
+                continue
+            odds = fetch(e["id"])
+        except Exception as ex:   # one bad read never sinks the card
+            print(f"  first-basket read failed for {g['event_id']} ({type(ex).__name__})")
+            continue
+        read += 1
+        ros = players(g, roster_of)
+        for player, q in fb_quotes(odds, lo, hi).items():
+            who = find(ros, player)
+            if not who or not who.get("weight"):
+                continue
+            school, russian = philly_school(who["college"]), False
+            out.append({
+                "event_id": g["event_id"], "source": g["source"], "league": "NBA", "league_name": g["league_name"],
+                "start": g["start"], "matchup": matchup, "market": "PROP", "side": "yes", "team": None,
+                "player": player, "prop": {"market": FB_MARKET, "first_basket": True, "label": "first basket",
+                                           "listed": q["listed"], "board_total": q["total"]},
+                "pick": f"{player} first basket", "line": None, "open_line": None, "price": q["price"],
+                "open_price": None, "implied": round(implied(q["price"]), 4), "fair": q["fair"],
+                "raw_move": 0.0, "raw_rec": 0.0, "bucket": odds_bucket(q["price"]),
+                "features": {"move": 0.0, "rec": 0.0, "dog": 1.0, "home": 0.0, "over": 0.0,
+                             "long": 1.0 if q["price"] >= 300 else 0.0, "heavy": heavy(who["weight"], "NBA"),
+                             "philly": 1.0 if school else 0.0, "russian": 0.0},
+                "book": q["book"], "source_name": joeyprops.SOURCE, "source_url": odds["url"],
+                "fetched_from": odds["url"], "read_at": odds["read_at"], "books_checked": q["books_checked"],
+                "bigboy": True, "weight": who["weight"], "player_team": who["team"], "school": school,
+                "birthplace": None, "first_basket": True,
+            })
+    print(f"  Big Boys first basket: read {read} NBA game(s), {len(out)} player(s) priced in range")
+    if not out:
+        return [], "no first-basket price on a rostered player in his range today"
+    return out, None
+
+
+def first_field_goal(summary):
+    """(scorer's name, None) for the game's first made field goal in ESPN's play-by-play, or (None, why)."""
+    names = {}
+    for team in (summary.get("boxscore") or {}).get("players") or []:
+        for grp in team.get("statistics") or []:
+            for a in grp.get("athletes") or []:
+                ath = a.get("athlete") or {}
+                if ath.get("id"):
+                    names[str(ath["id"])] = ath.get("displayName")
+    for p in summary.get("plays") or []:
+        kind = ((p.get("type") or {}).get("text") or "").lower()
+        if not p.get("scoringPlay") or "free throw" in kind or (p.get("scoreValue") or 0) < 2:
+            continue
+        parts = p.get("participants") or []
+        aid = str(((parts[0] if parts else {}).get("athlete") or {}).get("id") or "")
+        name = names.get(aid)
+        if not name:   # fall back on the play text: "<Name> makes ..."
+            name = (p.get("text") or "").split(" makes ")[0] or None
+        return (name, None) if name else (None, "first field goal has no scorer")
+    return None, "no made field goal in the play-by-play"
+
+
+def settle_first_basket(p, summary):
+    comp = summary["header"]["competitions"][0]
+    st = comp["status"]["type"]
+    name = st.get("name", "")
+    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED", "FORFEIT")):
+        return {"status": "void", "detail": name}
+    if not st.get("completed"):
+        return {"status": "pending", "detail": name}
+    played = False
+    for team in (summary.get("boxscore") or {}).get("players") or []:
+        for grp in team.get("statistics") or []:
+            for a in grp.get("athletes") or []:
+                if props.same_player((a.get("athlete") or {}).get("displayName"), p["player"]) and \
+                        not a.get("didNotPlay") and a.get("stats"):
+                    played = True
+    if not played:
+        return {"status": "void", "detail": f"{p['player']} did not play (void)"}
+    scorer, why = first_field_goal(summary)
+    if not scorer:
+        return {"status": "void", "detail": f"{why} (void)"}
+    won = props.same_player(scorer, p["player"])
+    return {"status": "final", "outcome": "win" if won else "loss", "detail": f"First basket: {scorer}"}
+
+
+def first_basket_result(p):
+    return settle_first_basket(p, espn.summary("NBA", p["event_id"]))
+
+
 # ---- the big side (his fallback) -------------------------------------------------------------------------------
 def big_sides(cands, games, roster_of=None):
     """Game-line sides (ML or spread) on the team whose heaviest rostered player outweighs the other team's, NBA, NFL
@@ -280,7 +403,7 @@ def special_notes(cands, who):
     notes = []
     for key, flag, what, where in (("philly", "school", "Philly-college grad", "NBA or NFL"),
                                    ("russian", "birthplace", "Russian hockey player", "NHL")):
-        if any(c.get(flag) for c in cands):
+        if any(c.get(flag) and not c.get("first_basket") for c in cands):
             continue
         names = sorted(who[key])
         if not names:
@@ -292,8 +415,10 @@ def special_notes(cands, who):
 
 
 def extras(games, now, taken, ok_time, roster_of=None):
-    """His props, why any daily special is missing, and the daily tip-off check. Returns (candidates, drops, note)."""
+    """His props, his first-basket options, and why any daily special is missing. Returns (candidates, drops, note)."""
     cands, note = candidates(games, now, taken, ok_time, roster_of=roster_of)
-    notes = [f"No props today: {note}." if note and not cands else None, tipoff_note(tipoff_market())]
+    fb, fb_note = first_basket_candidates(games, now, taken, ok_time, roster_of=roster_of)
+    notes = [f"No props today: {note}." if note and not cands else None,
+             f"No first-basket pick today: {fb_note}." if fb_note else None]
     notes += special_notes(cands, eligible(games, now, taken, ok_time, roster_of))
-    return cands, {}, " ".join(n for n in notes if n)
+    return cands + fb, {}, " ".join(n for n in notes if n)

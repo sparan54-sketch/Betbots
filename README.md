@@ -121,17 +121,17 @@ rules (5-7 picks, 1u-3u, -175 to +1000, verified prices, equal cards):
   Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel (from the college on his ESPN roster page; Penn State
   doesn't count). On days no Philly grad plays, or none has a prop priced, the card says so.
 - **The Russian:** every day one pick is a prop on a Russian-born NHL player (birthplace on his ESPN roster page).
-- **The tip-off:** one pick a day will be an opening-tip winner once a book we read prices the tip. None does today
-  (The Odds API has no tip-off market and Kalshi has no tip-off series), so a free daily check looks for one and the
-  card notes the pick is skipped until then.
-- The Philly-grad and Russian picks are always kept when cards are cut to equal size.
+- **First basket:** every day one pick is an NBA first-basket scorer (FanDuel and DraftKings post the market), his
+  favorite of the priced players, so size counts. Always 1u. Graded on the game's first made field goal (free throws
+  don't count).
+- The Philly-grad, Russian and first-basket picks are always kept when cards are cut to equal size.
 - **The big side:** if too few props are priced to fill his card, he tops up with a moneyline or spread on the team
   whose heaviest rostered player outweighs the other team's.
 - **He learns and grows.** His brain weighs size, the Philly grads and the Russians, and moves those weights toward
   what actually cashes; plays that lose (by play type, prop and price range) get picked less and sized down. His
   "Dojo Notes" log what he took from each day.
 - Credits: his prop reads are the same as Joey's and Kok's, so a game another bot already read in the same run is
-  free. At most 8 credits a day of his own; below 50 left, or with no key, he plays the big side only.
+  free. At most 8 credits a day of his own for props plus 3 for first basket; below 50 left, or with no key, he plays the big side only.
 - Stakes: 1u-3u. Bigger edge and a bigger player both add to the stake.
 
 ## How picking works

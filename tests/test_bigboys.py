@@ -105,12 +105,60 @@ class Reads(unittest.TestCase):
                                             fetch=lambda lg, e: self.fail("no reads when credits are low"))
         self.assertIn("props paused", note)
 
-    def test_tipoff_check(self):
-        self.assertIsNone(bigboys.tipoff_market(lambda: [{"ticker": "KXNBAFIRSTBASKET", "title": "First Basket"}]))
-        self.assertEqual(bigboys.tipoff_market(lambda: [{"ticker": "KXNBATIP", "title": "NBA Opening Tip winner"}]),
-                         "KXNBATIP")
-        self.assertIsNone(bigboys.tipoff_market(lambda: 1 / 0))        # a failed check never raises
-        self.assertEqual(bigboys.tipoff_note(None), bigboys.NO_TIPOFF)
+
+def fb_board(rows, n_fill=8, title="FanDuel"):
+    """rows: (player, price) -> one book's first-basket board, padded to a full starting ten."""
+    outs = [{"name": "Yes", "description": pl, "price": pr} for pl, pr in rows]
+    outs += [{"name": "Yes", "description": f"Starter {i}", "price": 900} for i in range(n_fill)]
+    return {"url": "https://api.the-odds-api.com/fb", "read_at": "2026-12-15T14:00:00+00:00",
+            "bookmakers": [{"title": title, "markets": [{"key": bigboys.FB_MARKET, "outcomes": outs}]}]}
+
+
+def fb_cands():
+    boards = {"oa2": fb_board([("Huge Center", 340), ("Nova Guard", 800)]), "oa4": fb_board([("Plain Big", 500)])}
+    with mock.patch.object(altlines, "api_key", return_value="k"):
+        return bigboys.first_basket_candidates(GAMES, NOW, fetch=lambda e: boards[e], list_events=evs,
+                                               roster_of=roster_of)
+
+
+def pbp(plays, box=(("1", "Huge Center"), ("2", "Nova Guard"))):
+    return {"header": {"competitions": [{"status": {"type": {"name": "STATUS_FINAL", "completed": True}}}]},
+            "boxscore": {"players": [{"statistics": [{"athletes": [{"athlete": {"id": i, "displayName": n}, "stats": ["10"]}
+                                                                    for i, n in box]}]}]},
+            "plays": plays}
+
+
+class FirstBasket(unittest.TestCase):
+    def test_fair_chance_spreads_the_margin_over_the_board(self):
+        q = bigboys.fb_quotes(fb_board([("Huge Center", 340)]), -175, 1000)
+        total = 1 / 4.4 + 8 * (1 / 10)
+        self.assertAlmostEqual(q["Huge Center"]["fair"], round((1 / 4.4) / total, 4))
+        self.assertLess(q["Huge Center"]["fair"], 1 / 4.4)
+        self.assertEqual(q["Huge Center"]["listed"], 9)
+        self.assertEqual(bigboys.fb_quotes(fb_board([("Huge Center", 340)], n_fill=3), -175, 1000), {})  # too few listed
+        self.assertNotIn("Huge Center", bigboys.fb_quotes(fb_board([("Huge Center", 1400)]), -175, 1000))  # past +1000
+
+    def test_candidates_only_on_players_he_can_weigh(self):
+        rows, note = fb_cands()
+        self.assertIsNone(note)
+        self.assertEqual(sorted(r["player"] for r in rows), ["Huge Center", "Nova Guard", "Plain Big"])
+        r = next(r for r in rows if r["player"] == "Huge Center")
+        self.assertEqual((r["pick"], r["market"], r["prop"]["first_basket"]), ("Huge Center first basket", "PROP", True))
+        self.assertEqual(r["features"]["heavy"], 1.0)
+
+    def test_graded_on_the_first_made_field_goal(self):
+        ft = {"scoringPlay": True, "scoreValue": 1, "type": {"text": "Free Throw - 1 of 2"}, "participants": [{"athlete": {"id": "2"}}]}
+        jump = {"text": "Mitchell vs Center (gains possession)", "scoringPlay": False, "type": {"text": "Jumpball"}}
+        dunk = {"text": "Huge Center makes dunk", "scoringPlay": True, "scoreValue": 2, "type": {"text": "Dunk Shot"},
+                "participants": [{"athlete": {"id": "1"}}]}
+        p = {"player": "Huge Center"}
+        self.assertEqual(bigboys.settle_first_basket(p, pbp([jump, ft, dunk]))["outcome"], "win")   # free throws don't count
+        self.assertEqual(bigboys.settle_first_basket({"player": "Nova Guard"}, pbp([dunk]))["outcome"], "loss")
+        self.assertEqual(bigboys.settle_first_basket({"player": "Bench Guy"}, pbp([dunk]))["status"], "void")
+        from betbots import engine as E
+        with mock.patch.object(bigboys, "first_basket_result", return_value={"status": "x"}) as fr:
+            E.fetch_result({"market": "PROP", "prop": {"first_basket": True}, "source": "espn"})
+        fr.assert_called_once()
 
 
 class Card(unittest.TestCase):
@@ -121,6 +169,7 @@ class Card(unittest.TestCase):
         self.assertEqual(card[0]["player"], "Nova Guard")
         self.assertEqual(card[1]["player"], "Ivan Sniper")
         rest = card[2:]
+        self.assertNotIn("first basket", tags)   # none priced in this board
         self.assertEqual({r["player"] for r in rest}, {"Plain Big"})   # games 2 and 3 already carry a special
         self.assertTrue(all(r["heaviest"] for r in rest))
         self.assertTrue(all(1 <= r["units"] <= 3 for r in card))
@@ -154,6 +203,19 @@ class Card(unittest.TestCase):
         self.assertEqual(sides[0]["big_side"]["weight"], 260)
         card = BIG.select(sides, st()["brain"], [])
         self.assertTrue(card and card[0]["fallback"] and card[0]["signal"] == "the big side")
+
+    def test_first_basket_is_a_daily_special(self):
+        card = BIG.select(cands()[0] + fb_cands()[0], st()["brain"], [])
+        fb = [r for r in card if r.get("tag") == "first basket"]
+        self.assertEqual(len(fb), 1)
+        self.assertNotEqual(fb[0]["player"], "Nova Guard")      # already his Philly-grad pick
+        self.assertEqual(fb[0]["units"], 1.0)
+        self.assertEqual(B.segment_keys(fb[0])[0], "Play: First basket")
+        self.assertIn("first made field goal", BIG.reasoning(fb[0], st()["brain"], "s"))
+        cut = BIG.cut(list(reversed(card)), 3)
+        self.assertEqual({r["tag"] for r in cut}, {"philly grad", "russian", "first basket"})
+        self.assertEqual(bigboys.special_notes(fb_cands()[0], {"philly": {"Nova Guard"}, "russian": set()})[0],
+                         "No Philly-college grad pick today: no prop on Nova Guard was priced in his range.")
 
     def test_cut_keeps_the_specials(self):
         card = BIG.select(cands()[0], st()["brain"], [])

@@ -96,6 +96,8 @@ def fetch_result(p):
         return gunnin.tennis_result(p)
     if p.get("market") == "PROP" and (p.get("prop") or {}).get("anytime"):   # Gunnin's anytime goal / TD props
         return gunnin.anytime_result(p)
+    if (p.get("prop") or {}).get("first_basket"):   # Big Boys' first basket: ESPN play-by-play
+        return bigboys.first_basket_result(p)
     if p.get("market") == "SHOTS":   # Kok's NHL shots props: the player's shots on goal from ESPN's box score
         return props.result(p)
     if p.get("market") == "PROP":    # Joey's player prop of the day: the player's stat from ESPN's box score
@@ -435,7 +437,7 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
             card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
-        if slug == "bigboys" and st.get("_gun_note"):   # why a daily special (or the tip-off) is missing, kept for the tab
+        if slug == "bigboys" and st.get("_gun_note"):   # why a daily special is missing, kept for the tab
             st.setdefault("card_notes", {})[label] = [st["_gun_note"]]
             st["card_notes"] = dict(sorted(st["card_notes"].items())[-30:])
         if st.get("_mix") is not None:

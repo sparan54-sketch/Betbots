@@ -257,11 +257,15 @@ Action Network quotes under the rules above.
   Joseph's, La Salle or Drexel. A Russian is an NHL player whose ESPN birthplace country is Russia. Roster facts move
   his number (his learned weights), never the price.
 - **Read order and credits:** Philly-grad games first, then NHL games with a Russian, then the rest, soonest first; at
-  most 8 credits a day (a game already read this run by another bot is free). Below 50 credits left, or with no key,
+  most 8 credits a day for props, plus up to 3 for first basket (a game already read this run by another bot is free). Below 50 credits left, or with no key,
   no props.
-- **Tip-off:** no source we use prices an opening tip, so there is no tip-off pick. Each day a free Kalshi check looks
-  for a tip-off series; until one exists (and is wired in with its own price and grading reads), the card says the
-  pick is skipped. No tip-off pick is ever made at an assumed price.
+- **First basket:** The Odds API `player_first_basket` (US books; FanDuel and DraftKings post it), 1 credit per NBA
+  game, soonest first, at most 3 games a day. The market is "Yes" only, one price per player with every starter
+  listed, so the fair chance is the player's implied chance divided by the sum over every player that book lists (the
+  margin taken out in proportion), never above the price's own implied chance. A board listing fewer than 8 players
+  isn't used. Book choice: bet365/Stake if in range, otherwise the best price. Always 1u. Graded from ESPN's
+  play-by-play: the scorer of the game's first made field goal (free throws don't count). A player who doesn't play
+  voids it.
 - **The big side (top-up):** moneylines and spreads from the free board, read and verified exactly like every other
   bot's, on the team whose heaviest rostered player outweighs the other team's (ESPN rosters).
 - **Grading:** the player's stat from ESPN's box score, as for Joey's props. A player who doesn't play voids it; a

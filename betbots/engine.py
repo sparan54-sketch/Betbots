@@ -681,9 +681,15 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
     now = now or datetime.now(timezone.utc)
     bot = BOTS["ceo"]
     st = load(bot, data_dir)
-    if any(p["date"] == label for p in st["picks"]) and not force:
+    mine = [p for p in st["picks"] if p["date"] == label]
+    if mine and not force:
         print(f"Israeli CEO Bot: the table already met for {label}")
         return
+    if mine:     # --force: hold the meeting again, only while none of that day's picks has been graded
+        if any(p["result"] is not None for p in mine):
+            print(f"Israeli CEO Bot: {label} already has graded picks; not re-holding the meeting")
+            return
+        st["picks"] = [p for p in st["picks"] if p["date"] != label]
     others = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
     cards = {s: [p for p in o["picks"] if p["date"] == label] for s, o in others.items()}
     missing = [BOTS[s].name for s, c in cards.items() if not c]

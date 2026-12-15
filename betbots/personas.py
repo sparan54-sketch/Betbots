@@ -1136,14 +1136,16 @@ class IsraeliCEO(Persona):
         c = r["ceo"]
         nm = self.NAMES
         made = " and ".join(nm.get(b, b) for b in c["backers"])
-        made = made[:-1] + "'s" if made.endswith("'") else made + "'s"
+        made = made[:-1] + "'s" if made.endswith("'") else made + "'" if made.endswith("s") else made + "'s"
         votes = ", ".join(f"{nm.get(s, s)} #{v}" for s, v in sorted(c["votes"].items(), key=lambda x: x[1]))
         when = ("Round 1, no argument." if c["round"] == 1 else
                 f"Agreed in round {c['round']}; last to sign was {nm.get(c['holdout'], c['holdout'])}, "
                 f"who had it #{c['votes'][c['holdout']]}.")
+        from .ceo import summary
+        debate = (" " + summary(c)) if c.get("debate") else ""
         return (f"{rnd.choice(self.intros)} From {made} card: {r.get('book', 'the book')} has {r['pick']} "
                 f"{fmt(r['price'])}. Every bot ranked all {c['pool']} picks on the table with its own model: {votes}. "
-                f"{when} {len(c['votes'])} of {len(c['votes'])} signed. {rnd.choice(self.outros)}")
+                f"{when}{debate} {len(c['votes'])} of {len(c['votes'])} signed. {rnd.choice(self.outros)}")
 
 
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),

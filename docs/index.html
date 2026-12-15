@@ -493,6 +493,14 @@
   .t-ceo .votes { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
   .t-ceo .vote { font: 700 11px Inter, sans-serif; padding: 2px 7px; border-radius: 10px; color: #fff; }
   .t-ceo .signed { font: 700 11px Inter, sans-serif; color: #121722; background: #e9c46a; padding: 2px 7px; border-radius: 10px; }
+  .t-ceo .stand { margin-top: 8px; font-size: 13px; line-height: 1.5; color: #dfe5f0; }
+  .t-ceo .debate { margin: 8px 0 2px; display: grid; gap: 6px; }
+  .t-ceo .dv { display: grid; grid-template-columns: 92px 1fr; gap: 8px; align-items: start; font-size: 13px; line-height: 1.4; color: #dfe5f0; }
+  .t-ceo span.who { display: inline-block; font: 700 12px Inter, sans-serif; padding: 2px 6px; border-radius: 8px; color: #fff; text-align: center; }
+  .t-ceo .stb { display: inline-block; font: 700 10.5px Inter, sans-serif; text-transform: uppercase; letter-spacing: .4px; padding: 1px 6px; border-radius: 6px; margin-right: 4px; color: #fff; }
+  .t-ceo .stb.pushed { background: #4d7a1e; } .t-ceo .stb.board { background: #3d4d6e; } .t-ceo .stb.hesitant { background: #9a6a04; } .t-ceo .stb.opposed { background: #a3261f; }
+  .t-ceo .pitch { font-size: 13px; line-height: 1.45; margin: 0 0 6px; color: #dfe5f0; } .t-ceo .pitch b { color: #fff; }
+  .t-ceo .ok { color: #9fd36a; font-weight: 700; } .t-ceo .no { color: #f28b82; font-weight: 700; }
   .t-ceo .minutes { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.5; } .t-ceo .minutes li { margin-bottom: 4px; }
   .p-ceo { background: #1f2a44; color: #f4ead5; } .p-ceo .cloth { height: 18px; background: repeating-linear-gradient(90deg, #e9c46a 0 10px, #1f2a44 10px 20px); }
   .p-ceo .stat { background: #283553; } .p-ceo .today h4, .p-ceo .nm { color: #e9c46a; } .p-ceo .tr { border-bottom: 1px dashed #3a4870; } .p-ceo .deco { opacity: .3; }
@@ -2360,12 +2368,40 @@ function tableScene(card) {
   </svg>`;
 }
 const CEO_NAMES = { joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys" };
+const STANCE = { "pushed for it": ["pushed", "Pushed for it"], "on board": ["board", "On board"], hesitant: ["hesitant", "Hesitant"], opposed: ["opposed", "Opposed"] };
+const stBadge = st => `<span class="stb ${(STANCE[st] || ["board"])[0]}">${esc((STANCE[st] || [0, st])[1])}</span>`;
+const whoChip = k => `<span class="who" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)}</span>`;
+function ceoStand(c) {
+  if (!c.debate) return "";
+  const by = {};
+  Object.entries(c.debate).forEach(([k, d]) => (by[d.stance] = by[d.stance] || []).push(CEO_NAMES[k] || k));
+  const groups = ["pushed for it", "on board", "hesitant", "opposed"].filter(st => by[st]).map(st => `${stBadge(st)}${esc(by[st].join(", "))}`).join(" &nbsp;");
+  const h = c.debate[c.holdout], name = CEO_NAMES[c.holdout] || c.holdout;
+  const late = c.round > 3 ? ` Last to sign: <b>${esc(name)}</b>, who had it #${h.rank} of ${h.of}. Everything ${esc(name)} liked more was blocked by another bot, so ${esc(name)} came around in round ${c.round}.`
+    : c.round === 1 ? " Every bot's favorite: signed in round 1." : ` Signed by round ${c.round}: every bot had it in its top ${c.round}.`;
+  return `<div class="stand">${groups}.${late}</div>`;
+}
+function ceoDebate(c) {
+  if (!c.debate) return "";
+  return `<div class="debate">${Object.entries(c.debate).sort((a, b) => a[1].rank - b[1].rank).map(([k, d]) =>
+    `<div class="dv">${whoChip(k)}<div>${stBadge(d.stance)}<b>#${d.rank}</b> of ${d.of}: ${esc(d.why)}.</div></div>`).join("")}</div>`;
+}
 function ceoRow(p) {
   const c = p.ceo || {}, votes = Object.entries(c.votes || {}).sort((a, b) => a[1] - b[1]);
   return `<div class="buy gbuy"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}${altTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
     <div class="bm">From ${esc((c.backers || []).map(b => CEO_NAMES[b] || b).join(" + "))} · ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
     <div class="votes"><span class="signed">${votes.length}/${votes.length} signed · round ${c.round}</span>${votes.map(([k, v]) => `<span class="vote" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)} #${v}</span>`).join("")}</div>
+    ${ceoStand(c)}
+    ${c.debate ? `<details open><summary>Why each bot voted the way it did</summary>${ceoDebate(c)}</details>` : ""}
     <details><summary>The Chairman's notes</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
+}
+function ceoPitches(m) {
+  if (!m || !m.pitches) return "";
+  const by = {};
+  m.pitches.forEach(x => (by[x.bot] = by[x.bot] || []).push(x));
+  return `<h3 class="ch3" style="font:400 14px Bungee,sans-serif;color:#e9c46a;margin:16px 0 8px">What each bot pushed for</h3>` +
+    Object.entries(by).map(([k, xs]) => `<p class="pitch">${whoChip(k)} ${xs.map(x => `<b>${esc(x.pick)}</b> ${fmtOdds(x.price)} (#${x.rank}) ` +
+      (x.made_it ? `<span class="ok">made the card</span>` : `<span class="no">blocked by ${esc(CEO_NAMES[x.blocked_by] || x.blocked_by)}</span>, who had it #${x.blocker_rank}: ${esc(x.blocker_why)}`)).join("; ")}.</p>`).join("");
 }
 function renderCeo() {
   const el = document.getElementById("tab-ceo"), b = state.bots.ceo;
@@ -2382,6 +2418,7 @@ function renderCeo() {
       <div class="grid2" style="margin-top:0">
         <div class="card"><h2>Resolutions · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>${card.picks.map(ceoRow).join("")}${sumTotals(card.picks)}</div>
         <div class="card"><h2>Meeting Minutes</h2>${minutes.length ? `<ol class="minutes">${minutes.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : '<div class="empty">No minutes for this meeting.</div>'}
+          ${ceoPitches(m)}
           <p class="muted" style="font-size:12px;margin-bottom:0">${esc(how)}</p></div>
       </div>
       <div class="card" style="margin-top:18px"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>

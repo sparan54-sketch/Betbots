@@ -149,6 +149,12 @@ He picks nothing from the board. Once all six bots have posted their cards for a
 - **Nobody leaves:** round 1, each bot signs only its own favorite; every round, each signs one more pick down its
   list. A pick is agreed once all six have signed it. The meeting ends in the first round with four agreed picks
   (ties: the lowest total of ranks). Every pick on his card is unanimous.
+- **The debate:** every vote is explained from that bot's own model: its chance vs the market's, its EV, the signal
+  in its memory that moved it most, whether the bet suits its style, and its record on bets like it. Each bot is
+  marked *pushed for it* (its top 3), *on board* (top 8), *hesitant* or *opposed* (further down, and it thinks the
+  bet loses more than 10% per unit). The minutes list each bot's top 3 and, for those that didn't make it, who
+  blocked them and why. Joey's alt-line picks are rated on their own price (the original line's fair chance with
+  the alt price's margin), not on the easier original line.
 - **Stakes:** 3u when every bot had it in its top quarter of the table, 2u in the top half, otherwise 1u.
 - **Grading:** exactly like the original pick (same line, book and price). His card is 4 picks and doesn't count
   toward the equal-cards rule. His post and tab show each bot's vote, the round each pick was agreed in, and who

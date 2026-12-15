@@ -28,7 +28,10 @@ class Ranker(Persona):
         self.order = order
 
     def evaluate(self, cands, brain):
-        return sorted((dict(c) for c in cands), key=lambda c: self.order.index(c["pick"]))
+        rows = sorted((dict(c) for c in cands), key=lambda c: self.order.index(c["pick"]))
+        for i, r in enumerate(rows):
+            r.update(prob=0.5, ev=0.05 - 0.02 * i, seg_mult=1.0, score=-i)
+        return rows
 
 
 class Pool(unittest.TestCase):
@@ -41,12 +44,20 @@ class Pool(unittest.TestCase):
         self.assertEqual(pool[0]["backers"], ["joey", "kok"])
 
 
+    def test_alt_line_rated_on_its_own_price(self):
+        alt = pick("9", "Bulls +4.5", price=210, fair=0.4957, implied=0.3226,
+                   alt={"original": {"pick": "Bulls +12.5", "price": -108, "implied": 0.5192, "fair": 0.4957}})
+        pool = ceo.table_pool({"joey": [alt]}, NOW)
+        self.assertAlmostEqual(pool[0]["fair"], 0.3226 * 0.4957 / 0.5192, places=3)   # not the +12.5 line's 49.6%
+
+
 class Meeting(unittest.TestCase):
     def test_four_unanimous_picks_and_the_rounds(self):
         names = list("ABCDEFG")
         pool = [dict(pick(n, n), backers=["joey"]) for n in names]
-        voters = {"joey": (Ranker(list("ABCDEFG")), None), "kok": (Ranker(list("GFEDCBA")), None),
-                  "chode": (Ranker(list("DABCEFG")), None)}
+        br = B.new_brain({"move": 0.0})
+        voters = {"joey": (Ranker(list("ABCDEFG")), br), "kok": (Ranker(list("GFEDCBA")), br),
+                  "chode": (Ranker(list("DABCEFG")), br)}
         agreed, mins = ceo.meeting(pool, voters)
         self.assertEqual(len(agreed), 4)
         for p in agreed:                                   # every pick is inside every bot's list at that round
@@ -54,10 +65,20 @@ class Meeting(unittest.TestCase):
         self.assertEqual(mins["rounds"], max(p["ceo"]["round"] for p in agreed))
         self.assertEqual(agreed[0]["pick"], "D")             # first to clear: D is in everyone's top 4
         self.assertEqual(agreed[0]["ceo"]["round"], 4)
+        d = agreed[0]["ceo"]["debate"]                       # every vote explained, with a stance
+        self.assertEqual(set(d), {"joey", "kok", "chode"})
+        self.assertEqual(d["chode"]["stance"], "pushed for it")       # D is Chode's #1
+        self.assertEqual(d["joey"]["stance"], "on board")             # Joey's #4
+        self.assertEqual(ceo.stance(12, -0.2), "opposed")
+        self.assertEqual(ceo.stance(12, -0.05), "hesitant")
+        self.assertIn("to hit vs the market's", d["joey"]["why"])
+        blocked = [x for x in mins["pitches"] if not x["made_it"]]
+        self.assertTrue(blocked and all(x["blocked_by"] for x in blocked))
 
     def test_small_pool_and_empty(self):
         pool = [dict(pick(n, n), backers=["joey"]) for n in "AB"]
-        agreed, _ = ceo.meeting(pool, {"joey": (Ranker(["A", "B"]), None), "kok": (Ranker(["B", "A"]), None)})
+        br = B.new_brain({"move": 0.0})
+        agreed, _ = ceo.meeting(pool, {"joey": (Ranker(["A", "B"]), br), "kok": (Ranker(["B", "A"]), br)})
         self.assertEqual(sorted(p["pick"] for p in agreed), ["A", "B"])
         self.assertEqual(ceo.meeting([], {}), ([], {"rounds": 0, "pool": 0, "voters": [], "favorites": {}}))
 

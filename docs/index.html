@@ -785,7 +785,7 @@ function kokScene(m) {
   <!-- cattails and reeds at the edges -->
   <g stroke-linecap="round" fill="none"><path d="M940 474 q-2 -17 -3 -34" stroke="#5d7f36" stroke-width="2"/><path d="M948 478 q2 -20 3 -40" stroke="#6b8f3e" stroke-width="2"/><path d="M956 482 q4 -15 6 -30" stroke="#5d7f36" stroke-width="2"/><path d="M962 486 q-3 -22 -5 -44" stroke="#4d6f2e" stroke-width="2"/><path d="M970 492 q5 -14 8 -28" stroke="#6b8f3e" stroke-width="2"/><path d="M474 496 q-4 -18 -6 -36" stroke="#5d7f36" stroke-width="2"/><path d="M480 502 q3 -15 5 -30" stroke="#6b8f3e" stroke-width="2"/><path d="M488 508 q-1 -20 -2 -40" stroke="#4d6f2e" stroke-width="2"/></g>
   <g><rect x="942.4" y="442" width="5.2" height="13" rx="2.6" fill="#6b4226"/><path d="M945 442 v-5" stroke="#6b4226" stroke-width="1.2"/><rect x="958.4" y="444" width="5.2" height="13" rx="2.6" fill="#6b4226"/><path d="M961 444 v-5" stroke="#6b4226" stroke-width="1.2"/><rect x="475.4" y="464" width="5.2" height="13" rx="2.6" fill="#6b4226"/><path d="M478 464 v-5" stroke="#6b4226" stroke-width="1.2"/><rect x="484.4" y="474" width="5.2" height="13" rx="2.6" fill="#6b4226"/><path d="M487 474 v-5" stroke="#6b4226" stroke-width="1.2"/></g>
-  <!-- Kok's Pub: an open-air bar where the dumpster used to be -->
+  <!-- Moose Kok Lounge: an open-air bar where the dumpster used to be -->
   <g transform="translate(752 346) scale(1.3)">
     <ellipse cx="52" cy="70" rx="74" ry="7" fill="#000" opacity=".18"/>
     <path d="M-12 -60 V24 M116 -60 V24" stroke="#5a3418" stroke-width="5"/>
@@ -793,7 +793,7 @@ function kokScene(m) {
     ${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${-11 + i * 18}" cy="-46" r="4.5" fill="${i % 2 ? "#f7f4ea" : "#169b62"}"/><rect x="${-20 + i * 18}" y="-51" width="18" height="5" fill="${i % 2 ? "#f7f4ea" : "#169b62"}"/>`).join("")}
     <!-- flat roof: the picks board's posts stand on it -->
     <rect x="-28" y="-66" width="162" height="16" rx="2" fill="#111" stroke="#d4af37" stroke-width="1.8"/><rect x="-30" y="-68" width="166" height="3" fill="#5a3418"/>
-    <text x="53" y="-54" text-anchor="middle" font-family="Bungee, sans-serif" font-size="11" fill="#f3e2c0">KOK'S PUB</text>
+    <text x="53" y="-54" text-anchor="middle" font-family="Bungee, sans-serif" font-size="10.5" fill="#f3e2c0" textLength="150" lengthAdjust="spacingAndGlyphs">MOOSE KOK LOUNGE</text>
     <path d="M-6 -44 q29 8 58 0 q29 8 58 0" stroke="#3a2a22" stroke-width="1" fill="none"/>${[[4, -42], [18, -40], [32, -40], [46, -43], [60, -42], [74, -40], [88, -40], [102, -43]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="2.6" fill="${["#169b62", "#f7f4ea", "#ff883e", "#d4af37"][i % 4]}"/>`).join("")}
     <rect x="-4" y="-22" width="112" height="2.5" fill="#8a5a2b"/><rect x="-4" y="-2" width="112" height="2.5" fill="#8a5a2b"/>
     ${[4, 12, 20, 30, 40, 66, 74, 84, 94, 102].map((x, i) => `<rect x="${x}" y="${i % 3 ? -36 : -38}" width="5" height="${i % 3 ? 14 : 16}" rx="1.5" fill="${["#2f7a3a", "#8a4a1a", "#c9a227", "#5a2a14", "#e8e2d0"][i % 5]}"/>`).join("")}

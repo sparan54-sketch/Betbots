@@ -559,7 +559,7 @@ function kokScene(m) {
     const on = hot || i % 3 !== 1; return `<circle cx="${x}" cy="${y}" r="5" fill="${on ? c : "#555"}" ${on && hot ? `style="animation:twinkle 1.${i % 9 + 1}s infinite"` : ""}/>`; }).join("");
   return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs>
-    <linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${cold ? "#8d8f8a" : "#c9cdbf"}"/><stop offset="1" stop-color="${cold ? "#b9b3a0" : "#efe4c2"}"/></linearGradient>
+    <linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${cold ? "#7f9fb8" : "#5fb4f2"}"/><stop offset="1" stop-color="${cold ? "#c3d3de" : "#cdeeff"}"/></linearGradient>
     <pattern id="corr" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="#fff" opacity=".07"/></pattern>
     <pattern id="mow" width="120" height="224" patternUnits="userSpaceOnUse"><rect width="60" height="224" fill="#7ccf58" opacity=".35"/></pattern>
     <radialGradient id="fireglow"><stop offset="0" stop-color="#ffb21a" stop-opacity=".55"/><stop offset="1" stop-color="#ff4f1a" stop-opacity="0"/></radialGradient>
@@ -568,7 +568,8 @@ function kokScene(m) {
     <linearGradient id="kwater" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fdcf5"/><stop offset="1" stop-color="#2fa6d8"/></linearGradient>
   </defs>
   <rect width="1200" height="560" fill="url(#ksky)"/>
-  ${cold ? "" : `<circle cx="180" cy="110" r="44" fill="#fff6d6" opacity=".8"/>`}
+  ${cold ? "" : `<circle cx="180" cy="110" r="44" fill="#fff6d6" opacity=".9"/>`}
+  ${[[620, 70], [980, 120], [420, 150]].map(([x, y]) => `<g fill="#fff" opacity="${cold ? .7 : .9}"><ellipse cx="${x}" cy="${y}" rx="46" ry="16"/><ellipse cx="${x + 30}" cy="${y - 8}" rx="30" ry="15"/><ellipse cx="${x - 28}" cy="${y + 2}" rx="26" ry="12"/></g>`).join("")}
   <path d="M0 318 Q200 300 420 312 T820 306 T1200 314 V340 H0Z" fill="#86b85e"/>
   <rect y="330" width="1200" height="230" fill="url(#kdirt)"/>
   <g stroke="#3f8a2e" stroke-width="2" opacity=".75">${Array.from({ length: 90 }, (_, i) => { const x = (i * 131) % 1200, y = 345 + (i * 37) % 200; return `<path d="M${x} ${y} l-4 -14 M${x} ${y} l2 -16 M${x} ${y} l7 -12" fill="none"/>`; }).join("")}</g>
@@ -578,8 +579,11 @@ function kokScene(m) {
   <path d="M34 312 Q72 322 114 314 M114 316 Q150 330 194 320 M964 318 Q1000 330 1044 318" stroke="#555" stroke-width="1.5" fill="none"/>
   <!-- big billboard beside the trailer -->
   <g transform="${window.innerWidth <= 760 ? "translate(244 120) scale(.78)" : "translate(166 112)"}">
-    <g fill="#8a9099"><rect x="62" y="160" width="9" height="76"/><rect x="206" y="160" width="9" height="76"/><path d="M66 200 L210 168 M66 168 L210 200" stroke="#8a9099" stroke-width="3"/></g>
-    <rect x="-6" y="-6" width="292" height="172" rx="4" fill="#2b2b33"/>
+    <defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f9fb"/><stop offset=".28" stop-color="#b8c0c9"/><stop offset=".5" stop-color="#eef2f5"/><stop offset=".72" stop-color="#9ea7b1"/><stop offset="1" stop-color="#e3e8ec"/></linearGradient>
+      <linearGradient id="silverv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9ea7b1"/><stop offset=".45" stop-color="#f4f7f9"/><stop offset="1" stop-color="#a9b1ba"/></linearGradient></defs>
+    <g fill="url(#silverv)"><rect x="62" y="160" width="9" height="76"/><rect x="206" y="160" width="9" height="76"/></g><path d="M66 200 L210 168 M66 168 L210 200" stroke="#c9d0d7" stroke-width="3"/>
+    <rect x="-9" y="-9" width="298" height="178" rx="5" fill="url(#silver)" stroke="#8d96a0" stroke-width="1.5"/>
+    <path d="M-5 -5 H285" stroke="#fff" stroke-width="2" opacity=".9"/>
     <defs><linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b1d7a"/><stop offset=".6" stop-color="#7a2a8f"/><stop offset="1" stop-color="#e8742a"/></linearGradient></defs>
     <rect width="280" height="160" fill="url(#bbg)"/>
     <circle cx="66" cy="70" r="58" fill="#ffd34d" opacity=".18"/>
@@ -602,8 +606,11 @@ function kokScene(m) {
       <text x="122" y="118" font-size="24" fill="#fff" textLength="146" lengthAdjust="spacingAndGlyphs">EQUAL PAY</text>
     </g>
     <rect x="122" y="132" width="146" height="4" rx="2" fill="#ffd34d"/>
-    <rect x="-10" y="160" width="300" height="7" fill="#5c626b"/><path d="M-10 160 v-10 M290 160 v-10 M-10 150 H290" stroke="#5c626b" stroke-width="2"/>
-    <g fill="#444"><rect x="40" y="166" width="16" height="9" rx="2"/><rect x="224" y="166" width="16" height="9" rx="2"/></g>
+    <rect x="-10" y="160" width="300" height="7" fill="url(#silverv)"/><path d="M-10 160 v-10 M290 160 v-10 M-10 150 H290" stroke="#c9d0d7" stroke-width="2"/>
+    <g fill="url(#silverv)"><rect x="40" y="166" width="16" height="9" rx="2"/><rect x="224" y="166" width="16" height="9" rx="2"/></g>
+    <!-- shine: a soft glare across the face and sparkles on the chrome -->
+    <path d="M150 0 L196 0 L120 160 L74 160Z" fill="#fff" opacity=".08"/><path d="M206 0 L218 0 L142 160 L130 160Z" fill="#fff" opacity=".1"/>
+    ${[[-6, -6, 0], [286, 30, .6], [120, 166, 1.1], [286, 164, 1.6]].map(([x, y, d]) => `<path d="M${x} ${y - 8} L${x + 2} ${y - 2} L${x + 8} ${y} L${x + 2} ${y + 2} L${x} ${y + 8} L${x - 2} ${y + 2} L${x - 8} ${y} L${x - 2} ${y - 2}Z" fill="#fff" style="animation:twinkle 1.6s ${d}s infinite"/>`).join("")}
   </g>
   <!-- trailer -->
   <g transform="rotate(-2 560 390)">

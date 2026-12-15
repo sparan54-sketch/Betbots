@@ -205,9 +205,10 @@
   .t-kok { background: linear-gradient(#3b2f22, #2a2119 40%, #1d1712); }
   .t-kok .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Rye, serif; color: #5b3a1c; text-shadow: 1px 1px 0 #e8d7ae; transform: rotate(-2deg); }
   .t-kok .scene-title span { font: 400 clamp(12px, 1.8cqw, 18px) "Permanent Marker", cursive; color: #ff4fa3; text-shadow: 1px 1px 0 #3b2f22; }
-  @media (min-width: 761px) { .t-kok .board-wrap { top: 3%; bottom: 44%; width: 46%; right: 1.5%; display: flex; align-items: flex-end; } }
+  /* the board's posts stand on the pub roof (scene y 258): bottom is 302 scene units up from the scene's bottom edge, at whatever scale the scene is drawn */
+  @media (min-width: 761px) { .t-kok .board-wrap { top: 3%; bottom: max(calc(100% * 302 / 560), calc(100cqw * 302 / 1200)); width: 46%; right: 1.5%; display: flex; align-items: flex-end; } }
   .t-kok .bcol { flex: 1; min-width: 0; align-self: stretch; display: flex; flex-direction: column; }
-  .t-kok .bcol .legs { flex: 1; min-height: 34px; height: auto; margin: 0 16%; }
+  .t-kok .bcol .legs { flex: 1; min-height: 14px; height: auto; margin: 0 16%; }
   .t-kok .scare { width: 21%; flex: none; margin-left: -1%; }
   @media (max-width: 760px) {
     .t-kok .board-wrap { display: block; margin-top: 0; padding-top: 30px; background: linear-gradient(transparent calc(100% - 40px), #8a7244 calc(100% - 40px)); }
@@ -760,16 +761,27 @@ function kokScene(m) {
   <g><path d="M486 490 L612 466 L618 476 L492 500Z" fill="#9a6a3a" stroke="#5a3418" stroke-width="2"/>${[0, 1, 2, 3, 4, 5].map(i => `<path d="M${498 + i * 20} ${488 - i * 3.8} l6 10" stroke="#5a3418" stroke-width="1.5"/>`).join("")}
     <path d="M520 494 v14 M600 478 v14" stroke="#5a3418" stroke-width="4"/>
     <g style="animation:bob 3.6s ease-in-out infinite"><path d="M596 490 Q640 500 690 490 Q660 506 628 506 Q604 504 596 490Z" fill="#c42b2b" stroke="#7a1a1a" stroke-width="1.5"/><path d="M640 494 l14 -10" stroke="#9a6a3a" stroke-width="3"/></g></g>
-  <!-- clean, empty dumpster -->
+  <!-- Kok's Pub: an open-air bar where the dumpster used to be -->
   <g transform="translate(752 346) scale(1.3)">
-    <ellipse cx="54" cy="58" rx="66" ry="7" fill="#000" opacity=".18"/>
-    <path d="M-6 0 L-22 -30 L84 -30 L116 0Z" fill="#3c7a4c"/><path d="M-22 -30 L84 -30" stroke="#2f6a3e" stroke-width="3"/>
-    <path d="M2 2 L-8 -24 L78 -24 L104 2Z" fill="#2a5a37" opacity=".5"/>
-    <path d="M-2 4 H112 L104 56 H6Z" fill="#3f8a52"/><path d="M-6 0 H116 V8 H-6Z" fill="#336f44"/>
-    <path d="M14 14 V48 M38 14 V50 M62 14 V50 M86 14 V48" stroke="#336f44" stroke-width="3"/>
-    <path d="M4 10 H106" stroke="#fff" stroke-width="2" opacity=".25"/>
-    <text x="54" y="36" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="10" fill="#f4f1e6" opacity=".9">NO DUMPING</text>
-    <g fill="#333"><circle cx="12" cy="58" r="4"/><circle cx="98" cy="58" r="4"/></g>
+    <ellipse cx="52" cy="70" rx="74" ry="7" fill="#000" opacity=".18"/>
+    <path d="M-12 -60 V24 M116 -60 V24" stroke="#5a3418" stroke-width="5"/>
+    <rect x="-10" y="-50" width="124" height="72" fill="#1a1210"/><rect x="-10" y="-50" width="124" height="72" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+    ${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${-11 + i * 18}" cy="-46" r="4.5" fill="${i % 2 ? "#f7f4ea" : "#169b62"}"/><rect x="${-20 + i * 18}" y="-51" width="18" height="5" fill="${i % 2 ? "#f7f4ea" : "#169b62"}"/>`).join("")}
+    <!-- flat roof: the picks board's posts stand on it -->
+    <rect x="-28" y="-66" width="162" height="16" rx="2" fill="#111" stroke="#d4af37" stroke-width="1.8"/><rect x="-30" y="-68" width="166" height="3" fill="#5a3418"/>
+    <text x="53" y="-54" text-anchor="middle" font-family="Bungee, sans-serif" font-size="11" fill="#f3e2c0">KOK'S PUB</text>
+    <path d="M-6 -44 q29 8 58 0 q29 8 58 0" stroke="#3a2a22" stroke-width="1" fill="none"/>${[[4, -42], [18, -40], [32, -40], [46, -43], [60, -42], [74, -40], [88, -40], [102, -43]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="2.6" fill="${["#169b62", "#f7f4ea", "#ff883e", "#d4af37"][i % 4]}"/>`).join("")}
+    <rect x="-4" y="-22" width="112" height="2.5" fill="#8a5a2b"/><rect x="-4" y="-2" width="112" height="2.5" fill="#8a5a2b"/>
+    ${[4, 12, 20, 30, 40, 66, 74, 84, 94, 102].map((x, i) => `<rect x="${x}" y="${i % 3 ? -36 : -38}" width="5" height="${i % 3 ? 14 : 16}" rx="1.5" fill="${["#2f7a3a", "#8a4a1a", "#c9a227", "#5a2a14", "#e8e2d0"][i % 5]}"/>`).join("")}
+    ${[8, 22, 36, 70, 84, 98].map(x => `<path d="M${x - 4} -16 h8 l-1 14 h-6z" fill="#cfe6ef" opacity=".8"/>`).join("")}
+    <g transform="translate(52 -24)"><rect x="-13" y="-10" width="26" height="18" rx="2" fill="#f3e2c0"/><g fill="#1f9a4a"><circle cx="-3.6" cy="-2" r="3.6"/><circle cx="3.6" cy="-2" r="3.6"/><circle cx="0" cy="-7" r="3.6"/></g><path d="M0 -1 q1 5 3 7" stroke="#1f9a4a" stroke-width="1.6" fill="none"/></g>
+    <rect x="-16" y="20" width="136" height="9" rx="2" fill="#6b3f1f"/><rect x="-12" y="29" width="128" height="30" fill="#8a5a2b"/>
+    <path d="M20 31 V57 M52 31 V57 M84 31 V57" stroke="#6b3f1f" stroke-width="2.5"/><path d="M-12 54 H116" stroke="#d4af37" stroke-width="2.5"/>
+    ${[34, 46, 58].map((x, i) => `<g><rect x="${x - 2}" y="8" width="4" height="12" fill="#d4af37"/><rect x="${x - 3}" y="-2" width="6" height="11" rx="2" fill="${["#111", "#169b62", "#ff883e"][i]}"/><path d="M${x} 8 h-5 v4" stroke="#d4af37" stroke-width="2" fill="none"/></g>`).join("")}
+    ${[[4, 0], [16, 1], [80, 0], [96, 1]].map(([x, k]) => `<g transform="translate(${x} 20)"><path d="M-5 -16 H5 L4 0 H-4Z" fill="#1a1210" stroke="#cfe6ef" stroke-width=".8"/><path d="M-5 -16 H5 L4.7 -12 H-4.7Z" fill="#f3e2c0"/>${k ? `<path d="M-5.5 -16 q2 -3 4 -1 q2 -3 4 0 q2 -2 3 1z" fill="#f7ecd2"/>` : ""}</g>`).join("")}
+    ${[6, 52, 98].map(x => `<g transform="translate(${x} 60)"><ellipse cx="0" cy="0" rx="10" ry="3.5" fill="#169b62"/><path d="M-6 2 L-8 16 M6 2 L8 16 M-7 10 H7" stroke="#3a2a22" stroke-width="2.2"/></g>`).join("")}
+    <g transform="translate(-34 40)"><path d="M-12 30 L-6 -14 M12 30 L6 -14" stroke="#5a3418" stroke-width="2.5"/><rect x="-13" y="-14" width="26" height="30" rx="2" fill="#26302a" stroke="#8a5a2b" stroke-width="2"/>
+      <text y="-4" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="6.5" fill="#f4f1e6">PINTS</text><text y="6" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="6" fill="#ffd34d">1-3u</text><path d="M-6 10 h12" stroke="#7cd67c" stroke-width="1"/></g>
   </g>
   <!-- flamingo + mailbox -->
   <g transform="translate(372 404)"><path d="M0 0 q-14 -20 4 -30 q20 -6 22 10 q-4 14 -22 12" fill="#ff5fa8"/><path d="M14 -28 q-4 -26 8 -34" stroke="#ff5fa8" stroke-width="5" fill="none"/><circle cx="23" cy="-62" r="6" fill="#ff5fa8"/><path d="M28 -62 l8 4 -6 3z" fill="#222"/><path d="M6 -2 v30 M10 -2 v30" stroke="#333" stroke-width="2"/></g>

@@ -1082,6 +1082,49 @@ function joeyBot(x, y, s, aria = "Joey Chestnut Bot eating a whole roast hog") {
     ${tape(-44, -77, -8)}<ellipse cx="-30" cy="-75" rx="9" ry="8" fill="${sk}" stroke="${sh}" stroke-width="1.4"/>${strands(-22, -74)}
     </g></g>`;
 }
+// We Like Big Boys Bot: an original giant, a bearded strongman in a purple-and-gold BIG BOYS tank,
+// gray sweats and bare feet, fists like cinder blocks. With bricks: mid tameshiwari, a stack splitting under his fist. Ground at (0,0)
+function bigBoyBot(x, y, s, bricks = true) {
+  const sk = "#e2a97f", sh = "#b97f5a", P = "#5b3a8c", Au = "#f2b64a", hair = "#3b2a1c", br = "#b5482e", mo = "#7a2e1c";
+  const limb = (d, w) => `<path d="${d}" stroke="${sh}" stroke-width="${w + 4}" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="${d}" stroke="${sk}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+  const fist = (cx, cy, r = 0) => `<g transform="rotate(${r} ${cx} ${cy})"><rect x="${cx - 22}" y="${cy - 19}" width="44" height="38" rx="15" fill="${sk}" stroke="${sh}" stroke-width="2.4"/>
+      <path d="M${cx - 10} ${cy - 19} v12 M${cx + 1} ${cy - 19} v12 M${cx + 12} ${cy - 18} v11" stroke="${sh}" stroke-width="2" stroke-linecap="round"/></g>`;
+  const brick = (bx, by, w = 80, r = 0) => `<g transform="rotate(${r} ${bx + w / 2} ${by + 4})"><rect x="${bx}" y="${by}" width="${w}" height="9" fill="${br}" stroke="${mo}" stroke-width="1.6"/><path d="M${bx + w * .3} ${by + 1} v7 M${bx + w * .7} ${by + 1} v7" stroke="${mo}" stroke-width="1"/></g>`;
+  const stack = bricks ? `<g>
+      <rect x="-142" y="-30" width="22" height="30" fill="#9a9a94" stroke="#6d6d68" stroke-width="2"/><rect x="-74" y="-30" width="22" height="30" fill="#9a9a94" stroke="#6d6d68" stroke-width="2"/>
+      ${brick(-138, -39)}${brick(-138, -48)}${brick(-140, -58, 40, -9)}${brick(-96, -58, 40, 9)}
+      <g fill="${br}">${[[-150, -70, 7], [-44, -74, 6], [-160, -50, 5], [-36, -54, 5]].map(([cx, cy, w], i) => `<rect x="${cx}" y="${cy}" width="${w}" height="${w * .7}" transform="rotate(${i * 35} ${cx} ${cy})"/>`).join("")}</g>
+      <g fill="#dcc8a2" opacity=".85">${[[-128, -66, 9, 0], [-68, -68, 8, .5], [-98, -74, 7, 1]].map(([cx, cy, r, d]) => `<circle cx="${cx}" cy="${cy}" r="${r}" style="animation:rise 1.8s ${d}s ease-out infinite;transform-box:fill-box;transform-origin:center"/>`).join("")}</g></g>` : "";
+  return `<g transform="translate(${x} ${y}) scale(${s})" role="img" aria-label="We Like Big Boys Bot, a giant bearded strongman${bricks ? " breaking a stack of bricks" : ""}">
+    <ellipse cx="${bricks ? -24 : 0}" cy="2" rx="${bricks ? 124 : 84}" ry="8" fill="#000" opacity=".2"/>
+    ${stack}
+    <g style="animation:bob 2.2s ease-in-out infinite">
+    <ellipse cx="-30" cy="-5" rx="19" ry="7" fill="${sk}" stroke="${sh}" stroke-width="1.6"/><ellipse cx="30" cy="-5" rx="19" ry="7" fill="${sk}" stroke="${sh}" stroke-width="1.6"/>
+    <path d="M-44 -6 h6 M-38 -7 h4 M44 -6 h-6 M38 -7 h-4" stroke="${sh}" stroke-width="1.4"/>
+    <path d="M-58 -86 Q-62 -40 -50 -10 H-10 L0 -52 L10 -10 H50 Q62 -40 58 -86Z" fill="#8d939b"/><path d="M-50 -16 H-10 M10 -16 H50" stroke="#737a82" stroke-width="5"/>
+    <path d="M-4 -78 L0 -52 L4 -78" stroke="#737a82" stroke-width="2" fill="none"/>
+    <!-- shoulders and the tank top -->
+    <path d="M-64 -170 Q-78 -132 -64 -98 Q-58 -82 -48 -78 H48 Q58 -82 64 -98 Q78 -132 64 -170 Q32 -186 0 -186 Q-32 -186 -64 -170Z" fill="${sk}" stroke="${sh}" stroke-width="2"/>
+    <path d="M-38 -180 Q-44 -142 -60 -120 Q-64 -96 -52 -78 H52 Q64 -96 60 -120 Q44 -142 38 -180 L26 -182 Q20 -150 0 -146 Q-20 -150 -26 -182Z" fill="${P}" stroke="${Au}" stroke-width="3" stroke-linejoin="round"/>
+    <text x="0" y="-122" text-anchor="middle" font-family="Bungee, sans-serif" font-size="16" fill="${Au}">BIG</text>
+    <text x="0" y="-102" text-anchor="middle" font-family="Bungee, sans-serif" font-size="16" fill="${Au}">BOYS</text>
+    <rect x="-52" y="-86" width="104" height="8" fill="#737a82"/>
+    <!-- head -->
+    <rect x="-14" y="-194" width="28" height="14" fill="${sk}"/>
+    <circle cx="-22" cy="-204" r="5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/><circle cx="22" cy="-204" r="5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/>
+    <circle cx="0" cy="-206" r="22" fill="${sk}" stroke="${sh}" stroke-width="2"/>
+    <path d="M-22 -210 Q-22 -232 0 -232 Q22 -232 22 -210 Q14 -222 0 -222 Q-14 -222 -22 -210Z" fill="${hair}"/>
+    <path d="M-22 -206 Q-24 -180 0 -176 Q24 -180 22 -206 Q17 -194 0 -193 Q-17 -194 -22 -206Z" fill="${hair}"/>
+    <path d="M-14 -214 l9 3 M14 -214 l-9 3" stroke="${hair}" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="-8" cy="-207" r="2.4" fill="#111"/><circle cx="8" cy="-207" r="2.4" fill="#111"/>
+    <path d="M0 -205 q4 5 -1 7" stroke="${sh}" stroke-width="1.5" fill="none"/>
+    <path d="M-9 -192 Q0 -184 9 -192Z" fill="#fff" stroke="#6b3020" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- arms: one fist up, one coming down -->
+    ${limb("M-60 -162 Q-92 -146 -94 -118 Q-96 -96 -98 -78", 30)}${fist(-98, -66, 8)}
+    ${limb("M60 -162 Q90 -150 94 -128", 30)}
+    <g style="animation:rage 1.4s ease-in-out infinite;transform-origin:94px -128px;transform-box:view-box">${limb("M94 -128 Q104 -160 96 -186", 28)}${fist(96, -200, -6)}</g>
+    </g></g>`;
+}
 function hoodScene() {
   const lights = Array.from({ length: 22 }, (_, i) => { const t = i / 21, x = 20 + t * 1160, y = 92 + Math.sin(t * Math.PI * 3) ** 2 * 26;
     return `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 8}" stroke="#333"/><circle cx="${x}" cy="${y + 13}" r="6" fill="${["#ffd34d", "#ff7a59", "#7ee081", "#59b8ff"][i % 4]}" style="animation:twinkle 1.${i % 8 + 2}s ${i * .1}s infinite"/>`; }).join("");
@@ -1089,10 +1132,10 @@ function hoodScene() {
     [120, 1.0, { skin: SKIN[1], shirt: "#d7263d", pants: "#2b3a55", hair: "short", hc: "#111", arms: "grill", hat: "chef", apron: true, d: 0 }],
     [40, .95, { skin: SKIN[5], shirt: "#33a1ff", pants: "#3b3b3b", hair: "long", hc: "#e3b04b", d: .2 }],
     [262, 1.02, { skin: SKIN[0], shirt: "#ffd34d", pants: "#1d3557", hair: "afro", hc: "#1a1110", d: .5, arms: "cup" }],
-    [880, .98, { skin: SKIN[4], shirt: "#7ee081", pants: "#444", hair: "bun", hc: "#5a3a22", d: .35 }],
-    [960, 1.05, { skin: SKIN[2], shirt: "#b45cff", pants: "#222", hair: "short", hc: "#111", hat: "cap", capc: "#d7263d", d: .1, arms: "cup" }],
-    [1040, .96, { skin: SKIN[6], shirt: "#fff", pants: "#1f2937", hair: "none", hat: "fedora", shades: true, d: .65, arms: "cup" }],
-    [1120, 1.0, { skin: SKIN[3], shirt: "#ff4fa3", pants: "#5b2a86", hair: "long", hc: "#1a1110", boa: true, shades: true, d: .45 }],
+    [990, .98, { skin: SKIN[4], shirt: "#7ee081", pants: "#444", hair: "bun", hc: "#5a3a22", d: .35 }],
+    [1060, 1.05, { skin: SKIN[2], shirt: "#b45cff", pants: "#222", hair: "short", hc: "#111", hat: "cap", capc: "#d7263d", d: .1, arms: "cup" }],
+    [1130, .96, { skin: SKIN[6], shirt: "#fff", pants: "#1f2937", hair: "none", hat: "fedora", shades: true, d: .65, arms: "cup" }],
+    [1192, 1.0, { skin: SKIN[3], shirt: "#ff4fa3", pants: "#5b2a86", hair: "long", hc: "#1a1110", boa: true, shades: true, d: .45 }],
   ];
   return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs><pattern id="check" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#fff"/><rect width="12" height="12" fill="#d7263d"/><rect x="12" y="12" width="12" height="12" fill="#d7263d"/></pattern>
@@ -1124,8 +1167,9 @@ function hoodScene() {
   ${people.map(([x, s, o]) => person(x, s, o)).join("")}
   ${joeyBot(350, 550, .95)}
   ${chodeBot(498, 546, 1)}
-  ${kokBot(634, 536, 1.12)}
-  ${martyBot(774, 550, 1.24)}
+  ${kokBot(622, 536, 1.12)}
+  ${martyBot(738, 550, 1.24)}
+  ${bigBoyBot(866, 550, .8, false)}
   </svg>`;
 }
 
@@ -2222,23 +2266,6 @@ function renderGunnin() {
 }
 // ---------------------------------------------------------------- The Big Boys Dojo (We Like Big Boys Bot)
 // flat fills only (no gradients or url() fills): every shape must draw on iPhone Safari
-function sumoBot() {
-  return `<g style="animation:bob 1.6s ease-in-out infinite">
-    <ellipse cx="0" cy="96" rx="70" ry="10" fill="#0003"/>
-    <path d="M-38 40 q-14 30 -10 56 h22 q2 -24 8 -40z" fill="#e8b48a"/><path d="M38 40 q14 30 10 56 h-22 q-2 -24 -8 -40z" fill="#e8b48a"/>
-    <ellipse cx="-36" cy="96" rx="18" ry="6" fill="#d9a37a"/><ellipse cx="36" cy="96" rx="18" ry="6" fill="#d9a37a"/>
-    <ellipse cx="0" cy="10" rx="62" ry="58" fill="#f0c096"/>
-    <path d="M-60 26 q60 26 120 0 v20 q-60 26 -120 0z" fill="#2a2140"/><path d="M-10 40 h20 l-4 30 h-12z" fill="#2a2140"/>
-    ${[-40, -28, -16, 16, 28, 40].map(x => `<path d="M${x} ${46 + Math.abs(x) * .1} v22" stroke="#2a2140" stroke-width="3"/>`).join("")}
-    <path d="M-30 -14 q8 8 16 0 M14 -14 q8 8 16 0" stroke="#d9a37a" stroke-width="3" fill="none"/>
-    <path d="M-56 -6 q-26 10 -30 40 q10 6 18 0 q4 -20 18 -26z" fill="#f0c096"/><path d="M56 -6 q26 10 30 40 q-10 6 -18 0 q-4 -20 -18 -26z" fill="#f0c096"/>
-    <circle cx="0" cy="-58" r="28" fill="#f0c096"/>
-    <path d="M-27 -64 q2 -24 27 -24 q25 0 27 24 q-10 -10 -27 -10 q-17 0 -27 10z" fill="#1d1a24"/>
-    <ellipse cx="0" cy="-92" rx="9" ry="6" fill="#1d1a24"/><path d="M-6 -90 q6 -10 14 -4" stroke="#1d1a24" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <circle cx="-10" cy="-58" r="3" fill="#1d1a24"/><circle cx="10" cy="-58" r="3" fill="#1d1a24"/>
-    <path d="M-9 -44 q9 7 18 0" stroke="#7a3a2a" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <circle cx="-18" cy="-48" r="5" fill="#f2a08a" opacity=".6"/><circle cx="18" cy="-48" r="5" fill="#f2a08a" opacity=".6"/></g>`;
-}
 function nobori(x, y, col, word) {
   return `<g transform="translate(${x} ${y})"><path d="M0 0 V240" stroke="#3b2a1c" stroke-width="5"/><rect x="4" y="10" width="46" height="200" fill="${col}"/>
     <rect x="4" y="10" width="46" height="10" fill="#f5ecd7"/>${[...word].map((ch, i) => `<text x="27" y="${52 + i * 36}" text-anchor="middle" font-family="Bungee, sans-serif" font-size="26" fill="#f5ecd7">${ch}</text>`).join("")}
@@ -2250,7 +2277,7 @@ function lantern(x, y) {
     <text x="0" y="22" text-anchor="middle" font-size="26" font-weight="700" fill="#f5ecd7">大</text><rect x="-14" y="38" width="28" height="6" rx="2" fill="#2a2140"/>
     <path d="M-4 44 v12 M0 44 v14 M4 44 v12" stroke="#f2b64a" stroke-width="1.6"/></g>`;
 }
-// a ringside friend cheering the Yokozuna on: arms up, eyes squeezed shut, mouth open. Feet at (0, 0).
+// a ringside friend cheering the big boy on: arms up, eyes squeezed shut, mouth open. Feet at (0, 0).
 function sumoFan(x, y, s, o) {
   const skin = o.skin, dark = o.shade, belt = o.belt;
   return `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:dance ${1.1 + o.d * .3}s ease-in-out ${o.d}s infinite;transform-box:fill-box;transform-origin:50% 100%">
@@ -2277,7 +2304,7 @@ function cheer(x, y, word) {
 function dojoScene(big) {
   const w = big ? `${Math.round(big.weight)}` : "---";
   const who = big ? big.player.toUpperCase() : "NO WEIGH-IN YET";
-  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Big Boys Dojo: a sumo ring under a hanging roof, a sumo wrestler stomping in the ring while three sumo friends cheer him on, and a weigh-in scale">
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Big Boys Dojo: a sumo ring under a hanging roof, a giant bearded strongman breaking a stack of bricks in the ring while three sumo friends cheer him on, and a weigh-in scale">
     <rect width="1200" height="560" fill="#3a2a1e"/>
     <!-- back wall: wood and paper screens -->
     <rect y="0" width="1200" height="330" fill="#6b4a2e"/>${Array.from({ length: 25 }, (_, i) => `<path d="M${i * 50} 0 V330" stroke="#5a3d25" stroke-width="2"/>`).join("")}
@@ -2302,10 +2329,10 @@ function dojoScene(big) {
     <!-- his friends at the back of the ring and at ringside, cheering him up -->
     ${sumoFan(296, 426, .55, { skin: "#c98a5e", shade: "#a86e46", belt: "#2e7d32", d: .5 })}
     ${sumoFan(440, 394, .64, { skin: "#f0c096", shade: "#d9a37a", belt: "#c9302c", d: 0 })}
-    ${sumoFan(748, 394, .64, { skin: "#8d5a3b", shade: "#71452c", belt: "#1f4e9c", d: .3 })}
-    ${cheer(424, 274, "GANBARE!")}${cheer(764, 274, "BIG BOY!")}
-    <!-- the Yokozuna, stomping in the ring -->
-    <g transform="translate(600 300)">${sumoBot()}</g>
+    ${sumoFan(770, 394, .64, { skin: "#8d5a3b", shade: "#71452c", belt: "#1f4e9c", d: .3 })}
+    ${cheer(424, 274, "GANBARE!")}${cheer(806, 274, "BIG BOY!")}
+    <!-- the big boy himself, breaking bricks in the ring -->
+    ${bigBoyBot(626, 410, 1)}
     <!-- salt for the ring -->
     <g transform="translate(384 404)"><path d="M-16 0 h32 l-4 18 h-24z" fill="#8a6440" stroke="#5a3d25" stroke-width="2"/><ellipse cx="0" cy="0" rx="16" ry="5" fill="#fff"/></g>
     <!-- chanko-nabe on a low table -->

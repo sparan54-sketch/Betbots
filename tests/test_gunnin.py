@@ -77,13 +77,34 @@ class Card(unittest.TestCase):
         self.assertFalse(any(r.get("tag") for r in card))
         self.assertIn("No High Noon", GUN.last_note)
 
-    def test_tennis_first(self):
-        t = [dict(cand(f"tennis-{i}", price=300, league="TENNIS"), source="tennis") for i in range(4)]
-        t = [gunnin.narrate(x, lambda lg: {}) for x in t]
-        cs = [cand(i, price=300, team=f"T{i}", story={f"T{i}": 5}) for i in range(1, 6)] + t + [cand(20, price=800)]
+    def test_tennis_is_a_preference_not_a_quota(self):
+        def tennis(i, price=300):
+            t = dict(cand(f"tennis-{i}", price=price, league="TENNIS"), source="tennis")
+            return gunnin.narrate(t, lambda lg: {})
+        # same price, no stories: he'd rather have the tennis match
+        rows = {r["event_id"]: r for r in GUN.evaluate([cand(1, price=300), tennis(1)], brain())}
+        self.assertGreater(rows["tennis-1"]["score"], rows["1"]["score"])
+        # but better plays elsewhere win the card: no tennis slots are reserved
+        cs = [cand(i, price=300, league=("NBA", "NHL", "NFL")[i % 3], team=f"T{i}", story={f"T{i}": -5}, public=80)
+              for i in range(1, 9)] + \
+             [tennis(i) for i in range(3)] + [cand(20, price=800)]
         card = GUN.select(cs, brain(), [])
-        self.assertEqual(sum(r["league"] == "TENNIS" for r in card), 3)
+        self.assertEqual(sum(r["league"] == "TENNIS" for r in card), 0)
         self.assertEqual(card[0]["tag"], "high noon")
+
+    def test_learns_from_results(self):
+        br = brain()
+        r = GUN.select([cand(1, price=400, team="Cold", story={"Cold": -5})], br, [])[0]
+        before = br["weights"]["due"]
+        B.learn(br, dict(r, result="loss", pl=-1.0, segments=B.segment_keys(r)))
+        self.assertLess(br["weights"]["due"], before)       # a losing "due" bet cools him on "due"
+        self.assertEqual(br["segments"]["Signal: they're due"]["l"], 1)
+
+    def test_voice(self):
+        text = " ".join(GUN.reasoning(dict(r, units=1), brain(), f"s{i}") for i, r in
+                        enumerate(GUN.evaluate([cand(i, price=300) for i in range(12)], brain())))
+        self.assertRegex(text, r"\b([A-Za-z])-\1")          # the stutter
+        self.assertIn("y'all", text)
 
     def test_cut_keeps_high_noon(self):
         cs = [cand(i, price=300 + i) for i in range(1, 7)] + [cand(20, price=1200)]

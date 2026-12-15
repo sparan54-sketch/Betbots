@@ -5,8 +5,9 @@ shot. His plays come from four places:
 
   1. The free board: moneylines, spreads and totals priced +250 or longer (mostly big-underdog moneylines), read and
      verified exactly like every other bot's.
-  2. Tennis, his favorite: match winners from every tennis tournament The Odds API has open (1 credit per tournament).
-     Graded from ESPN's ATP/WTA scoreboards. Tennis comes first on his card whenever the tour is on.
+  2. Tennis, which he likes: match winners from every tennis tournament The Odds API has open (1 credit per
+     tournament), read first. Graded from ESPN's ATP/WTA scoreboards. Tennis gets a small ranking nudge on his card,
+     never a quota: he bets whatever sport looks best.
   3. Alt lines: alternate point spreads at +250 or longer (1 credit per game), read on the games with the loudest
      story (the longest win or losing streak). Graded like any spread.
   4. Longshot player props: NHL anytime goal scorer and NFL anytime touchdown (1 credit per game). These are one-way

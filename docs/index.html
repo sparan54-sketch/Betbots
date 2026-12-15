@@ -1833,7 +1833,8 @@ function cowboyOnRocker() {
     <rect x="-14" y="-138" width="10" height="10" fill="${S}"/>
     <circle cx="-8" cy="-148" r="15" fill="${S}" stroke="#0003"/>
     <path d="M-6 -146 q6 1 7 5 q-4 1 -7 -1z" fill="#c98a52"/>
-    <circle cx="-1" cy="-152" r="1.8" fill="#1d130b"/><path d="M-5 -156 q4 -2 7 0" stroke="#4a2c14" stroke-width="1.6" fill="none"/>
+    <circle cx="-12" cy="-152" r="1.8" fill="#1d130b"/><path d="M-15 -156 q3 -2 6 0" stroke="#4a2c14" stroke-width="1.6" fill="none"/>
+    <path d="M-1 -151 L-21 -159 M-1 -151 L-22 -146" stroke="#111" stroke-width="1.3"/><ellipse cx="0" cy="-151.5" rx="4.6" ry="4" fill="#161616"/>
     <path d="M-14 -139 q8 -6 16 -1 q6 4 12 -2 q-2 7 -10 6 q-6 -1 -10 -1 q-5 1 -8 -2z" fill="#4a2c14"/>
     <path d="M4 -137 l16 3" stroke="#e8c35a" stroke-width="1.8" stroke-linecap="round"/>
     <ellipse cx="-8" cy="-158" rx="33" ry="6.5" fill="#6b4423" stroke="#3a220f" stroke-width="1.6"/>
@@ -1876,6 +1877,12 @@ function ranchScene() {
     ${posts.join("")}
     ${revolver(472, 420, 0.42, 90)}${revolver(208, 420, 0.42, 90)}${revolver(1130, 420, 0.42, 90)}
     ${bale(450, 470)}${bale(500, 496)}
+    <!-- his other love: shining strangers' boots -->
+    <g transform="translate(340 516)"><rect x="-30" y="-26" width="60" height="26" fill="#7a4a24" stroke="#4a2a12" stroke-width="2"/><rect x="-36" y="-32" width="72" height="8" fill="#8a5a30" stroke="#4a2a12" stroke-width="2"/>
+      <path d="M-14 -32 h18 v-22 h-10 v14 l-10 4 q-6 2 -6 4z" fill="#3a220f" stroke="#1d1007" stroke-width="1.5"/><path d="M-8 -50 h10" stroke="#fff" stroke-width="2" opacity=".7"/>
+      <ellipse cx="20" cy="-34" rx="8" ry="3" fill="#c9a227" stroke="#7a5a10"/><rect x="10" y="-44" width="18" height="6" rx="2" fill="#b3261e" transform="rotate(-15 19 -41)"/>
+      <path d="M-74 2 v-40" stroke="#6b4423" stroke-width="4"/><rect x="-116" y="-72" width="84" height="34" rx="3" fill="#f1dfb4" stroke="#6b4423" stroke-width="2"/>
+      <text x="-74" y="-58" text-anchor="middle" font-family="Bungee" font-size="10" fill="#6b2a12">BOOT SHINE</text><text x="-74" y="-46" text-anchor="middle" font-family="Inter" font-weight="700" font-size="8" fill="#3a2410">free for strangers</text></g>
     <!-- the ranch house porch -->
     <g><rect x="620" y="300" width="470" height="170" fill="#c98c4f" stroke="#7a4a24" stroke-width="3"/>
       <path d="M620 326 h470 M620 352 h470 M620 378 h470 M620 404 h470 M620 430 h470 M620 456 h470" stroke="#a8713c" stroke-width="2"/>
@@ -1937,7 +1944,7 @@ const GUN_FEAT = { due: "They're due", hot: "He's hot", obvious: "Too obvious", 
 function renderGunnin() {
   const el = document.getElementById("tab-gunnin"), b = state.bots.gunnin;
   const head = `<div class="scene">${ranchScene()}<div class="scene-title"><b>The Gunnin' Ranch</b><span>Home of Gunnin' and Gunnin' Bot</span></div></div>`;
-  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Gunnin' and Gunnin' Bot</h2><p class="muted">${esc(b ? b.bot.style : "Only shoots +250 or longer, fires one +500-or-longer High Noon shot every day, loves tennis, and bets the story: they're due, he's hot, it's too obvious.")}</p><div class="empty">No shots fired yet. He's still rocking on the porch. His first card posts with the next scheduled run.</div></div></div>`; return; }
+  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Gunnin' and Gunnin' Bot</h2><p class="muted">${esc(b ? b.bot.style : "Only shoots +250 or longer, fires one +500-or-longer High Noon shot every day, loves tennis, and bets the story: they're due, he's hot, it's too obvious.")}</p><div class="empty">No shots fired yet. He's still rockin' on the porch (or shinin' boots at the mall). His first card posts with the next scheduled run.</div></div></div>`; return; }
   const s = b.summary, br = b.brain, card = latestCard(b), last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result);
   const recs = GTAGS.map(([k, nm, col, fn]) => { const ps = b.picks.filter(fn), g = graded(ps), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
     return [nm, col, w, l, g.length - w - l, g.reduce((t, p) => t + p.pl, 0), ps.filter(p => !p.result).length]; });

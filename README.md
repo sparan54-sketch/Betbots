@@ -85,14 +85,16 @@ plays are kept when cards are cut to equal size. Each special has its own segmen
 
 ### Gunnin' and Gunnin' Bot, "The Gunslinger" (tab: The Gunnin' Ranch)
 
-A cowboy on a rocking chair at a ranch full of big pistols. Same shared rules (5-7 picks, 1u-3u, verified prices,
-equal cards), with his own range:
+A rocking-chair cowboy with a stutter and a Southern drawl, at a ranch full of big pistols. Outside of gambling he
+shines strangers' boots at the local mall. He's color blind in one eye and blind in the other (hence the eye patch),
+so he doesn't read jerseys, he reads stories. Same shared rules (5-7 picks, 1u-3u, verified prices, equal cards),
+with his own range:
 
 - **Every pick is +250 or longer** (up to +2500): moneylines, alt lines, longshot player props, whatever pays.
 - **The High Noon shot:** every day at least one pick is **+500 or longer**. If his card has none, his best +500 play
   replaces his lowest-ranked pick. It's always kept when cards are cut to equal size.
-- **He loves tennis.** Whenever a tournament is open, tennis match winners go on his card first (up to 3). Tennis
-  is off-season in December, so his tennis picks start when the tour comes back.
+- **He likes tennis.** He bets any sport, but tennis gets a small nudge in his rankings when a tournament is open
+  (never a quota). Tennis is off-season in December, so tennis can't show up until the tour comes back.
 - **He bets the story.** Three signals his brain weighs and learns from:
   - **They're due:** the team he's backing has lost 3+ straight (ESPN standings).
   - **He's hot:** the team he's backing has won 3+ straight (ESPN standings).
@@ -100,6 +102,10 @@ equal cards), with his own range:
 - Where the plays come from: the free board (mostly big-underdog moneylines); tennis match winners; alternate point
   spreads at +250 or longer on the games with the longest streaks; NHL anytime goal scorer and NFL anytime
   touchdown props. Tennis, alt lines and props cost Odds API credits: at most 6 a day.
+- **He learns and grows.** The +250 floor and the daily High Noon shot are fixed. Everything else is learned from
+  his own graded picks, like every bot: the weight on each story (and on tennis, line movement, records and the
+  rest) moves toward what actually cashes, and sports, markets, price ranges and stories that lose get picked less
+  and sized down. His "Campfire Notes" log what he took from each day.
 - Stakes: 1u-3u. A pick with more stories behind it gets more. Anything +500 or longer is capped at 1.5u, and
   +1000 or longer at 1u.
 

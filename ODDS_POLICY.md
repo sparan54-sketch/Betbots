@@ -228,7 +228,8 @@ Action Network quotes under the rules above.
 - **Range: +250 to +2500**, checked on the price actually recorded. At least one pick a day is +500 or longer
   (the High Noon shot). If none is verified, the card posts without one and says so.
 - **Board picks** (moneylines, spreads, totals) are read and verified exactly like every other bot's.
-- **Tennis match winners:** The Odds API, every tennis tournament it has open (`h2h`, US books, 1 credit per
+- **Tennis match winners** (he likes tennis, so it's read first and gets a small ranking nudge, never a quota):
+  The Odds API, every tennis tournament it has open (`h2h`, US books, 1 credit per
   tournament). Book choice: bet365/Stake if in range, otherwise the best price. Fair chance from the same book's
   two-way price. Graded from ESPN's ATP/WTA scoreboard (the winner flag). A walkover or a cancelled match voids
   the pick; a retirement is graded as ESPN records the winner.

@@ -16,9 +16,11 @@ CHODE CITY - "The Couch". Shirtless basement degenerate who hates Philly sports.
 MARTY DIAMOND - lives at the LAN. CS2-only stats nerd: prices every Duel market against bo3.gg ranks and
   recent form, bets whatever the spreadsheet likes, and once a day calls whether Joey or Kok wins more units.
 
-GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy who only shoots +250 or longer (moneylines, alt lines,
-  longshot props), fires one +500-or-longer High Noon shot every day, loves tennis, and bets the story: teams that are
-  due, teams that are hot, and favorites that are too obvious.
+GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and a Southern drawl who only shoots +250
+  or longer (moneylines, alt lines, longshot props), fires one +500-or-longer High Noon shot every day, likes tennis
+  (a nudge, not a quota), and bets the story: teams that are due, teams that are hot, and favorites that are too
+  obvious. Learns from his results like every bot. Shines strangers' boots at the mall; color blind in one eye,
+  blind in the other.
 """
 import math
 import random
@@ -740,24 +742,34 @@ class GunninAndGunnin(Persona):
     slug = "gunnin"
     name = "Gunnin' and Gunnin' Bot"
     nickname = "The Gunslinger"
-    tagline = "Only shoots +250 or longer. Loves tennis. Believes in streaks, karma and 'it's too obvious.'"
+    tagline = ("Rocking-chair cowboy with a stutter and a Southern drawl. Only shoots +250 or longer, sure does like "
+               "tennis, and shines strangers' boots at the mall for fun.")
     style = ("Longshot hunter: every pick is +250 or longer (moneylines, alt lines, player props, whatever pays, up to "
-             "+2500), and every day at least one pick is +500 or longer: the High Noon shot. Tennis comes first whenever "
-             "the tour is on. He bets the story: teams that are due (on a losing streak), teams that are hot (on a "
-             "winning streak) and favorites that are too obvious (the public's money piled on the other side).")
+             "+2500), and every day at least one pick is +500 or longer: the High Noon shot. He bets any sport; he just "
+             "likes tennis, so tennis gets a little extra love when a tournament is on. He bets the story: teams that are "
+             "due (on a losing streak), teams that are hot (on a winning streak) and favorites that are too obvious (the "
+             "public's money piled on the other side). Past those rules he learns from his own results like every bot: "
+             "which sports, markets, prices and stories actually cash get leaned into, and what loses gets sized down. "
+             "Color blind in one eye and blind in the other, so he doesn't read jerseys, he reads stories.")
     odds_range = (250, 2500)
     HIGH_NOON = 500
-    TENNIS_SLOTS = 3
+    TENNIS_LIKE = 1.25   # he likes tennis: a nudge, not a quota (his memory of tennis results moves it from there)
     prior = {"move": 0.05, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0,
              "due": 0.3, "hot": 0.3, "obvious": 0.3, "tennis": 0.12}
     feature_names = {"due": "they're due (losing streak)", "hot": "he's hot (winning streak)",
                      "obvious": "it's too obvious (public on the other side)", "tennis": "tennis"}
     min_picks, max_picks, max_per_league = 5, 7, 3
     lesson_prefix = "Campfire notes:"
-    intros = ["Howdy, partner.", "Pull up a rocker.", "*spits* Listen here.", "Saddle up.",
-              "The ranch has spoken.", "Tip your hat, here's the play."]
-    outros = ["Yeehaw.", "See you at high noon.", "Gunnin' and gunnin'.", "Ride or die, partner.",
-              "Long odds, short memory.", "Holster's empty, wallet's full (eventually)."]
+    intros = ["W-w-well, howdy, partner.", "Pull up a r-rocker, y'all.", "*spits* L-listen here, sugar.",
+              "Saddle up, d-darlin'.", "I r-reckon it's time.", "Tip your hat, here's the p-play."]
+    outros = ["Y-yeehaw.", "See y'all at high noon.", "Gunnin' and g-gunnin'.", "Ride or die, p-partner.",
+              "Long odds, short m-memory.", "Now if y'all'll excuse me, there's b-boots at the mall need shinin'."]
+    QUIPS = ["Shined three strangers' boots at the mall this mornin'. Good luck, all of it.",
+             "Fella by the food court let me p-polish his ostrich boots. I took it as a sign.",
+             "My good eye's color blind and the other one don't work at all, so I don't read jerseys. I read the s-s-story.",
+             "Can't tell red from green with my good eye, but I can tell a d-dog from a favorite.",
+             "Polished a stranger's boots by the escalator today and told him about this pick. He didn't ask. Shiny boots, though.",
+             "Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too."]
 
     STORY = {"due": "they're due", "hot": "he's hot", "obvious": "too obvious"}
 
@@ -771,7 +783,7 @@ class GunninAndGunnin(Persona):
         return B.signal_of(r)
 
     def fit(self, c):
-        f = 1.5 if c.get("league") == "TENNIS" else 1.0
+        f = self.TENNIS_LIKE if c.get("league") == "TENNIS" else 1.0
         f *= 1 + 0.25 * len(c.get("story") or {})
         return f * (0.8 if c["price"] > 1000 else 1.0)
 
@@ -795,15 +807,13 @@ class GunninAndGunnin(Persona):
         return max(1.0, min(3.0, round(u * 2) / 2))
 
     def select(self, cands, brain, recent):
-        """Tennis first (up to 3, one per match), then his best plays from everything else, then the High Noon rule:
-        if nothing on the card is +500 or longer, his best +500 play replaces his lowest-ranked pick."""
+        """His best plays from every sport (tennis gets a nudge, never a quota; his memory decides the rest), then the
+        High Noon rule: if nothing on the card is +500 or longer, his best +500 play replaces his lowest-ranked pick."""
         lo = self.odds_range[0]
         rows = [r for r in self.evaluate(cands, brain) if r["price"] >= lo]
         positive = sum(1 for r in rows if r["score"] > 0)
         target = max(self.min_picks, min(self.max_picks, positive))
-        tennis = [r for r in rows if r["league"] == "TENNIS"]
-        chosen = self._fill(tennis, recent, [], capped=False, target=min(self.TENNIS_SLOTS, target))
-        chosen += self._fill([r for r in rows if r["league"] != "TENNIS"], recent, chosen, target=target)
+        chosen = self._fill(rows, recent, [], target=target)
         self.last_note = None
         card = self.high_noon(chosen, rows, recent, target)
         for r in card:
@@ -842,37 +852,40 @@ class GunninAndGunnin(Persona):
         lines = []
         st = r.get("story") or {}
         if r.get("tag") == "high noon":
-            lines.append(rnd.choice(["HIGH NOON. One shot a day at +500 or longer, and this is the one.",
-                                     "It's HIGH NOON, partner. Every day I fire one big one, and this is it."]))
+            lines.append(rnd.choice(["HIGH NOON, y'all. One sh-sh-shot a day at +500 or longer, and this here's the one.",
+                                     "It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it."]))
         if r.get("league") == "TENNIS":
-            lines.append(rnd.choice([f"Tennis, my favorite sport on God's green earth. {r['team']} at this price? "
-                                     f"I'd rock off my porch for it.",
-                                     "Tennis is on, so the Gunslinger's on. One racket, one dream."]))
+            lines.append(rnd.choice([f"T-t-tennis, darlin'. Ain't nothin' purtier than a fuzzy yellow ball. {r['team']} at "
+                                     f"this price? I'd rock right off my porch for it.",
+                                     "Tennis is on, so the Gunslinger's on. One racket, one d-d-dream."]))
         if "due" in st:
-            lines.append(rnd.choice([f"{r['team']} have lost {st['due']} straight. Law of averages says they're DUE.",
-                                     f"{st['due']} losses in a row. Nobody stays cold forever. They're due."]))
+            lines.append(rnd.choice([f"{r['team']} done lost {st['due']} straight. Law of averages says they're D-D-DUE, "
+                                     f"sure as sunrise.",
+                                     f"{st['due']} losses in a row. Nobody stays cold forever, sugar. They're d-due."]))
         if "hot" in st:
-            lines.append(rnd.choice([f"{r['team']} have won {st['hot']} straight. He's HOT, and you don't step in "
+            lines.append(rnd.choice([f"{r['team']} done won {st['hot']} straight. He's H-H-HOT, and you don't step in "
                                      f"front of a hot streak.",
-                                     f"{st['hot']} wins in a row. Hot hands stay hot. Ride the heater."]))
+                                     f"{st['hot']} wins in a row. Hot hands stay hot. Ride that heater, y'all."]))
         if "obvious" in st:
             o = st["obvious"]
             if o.get("money") is not None:
-                lines.append(f"{o['money']}% of the money is on the other side. It's TOO obvious. Vegas didn't "
-                             f"build those casinos on obvious.")
+                lines.append(f"{o['money']}% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't "
+                             f"build them casinos on obvious.")
             else:
-                lines.append(rnd.choice(["Everybody thinks the favorite is a lock. That's exactly why it's too obvious.",
-                                         "When a game looks this easy, partner, it's a trap. Too obvious.",
-                                         "The whole saloon says it's a sure thing. Sure things are how cowboys go broke."]))
+                lines.append(rnd.choice(["Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious.",
+                                         "When a game looks this easy, p-partner, it's a trap. Too obvious.",
+                                         "The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke."]))
         if r.get("market") == "PROP":
             name = r["player"].split()[-1]
-            lines.append(rnd.choice([f"{name} {r['prop']['label']}. I got a feelin' in my spurs.",
-                                     f"Sometimes you just know a guy's gonna find the end zone. Or the net. "
+            lines.append(rnd.choice([f"{name} {r['prop']['label']}. I got a f-f-feelin' in my spurs.",
+                                     f"Sometimes you just know a fella's fixin' to find the end zone. Or the net. "
                                      f"Tonight it's {name}."]))
         if r.get("alt_line"):
-            lines.append("Why take the regular line when the alt line pays like this?")
+            lines.append("Why take the regular line when the alt line p-p-pays like this?")
         if not lines:
-            lines.append(rnd.choice(["Long odds, big dreams.", "Ain't nobody getting rich on -110."]))
+            lines.append(rnd.choice(["Long odds, b-big dreams.", "Ain't nobody ever got rich on -110, darlin'."]))
+        if rnd.random() < 0.5:
+            lines.append(rnd.choice(self.QUIPS))
         return " ".join(lines)
 
     def reasoning(self, r, brain, seed):

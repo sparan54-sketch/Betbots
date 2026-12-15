@@ -135,32 +135,46 @@ class Persona:
                 per_league[r["league"]] = per_league.get(r["league"], 0) + 1
         return chosen
 
+    # PHRASES: a bot's own wordings for the fact sentences, {key: [format strings]}. A bot without one for a key uses
+    # the house wording (and draws no random numbers for it, so its write-ups don't change).
+    PHRASES = {}
+
+    def say(self, key, rnd, default, **kw):
+        opts = self.PHRASES.get(key)
+        return (rnd.choice(opts) if opts else default).format(**kw)
+
     def reasoning(self, r, brain, seed):
         if r.get("alt"):         # Joey's alt-line trial: his read on the original line, then the swap
             o = r["alt"]["original"]
-            return (f"{r['alt']['why_original']} Alt-line trial: moved off {o['pick']} {fmt(o['price'])} "
-                    f"({o['book']}) to {r['pick']} {fmt(r['price'])} at {r['book']}, the first alt line at +200 or "
-                    f"better. Same {r['units']:g}u stake; the original line is tracked alongside.")
+            return r["alt"]["why_original"] + " " + self.say(
+                "alt", random.Random(seed + "alt"),
+                "Alt-line trial: moved off {orig} ({obook}) to {pick} {price} at {book}, the first alt line at +200 or "
+                "better. Same {units}u stake; the original line is tracked alongside.",
+                orig=f"{o['pick']} {fmt(o['price'])}", obook=o["book"], pick=r["pick"], price=fmt(r["price"]),
+                book=r["book"], units=f"{r['units']:g}")
         rnd = random.Random(seed)
         book = r.get("book", "DraftKings")
-        facts = [f"{book} has {r['pick']} {fmt(r['price'])} ({r['implied']:.1%} implied, {r['fair']:.1%} no-vig)."]
+        facts = [self.say("book", rnd, "{book} has {pick} {price} ({imp} implied, {fair} no-vig).", book=book,
+                          pick=r["pick"], price=fmt(r["price"]), imp=f"{r['implied']:.1%}", fair=f"{r['fair']:.1%}")]
         if r["open_price"] is not None and abs(r["raw_move"]) >= 0.012:
             was = f"{r['open_line']:+g} {fmt(r['open_price'])}" if r["market"] == "SPREAD" else (
                 f"{r['open_line']:g} {fmt(r['open_price'])}" if r["market"] == "TOTAL" else fmt(r["open_price"]))
-            facts.append(f"Opened {was}; market has shifted {abs(r['raw_move']):.1%} "
-                         f"{'toward' if r['raw_move'] > 0 else 'away from'} this side.")
+            facts.append(self.say("move", rnd, "Opened {was}; market has shifted {mv} {dir} this side.", was=was,
+                                  mv=f"{abs(r['raw_move']):.1%}", dir="toward" if r["raw_move"] > 0 else "away from"))
         if abs(r["raw_rec"]) >= 0.02 and r["team"]:
-            facts.append(f"Records say {r['team']} is {'under' if r['raw_rec'] > 0 else 'over'}valued by "
-                         f"~{abs(r['raw_rec']):.1%}.")
-        facts.append(f"My number: {r['prob']:.1%} to cash, EV {r['ev']:+.1%} per unit.")
+            facts.append(self.say("rec", rnd, "Records say {team} is {uo}valued by ~{x}.", team=r["team"],
+                                  uo="under" if r["raw_rec"] > 0 else "over", x=f"{abs(r['raw_rec']):.1%}"))
+        facts.append(self.say("number", rnd, "My number: {p} to cash, EV {ev} per unit.", p=f"{r['prob']:.1%}",
+                              ev=f"{r['ev']:+.1%}"))
         mem = [k for k in B.segment_keys(r) if B.seg_stats(brain, k)["n"] >= 3]
         if mem:
             k = max(mem, key=lambda k: abs(B.seg_stats(brain, k)["pl"]))
             s = B.seg_stats(brain, k)
-            facts.append(f"Memory: {k.split(': ', 1)[1]} plays are {s['w']}-{s['l']}-{s['p']}, {s['pl']:+.1f}u"
-                         f" (sizing x{r['seg_mult']:.2f}).")
+            facts.append(self.say("memory", rnd, "Memory: {k} plays are {rec}, {pl} (sizing x{m}).",
+                                  k=k.split(': ', 1)[1], rec=f"{s['w']}-{s['l']}-{s['p']}", pl=f"{s['pl']:+.1f}u",
+                                  m=f"{r['seg_mult']:.2f}"))
         if r.get("forced") and not r.get("house"):
-            facts.append("Thin board: no true edge here; this is the daily-minimum play, kept small.")
+            facts.append(self.say("thin", rnd, "Thin board: no true edge here; this is the daily-minimum play, kept small."))
         if r.get("fallback") and self.show_fallback:
             facts.append(f"Fallback play: not enough verified {'/'.join(self.focus_leagues)} plays today, "
                          f"so this one comes from outside the specialty.")
@@ -171,8 +185,8 @@ class Persona:
                          f"({r['player']}, {r.get('taco_origin', 'eligible')}), out of {r.get('taco_pool', 'the')} "
                          f"I priced.")
         if r.get("prop_of_day"):
-            facts.append(f"Player prop of the day: the likeliest to hit of the {r.get('prop_pool', 'priced')} "
-                         f"player prop sides I priced today.")
+            facts.append(self.say("prop", rnd, "Player prop of the day: the likeliest to hit of the {n} player prop "
+                                  "sides I priced today.", n=r.get("prop_pool", "priced")))
         flavor = self.flavor(r, rnd)
         return f"{rnd.choice(self.intros)} {flavor} " + " ".join(facts) + f" {rnd.choice(self.outros)}"
 
@@ -197,9 +211,66 @@ class JoeyChestnut(Persona):
     exclude_leagues = ("NCAAW",)  # Joey's board is unchanged by Kok's women's-hoops specialty
     lesson_prefix = "Note to the family:"
     intros = ["Listen to me.", "Sit down, I'm only sayin' this once.", "The family's been watchin' this one.",
-              "I got a guy who knows a guy.", "Capisce? Here's the play.", "Close the door."]
+              "I got a guy who knows a guy.", "Capisce? Here's the play.", "Close the door.",
+              "Pull up a chair. Not that one.", "Pour yourself an espresso and pay attention.",
+              "Word came down from the top floor.", "I made some calls this morning.", "This stays between us.",
+              "Lean in. The walls got ears.", "Business before pleasure.", "You didn't hear this from me.",
+              "The consigliere ran the numbers twice.", "I been around long enough to know a sure thing.",
+              "Turn the radio down. I'm talkin'.", "Here's how it's gonna go.", "Somebody get the door.",
+              "I'm gonna say this nice, one time.", "Grab a cannoli and listen.", "Forty years in this business. Listen.",
+              "The phone rang early today.", "Don't interrupt me."]
     outros = ["Fuggedaboutit.", "That's business.", "Tell the boys.", "Nobody leaves the table till it cashes.",
-              "We collect Sunday.", "Don't make me come down there."]
+              "We collect Sunday.", "Don't make me come down there.", "Put it on the books.", "Kiss the ring.",
+              "It's not personal. It's business.", "We'll talk after the final whistle.", "The envelope comes Monday.",
+              "Now get outta here.", "Tell the bookie to get the cash ready.", "That's the way it's done.",
+              "Keep your mouth shut and your ticket safe.", "Make it happen.", "End of discussion.",
+              "The family thanks you.", "Go light a candle.", "Bada bing.", "My door's always open. Knock first.",
+              "We never had this conversation.", "Respect the number.", "Salute."]
+    PHRASES = {
+        "book": ["{book} has {pick} {price} ({imp} implied, {fair} no-vig).",
+                 "{book} is hangin' {pick} at {price}: {imp} implied, {fair} once you strip the juice.",
+                 "Over at {book}: {pick} {price}. That's {imp} implied, {fair} no-vig.",
+                 "{book} put up {pick} {price} ({imp} implied, {fair} without the vig).",
+                 "The number at {book}: {pick} {price}, {imp} implied, {fair} fair.",
+                 "{book} is dealin' {pick} {price}. Implied {imp}; take the vig out and it's {fair}."],
+        "move": ["Opened {was}; market has shifted {mv} {dir} this side.",
+                 "This thing opened {was}. Since then the market's moved {mv} {dir} us.",
+                 "Started life at {was}; {mv} of movement {dir} this side since.",
+                 "Opening number was {was}. The money's pushed it {mv} {dir} our side.",
+                 "Came out at {was}, and it's walked {mv} {dir} this side since."],
+        "rec": ["Records say {team} is {uo}valued by ~{x}.",
+                "The standings tell me {team} is {uo}valued by about {x}.",
+                "Check the ledger: {team} is {uo}valued by ~{x}.",
+                "Win-loss books have {team} {uo}valued by roughly {x}.",
+                "The record don't lie: {team} is {uo}valued by ~{x}."],
+        "number": ["My number: {p} to cash, EV {ev} per unit.",
+                   "The family's number: {p} to cash, {ev} per unit in expectation.",
+                   "Way I figure it: {p} to cash, EV {ev} a unit.",
+                   "My accountant says {p} to cash, EV {ev} per unit.",
+                   "Bottom line: {p} to cash, EV {ev} per unit.",
+                   "I make it {p} to cash, EV {ev} per unit."],
+        "memory": ["Memory: {k} plays are {rec}, {pl} (sizing x{m}).",
+                   "The books on {k} plays: {rec}, {pl} (sizing x{m}).",
+                   "I remember every {k} play: {rec}, {pl}, so the size is x{m}.",
+                   "Family history on {k} plays: {rec}, {pl} (sizing x{m}).",
+                   "The ledger on {k} plays reads {rec}, {pl}; sizing x{m}."],
+        "thin": ["Thin board: no true edge here; this is the daily-minimum play, kept small.",
+                 "Slow night on the street: no real edge, so it's the minimum play at the minimum size.",
+                 "Ain't much on the board tonight. Daily-minimum play, kept small.",
+                 "Quiet night. No real edge, so we keep it small and keep it moving."],
+        "prop": ["Player prop of the day: the likeliest to hit of the {n} player prop sides I priced today.",
+                 "Prop of the day: I priced {n} player prop sides and this one's the surest.",
+                 "Out of {n} player prop sides I looked at, this is the likeliest to hit.",
+                 "I went through {n} player prop sides today. This one's the safest bet in the building."],
+        "alt": ["Alt-line trial: moved off {orig} ({obook}) to {pick} {price} at {book}, the first alt line at +200 or "
+                "better. Same {units}u stake; the original line is tracked alongside.",
+                "Then we sweeten it: off {orig} ({obook}), onto {pick} {price} at {book}, the first alt at +200 or "
+                "better. Same {units}u; the original line gets tracked too.",
+                "Alt-line trial says we get greedy: {orig} ({obook}) becomes {pick} {price} at {book}, the first alt "
+                "line at +200 or better. Still {units}u, and we track the original.",
+                "For the trial we moved off {orig} ({obook}) to {pick} {price} at {book}: first alt at +200 or better. "
+                "Same {units}u stake; the original stays on the books."],
+    }
 
     def fit(self, c):
         a = c["price"]
@@ -224,18 +295,52 @@ class JoeyChestnut(Persona):
         if r.get("taco"):
             name = r["player"]
             return rnd.choice([f"TACO TUESDAY SPECIAL. Every Tuesday the family saves a seat for one player, and tonight it's {name}.",
-                               f"It's Taco Tuesday, so the Don orders the special: {name}. Extra guac, extra conviction."])
+                               f"It's Taco Tuesday, so the Don orders the special: {name}. Extra guac, extra conviction.",
+                               f"Taco Tuesday. The kitchen's open and {name} is the special of the house.",
+                               f"Every Tuesday somebody gets the good table. Tonight {name} sits by the window.",
+                               f"Taco Tuesday special, and the family picked {name}. You don't send back the special."])
         if r.get("market") == "PROP":
             name = r["player"].split()[-1]
             return rnd.choice([f"Prop of the day. Out of every player prop on the board, {name} is the one I trust most.",
-                               f"Every day the family takes one player prop, the surest thing on the board. Today it's {name}."])
+                               f"Every day the family takes one player prop, the surest thing on the board. Today it's {name}.",
+                               f"One player a day gets the family's trust. Today that's {name}.",
+                               f"{name}. I've watched him for years. He does his job, we get paid.",
+                               f"Prop of the day goes to {name}. Reliable, like a good mechanic.",
+                               f"I don't bet on fireworks. I bet on {name} doing what {name} does."])
         if r["features"]["move"] >= 0.3:
             return rnd.choice(["The smart money already came through. We follow the money, we don't fight it.",
-                               "Somebody important moved this number. I respect that."])
+                               "Somebody important moved this number. I respect that.",
+                               "Big money walked in and moved this line. When the big boys talk, I listen.",
+                               "The line moved, and lines don't move by accident. Somebody knows something.",
+                               "I seen this before. Heavy money shows up early, the number moves, we ride along.",
+                               "The sharps got here first. No shame in followin' the right people."])
+        if r["market"] == "TOTAL":
+            return rnd.choice(["Points ain't personal. It's arithmetic.",
+                               "I don't care who wins. I care about the scoreboard adding up right.",
+                               "Total's a simple business. Add 'em up, get paid."])
+        if r["price"] < 0 and r["market"] == "SPREAD" and (r.get("line") or 0) > 0:
+            return rnd.choice(["We don't chase longshots. We collect.", "Boring wins pay for the house.",
+                               "Takin' the points. A cushion's a beautiful thing.",
+                               "They wanna give us all those points? Thank you very much.",
+                               "Points are insurance, and the family's always insured.",
+                               "We don't need 'em to win. We need 'em to stay close. Different business."])
         if r["price"] < 0:
-            return rnd.choice(["We don't chase longshots. We collect.", "Boring wins pay for the house."])
+            return rnd.choice(["We don't chase longshots. We collect.", "Boring wins pay for the house.",
+                               "Favorites pay the rent. Longshots pay for regret.",
+                               "Laying the price. Quiet money is still money.",
+                               "This is a collection, not a gamble.",
+                               "Steady hands, steady income. That's the family way.",
+                               "You don't build an empire on hunches. You build it on favorites."])
+        if r["features"].get("rec", 0) >= 0.25:
+            return rnd.choice(["The record says this team's better than the price. I trust records more than people.",
+                               "Look at the record, then look at the price. One of 'em is lyin'.",
+                               "A team with that record don't get priced like this. Somebody made a mistake."])
         return rnd.choice(["Every now and then the dog gets a seat at the table.",
-                           "A short price on the right side. That's an offer I can't refuse."])
+                           "A short price on the right side. That's an offer I can't refuse.",
+                           "Even the family takes a dog for a walk sometimes.",
+                           "I don't love plus money. But I love value more.",
+                           "Small price, plus side. The house can live with that.",
+                           "Underdog, sure. But this dog's got papers."])
 
 
 class KokGobler(Persona):

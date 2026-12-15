@@ -104,7 +104,10 @@ class Apply(unittest.TestCase):
             cards = engine.make_cards(states, [], datetime.now(timezone.utc), label="2026-12-08")
         self.assertEqual((len(cards["joey"]), len(cards["kok"])), (5, 5))
         self.assertEqual(sum(1 for p in cards["joey"] if p.get("alt")), 3)
-        self.assertIn("Alt-line trial: moved off Miami Heat -3.5", cards["joey"][0]["reasoning"])
+        why = cards["joey"][0]["reasoning"]                   # Joey words it his way; the facts are always there
+        self.assertIn("Miami Heat -3.5 -110 (DraftKings)", why)
+        self.assertIn("Miami Heat -8.5 +205", why)
+        self.assertIn("+200 or better", why)
 
 
 def graded_alt(i, alt_res, orig_res, units=2.0, alt_price=205, orig_price=-110):

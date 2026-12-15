@@ -2148,10 +2148,34 @@ function lantern(x, y) {
     <text x="0" y="22" text-anchor="middle" font-size="26" font-weight="700" fill="#f5ecd7">大</text><rect x="-14" y="38" width="28" height="6" rx="2" fill="#2a2140"/>
     <path d="M-4 44 v12 M0 44 v14 M4 44 v12" stroke="#f2b64a" stroke-width="1.6"/></g>`;
 }
+// a ringside friend cheering the Yokozuna on: arms up, eyes squeezed shut, mouth open. Feet at (0, 0).
+function sumoFan(x, y, s, o) {
+  const skin = o.skin, dark = o.shade, belt = o.belt;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:dance ${1.1 + o.d * .3}s ease-in-out ${o.d}s infinite;transform-box:fill-box;transform-origin:50% 100%">
+    <ellipse cx="0" cy="0" rx="54" ry="8" fill="#0003"/>
+    <path d="M-34 -40 q-8 22 -6 40 h22 q0 -18 6 -32z M34 -40 q8 22 6 40 h-22 q0 -18 -6 -32z" fill="${dark}"/>
+    <path d="M-44 -96 L-60 -150 M44 -96 L60 -150" stroke="${skin}" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="-62" cy="-156" r="11" fill="${skin}"/><circle cx="62" cy="-156" r="11" fill="${skin}"/>
+    <ellipse cx="0" cy="-62" rx="54" ry="48" fill="${skin}"/>
+    <path d="M-30 -84 q8 7 16 0 M14 -84 q8 7 16 0" stroke="${dark}" stroke-width="3" fill="none"/>
+    <path d="M-53 -44 q53 22 106 0 v17 q-53 22 -106 0z" fill="${belt}"/><path d="M-9 -32 h18 l-3 24 h-12z" fill="${belt}"/>
+    <circle cx="0" cy="-124" r="24" fill="${skin}"/>
+    <path d="M-23 -130 q2 -20 23 -20 q21 0 23 20 q-9 -8 -23 -8 q-14 0 -23 8z" fill="#1d1a24"/>
+    <ellipse cx="0" cy="-153" rx="8" ry="5" fill="#1d1a24"/>
+    <path d="M-14 -126 l5 -4 l5 4 M4 -126 l5 -4 l5 4" stroke="#1d1a24" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-112" rx="7" ry="6" fill="#7a2a2a"/>
+    <circle cx="-16" cy="-114" r="4.5" fill="#f2a08a" opacity=".6"/><circle cx="16" cy="-114" r="4.5" fill="#f2a08a" opacity=".6"/></g></g>`;
+}
+function cheer(x, y, word) {
+  const w = word.length * 13 + 26;
+  return `<g transform="translate(${x} ${y})"><rect x="${-w / 2}" y="-22" width="${w}" height="34" rx="17" fill="#f5ecd7" stroke="#2a2140" stroke-width="3"/>
+    <path d="M-8 11 l4 14 l10 -14" fill="#f5ecd7" stroke="#2a2140" stroke-width="3" stroke-linejoin="round"/><path d="M-6 9 h10" stroke="#f5ecd7" stroke-width="5"/>
+    <text x="0" y="2" text-anchor="middle" font-family="Bungee, sans-serif" font-size="17" fill="#c9302c">${word}</text></g>`;
+}
 function dojoScene(big) {
   const w = big ? `${Math.round(big.weight)}` : "---";
   const who = big ? big.player.toUpperCase() : "NO WEIGH-IN YET";
-  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Big Boys Dojo: a sumo ring under a hanging roof, a sumo wrestler stomping in the ring and a weigh-in scale">
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Big Boys Dojo: a sumo ring under a hanging roof, a sumo wrestler stomping in the ring while three sumo friends cheer him on, and a weigh-in scale">
     <rect width="1200" height="560" fill="#3a2a1e"/>
     <!-- back wall: wood and paper screens -->
     <rect y="0" width="1200" height="330" fill="#6b4a2e"/>${Array.from({ length: 25 }, (_, i) => `<path d="M${i * 50} 0 V330" stroke="#5a3d25" stroke-width="2"/>`).join("")}
@@ -2173,6 +2197,11 @@ function dojoScene(big) {
       ${[[312, "#2e7d32"], [888, "#c9302c"], [342, "#f5ecd7"], [858, "#1d1a24"]].map(([x, c], i) => `<g><path d="M${x} 146 v${i < 2 ? 150 : 110}" stroke="${c}" stroke-width="5"/><path d="M${x - 10} ${i < 2 ? 296 : 256} l10 -14 l10 14 l-3 30 h-14z" fill="${c}"/></g>`).join("")}</g>
     ${lantern(262, 214)}${lantern(938, 214)}
     ${nobori(110, 300, "#c9302c", "BIG")}${nobori(1040, 300, "#5b3a8c", "BOYS")}
+    <!-- his friends at the back of the ring and at ringside, cheering him up -->
+    ${sumoFan(296, 426, .55, { skin: "#c98a5e", shade: "#a86e46", belt: "#2e7d32", d: .5 })}
+    ${sumoFan(440, 394, .64, { skin: "#f0c096", shade: "#d9a37a", belt: "#c9302c", d: 0 })}
+    ${sumoFan(748, 394, .64, { skin: "#8d5a3b", shade: "#71452c", belt: "#1f4e9c", d: .3 })}
+    ${cheer(424, 274, "GANBARE!")}${cheer(764, 274, "BIG BOY!")}
     <!-- the Yokozuna, stomping in the ring -->
     <g transform="translate(600 300)">${sumoBot()}</g>
     <!-- salt for the ring -->

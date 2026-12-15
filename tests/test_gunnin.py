@@ -172,6 +172,11 @@ class Reads(unittest.TestCase):
         self.assertEqual((r["pick"], r["price"], r["book"], r["line"]), ("Logan Cooley anytime goal", 430, "FanDuel", 0.5))
         self.assertEqual(r["prop"]["fair_from"], "one-way")
         self.assertAlmostEqual(r["fair"], round((1 / 4.9 + 1 / 5.3) / 2 * 0.92, 4))
+        # an outlier long price can't rate better than its own implied chance
+        read["data"]["bookmakers"][1]["markets"][0]["outcomes"][0]["price"] = 1500
+        r = gunnin.prop_candidates(GAME, read)[0]
+        self.assertEqual(r["price"], 1500)
+        self.assertLessEqual(r["fair"], round(1 / 16, 4))
 
     def test_extras_budget_and_order(self):
         class Api:

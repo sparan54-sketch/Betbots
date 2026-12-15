@@ -11,8 +11,8 @@ shot. His plays come from four places:
   3. Alt lines: alternate point spreads at +250 or longer (1 credit per game), read on the games with the loudest
      story (the longest win or losing streak). Graded like any spread.
   4. Longshot player props: NHL anytime goal scorer and NFL anytime touchdown (1 credit per game). These are one-way
-     ("Yes" only) markets: with no "No" price at the same book, the fair chance is the books' average implied chance
-     less an assumed 8% margin. Graded from ESPN's box score (goals; rushing, receiving, return and defensive
+     ("Yes" only) markets: with no "No" price at the same book, the fair chance is the median book's implied chance
+     less an assumed 8% margin, and never better than the chosen price's own implied chance. Graded from ESPN's box score (goals; rushing, receiving, return and defensive
      touchdowns). A player who isn't in the box score voids the pick.
 
 The stories he bets (features his brain weighs and learns from):
@@ -309,7 +309,11 @@ def prop_candidates(game, read, lo=LO, hi=HI):
         if book in no.get(player, {}):
             fair, how = no_vig([price, no[player][book]])[0], "two-way"
         else:
-            fair, how = sum(implied(p) for p in books.values()) / len(books) * (1 - ONE_WAY_MARGIN), "one-way"
+            # consensus (median book) less an assumed margin, and never better than the price's own implied chance:
+            # one book's outlier price can't manufacture an edge on a Yes-only market
+            imps = sorted(implied(p) for p in books.values())
+            med = imps[len(imps) // 2] if len(imps) % 2 else (imps[len(imps) // 2 - 1] + imps[len(imps) // 2]) / 2
+            fair, how = min(med * (1 - ONE_WAY_MARGIN), implied(price)), "one-way"
         out.append(_base(
             event_id=game["event_id"], source=game["source"], league=league, league_name=game["league_name"],
             start=game["start"], matchup=f"{game['away']['name']} @ {game['home']['name']}", market="PROP",

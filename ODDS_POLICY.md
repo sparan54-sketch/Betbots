@@ -236,8 +236,9 @@ Action Network quotes under the rules above.
 - **Alt lines:** alternate point spreads from The Odds API (1 credit per game), read on the games with the longest
   win or losing streak. Fair chance from the same book's other side of that line. Graded like any spread.
 - **Longshot props:** NHL anytime goal scorer and NFL anytime touchdown (1 credit per game). These markets are
-  usually "Yes" only: with no "No" at the same book, the fair chance is the books' average implied chance less an
-  assumed 8% margin, and the write-up says so. Graded from ESPN's box score: goals (NHL); rushing, receiving,
+  usually "Yes" only: with no "No" at the same book, the fair chance is the median book's implied chance less an
+  assumed 8% margin, never better than the chosen price's own implied chance (so one book's outlier price can't
+  create an edge), and the write-up says so. Graded from ESPN's box score: goals (NHL); rushing, receiving,
   return and defensive touchdowns (NFL; passing touchdowns don't count). A player not in the box score voids it.
 - **Credits:** at most 6 a day, tennis first, then alt lines, then props. Below 50 left, or with no key, he plays
   the free board only.

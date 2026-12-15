@@ -597,7 +597,7 @@ def day_window(day, now):
     return hours, (lambda t: max(lo, now) <= espn.parse_time(t) < hi)
 
 
-def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None):
+def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, only=None):
     """Make the day's cards. With `day` (an ET date) the cards are for that date's games only, so the nightly
     run can post tomorrow's cards. Joey and Kok pick first; Marty's Joey-vs-Kok call is made from their cards."""
     now = now or datetime.now(timezone.utc)
@@ -618,6 +618,8 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None):
         done, needs_call, early = set(), False, []
     active = {s: st for s, st in states.items() if s not in done or (s == "marty" and needs_call and
                                                                     not {"joey", "kok"} & done)}
+    if only:   # card just these bots; everyone else is left as is (their posted cards still set the equal-cards count)
+        active = {s: st for s, st in active.items() if s in only}
     if not active or set(active) == {"marty"} and needs_call:
         print(f"Already carded today ({today}); use --force for a second card")
         return

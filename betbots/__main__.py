@@ -19,16 +19,19 @@ def main():
     ap.add_argument("--end", help="backtest end YYYY-MM-DD")
     ap.add_argument("--date", help="ET date YYYY-MM-DD to card: for `picks`/`daily` (default: next 24h) and "
                                     "`early`/`nightly` (default tomorrow)")
+    ap.add_argument("--bots", help="comma list of bot slugs to card (picks/daily/nightly), e.g. gunnin; the rest "
+                                    "are left alone and a bot that already carded that day still counts for equal cards")
     ap.add_argument("--leagues", help="comma list for backtest, e.g. NBA,NHL,NFL")
     a = ap.parse_args()
     tomorrow = (datetime.now(timezone.utc).astimezone(engine.ET) + timedelta(days=1)).date()
     given = datetime.strptime(a.date, "%Y-%m-%d").date() if a.date else None
     if a.command in ("grade", "daily", "nightly"):
         engine.cmd_grade(a.data_dir)
+    only = set(a.bots.split(",")) if a.bots else None
     if a.command in ("picks", "daily"):
-        engine.cmd_picks(a.data_dir, a.hours, dry=a.dry_run, force=a.force, day=given)
+        engine.cmd_picks(a.data_dir, a.hours, dry=a.dry_run, force=a.force, day=given, only=only)
     if a.command == "nightly":
-        engine.cmd_picks(a.data_dir, dry=a.dry_run, force=a.force, day=given or tomorrow)
+        engine.cmd_picks(a.data_dir, dry=a.dry_run, force=a.force, day=given or tomorrow, only=only)
     if a.command == "early":
         engine.cmd_early(a.data_dir, given or tomorrow, dry=a.dry_run)
     if a.command == "backtest":

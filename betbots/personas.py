@@ -901,8 +901,8 @@ class GunninAndGunnin(Persona):
             extra.append(f"Story: {o['money']}% of the money is on the other side (Action Network)." if o.get("money")
                          is not None else f"Story: the favorite is {o['favorite']:.0%} to win, no-vig.")
         if (r.get("prop") or {}).get("fair_from") == "one-way":
-            extra.append("No two-way price on this prop, so the fair chance is the books' average implied chance less "
-                         "an assumed 8% margin.")
+            extra.append("No two-way price on this prop, so the fair chance is the median book's implied chance less "
+                         "an assumed 8% margin (never better than this price's own).")
         if r.get("alt_line"):
             extra.append("Alt line: an alternate point spread priced +250 or longer.")
         return text + (" " + " ".join(extra) if extra else "")

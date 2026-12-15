@@ -430,6 +430,7 @@
   .cardnote { margin: 0 0 8px; padding: 7px 10px; border-left: 3px solid #ff4fa3; background: #ff4fa31a; border-radius: 6px; font-size: 13px; }
   /* ---------- The Gunnin' Ranch ---------- */
   nav button[data-tab="gunnin"][aria-selected="true"] { background: #8a5a30; color: #ffe3a3; }
+  @keyframes graze { 0%,55%,100% { transform: rotate(0deg); } 68%,88% { transform: rotate(-26deg); } }
   @keyframes rock { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
   .t-gunnin { background: #3b2614; }
   .t-gunnin .scene-title b { display: block; font: 400 clamp(22px, 4.6cqw, 48px) Bungee, sans-serif; color: #ffe3a3; text-shadow: 0 3px 0 #6b2a12, 0 6px 14px #000a; letter-spacing: 1px; }
@@ -588,6 +589,41 @@ function joeyScene(m) {
 }
 
 // ---------------------------------------------------------------- KOK scene
+// ---------------------------------------------------------------- Kok's Maine: moose in women's college hoops jerseys
+// team names and colours only (no logos); flat fills only so iPhone Safari draws them
+const MOOSE_TEAMS = [["UCONN", "#0c2340", "#fff", 24], ["S. CAROLINA", "#73000a", "#fff", 21], ["LSU", "#461d7c", "#fdd023", 7],
+  ["IOWA", "#111", "#ffcd00", 22], ["TEXAS", "#bf5700", "#fff", 3], ["UCLA", "#2774ae", "#ffd100", 12], ["TENN", "#ff8200", "#fff", 31],
+  ["MAINE", "#003263", "#b0d7ff", 1], ["OREGON", "#154733", "#fee123", 10], ["L'VILLE", "#ad0000", "#111", 5], ["NOTRE DAME", "#0c2340", "#c99700", 14]];
+function moose(x, y, s, team, flip = false, graze = 0) {
+  const [nm, c1, c2, no] = MOOSE_TEAMS[team % MOOSE_TEAMS.length], B = "#5a3a22", D = "#3b2414", A = "#d2b07a";
+  const fs = nm.length > 6 ? 8.5 : 11;
+  return `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s})">
+    <ellipse cx="4" cy="0" rx="56" ry="6" fill="#000" opacity=".16"/>
+    <path d="M-30 -44 L-34 0 M-18 -44 L-16 0 M30 -44 L28 0 M42 -44 L46 0" stroke="${D}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-38 -4 h8 M-20 -4 h8 M24 -4 h8 M42 -4 h8" stroke="#1d120a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M50 -70 q10 4 6 16" stroke="${B}" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M-44 -66 Q-40 -96 -14 -94 Q10 -92 30 -84 Q58 -82 56 -58 Q54 -38 30 -40 L-30 -40 Q-48 -42 -44 -66Z" fill="${B}" stroke="${D}" stroke-width="2"/>
+    <!-- the jersey -->
+    <path d="M-34 -84 Q-12 -92 12 -88 Q34 -84 50 -76 L48 -46 Q30 -42 10 -43 L-30 -43 Q-38 -46 -36 -60Z" fill="${c1}" stroke="${D}" stroke-width="1.6"/>
+    <path d="M-34 -84 Q-12 -92 12 -88 Q34 -84 50 -76" stroke="${c2}" stroke-width="3.5" fill="none"/><path d="M-30 -45 L48 -48" stroke="${c2}" stroke-width="3" fill="none"/>
+    <g transform="scale(${flip ? -1 : 1} 1)"><text x="${flip ? -8 : 8}" y="-68" text-anchor="middle" font-family="Bungee, sans-serif" font-size="${fs}" fill="${c2}">${nm}</text>
+    <text x="${flip ? -8 : 8}" y="-51" text-anchor="middle" font-family="Bungee, sans-serif" font-size="14" fill="${c2}">${no}</text></g>
+    <g transform="translate(-38 -80)"><g style="transform-origin:0 0;${graze ? `animation:graze ${graze}s ease-in-out infinite` : ""}">
+      <path d="M6 4 L-14 -6 L-18 6 Z" fill="${B}"/>
+      <path d="M-10 -12 Q-24 -16 -40 -4 Q-52 4 -50 14 Q-46 22 -36 18 Q-24 14 -12 12 Q-2 8 -4 -4Z" fill="${B}" stroke="${D}" stroke-width="2"/>
+      <ellipse cx="-46" cy="12" rx="6" ry="5" fill="${D}"/><circle cx="-48" cy="10" r="1.4" fill="#000"/>
+      <path d="M-22 14 q-2 14 4 20 q6 -6 2 -20" fill="${B}" stroke="${D}" stroke-width="1.4"/>
+      <circle cx="-22" cy="-6" r="2.2" fill="#111"/><circle cx="-21.3" cy="-6.6" r=".7" fill="#fff"/>
+      <path d="M-8 -14 l6 -8 l2 9z" fill="${B}" stroke="${D}" stroke-width="1.2"/>
+      <path d="M-16 -16 Q-30 -30 -48 -28 L-52 -38 L-44 -36 L-46 -46 L-38 -40 L-36 -50 L-30 -42 L-24 -50 L-22 -38 Q-16 -30 -12 -18Z" fill="${A}" stroke="#8a6a3a" stroke-width="1.4"/>
+      <path d="M-8 -16 Q2 -32 18 -32 L24 -42 L24 -34 L32 -40 L30 -30 L38 -32 L32 -24 L40 -22 Q18 -16 -4 -12Z" fill="${A}" stroke="#8a6a3a" stroke-width="1.4"/>
+    </g></g>
+  </g>`;
+}
+function pine(x, y, s, c = "#2f6b3a") {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-4" y="-14" width="8" height="16" fill="#5a3a22"/>
+    <path d="M0 -96 L-20 -58 H-11 L-28 -32 H-16 L-34 -10 H34 L16 -32 H28 L11 -58 H20Z" fill="${c}"/><path d="M0 -96 L-20 -58 H-11 L-28 -32 H-16 L-34 -10 H0Z" fill="#000" opacity=".12"/></g>`;
+}
 function kokScene(m) {
   const cold = m === "cold", hot = m === "hot";
   const bulbs = Array.from({ length: 12 }, (_, i) => { const x = 452 + i * 21, y = 292 + Math.sin(i / 11 * Math.PI) * 10; const c = ["#ff4fa3", "#ffd34d", "#33d17a", "#33a1ff", "#b45cff", "#ff7a33"][i % 6];
@@ -605,6 +641,14 @@ function kokScene(m) {
   <rect width="1200" height="560" fill="url(#ksky)"/>
   ${cold ? "" : `<circle cx="180" cy="110" r="44" fill="#fff6d6" opacity=".9"/>`}
   ${[[620, 70], [980, 120], [420, 150]].map(([x, y]) => `<g fill="#fff" opacity="${cold ? .7 : .9}"><ellipse cx="${x}" cy="${y}" rx="46" ry="16"/><ellipse cx="${x + 30}" cy="${y - 8}" rx="30" ry="15"/><ellipse cx="${x - 28}" cy="${y + 2}" rx="26" ry="12"/></g>`).join("")}
+  <!-- Maine: mountains (snow on the big one), a lighthouse out on the point, pines on the ridge -->
+  <path d="M0 330 L0 262 L110 238 L210 262 L300 214 L352 176 L404 212 L470 246 L600 228 L700 262 L820 222 L930 256 L1040 236 L1200 250 V330Z" fill="${cold ? "#7d8e9c" : "#8aa3b8"}"/>
+  <path d="M330 194 L352 176 L376 196 L366 192 L356 200 L346 192Z" fill="#fff"/><path d="M806 232 L820 222 L834 233 L824 230 L816 236Z" fill="#fff" opacity=".9"/>
+  <path d="M0 330 L0 286 L160 276 L320 290 L520 278 L760 292 L960 280 L1200 288 V330Z" fill="${cold ? "#6b7f8e" : "#7593aa"}"/>
+  <path d="M1040 300 Q1100 286 1200 292 V330 H1020Z" fill="#7d7d78"/>
+  <g transform="translate(1128 300)"><path d="M-9 0 L-6 -58 H6 L9 0Z" fill="#fff" stroke="#9aa" stroke-width="1"/><path d="M-8 -20 H8 L7.4 -32 H-7.4Z" fill="#c42b2b"/><path d="M-7 -44 H7 L6.6 -52 H-6.6Z" fill="#c42b2b"/>
+    <rect x="-7" y="-68" width="14" height="10" fill="#333"/><rect x="-5" y="-66" width="10" height="7" fill="#ffe27a" style="animation:twinkle 2.4s infinite"/><path d="M-9 -68 L0 -78 L9 -68Z" fill="#c42b2b"/></g>
+  <path d="M0 336 ${Array.from({ length: 67 }, (_, i) => { const x = i * 18, h = 22 + (i * 37) % 19; return `L${x + 9} ${318 - h} L${x + 18} 330`; }).join(" ")} L1200 336Z" fill="${cold ? "#2a4a36" : "#2c5a36"}"/>
   <path d="M0 318 Q200 300 420 312 T820 306 T1200 314 V340 H0Z" fill="#86b85e"/>
   <rect y="330" width="1200" height="230" fill="url(#kdirt)"/>
   <g stroke="#3f8a2e" stroke-width="2" opacity=".75">${Array.from({ length: 90 }, (_, i) => { const x = (i * 131) % 1200, y = 345 + (i * 37) % 200; return `<path d="M${x} ${y} l-4 -14 M${x} ${y} l2 -16 M${x} ${y} l7 -12" fill="none"/>`; }).join("")}</g>
@@ -612,6 +656,11 @@ function kokScene(m) {
   <!-- broken fence -->
   <g fill="#7a6a4a">${[30, 110, 190, 270, 960, 1040, 1120].map((x, i) => `<rect x="${x}" y="${300 + (i % 3) * 3}" width="8" height="${44 - (i % 2) * 8}" transform="rotate(${(i % 3 - 1) * 6} ${x} 340)"/>`).join("")}</g>
   <path d="M34 312 Q72 322 114 314 M114 316 Q150 330 194 320 M964 318 Q1000 330 1044 318" stroke="#555" stroke-width="1.5" fill="none"/>
+  <!-- lobster buoys hung on the fence -->
+  ${[[980, 322, "#ffd21f", "#c42b2b"], [1004, 326, "#fff", "#1f5fa8"], [1028, 325, "#ff7ab6", "#fff"], [1062, 322, "#33a1ff", "#ffd21f"], [1094, 318, "#c42b2b", "#fff"]].map(([x, y, a, b]) => `<g transform="translate(${x} ${y})"><path d="M0 -8 v-6" stroke="#555" stroke-width="1.2"/><rect x="-5" y="-8" width="10" height="20" rx="5" fill="${a}" stroke="#0005" stroke-width="1"/><rect x="-5" y="0" width="10" height="5" fill="${b}"/><rect x="-1.5" y="12" width="3" height="5" fill="#8a6a3a"/></g>`).join("")}
+  ${pine(18, 340, 1.25)}${pine(1186, 346, 1.35)}${pine(1150, 338, .9, "#2a5e35")}${pine(92, 330, .8, "#2a5e35")}
+  <!-- moose out by the treeline -->
+  ${moose(60, 352, .5, 9, true, 7)}${moose(1050, 352, .48, 10, false, 6)}${moose(890, 330, .42, 8, true)}
   <!-- big billboard beside the trailer -->
   <g transform="${window.innerWidth <= 760 ? "translate(244 120) scale(.78)" : "translate(166 112)"}">
     <!-- silver-plated frame and legs: flat fills only (no gradients) so every browser draws it -->
@@ -717,6 +766,14 @@ function kokScene(m) {
   <!-- flamingo + mailbox -->
   <g transform="translate(372 404)"><path d="M0 0 q-14 -20 4 -30 q20 -6 22 10 q-4 14 -22 12" fill="#ff5fa8"/><path d="M14 -28 q-4 -26 8 -34" stroke="#ff5fa8" stroke-width="5" fill="none"/><circle cx="23" cy="-62" r="6" fill="#ff5fa8"/><path d="M28 -62 l8 4 -6 3z" fill="#222"/><path d="M6 -2 v30 M10 -2 v30" stroke="#333" stroke-width="2"/></g>
   <g transform="translate(1090 452) rotate(8)"><rect x="-3" y="0" width="6" height="56" fill="#6b4a2b"/><rect x="-18" y="-18" width="36" height="20" rx="8" fill="#7a7f86"/><rect x="14" y="-26" width="4" height="12" fill="#c42b2b"/></g>
+  <!-- welcome sign and the moose in the yard -->
+  <g transform="translate(1000 430)"><rect x="-4" y="0" width="7" height="44" fill="#5a3a22"/><rect x="66" y="0" width="7" height="44" fill="#5a3a22"/>
+    <rect x="-14" y="-46" width="98" height="50" rx="4" fill="#1f4d8c" stroke="#fff" stroke-width="2.5"/>
+    <text x="35" y="-28" text-anchor="middle" font-family="Bungee, sans-serif" font-size="11" fill="#fff">WELCOME TO</text>
+    <text x="35" y="-11" text-anchor="middle" font-family="Bungee, sans-serif" font-size="16" fill="#fff">MAINE</text>
+    <text x="35" y="-1" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="6.6" fill="#cfe2ff">The Way Life Should Be</text></g>
+  ${moose(330, 470, .78, 6, false, 8)}${moose(1150, 520, .9, 7, true)}${moose(458, 548, 1.05, 0, false, 9)}${moose(800, 556, 1.08, 1, true, 7.5)}
+  ${moose(60, 548, 1.0, 2, true)}${moose(960, 562, .95, 3, false, 10)}${moose(640, 404, .6, 4, true)}${moose(240, 512, .82, 5, true, 6.5)}
   ${cold ? `<rect width="1200" height="560" fill="#2a2a30" opacity=".22"/>` : ""}
   </svg>`;
 }
@@ -1120,7 +1177,7 @@ function renderHouse(k) {
   const card = latestCard(b), open = b.picks.filter(p => !p.result).sort((a, c) => a.start.localeCompare(c.start));
   const lastGradedDay = dailySeries(b.picks).slice(-1)[0];
   const lastResults = lastGradedDay ? graded(b.picks).filter(p => p.date === lastGradedDay.d) : [];
-  const title = k === "joey" ? ["The “U” Boulevard", "Estate of Joey Chestnut Bot · Miami"] : ["Chiquito Kok Drive", "Home of Kok Gobler Bot · Middle of Nowhere"];
+  const title = k === "joey" ? ["The “U” Boulevard", "Estate of Joey Chestnut Bot · Miami"] : ["Chiquito Kok Drive", "Home of Kok Gobler Bot · Maine"];
   const room = k === "joey" ? { card: "Today's Card — Inside the Estate", res: "Last Night's Results", brain: "The Study: What Joey Has Learned", lessons: "Notes to the Family", log: "The Ledger" }
     : { card: "Today's Card — Inside the Trailer", res: "Last Night's Results", brain: "The Brain: What Kok Bot Has Learned", lessons: "Dear Diary", log: "The Receipts" };
   el.innerHTML = `

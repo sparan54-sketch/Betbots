@@ -21,6 +21,10 @@ GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and 
   (a nudge, not a quota), and bets the story: teams that are due, teams that are hot, and favorites that are too
   obvious. Learns from his results like every bot. Shines strangers' boots at the mall; color blind in one eye,
   blind in the other.
+
+WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: player props on the heaviest rostered player in each game,
+  plus a daily prop on a Philadelphia-college grad and one on a Russian-born NHL player. A daily opening-tip pick joins
+  once a book we read prices the tip. Tops up with the big side (the team with the heavier big man) when props run thin.
 """
 import math
 import random
@@ -28,7 +32,7 @@ import random
 from . import brain as B
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot and Gunnin' and Gunnin' Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -908,4 +912,149 @@ class GunninAndGunnin(Persona):
         return text + (" " + " ".join(extra) if extra else "")
 
 
-BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin())}
+class WeLikeBigBoys(Persona):
+    slug = "bigboys"
+    name = "We Like Big Boys Bot"
+    nickname = "The Yokozuna"
+    tagline = ("Sumo-loving props man who bets on the biggest body in the building. Every day he backs a Philly-college "
+               "grad and a Russian hockey player too, and he'll take the opening tip the day a book prices it.")
+    style = ("Player props on the heaviest rostered player: in each NBA, NFL and NHL game he reads, the heaviest player on "
+             "either roster with a prop posted (weights from ESPN rosters). Every day one pick is a prop on a graduate of a "
+             "Philadelphia university (Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel) and one is a prop on a "
+             "Russian-born NHL player. One pick will be an opening-tip winner once a book we read prices the tip; none does "
+             "yet, so for now that pick is skipped. When too few props are priced he tops up with the big side: the team "
+             "whose heaviest player outweighs the other team's. Past those rules he learns from his results like every bot: "
+             "how much weight to give size, the Philly grads and the Russians, and which props cash.")
+    prior = {"move": 0.05, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.05, "long": 0.0,
+             "heavy": 0.2, "philly": 0.1, "russian": 0.1}
+    feature_names = {"heavy": "the bigger the better", "philly": "Philly-college grads", "russian": "Russian hockey players"}
+    min_picks, max_picks, max_per_league = 5, 7, 4
+    lesson_prefix = "Dojo notes:"
+    TAGS = {"philly grad": "Philly grad", "russian": "Russian hockey"}
+    intros = ["Ladies and gentlemen, the heavyweights have entered the ring.", "Clear the dohyo, the big boys are here.",
+              "Weigh-in's done. Here's who tipped the scale.", "Stomp the ring, throw the salt.",
+              "Chanko's on the stove and the card's on the board.", "Big bodies, big bets. Let's eat."]
+    outros = ["We like big boys.", "Size wins.", "Bow, stomp, cash.", "Heavy is the head that wears the belt.",
+              "See you at the weigh-in.", "Pass the chanko."]
+    QUIPS = ["Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science.",
+             "Small guys are fine. I just don't bet on them.",
+             "My scale goes to 400 and I've never once worried about it.",
+             "The bigger they are, the more they eat. The more they eat, the more they cash. That's the cycle.",
+             "Somebody said speed kills. Mass also does pretty well."]
+
+    def fit(self, c):
+        f = 1 + 0.6 * c["features"].get("heavy", 0.0)
+        if c.get("heaviest"):
+            f *= 1.25
+        return f * (0.85 if c.get("big_side") else 1.0)   # props are his first love; game lines are the top-up
+
+    def signal(self, r):
+        if r.get("tag") == "philly grad":
+            return "Philly grad"
+        if r.get("tag") == "russian":
+            return "Russian hockey"
+        if r.get("big_side"):
+            return "the big side"
+        if r.get("heaviest"):
+            return "heaviest player"
+        return "big boy prop"
+
+    def evaluate(self, cands, brain):
+        rows = super().evaluate(cands, brain)
+        for r in rows:
+            r["signal"] = self.signal(r)
+        return rows
+
+    def stake(self, c, prob, ev, mult, recent):
+        u = (1 + max(0.0, ev) * 4 + 0.5 * c["features"].get("heavy", 0.0)) * mult ** 0.5
+        if c.get("forced"):
+            u = 1
+        return max(1.0, min(3.0, round(u * 2) / 2))
+
+    def _special(self, rows, flag, tag, recent, used_players, used_games):
+        mine = [r for r in rows if r.get(flag) and r["player"] not in used_players and r["event_id"] not in used_games]
+        if not mine:
+            return None
+        r = dict(mine[0], tag=tag)   # rows are ranked: his favorite is first
+        r["forced"] = r["score"] <= 0
+        r["units"] = self.stake(r, r["prob"], r["ev"], r["seg_mult"], recent)
+        return r
+
+    def select(self, cands, brain, recent):
+        """His Philly-grad prop and his Russian hockey prop first, then the heaviest player's props, one per game; if
+        that's short of a full card, the big side's game lines top it up."""
+        rows = self.evaluate(cands, brain)
+        prop_rows = [r for r in rows if r["market"] == "PROP"]
+        specials = []   # (why one is missing goes in the card note: bigboys.special_notes)
+        for flag, tag in (("school", "philly grad"), ("birthplace", "russian")):
+            r = self._special(prop_rows, flag, tag, recent, {x["player"] for x in specials},
+                              {x["event_id"] for x in specials})
+            if r:
+                specials.append(r)
+        positive = sum(1 for r in rows if r["score"] > 0)
+        target = max(self.min_picks, min(self.max_picks, positive))
+        main = self._fill([r for r in prop_rows if r.get("heaviest")], recent, specials, capped=False,
+                          target=target)
+        for r in specials + main:
+            r["fallback"] = False
+        chosen = specials + main
+        if len(chosen) < self.min_picks:
+            extra = self._fill([r for r in rows if r.get("big_side")], recent, chosen, target=self.min_picks)
+            for r in extra:
+                r["fallback"] = True
+            chosen += extra
+        self.last_note = None
+        return chosen
+
+    def cut(self, ranked, m):
+        """The equal-cards cut always keeps his Philly-grad and Russian picks."""
+        if m <= 0:
+            return []
+        keep = [r for r in ranked if r.get("tag") in self.TAGS][:m]
+        return keep + [r for r in ranked if r.get("tag") not in self.TAGS][:m - len(keep)]
+
+    def flavor(self, r, rnd):
+        lines = []
+        name = (r.get("player") or "").split()[-1] if r.get("player") else ""
+        if r.get("tag") == "philly grad":
+            lines.append(rnd.choice([f"Philly-made big man: {r['player']} went to {r['school']}. City of Brotherly Love, "
+                                     f"city of brotherly props.",
+                                     f"{r['school']} produced {name}, and I produce the daily Philly pick. Everybody wins."]))
+        if r.get("tag") == "russian":
+            lines.append(rnd.choice([f"{r['player']}, born in {r['birthplace']}. My daily Russian, and he's built for "
+                                     f"January.",
+                                     f"From {r['birthplace']} to my card. Russian hockey players don't get pushed off "
+                                     f"the puck, they get pushed onto my card."]))
+        if r.get("weight") and r.get("market") == "PROP":
+            lines.append(rnd.choice([f"{name} weighs in at {r['weight']:g} pounds" + (", the heaviest man in this game "
+                                     f"with a prop on the board." if r.get("heaviest") else "."),
+                                     f"{r['weight']:g} pounds of {name}. " + ("Heaviest priced player in the building."
+                                                                              if r.get("heaviest") else "Big enough.")]))
+        if r.get("big_side"):
+            b = r["big_side"]
+            lines.append(f"Not enough props today, so I take the big side: {b['player']} ({b['weight']:g} lbs) outweighs "
+                         f"{b['vs']} ({b['vs_weight']:g} lbs).")
+        if rnd.random() < 0.5:
+            lines.append(rnd.choice(self.QUIPS))
+        return " ".join(lines)
+
+    def reasoning(self, r, brain, seed):
+        text = super().reasoning(r, brain, seed)
+        extra = []
+        if r.get("weight") and r.get("market") == "PROP":
+            extra.append(f"Weigh-in: {r['player']} is listed at {r['weight']:g} lbs on the {r.get('player_team') or 'team'} "
+                         f"roster (ESPN)" + (", the heaviest player with a prop posted in this game." if r.get("heaviest")
+                                             else "."))
+        if r.get("tag") == "philly grad":
+            extra.append(f"Philly grad: played college ball at {r['school']} (ESPN roster).")
+        if r.get("tag") == "russian":
+            extra.append(f"Russian hockey: born in {r['birthplace']} (ESPN roster).")
+        if r.get("big_side"):
+            b = r["big_side"]
+            extra.append(f"Big side: {b['player']} ({b['weight']:g} lbs) vs {b['vs']} ({b['vs_weight']:g} lbs), "
+                         f"heaviest on each roster (ESPN).")
+        return text + (" " + " ".join(extra) if extra else "")
+
+
+BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),
+                                         WeLikeBigBoys())}

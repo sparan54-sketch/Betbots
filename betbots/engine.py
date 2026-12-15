@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bo3, duel, espn, gunnin, joeyprops, pricing, props
+from . import altlines, bigboys, bo3, duel, espn, gunnin, joeyprops, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -353,12 +353,17 @@ def choose(bot, st, games, extra=None):
         return card
     if bot.slug == "gunnin" and not any(g.get("historical") for g in games):
         cands = [gunnin.narrate(c) for c in cands]   # his stories: due, hot, too obvious
+    if bot.slug == "bigboys":
+        # props first (read now, after Kok, so NHL games Kok already read cost nothing more); his only game lines
+        # are the big side's, kept for topping up a thin props board
+        cands = [] if any(g.get("historical") for g in games) else bigboys.big_sides(cands, games)
+        extra = extra() if callable(extra) else extra
     if extra:
         ec, ed = extra[0], extra[1]
         if bot.slug == "gunnin":
             ec = [gunnin.narrate(c) for c in ec]
-            if len(extra) > 2 and extra[2]:
-                st["_gun_note"] = extra[2]
+        if len(extra) > 2 and extra[2]:
+            st["_gun_note"] = extra[2]
         cands += [c for c in ec if c["event_id"] not in taken]
         tag = "CS2" if bot.slug == "marty" else "Extras"
         for k, v in ed.items():
@@ -383,7 +388,8 @@ def record(bot, st, chosen, now, label=None):
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
                   "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
-                  "story", "alt_line", "tour"):
+                  "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
+                  "big_side"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -429,6 +435,9 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
             card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
+        if slug == "bigboys" and st.get("_gun_note"):   # why a daily special (or the tip-off) is missing, kept for the tab
+            st.setdefault("card_notes", {})[label] = [st["_gun_note"]]
+            st["card_notes"] = dict(sorted(st["card_notes"].items())[-30:])
         if st.get("_mix") is not None:
             notes = card_notes(st["_mix"], out[slug], st["_equalized"])
             st["_mix"]["notes"] = notes
@@ -642,6 +651,13 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
         ok = (lambda t: espn.parse_time(t) >= soon and within(t)) if within else \
             (lambda t: soon <= espn.parse_time(t) <= now + timedelta(hours=hours))
         extras["gunnin"] = gunnin.extras(games, now, taken, ok)
+    if "bigboys" in active:
+        # read when his turn comes in make_cards (after Kok's NHL reads, which he can reuse for free)
+        taken = {p["event_id"] for p in states["bigboys"]["picks"]}
+        soon = now + timedelta(minutes=10)
+        ok = (lambda t: espn.parse_time(t) >= soon and within(t)) if within else \
+            (lambda t: soon <= espn.parse_time(t) <= now + timedelta(hours=hours))
+        extras["bigboys"] = lambda: bigboys.extras(games, now, taken, ok)
     existing = {s: [p for p in st["picks"] if p["date"] == today] for s, st in states.items() if s not in active}
     cards = make_cards(active, games, now, label=today, cs2=cs2, posted=early if needs_call else None,
                        existing={s: c for s, c in existing.items() if c}, extras=extras)

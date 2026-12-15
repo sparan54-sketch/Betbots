@@ -55,12 +55,20 @@ def signal_of(cand):
 
 PLAY_TAGS = {"philly scummer": "Philly Scummer", "kok fade": "Kok Fade", "public fade": "Public Fade",
              "home dog": "Home Dog", "high noon": "High Noon (+500 or longer)"}
+BIG_PLAYS = {"philly grad": "Philly grad", "russian": "Russian hockey"}
 
 
 def segment_keys(cand):
     if cand.get("market") == "H2H":  # Marty's daily Joey-vs-Kok call is its own category
         who = {"joey": "Joey", "kok": "Kok"}.get(cand.get("side"), cand.get("side"))
         return ["Market: Joey vs Kok", f"Matchup: backed {who}"]
+    if cand.get("bigboy"):  # We Like Big Boys Bot: memory by play (Philly grad, Russian, heaviest player, big side)
+        play = BIG_PLAYS.get(cand.get("tag")) or ("Big side" if cand.get("big_side") else
+                                                  "Heaviest player" if cand.get("heaviest") else "Big boy prop")
+        if cand.get("market") != "PROP":
+            return [f"Play: {play}", f"League: {cand['league']}", f"Market: {cand['market']}", f"Odds: {cand['bucket']}"]
+        return [f"Play: {play}", f"Prop: {cand['league']} {(cand.get('prop') or {}).get('label', 'prop')}",
+                f"Prop side: {'Over' if cand['side'] == 'over' else 'Under'}", f"Prop odds: {cand['bucket']}"]
     if cand.get("tag") in PLAY_TAGS:  # Chode City Bot's special plays get their own memory
         return [f"Play: {PLAY_TAGS[cand['tag']]}", f"League: {cand['league']}", f"Market: {cand['market']}",
                 f"Odds: {cand['bucket']}"]
@@ -127,10 +135,11 @@ def learn(brain, pick):
         s[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
         s["risked"] = round(s["risked"] + pick["units"], 3)
         s["pl"] = round(s["pl"] + pick["pl"], 3)
-    if res == "push" or pick.get("market") in ("H2H", "SHOTS", "PROP"):
+    if res == "push" or pick.get("market") in ("H2H", "SHOTS") or (pick.get("market") == "PROP" and not pick.get("bigboy")):
         # the matchup call carries no betting features, and Kok's NHL shots props learn only in their own
         # memory segments, so they never move the weights he uses for women's college basketball (Joey's player
-        # prop of the day likewise learns only in its own segments)
+        # prop of the day likewise learns only in its own segments). We Like Big Boys Bot is a props bot, so his props
+        # do train his weights: how much size, the Philly grads and the Russians are worth to him.
         return
     y = 1.0 if res == "win" else 0.0
     p = model_prob(brain, pick)

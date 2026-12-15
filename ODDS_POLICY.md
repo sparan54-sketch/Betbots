@@ -1,6 +1,6 @@
-# Odds source policy (all five bots)
+# Odds source policy (all six bots)
 
-Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot and Gunnin' and Gunnin' Bot follow these rules on every pick. The rules are written as
+Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot follow these rules on every pick. The rules are written as
 given, and the notes under each one explain how the code enforces it.
 
 ## 1. ODDS SOURCE (mandatory)
@@ -245,6 +245,28 @@ Action Network quotes under the rules above.
 - **The stories** (due, hot, too obvious) come from ESPN standings streaks and Action Network's public splits. They
   move his number, never the price.
 
+## We Like Big Boys Bot's props
+
+- **Range: -175 to +1000**, checked on the price actually recorded, like the other bots.
+- **Prop prices:** The Odds API, event by event, US books: NBA `player_points`, `player_rebounds`, `player_assists`; NFL
+  `player_pass_yds`, `player_rush_yds`, `player_reception_yds`; NHL `player_shots_on_goal`. These are the same reads as
+  Joey's prop of the day and Kok's shots props, made through the same code, so the line, book choice (bet365/Stake if
+  posted, otherwise the best price at the line most books post) and no-vig fair chance work exactly as theirs.
+- **Who he bets:** only players he can find and weigh on an ESPN team roster. "Heaviest" is the heaviest player in
+  that game with a prop priced. A Philly grad is a player whose ESPN college is Villanova, Temple, Penn, Saint
+  Joseph's, La Salle or Drexel. A Russian is an NHL player whose ESPN birthplace country is Russia. Roster facts move
+  his number (his learned weights), never the price.
+- **Read order and credits:** Philly-grad games first, then NHL games with a Russian, then the rest, soonest first; at
+  most 8 credits a day (a game already read this run by another bot is free). Below 50 credits left, or with no key,
+  no props.
+- **Tip-off:** no source we use prices an opening tip, so there is no tip-off pick. Each day a free Kalshi check looks
+  for a tip-off series; until one exists (and is wired in with its own price and grading reads), the card says the
+  pick is skipped. No tip-off pick is ever made at an assumed price.
+- **The big side (top-up):** moneylines and spreads from the free board, read and verified exactly like every other
+  bot's, on the team whose heaviest rostered player outweighs the other team's (ESPN rosters).
+- **Grading:** the player's stat from ESPN's box score, as for Joey's props. A player who doesn't play voids it; a
+  postponed or cancelled game voids it.
+
 ## 1a. The one exception: Marty's Joey-vs-Kok call
 
 - Each day Marty makes one pick on which bot, Joey or Kok, wins more units on that day's card.
@@ -255,7 +277,7 @@ Action Network quotes under the rules above.
 
 ## 2. Equal cards
 
-- **All five bots post the same number of picks.**
+- **All six bots post the same number of picks.**
   - Each bot ranks its own verified plays (up to 7), and then every card is cut to the smallest
     count. Each bot keeps its best-ranked plays.
   - Marty's count includes his Joey-vs-Kok call. Every other slot goes to CS2 first; other sports

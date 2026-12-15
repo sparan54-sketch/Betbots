@@ -43,7 +43,7 @@
   .board-wrap { position: absolute; right: 3%; top: 6%; width: 40%; z-index: 4; }
   .plaque { position: absolute; left: 3%; bottom: 5%; z-index: 4; }
   @media (max-width: 760px) {
-    nav { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; }
+    nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
     nav button { padding: 7px 2px; font-size: 10.5px; line-height: 1.15; white-space: normal; }
     .scene { height: 72vw; min-height: 300px; }
     .board-wrap { position: relative; right: auto; top: auto; width: auto; margin: -34px 12px 0; }
@@ -402,7 +402,7 @@
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
   /* Season race: cumulative units / record for all five bots (palette validated for this dark surface, adjacent order) */
   .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
-    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-gunnin: #9b7ff5;
+    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a;
     background: var(--surface); color: var(--ink); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 22px #0007; margin-bottom: 18px; }
   .race .cloth { height: 14px; background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/14px 14px; }
   .race .in { padding: 14px 16px 12px; }
@@ -464,6 +464,38 @@
   .p-gunnin .stat { background: #fff6dc; border: 2px solid #8a5a30; }
   .p-gunnin .today h4, .p-gunnin .nm { color: #6b2a12; } .p-gunnin .tr { border-bottom: 1px dashed #a8834c; }
   .p-gunnin .deco { opacity: .3; }
+  .p-bigboys { background: #f5ecd7; color: #2a1d14; }
+  .p-bigboys .cloth { height: 18px; background: repeating-linear-gradient(90deg, #5b3a8c 0 18px, #c9302c 18px 36px, #f5ecd7 36px 40px); }
+  .p-bigboys .stat { background: #fffaf0; border: 2px solid #5b3a8c; }
+  .p-bigboys .today h4, .p-bigboys .nm { color: #5b3a8c; } .p-bigboys .tr { border-bottom: 1px dashed #b9a27a; }
+  .p-bigboys .deco { opacity: .3; }
+  /* ---------- The Big Boys Dojo ---------- */
+  nav button[data-tab="bigboys"][aria-selected="true"] { background: #5b3a8c; color: #fde9a8; }
+  .t-bigboys { background: #1d1a2b; }
+  .t-bigboys .scene-title b { display: block; font: 400 clamp(22px, 4.6cqw, 48px) Bungee, sans-serif; color: #fde9a8; text-shadow: 0 3px 0 #5b3a8c, 0 6px 14px #000a; letter-spacing: 1px; }
+  .t-bigboys .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) Inter, sans-serif; color: #fde9a8; background: #c9302c; padding: 3px 9px; border-radius: 4px; }
+  .t-bigboys .card { background: #262236ee; color: #efe8f7; border: 1px solid #3e3756; }
+  .t-bigboys .card h2 { font: 400 18px Bungee, sans-serif; color: #f2b64a; margin: 0 0 10px; }
+  .t-bigboys .empty { color: #c9bfd9; }
+  .t-bigboys .grid2 { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); margin-top: 18px; }
+  .t-bigboys .below > .grid2:first-child { margin-top: 0; }
+  .t-bigboys .muted, .t-bigboys .sub { color: #a99fbd; } .t-bigboys .ch3 { font: 400 14px Bungee, sans-serif; color: #f2b64a; margin: 16px 0 6px; }
+  .t-bigboys .gbuy { border-color: #3e3756; background: #2e2942; }
+  .t-bigboys .gbuy .nm { color: #fff; } .t-bigboys .gbuy .od { color: #f2b64a; } .t-bigboys .gbuy details summary { color: #f2b64a; } .t-bigboys .gbuy .why { color: #e4dcef; }
+  .t-bigboys .gbuy .bm { color: #b9aecd; }
+  .t-bigboys .src a { color: #f2b64a; } .t-bigboys .src { color: #a99fbd; font-size: 11px; margin-top: 4px; }
+  .t-bigboys .pill.win { color: #4ade80; } .t-bigboys .pill.loss { color: #f87171; } .t-bigboys .pill.pending { color: #f2b64a; }
+  .t-bigboys .log-row { border-bottom: 1px solid #3e3756; } .t-bigboys .lday { border-bottom-color: #3e3756; }
+  .t-bigboys .filters select { max-width: 100%; background: #2e2942; color: #efe8f7; border: 1px solid #3e3756; border-radius: 6px; padding: 4px 6px; }
+  .t-bigboys .sb th { color: #a99fbd; } .t-bigboys .sb td { border-color: #3e3756; } .sb tr.bbr td:first-child { border-left: 4px solid #c9302c; }
+  .t-bigboys .bbnote { margin: 0 auto 14px; max-width: 680px; font-size: 13px; color: #e4dcef; background: #2e2942; border-left: 4px solid #f2b64a; border-radius: 6px; padding: 8px 12px; }
+  .sumb.bb { background: #f5ecd7; color: #2a1d14; border: 3px solid #c9302c; box-shadow: 0 0 0 5px #1d1a2b, 0 0 0 8px #5b3a8c, 0 12px 28px #000a; }
+  .sumb.bb::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 10px; background: repeating-linear-gradient(90deg, #5b3a8c 0 22px, #f5ecd7 22px 26px); }
+  .sumb.bb h3 { margin-top: 6px; font: 400 clamp(26px, 4.6vw, 40px) Bungee, sans-serif; letter-spacing: 5px; color: #c9302c; }
+  .sumb.bb .date { color: #5b3a8c; font-weight: 700; }
+  .sumb.bb .row { border-top: 1px solid #d9c9a6; } .sumb.bb .row .p { color: #2a1d14; } .sumb.bb .row .o { color: #c9302c; font-weight: 700; }
+  .sumb.bb .tot { border-top: 2px solid #c9302c; color: #4a3a2a; } .sumb.bb .tot .pos { color: #1a7f37; } .sumb.bb .tot .neg { color: #b42318; }
+  .sumb.bb .st.win { color: #1a7f37; } .sumb.bb .st.loss { color: #b42318; }
 </style>
 </head>
 <body>
@@ -475,6 +507,7 @@
     <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
     <button role="tab" data-tab="chode" aria-selected="false">Chode City Bot</button>
     <button role="tab" data-tab="gunnin" aria-selected="false">The Gunnin' Ranch</button>
+    <button role="tab" data-tab="bigboys" aria-selected="false">The Big Boys Dojo</button>
     <button role="tab" data-tab="hood" aria-selected="false">The Neighborhood</button>
   </nav>
 </div></div>
@@ -484,6 +517,7 @@
   <section id="tab-lan" class="t-lan" hidden></section>
   <section id="tab-chode" class="t-chode" hidden></section>
   <section id="tab-gunnin" class="t-gunnin" hidden></section>
+  <section id="tab-bigboys" class="t-bigboys" hidden></section>
   <section id="tab-hood" class="t-hood" hidden></section>
 </main>
 <footer id="footer"></footer>
@@ -492,8 +526,8 @@
 const PARAMS = new URLSearchParams(location.search);
 const DATA_DIR = PARAMS.get("data") || "data";
 const FORCE_MOOD = PARAMS.get("mood");
-const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30" };
-const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {} }, tab: "joey" };
+const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c" };
+const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {}, bigboys: {} }, tab: "joey" };
 
 const fmtOdds = a => (a > 0 ? "+" : "") + a;
 const fmtU = u => (u > 0 ? "+" : "") + (+u).toFixed(2) + "u";
@@ -1307,16 +1341,16 @@ function renderLog(k) {
 
 // ---------------------------------------------------------------- neighborhood
 function renderHood() {
-  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "chode", "gunnin"].map(k => state.bots[k]).filter(Boolean);
+  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "chode", "gunnin", "bigboys"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺", gunnin: "🤠" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺", gunnin: "🤠", bigboys: "🍲" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
@@ -1332,13 +1366,15 @@ function renderHood() {
 // Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
-  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" } };
-const RACE_ORDER = ["joey", "kok", "chode", "marty", "gunnin"];  // fixed order = the validated palette order
+  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" },
+  bigboys: { nm: "Big Boys", shape: "hexagon" } };
+const RACE_ORDER = ["joey", "kok", "chode", "marty", "gunnin", "bigboys"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
   const st = ring ? ` stroke="${ring}" stroke-width="2"` : "";
   if (shape === "circle") return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${st}/>`;
   if (shape === "square") return `<rect x="${cx - r * .9}" y="${cy - r * .9}" width="${r * 1.8}" height="${r * 1.8}" rx="1.5" fill="${fill}"${st}/>`;
   if (shape === "star") return `<path d="${Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .55 : r * 1.3; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
+  if (shape === "hexagon") return `<path d="${Array.from({ length: 6 }, (_, i) => { const a = i * Math.PI / 3, rr = r * 1.1; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   if (shape === "triangle") return `<path d="M${cx} ${cy - r * 1.15} L${cx + r * 1.1} ${cy + r * .8} L${cx - r * 1.1} ${cy + r * .8}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   return `<path d="M${cx} ${cy - r * 1.2} L${cx + r * 1.2} ${cy} L${cx} ${cy + r * 1.2} L${cx - r * 1.2} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
 }
@@ -2082,10 +2118,152 @@ function renderGunnin() {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.gunnin[sel.dataset.f] || ""; sel.onchange = () => { state.filters.gunnin[sel.dataset.f] = sel.value; renderLog("gunnin"); }; });
   renderLog("gunnin");
 }
-function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else renderHouse(tab); }
+// ---------------------------------------------------------------- The Big Boys Dojo (We Like Big Boys Bot)
+// flat fills only (no gradients or url() fills): every shape must draw on iPhone Safari
+function sumoBot() {
+  return `<g style="animation:bob 1.6s ease-in-out infinite">
+    <ellipse cx="0" cy="96" rx="70" ry="10" fill="#0003"/>
+    <path d="M-38 40 q-14 30 -10 56 h22 q2 -24 8 -40z" fill="#e8b48a"/><path d="M38 40 q14 30 10 56 h-22 q-2 -24 -8 -40z" fill="#e8b48a"/>
+    <ellipse cx="-36" cy="96" rx="18" ry="6" fill="#d9a37a"/><ellipse cx="36" cy="96" rx="18" ry="6" fill="#d9a37a"/>
+    <ellipse cx="0" cy="10" rx="62" ry="58" fill="#f0c096"/>
+    <path d="M-60 26 q60 26 120 0 v20 q-60 26 -120 0z" fill="#2a2140"/><path d="M-10 40 h20 l-4 30 h-12z" fill="#2a2140"/>
+    ${[-40, -28, -16, 16, 28, 40].map(x => `<path d="M${x} ${46 + Math.abs(x) * .1} v22" stroke="#2a2140" stroke-width="3"/>`).join("")}
+    <path d="M-30 -14 q8 8 16 0 M14 -14 q8 8 16 0" stroke="#d9a37a" stroke-width="3" fill="none"/>
+    <path d="M-56 -6 q-26 10 -30 40 q10 6 18 0 q4 -20 18 -26z" fill="#f0c096"/><path d="M56 -6 q26 10 30 40 q-10 6 -18 0 q-4 -20 -18 -26z" fill="#f0c096"/>
+    <circle cx="0" cy="-58" r="28" fill="#f0c096"/>
+    <path d="M-27 -64 q2 -24 27 -24 q25 0 27 24 q-10 -10 -27 -10 q-17 0 -27 10z" fill="#1d1a24"/>
+    <ellipse cx="0" cy="-92" rx="9" ry="6" fill="#1d1a24"/><path d="M-6 -90 q6 -10 14 -4" stroke="#1d1a24" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="-10" cy="-58" r="3" fill="#1d1a24"/><circle cx="10" cy="-58" r="3" fill="#1d1a24"/>
+    <path d="M-9 -44 q9 7 18 0" stroke="#7a3a2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="-18" cy="-48" r="5" fill="#f2a08a" opacity=".6"/><circle cx="18" cy="-48" r="5" fill="#f2a08a" opacity=".6"/></g>`;
+}
+function nobori(x, y, col, word) {
+  return `<g transform="translate(${x} ${y})"><path d="M0 0 V240" stroke="#3b2a1c" stroke-width="5"/><rect x="4" y="10" width="46" height="200" fill="${col}"/>
+    <rect x="4" y="10" width="46" height="10" fill="#f5ecd7"/>${[...word].map((ch, i) => `<text x="27" y="${52 + i * 36}" text-anchor="middle" font-family="Bungee, sans-serif" font-size="26" fill="#f5ecd7">${ch}</text>`).join("")}
+    <path d="M4 210 h46" stroke="#f5ecd7" stroke-width="3"/></g>`;
+}
+function lantern(x, y) {
+  return `<g transform="translate(${x} ${y})"><path d="M0 -40 V-18" stroke="#3b2a1c" stroke-width="2"/><rect x="-14" y="-20" width="28" height="6" rx="2" fill="#2a2140"/>
+    <ellipse cx="0" cy="12" rx="24" ry="28" fill="#c9302c"/>${[-14, -4, 6, 16, 26, 34].map(yy => `<path d="M-23 ${yy} q23 5 46 0" stroke="#a8241f" stroke-width="1.4" fill="none"/>`).join("")}
+    <text x="0" y="22" text-anchor="middle" font-size="26" font-weight="700" fill="#f5ecd7">大</text><rect x="-14" y="38" width="28" height="6" rx="2" fill="#2a2140"/>
+    <path d="M-4 44 v12 M0 44 v14 M4 44 v12" stroke="#f2b64a" stroke-width="1.6"/></g>`;
+}
+function dojoScene(big) {
+  const w = big ? `${Math.round(big.weight)}` : "---";
+  const who = big ? big.player.toUpperCase() : "NO WEIGH-IN YET";
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Big Boys Dojo: a sumo ring under a hanging roof, a sumo wrestler stomping in the ring and a weigh-in scale">
+    <rect width="1200" height="560" fill="#3a2a1e"/>
+    <!-- back wall: wood and paper screens -->
+    <rect y="0" width="1200" height="330" fill="#6b4a2e"/>${Array.from({ length: 25 }, (_, i) => `<path d="M${i * 50} 0 V330" stroke="#5a3d25" stroke-width="2"/>`).join("")}
+    ${[[30, 150], [1000, 150]].map(([x, y]) => `<g><rect x="${x}" y="${y}" width="170" height="150" fill="#f3ead2" stroke="#3b2a1c" stroke-width="6"/>${[1, 2, 3].map(i => `<path d="M${x + i * 42.5} ${y} v150" stroke="#3b2a1c" stroke-width="3"/>`).join("")}${[1, 2].map(i => `<path d="M${x} ${y + i * 50} h170" stroke="#3b2a1c" stroke-width="3"/>`).join("")}</g>`).join("")}
+    <rect y="318" width="1200" height="14" fill="#3b2a1c"/>
+    <!-- floor -->
+    <rect y="330" width="1200" height="230" fill="#8a6440"/>${Array.from({ length: 9 }, (_, i) => `<path d="M0 ${350 + i * 26} H1200" stroke="#7a5636" stroke-width="2"/>`).join("")}
+    <!-- the ring: a raised clay mound with the straw ring -->
+    <path d="M250 520 L330 400 H870 L950 520Z" fill="#a8824f"/><path d="M250 520 L330 400 H870 L950 520Z" fill="none" stroke="#7a5a32" stroke-width="3"/>
+    <path d="M330 400 L350 384 H850 L870 400Z" fill="#c9a46a"/>
+    <ellipse cx="600" cy="420" rx="300" ry="52" fill="#d8b67c"/>
+    <ellipse cx="600" cy="420" rx="250" ry="40" fill="none" stroke="#e8d79a" stroke-width="12"/>
+    <ellipse cx="600" cy="420" rx="250" ry="40" fill="none" stroke="#b39a5a" stroke-width="2" stroke-dasharray="14 6"/>
+    <path d="M560 414 v14 M640 414 v14" stroke="#fff" stroke-width="5"/>
+    <!-- the hanging roof with its four tassels -->
+    <g><path d="M300 92 H900 L860 40 H340Z" fill="#3b2a1c"/><path d="M280 96 q20 -12 40 -6 H880 q20 -6 40 6 v10 H280z" fill="#5a3d25"/>
+      <rect x="300" y="106" width="600" height="40" fill="#5b3a8c"/>${[360, 480, 600, 720, 840].map(x => `<circle cx="${x}" cy="126" r="12" fill="#f5ecd7"/><circle cx="${x}" cy="126" r="5" fill="#5b3a8c"/>`).join("")}
+      <path d="M300 146 q50 22 100 0 q50 22 100 0 q50 22 100 0 q50 22 100 0 q50 22 100 0 q50 22 100 0" fill="#5b3a8c"/>
+      ${[[312, "#2e7d32"], [888, "#c9302c"], [342, "#f5ecd7"], [858, "#1d1a24"]].map(([x, c], i) => `<g><path d="M${x} 146 v${i < 2 ? 150 : 110}" stroke="${c}" stroke-width="5"/><path d="M${x - 10} ${i < 2 ? 296 : 256} l10 -14 l10 14 l-3 30 h-14z" fill="${c}"/></g>`).join("")}</g>
+    ${lantern(262, 214)}${lantern(938, 214)}
+    ${nobori(110, 300, "#c9302c", "BIG")}${nobori(1040, 300, "#5b3a8c", "BOYS")}
+    <!-- the Yokozuna, stomping in the ring -->
+    <g transform="translate(600 300)">${sumoBot()}</g>
+    <!-- salt for the ring -->
+    <g transform="translate(384 404)"><path d="M-16 0 h32 l-4 18 h-24z" fill="#8a6440" stroke="#5a3d25" stroke-width="2"/><ellipse cx="0" cy="0" rx="16" ry="5" fill="#fff"/></g>
+    <!-- chanko-nabe on a low table -->
+    <g transform="translate(312 512) scale(.9)"><rect x="-70" y="0" width="140" height="12" fill="#3b2a1c"/><path d="M-60 12 v20 M60 12 v20" stroke="#3b2a1c" stroke-width="8"/>
+      <ellipse cx="0" cy="-4" rx="48" ry="12" fill="#2a2140"/><path d="M-48 -4 q48 40 96 0z" fill="#2a2140"/><ellipse cx="0" cy="-6" rx="42" ry="9" fill="#c9692c"/>
+      ${[[-20, -8, "#f5ecd7"], [4, -10, "#5c9a3a"], [22, -6, "#f2b64a"], [-6, -4, "#e8b48a"]].map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="5" fill="${c}"/>`).join("")}
+      ${[-16, 4, 22].map((x, i) => `<path d="M${x} -20 q-8 -14 0 -28 q8 -14 0 -28" stroke="#f3ead2" stroke-width="4" fill="none" opacity=".55" style="animation:wave ${2.4 + i * .4}s ease-in-out infinite alternate"/>`).join("")}
+      <text x="0" y="-84" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#fde9a8">CHANKO</text></g>
+    <!-- the weigh-in scale: today's biggest man on his card -->
+    <g transform="translate(866 548) scale(.8)"><rect x="-120" y="-14" width="240" height="22" rx="4" fill="#9aa1a8" stroke="#5f666d" stroke-width="3"/><rect x="-8" y="-150" width="16" height="140" fill="#7d848b"/>
+      <rect x="-104" y="-236" width="208" height="92" rx="8" fill="#2a2140" stroke="#c9302c" stroke-width="5"/><text x="0" y="-216" text-anchor="middle" font-family="Bungee, sans-serif" font-size="12" fill="#f2b64a">TODAY'S WEIGH-IN</text>
+      <rect x="-88" y="-208" width="176" height="44" rx="4" fill="#0d1a12"/><text x="0" y="-175" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="32" fill="#5dff8a">${w} LBS</text>
+      <text x="0" y="-150" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="${who.length > 18 ? 9 : 11}" fill="#fde9a8">${esc(who)}</text></g>
+  </svg>`;
+}
+const BB_KIND = { philly: ["PHL", "#1f4e9c"], russian: ["RUS", "#c9302c"], heavy: ["HVY", "#6b4423"], side: ["BIG", "#4b5563"], prop: ["PROP", "#5b3a8c"] };
+function bbKind(p) {
+  const k = p.tag === "philly grad" ? "philly" : p.tag === "russian" ? "russian" : p.big_side ? "side" : p.heaviest ? "heavy" : "prop";
+  return BB_KIND[k];
+}
+const BBTAGS = [["heavy", "Heaviest player", "#6b4423", p => p.heaviest && !p.tag], ["philly", "Philly grad", "#1f4e9c", p => p.tag === "philly grad"],
+  ["russian", "Russian hockey", "#c9302c", p => p.tag === "russian"], ["side", "The big side", "#4b5563", p => !!p.big_side]];
+const bbtags = p => BBTAGS.filter(t => t[3](p)).map(t => `<small class="ctag" style="background:${t[2]}">${t[1]}</small>`).join(" ");
+function bbWeigh(p) {
+  if (p.big_side) { const b = p.big_side; return `<div class="bm">Weigh-in: ${esc(b.player)} ${Math.round(b.weight)} lbs vs ${esc(b.vs)} ${Math.round(b.vs_weight)} lbs</div>`; }
+  if (!p.weight) return "";
+  const bits = [`${esc(p.player)} ${Math.round(p.weight)} lbs${p.heaviest ? " (heaviest priced in the game)" : ""}`];
+  if (p.school) bits.push(`college: ${esc(p.school)}`);
+  if (p.birthplace) bits.push(`born in ${esc(p.birthplace)}`);
+  return `<div class="bm">Weigh-in: ${bits.join(" · ")}</div>`;
+}
+function bbBoard(card) {
+  if (!card.picks.length) return "";
+  return `<div class="sumb bb"><h3>BANZUKE</h3><div class="date">Today's ranking · ${esc(dayLabel(card.date))}</div>
+    <div class="rows">${sumRows(card.picks, bbKind)}</div>${sumTotals(card.picks)}</div>`;
+}
+function bbRow(p) {
+  return `<div class="buy gbuy"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}${fbTag(p, "bigboys")}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
+    <div class="bm">${bbtags(p)} ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>${bbWeigh(p)}
+    <details><summary>The Yokozuna's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
+}
+const BB_FEAT = { heavy: "The bigger the better", philly: "Philly grads", russian: "Russian hockey" };
+function renderBigBoys() {
+  const el = document.getElementById("tab-bigboys"), b = state.bots.bigboys;
+  const card = b && b.picks.length ? latestCard(b) : { date: "", picks: [] };
+  const weighed = card.picks.filter(p => p.weight).sort((x, y) => y.weight - x.weight)[0];
+  const head = `<div class="scene">${dojoScene(weighed)}<div class="scene-title"><b>The Big Boys Dojo</b><span>Home of We Like Big Boys Bot</span></div></div>`;
+  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>We Like Big Boys Bot</h2><p class="muted">${esc(b ? b.bot.style : "Player props on the heaviest rostered player in each game, plus a daily prop on a Philly-college grad and one on a Russian hockey player. The opening tip joins his card once a book we read prices it.")}</p><div class="empty">No weigh-in yet. His first card posts with the next scheduled run.</div></div></div>`; return; }
+  const s = b.summary, br = b.brain, last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result);
+  const notes = ((b.card_notes || {})[card.date] || []).map(n => `<div class="bbnote">${esc(n)}</div>`).join("");
+  const recs = BBTAGS.map(([k, nm, col, fn]) => { const ps = b.picks.filter(fn), g = graded(ps), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
+    return [nm, col, w, l, g.length - w - l, g.reduce((t, p) => t + p.pl, 0), ps.filter(p => !p.result).length]; });
+  el.innerHTML = head + `<div class="below">
+      ${bbBoard(card)}${notes}
+      <div class="grid2">
+        <div class="card"><h2>The Card · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
+          ${card.picks.map(bbRow).join("")}</div>
+        <div class="card"><h2>The Weigh-In</h2>
+          <table class="sb ctab"><thead><tr><th>Play</th><th>W-L-P</th><th>Units</th><th>Open</th></tr></thead><tbody>
+          ${recs.map(([nm, col, w, l, p, u, o]) => `<tr><td><small class="ctag" style="background:${col}">${nm}</small></td><td>${w}-${l}-${p}</td><td class="${cls(u)}">${fmtU(u)}</td><td>${o}</td></tr>`).join("")}</tbody></table>
+          <p class="muted" style="font-size:12px;margin-bottom:0">Every day: props on the heaviest player in each game, one Philly-college grad and one Russian hockey player. The big side tops up a thin props board. The opening tip joins once a book we read prices it.</p></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
+        <tbody><tr class="bbr"><td class="who"><b>${esc(b.bot.name)}</b><small>${esc(b.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
+        <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
+        <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr></tbody></table></div>
+        <div class="sub" style="margin-top:8px">${open.length} open · ${s.voids} voided · ${s.risked.toFixed(1)}u risked</div></div>
+      <div class="grid2">
+        <div class="card"><h2>Running Units</h2><div id="bigboys-chart"></div></div>
+        <div class="card"><h2>Dojo Notes</h2>${lessonDays(br)}</div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h2>What He Believes</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
+          ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#f2b64a", BB_FEAT[f] || null)).join("")}<h3 class="ch3">Hot and cold spots</h3>${segTable(br)}</div>
+        <div class="card"><h2>Bet History</h2>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+            <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
+            <span class="muted" id="bigboys-count" style="font-size:13px"></span></div>
+          <div class="scroll" id="bigboys-log"></div></div>
+      </div>
+    </div>`;
+  lineChart(document.getElementById("bigboys-chart"), dailySeries(b.picks), "#f2b64a");
+  el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.bigboys[sel.dataset.f] || ""; sel.onchange = () => { state.filters.bigboys[sel.dataset.f] = sel.value; renderLog("bigboys"); }; });
+  renderLog("bigboys");
+}
+function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "lan", "chode", "gunnin", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -2100,7 +2278,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     const RAW = location.hostname.endsWith("github.io") && DATA_DIR === "data"
       ? "https://raw.githubusercontent.com/sparan54-sketch/Betbots/main/docs/data" : null;
     const get = async url => { try { const r = await fetch(`${url}?ts=${Date.now()}`, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-    await Promise.all(["joey", "kok", "marty", "chode", "gunnin"].map(async k => {
+    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys"].map(async k => {
       const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
       const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
       if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; }
@@ -2112,7 +2290,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
     document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
-  const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "gunnin", "hood"].includes(h) ? h : "joey");
+  const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "hood"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

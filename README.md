@@ -1,12 +1,12 @@
-# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot
+# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot vs We Like Big Boys Bot
 
-Five independent sports-betting bots with their own personalities, picking styles and memories.
+Six independent sports-betting bots with their own personalities, picking styles and memories.
 Each bot posts **5-7 wagers a day**: Joey from the major sports, Kok from women's college basketball and NHL shots
 props, Marty from Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
 **-250 to +250**; Gunnin' and Gunnin' Bot: **+250 to +2500**). A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
-> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot and Gunnin' and Gunnin' Bot are fictional bot characters, not affiliated with any real
+> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not affiliated with any real
 > person who shares the name. The picks are for entertainment only.
 
 ## The bots
@@ -22,7 +22,7 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 | Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
 | Picks/day | 5-7, max 3 per league | 7 = 5 NCAAW + 2 shots props (Devils nights: 4 NCAAW + Devils + 2 props). Shorter on thin nights, keeping the mix (below) | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
 
-**Equal cards:** all five bots always post the same number of picks. Marty's count includes his
+**Equal cards:** all six bots always post the same number of picks. Marty's count includes his
 call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
 
 **Joey's player prop of the day** (from Dec 15, 2026): one of Joey's picks each day is a player prop, the one he
@@ -109,6 +109,31 @@ with his own range:
 - Stakes: 1u-3u. A pick with more stories behind it gets more. Anything +500 or longer is capped at 1.5u, and
   +1000 or longer at 1u.
 
+### We Like Big Boys Bot, "The Yokozuna" (tab: The Big Boys Dojo)
+
+A sumo-loving props man who bets on the biggest body in the building, at a sumo dojo with a weigh-in scale. Same shared
+rules (5-7 picks, 1u-3u, -175 to +1000, verified prices, equal cards):
+
+- **Player props on the heaviest rostered player.** In each NBA, NFL and NHL game he reads, he weighs both teams'
+  ESPN rosters and backs the heaviest player who has a prop posted (a lineman with no prop can't be bet). Markets:
+  NBA points, rebounds and assists; NFL passing, rushing and receiving yards; NHL shots on goal.
+- **The Philly grad:** every day one pick is a prop on a player who went to college at a Philadelphia university:
+  Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel (from the college on his ESPN roster page; Penn State
+  doesn't count). On days no Philly grad plays, or none has a prop priced, the card says so.
+- **The Russian:** every day one pick is a prop on a Russian-born NHL player (birthplace on his ESPN roster page).
+- **The tip-off:** one pick a day will be an opening-tip winner once a book we read prices the tip. None does today
+  (The Odds API has no tip-off market and Kalshi has no tip-off series), so a free daily check looks for one and the
+  card notes the pick is skipped until then.
+- The Philly-grad and Russian picks are always kept when cards are cut to equal size.
+- **The big side:** if too few props are priced to fill his card, he tops up with a moneyline or spread on the team
+  whose heaviest rostered player outweighs the other team's.
+- **He learns and grows.** His brain weighs size, the Philly grads and the Russians, and moves those weights toward
+  what actually cashes; plays that lose (by play type, prop and price range) get picked less and sized down. His
+  "Dojo Notes" log what he took from each day.
+- Credits: his prop reads are the same as Joey's and Kok's, so a game another bot already read in the same run is
+  free. At most 8 credits a day of his own; below 50 left, or with no key, he plays the big side only.
+- Stakes: 1u-3u. Bigger edge and a bigger player both add to the stake.
+
 ## How picking works
 
 1. **Slate and verified odds.** The bots pull the next 24 hours of games from ESPN (DraftKings
@@ -175,7 +200,7 @@ secret `ODDS_API_KEY` (without it the trial just skips each day). Rules in ODDS_
 
 `.github/workflows/bots.yml` runs once a day:
 
-- **Daily run, 11am ET** (`python -m betbots nightly --date <today>`): all five bots grade yesterday's
+- **Daily run, 11am ET** (`python -m betbots nightly --date <today>`): all six bots grade yesterday's
   bets and write their lessons (the brains learn from the wins and losses), then post **today's** cards.
   Joey Chestnut Bot and Kok Gobler Bot pick first, then Chode City Bot (his Kok Fade needs Kok's card),
   then Marty Diamond Bot: his CS2 picks, then his Joey-vs-Kok call, made from the cards

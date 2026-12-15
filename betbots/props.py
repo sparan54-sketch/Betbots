@@ -12,7 +12,7 @@ over/under at that line with the vig removed. The range check runs on the price 
 
 Credits: games are priced soonest first, and pricing stops once props are on the board from ENOUGH_GAMES different
 games (or after MAX_GAMES calls), so a night costs at most MAX_GAMES credits. Below MIN_CREDITS left, props are
-paused for the night (no calls at all) and Kok posts his NCAAW side only.
+paused for the night (no calls at all) and Kok fills his card without them.
 
 Grading: the player's shots on goal ("S") from ESPN's NHL box score for that game. A player who doesn't play (not
 in the box score, or marked did-not-play) voids the pick; a postponed or cancelled game voids it too.
@@ -124,7 +124,7 @@ def pick_text(player, side, line):
 
 def candidates(games, taken=(), lo=MIN_ODDS, hi=MAX_ODDS, fetch=None, list_events=None):
     """Kok's NHL shots-prop board for that day's NHL games. Returns (candidates, drop reasons, problem note or None).
-    Never raises: no key or no reachable API means no props that night (his card shrinks; see KokGobler)."""
+    Never raises: no key or no reachable API means no props that night (his card fills without; see KokGobler)."""
     nhl = sorted([g for g in games if g["league"] == LEAGUE and g["event_id"] not in taken and not g.get("historical")],
                  key=lambda g: g["start"])
     if not nhl:

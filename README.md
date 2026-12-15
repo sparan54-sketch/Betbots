@@ -15,12 +15,12 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 |---|---|---|---|
 | Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party |
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant | CS2-obsessed stats nerd |
-| Sports | All covered sports except women's college basketball and CS2 | **Every night: 5 women's college basketball (NCAAW) picks + 2 NHL player shots on goal over/unders.** Whenever the **New Jersey Devils** play, he bets the Devils in place of one NCAAW pick. Never any other sport | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Every slot except the Joey-vs-Kok call goes to CS2; falls back to other sports (tagged "fallback") only when there aren't enough verified CS2 plays |
+| Sports | All covered sports except women's college basketball and CS2 | **Every night: 5 women's college basketball (NCAAW) picks + 2 NHL player shots on goal over/unders.** Whenever the **New Jersey Devils** play, he bets the Devils in place of one NCAAW pick. Always 7: a thin women's night is filled with more props, then NHL game lines, other sports last | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Every slot except the Joey-vs-Kok call goes to CS2; falls back to other sports (tagged "fallback") only when there aren't enough verified CS2 plays |
 | Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side | **Stats first.** Prices every match against bo3.gg world ranks and each team's last 10 series |
 | Price zone | -175 to +400, mostly spreads and short moneylines | **-250 to +250** (his range only), leaning to plus-money underdogs | Mostly -150 to +220; longshots capped at 1.5u |
 | Staking | Fractional Kelly, 1-3u. Caps at 2u during a drawdown | Bigger on short dogs, capped on longshots. Presses after 3 straight wins | 1-3u by edge; caps at 2u when tilted |
 | Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
-| Picks/day | 5-7, max 3 per league | 7 = 5 NCAAW + 2 shots props (Devils nights: 4 NCAAW + Devils + 2 props). Shorter on thin nights, keeping the mix (below) | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
+| Picks/day | 5-7, max 3 per league | 7 = 5 NCAAW + 2 shots props (Devils nights: 4 NCAAW + Devils + 2 props). Always 7: thin nights are filled (below) | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
 
 **Equal cards:** all six bots always post the same number of picks. Marty's count includes his
 call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
@@ -54,14 +54,16 @@ posted: no special that Tuesday, and his post says why.
   when it's -250 to +250, the **-1.5 puck line** when the moneyline is worse than -250, and no Devils bet (the slot
   goes back to NCAAW) when it's above +250. It's a house rule, not an edge: marked `forced`, staked by his normal
   sizing, and his write-up says so.
-- **Short nights keep the mix.** The card is the biggest row the night's plays can fill (the NCAAW side counts the
-  Devils pick): 7 = 5 + 2, 6 = 4 + 2, 5 = 4 + 1, 4 = 3 + 1, 3 = 2 + 1, 2 = 1 + 1, 1 = 1 + 0. Nothing else fills
-  a gap: no extra props, no extra NCAAW, no other sports. Equal cards still hold, so a short Kok card shortens the
-  other three bots' cards that night. His post and his tab say what was available.
+- **Always 7 (from Dec 15, 2026).** A thin women's night is filled, in this order: more shots props (a new game
+  first, then a second player from a game already priced), more NCAAW picks, NHL game lines (moneyline, puck line or
+  total; one per game, never a game already on the card), and only as a last resort his best play from another sport
+  (tagged `fallback`). He goes under 7 only when nothing else in his -250..+250 range is verified that night. The
+  equal-cards cut keeps the mix first: 6 = 4 + 2, 5 = 4 + 1, 4 = 3 + 1, 3 = 2 + 1, 2 = 1 + 1, 1 = 1 + 0. His post and
+  his tab say what filled the card.
 - **Credits:** each NHL game priced costs 1 Odds API credit. Games are priced soonest first and pricing stops once
   props are posted for 4 games (6 calls at most). Below 50 credits left, props pause for the night and the card
-  is his NCAAW side only, up to 5. With no `ODDS_API_KEY` or no reachable API there are no props that night and the
-  card shrinks by the table.
+  fills from his NCAAW picks and the rest of the order above. With no `ODDS_API_KEY` or no reachable API there are no
+  props that night and the card fills the same way.
 - Chode's Kok Fade skips props (it fades game lines, the Devils pick included); Marty's Joey-vs-Kok call reads
   Kok's card as posted.
 

@@ -16,11 +16,12 @@ def brain():
 
 
 class KokFocus(unittest.TestCase):
-    def test_other_sports_never_reach_kok(self):
-        cands = [cand(i, "NCAAW") for i in range(3)] + [cand(i, "NBA", 0.2) for i in range(6)]
+    def test_other_sports_only_fill_kok_to_seven(self):
+        cands = [cand(i, "NCAAW") for i in range(3)] + [cand(i, "NHL") for i in range(2)] + \
+                [cand(i, "NBA", 0.2) for i in range(6)]
         picks = BOTS["kok"].select(cands, brain(), [], paused=True)
-        self.assertEqual([p["league"] for p in picks], ["NCAAW"] * 3)
-        self.assertFalse(any(p["fallback"] for p in picks))
+        self.assertEqual([p["league"] for p in picks], ["NCAAW"] * 3 + ["NHL"] * 2 + ["NBA"] * 2)
+        self.assertEqual([p["fallback"] for p in picks], [False] * 5 + [True] * 2)   # other sports come last
 
     def test_joey_never_bets_ncaaw(self):
         cands = [cand(i, "NCAAW", 0.2) for i in range(6)] + [cand(i, "NBA") for i in range(6)]

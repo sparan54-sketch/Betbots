@@ -121,12 +121,14 @@ Action Network quotes under the rules above.
   slot: moneyline when it's -250..+250; the -1.5 puck line, at its verified price, when the moneyline is worse
   than -250; no Devils bet when the moneyline is above +250 (the slot goes back to NCAAW and his post says so).
   NHL isn't on Kalshi. The pick is marked `forced` (a rule, not an edge) and staked 1u-3u by his normal sizing.
-- **Short nights:** the card takes the biggest size the night's plays can fill, keeping the mix (NCAAW side, which
-  includes the Devils pick, + props): 7 = 5+2, 6 = 4+2, 5 = 4+1, 4 = 3+1, 3 = 2+1, 2 = 1+1, 1 = 1+0. Never padded
-  with extra props, extra NCAAW or other sports. All five cards stay equal, so a short Kok night shortens everyone's.
+- **Always 7 (from Dec 15, 2026):** a thin night is filled in order: more shots props (new games first, then a
+  second player from a game already priced), more NCAAW, NHL game lines (one per game, not a game already on the
+  card), then his best verified play from another sport (tagged `fallback`). Every fill pick is a verified price in
+  his -250..+250 range. Under 7 only when nothing else is verified. The equal-cards cut keeps the mix: 6 = 4+2,
+  5 = 4+1, 4 = 3+1, 3 = 2+1, 2 = 1+1, 1 = 1+0.
 - **Credits:** games are priced soonest first; pricing stops once props are on the board for 4 games, or after 6
   calls (1 credit each). Credits used and left are logged each run. Below 50 credits left, props pause for the
-  night ("props paused: out of Odds API credits") and the card is the NCAAW side only, up to 5.
+  night ("props paused: out of Odds API credits") and the card fills without them.
 - **Source:** The Odds API (`api.the-odds-api.com/v4/sports/icehockey_nhl/events/<id>/odds`, market
   `player_shots_on_goal`, region `us`), read game by game in that run (1 credit per game). The key is read from
   `ODDS_API_KEY` (a GitHub Actions secret for the daily run) and sent in the `x-api-key` header, so it never appears
@@ -141,7 +143,7 @@ Action Network quotes under the rules above.
   `SOG` column isn't filled in). Over/under against the line; a whole-number line can push. If the player doesn't
   play (not in the box score, or marked did-not-play), or the game is postponed or cancelled, the pick is void.
 - **If there's no verified price source** (no key, API down, no props posted) **or no gradeable box score**, no
-  props are added that night and the card shrinks by the mix table. The run log says why.
+  props are added that night and the card fills from the rest of the order above. The run log says why.
 - **Memory:** props learn only in their own segments (`Market: NHL player shots`, `NHL shots: Over/Under`,
   `NHL shots odds: <bucket>`); they don't move the signal weights Kok uses for NCAAW.
 

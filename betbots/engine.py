@@ -337,10 +337,9 @@ def choose(bot, st, games, extra=None):
     cands, drops = verified_candidates(games, taken, lo, hi)
     st.pop("_props_note", None)
     if bot.plan:
-        # Kok: women's college basketball + NHL shots props every night, plus the Devils when they play.
-        # Nothing from his other sports: only NCAAW plays, props and the Devils pick reach his card.
+        # Kok: women's college basketball + NHL shots props every night, plus the Devils when they play. The rest of
+        # the board stays in reach only to fill a thin night up to 7 (see KokGobler.select).
         house, house_note = house_pick(bot, games, taken)
-        cands = [c for c in cands if c["league"] in bot.focus_leagues]
         pc, pd, note = props.candidates(games, taken, lo, hi)
         cands += pc
         for k, v in pd.items():
@@ -492,17 +491,27 @@ def card_notes(mix, card, equalized):
     if mix.get("house_note"):
         notes.append(mix["house_note"])
     if mix.get("paused"):
-        notes.append(f"{mix['props_note']} Tonight's card is women's college basketball only.")
-    n_side = sum(p["market"] != "SHOTS" for p in card)
-    n_prop = len(card) - n_side
-    if len(card) < 7 and not equalized:
-        women = f"{mix['ncaaw']} women's college basketball play{'s' if mix['ncaaw'] != 1 else ''}"
-        avail = women + (" plus the Devils" if mix.get("devils") else "")
-        if mix.get("paused"):
-            notes.append(f"Short card: {avail} available, so {len(card)} pick{'s' if len(card) != 1 else ''}.")
-        else:
-            notes.append(f"Short card: {avail} and {mix['props']} NHL shots prop{'s' if mix['props'] != 1 else ''} "
-                         f"available, so it's {n_side} + {n_prop} (keeping the 5-to-2 mix; no other sports).")
+        notes.append(f"{mix['props_note']} No shots props tonight.")
+    if equalized:
+        return notes
+    women = f"{mix['ncaaw']} women's college basketball play{'s' if mix['ncaaw'] != 1 else ''}"
+    avail = women + (" plus the Devils" if mix.get("devils") else "")
+    if not mix.get("paused"):
+        avail += f" and NHL shots props from {mix['props']} game{'s' if mix['props'] != 1 else ''}"
+    side = [p for p in card if p["league"] == "NCAAW" or p.get("house")]
+    shots = [p for p in card if p["market"] == "SHOTS"]
+    nhl = [p for p in card if p["league"] == "NHL" and p["market"] != "SHOTS" and not p.get("house")]
+    other = [p for p in card if p["league"] not in ("NCAAW", "NHL")]
+    extra = [f"{len(side) - 5} more women's pick{'s' if len(side) - 5 != 1 else ''}"] if len(side) > 5 else []
+    extra += [f"{len(shots) - 2} more shots prop{'s' if len(shots) - 2 != 1 else ''}"] if len(shots) > 2 else []
+    extra += [f"{len(nhl)} NHL game line{'s' if len(nhl) != 1 else ''}"] if nhl else []
+    extra += [f"{len(other)} pick{'s' if len(other) != 1 else ''} from other sports"] if other else []
+    if extra:
+        notes.append(f"Thin night: {avail}, so the card is filled to 7 with " +
+                     (", ".join(extra[:-1]) + " and " + extra[-1] if len(extra) > 1 else extra[0]) + ".")
+    if len(card) < 7:
+        notes.append(f"Short card: {avail}, and nothing else verified in his range, so {len(card)} "
+                     f"pick{'s' if len(card) != 1 else ''}.")
     return notes
 
 

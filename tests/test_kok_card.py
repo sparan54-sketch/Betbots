@@ -1,5 +1,5 @@
-"""Kok Gobler Bot's nightly card: 5 women's college basketball + 2 NHL shots props, the Devils rule, the short-night
-mix table, equal cards with the other three bots, Chode's Kok Fade, and the low-credit pause."""
+"""Kok Gobler Bot's nightly card: 5 women's college basketball + 2 NHL shots props, the Devils rule, filling a
+thin night to 7, equal cards with the other three bots, Chode's Kok Fade, and the low-credit pause."""
 import os
 import unittest
 from unittest import mock
@@ -75,11 +75,13 @@ class FullNight(unittest.TestCase):
             engine.choose(BOTS["joey"], state("joey"), [])
         self.assertFalse(m.called)                                        # props are Kok's only
 
-    def test_never_other_sports(self):
+    def test_other_sports_only_as_a_last_resort(self):
         nba = [cand(f"n{i}", "NBA", price=150, fair=0.7) for i in range(6)]
-        card, _ = kok_choose(women(2), shots(3), other=nba)
-        self.assertEqual({p["league"] for p in card}, {"NCAAW", "NHL"})
-        self.assertFalse(any(p["league"] == "NBA" for p in card))
+        card, _ = kok_choose(women(8), shots(4), other=nba)
+        self.assertEqual({p["league"] for p in card}, {"NCAAW", "NHL"})      # a full night: none
+        card, _ = kok_choose(women(1), [shots_row(0, "Skater 0", fair=0.55)], other=nba)
+        self.assertEqual([p["league"] for p in card], ["NCAAW", "NHL"] + ["NBA"] * 5)
+        self.assertEqual([p["fallback"] for p in card], [False] * 2 + [True] * 5)
 
 
 class DevilsRule(unittest.TestCase):
@@ -128,25 +130,38 @@ class DevilsRule(unittest.TestCase):
         self.assertIn("-1.5", dev["reasoning"])
 
 
-class MixTable(unittest.TestCase):
-    def test_every_row(self):
-        # (NCAAW side available, props available) -> (size, side, props)
-        cases = {(5, 2): (7, 5, 2), (9, 9): (7, 5, 2), (4, 2): (6, 4, 2), (4, 9): (6, 4, 2), (5, 1): (5, 4, 1),
-                 (4, 1): (5, 4, 1), (3, 2): (4, 3, 1), (3, 1): (4, 3, 1), (2, 5): (3, 2, 1), (1, 3): (2, 1, 1),
-                 (6, 0): (1, 1, 0), (1, 0): (1, 1, 0), (0, 5): (0, 0, 0), (0, 0): (0, 0, 0)}
-        for (a, b), want in cases.items():
-            self.assertEqual(KOK.size(a, b), want, (a, b))
-
-    def test_thin_ncaaw_night_keeps_the_mix(self):
+class AlwaysSeven(unittest.TestCase):
+    def test_thin_ncaaw_night_fills_with_more_props(self):
         card, st = kok_choose(women(3), shots(4))
-        self.assertEqual([p["market"] for p in card], ["ML"] * 3 + ["SHOTS"])     # 4 = 3 + 1
-        self.assertIn("3 women's college basketball plays and 4 NHL shots props available, so it's 3 + 1",
+        self.assertEqual([p["market"] for p in card], ["ML"] * 3 + ["SHOTS"] * 4)     # 7 = 3 + 4
+        self.assertFalse(any(p["fallback"] for p in card))
+        self.assertIn("so the card is filled to 7 with 2 more shots props",
                       engine.card_notes(st["_mix"], card, False)[0])
 
-    def test_no_props_night_is_one_pick(self):
-        card, st = kok_choose(women(6), [])
-        self.assertEqual(len(card), 1)
-        self.assertEqual(card[0]["league"], "NCAAW")
+    def test_second_player_from_a_game_already_used(self):
+        rows = [shots_row(0, "Skater A", fair=0.55), dict(shots_row(0, "Skater B", fair=0.5)),
+                shots_row(1, "Skater C", fair=0.55)]
+        card, _ = kok_choose(women(3), rows)
+        self.assertEqual(len(card), 6)                                            # 3 + every player priced
+        self.assertEqual(len({p["player"] for p in card if p.get("player")}), 3)
+
+    def test_few_props_means_more_ncaaw(self):
+        card, _ = kok_choose(women(8), shots(1))
+        self.assertEqual([p["league"] for p in card], ["NCAAW"] * 5 + ["NHL"] + ["NCAAW"])
+
+    def test_then_nhl_game_lines(self):
+        lines = [cand(f"nhlg{i}", "NHL", "ML", price=130, fair=0.45, matchup=f"Away H{i} @ Home H{i}") for i in range(4)]
+        nba = [cand(f"n{i}", "NBA", price=150, fair=0.7) for i in range(6)]
+        card, st = kok_choose(women(2), shots(2), other=lines + nba)
+        self.assertEqual(len(card), 7)
+        self.assertEqual(sum(p["league"] == "NHL" and p["market"] == "ML" for p in card), 3)
+        self.assertFalse(any(p["league"] == "NBA" for p in card))
+        self.assertIn("3 NHL game lines", engine.card_notes(st["_mix"], card, False)[0])
+
+    def test_nothing_else_anywhere_is_a_short_card(self):
+        card, st = kok_choose(women(2), shots(1))
+        self.assertEqual(len(card), 3)
+        self.assertTrue(any(n.startswith("Short card:") for n in engine.card_notes(st["_mix"], card, False)))
 
     def test_cut_keeps_the_mix_and_the_devils(self):
         card, _ = kok_choose(women(8), shots(4), games=[devils_game()], dev=devils(ml=-150))
@@ -155,6 +170,11 @@ class MixTable(unittest.TestCase):
             self.assertEqual((sum(p["market"] != "SHOTS" for p in cut), sum(p["market"] == "SHOTS" for p in cut)),
                              (a, b), m)
             self.assertTrue(cut[0].get("house"), m)                          # the Devils are kept first
+
+    def test_cut_of_a_filled_card_keeps_the_mix_first(self):
+        card, _ = kok_choose(women(3), shots(4))
+        cut = KOK.cut(card, 5)
+        self.assertEqual([p["market"] for p in cut], ["ML"] * 3 + ["SHOTS"] * 2)
 
 
 def run_four(ncaaw, prop_rows, games=(), dev=(), note=None, nba_n=8):
@@ -180,14 +200,12 @@ class EqualCards(unittest.TestCase):
         self.assertEqual(sum(p["market"] == "SHOTS" for p in cards["kok"]), KOK.PLAN[n][1])
         self.assertEqual(sum(p["market"] == "H2H" for p in cards["marty"]), 1)
 
-    def test_short_kok_card_shortens_every_card(self):
+    def test_thin_kok_night_no_longer_shortens_every_card(self):
         cards, states = run_four(women(2), shots(3), nba_n=12)
-        self.assertEqual({s: len(c) for s, c in cards.items()}, {"joey": 3, "kok": 3, "chode": 3, "marty": 3})
-        self.assertEqual([p["market"] for p in cards["kok"]], ["ML", "ML", "SHOTS"])
-        post = engine.announcement(KOK, cards["kok"], states["kok"])
-        self.assertIn("Short card: 2 women's college basketball plays and 3 NHL shots props available", post)
-        self.assertNotIn("under the 5-pick minimum", post)
-        self.assertEqual(states["kok"]["card_notes"]["2026-12-08"][0][:11], "Short card:")
+        n = len(cards["joey"])
+        self.assertEqual({s: len(c) for s, c in cards.items()}, {s: n for s in cards})
+        self.assertGreater(n, 3)                                     # Kok no longer caps the night at 3
+        self.assertEqual([p["league"] for p in cards["kok"]][:3], ["NCAAW"] * 2 + ["NHL"])
 
     def test_kok_cut_by_a_shorter_bot_keeps_the_mix(self):
         cards, states = run_four(women(8), shots(4), nba_n=5)      # Joey only has 5
@@ -215,8 +233,10 @@ class ChodeKokFade(unittest.TestCase):
         self.assertEqual(fade["faded"]["id"], "k-w1")
 
     def test_four_bot_run_with_only_props_fadeable(self):
-        cards, _ = run_four([], shots(4))                     # Kok has nothing: everyone posts nothing
-        self.assertEqual({s: len(c) for s, c in cards.items()}, {"joey": 0, "kok": 0, "chode": 0, "marty": 0})
+        cards, _ = run_four([], shots(4))                     # no women's games: props, then NBA fill
+        self.assertEqual({s: len(c) for s, c in cards.items()}, {s: len(cards["joey"]) for s in cards})
+        self.assertGreater(len(cards["kok"]), 0)
+        self.assertTrue(all(p["market"] == "SHOTS" or p["league"] == "NBA" for p in cards["kok"]))
 
 
 class CreditPause(unittest.TestCase):
@@ -236,9 +256,9 @@ class CreditPause(unittest.TestCase):
         self.assertTrue(props.paused(note))
         self.assertIn("40 left", note)
 
-    def test_paused_card_is_ncaaw_side_only(self):
+    def test_paused_card_has_no_props(self):
         card, st = kok_choose(women(8), [], note=f"{props.PAUSED} (40 left, 50 needed).")
-        self.assertEqual([p["league"] for p in card], ["NCAAW"] * 5)
+        self.assertEqual([p["league"] for p in card], ["NCAAW"] * 7)
         notes = engine.card_notes(st["_mix"], card, False)
         self.assertTrue(any(n.startswith(props.PAUSED) for n in notes))
         card, st = kok_choose(women(3), [], note=f"{props.PAUSED} (40 left, 50 needed).")

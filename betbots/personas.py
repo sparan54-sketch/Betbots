@@ -236,8 +236,8 @@ class KokGobler(Persona):
     style = ("Women's college basketball specialist with a hockey habit. Every night: 5 women's college basketball "
              "picks plus 2 NHL player shots on goal over/unders. Whenever the New Jersey Devils play he rides with "
              "them on the moneyline (the -1.5 puck line if the moneyline is worse than -250), in place of one "
-             "women's pick. On a thin night the card gets shorter but keeps that 5-to-2 mix; he never fills in "
-             "with other sports. Contrarian dog hunter: bets from -250 to +250, leans toward plus-money underdogs, "
+             "women's pick. He always posts 7: on a thin women's night he fills the gap with more shots props "
+             "(then more women's picks, then NHL game lines, and only as a last resort another sport). Contrarian dog hunter: bets from -250 to +250, leans toward plus-money underdogs, "
              "fades steam to buy the inflated price, looks for dogs whose record beats the market's view, and "
              "presses the bet on a heater.")
     focus_leagues = ("NCAAW",)
@@ -245,8 +245,10 @@ class KokGobler(Persona):
     odds_range = (-250, 250)
     plan = True
     HOUSE_TEAM = "New Jersey Devils"
-    # card size -> (NCAAW side, props). The NCAAW side is his women's picks plus the Devils pick. A short night takes
-    # the biggest row the available plays can fill, so the 5:2 mix holds; nothing else ever fills the gap.
+    # card size -> (NCAAW side, props): the mix he aims for. The NCAAW side is his women's picks plus the Devils pick.
+    # He always posts CARD (7) picks: a thin night is filled past the mix (see select), and the equal-cards cut keeps
+    # this mix as far as it can.
+    CARD = 7
     PLAN = {7: (5, 2), 6: (4, 2), 5: (4, 1), 4: (3, 1), 3: (2, 1), 2: (1, 1), 1: (1, 0)}
     prior = {"move": -0.45, "rec": 0.50, "dog": 0.12, "home": -0.04, "over": 0.08, "long": 0.10}
     min_picks, max_picks, max_per_league = 5, 7, 4
@@ -261,27 +263,16 @@ class KokGobler(Persona):
         f = 0.35 if a < 0 else 0.9 if a < 150 else 1.2 if a <= 350 else 0.85 if a <= 500 else 0.6
         return f * {"ML": 1.1, "SPREAD": 0.85, "TOTAL": 1.0, "SHOTS": 1.0}.get(c["market"], 1.0)
 
-    @classmethod
-    def size(cls, side, prop, paused=False):
-        """Biggest card the available plays can fill: (size, NCAAW side, props). With props paused (out of
-        credits) the card is his NCAAW side alone, up to 5."""
-        if paused:
-            k = min(side, cls.PLAN[7][0])
-            return k, k, 0
-        for n in sorted(cls.PLAN, reverse=True):
-            a, b = cls.PLAN[n]
-            if a <= side and b <= prop:
-                return n, a, b
-        return 0, 0, 0
-
     def select(self, cands, brain, recent, house=None, paused=False):
-        """His card: the Devils pick (when there is one) + his best NCAAW plays, then his best 2 shots props, sized
-        by PLAN. Every pick is his specialty, so nothing is ever a fallback. `house` is the verified Devils play."""
+        """His card: the Devils pick (when there is one) + his best NCAAW plays (5 in all), then his best 2 shots
+        props. He always posts 7: a thin night is filled with more shots props (a new game first, then a second player
+        from a game already used), then more NCAAW plays, then NHL game lines, then (last resort, tagged fallback)
+        his best play from any other sport. `house` is the verified Devils play."""
         rows = self.evaluate(cands, brain)
-        women = self._fill([r for r in rows if r["league"] in self.focus_leagues and r["market"] != "SHOTS"],
-                           recent, [], capped=False, target=self.PLAN[7][0])
-        shots = [] if paused else self._fill([r for r in rows if r["market"] == "SHOTS"], recent, [], capped=False,
-                                             target=self.PLAN[7][1])
+        is_w = lambda r: r["league"] in self.focus_leagues and r["market"] != "SHOTS"
+        women = self._fill([r for r in rows if is_w(r)], recent, [], capped=False, target=self.CARD)
+        shot_rows = [] if paused else [r for r in rows if r["market"] == "SHOTS"]
+        shots = self._fill(shot_rows, recent, [], capped=False, target=self.CARD)
         side = []
         if house:
             h = dict(self.evaluate([house], brain)[0], house=True, forced=False)
@@ -289,29 +280,66 @@ class KokGobler(Persona):
             h["forced"] = True    # a house rule, not an edge: taken whatever his model says
             side.append(h)
         side += women
-        n, a, b = self.size(len(side), len(shots), paused)
-        card = side[:a] + shots[:b]
+        a0, b0 = self.PLAN[self.CARD]
+        card = side[:a0] + shots[:b0]
         for r in card:
             r["fallback"] = False
-        avail_w = len({r["event_id"] for r in rows if r["league"] in self.focus_leagues and r["market"] != "SHOTS"})
-        avail_p = 0 if paused else len({r["event_id"] for r in rows if r["market"] == "SHOTS"})  # one per game
+        fill = []
+        need = lambda: self.CARD - len(card) - len(fill)
+        if need() > 0:      # more shots props: other games first, then a second player in a game already used
+            more = shots[b0:need() + b0]
+            used = {r["player"] for r in card + more if r.get("player")}
+            seconds = []
+            for r in shot_rows:
+                if len(more) + len(seconds) >= need():
+                    break
+                if r.get("player") and r["player"] not in used:
+                    r["forced"] = r["score"] <= 0
+                    r["units"] = self.stake(r, r["prob"], r["ev"], r["seg_mult"], recent)
+                    seconds.append(r)
+                    used.add(r["player"])
+            fill += more + seconds
+        if need() > 0:      # more women's picks
+            fill += side[a0:a0 + need()]
+        taken = card + fill
+        if need() > 0:      # NHL game lines (his hockey habit), one per game, never a game already on the card
+            fill += self._fill([r for r in rows if r["league"] == "NHL" and r["market"] in ("ML", "SPREAD", "TOTAL")],
+                               recent, taken, capped=False, target=len(taken) + need())
+        taken = card + fill
+        if need() > 0:      # last resort: any other sport
+            other = self._fill([r for r in rows if r["league"] not in self.focus_leagues + ("NHL",)], recent, taken,
+                               capped=False, target=len(taken) + need())
+            for r in other:
+                r["fallback"] = True
+            fill += other
+        for r in fill:
+            r.setdefault("fallback", False)
+        card += fill
+        avail_w = len({r["event_id"] for r in rows if is_w(r)})
+        avail_p = len({r["event_id"] for r in shot_rows})  # games with props
         self.last_mix = {"ncaaw": avail_w, "devils": bool(house), "props": avail_p, "paused": paused,
-                         "size": n, "side": a, "prop_slots": b}
+                         "size": len(card), "side": min(len(side), a0), "prop_slots": min(len(shots), b0)}
         return card
 
     def cut(self, ranked, m):
-        """The equal-cards cut keeps the mix: the Devils first, his best NCAAW picks, then his best props."""
+        """The equal-cards cut keeps the mix: the Devils first, his best NCAAW picks and his best props as PLAN[m]
+        says, then whatever else made his card, in his order."""
         if m >= len(ranked):
             return list(ranked)
-        side = [r for r in ranked if r.get("market") != "SHOTS"]
+        if m <= 0:
+            return []
+        is_side = lambda r: r.get("league") in self.focus_leagues and r.get("market") != "SHOTS" or r.get("house")
+        side = [r for r in ranked if is_side(r)]
         prop = [r for r in ranked if r.get("market") == "SHOTS"]
-        if not prop:            # props paused (or none): his NCAAW side alone
-            return side[:m]
-        for n in sorted(self.PLAN, reverse=True):
-            a, b = self.PLAN[n]
-            if n <= m and a <= len(side) and b <= len(prop):
-                return side[:a] + prop[:b]
-        return []
+        a, b = self.PLAN[min(m, self.CARD)]
+        keep = side[:a] + prop[:b]
+        for r in side[a:] + prop[b:] + [r for r in ranked if r not in side and r not in prop]:
+            if len(keep) >= m:
+                break
+            keep.append(r)
+        order = {id(r): i for i, r in enumerate(ranked)}
+        core = keep[:len(side[:a]) + len(prop[:b])]
+        return sorted(core, key=lambda r: order[id(r)]) + keep[len(core):]
 
     def stake(self, c, prob, ev, mult, recent):
         u = (1 + ev * 5) * mult ** 0.5

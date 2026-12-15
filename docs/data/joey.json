@@ -5,7 +5,7 @@
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
   "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt-line trial: each day his three best-ranked picks with a +200 alt line are moved to that alt line (same stake), and the original lines are tracked alongside until at least 20 have been graded.",
-  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
   {
@@ -2637,22 +2637,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: record edge"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.885
     },
     "why_original": "Capisce? Here's the play. We don't chase longshots. We collect. bet365 NJ has Northern Colorado Bears +22.5 -113 (53.0% implied, 50.6% no-vig). Records say Northern Colorado Bears is undervalued by ~16.8%. My number: 56.8% to cash, EV +7.1% per unit. Memory: SPREAD plays are 12-17-0, -8.6u (sizing x0.39). Don't make me come down there."
    },
    "id": "joey-2026-12-14-401921730-SPREAD-away",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.2,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Capisce? Here's the play. We don't chase longshots. We collect. bet365 NJ has Northern Colorado Bears +22.5 -113 (53.0% implied, 50.6% no-vig). Records say Northern Colorado Bears is undervalued by ~16.8%. My number: 56.8% to cash, EV +7.1% per unit. Memory: SPREAD plays are 12-17-0, -8.6u (sizing x0.39). Don't make me come down there. Alt-line trial: moved off Northern Colorado Bears +22.5 -113 (bet365 NJ) to Northern Colorado Bears +15.5 +220 at Bovada, the first alt line at +200 or better. Same 1u stake; the original line is tracked alongside."
+   "reasoning": "Capisce? Here's the play. We don't chase longshots. We collect. bet365 NJ has Northern Colorado Bears +22.5 -113 (53.0% implied, 50.6% no-vig). Records say Northern Colorado Bears is undervalued by ~16.8%. My number: 56.8% to cash, EV +7.1% per unit. Memory: SPREAD plays are 12-17-0, -8.6u (sizing x0.39). Don't make me come down there. Alt-line trial: moved off Northern Colorado Bears +22.5 -113 (bet365 NJ) to Northern Colorado Bears +15.5 +220 at Bovada, the first alt line at +200 or better. Same 1u stake; the original line is tracked alongside.",
+   "final": "Northern Colorado Bears 80, Stanford Cardinal 92",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
   },
   {
    "event_id": "401921737",
@@ -2730,22 +2734,26 @@
       "Market: ML",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.877
     },
     "why_original": "I got a guy who knows a guy. Somebody important moved this number. I respect that. bet365 NJ has Oregon State Beavers ML -114 (53.3% implied, 50.9% no-vig). Opened -101; market has shifted 3.6% toward this side. Records say Oregon State Beavers is undervalued by ~16.0%. My number: 56.5% to cash, EV +6.1% per unit. Memory: steam (line moved our way) plays are 11-18-0, -13.3u (sizing x0.43). Nobody leaves the table till it cashes."
    },
    "id": "joey-2026-12-14-401921737-SPREAD-home",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "I got a guy who knows a guy. Somebody important moved this number. I respect that. bet365 NJ has Oregon State Beavers ML -114 (53.3% implied, 50.9% no-vig). Opened -101; market has shifted 3.6% toward this side. Records say Oregon State Beavers is undervalued by ~16.0%. My number: 56.5% to cash, EV +6.1% per unit. Memory: steam (line moved our way) plays are 11-18-0, -13.3u (sizing x0.43). Nobody leaves the table till it cashes. Alt-line trial: moved off Oregon State Beavers ML -114 (bet365 NJ) to Oregon State Beavers -6.5 +205 at Bovada, the first alt line at +200 or better. Same 1u stake; the original line is tracked alongside."
+   "reasoning": "I got a guy who knows a guy. Somebody important moved this number. I respect that. bet365 NJ has Oregon State Beavers ML -114 (53.3% implied, 50.9% no-vig). Opened -101; market has shifted 3.6% toward this side. Records say Oregon State Beavers is undervalued by ~16.0%. My number: 56.5% to cash, EV +6.1% per unit. Memory: steam (line moved our way) plays are 11-18-0, -13.3u (sizing x0.43). Nobody leaves the table till it cashes. Alt-line trial: moved off Oregon State Beavers ML -114 (bet365 NJ) to Oregon State Beavers -6.5 +205 at Bovada, the first alt line at +200 or better. Same 1u stake; the original line is tracked alongside.",
+   "final": "Arizona State Sun Devils 81, Oregon State Beavers 83",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
   },
   {
    "event_id": "401910106",
@@ -2803,15 +2811,17 @@
    "id": "joey-2026-12-14-401910106-ML-away",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Listen to me. Boring wins pay for the house. bet365 NJ has Philadelphia 76ers ML -140 (58.3% implied, 56.2% no-vig). Records say Philadelphia 76ers is undervalued by ~7.3%. My number: 60.3% to cash, EV +3.4% per unit. Memory: fav (-149 to -101) plays are 13-15-0, -6.4u (sizing x0.55). Fuggedaboutit."
+   "reasoning": "Listen to me. Boring wins pay for the house. bet365 NJ has Philadelphia 76ers ML -140 (58.3% implied, 56.2% no-vig). Records say Philadelphia 76ers is undervalued by ~7.3%. My number: 60.3% to cash, EV +3.4% per unit. Memory: fav (-149 to -101) plays are 13-15-0, -6.4u (sizing x0.55). Fuggedaboutit.",
+   "final": "Philadelphia 76ers 101, Orlando Magic 133",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
   },
   {
    "event_id": "401924924",
@@ -2888,13 +2898,105 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.952
     },
     "why_original": "Capisce? Here's the play. We don't chase longshots. We collect. bet365 NJ has Winthrop Eagles +21.5 -105 (51.2% implied, 48.9% no-vig). Opened +20.5 -106; market has shifted 3.0% away from this side. Records say Winthrop Eagles is undervalued by ~11.4%. My number: 53.0% to cash, EV +3.6% per unit. Memory: SPREAD plays are 12-17-0, -8.6u (sizing x0.55). That's business."
    },
    "id": "joey-2026-12-14-401924924-SPREAD-away",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
+   "result": "win",
+   "pl": 2.08,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Capisce? Here's the play. We don't chase longshots. We collect. bet365 NJ has Winthrop Eagles +21.5 -105 (51.2% implied, 48.9% no-vig). Opened +20.5 -106; market has shifted 3.0% away from this side. Records say Winthrop Eagles is undervalued by ~11.4%. My number: 53.0% to cash, EV +3.6% per unit. Memory: SPREAD plays are 12-17-0, -8.6u (sizing x0.55). That's business. Alt-line trial: moved off Winthrop Eagles +21.5 -105 (bet365 NJ) to Winthrop Eagles +14.5 +208 at DraftKings, the first alt line at +200 or better. Same 1u stake; the original line is tracked alongside.",
+   "final": "Winthrop Eagles 79, Wyoming Cowboys 88",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
+  },
+  {
+   "event_id": "401911192",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-16T00:00Z",
+   "matchup": "UT Rio Grande Valley Vaqueros @ Dayton Flyers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "UT Rio Grande Valley Vaqueros",
+   "pick": "UT Rio Grande Valley Vaqueros +7.5",
+   "line": 7.5,
+   "open_line": null,
+   "price": 205,
+   "open_price": null,
+   "implied": 0.3279,
+   "fair": 0.4913,
+   "prob": 0.5572,
+   "ev": 0.083,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.1200239856440952,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.804,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/798cf1352b1354c04de9b1744fefec97/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/798cf1352b1354c04de9b1744fefec97/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:09+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "UT Rio Grande Valley Vaqueros +12.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 12.5,
+     "price": -106,
+     "implied": 0.5146,
+     "fair": 0.4913,
+     "prob": 0.5572,
+     "ev": 0.083,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911192",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&limit=500&groups=50",
+     "read_at": "2026-12-15T05:26:47+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 11.5,
+     "open_price": -111,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Sit down, I'm only sayin' this once. We don't chase longshots. We collect. DraftKings has UT Rio Grande Valley Vaqueros +12.5 -106 (51.5% implied, 49.1% no-vig). Opened +11.5 -111; market has shifted 3.0% away from this side. Records say UT Rio Grande Valley Vaqueros is undervalued by ~22.4%. My number: 55.7% to cash, EV +8.3% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.80). Don't make me come down there."
+   },
+   "id": "joey-2026-12-15-401911192-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -2903,7 +3005,248 @@
     "Odds: dog (+200 to +399)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Capisce? Here's the play. We don't chase longshots. We collect. bet365 NJ has Winthrop Eagles +21.5 -105 (51.2% implied, 48.9% no-vig). Opened +20.5 -106; market has shifted 3.0% away from this side. Records say Winthrop Eagles is undervalued by ~11.4%. My number: 53.0% to cash, EV +3.6% per unit. Memory: SPREAD plays are 12-17-0, -8.6u (sizing x0.55). That's business. Alt-line trial: moved off Winthrop Eagles +21.5 -105 (bet365 NJ) to Winthrop Eagles +14.5 +208 at DraftKings, the first alt line at +200 or better. Same 1u stake; the original line is tracked alongside."
+   "reasoning": "Sit down, I'm only sayin' this once. We don't chase longshots. We collect. DraftKings has UT Rio Grande Valley Vaqueros +12.5 -106 (51.5% implied, 49.1% no-vig). Opened +11.5 -111; market has shifted 3.0% away from this side. Records say UT Rio Grande Valley Vaqueros is undervalued by ~22.4%. My number: 55.7% to cash, EV +8.3% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.80). Don't make me come down there. Alt-line trial: moved off UT Rio Grande Valley Vaqueros +12.5 -106 (DraftKings) to UT Rio Grande Valley Vaqueros +7.5 +205 at Bovada, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+  },
+  {
+   "event_id": "401874404",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-16T02:00Z",
+   "matchup": "Buffalo Bulls @ North Texas Mean Green",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Buffalo Bulls",
+   "pick": "Buffalo Bulls +4.5",
+   "line": 4.5,
+   "open_line": null,
+   "price": 210,
+   "open_price": null,
+   "implied": 0.3226,
+   "fair": 0.4957,
+   "prob": 0.5526,
+   "ev": 0.0643,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.8198292607550305,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.838,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/8530fca72fafd8feddc42d15f3300f63/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/8530fca72fafd8feddc42d15f3300f63/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:10+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Buffalo Bulls +12.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 12.5,
+     "price": -108,
+     "implied": 0.5192,
+     "fair": 0.4957,
+     "prob": 0.5526,
+     "ev": 0.0643,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/college-football/game/_/gameId/401874404",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215&limit=500&groups=80",
+     "read_at": "2026-12-15T05:26:46+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 11.5,
+     "open_price": -112,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAF",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "I got a guy who knows a guy. Boring wins pay for the house. DraftKings has Buffalo Bulls +12.5 -108 (51.9% implied, 49.6% no-vig). Opened +11.5 -112; market has shifted 3.0% away from this side. Records say Buffalo Bulls is undervalued by ~16.4%. My number: 55.3% to cash, EV +6.4% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.84). We collect Sunday."
+   },
+   "id": "joey-2026-12-15-401874404-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "I got a guy who knows a guy. Boring wins pay for the house. DraftKings has Buffalo Bulls +12.5 -108 (51.9% implied, 49.6% no-vig). Opened +11.5 -112; market has shifted 3.0% away from this side. Records say Buffalo Bulls is undervalued by ~16.4%. My number: 55.3% to cash, EV +6.4% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.84). We collect Sunday. Alt-line trial: moved off Buffalo Bulls +12.5 -108 (DraftKings) to Buffalo Bulls +4.5 +210 at FanDuel, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+  },
+  {
+   "event_id": "401916322",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-15T23:00Z",
+   "matchup": "Stony Brook Seawolves @ Ohio State Buckeyes",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Stony Brook Seawolves",
+   "pick": "Stony Brook Seawolves +14.5",
+   "line": 14.5,
+   "open_line": null,
+   "price": 205,
+   "open_price": null,
+   "implied": 0.3279,
+   "fair": 0.5108,
+   "prob": 0.5821,
+   "ev": 0.0883,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.021702264826580775,
+    "rec": 1.3485748616395108,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.528,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/8a40d0329e1294fd429bb8fb430c9979/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/8a40d0329e1294fd429bb8fb430c9979/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:10+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Stony Brook Seawolves +20.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 20.5,
+     "price": -115,
+     "implied": 0.5349,
+     "fair": 0.5108,
+     "prob": 0.5821,
+     "ev": 0.0883,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916322",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&limit=500&groups=50",
+     "read_at": "2026-12-15T05:26:47+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 20.5,
+     "open_price": -114,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: record edge"
+     ]
+    },
+    "why_original": "Capisce? Here's the play. We don't chase longshots. We collect. DraftKings has Stony Brook Seawolves +20.5 -115 (53.5% implied, 51.1% no-vig). Records say Stony Brook Seawolves is undervalued by ~27.0%. My number: 58.2% to cash, EV +8.8% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.53). We collect Sunday."
+   },
+   "id": "joey-2026-12-15-401916322-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Capisce? Here's the play. We don't chase longshots. We collect. DraftKings has Stony Brook Seawolves +20.5 -115 (53.5% implied, 51.1% no-vig). Records say Stony Brook Seawolves is undervalued by ~27.0%. My number: 58.2% to cash, EV +8.8% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.53). We collect Sunday. Alt-line trial: moved off Stony Brook Seawolves +20.5 -115 (DraftKings) to Stony Brook Seawolves +14.5 +205 at Bovada, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+  },
+  {
+   "event_id": "401892934",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-16T00:00Z",
+   "matchup": "New York Rangers @ New Jersey Devils",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Luke Hughes Under 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": -172,
+   "open_price": null,
+   "implied": 0.6324,
+   "fair": 0.5947,
+   "prob": 0.5966,
+   "ev": -0.0565,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/163f3d9c74e7bf5c3fdb08bbd93ce315/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/163f3d9c74e7bf5c3fdb08bbd93ce315/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:05+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Luke Hughes",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "prop_of_day": true,
+   "prop_pool": 153,
+   "id": "joey-2026-12-15-401892934-PROP-under",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NHL shots",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "The family's been watchin' this one. Every day the family takes one player prop, the surest thing on the board. Today it's Hughes. BetOnline.ag has Luke Hughes Under 2.5 shots -172 (63.2% implied, 59.5% no-vig). My number: 59.7% to cash, EV -5.7% per unit. Player prop of the day: the likeliest to hit of the 153 player prop sides I priced today. Tell the boys."
   }
  ],
  "brain": {
@@ -2916,45 +3259,45 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.25019,
-   "rec": 0.34271,
-   "dog": -0.23545,
-   "home": -0.06581,
-   "over": -0.0081,
+   "move": 0.25236,
+   "rec": 0.38803,
+   "dog": -0.23481,
+   "home": -0.05746,
+   "over": -0.00806,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 15,
-    "w": 7,
+    "n": 18,
+    "w": 10,
     "l": 8,
     "p": 0,
-    "risked": 18.0,
-    "pl": -3.555
+    "risked": 21.0,
+    "pl": -0.841
    },
    "Market: SPREAD": {
-    "n": 29,
-    "w": 12,
+    "n": 31,
+    "w": 14,
     "l": 17,
     "p": 0,
-    "risked": 38.5,
-    "pl": -8.613
+    "risked": 40.5,
+    "pl": -6.776
    },
    "Odds: fav (-149 to -101)": {
-    "n": 28,
-    "w": 13,
-    "l": 15,
+    "n": 32,
+    "w": 16,
+    "l": 16,
     "p": 0,
-    "risked": 36.0,
-    "pl": -6.409
+    "risked": 40.0,
+    "pl": -4.695
    },
    "Signal: steam (line moved our way)": {
-    "n": 29,
-    "w": 11,
+    "n": 30,
+    "w": 12,
     "l": 18,
     "p": 0,
-    "risked": 43.0,
-    "pl": -13.299
+    "risked": 44.0,
+    "pl": -12.422
    },
    "League: LALIGA": {
     "n": 1,
@@ -2981,28 +3324,28 @@
     "pl": 0.727
    },
    "League: NBA": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": -0.888
+    "risked": 7.5,
+    "pl": -1.888
    },
    "Market: ML": {
-    "n": 5,
-    "w": 3,
-    "l": 2,
+    "n": 7,
+    "w": 4,
+    "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": -0.501
+    "risked": 8.5,
+    "pl": -0.624
    },
    "Signal: record edge": {
-    "n": 8,
-    "w": 3,
-    "l": 5,
+    "n": 10,
+    "w": 4,
+    "l": 6,
     "p": 0,
-    "risked": 9.0,
-    "pl": -3.421
+    "risked": 11.0,
+    "pl": -3.536
    },
    "League: NHL": {
     "n": 8,
@@ -3029,12 +3372,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 3,
-    "w": 2,
+    "n": 4,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.786
+    "risked": 4.0,
+    "pl": 1.738
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -3046,6 +3389,141 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Note to the family: Graded 4: 2-2-0, +2.28u. Trusting team records more now (weight +0.343 -> +0.388). Cold spot: Signal: steam (line moved our way) (12-18, -12.4u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 2.28,
+      "picks": [
+       {
+        "pick": "Northern Colorado Bears +15.5",
+        "price": 220,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.2,
+        "final": "Northern Colorado Bears 80, Stanford Cardinal 92"
+       },
+       {
+        "pick": "Oregon State Beavers -6.5",
+        "price": 205,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Arizona State Sun Devils 81, Oregon State Beavers 83"
+       },
+       {
+        "pick": "Philadelphia 76ers ML",
+        "price": -140,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Philadelphia 76ers 101, Orlando Magic 133"
+       },
+       {
+        "pick": "Winthrop Eagles +14.5",
+        "price": 208,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.08,
+        "final": "Winthrop Eagles 79, Wyoming Cowboys 88"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3427,
+      "new": 0.388,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0658,
+      "new": -0.0575,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2502,
+      "new": 0.2524,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 10,
+      "l": 8,
+      "p": 0,
+      "pl": -0.84,
+      "before": 0.827,
+      "after": 0.96
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.74,
+      "before": 1.087,
+      "after": 1.19
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.89,
+      "before": 0.926,
+      "after": 0.856
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 16,
+      "l": 16,
+      "p": 0,
+      "pl": -4.7,
+      "before": 0.808,
+      "after": 0.865
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 14,
+      "l": 17,
+      "p": 0,
+      "pl": -6.78,
+      "before": 0.761,
+      "after": 0.813
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 12,
+      "l": 18,
+      "pl": -12.42
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "Note to the family: Graded 5: 3-2-0, +2.33u. Trusting home teams less now (weight -0.014 -> -0.066). Cold spot: Signal: steam (line moved our way) (11-18, -13.3u). Sizing it down.",
@@ -4084,7 +4562,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 40,
+  "graded": 44,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -4151,20 +4629,31 @@
      "over": -0.0081,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-15",
+    "w": {
+     "move": 0.25236,
+     "rec": 0.38803,
+     "dog": -0.23481,
+     "home": -0.05746,
+     "over": -0.00806,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-14T02:08:01.130898+00:00",
+ "updated": "2026-12-15T05:26:45.643254+00:00",
  "summary": {
-  "wins": 13,
-  "losses": 20,
+  "wins": 15,
+  "losses": 22,
   "pushes": 0,
   "voids": 0,
   "pending": 4,
-  "units": -9.37,
-  "risked": 41.5,
-  "roi": -0.2258,
-  "win_pct": 0.3939
+  "units": -7.09,
+  "risked": 45.5,
+  "roi": -0.1558,
+  "win_pct": 0.4054
  },
  "preseason": [
   {
@@ -4604,18 +5093,18 @@
   "status": "active",
   "target": 20,
   "skipped": [],
-  "graded": 10,
+  "graded": 13,
   "alt": {
-   "w": 3,
-   "l": 7,
+   "w": 5,
+   "l": 8,
    "p": 0,
-   "units": -3.1
+   "units": 0.18
   },
   "original": {
-   "w": 3,
+   "w": 6,
    "l": 7,
    "p": 0,
-   "units": -7.882
+   "units": -5.168
   },
   "series": [
    {
@@ -4677,6 +5166,24 @@
     "date": "2026-12-13",
     "alt": -3.1,
     "original": -7.882
+   },
+   {
+    "id": "joey-2026-12-14-401924924-SPREAD-away",
+    "date": "2026-12-14",
+    "alt": -1.02,
+    "original": -6.93
+   },
+   {
+    "id": "joey-2026-12-14-401921730-SPREAD-away",
+    "date": "2026-12-14",
+    "alt": 1.18,
+    "original": -6.045
+   },
+   {
+    "id": "joey-2026-12-14-401921737-SPREAD-home",
+    "date": "2026-12-14",
+    "alt": 0.18,
+    "original": -5.168
    }
   ],
   "pending": 3,

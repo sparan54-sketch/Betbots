@@ -5,7 +5,7 @@
   "nickname": "The Spreadsheet",
   "tagline": "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes.",
   "style": "Counter-Strike 2 specialist. Bets CS2 from Duel's board (match winners, map winners, map and round handicaps, map round totals). Every slot on his card except his Joey-vs-Kok call goes to CS2 first; he falls back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.",
-  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
   {
@@ -2733,7 +2733,7 @@
    "id": "marty-2026-12-14-duel-2744073330825936902-MAP_RHCP-away",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: CS2",
@@ -2741,7 +2741,9 @@
     "Odds: fav (-149 to -101)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Magic -5.5 rounds (Map 3) -111 (Map round handicap, 52.6% implied, 50.0% no-vig). bo3.gg: Young TigeRES (#173, 3-7 last 10, maps 7-11) vs magic (#32, 10-0 last 10, maps 20-5). Ranks and form make this side better than the price by ~10.7%. My number: 51.8% to cash, EV -1.5% per unit. Memory: CS2 plays are 3-13-0, -9.6u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+   "reasoning": "Ran the numbers. Twice. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Magic -5.5 rounds (Map 3) -111 (Map round handicap, 52.6% implied, 50.0% no-vig). bo3.gg: Young TigeRES (#173, 3-7 last 10, maps 7-11) vs magic (#32, 10-0 last 10, maps 20-5). Ranks and form make this side better than the price by ~10.7%. My number: 51.8% to cash, EV -1.5% per unit. Memory: CS2 plays are 3-13-0, -9.6u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next.",
+   "final": "Young TigeRES 0-2 Magic; map 3 not played",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
   },
   {
    "event_id": "duel-2744019618145275917",
@@ -2824,15 +2826,17 @@
    "id": "marty-2026-12-14-duel-2744019618145275917-MAP_TOTAL-over",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.621,
    "segments": [
     "League: CS2",
     "Market: Map total rounds",
     "Odds: big fav (-175 to -150)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Ran the numbers. Twice. Round totals: overtime is my love language. Duel has Map 2 Over 20.5 rounds -161 (Map total rounds, 61.7% implied, 58.7% no-vig). bo3.gg: BASEMENT BOYS (#85, 4-6 last 10, maps 10-13) vs MOUZ NXT (#135, 4-6 last 10, maps 10-14). My number: 59.1% to cash, EV -4.1% per unit. Memory: CS2 plays are 3-13-0, -9.6u (sizing x0.68). Thin board: no real edge, this is the daily-minimum play, kept small. If it misses I'm blaming 128-tick."
+   "reasoning": "Ran the numbers. Twice. Round totals: overtime is my love language. Duel has Map 2 Over 20.5 rounds -161 (Map total rounds, 61.7% implied, 58.7% no-vig). bo3.gg: BASEMENT BOYS (#85, 4-6 last 10, maps 10-13) vs MOUZ NXT (#135, 4-6 last 10, maps 10-14). My number: 59.1% to cash, EV -4.1% per unit. Memory: CS2 plays are 3-13-0, -9.6u (sizing x0.68). Thin board: no real edge, this is the daily-minimum play, kept small. If it misses I'm blaming 128-tick.",
+   "final": "BASEMENT BOYS 2-0 mouz NXT; map 2 22-19",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
   },
   {
    "event_id": "duel-2744019618145275918",
@@ -2915,15 +2919,17 @@
    "id": "marty-2026-12-14-duel-2744019618145275918-MAP_TOTAL-over",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Map total rounds",
     "Odds: big fav (-175 to -150)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. Round totals: overtime is my love language. Duel has Map 1 Over 20.5 rounds -152 (Map total rounds, 60.3% implied, 57.2% no-vig). bo3.gg: Fire Flux (#138, 5-5 last 10, maps 10-10) vs Metizport (#55, 4-6 last 10, maps 9-14). My number: 57.7% to cash, EV -4.3% per unit. Memory: CS2 plays are 3-13-0, -9.6u (sizing x0.68). Thin board: no real edge, this is the daily-minimum play, kept small. No tilt, just math."
+   "reasoning": "Spreadsheet's open, headset's on. Round totals: overtime is my love language. Duel has Map 1 Over 20.5 rounds -152 (Map total rounds, 60.3% implied, 57.2% no-vig). bo3.gg: Fire Flux (#138, 5-5 last 10, maps 10-10) vs Metizport (#55, 4-6 last 10, maps 9-14). My number: 57.7% to cash, EV -4.3% per unit. Memory: CS2 plays are 3-13-0, -9.6u (sizing x0.68). Thin board: no real edge, this is the daily-minimum play, kept small. No tilt, just math.",
+   "final": "Fire Flux 1-2 Metizport; map 1 13-7",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
   },
   {
    "event_id": "h2h-2026-12-14",
@@ -2984,13 +2990,355 @@
    "id": "marty-2026-12-14-h2h-2026-12-14-H2H-joey",
    "date": "2026-12-14",
    "made_at": "2026-12-14T02:08:01.130898+00:00",
+   "result": "loss",
+   "pl": -2.0,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Joey"
+   ],
+   "reasoning": "Okay, chat, look at this. Joey's card projects +0.20u (4 picks, 4u risked) vs Kok's -0.34u. Last 7 days: Joey -9.37u, Kok -10.62u; season ROI -22.6% vs -31.7%. My calls backing Joey: 1-2-0, -2.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do.",
+   "final": "Joey +2.28u, Kok +3.31u",
+   "graded_at": "2026-12-15T05:26:42.560810+00:00"
+  },
+  {
+   "event_id": "duel-2742986200838094882",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - DraculaN Season 8",
+   "start": "2026-12-15T11:45:00Z",
+   "matchup": "Luminosity Gaming vs Monte",
+   "market": "MAP_RHCP",
+   "side": "home",
+   "team": "Luminosity Gaming",
+   "pick": "Luminosity Gaming -9.5 rounds (Map 1)",
+   "line": -9.5,
+   "open_line": null,
+   "price": 1000,
+   "open_price": null,
+   "implied": 0.0909,
+   "fair": 0.0864,
+   "prob": 0.0758,
+   "ev": -0.1664,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.6862200464628829,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fdraculan-season-8%2Fluminosity-gaming-monte-2742986200838094882",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407571, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407572, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407573, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407574, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407575",
+   "read_at": "2026-12-15T05:26:53+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map round handicap",
+   "market_id": "331",
+   "spec": "mapnr=1|hcp=-9.5",
+   "mapnr": 1,
+   "duel_id": "2742986200838094882",
+   "competitors": [
+    "Luminosity Gaming",
+    "Monte"
+   ],
+   "bo3": {
+    "slug": "luminosity-cs-go-vs-monte-15-12-2026",
+    "flipped": false,
+    "bo": 1
+   },
+   "stats": [
+    {
+     "name": "Luminosity",
+     "rank": 30,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "12-15",
+     "form": 0.42857142857142855,
+     "map_form": 0.45454545454545453
+    },
+    {
+     "name": "Monte",
+     "rank": null,
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "maps": "16-8",
+     "form": 0.6428571428571429,
+     "map_form": 0.6333333333333333
+    }
+   ],
+   "id": "marty-2026-12-15-duel-2742986200838094882-MAP_RHCP-home",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map round handicap",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. This is a pricing bug and I'm reporting it with my wallet. Duel has Luminosity Gaming -9.5 rounds (Map 1) +1000 (Map round handicap, 9.1% implied, 8.6% no-vig). bo3.gg: Luminosity (#30, 4-6 last 10, maps 12-15) vs Monte (unranked, 7-3 last 10, maps 16-8). Ranks and form make this side better than the price by ~22.9%. My number: 7.6% to cash, EV -16.6% per unit. Memory: CS2 plays are 4-14-0, -10.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Ez money (it's never ez)."
+  },
+  {
+   "event_id": "duel-2744307881686896669",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: Europe",
+   "start": "2026-12-15T14:00:00Z",
+   "matchup": "mouz NXT vs Fire Flux",
+   "market": "MAP_TOTAL",
+   "side": "over",
+   "team": null,
+   "pick": "Map 1 Over 20.5 rounds",
+   "line": 20.5,
+   "open_line": null,
+   "price": -161,
+   "open_price": null,
+   "implied": 0.6169,
+   "fair": 0.5866,
+   "prob": 0.5889,
+   "ev": -0.0453,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.597,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-europe%2Fmouz-nxt-fire-flux-2744307881686896669",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407571, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407572, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407573, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407574, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407575",
+   "read_at": "2026-12-15T05:26:53+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map total rounds",
+   "market_id": "332",
+   "spec": "mapnr=1|total=20.5",
+   "mapnr": 1,
+   "duel_id": "2744307881686896669",
+   "competitors": [
+    "mouz NXT",
+    "Fire Flux"
+   ],
+   "bo3": {
+    "slug": "mouz-nxt-vs-fire-flux-15-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "MOUZ NXT",
+     "rank": 135,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "10-14",
+     "form": 0.42857142857142855,
+     "map_form": 0.43333333333333335
+    },
+    {
+     "name": "Fire Flux",
+     "rank": 138,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "10-12",
+     "form": 0.42857142857142855,
+     "map_form": 0.4642857142857143
+    }
+   ],
+   "id": "marty-2026-12-15-duel-2744307881686896669-MAP_TOTAL-over",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map total rounds",
+    "Odds: big fav (-175 to -150)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Round totals: overtime is my love language. Duel has Map 1 Over 20.5 rounds -161 (Map total rounds, 61.7% implied, 58.7% no-vig). bo3.gg: MOUZ NXT (#135, 4-6 last 10, maps 10-14) vs Fire Flux (#138, 4-6 last 10, maps 10-12). My number: 58.9% to cash, EV -4.5% per unit. Memory: CS2 plays are 4-14-0, -10.0u (sizing x0.60). Thin board: no real edge, this is the daily-minimum play, kept small. If it misses I'm blaming 128-tick."
+  },
+  {
+   "event_id": "duel-2743871227939561484",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - European Pro League Series 11",
+   "start": "2026-12-15T09:00:00Z",
+   "matchup": "GenOne vs ex-G2 Ares",
+   "market": "MAP_RHCP",
+   "side": "away",
+   "team": "ex-G2 Ares",
+   "pick": "ex-G2 Ares -8.5 rounds (Map 1)",
+   "line": -8.5,
+   "open_line": null,
+   "price": 880,
+   "open_price": null,
+   "implied": 0.102,
+   "fair": 0.0968,
+   "prob": 0.0852,
+   "ev": -0.1655,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.6957758681557378,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Feuropean-pro-league-series-11%2Fgenone-ex-g2-ares-2743871227939561484",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407571, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407572, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407573, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407574, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797312407575",
+   "read_at": "2026-12-15T05:26:53+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map round handicap",
+   "market_id": "331",
+   "spec": "mapnr=1|hcp=8.5",
+   "mapnr": 1,
+   "duel_id": "2743871227939561484",
+   "competitors": [
+    "GenOne",
+    "ex-G2 Ares"
+   ],
+   "bo3": {
+    "slug": "genone-vs-g2-ares-15-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "GenOne",
+     "rank": 132,
+     "n": 10,
+     "w": 2,
+     "l": 8,
+     "maps": "8-17",
+     "form": 0.2857142857142857,
+     "map_form": 0.3548387096774194
+    },
+    {
+     "name": "G2 Ares",
+     "rank": 137,
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "maps": "13-13",
+     "form": 0.5,
+     "map_form": 0.5
+    }
+   ],
+   "id": "marty-2026-12-15-duel-2743871227939561484-MAP_RHCP-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map round handicap",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has ex-G2 Ares -8.5 rounds (Map 1) +880 (Map round handicap, 10.2% implied, 9.7% no-vig). bo3.gg: GenOne (#132, 2-8 last 10, maps 8-17) vs G2 Ares (#137, 5-5 last 10, maps 13-13). Ranks and form make this side better than the price by ~23.2%. My number: 8.5% to cash, EV -16.6% per unit. Memory: CS2 plays are 4-14-0, -10.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. No tilt, just math."
+  },
+  {
+   "event_id": "h2h-2026-12-15",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-16T04:00Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "joey",
+   "team": "Joey Chestnut Bot",
+   "pick": "Joey to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5066,
+   "ev": -0.0329,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-15T05:26:45+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-15",
+    "joey_ids": [
+     "joey-2026-12-15-401911192-SPREAD-away",
+     "joey-2026-12-15-401874404-SPREAD-away",
+     "joey-2026-12-15-401916322-SPREAD-away",
+     "joey-2026-12-15-401892934-PROP-under"
+    ],
+    "kok_ids": [
+     "kok-2026-12-15-401892934-ML-home",
+     "kok-2026-12-15-401918693-TOTAL-over",
+     "kok-2026-12-15-401915601-ML-home",
+     "kok-2026-12-15-401892936-SHOTS-over"
+    ],
+    "why": "Joey's card projects +0.30u (4 picks, 5.5u risked) vs Kok's -0.27u. Last 7 days: Joey -5.70u, Kok -4.89u; season ROI -15.6% vs -18.5%. My calls backing Joey: 1-3-0, -4.18u. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-15-h2h-2026-12-15-H2H-joey",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:26:45.643254+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Joey"
    ],
-   "reasoning": "Okay, chat, look at this. Joey's card projects +0.20u (4 picks, 4u risked) vs Kok's -0.34u. Last 7 days: Joey -9.37u, Kok -10.62u; season ROI -22.6% vs -31.7%. My calls backing Joey: 1-2-0, -2.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Joey's card projects +0.30u (4 picks, 5.5u risked) vs Kok's -0.27u. Last 7 days: Joey -5.70u, Kok -4.89u; season ROI -15.6% vs -18.5%. My calls backing Joey: 1-3-0, -4.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do."
   }
  ],
  "brain": {
@@ -3003,21 +3351,21 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.01228,
-   "rec": 0.23084,
-   "dog": -0.1515,
-   "home": -0.06283,
-   "over": 0.02,
-   "long": -0.1631
+   "move": 0.01226,
+   "rec": 0.2316,
+   "dog": -0.15104,
+   "home": -0.06267,
+   "over": 0.00948,
+   "long": -0.16306
   },
   "segments": {
    "League: CS2": {
-    "n": 16,
-    "w": 3,
-    "l": 13,
+    "n": 18,
+    "w": 4,
+    "l": 14,
     "p": 0,
-    "risked": 27.5,
-    "pl": -9.64
+    "risked": 29.5,
+    "pl": -10.019
    },
    "Market: Match winner": {
     "n": 5,
@@ -3100,12 +3448,12 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 6,
+    "n": 7,
     "w": 2,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 12.0,
-    "pl": -4.364
+    "risked": 14.0,
+    "pl": -6.364
    },
    "Matchup: backed Kok": {
     "n": 3,
@@ -3132,12 +3480,12 @@
     "pl": -3.5
    },
    "Matchup: backed Joey": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 6.0,
-    "pl": -2.182
+    "risked": 8.0,
+    "pl": -4.182
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -3194,9 +3542,140 @@
     "p": 0,
     "risked": 5.0,
     "pl": -2.136
+   },
+   "Market: Map total rounds": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -0.379
+   },
+   "Odds: big fav (-175 to -150)": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -0.379
+   },
+   "Signal: no strong signal": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -0.379
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Patch notes: Graded 3: 1-2-0, -2.38u. Trusting overs less now (weight +0.020 -> +0.009). Cold spot: League: CS2 (4-14, -10.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -2.38,
+      "picks": [
+       {
+        "pick": "Map 2 Over 20.5 rounds",
+        "price": -161,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.62,
+        "final": "BASEMENT BOYS 2-0 mouz NXT; map 2 22-19"
+       },
+       {
+        "pick": "Map 1 Over 20.5 rounds",
+        "price": -152,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Fire Flux 1-2 Metizport; map 1 13-7"
+       },
+       {
+        "pick": "Joey to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Joey +2.28u, Kok +3.31u"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.02,
+      "new": 0.0095,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Joey",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -4.18,
+      "before": 0.824,
+      "after": 0.716
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Joey vs Kok",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -6.36,
+      "before": 0.748,
+      "after": 0.676
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.38,
+      "before": 1.0,
+      "after": 0.958
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Map total rounds",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.38,
+      "before": 1.0,
+      "after": 0.958
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.38,
+      "before": 1.0,
+      "after": 0.958
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 4,
+      "l": 14,
+      "pl": -10.02
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "text": "Patch notes: Graded 5: 0-5-0, -6.00u. Trusting team form (bo3.gg ranks + last 10 series) less now (weight +0.359 -> +0.231). Cold spot: League: CS2 (3-13, -9.6u). Sizing it down.",
@@ -4072,7 +4551,7 @@
     ]
    }
   ],
-  "graded": 26,
+  "graded": 28,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -4128,20 +4607,31 @@
      "over": 0.02,
      "long": -0.1631
     }
+   },
+   {
+    "date": "2026-12-15",
+    "w": {
+     "move": 0.01226,
+     "rec": 0.2316,
+     "dog": -0.15104,
+     "home": -0.06267,
+     "over": 0.00948,
+     "long": -0.16306
+    }
    }
   ]
  },
- "updated": "2026-12-14T02:08:01.130898+00:00",
+ "updated": "2026-12-15T05:26:45.643254+00:00",
  "summary": {
-  "wins": 6,
-  "losses": 26,
+  "wins": 7,
+  "losses": 28,
   "pushes": 0,
-  "voids": 1,
+  "voids": 2,
   "pending": 4,
-  "units": -25.14,
-  "risked": 53.5,
-  "roi": -0.4699,
-  "win_pct": 0.1875
+  "units": -27.52,
+  "risked": 57.5,
+  "roi": -0.4786,
+  "win_pct": 0.2
  },
  "preseason": [],
  "season_start": "2026-12-07"

@@ -1165,11 +1165,12 @@ function hoodScene() {
   <g transform="translate(790 440)"><rect x="0" y="0" width="48" height="74" rx="8" fill="#222"/><circle cx="24" cy="24" r="12" fill="#444"/><circle cx="24" cy="54" r="14" fill="#444"/>
     ${[0, .8, 1.6].map((d, i) => `<text x="40" y="0" font-size="26" fill="${["#d7263d", "#2a7bd4", "#7a2fd0"][i]}" style="animation:note 2.4s ${d}s ease-out infinite">♪</text>`).join("")}</g>
   ${people.map(([x, s, o]) => person(x, s, o)).join("")}
-  ${joeyBot(350, 550, .95)}
-  ${chodeBot(498, 546, 1)}
-  ${kokBot(622, 536, 1.12)}
-  ${martyBot(738, 550, 1.24)}
-  ${bigBoyBot(866, 550, .8, false)}
+  ${joeyBot(318, 550, .9)}
+  ${chodeBot(454, 546, .95)}
+  ${kokBot(574, 536, 1.04)}
+  ${martyBot(680, 550, 1.14)}
+  ${gunninBot(752, 554, .8, { flip: true, tx: 70, ty: -10 })}
+  ${bigBoyBot(884, 550, .72, false)}
   </svg>`;
 }
 
@@ -2084,45 +2085,81 @@ function revolver(x, y, s = 1, rot = 0, flip = false) {
     <rect x="4" y="-7" width="68" height="2.2" fill="#eef2f5" opacity=".85"/><rect x="-30" y="-11" width="28" height="2" fill="#eef2f5" opacity=".7"/>
   </g>`;
 }
-function cowboyOnRocker() {
-  const S = SKIN[4], R = "#7a4a24", D = "#5a3418";
-  return `<g style="transform-origin:0 0;animation:rock 3.4s ease-in-out infinite">
-    <path d="M-66 -6 Q0 12 66 -6" stroke="${D}" stroke-width="7" fill="none" stroke-linecap="round"/>
-    <path d="M-40 -2 L-36 -52 M28 1 L30 -52" stroke="${R}" stroke-width="6" stroke-linecap="round"/>
-    <path d="M-48 -52 L-66 -156 L-48 -158 L-34 -52 Z" fill="${R}" stroke="${D}" stroke-width="2"/>
-    <path d="M-52 -80 L-38 -82 M-56 -104 L-41 -106 M-60 -128 L-44 -130" stroke="${D}" stroke-width="3"/>
-    <rect x="-48" y="-56" width="86" height="9" rx="3" fill="${R}" stroke="${D}" stroke-width="2"/>
-    <path d="M-30 -14 q-6 -4 -2 -10" stroke="${D}" stroke-width="2" fill="none"/>
-    <!-- legs and boots -->
-    <path d="M-24 -70 h58 q10 0 10 10 v2 q0 8 -10 8 h-58 z" fill="#34508a" stroke="#1f2f55" stroke-width="1.6"/>
-    <rect x="30" y="-62" width="17" height="50" rx="5" fill="#34508a" stroke="#1f2f55" stroke-width="1.6"/>
-    <path d="M27 -26 h22 v14 l18 6 q4 2 3 6 h-44 z" fill="${D}" stroke="#2e1a0b" stroke-width="1.6"/>
-    <path d="M27 -26 h22 v5 h-22z" fill="#8a5a30"/>
-    <g transform="translate(25 -6)"><path d="M0 0 h-6" stroke="#c9a227" stroke-width="2"/><g style="animation:spin 4s linear infinite"><path d="M-8 -5 L-8 5 M-13 0 L-3 0 M-11.5 -3.5 L-4.5 3.5 M-11.5 3.5 L-4.5 -3.5" stroke="#e8b923" stroke-width="1.8" transform="translate(0 0)"/></g></g>
-    <!-- body -->
-    <rect x="-30" y="-128" width="42" height="72" rx="11" fill="#c8433a" stroke="#7a1f19" stroke-width="1.6"/>
-    <path d="M-24 -126 v60 M-14 -127 v62 M-4 -127 v62 M6 -125 v58" stroke="#e7766c" stroke-width="2" opacity=".6"/>
-    <path d="M-30 -116 h42 M-30 -96 h42 M-30 -76 h42" stroke="#7a1f19" stroke-width="2" opacity=".45"/>
-    <path d="M-30 -120 q-2 30 4 62 h10 v-64 z" fill="#5a3a22"/><path d="M12 -120 q2 30 -2 62 h-8 v-64 z" fill="#5a3a22"/>
-    <rect x="-30" y="-66" width="42" height="7" fill="#3a220f"/><rect x="-14" y="-67" width="10" height="9" rx="1.5" fill="#e8b923" stroke="#8a6a12" stroke-width="1"/>
-    <path d="M-20 -130 L2 -130 L-9 -114 Z" fill="#2f6db5" stroke="#1d4a80" stroke-width="1.2"/>
-    <!-- arms: one on the armrest, one resting a big iron on his knee -->
-    <path d="M-24 -116 q-14 18 -10 34 l18 0" stroke="#c8433a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="-14" cy="-82" r="6" fill="${S}" stroke="#0004"/>
-    <path d="M6 -116 q20 22 24 44" stroke="#c8433a" stroke-width="12" fill="none" stroke-linecap="round"/>
-    ${revolver(44, -80, 0.46, -16)}
-    <circle cx="30" cy="-72" r="6.5" fill="${S}" stroke="#0004"/>
-    <!-- head and hat -->
-    <rect x="-14" y="-138" width="10" height="10" fill="${S}"/>
-    <circle cx="-8" cy="-148" r="15" fill="${S}" stroke="#0003"/>
-    <path d="M-6 -146 q6 1 7 5 q-4 1 -7 -1z" fill="#c98a52"/>
-    <circle cx="-12" cy="-152" r="1.8" fill="#1d130b"/><path d="M-15 -156 q3 -2 6 0" stroke="#4a2c14" stroke-width="1.6" fill="none"/>
-    <path d="M-1 -151 L-21 -159 M-1 -151 L-22 -146" stroke="#111" stroke-width="1.3"/><ellipse cx="0" cy="-151.5" rx="4.6" ry="4" fill="#161616"/>
-    <path d="M-14 -139 q8 -6 16 -1 q6 4 12 -2 q-2 7 -10 6 q-6 -1 -10 -1 q-5 1 -8 -2z" fill="#4a2c14"/>
-    <path d="M4 -137 l16 3" stroke="#e8c35a" stroke-width="1.8" stroke-linecap="round"/>
-    <ellipse cx="-8" cy="-158" rx="33" ry="6.5" fill="#6b4423" stroke="#3a220f" stroke-width="1.6"/>
-    <path d="M-25 -159 Q-24 -186 -9 -181 Q-1 -186 6 -182 Q11 -178 9 -159 Z" fill="#7d5230" stroke="#3a220f" stroke-width="1.6"/>
-    <rect x="-25" y="-166" width="34" height="5" fill="#3a220f"/><circle cx="2" cy="-163.5" r="1.8" fill="#e8b923"/>
+// Gunnin' and Gunnin' Bot: a riveted, weathered robot cowboy, kneeling to shine a boot. One lens glows, the other is dark
+// (colour blind in one eye, blind in the other). Faces right; flip=true faces left. (tx, ty) is where the brush works.
+// stand=true brings his own shine box, a boot on the footrest, and the sign. Ground point at (0,0)
+function gunninBot(x, y, s, { flip = false, stand = false, tx = 96, ty = -64 } = {}) {
+  const M = "#a3abb3", M2 = "#8a939b", MD = "#4f565d", rust = "#a0643a", L = "#7a4a24", LD = "#4a2a12", J = "#3f5f8f", JD = "#2c4468";
+  const rivets = (pts, r = 1.4) => pts.map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${MD}"/>`).join("");
+  const metalArm = (sx, sy, ex, ey, hx, hy, w) => `<path d="M${sx} ${sy} L${ex} ${ey} L${hx} ${hy}" stroke="${MD}" stroke-width="${w + 4}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M${sx} ${sy} L${ex} ${ey} L${hx} ${hy}" stroke="${M}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M${(ex + hx) / 2 - 3} ${(ey + hy) / 2 - 4} l6 8 M${(sx + ex) / 2 - 3} ${(sy + ey) / 2 - 4} l6 8" stroke="${MD}" stroke-width="1.4"/>
+      <circle cx="${ex}" cy="${ey}" r="${w / 2 + 1.5}" fill="${M2}" stroke="${MD}" stroke-width="1.6"/><circle cx="${ex}" cy="${ey}" r="2" fill="${MD}"/>`;
+  const ex1 = (6 + tx) / 2 + 6, ey1 = (-118 + ty) / 2 + 22, ex2 = (-16 + tx) / 2 + 2, ey2 = (-118 + ty) / 2 + 26;
+  const shineBox = stand ? `<g>
+      <rect x="72" y="-46" width="70" height="46" fill="${L}" stroke="${LD}" stroke-width="2"/><path d="M72 -30 h70 M72 -14 h70" stroke="#5e3818" stroke-width="1.4"/>
+      <path d="M86 -46 L92 -58 H126 L132 -46Z" fill="#8a5a30" stroke="${LD}" stroke-width="2"/>
+      <path d="M86 -112 h20 v42 l22 6 q6 2 6 8 v4 h-48z" fill="#8b4f26" stroke="#3a1d0b" stroke-width="1.8"/>
+      <path d="M90 -104 q6 10 0 22 M100 -106 q-5 12 0 24" stroke="#b87a45" stroke-width="1.6" fill="none"/><path d="M86 -112 h20 v5 h-20z" fill="#6b3a18"/>
+      <path d="M92 -70 q14 -4 30 4" stroke="#fff" stroke-width="2" opacity=".55" style="animation:glint 1.6s ease-in-out infinite"/>
+      <g transform="rotate(-3 108 -20)"><rect x="64" y="-40" width="88" height="40" rx="2" fill="#e9dbb7" stroke="#6b4423" stroke-width="2"/>
+        <text x="108" y="-27" text-anchor="middle" font-family="Bungee, sans-serif" font-size="10" fill="#3a2410">BOOT SHINE</text>
+        <text x="108" y="-13" text-anchor="middle" font-family="Bungee, sans-serif" font-size="12" fill="#3a2410">— 50¢ —</text>
+        <text x="108" y="-4" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="6.6" fill="#3a2410">OR A GOOD STORY</text></g>
+      <ellipse cx="158" cy="-3" rx="10" ry="4" fill="#2a1a10" stroke="#111"/><ellipse cx="158" cy="-6" rx="10" ry="4" fill="#c9a227" stroke="#7a5a10"/>
+      <ellipse cx="176" cy="-3" rx="9" ry="4" fill="#e9d9a8" stroke="#8a7a4a"/><path d="M146 -2 q10 -8 22 -4 q-6 6 -22 4z" fill="#d8d2c4"/></g>` : "";
+  return `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s})" role="img" aria-label="Gunnin' and Gunnin' Bot, a robot cowboy shining boots">
+    <ellipse cx="${stand ? 30 : 10}" cy="2" rx="${stand ? 130 : 80}" ry="7" fill="#000" opacity=".2"/>
+    ${shineBox}
+    <!-- back leg: knee on the ground -->
+    <path d="M-8 -58 L-22 -12 L-60 -12" stroke="${JD}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M-8 -58 L-22 -12 L-60 -12" stroke="${J}" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M-4 -60 L-20 -14" stroke="${L}" stroke-width="16" stroke-linecap="round"/><path d="M-18 -54 l-8 3 M-21 -44 l-8 3 M-24 -34 l-8 3 M-27 -24 l-8 3" stroke="${LD}" stroke-width="1.6"/>
+    <path d="M-58 -26 L-80 -24 L-88 -4 L-62 -2Z" fill="#5a3418" stroke="#2e1a0b" stroke-width="1.6"/>
+    <g transform="translate(-60 -22)"><path d="M0 0 h6" stroke="#c9a227" stroke-width="2"/><path d="M8 -5 v10 M3 0 h10 M4.5 -3.5 l7 7 M4.5 3.5 l7 -7" stroke="#c9a227" stroke-width="1.6"/></g>
+    <!-- far arm (rag), behind the body -->
+    <g style="animation:wave .42s ease-in-out .2s infinite alternate">${metalArm(-16, -118, ex2, ey2, tx - 8, ty + 6, 10)}
+      <path d="M${tx - 18} ${ty + 2} q8 -6 16 -2 q4 10 -4 18 q-10 2 -14 -6z" fill="#e3dccb" stroke="#a89f88" stroke-width="1.2"/></g>
+    <circle cx="-18" cy="-121" r="11" fill="${M2}" stroke="${MD}" stroke-width="2"/>
+    <!-- hips, holster of brushes -->
+    <rect x="-24" y="-74" width="40" height="20" rx="4" fill="${J}" stroke="${JD}" stroke-width="1.6"/>
+    <g transform="rotate(10 -28 -56)"><rect x="-36" y="-68" width="14" height="30" rx="3" fill="${L}" stroke="${LD}" stroke-width="1.6"/>
+      <rect x="-34" y="-80" width="4" height="13" fill="#b07a40"/><rect x="-29" y="-78" width="4" height="11" fill="#2a1a10"/></g>
+    <!-- front leg: knee up -->
+    <path d="M2 -58 L34 -54 L36 -16" stroke="${JD}" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M2 -58 L34 -54 L36 -16" stroke="${J}" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M2 -58 L32 -55" stroke="${L}" stroke-width="16" stroke-linecap="round"/><path d="M8 -48 l-1 8 M16 -47 l-1 9 M24 -46 l-1 8" stroke="${LD}" stroke-width="1.6"/>
+    <path d="M26 -30 h20 v18 l18 6 q4 2 3 6 h-42z" fill="#5a3418" stroke="#2e1a0b" stroke-width="1.6"/><path d="M26 -30 h20 v5 h-20z" fill="#8a5a30"/>
+    <g transform="translate(24 -8)"><path d="M0 0 h-6" stroke="#c9a227" stroke-width="2"/><path d="M-8 -5 v10 M-13 0 h10 M-11.5 -3.5 l7 7 M-11.5 3.5 l7 -7" stroke="#c9a227" stroke-width="1.6"/></g>
+    <!-- torso: plaid shirt, fringed leather vest, bolo tie, buckle -->
+    <rect x="-24" y="-130" width="42" height="60" rx="6" fill="#b8442f"/>
+    <path d="M-17 -130 v60 M-6 -130 v60 M5 -130 v60 M14 -130 v60" stroke="#e07a5f" stroke-width="2.4" opacity=".7"/><path d="M-24 -118 h42 M-24 -104 h42 M-24 -90 h42" stroke="#5a2a3a" stroke-width="2.4" opacity=".55"/>
+    <path d="M-13 -132 L-4 -120 L5 -132 Z" fill="${MD}"/><path d="M-14 -132 L-8 -122 L-4 -130 M5 -132 L1 -122 L-4 -130" fill="#c95a43" stroke="#7a2e1c" stroke-width="1"/>
+    <path d="M-7 -124 L-4 -108 M-1 -124 L-4 -108" stroke="#2a1a10" stroke-width="1.2"/><circle cx="-4" cy="-108" r="3.6" fill="#2bb3a3" stroke="#c0c6cc" stroke-width="1.4"/>
+    <path d="M-28 -132 L-32 -74 L-12 -70 L-12 -128Z" fill="${L}" stroke="${LD}" stroke-width="1.8"/><path d="M6 -130 L20 -76 L6 -70 L2 -126Z" fill="${L}" stroke="${LD}" stroke-width="1.8"/>
+    <path d="M-31 -74 v8 M-27 -73 v9 M-23 -72 v8 M-19 -72 v9 M-15 -71 v8 M8 -71 v8 M12 -72 v9 M16 -74 v8" stroke="${L}" stroke-width="2"/>
+    <rect x="-24" y="-74" width="40" height="6" fill="#2a1a10"/><ellipse cx="-4" cy="-71" rx="7" ry="5" fill="#c9a227" stroke="#7a5a10" stroke-width="1.2"/>
+    <!-- neck and head -->
+    <rect x="-9" y="-142" width="12" height="13" fill="${MD}"/><path d="M-9 -138 h12 M-9 -134 h12" stroke="${M2}" stroke-width="1.4"/>
+    <circle cx="-20" cy="-158" r="6.5" fill="${M2}" stroke="${MD}" stroke-width="1.6"/><circle cx="-20" cy="-158" r="2.4" fill="${MD}"/>
+    <rect x="-18" y="-174" width="36" height="34" rx="8" fill="${M}" stroke="${MD}" stroke-width="2"/>
+    <ellipse cx="-10" cy="-146" rx="5" ry="3" fill="${rust}" opacity=".55"/><ellipse cx="12" cy="-170" rx="4" ry="2" fill="${rust}" opacity=".5"/>
+    ${rivets([[-14, -170], [14, -146], [-14, -146]])}
+    <circle cx="-4" cy="-160" r="4.6" fill="#2b2f33" stroke="${MD}" stroke-width="1.6"/><path d="M-7 -163 l5 5" stroke="#6b7278" stroke-width="1"/>
+    <circle cx="9" cy="-160" r="6.6" fill="#1b2a33" stroke="${MD}" stroke-width="2"/><circle cx="9" cy="-160" r="3.8" fill="#39c6ff"/>
+    <circle cx="9" cy="-160" r="6" fill="#39c6ff" opacity=".35" style="animation:glint 2.2s ease-in-out infinite"/><circle cx="10.5" cy="-161.5" r="1.1" fill="#fff"/>
+    <rect x="-10" y="-150" width="26" height="8" rx="2.5" fill="${M2}" stroke="${MD}" stroke-width="1.2"/><path d="M-4 -150 v8 M2 -150 v8 M8 -150 v8" stroke="${MD}" stroke-width="1"/>
+    <path d="M0 -152 q8 -5 16 0 q4 3 6 0 q-1 5 -6 4 q-8 -3 -16 0z" fill="#3b3b3b"/>
+    <!-- hat -->
+    <path d="M-20 -174 Q-22 -198 -6 -196 Q2 -202 10 -197 Q22 -198 20 -174Z" fill="#7a5230" stroke="#3a220f" stroke-width="1.6"/><path d="M-6 -196 q6 8 14 -1" stroke="#5a3a1c" stroke-width="1.6" fill="none"/>
+    <rect x="-20" y="-180" width="40" height="5" fill="#3a220f"/>
+    <path d="M-44 -170 Q-40 -180 -20 -176 H22 Q42 -182 46 -172 Q40 -170 30 -172 H-28 Q-38 -168 -44 -170Z" fill="#6b4423" stroke="#3a220f" stroke-width="1.6"/>
+    <!-- near arm (brush) -->
+    <circle cx="6" cy="-120" r="13" fill="${M2}" stroke="${MD}" stroke-width="2"/><circle cx="6" cy="-120" r="7" fill="none" stroke="${MD}" stroke-width="1.4"/>${rivets([[6, -131], [-4, -116], [16, -116]], 1.2)}
+    <ellipse cx="10" cy="-126" rx="3" ry="2" fill="${rust}" opacity=".6"/>
+    <g style="animation:wave .42s ease-in-out infinite alternate">${metalArm(6, -116, ex1, ey1, tx, ty, 11)}
+      <g transform="rotate(-12 ${tx} ${ty})"><rect x="${tx - 6}" y="${ty - 12}" width="26" height="8" rx="2" fill="#b07a40" stroke="#6b4423" stroke-width="1.2"/><path d="M${tx - 4} ${ty - 4} v6 M${tx} ${ty - 4} v6 M${tx + 4} ${ty - 4} v6 M${tx + 8} ${ty - 4} v6 M${tx + 12} ${ty - 4} v6 M${tx + 16} ${ty - 4} v6" stroke="#2a1a10" stroke-width="2"/></g>
+      <path d="M${tx - 8} ${ty - 6} h12 M${tx - 8} ${ty - 2} h12" stroke="${MD}" stroke-width="3" stroke-linecap="round"/></g>
   </g>`;
 }
 function ranchScene() {
@@ -2160,12 +2197,6 @@ function ranchScene() {
     ${posts.join("")}
     ${revolver(472, 420, 0.42, 90)}${revolver(208, 420, 0.42, 90)}${revolver(1130, 420, 0.42, 90)}
     ${bale(450, 470)}${bale(500, 496)}
-    <!-- his other love: shining strangers' boots -->
-    <g transform="translate(340 516)"><rect x="-30" y="-26" width="60" height="26" fill="#7a4a24" stroke="#4a2a12" stroke-width="2"/><rect x="-36" y="-32" width="72" height="8" fill="#8a5a30" stroke="#4a2a12" stroke-width="2"/>
-      <path d="M-14 -32 h18 v-22 h-10 v14 l-10 4 q-6 2 -6 4z" fill="#3a220f" stroke="#1d1007" stroke-width="1.5"/><path d="M-8 -50 h10" stroke="#fff" stroke-width="2" opacity=".7"/>
-      <ellipse cx="20" cy="-34" rx="8" ry="3" fill="#c9a227" stroke="#7a5a10"/><rect x="10" y="-44" width="18" height="6" rx="2" fill="#b3261e" transform="rotate(-15 19 -41)"/>
-      <path d="M-74 2 v-40" stroke="#6b4423" stroke-width="4"/><rect x="-116" y="-72" width="84" height="34" rx="3" fill="#f1dfb4" stroke="#6b4423" stroke-width="2"/>
-      <text x="-74" y="-58" text-anchor="middle" font-family="Bungee" font-size="10" fill="#6b2a12">BOOT SHINE</text><text x="-74" y="-46" text-anchor="middle" font-family="Inter" font-weight="700" font-size="8" fill="#3a2410">free for strangers</text></g>
     <!-- the ranch house porch -->
     <g><rect x="620" y="300" width="470" height="170" fill="#c98c4f" stroke="#7a4a24" stroke-width="3"/>
       <path d="M620 326 h470 M620 352 h470 M620 378 h470 M620 404 h470 M620 430 h470 M620 456 h470" stroke="#a8713c" stroke-width="2"/>
@@ -2178,8 +2209,8 @@ function ranchScene() {
       <rect x="590" y="468" width="530" height="20" fill="#8a5a30" stroke="#5a3418" stroke-width="2"/><path d="M630 468 v20 M690 468 v20 M750 468 v20 M810 468 v20 M870 468 v20 M930 468 v20 M990 468 v20 M1050 468 v20" stroke="#5a3418" stroke-width="1.5"/>
       <path d="M648 420 h86" stroke="#5a3418" stroke-width="5"/><path d="M660 420 q28 30 58 0" fill="none" stroke="#4a2a12" stroke-width="7"/>
       ${revolver(674, 444, 0.36, 95)}${revolver(708, 444, 0.36, 85, true)}</g>
-    <!-- the cowboy, rocking -->
-    <g transform="translate(770 470)">${cowboyOnRocker()}</g>
+    <!-- the man himself, shining a stranger's boot -->
+    ${gunninBot(722, 536, 1.18, { stand: true })}
     <!-- the High Noon statue: the biggest iron on the ranch -->
     <g><rect x="1100" y="470" width="92" height="64" fill="#a39a8e" stroke="#6b6358" stroke-width="3"/><rect x="1092" y="462" width="108" height="12" fill="#bfb6a9" stroke="#6b6358" stroke-width="2"/>
       <text x="1146" y="508" text-anchor="middle" font-family="Bungee" font-size="13" fill="#3a3229">HIGH</text><text x="1146" y="524" text-anchor="middle" font-family="Bungee" font-size="13" fill="#3a3229">NOON</text>
@@ -2189,7 +2220,7 @@ function ranchScene() {
     <g transform="translate(0 528)"><g style="animation:roll 16s linear infinite"><g fill="none" stroke="#9a7a3e" stroke-width="2.4"><circle r="20"/><path d="M-18 -6 q14 -20 32 -4 q-6 22 -26 14 q-14 -10 2 -22 q18 -4 18 14 M-8 16 q20 -2 24 -22"/></g></g></g>
     ${revolver(240, 520, 0.8, 8)}
     <!-- a big iron stuck barrel-first in the dirt, and one more by the porch steps -->
-    <g><ellipse cx="640" cy="530" rx="34" ry="5" fill="#0002"/>${revolver(630, 478, 0.8, 72)}</g>
+    <g><ellipse cx="382" cy="530" rx="34" ry="5" fill="#0002"/>${revolver(372, 478, 0.8, 72)}</g>
   </svg>`;
 }
 const GUN_KIND = { noon: ["NOON", "#b3261e"], tennis: ["TEN", "#2e7d32"], prop: ["PROP", "#7a3fd0"], alt: ["ALT", "#1f5fa8"],

@@ -5,7 +5,7 @@
   "nickname": "Kok Bot",
   "tagline": "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd.",
   "style": "Women's college basketball specialist with a hockey habit. Every night: 5 women's college basketball picks plus 2 NHL player shots on goal over/unders. Whenever the New Jersey Devils play he rides with them on the moneyline (the -1.5 puck line if the moneyline is worse than -250), in place of one women's pick. He always posts 7: on a thin women's night he fills the gap with more shots props (then more women's picks, then NHL game lines, and only as a last resort another sport). Contrarian dog hunter: bets from -250 to +250, leans toward plus-money underdogs, fades steam to buy the inflated price, looks for dogs whose record beats the market's view, and presses the bet on a heater.",
-  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
   {
@@ -2329,15 +2329,17 @@
    "id": "kok-2026-12-15-401915601-ML-home",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: big fav (-175 to -150)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Kok Bot has spoken. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Wright State Raiders ML -154 (60.6% implied, 57.6% no-vig). My number: 56.1% to cash, EV -7.5% per unit. Memory: ML plays are 9-17-0, -7.7u (sizing x0.39). Thin board: no true edge here; this is the daily-minimum play, kept small. And that's on period."
+   "reasoning": "Kok Bot has spoken. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Wright State Raiders ML -154 (60.6% implied, 57.6% no-vig). My number: 56.1% to cash, EV -7.5% per unit. Memory: ML plays are 9-17-0, -7.7u (sizing x0.39). Thin board: no true edge here; this is the daily-minimum play, kept small. And that's on period.",
+   "final": "Canisius Golden Griffins 72, Wright State Raiders 62",
+   "graded_at": "2026-12-15T19:15:21.450143+00:00"
   },
   {
    "event_id": "401892936",
@@ -2575,12 +2577,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.43049,
-   "rec": 0.22294,
-   "dog": -0.05528,
-   "home": -0.06847,
-   "over": 0.02841,
-   "long": 0.07142
+   "move": -0.43051,
+   "rec": 0.22227,
+   "dog": -0.05507,
+   "home": -0.10209,
+   "over": 0.02847,
+   "long": 0.07145
   },
   "segments": {
    "League: NCAAB": {
@@ -2592,12 +2594,12 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 26,
+    "n": 27,
     "w": 9,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "risked": 34.5,
-    "pl": -7.655
+    "risked": 35.5,
+    "pl": -8.655
    },
    "Odds: short dog (+100 to +199)": {
     "n": 14,
@@ -2640,12 +2642,12 @@
     "pl": -6.239
    },
    "League: NCAAW": {
-    "n": 34,
+    "n": 35,
     "w": 12,
-    "l": 22,
+    "l": 23,
     "p": 0,
-    "risked": 36.0,
-    "pl": -5.727
+    "risked": 37.0,
+    "pl": -6.727
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2672,20 +2674,20 @@
     "pl": -3.407
    },
    "Signal: no strong signal": {
-    "n": 6,
+    "n": 7,
     "w": 1,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 6.5,
-    "pl": -4.215
+    "risked": 7.5,
+    "pl": -5.215
    },
    "Odds: big fav (-175 to -150)": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -2.0
    },
    "Market: TOTAL": {
     "n": 2,
@@ -2729,6 +2731,87 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight -0.068 -> -0.102). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Wright State Raiders ML",
+        "price": -154,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Canisius Golden Griffins 72, Wright State Raiders 62"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0685,
+      "new": -0.1021,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 0.884,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 1,
+      "l": 6,
+      "p": 0,
+      "pl": -5.21,
+      "before": 0.695,
+      "after": 0.652
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 12,
+      "l": 23,
+      "p": 0,
+      "pl": -6.73,
+      "before": 0.826,
+      "after": 0.803
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 9,
+      "l": 18,
+      "p": 0,
+      "pl": -8.65,
+      "before": 0.768,
+      "after": 0.747
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 9,
+      "pl": -9.74
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Dear diary: Graded 4: 3-1-0, +3.31u. Trusting underdogs more now (weight -0.097 -> -0.055). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
@@ -3906,7 +3989,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 41,
+  "graded": 42,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -3977,27 +4060,27 @@
    {
     "date": "2026-12-15",
     "w": {
-     "move": -0.43049,
-     "rec": 0.22294,
-     "dog": -0.05528,
-     "home": -0.06847,
-     "over": 0.02841,
-     "long": 0.07142
+     "move": -0.43051,
+     "rec": 0.22227,
+     "dog": -0.05507,
+     "home": -0.10209,
+     "over": 0.02847,
+     "long": 0.07145
     }
    }
   ]
  },
- "updated": "2026-12-15T17:32:49.962680+00:00",
+ "updated": "2026-12-15T19:15:21.450143+00:00",
  "summary": {
   "wins": 13,
-  "losses": 24,
+  "losses": 25,
   "pushes": 0,
   "voids": 0,
-  "pending": 7,
-  "units": -7.31,
-  "risked": 39.5,
-  "roi": -0.1851,
-  "win_pct": 0.3514
+  "pending": 6,
+  "units": -8.31,
+  "risked": 40.5,
+  "roi": -0.2052,
+  "win_pct": 0.3421
  },
  "preseason": [
   {

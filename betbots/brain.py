@@ -54,7 +54,7 @@ def signal_of(cand):
 
 
 PLAY_TAGS = {"philly scummer": "Philly Scummer", "kok fade": "Kok Fade", "public fade": "Public Fade",
-             "home dog": "Home Dog"}
+             "home dog": "Home Dog", "high noon": "High Noon (+500 or longer)"}
 
 
 def segment_keys(cand):

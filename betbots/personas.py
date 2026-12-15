@@ -15,6 +15,10 @@ CHODE CITY - "The Couch". Shirtless basement degenerate who hates Philly sports.
 
 MARTY DIAMOND - lives at the LAN. CS2-only stats nerd: prices every Duel market against bo3.gg ranks and
   recent form, bets whatever the spreadsheet likes, and once a day calls whether Joey or Kok wins more units.
+
+GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy who only shoots +250 or longer (moneylines, alt lines,
+  longshot props), fires one +500-or-longer High Noon shot every day, loves tennis, and bets the story: teams that are
+  due, teams that are hot, and favorites that are too obvious.
 """
 import math
 import random
@@ -22,7 +26,7 @@ import random
 from . import brain as B
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot and Gunnin' and Gunnin' Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -732,4 +736,163 @@ class ChodeCity(Persona):
                                                        "so this is the in-range fade of the same game") + ".")
         return text + (" " + " ".join(extra) if extra else "")
 
-BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond())}
+class GunninAndGunnin(Persona):
+    slug = "gunnin"
+    name = "Gunnin' and Gunnin' Bot"
+    nickname = "The Gunslinger"
+    tagline = "Only shoots +250 or longer. Loves tennis. Believes in streaks, karma and 'it's too obvious.'"
+    style = ("Longshot hunter: every pick is +250 or longer (moneylines, alt lines, player props, whatever pays, up to "
+             "+2500), and every day at least one pick is +500 or longer: the High Noon shot. Tennis comes first whenever "
+             "the tour is on. He bets the story: teams that are due (on a losing streak), teams that are hot (on a "
+             "winning streak) and favorites that are too obvious (the public's money piled on the other side).")
+    odds_range = (250, 2500)
+    HIGH_NOON = 500
+    TENNIS_SLOTS = 3
+    prior = {"move": 0.05, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0,
+             "due": 0.3, "hot": 0.3, "obvious": 0.3, "tennis": 0.12}
+    feature_names = {"due": "they're due (losing streak)", "hot": "he's hot (winning streak)",
+                     "obvious": "it's too obvious (public on the other side)", "tennis": "tennis"}
+    min_picks, max_picks, max_per_league = 5, 7, 3
+    lesson_prefix = "Campfire notes:"
+    intros = ["Howdy, partner.", "Pull up a rocker.", "*spits* Listen here.", "Saddle up.",
+              "The ranch has spoken.", "Tip your hat, here's the play."]
+    outros = ["Yeehaw.", "See you at high noon.", "Gunnin' and gunnin'.", "Ride or die, partner.",
+              "Long odds, short memory.", "Holster's empty, wallet's full (eventually)."]
+
+    STORY = {"due": "they're due", "hot": "he's hot", "obvious": "too obvious"}
+
+    def signal(self, r):
+        st = r.get("story") or {}
+        if st:
+            k = max(st, key=lambda k: r["features"].get(k, 0.0))
+            return self.STORY[k]
+        if r.get("league") == "TENNIS":
+            return "tennis"
+        return B.signal_of(r)
+
+    def fit(self, c):
+        f = 1.5 if c.get("league") == "TENNIS" else 1.0
+        f *= 1 + 0.25 * len(c.get("story") or {})
+        return f * (0.8 if c["price"] > 1000 else 1.0)
+
+    def evaluate(self, cands, brain):
+        rows = super().evaluate(cands, brain)
+        for r in rows:
+            r["signal"] = self.signal(r)
+        return rows
+
+    def stake(self, c, prob, ev, mult, recent):
+        u = (1 + 0.5 * len(c.get("story") or {}) + max(0.0, ev) * 2) * mult ** 0.5
+        if c.get("forced"):
+            u = 1
+        if c["price"] >= 1000:
+            u = 1
+        elif c["price"] >= self.HIGH_NOON:
+            u = min(u, 1.5)
+        last = [p["result"] for p in recent[-2:]]
+        if len(last) == 2 and all(x == "win" for x in last):
+            u += 0.5  # he's hot too
+        return max(1.0, min(3.0, round(u * 2) / 2))
+
+    def select(self, cands, brain, recent):
+        """Tennis first (up to 3, one per match), then his best plays from everything else, then the High Noon rule:
+        if nothing on the card is +500 or longer, his best +500 play replaces his lowest-ranked pick."""
+        lo = self.odds_range[0]
+        rows = [r for r in self.evaluate(cands, brain) if r["price"] >= lo]
+        positive = sum(1 for r in rows if r["score"] > 0)
+        target = max(self.min_picks, min(self.max_picks, positive))
+        tennis = [r for r in rows if r["league"] == "TENNIS"]
+        chosen = self._fill(tennis, recent, [], capped=False, target=min(self.TENNIS_SLOTS, target))
+        chosen += self._fill([r for r in rows if r["league"] != "TENNIS"], recent, chosen, target=target)
+        self.last_note = None
+        card = self.high_noon(chosen, rows, recent, target)
+        for r in card:
+            r["fallback"] = False
+        return card
+
+    def high_noon(self, chosen, rows, recent, target=None):
+        big = [r for r in chosen if r["price"] >= self.HIGH_NOON]
+        if big:
+            hn = dict(big[0], tag="high noon")
+            return [hn] + [r for r in chosen if r is not big[0]]
+        cands = [r for r in rows if r["price"] >= self.HIGH_NOON]
+        if not cands:
+            self.last_note = "No High Noon shot today: nothing +500 or longer was verified."
+            return chosen
+        events = {r["event_id"] for r in chosen}
+        hn = next((r for r in cands if r["event_id"] not in events), cands[0])
+        hn = dict(hn, tag="high noon")
+        hn["forced"] = hn["score"] <= 0
+        hn["units"] = self.stake(hn, hn["prob"], hn["ev"], hn["seg_mult"], recent)
+        rest = [r for r in chosen if r["event_id"] != hn["event_id"]]
+        if len(rest) == len(chosen) and len(rest) >= (target or self.max_picks):
+            # make room: his lowest-ranked pick goes (tennis last)
+            drop = next((r for r in reversed(rest) if r["league"] != "TENNIS"), rest[-1])
+            rest = [r for r in rest if r is not drop]
+        return [hn] + rest
+
+    def cut(self, ranked, m):
+        """The equal-cards cut always keeps the High Noon shot."""
+        if m <= 0:
+            return []
+        hn = [r for r in ranked if r.get("tag") == "high noon"][:1]
+        return hn + [r for r in ranked if r.get("tag") != "high noon"][:m - len(hn)]
+
+    def flavor(self, r, rnd):
+        lines = []
+        st = r.get("story") or {}
+        if r.get("tag") == "high noon":
+            lines.append(rnd.choice(["HIGH NOON. One shot a day at +500 or longer, and this is the one.",
+                                     "It's HIGH NOON, partner. Every day I fire one big one, and this is it."]))
+        if r.get("league") == "TENNIS":
+            lines.append(rnd.choice([f"Tennis, my favorite sport on God's green earth. {r['team']} at this price? "
+                                     f"I'd rock off my porch for it.",
+                                     "Tennis is on, so the Gunslinger's on. One racket, one dream."]))
+        if "due" in st:
+            lines.append(rnd.choice([f"{r['team']} have lost {st['due']} straight. Law of averages says they're DUE.",
+                                     f"{st['due']} losses in a row. Nobody stays cold forever. They're due."]))
+        if "hot" in st:
+            lines.append(rnd.choice([f"{r['team']} have won {st['hot']} straight. He's HOT, and you don't step in "
+                                     f"front of a hot streak.",
+                                     f"{st['hot']} wins in a row. Hot hands stay hot. Ride the heater."]))
+        if "obvious" in st:
+            o = st["obvious"]
+            if o.get("money") is not None:
+                lines.append(f"{o['money']}% of the money is on the other side. It's TOO obvious. Vegas didn't "
+                             f"build those casinos on obvious.")
+            else:
+                lines.append(rnd.choice(["Everybody thinks the favorite is a lock. That's exactly why it's too obvious.",
+                                         "When a game looks this easy, partner, it's a trap. Too obvious.",
+                                         "The whole saloon says it's a sure thing. Sure things are how cowboys go broke."]))
+        if r.get("market") == "PROP":
+            name = r["player"].split()[-1]
+            lines.append(rnd.choice([f"{name} {r['prop']['label']}. I got a feelin' in my spurs.",
+                                     f"Sometimes you just know a guy's gonna find the end zone. Or the net. "
+                                     f"Tonight it's {name}."]))
+        if r.get("alt_line"):
+            lines.append("Why take the regular line when the alt line pays like this?")
+        if not lines:
+            lines.append(rnd.choice(["Long odds, big dreams.", "Ain't nobody getting rich on -110."]))
+        return " ".join(lines)
+
+    def reasoning(self, r, brain, seed):
+        text = super().reasoning(r, brain, seed)
+        extra = []
+        st = r.get("story") or {}
+        if "due" in st:
+            extra.append(f"Story: {r['team']} have lost {st['due']} straight (ESPN standings).")
+        if "hot" in st:
+            extra.append(f"Story: {r['team']} have won {st['hot']} straight (ESPN standings).")
+        if "obvious" in st:
+            o = st["obvious"]
+            extra.append(f"Story: {o['money']}% of the money is on the other side (Action Network)." if o.get("money")
+                         is not None else f"Story: the favorite is {o['favorite']:.0%} to win, no-vig.")
+        if (r.get("prop") or {}).get("fair_from") == "one-way":
+            extra.append("No two-way price on this prop, so the fair chance is the books' average implied chance less "
+                         "an assumed 8% margin.")
+        if r.get("alt_line"):
+            extra.append("Alt line: an alternate point spread priced +250 or longer.")
+        return text + (" " + " ".join(extra) if extra else "")
+
+
+BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin())}

@@ -43,7 +43,7 @@
   .board-wrap { position: absolute; right: 3%; top: 6%; width: 40%; z-index: 4; }
   .plaque { position: absolute; left: 3%; bottom: 5%; z-index: 4; }
   @media (max-width: 760px) {
-    nav { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; }
+    nav { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; }
     nav button { padding: 7px 2px; font-size: 10.5px; line-height: 1.15; white-space: normal; }
     .scene { height: 72vw; min-height: 300px; }
     .board-wrap { position: relative; right: auto; top: auto; width: auto; margin: -34px 12px 0; }
@@ -398,9 +398,9 @@
   .p-marty .tr { border-bottom: 1px solid #c4cbdb; }
   .p-marty .av { box-shadow: 0 0 0 3px #0c2340; }
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
-  /* Season race: cumulative units / record for all four bots (palette validated for this dark surface, adjacent order) */
+  /* Season race: cumulative units / record for all five bots (palette validated for this dark surface, adjacent order) */
   .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
-    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05;
+    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-gunnin: #9b7ff5;
     background: var(--surface); color: var(--ink); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 22px #0007; margin-bottom: 18px; }
   .race .cloth { height: 14px; background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/14px 14px; }
   .race .in { padding: 14px 16px 12px; }
@@ -428,6 +428,39 @@
   table.seg.splits th.n, table.seg.splits td.n { white-space: nowrap; }
   table.seg.splits td small { display: block; font-size: 11px; opacity: .7; font-weight: 400; }
   .cardnote { margin: 0 0 8px; padding: 7px 10px; border-left: 3px solid #ff4fa3; background: #ff4fa31a; border-radius: 6px; font-size: 13px; }
+  /* ---------- The Gunnin' Ranch ---------- */
+  nav button[data-tab="gunnin"][aria-selected="true"] { background: #8a5a30; color: #ffe3a3; }
+  @keyframes rock { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+  .t-gunnin { background: #3b2614; }
+  .t-gunnin .scene-title b { display: block; font: 400 clamp(22px, 4.6cqw, 48px) Bungee, sans-serif; color: #ffe3a3; text-shadow: 0 3px 0 #6b2a12, 0 6px 14px #000a; letter-spacing: 1px; }
+  .t-gunnin .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) Inter, sans-serif; color: #ffe3a3; background: #6b2a12; padding: 2px 8px; border-radius: 3px; }
+  .t-gunnin .card { background: #2a1c10ee; color: #f3e6cf; border: 1px solid #5a3d22; }
+  .t-gunnin .card h2 { font: 400 18px Bungee, sans-serif; color: #f2b64a; margin: 0 0 10px; }
+  .t-gunnin .empty { color: #d9c7a6; }
+  .t-gunnin .grid2 { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); margin-top: 18px; }
+  .t-gunnin .below > .grid2:first-child { margin-top: 0; }
+  .t-gunnin .muted, .t-gunnin .sub { color: #b8a283; } .t-gunnin .ch3 { font: 400 14px Bungee, sans-serif; color: #f2b64a; margin: 16px 0 6px; }
+  .t-gunnin .gbuy { border-color: #5a3d22; background: #33230f; }
+  .t-gunnin .gbuy .nm { color: #fff; } .t-gunnin .gbuy .od { color: #f2b64a; } .t-gunnin .gbuy details summary { color: #f2b64a; } .t-gunnin .gbuy .why { color: #eadcc2; }
+  .t-gunnin .gbuy .bm { color: #c7b190; }
+  .t-gunnin .src a { color: #f2b64a; } .t-gunnin .src { color: #b8a283; font-size: 11px; margin-top: 4px; }
+  .t-gunnin .pill.win { color: #4ade80; } .t-gunnin .pill.loss { color: #f87171; } .t-gunnin .pill.pending { color: #f2b64a; }
+  .t-gunnin .log-row { border-bottom: 1px solid #5a3d22; } .t-gunnin .lday { border-bottom-color: #5a3d22; }
+  .t-gunnin .filters select { max-width: 100%; background: #3a2816; color: #f3e6cf; border: 1px solid #5a3d22; border-radius: 6px; padding: 4px 6px; }
+  .t-gunnin .sb th { color: #b8a283; } .t-gunnin .sb td { border-color: #5a3d22; } .sb tr.gg td:first-child { border-left: 4px solid #e8b923; }
+  /* the WANTED poster */
+  .sumb.gb { background: #f1dfb4; color: #3a2410; border: 3px solid #6b4423; box-shadow: 0 0 0 5px #2a1a0c, 0 12px 28px #000a; }
+  .sumb.gb h3 { font: 400 clamp(30px, 5vw, 44px) Bungee, sans-serif; letter-spacing: 6px; color: #5a2e12; }
+  .sumb.gb .date { color: #6b4423; font-weight: 700; }
+  .sumb.gb .row { border-top: 1px dashed #a8834c; } .sumb.gb .row .p { color: #2a1a0c; } .sumb.gb .row .o { color: #8a2b12; font-weight: 700; }
+  .sumb.gb .tot { border-top: 2px solid #6b4423; color: #5a3a1a; } .sumb.gb .tot .pos { color: #1a7f37; } .sumb.gb .tot .neg { color: #b42318; }
+  .sumb.gb .st.win { color: #1a7f37; } .sumb.gb .st.loss { color: #b42318; }
+  .sumb.gb .hole { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #2a1a0c; box-shadow: 0 0 0 3px #c9a66b; }
+  .p-gunnin { background: #f1dfb4; color: #2a1a0c; }
+  .p-gunnin .cloth { height: 18px; background: repeating-linear-gradient(90deg, #8a5a30 0 18px, #b3261e 18px 36px); }
+  .p-gunnin .stat { background: #fff6dc; border: 2px solid #8a5a30; }
+  .p-gunnin .today h4, .p-gunnin .nm { color: #6b2a12; } .p-gunnin .tr { border-bottom: 1px dashed #a8834c; }
+  .p-gunnin .deco { opacity: .3; }
 </style>
 </head>
 <body>
@@ -438,6 +471,7 @@
     <button role="tab" data-tab="kok" aria-selected="false">Chiquito Kok Drive</button>
     <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
     <button role="tab" data-tab="chode" aria-selected="false">Chode City Bot</button>
+    <button role="tab" data-tab="gunnin" aria-selected="false">The Gunnin' Ranch</button>
     <button role="tab" data-tab="hood" aria-selected="false">The Neighborhood</button>
   </nav>
 </div></div>
@@ -446,6 +480,7 @@
   <section id="tab-kok" class="t-kok" hidden></section>
   <section id="tab-lan" class="t-lan" hidden></section>
   <section id="tab-chode" class="t-chode" hidden></section>
+  <section id="tab-gunnin" class="t-gunnin" hidden></section>
   <section id="tab-hood" class="t-hood" hidden></section>
 </main>
 <footer id="footer"></footer>
@@ -454,8 +489,8 @@
 const PARAMS = new URLSearchParams(location.search);
 const DATA_DIR = PARAMS.get("data") || "data";
 const FORCE_MOOD = PARAMS.get("mood");
-const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0" };
-const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {} }, tab: "joey" };
+const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30" };
+const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {} }, tab: "joey" };
 
 const fmtOdds = a => (a > 0 ? "+" : "") + a;
 const fmtU = u => (u > 0 ? "+" : "") + (+u).toFixed(2) + "u";
@@ -1171,16 +1206,16 @@ function renderLog(k) {
 
 // ---------------------------------------------------------------- neighborhood
 function renderHood() {
-  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "chode"].map(k => state.bots[k]).filter(Boolean);
+  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "chode", "gunnin"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺", gunnin: "🤠" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
@@ -1196,12 +1231,13 @@ function renderHood() {
 // Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
-  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty", shape: "diamond" } };
-const RACE_ORDER = ["joey", "kok", "chode", "marty"];  // fixed order = the validated palette order
+  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" } };
+const RACE_ORDER = ["joey", "kok", "chode", "marty", "gunnin"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
   const st = ring ? ` stroke="${ring}" stroke-width="2"` : "";
   if (shape === "circle") return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${st}/>`;
   if (shape === "square") return `<rect x="${cx - r * .9}" y="${cy - r * .9}" width="${r * 1.8}" height="${r * 1.8}" rx="1.5" fill="${fill}"${st}/>`;
+  if (shape === "star") return `<path d="${Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .55 : r * 1.3; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   if (shape === "triangle") return `<path d="M${cx} ${cy - r * 1.15} L${cx + r * 1.1} ${cy + r * .8} L${cx - r * 1.1} ${cy + r * .8}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   return `<path d="M${cx} ${cy - r * 1.2} L${cx + r * 1.2} ${cy} L${cx} ${cy + r * 1.2} L${cx - r * 1.2} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
 }
@@ -1747,10 +1783,201 @@ function renderChode() {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.chode[sel.dataset.f] || ""; sel.onchange = () => { state.filters.chode[sel.dataset.f] = sel.value; renderLog("chode"); }; });
   renderLog("chode");
 }
-function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else renderHouse(tab); }
+// ---------------------------------------------------------------- The Gunnin' Ranch (Gunnin' and Gunnin' Bot)
+// flat fills only (no gradients or url(#) fills), so the scene draws the same in iPhone Safari
+function revolver(x, y, s = 1, rot = 0, flip = false) {
+  const M = "#3d444b";
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${flip ? -s : s} ${s})">
+    <path d="M-50 8 Q-72 30 -64 54 L-42 54 Q-41 30 -31 12 Z" fill="#7a4a24" stroke="#3a220f" stroke-width="1.6"/>
+    <path d="M-56 20 q-4 14 -2 28" stroke="#a86f3c" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="-50" cy="30" r="2.2" fill="#d8b46a"/>
+    <path d="M-33 12 q1 17 14 15 q7 -2 7 -15" fill="none" stroke="${M}" stroke-width="3.2"/><path d="M-24 12 q-1 8 -5 11" stroke="${M}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-52 -12 L-32 -12 L-32 13 L-46 13 Z" fill="#7d8791" stroke="${M}" stroke-width="1.6"/>
+    <path d="M-50 -12 l-9 -10 l6 -3 l9 10z" fill="#5b6470" stroke="${M}" stroke-width="1"/>
+    <rect x="0" y="-9" width="80" height="10" rx="2" fill="#8d97a1" stroke="${M}" stroke-width="1.6"/>
+    <rect x="0" y="1" width="62" height="6" rx="2.5" fill="#6f7984" stroke="${M}" stroke-width="1.4"/>
+    <rect x="75" y="-13" width="4" height="5" fill="${M}"/>
+    <rect x="-34" y="-13" width="36" height="24" rx="5" fill="#a3adb6" stroke="${M}" stroke-width="1.6"/>
+    <path d="M-28 -9 h24 M-28 -1 h24 M-28 7 h24" stroke="#5b6470" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="4" y="-7" width="68" height="2.2" fill="#eef2f5" opacity=".85"/><rect x="-30" y="-11" width="28" height="2" fill="#eef2f5" opacity=".7"/>
+  </g>`;
+}
+function cowboyOnRocker() {
+  const S = SKIN[4], R = "#7a4a24", D = "#5a3418";
+  return `<g style="transform-origin:0 0;animation:rock 3.4s ease-in-out infinite">
+    <path d="M-66 -6 Q0 12 66 -6" stroke="${D}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M-40 -2 L-36 -52 M28 1 L30 -52" stroke="${R}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-48 -52 L-66 -156 L-48 -158 L-34 -52 Z" fill="${R}" stroke="${D}" stroke-width="2"/>
+    <path d="M-52 -80 L-38 -82 M-56 -104 L-41 -106 M-60 -128 L-44 -130" stroke="${D}" stroke-width="3"/>
+    <rect x="-48" y="-56" width="86" height="9" rx="3" fill="${R}" stroke="${D}" stroke-width="2"/>
+    <path d="M-30 -14 q-6 -4 -2 -10" stroke="${D}" stroke-width="2" fill="none"/>
+    <!-- legs and boots -->
+    <path d="M-24 -70 h58 q10 0 10 10 v2 q0 8 -10 8 h-58 z" fill="#34508a" stroke="#1f2f55" stroke-width="1.6"/>
+    <rect x="30" y="-62" width="17" height="50" rx="5" fill="#34508a" stroke="#1f2f55" stroke-width="1.6"/>
+    <path d="M27 -26 h22 v14 l18 6 q4 2 3 6 h-44 z" fill="${D}" stroke="#2e1a0b" stroke-width="1.6"/>
+    <path d="M27 -26 h22 v5 h-22z" fill="#8a5a30"/>
+    <g transform="translate(25 -6)"><path d="M0 0 h-6" stroke="#c9a227" stroke-width="2"/><g style="animation:spin 4s linear infinite"><path d="M-8 -5 L-8 5 M-13 0 L-3 0 M-11.5 -3.5 L-4.5 3.5 M-11.5 3.5 L-4.5 -3.5" stroke="#e8b923" stroke-width="1.8" transform="translate(0 0)"/></g></g>
+    <!-- body -->
+    <rect x="-30" y="-128" width="42" height="72" rx="11" fill="#c8433a" stroke="#7a1f19" stroke-width="1.6"/>
+    <path d="M-24 -126 v60 M-14 -127 v62 M-4 -127 v62 M6 -125 v58" stroke="#e7766c" stroke-width="2" opacity=".6"/>
+    <path d="M-30 -116 h42 M-30 -96 h42 M-30 -76 h42" stroke="#7a1f19" stroke-width="2" opacity=".45"/>
+    <path d="M-30 -120 q-2 30 4 62 h10 v-64 z" fill="#5a3a22"/><path d="M12 -120 q2 30 -2 62 h-8 v-64 z" fill="#5a3a22"/>
+    <rect x="-30" y="-66" width="42" height="7" fill="#3a220f"/><rect x="-14" y="-67" width="10" height="9" rx="1.5" fill="#e8b923" stroke="#8a6a12" stroke-width="1"/>
+    <path d="M-20 -130 L2 -130 L-9 -114 Z" fill="#2f6db5" stroke="#1d4a80" stroke-width="1.2"/>
+    <!-- arms: one on the armrest, one resting a big iron on his knee -->
+    <path d="M-24 -116 q-14 18 -10 34 l18 0" stroke="#c8433a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-14" cy="-82" r="6" fill="${S}" stroke="#0004"/>
+    <path d="M6 -116 q20 22 24 44" stroke="#c8433a" stroke-width="12" fill="none" stroke-linecap="round"/>
+    ${revolver(44, -80, 0.46, -16)}
+    <circle cx="30" cy="-72" r="6.5" fill="${S}" stroke="#0004"/>
+    <!-- head and hat -->
+    <rect x="-14" y="-138" width="10" height="10" fill="${S}"/>
+    <circle cx="-8" cy="-148" r="15" fill="${S}" stroke="#0003"/>
+    <path d="M-6 -146 q6 1 7 5 q-4 1 -7 -1z" fill="#c98a52"/>
+    <circle cx="-1" cy="-152" r="1.8" fill="#1d130b"/><path d="M-5 -156 q4 -2 7 0" stroke="#4a2c14" stroke-width="1.6" fill="none"/>
+    <path d="M-14 -139 q8 -6 16 -1 q6 4 12 -2 q-2 7 -10 6 q-6 -1 -10 -1 q-5 1 -8 -2z" fill="#4a2c14"/>
+    <path d="M4 -137 l16 3" stroke="#e8c35a" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-158" rx="33" ry="6.5" fill="#6b4423" stroke="#3a220f" stroke-width="1.6"/>
+    <path d="M-25 -159 Q-24 -186 -9 -181 Q-1 -186 6 -182 Q11 -178 9 -159 Z" fill="#7d5230" stroke="#3a220f" stroke-width="1.6"/>
+    <rect x="-25" y="-166" width="34" height="5" fill="#3a220f"/><circle cx="2" cy="-163.5" r="1.8" fill="#e8b923"/>
+  </g>`;
+}
+function ranchScene() {
+  const post = x => `<rect x="${x - 5}" y="388" width="10" height="56" rx="2" fill="#8a5a30" stroke="#5a3418" stroke-width="1.5"/>`;
+  const posts = [];
+  for (let x = 10; x <= 1190; x += 66) posts.push(post(x));
+  const cactus = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-10" y="-120" width="20" height="120" rx="10" fill="#3f8f4a" stroke="#2a6233" stroke-width="2"/>
+    <path d="M-10 -60 h-14 q-8 0 -8 -8 v-26" stroke="#3f8f4a" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M10 -78 h12 q8 0 8 -8 v-20" stroke="#3f8f4a" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M-3 -110 v100 M4 -108 v96" stroke="#2a6233" stroke-width="1.5" opacity=".6"/></g>`;
+  const bale = (x, y) => `<g transform="translate(${x} ${y})"><rect x="-34" y="-26" width="68" height="28" rx="5" fill="#e7c35a" stroke="#a9852a" stroke-width="2"/><path d="M-34 -16 h68 M-34 -6 h68" stroke="#c9a53c" stroke-width="2"/><path d="M-14 -26 v28 M14 -26 v28" stroke="#8a5a30" stroke-width="2.5"/></g>`;
+  const blades = Array.from({ length: 8 }, (_, i) => `<rect x="-4" y="-46" width="8" height="40" rx="2" fill="#d9dee3" stroke="#6b7680" stroke-width="1.2" transform="rotate(${i * 45})"/>`).join("");
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect width="1200" height="560" fill="#6fc3ec"/><rect y="150" width="1200" height="90" fill="#8fd2ef"/><rect y="240" width="1200" height="50" fill="#b7e2ee"/><rect y="290" width="1200" height="60" fill="#f3dca0"/>
+    <circle cx="985" cy="108" r="66" fill="#ffe89a" opacity=".5"/><circle cx="985" cy="108" r="46" fill="#ffd451"/>
+    <g fill="#fff" opacity=".92"><ellipse cx="200" cy="80" rx="58" ry="16"/><ellipse cx="240" cy="68" rx="36" ry="15"/><ellipse cx="640" cy="110" rx="70" ry="15"/><ellipse cx="610" cy="98" rx="34" ry="14"/></g>
+    <path d="M0 350 L0 306 L70 304 L92 272 L210 270 L232 306 L380 308 L404 256 L540 254 L566 310 L760 312 L790 282 L900 280 L924 312 L1060 314 L1088 262 L1200 260 L1200 350 Z" fill="#cf7f52"/>
+    <path d="M92 272 L210 270 L214 278 L96 280 Z M404 256 L540 254 L544 263 L408 265 Z M790 282 L900 280 L903 288 L793 290 Z M1088 262 L1200 260 L1200 269 L1091 271 Z" fill="#e6a173"/>
+    <rect y="340" width="1200" height="220" fill="#e0b070"/><rect y="440" width="1200" height="120" fill="#d6a160"/>
+    <g fill="#c48d4c">${[[60, 470], [300, 520], [560, 488], [880, 530], [1120, 480], [420, 360], [760, 372]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="34" ry="5"/>`).join("")}</g>
+    <!-- windmill -->
+    <g><path d="M98 400 L114 170 L126 170 L142 400" fill="none" stroke="#6b4a2e" stroke-width="5"/><path d="M104 330 L136 330 M108 270 L132 270 M112 210 L128 210 M104 330 L128 210 M136 330 L112 210" stroke="#6b4a2e" stroke-width="3"/>
+      <path d="M128 162 l30 -6 l0 12 z" fill="#b8352c"/>
+      <g transform="translate(120 162)"><g style="transform-origin:0 0;animation:spin 7s linear infinite">${blades}</g><circle r="7" fill="#6b4a2e"/></g></g>
+    <!-- the barn, with crossed six-shooters over the doors and a pistol weathervane -->
+    <g><path d="M200 400 V258 L230 210 L310 184 L390 210 L420 258 V400 Z" fill="#b8352c" stroke="#6e2b23" stroke-width="3"/>
+      <path d="M186 262 L230 206 L310 178 L390 206 L434 262 L420 266 L388 218 L310 192 L232 218 L200 266 Z" fill="#6e2b23"/>
+      <rect x="270" y="222" width="80" height="44" fill="#fff" stroke="#6e2b23" stroke-width="3"/><path d="M270 222 L350 266 M350 222 L270 266" stroke="#b8352c" stroke-width="5"/>
+      <rect x="244" y="318" width="132" height="82" fill="#8f2a23" stroke="#fff" stroke-width="5"/><path d="M310 318 V400 M244 318 L310 400 M310 318 L244 400 M310 318 L376 400 M376 318 L310 400" stroke="#fff" stroke-width="4"/>
+      ${revolver(284, 306, 0.6, -35)}${revolver(336, 306, 0.6, 35, true)}
+      <path d="M310 178 V146" stroke="#3d444b" stroke-width="3"/><g style="transform-origin:310px 146px;animation:sway 6s ease-in-out infinite">${revolver(318, 140, 0.34, 0)}</g>
+      <path d="M296 160 h28 M310 152 v14" stroke="#3d444b" stroke-width="2"/></g>
+    ${cactus(530, 410, 0.9)}
+    <!-- fence, with pistols hung on the posts -->
+    <rect y="398" width="1200" height="9" fill="#9a6a3a" stroke="#5a3418" stroke-width="1.5"/><rect y="422" width="1200" height="9" fill="#9a6a3a" stroke="#5a3418" stroke-width="1.5"/>
+    ${posts.join("")}
+    ${revolver(472, 420, 0.42, 90)}${revolver(208, 420, 0.42, 90)}${revolver(1130, 420, 0.42, 90)}
+    ${bale(450, 470)}${bale(500, 496)}
+    <!-- the ranch house porch -->
+    <g><rect x="620" y="300" width="470" height="170" fill="#c98c4f" stroke="#7a4a24" stroke-width="3"/>
+      <path d="M620 326 h470 M620 352 h470 M620 378 h470 M620 404 h470 M620 430 h470 M620 456 h470" stroke="#a8713c" stroke-width="2"/>
+      <rect x="660" y="340" width="70" height="58" fill="#7fc4e6" stroke="#5a3418" stroke-width="5"/><path d="M695 340 v58 M660 369 h70" stroke="#5a3418" stroke-width="4"/>
+      <rect x="1000" y="350" width="62" height="120" fill="#7a4a24" stroke="#4a2a12" stroke-width="3"/><circle cx="1050" cy="412" r="4" fill="#e8b923"/>
+      ${revolver(878, 404, 0.62, -35)}${revolver(932, 404, 0.62, 35, true)}
+      <rect x="853" y="306" width="104" height="26" rx="4" fill="#3a220f"/><text x="905" y="325" text-anchor="middle" font-family="Bungee" font-size="13" fill="#e8b923">EST. 2026</text>
+      <path d="M596 300 L1114 300 L1100 276 L610 276 Z" fill="#7a3f22" stroke="#4a2a12" stroke-width="2"/>
+      <rect x="610" y="296" width="12" height="176" fill="#8a5a30" stroke="#5a3418" stroke-width="1.5"/><rect x="1088" y="296" width="12" height="176" fill="#8a5a30" stroke="#5a3418" stroke-width="1.5"/>
+      <rect x="590" y="468" width="530" height="20" fill="#8a5a30" stroke="#5a3418" stroke-width="2"/><path d="M630 468 v20 M690 468 v20 M750 468 v20 M810 468 v20 M870 468 v20 M930 468 v20 M990 468 v20 M1050 468 v20" stroke="#5a3418" stroke-width="1.5"/>
+      <path d="M648 420 h86" stroke="#5a3418" stroke-width="5"/><path d="M660 420 q28 30 58 0" fill="none" stroke="#4a2a12" stroke-width="7"/>
+      ${revolver(674, 444, 0.36, 95)}${revolver(708, 444, 0.36, 85, true)}</g>
+    <!-- the cowboy, rocking -->
+    <g transform="translate(770 470)">${cowboyOnRocker()}</g>
+    <!-- the High Noon statue: the biggest iron on the ranch -->
+    <g><rect x="1100" y="470" width="92" height="64" fill="#a39a8e" stroke="#6b6358" stroke-width="3"/><rect x="1092" y="462" width="108" height="12" fill="#bfb6a9" stroke="#6b6358" stroke-width="2"/>
+      <text x="1146" y="508" text-anchor="middle" font-family="Bungee" font-size="13" fill="#3a3229">HIGH</text><text x="1146" y="524" text-anchor="middle" font-family="Bungee" font-size="13" fill="#3a3229">NOON</text>
+      ${revolver(1150, 400, 1.15, -70)}</g>
+    ${cactus(40, 520, 1.1)}
+    <!-- tumbleweed -->
+    <g transform="translate(0 528)"><g style="animation:roll 16s linear infinite"><g fill="none" stroke="#9a7a3e" stroke-width="2.4"><circle r="20"/><path d="M-18 -6 q14 -20 32 -4 q-6 22 -26 14 q-14 -10 2 -22 q18 -4 18 14 M-8 16 q20 -2 24 -22"/></g></g></g>
+    ${revolver(240, 520, 0.8, 8)}
+    <!-- a big iron stuck barrel-first in the dirt, and one more by the porch steps -->
+    <g><ellipse cx="640" cy="530" rx="34" ry="5" fill="#0002"/>${revolver(630, 478, 0.8, 72)}</g>
+  </svg>`;
+}
+const GUN_KIND = { noon: ["NOON", "#b3261e"], tennis: ["TEN", "#2e7d32"], prop: ["PROP", "#7a3fd0"], alt: ["ALT", "#1f5fa8"],
+  due: ["DUE", "#8a5a2b"], hot: ["HOT", "#d9661f"], obvious: ["OBV", "#4b5563"], shot: ["SHOT", "#6b4423"] };
+function gunKind(p) {
+  const st = p.story || {};
+  const k = p.tag === "high noon" ? "noon" : p.league === "TENNIS" ? "tennis" : p.market === "PROP" ? "prop" : p.alt_line ? "alt"
+    : st.due ? "due" : st.hot ? "hot" : st.obvious ? "obvious" : "shot";
+  return GUN_KIND[k];
+}
+const GTAGS = [["high noon", "High Noon", "#b3261e", p => p.tag === "high noon"], ["tennis", "Tennis", "#2e7d32", p => p.league === "TENNIS"],
+  ["due", "They're due", "#8a5a2b", p => (p.story || {}).due], ["hot", "He's hot", "#d9661f", p => (p.story || {}).hot],
+  ["obvious", "Too obvious", "#4b5563", p => (p.story || {}).obvious], ["alt", "Alt line", "#1f5fa8", p => p.alt_line],
+  ["prop", "Longshot prop", "#7a3fd0", p => p.market === "PROP"]];
+const gtags = p => GTAGS.filter(t => t[3](p)).map(t => `<small class="ctag" style="background:${t[2]}">${t[1]}</small>`).join(" ");
+function gunStory(p) {
+  const st = p.story || {}, out = [];
+  if (st.due) out.push(`${esc(p.team)} have lost ${st.due} straight`);
+  if (st.hot) out.push(`${esc(p.team)} have won ${st.hot} straight`);
+  if (st.obvious) out.push(st.obvious.money != null ? `${st.obvious.money}% of the money is on the other side` : `the favorite is ${Math.round(st.obvious.favorite * 100)}% to win`);
+  return out.length ? `<div class="bm">The story: ${out.join(" · ")}</div>` : "";
+}
+function gunBoard(card) {
+  if (!card.picks.length) return "";
+  return `<div class="sumb gb"><i class="hole" style="left:14px;top:14px"></i><i class="hole" style="right:14px;top:14px"></i>
+    <h3>WANTED</h3><div class="date">Today's shots · ${esc(dayLabel(card.date))} · +250 or longer</div>
+    <div class="rows">${sumRows(card.picks, gunKind)}</div>${sumTotals(card.picks)}</div>`;
+}
+function gunRow(p) {
+  return `<div class="buy gbuy"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
+    <div class="bm">${gtags(p)} ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>${gunStory(p)}
+    <details><summary>The Gunslinger's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
+}
+const GUN_FEAT = { due: "They're due", hot: "He's hot", obvious: "Too obvious", tennis: "Tennis" };
+function renderGunnin() {
+  const el = document.getElementById("tab-gunnin"), b = state.bots.gunnin;
+  const head = `<div class="scene">${ranchScene()}<div class="scene-title"><b>The Gunnin' Ranch</b><span>Home of Gunnin' and Gunnin' Bot</span></div></div>`;
+  if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Gunnin' and Gunnin' Bot</h2><p class="muted">${esc(b ? b.bot.style : "Only shoots +250 or longer, fires one +500-or-longer High Noon shot every day, loves tennis, and bets the story: they're due, he's hot, it's too obvious.")}</p><div class="empty">No shots fired yet. He's still rocking on the porch. His first card posts with the next scheduled run.</div></div></div>`; return; }
+  const s = b.summary, br = b.brain, card = latestCard(b), last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result);
+  const recs = GTAGS.map(([k, nm, col, fn]) => { const ps = b.picks.filter(fn), g = graded(ps), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
+    return [nm, col, w, l, g.length - w - l, g.reduce((t, p) => t + p.pl, 0), ps.filter(p => !p.result).length]; });
+  el.innerHTML = head + `<div class="below">
+      ${gunBoard(card)}
+      <div class="grid2">
+        <div class="card"><h2>The Shots · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
+          ${card.picks.map(gunRow).join("")}</div>
+        <div class="card"><h2>The Stories</h2>
+          <table class="sb ctab"><thead><tr><th>Play</th><th>W-L-P</th><th>Units</th><th>Open</th></tr></thead><tbody>
+          ${recs.map(([nm, col, w, l, p, u, o]) => `<tr><td><small class="ctag" style="background:${col}">${nm}</small></td><td>${w}-${l}-${p}</td><td class="${cls(u)}">${fmtU(u)}</td><td>${o}</td></tr>`).join("")}</tbody></table>
+          <p class="muted" style="font-size:12px;margin-bottom:0">A pick can tell more than one story, so it can count in more than one row.</p></div>
+      </div>
+      <div class="card" style="margin-top:18px"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
+        <tbody><tr class="gg"><td class="who"><b>${esc(b.bot.name)}</b><small>${esc(b.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
+        <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(b)}</td>
+        <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr></tbody></table></div>
+        <div class="sub" style="margin-top:8px">${open.length} open · ${s.voids} voided · ${s.risked.toFixed(1)}u risked</div></div>
+      <div class="grid2">
+        <div class="card"><h2>Running Units</h2><div id="gunnin-chart"></div></div>
+        <div class="card"><h2>Campfire Notes</h2>${lessonDays(br)}</div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h2>What He Believes</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
+          ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#e8b923", GUN_FEAT[f] || null)).join("")}<h3 class="ch3">Hot and cold spots</h3>${segTable(br)}</div>
+        <div class="card"><h2>Bet History</h2>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+            <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
+            <span class="muted" id="gunnin-count" style="font-size:13px"></span></div>
+          <div class="scroll" id="gunnin-log"></div></div>
+      </div>
+    </div>`;
+  lineChart(document.getElementById("gunnin-chart"), dailySeries(b.picks), "#e8b923");
+  el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.gunnin[sel.dataset.f] || ""; sel.onchange = () => { state.filters.gunnin[sel.dataset.f] = sel.value; renderLog("gunnin"); }; });
+  renderLog("gunnin");
+}
+function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "lan", "chode", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "chode", "gunnin", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -1765,7 +1992,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     const RAW = location.hostname.endsWith("github.io") && DATA_DIR === "data"
       ? "https://raw.githubusercontent.com/sparan54-sketch/Betbots/main/docs/data" : null;
     const get = async url => { try { const r = await fetch(`${url}?ts=${Date.now()}`, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-    await Promise.all(["joey", "kok", "marty", "chode"].map(async k => {
+    await Promise.all(["joey", "kok", "marty", "chode", "gunnin"].map(async k => {
       const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
       const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
       if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; }
@@ -1777,7 +2004,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
     document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
-  const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "hood"].includes(h) ? h : "joey");
+  const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "gunnin", "hood"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

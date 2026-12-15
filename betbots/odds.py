@@ -65,7 +65,8 @@ def no_vig(prices):
 
 
 def in_range(a, lo=MIN_ODDS, hi=MAX_ODDS):
-    """Is a recorded price inside a bot's range? Default -175..+1000; Kok Gobler Bot uses -250..+250."""
+    """Is a recorded price inside a bot's range? Default -175..+1000; Kok Gobler Bot uses -250..+250 and Gunnin' and
+    Gunnin' Bot +250..+2500."""
     return a is not None and lo <= a <= hi and not (-100 < a < 100)
 
 
@@ -93,4 +94,6 @@ def odds_bucket(a):
         return "short dog (+100 to +199)"
     if a < 400:
         return "dog (+200 to +399)"
-    return "longshot (+400 to +1000)"
+    if a <= 1000:
+        return "longshot (+400 to +1000)"
+    return "moonshot (+1001 and up)"

@@ -1,12 +1,12 @@
-# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot
+# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot
 
-Four independent sports-betting bots with their own personalities, picking styles and memories.
+Five independent sports-betting bots with their own personalities, picking styles and memories.
 Each bot posts **5-7 wagers a day**: Joey from the major sports, Kok from women's college basketball and NHL shots
 props, Marty from Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
-**-250 to +250**). A dashboard
+**-250 to +250**; Gunnin' and Gunnin' Bot: **+250 to +2500**). A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
-> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot are fictional bot characters, not affiliated with any real
+> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot and Gunnin' and Gunnin' Bot are fictional bot characters, not affiliated with any real
 > person who shares the name. The picks are for entertainment only.
 
 ## The bots
@@ -22,7 +22,7 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 | Daily extra | | | **Joey vs Kok call:** which bot wins more units that day, always -110 for 2u (a fixed house line) |
 | Picks/day | 5-7, max 3 per league | 7 = 5 NCAAW + 2 shots props (Devils nights: 4 NCAAW + Devils + 2 props). Shorter on thin nights, keeping the mix (below) | 5-7: 4-6 CS2 + the Joey-vs-Kok call |
 
-**Equal cards:** all four bots always post the same number of picks. Marty's count includes his
+**Equal cards:** all five bots always post the same number of picks. Marty's count includes his
 call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
 
 **Joey's player prop of the day** (from Dec 15, 2026): one of Joey's picks each day is a player prop, the one he
@@ -82,6 +82,26 @@ verified prices, equal cards). His card, in priority order:
 He picks after Kok (the Kok Fade needs Kok's card); Marty's Joey-vs-Kok call still comes last. His special
 plays are kept when cards are cut to equal size. Each special has its own segment in his memory, so his
 "Couch Notes" show which gimmick actually makes money.
+
+### Gunnin' and Gunnin' Bot, "The Gunslinger" (tab: The Gunnin' Ranch)
+
+A cowboy on a rocking chair at a ranch full of big pistols. Same shared rules (5-7 picks, 1u-3u, verified prices,
+equal cards), with his own range:
+
+- **Every pick is +250 or longer** (up to +2500): moneylines, alt lines, longshot player props, whatever pays.
+- **The High Noon shot:** every day at least one pick is **+500 or longer**. If his card has none, his best +500 play
+  replaces his lowest-ranked pick. It's always kept when cards are cut to equal size.
+- **He loves tennis.** Whenever a tournament is open, tennis match winners go on his card first (up to 3). Tennis
+  is off-season in December, so his tennis picks start when the tour comes back.
+- **He bets the story.** Three signals his brain weighs and learns from:
+  - **They're due:** the team he's backing has lost 3+ straight (ESPN standings).
+  - **He's hot:** the team he's backing has won 3+ straight (ESPN standings).
+  - **It's too obvious:** 65%+ of the money is on the other side (Action Network), or the favorite is 85%+ to win.
+- Where the plays come from: the free board (mostly big-underdog moneylines); tennis match winners; alternate point
+  spreads at +250 or longer on the games with the longest streaks; NHL anytime goal scorer and NFL anytime
+  touchdown props. Tennis, alt lines and props cost Odds API credits: at most 6 a day.
+- Stakes: 1u-3u. A pick with more stories behind it gets more. Anything +500 or longer is capped at 1.5u, and
+  +1000 or longer at 1u.
 
 ## How picking works
 
@@ -149,7 +169,7 @@ secret `ODDS_API_KEY` (without it the trial just skips each day). Rules in ODDS_
 
 `.github/workflows/bots.yml` runs once a day:
 
-- **Daily run, 11am ET** (`python -m betbots nightly --date <today>`): all four bots grade yesterday's
+- **Daily run, 11am ET** (`python -m betbots nightly --date <today>`): all five bots grade yesterday's
   bets and write their lessons (the brains learn from the wins and losses), then post **today's** cards.
   Joey Chestnut Bot and Kok Gobler Bot pick first, then Chode City Bot (his Kok Fade needs Kok's card),
   then Marty Diamond Bot: his CS2 picks, then his Joey-vs-Kok call, made from the cards

@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bo3, duel, espn, joeyprops, pricing, props
+from . import altlines, bo3, duel, espn, gunnin, joeyprops, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -44,7 +44,7 @@ def save(bot, st, data_dir, now):
     st.pop("_mix", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
-    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note"):
+    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note", "_gun_note"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
@@ -92,6 +92,10 @@ def grade_pick(p, home, away):
 def fetch_result(p):
     if p["source"] == "duel":
         return bo3.result(p)
+    if p["source"] == "tennis":      # Gunnin's tennis match winners: ESPN's ATP/WTA scoreboards
+        return gunnin.tennis_result(p)
+    if p.get("market") == "PROP" and (p.get("prop") or {}).get("anytime"):   # Gunnin's anytime goal / TD props
+        return gunnin.anytime_result(p)
     if p.get("market") == "SHOTS":   # Kok's NHL shots props: the player's shots on goal from ESPN's box score
         return props.result(p)
     if p.get("market") == "PROP":    # Joey's player prop of the day: the player's stat from ESPN's box score
@@ -347,14 +351,24 @@ def choose(bot, st, games, extra=None):
         card = bot.select(cands, st["brain"], graded, house=house, paused=props.paused(note))
         st["_mix"] = dict(bot.last_mix, house_note=house_note, props_note=note)
         return card
+    if bot.slug == "gunnin" and not any(g.get("historical") for g in games):
+        cands = [gunnin.narrate(c) for c in cands]   # his stories: due, hot, too obvious
     if extra:
-        ec, ed = extra
+        ec, ed = extra[0], extra[1]
+        if bot.slug == "gunnin":
+            ec = [gunnin.narrate(c) for c in ec]
+            if len(extra) > 2 and extra[2]:
+                st["_gun_note"] = extra[2]
         cands += [c for c in ec if c["event_id"] not in taken]
+        tag = "CS2" if bot.slug == "marty" else "Extras"
         for k, v in ed.items():
-            drops[f"CS2: {k}"] = drops.get(f"CS2: {k}", 0) + v
+            drops[f"{tag}: {k}"] = drops.get(f"{tag}: {k}", 0) + v
     st["_drops"] = drops
     graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
-    return bot.select(cands, st["brain"], graded)
+    card = bot.select(cands, st["brain"], graded)
+    if getattr(bot, "last_note", None):
+        st["_gun_note"] = " ".join(x for x in (st.get("_gun_note"), bot.last_note) if x)
+    return card
 
 
 def record(bot, st, chosen, now, label=None):
@@ -368,7 +382,8 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool"):
+                  "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
+                  "story", "alt_line", "tour"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -380,7 +395,7 @@ def record(bot, st, chosen, now, label=None):
     return picks
 
 
-def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=None):
+def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=None, extras=None):
     """RULE: every bot posts the same number of picks. Each bot ranks its verified plays, then every card is
     cut to the smallest count (never padded), keeping each bot's best-ranked plays.
     Marty's count includes his daily Joey-vs-Kok call, so his regular plays fill n-1 slots and the call is
@@ -391,7 +406,10 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
     for this date: a bot joining later is held to their count."""
     existing = existing or {}
     label = label or now.astimezone(ET).strftime("%Y-%m-%d")
-    chosen = {slug: (list(posted) if (slug == "marty" and posted) else choose(BOTS[slug], st, games, cs2 if slug == "marty" else None))
+    extras = dict(extras or {})
+    if cs2 is not None:
+        extras["marty"] = cs2
+    chosen = {slug: (list(posted) if (slug == "marty" and posted) else choose(BOTS[slug], st, games, extras.get(slug)))
               for slug, st in states.items()}
     h2h = "marty" in states and "joey" in states and "kok" in states
     kok_coming = "kok" in states or bool(existing.get("kok"))
@@ -487,7 +505,8 @@ def announcement(bot, picks, st):
         read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%-I:%M%p ET")
         tag = " [fallback]" if p.get("fallback") and bot.show_fallback else " [wildcard]" if p.get("wildcard") else \
             " [fixed house line]" if p.get("market") == "H2H" else f" [{p['tag']}]" if p.get("tag") else \
-            (f" [alt +200, from {p['alt']['original']['pick']} {fmt(p['alt']['original']['price'])}]" if p.get("alt") else "")
+            (f" [alt +200, from {p['alt']['original']['pick']} {fmt(p['alt']['original']['price'])}]" if p.get("alt") else
+             " [alt line]" if p.get("alt_line") else "")
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")
     if bot.focus_leagues and bot.show_fallback and picks and "_card_total" not in st:
@@ -502,6 +521,8 @@ def announcement(bot, picks, st):
         lines.append(f"_{st['_prop_note']}_")
     if st.get("_alt_note"):
         lines.append(f"_{st['_alt_note']}_")
+    if st.get("_gun_note"):
+        lines.append(f"_{st['_gun_note']}_")
     kok_notes = (st.get("_mix") or {}).get("notes")
     for note in kok_notes or []:
         lines.append(f"_{note}_")
@@ -611,9 +632,17 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None):
         if note:
             states["marty"]["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
         cs2 = (cc, cd)
+    extras = {}
+    if "gunnin" in active:
+        # Gunnin's tennis, alt lines and longshot props: on the card's ET calendar date, like everything else
+        taken = {p["event_id"] for p in states["gunnin"]["picks"]}
+        soon = now + timedelta(minutes=10)
+        ok = (lambda t: espn.parse_time(t) >= soon and within(t)) if within else \
+            (lambda t: soon <= espn.parse_time(t) <= now + timedelta(hours=hours))
+        extras["gunnin"] = gunnin.extras(games, now, taken, ok)
     existing = {s: [p for p in st["picks"] if p["date"] == today] for s, st in states.items() if s not in active}
     cards = make_cards(active, games, now, label=today, cs2=cs2, posted=early if needs_call else None,
-                       existing={s: c for s, c in existing.items() if c})
+                       existing={s: c for s, c in existing.items() if c}, extras=extras)
     _publish(active, cards, data_dir, now, dry)
 
 

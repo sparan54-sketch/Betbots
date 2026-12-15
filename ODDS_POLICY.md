@@ -1,6 +1,6 @@
-# Odds source policy (all four bots)
+# Odds source policy (all five bots)
 
-Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot and Chode City Bot follow these rules on every pick. The rules are written as
+Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot and Gunnin' and Gunnin' Bot follow these rules on every pick. The rules are written as
 given, and the notes under each one explain how the code enforces it.
 
 ## 1. ODDS SOURCE (mandatory)
@@ -123,7 +123,7 @@ Action Network quotes under the rules above.
   NHL isn't on Kalshi. The pick is marked `forced` (a rule, not an edge) and staked 1u-3u by his normal sizing.
 - **Short nights:** the card takes the biggest size the night's plays can fill, keeping the mix (NCAAW side, which
   includes the Devils pick, + props): 7 = 5+2, 6 = 4+2, 5 = 4+1, 4 = 3+1, 3 = 2+1, 2 = 1+1, 1 = 1+0. Never padded
-  with extra props, extra NCAAW or other sports. All four cards stay equal, so a short Kok night shortens everyone's.
+  with extra props, extra NCAAW or other sports. All five cards stay equal, so a short Kok night shortens everyone's.
 - **Credits:** games are priced soonest first; pricing stops once props are on the board for 4 games, or after 6
   calls (1 credit each). Credits used and left are logged each run. Below 50 credits left, props pause for the
   night ("props paused: out of Odds API credits") and the card is the NCAAW side only, up to 5.
@@ -223,6 +223,26 @@ Action Network quotes under the rules above.
   can be verified and the result graded from a box score.
 - **Home Dog:** a home underdog in the NFL, NBA, MLB or NHL, priced like any other pick. No pick'em games.
 
+## Gunnin' and Gunnin' Bot's longshots
+
+- **Range: +250 to +2500**, checked on the price actually recorded. At least one pick a day is +500 or longer
+  (the High Noon shot). If none is verified, the card posts without one and says so.
+- **Board picks** (moneylines, spreads, totals) are read and verified exactly like every other bot's.
+- **Tennis match winners:** The Odds API, every tennis tournament it has open (`h2h`, US books, 1 credit per
+  tournament). Book choice: bet365/Stake if in range, otherwise the best price. Fair chance from the same book's
+  two-way price. Graded from ESPN's ATP/WTA scoreboard (the winner flag). A walkover or a cancelled match voids
+  the pick; a retirement is graded as ESPN records the winner.
+- **Alt lines:** alternate point spreads from The Odds API (1 credit per game), read on the games with the longest
+  win or losing streak. Fair chance from the same book's other side of that line. Graded like any spread.
+- **Longshot props:** NHL anytime goal scorer and NFL anytime touchdown (1 credit per game). These markets are
+  usually "Yes" only: with no "No" at the same book, the fair chance is the books' average implied chance less an
+  assumed 8% margin, and the write-up says so. Graded from ESPN's box score: goals (NHL); rushing, receiving,
+  return and defensive touchdowns (NFL; passing touchdowns don't count). A player not in the box score voids it.
+- **Credits:** at most 6 a day, tennis first, then alt lines, then props. Below 50 left, or with no key, he plays
+  the free board only.
+- **The stories** (due, hot, too obvious) come from ESPN standings streaks and Action Network's public splits. They
+  move his number, never the price.
+
 ## 1a. The one exception: Marty's Joey-vs-Kok call
 
 - Each day Marty makes one pick on which bot, Joey or Kok, wins more units on that day's card.
@@ -233,7 +253,7 @@ Action Network quotes under the rules above.
 
 ## 2. Equal cards
 
-- **All four bots post the same number of picks.**
+- **All five bots post the same number of picks.**
   - Each bot ranks its own verified plays (up to 7), and then every card is cut to the smallest
     count. Each bot keeps its best-ranked plays.
   - Marty's count includes his Joey-vs-Kok call. Every other slot goes to CS2 first; other sports

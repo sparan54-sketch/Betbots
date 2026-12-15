@@ -28,6 +28,12 @@ class KokFocus(unittest.TestCase):
         picks = BOTS["joey"].select(cands, brain(), [])
         self.assertTrue(picks and all(p["league"] != "NCAAW" for p in picks))
 
+    def test_joey_always_aims_for_seven(self):
+        cands = [cand(i, lg, -0.05) for lg in ("NBA", "NHL", "NFL") for i in range(3)]    # no edges anywhere
+        picks = BOTS["joey"].select(cands, brain(), [])
+        self.assertEqual(len(picks), 7)
+        self.assertTrue(all(sum(p["league"] == lg for p in picks) <= 3 for lg in ("NBA", "NHL", "NFL")))
+
 
 if __name__ == "__main__":
     unittest.main()

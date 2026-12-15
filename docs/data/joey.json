@@ -3247,6 +3247,215 @@
     "Prop odds: big fav (-175 to -150)"
    ],
    "reasoning": "The family's been watchin' this one. Every day the family takes one player prop, the surest thing on the board. Today it's Hughes. BetOnline.ag has Luke Hughes Under 2.5 shots -172 (63.2% implied, 59.5% no-vig). My number: 59.7% to cash, EV -5.7% per unit. Player prop of the day: the likeliest to hit of the 153 player prop sides I priced today. Tell the boys."
+  },
+  {
+   "event_id": "401920802",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-16T01:00Z",
+   "matchup": "Middle Tennessee Blue Raiders @ Auburn Tigers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Middle Tennessee Blue Raiders",
+   "pick": "Middle Tennessee Blue Raiders +22.5",
+   "line": 22.5,
+   "open_line": 23.5,
+   "price": -107,
+   "open_price": -112,
+   "implied": 0.5169,
+   "fair": 0.4935,
+   "prob": 0.5642,
+   "ev": 0.0915,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 1.051164033791451,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.474,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-15T09:27:13+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-15-401920802-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T09:27:10.276041+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Close the door. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Middle Tennessee Blue Raiders +22.5 -107 (51.7% implied, 49.4% no-vig). Opened +23.5 -112; market has shifted 3.0% toward this side. Records say Middle Tennessee Blue Raiders is undervalued by ~21.0%. My number: 56.4% to cash, EV +9.2% per unit. Memory: steam (line moved our way) plays are 12-18-0, -12.4u (sizing x0.47). We collect Sunday."
+  },
+  {
+   "event_id": "401874403",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-15T22:30Z",
+   "matchup": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Kennesaw State Owls",
+   "pick": "Kennesaw State Owls +3.5",
+   "line": 3.5,
+   "open_line": 6.5,
+   "price": -115,
+   "open_price": 102,
+   "implied": 0.5349,
+   "fair": 0.5108,
+   "prob": 0.5717,
+   "ev": 0.0689,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.75,
+    "rec": 0.2556020668984354,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.4
+   },
+   "forced": false,
+   "seg_mult": 0.494,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-15T09:27:14+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 52,
+    "money": 60,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-15T09:27:14+00:00",
+    "other": {
+     "tickets": 48,
+     "money": 40
+    }
+   },
+   "id": "joey-2026-12-15-401874403-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T09:27:10.276041+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Capisce? Here's the play. The smart money already came through. We follow the money, we don't fight it. bet365 NJ has Kennesaw State Owls +3.5 -115 (53.5% implied, 51.1% no-vig). Opened +6.5 +102; market has shifted 7.5% toward this side. Records say Kennesaw State Owls is undervalued by ~5.1%. My number: 57.2% to cash, EV +6.9% per unit. Memory: steam (line moved our way) plays are 12-18-0, -12.4u (sizing x0.49). We collect Sunday."
+  },
+  {
+   "event_id": "401910115",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-16T01:00Z",
+   "matchup": "San Antonio Spurs @ Cleveland Cavaliers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "San Antonio Spurs",
+   "pick": "San Antonio Spurs -4.5",
+   "line": -4.5,
+   "open_line": -4.5,
+   "price": -111,
+   "open_price": -109,
+   "implied": 0.5261,
+   "fair": 0.5022,
+   "prob": 0.5393,
+   "ev": 0.0251,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.12998832056300036,
+    "rec": 0.18750973663149403,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.55
+   },
+   "forced": false,
+   "seg_mult": 0.603,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-15T09:27:14+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 74,
+    "money": 63,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-15T09:27:14+00:00",
+    "other": {
+     "tickets": 26,
+     "money": 37
+    }
+   },
+   "id": "joey-2026-12-15-401910115-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T09:27:10.276041+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "I got a guy who knows a guy. Boring wins pay for the house. bet365 NJ has San Antonio Spurs -4.5 -111 (52.6% implied, 50.2% no-vig). Opened -4.5 -109; market has shifted 1.3% toward this side. Records say San Antonio Spurs is undervalued by ~3.8%. My number: 53.9% to cash, EV +2.5% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.60). Tell the boys."
   }
  ],
  "brain": {
@@ -4643,13 +4852,13 @@
    }
   ]
  },
- "updated": "2026-12-15T05:26:45.643254+00:00",
+ "updated": "2026-12-15T09:27:10.276041+00:00",
  "summary": {
   "wins": 15,
   "losses": 22,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
+  "pending": 7,
   "units": -7.09,
   "risked": 45.5,
   "roi": -0.1558,
@@ -5188,5 +5397,10 @@
   ],
   "pending": 3,
   "started": "2026-12-08"
+ },
+ "card_notes": {
+  "2026-12-15": [
+   "Topped up to 7: the 4 picks posted first, then his next 3 best plays. Marty's Joey-vs-Kok call counts the first 4."
+  ]
  }
 }

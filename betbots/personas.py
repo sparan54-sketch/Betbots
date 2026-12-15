@@ -181,6 +181,7 @@ class JoeyChestnut(Persona):
     name = "Joey Chestnut Bot"
     nickname = "The Don"
     tagline = "Former boss of the family. Follows the money, collects on favorites, never chases."
+    # always 7 picks when the board has them (see select); equal cards can still cut him
     style = ("Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on "
              "favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, "
              "stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: "
@@ -209,6 +210,11 @@ class JoeyChestnut(Persona):
         if sum(p["pl"] for p in recent[-15:]) < -6:
             u = min(u, 2)  # drawdown: the family lays low
         return max(1.0, min(3.0, round(u * 2) / 2))
+
+    def select(self, cands, brain, recent):
+        """He always aims for 7 (his max): his best-ranked verified plays, max 3 per league (relaxed if thin)."""
+        rows = [r for r in self.evaluate(cands, brain) if r["league"] not in self.exclude_leagues]
+        return self._fill(rows, recent, [], target=self.max_picks)
 
     def flavor(self, r, rnd):
         if r.get("taco"):

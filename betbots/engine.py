@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bigboys, bo3, duel, espn, gunnin, joeyprops, pricing, props
+from . import altlines, bigboys, bo3, ceo, duel, espn, gunnin, joeyprops, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -630,7 +630,7 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
     print(f"Slate: {len(games)} games with lines " + (f"on {day}" if day else f"in the next {hours}h")
           + f" ({', '.join(sorted({g['league'] for g in games}))})")
     today = day.strftime("%Y-%m-%d") if day else now.astimezone(ET).strftime("%Y-%m-%d")
-    states = {b.slug: load(b, data_dir) for b in BOTS.values()}
+    states = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
     done = {s for s, st in states.items() if any(p["date"] == today for p in st["picks"])}
     early = [p for p in states.get("marty", {}).get("picks", []) if p["date"] == today]
     needs_call = bool(early) and not any(p["market"] == "H2H" for p in early)
@@ -642,7 +642,7 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
         active = {s: st for s, st in active.items() if s in only}
     if not active or set(active) == {"marty"} and needs_call:
         print(f"Already carded today ({today}); use --force for a second card")
-        return
+        return today
     cs2 = None
     if "marty" in active and not needs_call:
         # Marty's CS2 matches are on the card's ET calendar date, like every other pick on every card
@@ -673,6 +673,49 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
     cards = make_cards(active, games, now, label=today, cs2=cs2, posted=early if needs_call else None,
                        existing={s: c for s, c in existing.items() if c}, extras=extras)
     _publish(active, cards, data_dir, now, dry)
+    return today
+
+
+def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
+    """Israeli CEO Bot's table meeting for one card date, once every other bot has posted (see ceo.py)."""
+    now = now or datetime.now(timezone.utc)
+    bot = BOTS["ceo"]
+    st = load(bot, data_dir)
+    if any(p["date"] == label for p in st["picks"]) and not force:
+        print(f"Israeli CEO Bot: the table already met for {label}")
+        return
+    others = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
+    cards = {s: [p for p in o["picks"] if p["date"] == label] for s, o in others.items()}
+    missing = [BOTS[s].name for s, c in cards.items() if not c]
+    if missing:
+        print(f"Israeli CEO Bot: no meeting for {label} yet; waiting on {', '.join(missing)}")
+        return
+    pool = ceo.table_pool(cards, now)
+    agreed, minutes = ceo.meeting(pool, {s: (BOTS[s], o["brain"]) for s, o in others.items()})
+    if not agreed:
+        print(f"Israeli CEO Bot: nothing left on the table for {label} (every pick has started)")
+        return
+    skip = {"id", "result", "pl", "final", "graded_at", "made_at", "reasoning", "units", "backers", "date", "ceo"}
+    picks = []
+    for i, r in enumerate(agreed):
+        p = {k: v for k, v in r.items() if k not in skip}
+        p.update(id=f"ceo-{label}-{i + 1}-{r['event_id']}-{r['market']}-{r['side']}", date=label, made_at=now.isoformat(),
+                 result=None, pl=0.0, units=ceo.stake(r["ceo"]), ceo=r["ceo"], fallback=False, wildcard=False)
+        p["reasoning"] = bot.reasoning(p, st["brain"], seed=f"ceo{r['event_id']}{label}")
+        picks.append(p)
+    st["picks"].extend(picks)
+    minutes["agreed"] = [{"pick": p["pick"], "round": p["ceo"]["round"], "holdout": p["ceo"]["holdout"]} for p in picks]
+    st.setdefault("meetings", {})[label] = minutes
+    st["meetings"] = dict(sorted(st["meetings"].items())[-30:])
+    post = announcement(bot, picks, st)
+    fav = "; ".join(f"{bot.NAMES.get(s, s)}: {f}" for s, f in minutes["favorites"].items())
+    post += (f"\n_The table: {minutes['pool']} picks from {len(minutes['voters'])} bots. Round 1 favorites: {fav}. "
+             f"Nobody left until round {minutes['rounds']}, when all {len(minutes['voters'])} had signed four picks._")
+    print("\n" + post + "\n")
+    if not dry:
+        save(bot, st, data_dir, now)
+        write_announcements(data_dir, now, {"ceo": post})
+        post_discord(post)
 
 
 def _publish(active, cards, data_dir, now, dry):
@@ -722,7 +765,7 @@ def cmd_backtest(data_dir, start, end, leagues=None):
     if os.path.isdir(data_dir):
         shutil.rmtree(data_dir)
     d = start
-    states = {b.slug: load(b, data_dir) for b in BOTS.values()}
+    states = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
     while d <= end:
         ds = d.strftime("%Y%m%d")
         games = espn.historical_slate(ds, leagues)
@@ -732,7 +775,7 @@ def cmd_backtest(data_dir, start, end, leagues=None):
             results = {g["event_id"]: {"status": "final", "home": int(float(g["home"]["score"] or 0)),
                                        "away": int(float(g["away"]["score"] or 0))} for g in games}
             cards = make_cards(states, games, pick_time, label=d.strftime("%Y-%m-%d"))
-            for bot in BOTS.values():
+            for bot in (b for b in BOTS.values() if not b.meta):
                 st, made = states[bot.slug], cards[bot.slug]
                 grade(bot, st, pick_time + timedelta(days=1), results=results, others=states)
                 s = summarize(made)
@@ -741,5 +784,5 @@ def cmd_backtest(data_dir, start, end, leagues=None):
         else:
             print(f"{d:%Y-%m-%d} no games")
         d += timedelta(days=1)
-    for bot in BOTS.values():
+    for bot in (b for b in BOTS.values() if not b.meta):
         save(bot, states[bot.slug], data_dir, datetime.now(timezone.utc))

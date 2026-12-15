@@ -1,0 +1,489 @@
+{
+ "bot": {
+  "slug": "ceo",
+  "name": "Israeli CEO Bot",
+  "nickname": "The Chairman",
+  "tagline": "Runs the table. Nobody leaves until all six bots agree on the day's four best picks.",
+  "style": "Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round table, puts every pick from every card in the middle, and has each bot rank the whole pile with its own model. Nobody leaves until they agree: each round every bot signs off on one more pick down its list, and a pick makes his card only once all six have signed it. Four picks a day, every one unanimous. Stakes 1u-3u: the faster the table agreed, the bigger the bet.",
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+ },
+ "picks": [
+  {
+   "event_id": "401874404",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-16T02:00Z",
+   "matchup": "Buffalo Bulls @ North Texas Mean Green",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Buffalo Bulls",
+   "pick": "Buffalo Bulls +4.5",
+   "line": 4.5,
+   "open_line": null,
+   "price": 210,
+   "open_price": null,
+   "implied": 0.3226,
+   "fair": 0.4957,
+   "prob": 0.5526,
+   "ev": 0.0643,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.8198292607550305,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.838,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/8530fca72fafd8feddc42d15f3300f63/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/8530fca72fafd8feddc42d15f3300f63/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:10+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Buffalo Bulls +12.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 12.5,
+     "price": -108,
+     "implied": 0.5192,
+     "fair": 0.4957,
+     "prob": 0.5526,
+     "ev": 0.0643,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/college-football/game/_/gameId/401874404",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215&limit=500&groups=80",
+     "read_at": "2026-12-15T05:26:46+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 11.5,
+     "open_price": -112,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAF",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "I got a guy who knows a guy. Boring wins pay for the house. DraftKings has Buffalo Bulls +12.5 -108 (51.9% implied, 49.6% no-vig). Opened +11.5 -112; market has shifted 3.0% away from this side. Records say Buffalo Bulls is undervalued by ~16.4%. My number: 55.3% to cash, EV +6.4% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.84). We collect Sunday."
+   },
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "id": "ceo-2026-12-15-1-401874404-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T17:46:21.435406+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 3.0,
+   "ceo": {
+    "round": 2,
+    "votes": {
+     "joey": 1,
+     "kok": 2,
+     "chode": 1,
+     "marty": 2,
+     "gunnin": 2,
+     "bigboys": 2
+    },
+    "holdout": "kok",
+    "backers": [
+     "joey"
+    ],
+    "pool": 30,
+    "total": 10
+   },
+   "reasoning": "Let's not waste the room. From Joey's card: FanDuel has Buffalo Bulls +4.5 +210. Every bot ranked all 30 picks on the table with its own model: Joey #1, Chode #1, Kok #2, Marty #2, Gunnin' #2, Big Boys #2. Agreed in round 2; last to sign was Kok, who had it #2. 6 of 6 signed. Signed by all six."
+  },
+  {
+   "event_id": "401916322",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-15T23:00Z",
+   "matchup": "Stony Brook Seawolves @ Ohio State Buckeyes",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Stony Brook Seawolves",
+   "pick": "Stony Brook Seawolves +14.5",
+   "line": 14.5,
+   "open_line": null,
+   "price": 205,
+   "open_price": null,
+   "implied": 0.3279,
+   "fair": 0.5108,
+   "prob": 0.5821,
+   "ev": 0.0883,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.021702264826580775,
+    "rec": 1.3485748616395108,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.528,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/8a40d0329e1294fd429bb8fb430c9979/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/8a40d0329e1294fd429bb8fb430c9979/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:10+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Stony Brook Seawolves +20.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 20.5,
+     "price": -115,
+     "implied": 0.5349,
+     "fair": 0.5108,
+     "prob": 0.5821,
+     "ev": 0.0883,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916322",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&limit=500&groups=50",
+     "read_at": "2026-12-15T05:26:47+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 20.5,
+     "open_price": -114,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: record edge"
+     ]
+    },
+    "why_original": "Capisce? Here's the play. We don't chase longshots. We collect. DraftKings has Stony Brook Seawolves +20.5 -115 (53.5% implied, 51.1% no-vig). Records say Stony Brook Seawolves is undervalued by ~27.0%. My number: 58.2% to cash, EV +8.8% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.53). We collect Sunday."
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "id": "ceo-2026-12-15-2-401916322-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T17:46:21.435406+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 3.0,
+   "ceo": {
+    "round": 3,
+    "votes": {
+     "joey": 3,
+     "kok": 1,
+     "chode": 2,
+     "marty": 1,
+     "gunnin": 1,
+     "bigboys": 1
+    },
+    "holdout": "joey",
+    "backers": [
+     "joey"
+    ],
+    "pool": 30,
+    "total": 9
+   },
+   "reasoning": "Let's not waste the room. From Joey's card: Bovada has Stony Brook Seawolves +14.5 +205. Every bot ranked all 30 picks on the table with its own model: Kok #1, Marty #1, Gunnin' #1, Big Boys #1, Chode #2, Joey #3. Agreed in round 3; last to sign was Joey, who had it #3. 6 of 6 signed. Signed by all six."
+  },
+  {
+   "event_id": "401911192",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-16T00:00Z",
+   "matchup": "UT Rio Grande Valley Vaqueros @ Dayton Flyers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "UT Rio Grande Valley Vaqueros",
+   "pick": "UT Rio Grande Valley Vaqueros +7.5",
+   "line": 7.5,
+   "open_line": null,
+   "price": 205,
+   "open_price": null,
+   "implied": 0.3279,
+   "fair": 0.4913,
+   "prob": 0.5572,
+   "ev": 0.083,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.1200239856440952,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.804,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/798cf1352b1354c04de9b1744fefec97/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/798cf1352b1354c04de9b1744fefec97/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:27:09+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "UT Rio Grande Valley Vaqueros +12.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 12.5,
+     "price": -106,
+     "implied": 0.5146,
+     "fair": 0.4913,
+     "prob": 0.5572,
+     "ev": 0.083,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911192",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261215&limit=500&groups=50",
+     "read_at": "2026-12-15T05:26:47+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 11.5,
+     "open_price": -111,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Sit down, I'm only sayin' this once. We don't chase longshots. We collect. DraftKings has UT Rio Grande Valley Vaqueros +12.5 -106 (51.5% implied, 49.1% no-vig). Opened +11.5 -111; market has shifted 3.0% away from this side. Records say UT Rio Grande Valley Vaqueros is undervalued by ~22.4%. My number: 55.7% to cash, EV +8.3% per unit. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.80). Don't make me come down there."
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "id": "ceo-2026-12-15-3-401911192-SPREAD-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T17:46:21.435406+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 3.0,
+   "ceo": {
+    "round": 3,
+    "votes": {
+     "joey": 2,
+     "kok": 3,
+     "chode": 3,
+     "marty": 3,
+     "gunnin": 3,
+     "bigboys": 3
+    },
+    "holdout": "kok",
+    "backers": [
+     "joey"
+    ],
+    "pool": 30,
+    "total": 17
+   },
+   "reasoning": "Nobody leaves this room until we agree. From Joey's card: Bovada has UT Rio Grande Valley Vaqueros +7.5 +205. Every bot ranked all 30 picks on the table with its own model: Joey #2, Kok #3, Chode #3, Marty #3, Gunnin' #3, Big Boys #3. Agreed in round 3; last to sign was Kok, who had it #3. 6 of 6 signed. Signed by all six."
+  },
+  {
+   "event_id": "401918939",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-16T02:00Z",
+   "matchup": "Montana Lady Griz @ Utah Utes",
+   "market": "ML",
+   "side": "away",
+   "team": "Montana Lady Griz",
+   "pick": "Montana Lady Griz ML",
+   "line": null,
+   "open_line": null,
+   "price": 2243,
+   "open_price": null,
+   "implied": 0.0427,
+   "fair": 0.0417,
+   "prob": 0.0488,
+   "ev": 0.1431,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.5933133480979031,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-15T03:53:59+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.958
+    }
+   },
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "id": "ceo-2026-12-15-4-401918939-ML-away",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T17:46:21.435406+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "round": 19,
+    "votes": {
+     "joey": 8,
+     "kok": 5,
+     "chode": 19,
+     "marty": 6,
+     "gunnin": 10,
+     "bigboys": 6
+    },
+    "holdout": "chode",
+    "backers": [
+     "gunnin"
+    ],
+    "pool": 30,
+    "total": 54
+   },
+   "reasoning": "Nobody leaves this room until we agree. From Gunnin's card: Kalshi has Montana Lady Griz ML +2243. Every bot ranked all 30 picks on the table with its own model: Kok #5, Marty #6, Big Boys #6, Joey #8, Gunnin' #10, Chode #19. Agreed in round 19; last to sign was Chode, who had it #19. 6 of 6 signed. Ship it."
+  }
+ ],
+ "brain": {
+  "prior": {
+   "move": 0.0,
+   "rec": 0.0,
+   "dog": 0.0,
+   "home": 0.0,
+   "over": 0.0,
+   "long": 0.0
+  },
+  "weights": {
+   "move": 0.0,
+   "rec": 0.0,
+   "dog": 0.0,
+   "home": 0.0,
+   "over": 0.0,
+   "long": 0.0
+  },
+  "segments": {},
+  "lessons": [],
+  "graded": 0,
+  "weight_history": []
+ },
+ "meetings": {
+  "2026-12-15": {
+   "rounds": 19,
+   "pool": 30,
+   "voters": [
+    "joey",
+    "kok",
+    "chode",
+    "marty",
+    "gunnin",
+    "bigboys"
+   ],
+   "favorites": {
+    "joey": "Buffalo Bulls +4.5",
+    "kok": "Stony Brook Seawolves +14.5",
+    "chode": "Buffalo Bulls +4.5",
+    "marty": "Stony Brook Seawolves +14.5",
+    "gunnin": "Stony Brook Seawolves +14.5",
+    "bigboys": "Stony Brook Seawolves +14.5"
+   },
+   "agreed": [
+    {
+     "pick": "Buffalo Bulls +4.5",
+     "round": 2,
+     "holdout": "kok"
+    },
+    {
+     "pick": "Stony Brook Seawolves +14.5",
+     "round": 3,
+     "holdout": "joey"
+    },
+    {
+     "pick": "UT Rio Grande Valley Vaqueros +7.5",
+     "round": 3,
+     "holdout": "kok"
+    },
+    {
+     "pick": "Montana Lady Griz ML",
+     "round": 19,
+     "holdout": "chode"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-15T17:46:21.435406+00:00",
+ "season_start": "2026-12-07",
+ "summary": {
+  "wins": 0,
+  "losses": 0,
+  "pushes": 0,
+  "voids": 0,
+  "pending": 4,
+  "units": 0,
+  "risked": 0,
+  "roi": 0.0,
+  "win_pct": 0.0
+ }
+}

@@ -22,6 +22,9 @@ GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and 
   obvious. Learns from his results like every bot. Shines strangers' boots at the mall; color blind in one eye,
   blind in the other.
 
+ISRAELI CEO - "The Chairman". Makes no picks of his own. Once every bot has posted, he sits all six at a round table
+  and nobody leaves until they unanimously agree on the day's four best picks from their cards (see ceo.py).
+
 WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: player props on the heaviest rostered player in each game,
   plus a daily prop on a Philadelphia-college grad, one on a Russian-born NHL player and an NBA first-basket scorer.
   Tops up with the big side (the team with the heavier big man) when props run thin.
@@ -32,7 +35,7 @@ import random
 from . import brain as B
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -53,6 +56,7 @@ class Persona:
     exclude_leagues = ()  # leagues this bot never bets
     show_fallback = True  # False: fallback picks are still tracked, but never labelled as such in posts
     odds_range = (MIN_ODDS, MAX_ODDS)  # checked on the price actually recorded, after the book is chosen
+    meta = False  # True: makes no picks from the board (the CEO's card comes from the other bots' cards; see ceo.py)
     plan = None  # Kok: a fixed nightly card mix (see KokGobler.PLAN); engine.choose prices his props and Devils pick
 
     def fit(self, cand):
@@ -1107,5 +1111,40 @@ class WeLikeBigBoys(Persona):
         return text + (" " + " ".join(extra) if extra else "")
 
 
+class IsraeliCEO(Persona):
+    slug = "ceo"
+    name = "Israeli CEO Bot"
+    nickname = "The Chairman"
+    tagline = "Runs the table. Nobody leaves until all six bots agree on the day's four best picks."
+    style = ("Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round "
+             "table, puts every pick from every card in the middle, and has each bot rank the whole pile with its own "
+             "model. Nobody leaves until they agree: each round every bot signs off on one more pick down its list, and "
+             "a pick makes his card only once all six have signed it. Four picks a day, every one unanimous. Stakes 1u-3u: "
+             "the faster the table agreed, the bigger the bet.")
+    meta = True
+    prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
+    min_picks = max_picks = 4
+    lesson_prefix = "Board minutes:"
+    intros = ["Sit down. Phones on the table.", "Okay, team. Let's align.", "Nobody leaves this room until we agree.",
+              "Doors are locked. Coffee's on the way.", "One agenda item: the four best picks.", "Let's not waste the room."]
+    outros = ["Meeting adjourned.", "Signed by all six.", "Approved. Unanimous.", "Ship it.",
+              "Same time tomorrow.", "Good meeting, everyone."]
+    NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys"}
+
+    def reasoning(self, r, brain, seed):
+        rnd = random.Random(seed)
+        c = r["ceo"]
+        nm = self.NAMES
+        made = " and ".join(nm.get(b, b) for b in c["backers"])
+        made = made[:-1] + "'s" if made.endswith("'") else made + "'s"
+        votes = ", ".join(f"{nm.get(s, s)} #{v}" for s, v in sorted(c["votes"].items(), key=lambda x: x[1]))
+        when = ("Round 1, no argument." if c["round"] == 1 else
+                f"Agreed in round {c['round']}; last to sign was {nm.get(c['holdout'], c['holdout'])}, "
+                f"who had it #{c['votes'][c['holdout']]}.")
+        return (f"{rnd.choice(self.intros)} From {made} card: {r.get('book', 'the book')} has {r['pick']} "
+                f"{fmt(r['price'])}. Every bot ranked all {c['pool']} picks on the table with its own model: {votes}. "
+                f"{when} {len(c['votes'])} of {len(c['votes'])} signed. {rnd.choice(self.outros)}")
+
+
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),
-                                         WeLikeBigBoys())}
+                                         WeLikeBigBoys(), IsraeliCEO())}

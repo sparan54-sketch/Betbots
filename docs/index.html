@@ -561,15 +561,18 @@ function kokScene(m) {
   <defs>
     <linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${cold ? "#8d8f8a" : "#c9cdbf"}"/><stop offset="1" stop-color="${cold ? "#b9b3a0" : "#efe4c2"}"/></linearGradient>
     <pattern id="corr" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="#fff" opacity=".07"/></pattern>
+    <pattern id="mow" width="120" height="224" patternUnits="userSpaceOnUse"><rect width="60" height="224" fill="#7ccf58" opacity=".35"/></pattern>
     <radialGradient id="fireglow"><stop offset="0" stop-color="#ffb21a" stop-opacity=".55"/><stop offset="1" stop-color="#ff4f1a" stop-opacity="0"/></radialGradient>
-    <linearGradient id="kdirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b59b62"/><stop offset="1" stop-color="#8a7244"/></linearGradient>
+    <linearGradient id="kdirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cbf4a"/><stop offset="1" stop-color="#4c9a34"/></linearGradient>
+    <pattern id="awning" width="24" height="40" patternUnits="userSpaceOnUse"><rect width="12" height="40" fill="#e0609c"/></pattern>
+    <linearGradient id="kwater" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fdcf5"/><stop offset="1" stop-color="#2fa6d8"/></linearGradient>
   </defs>
   <rect width="1200" height="560" fill="url(#ksky)"/>
   ${cold ? "" : `<circle cx="180" cy="110" r="44" fill="#fff6d6" opacity=".8"/>`}
-  <path d="M0 318 Q200 300 420 312 T820 306 T1200 314 V340 H0Z" fill="#a89a74"/>
+  <path d="M0 318 Q200 300 420 312 T820 306 T1200 314 V340 H0Z" fill="#86b85e"/>
   <rect y="330" width="1200" height="230" fill="url(#kdirt)"/>
-  <g stroke="#7a6a44" stroke-width="2" opacity=".7">${Array.from({ length: 90 }, (_, i) => { const x = (i * 131) % 1200, y = 345 + (i * 37) % 200; return `<path d="M${x} ${y} l-4 -14 M${x} ${y} l2 -16 M${x} ${y} l7 -12" fill="none"/>`; }).join("")}</g>
-  <g stroke="#6b5a3a" stroke-width="2" fill="none" opacity=".6"><path d="M60 470 l30 12 l-8 20 l26 8"/><path d="M980 500 l-26 10 l12 18"/><path d="M600 520 l22 -8 l10 16 l24 -6"/></g>
+  <g stroke="#3f8a2e" stroke-width="2" opacity=".75">${Array.from({ length: 90 }, (_, i) => { const x = (i * 131) % 1200, y = 345 + (i * 37) % 200; return `<path d="M${x} ${y} l-4 -14 M${x} ${y} l2 -16 M${x} ${y} l7 -12" fill="none"/>`; }).join("")}</g>
+  <rect y="336" width="1200" height="224" fill="url(#mow)" opacity=".5"/>
   <!-- broken fence -->
   <g fill="#7a6a4a">${[30, 110, 190, 270, 960, 1040, 1120].map((x, i) => `<rect x="${x}" y="${300 + (i % 3) * 3}" width="8" height="${44 - (i % 2) * 8}" transform="rotate(${(i % 3 - 1) * 6} ${x} 340)"/>`).join("")}</g>
   <path d="M34 312 Q72 322 114 314 M114 316 Q150 330 194 320 M964 318 Q1000 330 1044 318" stroke="#555" stroke-width="1.5" fill="none"/>
@@ -605,12 +608,14 @@ function kokScene(m) {
   <!-- trailer -->
   <g transform="rotate(-2 560 390)">
     <ellipse cx="560" cy="398" rx="170" ry="10" fill="#000" opacity=".2"/>
-    <rect x="420" y="296" width="280" height="92" rx="14" fill="#e8dfc4"/><rect x="420" y="344" width="280" height="12" fill="#5e8c8a"/>
-    <path d="M440 300 q8 40 2 80 M560 300 q-6 30 4 80 M650 302 q10 34 2 78" stroke="#a3471f" stroke-width="5" opacity=".35" fill="none"/>
-    <rect x="452" y="310" width="54" height="30" fill="#6c8a96"/><path d="M452 310 l54 30 M506 310 l-54 30" stroke="#8a6a4a" stroke-width="6"/>
-    <rect x="610" y="310" width="62" height="30" fill="#6c8a96"/><path d="M610 312 l22 12 l-6 16" stroke="#e8f2f5" stroke-width="2" fill="none"/>
-    <rect x="530" y="314" width="44" height="74" fill="#c9bd98"/><rect x="528" y="312" width="46" height="74" fill="none" stroke="#7b7b7b" stroke-width="3" transform="rotate(14 528 312)"/>
-    <path d="M440 296 q60 -18 120 -4 q50 -12 100 6 v10 h-220z" fill="#2c6fb7" opacity=".9"/>
+    <rect x="420" y="296" width="280" height="92" rx="14" fill="#f6a5c8"/><rect x="420" y="344" width="280" height="12" fill="#fff"/><rect x="420" y="356" width="280" height="4" fill="#e0609c"/>
+    <path d="M436 300 h248" stroke="#fff" stroke-width="3" opacity=".5"/>
+    ${[452, 610].map(x => `<rect x="${x - 3}" y="307" width="${x === 452 ? 60 : 68}" height="36" rx="3" fill="#fff"/><rect x="${x}" y="310" width="${x === 452 ? 54 : 62}" height="30" fill="#9fd6ea"/>
+      <path d="M${x + (x === 452 ? 27 : 31)} 310 v30 M${x} 325 h${x === 452 ? 54 : 62}" stroke="#fff" stroke-width="3"/><path d="M${x + 6} 316 l12 -4" stroke="#fff" stroke-width="2" opacity=".7"/>
+      <rect x="${x - 6}" y="342" width="${x === 452 ? 66 : 74}" height="8" rx="2" fill="#e0609c"/>${[0, 1, 2, 3].map(i => `<circle cx="${x + 6 + i * (x === 452 ? 14 : 16)}" cy="341" r="3.5" fill="${["#ffd34d", "#fff", "#ff4fa3", "#fff"][i]}"/>`).join("")}`).join("")}
+    <rect x="530" y="314" width="44" height="74" rx="2" fill="#e0609c"/><rect x="536" y="320" width="32" height="24" rx="2" fill="#9fd6ea"/><circle cx="566" cy="354" r="3" fill="#ffd34d"/>
+    <rect x="522" y="386" width="60" height="6" rx="2" fill="#fff"/>
+    <path d="M440 296 q60 -18 120 -4 q50 -12 100 6 v10 h-220z" fill="#fff"/><path d="M440 296 q60 -18 120 -4 q50 -12 100 6 v10 h-220z" fill="url(#awning)"/>
     <g transform="translate(672 268) rotate(-24)"><path d="M0 0 a22 22 0 0 1 40 6 z" fill="#ccc"/><line x1="20" y1="2" x2="20" y2="28" stroke="#888" stroke-width="3"/></g>
     <rect x="512" y="270" width="84" height="6" fill="#8a7a60"/>
     <line x1="555" y1="276" x2="555" y2="292" stroke="#666"/><g style="${hot ? "animation:spin 3s linear infinite;" : ""}transform-origin:555px 302px;transform-box:view-box"><circle cx="555" cy="302" r="11" fill="#c9cfd6"/><path d="M546 296 h18 M544 302 h22 M546 308 h18 M550 292 v20 M555 291 v22 M560 292 v20" stroke="#8a929c" stroke-width="1.5"/></g>
@@ -624,91 +629,50 @@ function kokScene(m) {
   <g transform="translate(110 380)">
     <path d="M0 40 q4 -22 30 -24 l30 -22 h70 l34 22 q30 2 34 24 v14 h-198z" fill="#8f8a5e"/><path d="M66 -2 l22 -16 h40 l24 16z" fill="#4e5a5e"/>
     <circle cx="44" cy="40" r="20" fill="#4a4030"/><circle cx="156" cy="40" r="20" fill="#4a4030"/>
-    <g fill="#a3471f" opacity=".7"><circle cx="20" cy="30" r="6"/><circle cx="120" cy="18" r="8"/><circle cx="176" cy="34" r="5"/></g>
     <g fill="#9a9a94" stroke="#6b6b66" stroke-width="2"><rect x="30" y="52" width="28" height="22"/><rect x="142" y="52" width="28" height="22"/></g>
     <g fill="#222">${[0, 12, 24].map(dy => `<ellipse cx="236" cy="${66 - dy}" rx="26" ry="8"/>`).join("")}</g>
   </g>
-  <!-- busted, empty above-ground pool -->
+  <!-- clean above-ground pool, filled and sparkling -->
   ${(() => {
     const W = 220, rx = 110, ry = 22, H = 58, fy = x => ry * Math.sqrt(Math.max(0, 1 - ((x - rx) / rx) ** 2));
-    const posts = [8, 40, 75, 110, 145, 180, 212].map((x, i) => { const y = fy(x);
-      return `<rect x="${x - 4}" y="${y - 2}" width="8" height="${H + 2}" fill="#d9dde2"${i === 4 ? ` transform="rotate(9 ${x} ${y + H})"` : ""}/><rect x="${x - 6}" y="${y - 5}" width="12" height="6" rx="2" fill="#eef0f2"/>`; }).join("");
+    const posts = [8, 40, 75, 110, 145, 180, 212].map(x => { const y = fy(x);
+      return `<rect x="${x - 4}" y="${y - 2}" width="8" height="${H + 2}" fill="#eef0f2"/><rect x="${x - 6}" y="${y - 5}" width="12" height="6" rx="2" fill="#fff"/>`; }).join("");
     return `<g transform="translate(520 448)">
-      <ellipse cx="${rx}" cy="${H + 4}" rx="${rx + 12}" ry="${ry - 4}" fill="#000" opacity=".2"/>
-      <!-- inside: faded liner, dried muck on the floor -->
-      <ellipse cx="${rx}" cy="0" rx="${rx - 4}" ry="${ry - 3}" fill="#8cbfd6"/>
-      <path d="M8 0 A${rx - 4} ${ry - 3} 0 0 1 ${W - 8} 0" fill="none" stroke="#6b9fb8" stroke-width="10" opacity=".7"/>
-      <ellipse cx="${rx}" cy="7" rx="84" ry="10" fill="#5d6b38"/><ellipse cx="96" cy="8" rx="40" ry="5" fill="#4a5a2a"/>
-      <g fill="#7a5a2a"><ellipse cx="70" cy="6" rx="4" ry="2"/><ellipse cx="140" cy="9" rx="5" ry="2"/><ellipse cx="118" cy="4" rx="3" ry="1.5"/></g>
-      <rect x="150" y="2" width="9" height="5" rx="1" fill="#c9cfd6" transform="rotate(-20 154 4)"/>
-      <!-- outer wall with the corrugated panel look -->
-      <path d="M0 0 V${H} A${rx} ${ry} 0 0 0 ${W} ${H} V0 A${rx} ${ry} 0 0 1 0 0Z" fill="#4f86b0"/>
+      <ellipse cx="${rx}" cy="${H + 4}" rx="${rx + 12}" ry="${ry - 4}" fill="#000" opacity=".15"/>
+      <!-- water -->
+      <ellipse cx="${rx}" cy="0" rx="${rx - 3}" ry="${ry - 2}" fill="url(#kwater)"/>
+      <g stroke="#e8fbff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".85">
+        <path d="M60 -6 q8 -3 16 0" style="animation:wave 2.2s ease-in-out infinite alternate"/>
+        <path d="M120 4 q10 -3 20 0" style="animation:wave 2.6s ease-in-out infinite alternate-reverse"/>
+        <path d="M150 -10 q6 -2 12 0" style="animation:wave 1.9s ease-in-out infinite alternate"/>
+        <path d="M36 6 q8 -3 16 0" style="animation:wave 2.4s ease-in-out infinite alternate-reverse"/></g>
+      <!-- pool float -->
+      <g transform="translate(96 -2)"><ellipse rx="15" ry="6" fill="#ff7ab6"/><ellipse rx="6" ry="2.4" fill="#7fdcf5"/></g>
+      <!-- outer wall -->
+      <path d="M0 0 V${H} A${rx} ${ry} 0 0 0 ${W} ${H} V0 A${rx} ${ry} 0 0 1 0 0Z" fill="#3f8fd0"/>
       <path d="M0 0 V${H} A${rx} ${ry} 0 0 0 ${W} ${H} V0 A${rx} ${ry} 0 0 1 0 0Z" fill="url(#corr)"/>
-      <path d="M0 ${H * .45} A${rx} ${ry} 0 0 0 ${W} ${H * .45}" stroke="#e9edf1" stroke-width="5" fill="none" opacity=".8"/>
-      <!-- caved-in section + rust -->
-      <path d="M128 ${fy(128) + 4} q14 18 2 ${H - 10} q16 -4 34 0 q-16 -20 -4 ${-(H - 14)}z" fill="#2f5d80"/>
-      <path d="M134 ${fy(134) + 10} l10 14 -6 12 10 16" stroke="#1e4058" stroke-width="2.5" fill="none"/>
-      <g fill="#a3471f" opacity=".65"><ellipse cx="30" cy="${fy(30) + 40}" rx="9" ry="5"/><path d="M60 ${fy(60) + 2} v26" stroke="#a3471f" stroke-width="3"/><path d="M192 ${fy(192) + 4} v30" stroke="#a3471f" stroke-width="3"/></g>
+      <path d="M0 ${H * .45} A${rx} ${ry} 0 0 0 ${W} ${H * .45}" stroke="#fff" stroke-width="5" fill="none" opacity=".9"/>
       ${posts}
-      <!-- top rail all the way round, cracked off on the right -->
-      <ellipse cx="${rx}" cy="0" rx="${rx}" ry="${ry}" fill="none" stroke="#eef0f2" stroke-width="6" stroke-dasharray="560 26 400"/>
-      <!-- torn liner flopping over the side -->
-      <path d="M150 ${fy(150) - 2} q10 16 2 30 q8 -2 16 4 q-6 -16 2 -32z" fill="#9fd0e6" stroke="#6b9fb8" stroke-width="1.5"/>
+      <ellipse cx="${rx}" cy="0" rx="${rx}" ry="${ry}" fill="none" stroke="#fff" stroke-width="6"/>
       <!-- A-frame ladder -->
-      <g stroke="#c9cfd6" stroke-width="4" stroke-linecap="round" fill="none"><path d="M-14 ${H + 8} L4 -22 L24 ${H + 2} M-4 ${H + 8} L12 -22"/><path d="M-10 ${H - 8} h14 M-6 ${H - 26} h14 M-2 ${H - 44} h14 M2 -8 h12"/></g>
-      <!-- garden hose + crumpled cover -->
-      <path d="M232 ${H} q20 -6 18 8 q-4 12 -22 8 q-14 -4 -4 -12 q14 -8 26 4" stroke="#2f7a3a" stroke-width="4" fill="none"/>
-      <path d="M-70 ${H + 4} q10 -14 30 -10 q16 -10 26 4 q8 6 -2 12 q-26 6 -54 -6z" fill="#3a4a5a"/>
-      <g fill="#222" style="animation:buzz 1.1s linear infinite"><circle cx="90" cy="-10" r="2"/><circle cx="116" cy="-16" r="2"/></g><g fill="#222" style="animation:buzz 1.4s linear infinite reverse"><circle cx="104" cy="-4" r="2"/></g>
+      <g stroke="#e3e7eb" stroke-width="4" stroke-linecap="round" fill="none"><path d="M-14 ${H + 8} L4 -22 L24 ${H + 2} M-4 ${H + 8} L12 -22"/><path d="M-10 ${H - 8} h14 M-6 ${H - 26} h14 M-2 ${H - 44} h14 M2 -8 h12"/></g>
+      <!-- hose neatly coiled -->
+      <g transform="translate(246 ${H})" fill="none" stroke="#2f7a3a" stroke-width="4"><ellipse rx="14" ry="6"/><ellipse rx="9" ry="3.6"/></g>
     </g>`; })()}
-  <!-- dumpster fire: old football gear and junk -->
+  <!-- clean, empty dumpster -->
   <g transform="translate(752 346) scale(1.3)">
-    <ellipse cx="54" cy="58" rx="66" ry="7" fill="#000" opacity=".25"/>
-    <circle cx="54" cy="-16" r="74" fill="url(#fireglow)"/>
-    <g>${[[24, 0], [58, 1.2], [40, 2.4], [80, 3.1]].map(([x, d]) => `<circle cx="${x}" cy="-60" r="13" fill="#5a5a5a" opacity=".5" style="animation:smoke 4s ${d}s ease-out infinite;transform-box:fill-box;transform-origin:center"/>`).join("")}</g>
-    <path d="M-6 0 L-22 -30 L84 -30 L116 0Z" fill="#244a2e"/><path d="M-22 -30 L84 -30" stroke="#1b3a23" stroke-width="3"/>
-    <g class="flames">
-      <path d="M6 4 q-8 -34 10 -56 q0 24 12 26 q-2 -36 22 -56 q-4 32 12 42 q4 -22 20 -30 q-8 30 8 44 q6 -16 18 -18 q-4 22 4 48z" fill="#ff4f1a" style="animation:flame .7s ease-in-out infinite"/>
-      <path d="M18 4 q-2 -24 10 -38 q0 18 10 18 q0 -26 16 -40 q-2 24 10 30 q4 -14 12 -18 q-4 20 6 32 q4 -6 10 -8 q-2 14 0 24z" fill="#ffb21a" style="animation:flame .55s ease-in-out infinite reverse"/>
-    </g>
-    <!-- goalpost upright sticking out -->
-    <g transform="rotate(-10 60 4)"><path d="M60 4 V-30 M44 -30 H76 M44 -30 V-70 M76 -30 V-70" stroke="#ffd21a" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-      <path d="M44 -70 l0 -4 M76 -70 l0 -4" stroke="#ff4f1a" stroke-width="4.5" stroke-linecap="round"/></g>
-    <!-- shoulder pads -->
-    <g transform="translate(38 -12)"><path d="M0 12 q2 -20 18 -22 q8 0 10 8 q2 -8 10 -8 q16 2 18 22 q-10 -6 -18 -4 l-10 6 -10 -6 q-8 -2 -18 4z" fill="#f2f2f2" stroke="#9aa0a6" stroke-width="2"/>
-      <path d="M18 -6 q10 6 20 0" stroke="#9aa0a6" stroke-width="2" fill="none"/></g>
-    <!-- helmet -->
-    <g transform="translate(-6 -30) rotate(-14)">
-      <path d="M4 30 Q0 2 26 -2 Q50 -4 54 18 L54 30 L40 32 L38 26 L22 30 Z" fill="#c42b2b" stroke="#7a1414" stroke-width="2"/>
-      <path d="M12 2 Q30 -8 46 6" stroke="#fff" stroke-width="5" fill="none"/>
-      <circle cx="30" cy="18" r="4" fill="#7a1414"/>
-      <path d="M50 14 h16 M50 22 h16 M54 30 h12 M58 12 v20 M65 12 v18" stroke="#c9ced4" stroke-width="3" stroke-linecap="round" fill="none"/>
-      <path d="M48 10 q8 -2 10 4" stroke="#c9ced4" stroke-width="3" fill="none"/>
-    </g>
-    <!-- football -->
-    <g transform="translate(86 -14) rotate(-28)"><ellipse rx="22" ry="13" fill="#8b4513" stroke="#5a2a0a" stroke-width="2"/>
-      <path d="M-15 -8 q-3 8 0 16 M15 -8 q3 8 0 16" stroke="#fff" stroke-width="2.5" fill="none"/>
-      <path d="M-8 0 h16 M-5 -4 v8 M-1 -4 v8 M3 -4 v8 M7 -4 v8" stroke="#fff" stroke-width="2"/></g>
-    <!-- orange pylon -->
-    <g transform="translate(-6 -16) rotate(-30)"><path d="M0 18 L8 -8 L16 18z" fill="#ff7a1a"/><rect x="3" y="6" width="10" height="3" fill="#fff"/></g>
-    <!-- the dumpster itself -->
-    <path d="M-2 4 H112 L104 56 H6Z" fill="#2f5d3a"/><path d="M-6 0 H116 V8 H-6Z" fill="#244a2e"/>
-    <path d="M14 14 V48 M38 14 V50 M62 14 V50 M86 14 V48" stroke="#244a2e" stroke-width="3"/>
-    <g fill="#a3471f" opacity=".7"><circle cx="20" cy="40" r="6"/><circle cx="70" cy="46" r="4"/></g>
-    <!-- jersey hanging over the edge -->
-    <g transform="translate(70 -4) rotate(6)"><path d="M0 0 L8 -6 H28 L36 0 L32 8 L28 6 V40 H8 V6 L4 8Z" fill="#fff" stroke="#9aa0a6" stroke-width="1.5"/>
-      <path d="M0 0 L8 -6 L10 2 Z M36 0 L28 -6 L26 2Z" fill="#2c6fb7"/><path d="M8 32 H28" stroke="#2c6fb7" stroke-width="3"/>
-      <text x="18" y="27" text-anchor="middle" font-family="Bungee, sans-serif" font-size="15" fill="#2c6fb7">12</text>
-      <path d="M22 34 q6 4 4 10 q-4 -2 -6 -6z" fill="#3a2a1a" opacity=".55"/></g>
-    <text x="34" y="34" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="10" fill="#e8dfc4" opacity=".85">NO DUMPING</text>
+    <ellipse cx="54" cy="58" rx="66" ry="7" fill="#000" opacity=".18"/>
+    <path d="M-6 0 L-22 -30 L84 -30 L116 0Z" fill="#3c7a4c"/><path d="M-22 -30 L84 -30" stroke="#2f6a3e" stroke-width="3"/>
+    <path d="M2 2 L-8 -24 L78 -24 L104 2Z" fill="#2a5a37" opacity=".5"/>
+    <path d="M-2 4 H112 L104 56 H6Z" fill="#3f8a52"/><path d="M-6 0 H116 V8 H-6Z" fill="#336f44"/>
+    <path d="M14 14 V48 M38 14 V50 M62 14 V50 M86 14 V48" stroke="#336f44" stroke-width="3"/>
+    <path d="M4 10 H106" stroke="#fff" stroke-width="2" opacity=".25"/>
+    <text x="54" y="36" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="10" fill="#f4f1e6" opacity=".9">NO DUMPING</text>
     <g fill="#333"><circle cx="12" cy="58" r="4"/><circle cx="98" cy="58" r="4"/></g>
-    <g fill="#ffb21a">${[[30, 0], [55, .8], [80, 1.5], [42, 2.1]].map(([x, d]) => `<circle cx="${x}" cy="-40" r="2" style="animation:ember 1.8s ${d}s linear infinite;transform-box:fill-box"/>`).join("")}</g>
   </g>
   <!-- flamingo + mailbox -->
   <g transform="translate(372 404)"><path d="M0 0 q-14 -20 4 -30 q20 -6 22 10 q-4 14 -22 12" fill="#ff5fa8"/><path d="M14 -28 q-4 -26 8 -34" stroke="#ff5fa8" stroke-width="5" fill="none"/><circle cx="23" cy="-62" r="6" fill="#ff5fa8"/><path d="M28 -62 l8 4 -6 3z" fill="#222"/><path d="M6 -2 v30 M10 -2 v30" stroke="#333" stroke-width="2"/></g>
   <g transform="translate(1090 452) rotate(8)"><rect x="-3" y="0" width="6" height="56" fill="#6b4a2b"/><rect x="-18" y="-18" width="36" height="20" rx="8" fill="#7a7f86"/><rect x="14" y="-26" width="4" height="12" fill="#c42b2b"/></g>
-  <!-- tumbleweed -->
-  <g style="animation:roll 14s linear infinite;transform-box:fill-box;transform-origin:center"><g transform="translate(0 500)" stroke="#8a7244" stroke-width="2" fill="none"><circle r="18"/><path d="M-16 -6 q16 10 32 0 M-12 10 q12 -18 24 0 M-4 -17 q8 16 4 34"/></g></g>
   ${cold ? `<rect width="1200" height="560" fill="#2a2a30" opacity=".22"/>` : ""}
   </svg>`;
 }

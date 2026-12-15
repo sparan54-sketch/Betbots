@@ -4,7 +4,7 @@
   "name": "Kok Gobler Bot",
   "nickname": "Kok Bot",
   "tagline": "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd.",
-  "style": "Women's college basketball specialist with a hockey habit. Every night: 5 women's college basketball picks plus 2 NHL player shots on goal over/unders. Whenever the New Jersey Devils play he rides with them on the moneyline (the -1.5 puck line if the moneyline is worse than -250), in place of one women's pick. On a thin night the card gets shorter but keeps that 5-to-2 mix; he never fills in with other sports. Contrarian dog hunter: bets from -250 to +250, leans toward plus-money underdogs, fades steam to buy the inflated price, looks for dogs whose record beats the market's view, and presses the bet on a heater.",
+  "style": "Women's college basketball specialist with a hockey habit. Every night: 5 women's college basketball picks plus 2 NHL player shots on goal over/unders. Whenever the New Jersey Devils play he rides with them on the moneyline (the -1.5 puck line if the moneyline is worse than -250), in place of one women's pick. He always posts 7: on a thin women's night he fills the gap with more shots props (then more women's picks, then NHL game lines, and only as a last resort another sport). Contrarian dog hunter: bets from -250 to +250, leans toward plus-money underdogs, fades steam to buy the inflated price, looks for dogs whose record beats the market's view, and presses the bet on a heater.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -2394,6 +2394,175 @@
     "NHL shots odds: fav (-149 to -101)"
    ],
    "reasoning": "Kok Bot has spoken. Volume, darling. Coyle doesn't do shy. BetOnline.ag has Charlie Coyle Over 1.5 shots -108 (51.9% implied, 48.8% no-vig). My number: 49.5% to cash, EV -4.7% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Don't be jealous when it hits."
+  },
+  {
+   "event_id": "401892935",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-16T00:00Z",
+   "matchup": "Tampa Bay Lightning @ Pittsburgh Penguins",
+   "market": "SHOTS",
+   "side": "over",
+   "team": null,
+   "pick": "Jake Guentzel Over 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": -123,
+   "open_price": null,
+   "implied": 0.5516,
+   "fair": 0.5197,
+   "prob": 0.5268,
+   "ev": -0.045,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.612,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/9374d22f89ae34b8218d8c85399c96bf/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/9374d22f89ae34b8218d8c85399c96bf/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:37:41+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Jake Guentzel",
+   "id": "kok-2026-12-15-401892935-SHOTS-over",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:37:35.296571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: NHL player shots",
+    "NHL shots: Over",
+    "NHL shots odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Kok Bot has spoken. Volume, darling. Guentzel doesn't do shy. BetOnline.ag has Jake Guentzel Over 2.5 shots -123 (55.2% implied, 52.0% no-vig). My number: 52.7% to cash, EV -4.5% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
+  },
+  {
+   "event_id": "401892937",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-16T01:00Z",
+   "matchup": "Winnipeg Jets @ St. Louis Blues",
+   "market": "SHOTS",
+   "side": "over",
+   "team": null,
+   "pick": "Robert Thomas Over 1.5 shots",
+   "line": 1.5,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.4918,
+   "prob": 0.4989,
+   "ev": -0.0476,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.612,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/1d03c5fc611756bac357ee659a2bf1ed/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/1d03c5fc611756bac357ee659a2bf1ed/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:37:41+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Robert Thomas",
+   "id": "kok-2026-12-15-401892937-SHOTS-over",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:37:35.296571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: NHL player shots",
+    "NHL shots: Over",
+    "NHL shots odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Okay, gather 'round, darlings. Thomas shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Robert Thomas Over 1.5 shots -110 (52.4% implied, 49.2% no-vig). My number: 49.9% to cash, EV -4.8% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab."
+  },
+  {
+   "event_id": "401892938",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-16T01:00Z",
+   "matchup": "Seattle Kraken @ Nashville Predators",
+   "market": "SHOTS",
+   "side": "over",
+   "team": null,
+   "pick": "Roman Josi Over 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": -125,
+   "open_price": null,
+   "implied": 0.5556,
+   "fair": 0.5215,
+   "prob": 0.5286,
+   "ev": -0.0486,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.612,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/7420ee046067516712007d7236f11e93/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/7420ee046067516712007d7236f11e93/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-15T05:37:41+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Roman Josi",
+   "id": "kok-2026-12-15-401892938-SHOTS-over",
+   "date": "2026-12-15",
+   "made_at": "2026-12-15T05:37:35.296571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: NHL player shots",
+    "NHL shots: Over",
+    "NHL shots odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Pour the ros\u00e9, here's the tea. Josi shoots like he's got a reservation to make. I'm counting every puck. FanDuel has Roman Josi Over 2.5 shots -125 (55.6% implied, 52.1% no-vig). My number: 52.9% to cash, EV -4.9% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
   }
  ],
  "brain": {
@@ -3818,13 +3987,13 @@
    }
   ]
  },
- "updated": "2026-12-15T05:26:45.643254+00:00",
+ "updated": "2026-12-15T05:37:35.296571+00:00",
  "summary": {
   "wins": 13,
   "losses": 24,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
+  "pending": 7,
   "units": -7.31,
   "risked": 39.5,
   "roi": -0.1851,
@@ -4275,7 +4444,7 @@
    "Short card: 3 women's college basketball plays and 1 NHL shots prop available, so it's 3 + 1 (keeping the 5-to-2 mix; no other sports)."
   ],
   "2026-12-15": [
-   "Short card: 2 women's college basketball plays plus the Devils and 4 NHL shots props available, so it's 3 + 1 (keeping the 5-to-2 mix; no other sports)."
+   "Topped up to 7 after the new always-7 rule: the 4 picks posted first, then 3 more NHL shots props. Marty's Joey-vs-Kok call counts the first 4."
   ]
  }
 }

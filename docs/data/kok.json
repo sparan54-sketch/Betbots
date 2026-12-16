@@ -2680,15 +2680,17 @@
    "id": "kok-2026-12-16-401918946-SPREAD-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has North Florida Ospreys +23.5 -126 (55.8% implied, 52.8% no-vig). Records say North Florida Ospreys is undervalued by ~20.2%. My number: 58.9% to cash, EV +5.7% per unit. Memory: record edge plays are 8-18-0, -7.2u (sizing x0.38). Slay or lay, babe."
+   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has North Florida Ospreys +23.5 -126 (55.8% implied, 52.8% no-vig). Records say North Florida Ospreys is undervalued by ~20.2%. My number: 58.9% to cash, EV +5.7% per unit. Memory: record edge plays are 8-18-0, -7.2u (sizing x0.38). Slay or lay, babe.",
+   "final": "North Florida Ospreys 62, Texas Tech Lady Raiders 87",
+   "graded_at": "2026-12-16T22:34:43.144302+00:00"
   },
   {
    "event_id": "401919329",
@@ -2792,15 +2794,17 @@
    "id": "kok-2026-12-16-401911499-SPREAD-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.862,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Tennessee Tech Golden Eagles -12.5 -116 (53.7% implied, 50.0% no-vig). My number: 53.3% to cash, EV -0.8% per unit. Memory: NCAAW plays are 13-23-0, -5.8u (sizing x0.36). Thin board: no true edge here; this is the daily-minimum play, kept small. Serve."
+   "reasoning": "Pour the ros\u00e9, here's the tea. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Tennessee Tech Golden Eagles -12.5 -116 (53.7% implied, 50.0% no-vig). My number: 53.3% to cash, EV -0.8% per unit. Memory: NCAAW plays are 13-23-0, -5.8u (sizing x0.36). Thin board: no true edge here; this is the daily-minimum play, kept small. Serve.",
+   "final": "Tennessee Tech Golden Eagles 69, Gardner-Webb Runnin' Bulldogs 34",
+   "graded_at": "2026-12-16T22:34:43.144302+00:00"
   },
   {
    "event_id": "401892944",
@@ -2869,12 +2873,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.43782,
-   "rec": 0.20965,
-   "dog": -0.05465,
-   "home": -0.14037,
-   "over": 0.06056,
-   "long": 0.07151
+   "move": -0.43784,
+   "rec": 0.17459,
+   "dog": -0.05423,
+   "home": -0.13265,
+   "over": 0.0606,
+   "long": 0.07157
   },
   "segments": {
    "League: NCAAB": {
@@ -2926,20 +2930,20 @@
     "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 26,
+    "n": 27,
     "w": 8,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 29.5,
-    "pl": -7.239
+    "risked": 30.5,
+    "pl": -8.239
    },
    "League: NCAAW": {
-    "n": 36,
-    "w": 13,
-    "l": 23,
+    "n": 38,
+    "w": 14,
+    "l": 24,
     "p": 0,
-    "risked": 38.0,
-    "pl": -5.756
+    "risked": 40.0,
+    "pl": -5.894
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2950,28 +2954,28 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 13,
-    "w": 4,
-    "l": 9,
+    "n": 15,
+    "w": 5,
+    "l": 10,
     "p": 0,
-    "risked": 13.0,
-    "pl": -5.597
+    "risked": 15.0,
+    "pl": -5.735
    },
    "Odds: fav (-149 to -101)": {
-    "n": 14,
-    "w": 6,
-    "l": 8,
+    "n": 16,
+    "w": 7,
+    "l": 9,
     "p": 0,
-    "risked": 14.5,
-    "pl": -2.436
+    "risked": 16.5,
+    "pl": -2.574
    },
    "Signal: no strong signal": {
-    "n": 8,
-    "w": 2,
+    "n": 9,
+    "w": 3,
     "l": 6,
     "p": 0,
-    "risked": 8.5,
-    "pl": -4.244
+    "risked": 9.5,
+    "pl": -3.382
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -3031,6 +3035,85 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Dear diary: Graded 2: 1-1-0, -0.14u. Trusting team records less now (weight +0.210 -> +0.175). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.14,
+      "picks": [
+       {
+        "pick": "North Florida Ospreys +23.5",
+        "price": -126,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "North Florida Ospreys 62, Texas Tech Lady Raiders 87"
+       },
+       {
+        "pick": "Tennessee Tech Golden Eagles -12.5",
+        "price": -116,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.86,
+        "final": "Tennessee Tech Golden Eagles 69, Gardner-Webb Runnin' Bulldogs 34"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2097,
+      "new": 0.1746,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1404,
+      "new": -0.1326,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 3,
+      "l": 6,
+      "p": 0,
+      "pl": -3.38,
+      "before": 0.718,
+      "after": 0.777
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 8,
+      "l": 19,
+      "p": 0,
+      "pl": -8.24,
+      "before": 0.756,
+      "after": 0.733
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 9,
+      "pl": -9.74
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Dear diary: Graded 5: 2-3-0, -1.23u. Trusting home teams less now (weight -0.102 -> -0.140). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
@@ -4442,7 +4525,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 44,
+  "graded": 46,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -4520,20 +4603,31 @@
      "over": 0.06056,
      "long": 0.07151
     }
+   },
+   {
+    "date": "2026-12-16",
+    "w": {
+     "move": -0.43784,
+     "rec": 0.17459,
+     "dog": -0.05423,
+     "home": -0.13265,
+     "over": 0.0606,
+     "long": 0.07157
+    }
    }
   ]
  },
- "updated": "2026-12-16T07:32:19.178601+00:00",
+ "updated": "2026-12-16T22:34:43.144302+00:00",
  "summary": {
-  "wins": 15,
-  "losses": 28,
+  "wins": 16,
+  "losses": 29,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -9.54,
-  "risked": 45.5,
-  "roi": -0.2097,
-  "win_pct": 0.3488
+  "pending": 3,
+  "units": -9.68,
+  "risked": 47.5,
+  "roi": -0.2038,
+  "win_pct": 0.3556
  },
  "preseason": [
   {

@@ -3428,15 +3428,17 @@
    "id": "marty-2026-12-16-duel-2744813456719925250-ML-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: dog (+200 to +399)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Tulpar ML +285 (Match winner, 26.0% implied, 24.6% no-vig). bo3.gg: FORZE Reload (#71, 4-6 last 10, maps 13-12) vs TulpaR (unranked, 7-1 last 8, maps 15-4). Ranks and form make this side better than the price by ~29.5%. My number: 25.4% to cash, EV -2.2% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Tulpar ML +285 (Match winner, 26.0% implied, 24.6% no-vig). bo3.gg: FORZE Reload (#71, 4-6 last 10, maps 13-12) vs TulpaR (unranked, 7-1 last 8, maps 15-4). Ranks and form make this side better than the price by ~29.5%. My number: 25.4% to cash, EV -2.2% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next.",
+   "final": "FORZE Reload 2-0 Tulpar",
+   "graded_at": "2026-12-16T22:34:43.144302+00:00"
   },
   {
    "event_id": "duel-2744807957211439152",
@@ -3518,15 +3520,17 @@
    "id": "marty-2026-12-16-duel-2744807957211439152-ML-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: longshot (+400 to +1000)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Ran the numbers. Twice. This is a pricing bug and I'm reporting it with my wallet. Duel has Coinstep United ML +880 (Match winner, 10.2% implied, 9.8% no-vig). bo3.gg: Alliance (#49, 4-6 last 10, maps 12-14) vs Coinstep (#182, 4-3 last 7, maps 9-7). Ranks and form make this side better than the price by ~35.9%. My number: 9.0% to cash, EV -11.6% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+   "reasoning": "Ran the numbers. Twice. This is a pricing bug and I'm reporting it with my wallet. Duel has Coinstep United ML +880 (Match winner, 10.2% implied, 9.8% no-vig). bo3.gg: Alliance (#49, 4-6 last 10, maps 12-14) vs Coinstep (#182, 4-3 last 7, maps 9-7). Ranks and form make this side better than the price by ~35.9%. My number: 9.0% to cash, EV -11.6% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next.",
+   "final": "Alliance 2-0 Coinstep United",
+   "graded_at": "2026-12-16T22:34:43.144302+00:00"
   },
   {
    "event_id": "duel-2743108375666532382",
@@ -3608,15 +3612,17 @@
    "id": "marty-2026-12-16-duel-2743108375666532382-ML-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: longshot (+400 to +1000)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. This is a pricing bug and I'm reporting it with my wallet. Duel has Lilmix ML +840 (Match winner, 10.6% implied, 10.2% no-vig). bo3.gg: Johnny Speeds (#112, 4-6 last 10, maps 8-14) vs Lilmix (#186, 3-7 last 10, maps 11-16). Ranks and form make this side better than the price by ~34.4%. My number: 9.4% to cash, EV -11.9% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Ez money (it's never ez)."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. This is a pricing bug and I'm reporting it with my wallet. Duel has Lilmix ML +840 (Match winner, 10.6% implied, 10.2% no-vig). bo3.gg: Johnny Speeds (#112, 4-6 last 10, maps 8-14) vs Lilmix (#186, 3-7 last 10, maps 11-16). Ranks and form make this side better than the price by ~34.4%. My number: 9.4% to cash, EV -11.9% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Ez money (it's never ez).",
+   "final": "Johnny Speeds 2-1 Lilmix",
+   "graded_at": "2026-12-16T22:34:43.144302+00:00"
   },
   {
    "event_id": "duel-2744073330825936930",
@@ -3789,29 +3795,29 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.01223,
-   "rec": 0.22611,
-   "dog": -0.15995,
-   "home": -0.06243,
-   "over": -0.02582,
-   "long": -0.17261
+   "move": 0.0122,
+   "rec": 0.20255,
+   "dog": -0.18515,
+   "home": -0.06222,
+   "over": -0.02567,
+   "long": -0.18324
   },
   "segments": {
    "League: CS2": {
-    "n": 21,
+    "n": 24,
     "w": 4,
-    "l": 17,
+    "l": 20,
     "p": 0,
-    "risked": 32.5,
-    "pl": -13.019
+    "risked": 35.5,
+    "pl": -16.019
    },
    "Market: Match winner": {
-    "n": 5,
+    "n": 8,
     "w": 1,
-    "l": 4,
+    "l": 7,
     "p": 0,
-    "risked": 10.0,
-    "pl": -3.7
+    "risked": 13.0,
+    "pl": -6.7
    },
    "Odds: short dog (+100 to +199)": {
     "n": 9,
@@ -3822,20 +3828,20 @@
     "pl": -2.44
    },
    "Signal: form edge (bo3.gg)": {
-    "n": 18,
+    "n": 21,
     "w": 3,
-    "l": 15,
+    "l": 18,
     "p": 0,
-    "risked": 29.5,
-    "pl": -11.64
+    "risked": 32.5,
+    "pl": -14.64
    },
    "Odds: dog (+200 to +399)": {
-    "n": 8,
+    "n": 9,
     "w": 1,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 15.5,
-    "pl": -9.2
+    "risked": 16.5,
+    "pl": -10.2
    },
    "League: NBA": {
     "n": 1,
@@ -3926,12 +3932,12 @@
     "pl": -6.182
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 3,
+    "n": 5,
     "w": 0,
-    "l": 3,
+    "l": 5,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 5.5,
+    "pl": -5.5
    },
    "Market: Map round handicap": {
     "n": 4,
@@ -4007,6 +4013,113 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Patch notes: Graded 3: 0-3-0, -3.00u. Trusting underdogs less now (weight -0.160 -> -0.185). Cold spot: League: CS2 (4-20, -16.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Tulpar ML",
+        "price": 285,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "FORZE Reload 2-0 Tulpar"
+       },
+       {
+        "pick": "Coinstep United ML",
+        "price": 880,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Alliance 2-0 Coinstep United"
+       },
+       {
+        "pick": "Lilmix ML",
+        "price": 840,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Johnny Speeds 2-1 Lilmix"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.16,
+      "new": -0.1852,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team form (bo3.gg ranks + last 10 series)",
+      "old": 0.2261,
+      "new": 0.2026,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.1726,
+      "new": -0.1832,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Match winner",
+      "w": 1,
+      "l": 7,
+      "p": 0,
+      "pl": -6.7,
+      "before": 0.764,
+      "after": 0.651
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -5.5,
+      "before": 0.697,
+      "after": 0.607
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: form edge (bo3.gg)",
+      "w": 3,
+      "l": 18,
+      "p": 0,
+      "pl": -14.64,
+      "before": 0.638,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 4,
+      "l": 20,
+      "pl": -16.02
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Patch notes: Graded 1: 0-1-0, -2.00u. Cold spot: League: CS2 (4-17, -13.0u). Sizing it down.",
@@ -5177,7 +5290,7 @@
     ]
    }
   ],
-  "graded": 31,
+  "graded": 34,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -5248,27 +5361,27 @@
    {
     "date": "2026-12-16",
     "w": {
-     "move": 0.01223,
-     "rec": 0.22611,
-     "dog": -0.15995,
-     "home": -0.06243,
-     "over": -0.02582,
-     "long": -0.17261
+     "move": 0.0122,
+     "rec": 0.20255,
+     "dog": -0.18515,
+     "home": -0.06222,
+     "over": -0.02567,
+     "long": -0.18324
     }
    }
   ]
  },
- "updated": "2026-12-16T07:32:19.178601+00:00",
+ "updated": "2026-12-16T22:34:43.144302+00:00",
  "summary": {
   "wins": 7,
-  "losses": 32,
+  "losses": 35,
   "pushes": 0,
   "voids": 2,
-  "pending": 5,
-  "units": -32.52,
-  "risked": 62.5,
-  "roi": -0.5203,
-  "win_pct": 0.1795
+  "pending": 2,
+  "units": -35.52,
+  "risked": 65.5,
+  "roi": -0.5423,
+  "win_pct": 0.1667
  },
  "preseason": [],
  "season_start": "2026-12-07"

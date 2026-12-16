@@ -421,6 +421,8 @@
   .race .chart-wrap svg text { fill: var(--ink2); opacity: 1; }
   .race .chart-wrap svg text.end { fill: var(--ink); font-weight: 700; }
   .race .tip { background: #232323; border-color: #3a3a3a; }
+  .race .tip.mini { font-size: 10px; padding: 4px 6px; line-height: 1.25; opacity: .94; }
+  .race .tip.mini .r { gap: 4px; }
   .race .tip .r { display: grid; grid-template-columns: 12px auto auto auto; gap: 8px; align-items: center; }
   .race .tip .r b { font-weight: 700; } .race .tip .muted { color: var(--ink2); }
   .race details { margin-top: 8px; font-size: 13px; } .race summary { cursor: pointer; color: var(--ink2); }
@@ -1595,8 +1597,8 @@ function seasonRace(el, bots) {
     hl.innerHTML = keys.map(k => raceMark(RACE[k].shape, x(i), y(val(series[k][i])) + dy(k), 6, color(k), "#191919")).join("");
     const rows = keys.map(k => [k, series[k][i]]).sort((a, b) => val(b[1]) - val(a[1]));
     tip.innerHTML = `<b>${days[i] ? esc(dayLabel(days[i])) : "Season start"}</b>` + rows.map(([k, pt]) => `<div class="r"><svg viewBox="-7 -7 14 14" width="12" height="12">${raceMark(RACE[k].shape, 0, 0, 5, color(k))}</svg><b>${RACE[k].nm}</b><span>${pt.w}-${pt.l}-${pt.p}</span><span class="${cls(pt.u)}">${fmtU(pt.u)}</span></div>`).join("")
-      + (days[i] ? `<div class="muted" style="margin-top:4px">Record W-L-P · units to date</div>` : "");
-    tip.style.display = "block";
+      + (days[i] && !narrow ? `<div class="muted" style="margin-top:4px">Record W-L-P · units to date</div>` : "");
+    tip.classList.toggle("mini", narrow); tip.style.display = "block";
     const r = sv.getBoundingClientRect(), px = x(i) * r.width / W;
     tip.style.left = (px + 12 + tip.offsetWidth > r.width ? Math.max(0, px - 12 - tip.offsetWidth) : px + 12) + "px"; tip.style.top = "8px";
   };
@@ -1605,6 +1607,8 @@ function seasonRace(el, bots) {
   const hide = () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); hl.innerHTML = ""; };
   sv.addEventListener("mousemove", move); sv.addEventListener("touchstart", move, { passive: true }); sv.addEventListener("touchmove", move, { passive: true });
   sv.addEventListener("mouseleave", hide);
+  // on a phone it shows only while a finger is on the chart, so it never sits over the lines
+  sv.addEventListener("touchend", hide); sv.addEventListener("touchcancel", hide);
 }
 
 // ---------------------------------------------------------------- tabs

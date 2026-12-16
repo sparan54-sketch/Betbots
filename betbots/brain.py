@@ -55,7 +55,8 @@ def signal_of(cand):
 
 PLAY_TAGS = {"philly scummer": "Philly Scummer", "kok fade": "Kok Fade", "public fade": "Public Fade",
              "home dog": "Home Dog", "high noon": "High Noon (+500 or longer)"}
-BIG_PLAYS = {"philly grad": "Philly grad", "russian": "Russian hockey", "first basket": "First basket"}
+BIG_PLAYS = {"philly grad": "Philly grad", "russian": "Russian hockey", "first basket": "First basket",
+             "heaviest": "Heaviest player", "lightest": "Lightest on team"}
 
 
 def segment_keys(cand):

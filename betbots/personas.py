@@ -25,7 +25,7 @@ GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and 
 ISRAELI CEO - "The Chairman". Makes no picks of his own. Once every bot has posted, he sits all six at a round table
   and they vote the real picks off their cards (no fallbacks), two at a time, until four are left (see ceo.py).
 
-WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: player props on the heaviest rostered player in each game,
+WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: one prop on the heaviest player and one on the lightest player on a team,
   plus a daily prop on a Philadelphia-college grad, one on a Russian-born NHL player and an NBA first-basket scorer.
   Tops up with the big side (the team with the heavier big man) when props run thin.
 """
@@ -1059,21 +1059,23 @@ class WeLikeBigBoys(Persona):
     slug = "bigboys"
     name = "We Like Big Boys Bot"
     nickname = "The Yokozuna"
-    tagline = ("Sumo-loving props man who bets on the biggest body in the building. Every day he backs a Philly-college "
-               "grad, a Russian hockey player and a first-basket scorer too.")
-    style = ("Player props on the heaviest rostered player: in each NBA, NFL and NHL game he reads, the heaviest player on "
-             "either roster with a prop posted (weights from ESPN rosters). Every day one pick is a prop on a graduate of a "
-             "Philadelphia university (Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel) and one is a prop on a "
-             "Russian-born NHL player, and one is an NBA first-basket scorer (size counts: big men win tips and score at the "
-             "rim). When too few props are priced he tops up with the big side: the team "
+    tagline = ("Sumo-loving props man who bets on the biggest body in the building. Every day: one heaviest player, one "
+               "lightest player on a team, a Philly-college grad, a Russian hockey player and a first-basket scorer.")
+    style = ("Five picks a day, one of each: a prop on the heaviest player in a game (the heaviest player on either ESPN "
+             "roster with a prop posted, in the NBA, NFL and NHL games he reads); a prop on the lightest player on a team "
+             "(of one team's players with a prop posted, the one who weighs least); a prop on a graduate of a "
+             "Philadelphia university (Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel); a prop on a "
+             "Russian-born NHL player; and an NBA first-basket scorer (size counts: big men win tips and score at the "
+             "rim). When one can't be filled he tops up with the big side: the team "
              "whose heaviest player outweighs the other team's. Past those rules he learns from his results like every bot: "
              "how much weight to give size, the Philly grads and the Russians, and which props cash.")
     prior = {"move": 0.05, "rec": 0.05, "dog": 0.0, "home": 0.0, "over": 0.05, "long": 0.0,
              "heavy": 0.2, "philly": 0.1, "russian": 0.1}
     feature_names = {"heavy": "the bigger the better", "philly": "Philly-college grads", "russian": "Russian hockey players"}
-    min_picks, max_picks, max_per_league = 5, 7, 4
+    min_picks, max_picks, max_per_league = 5, 5, 4
     lesson_prefix = "Dojo notes:"
-    TAGS = {"philly grad": "Philly grad", "russian": "Russian hockey", "first basket": "First basket"}
+    TAGS = {"heaviest": "Heaviest player", "lightest": "Lightest on team", "philly grad": "Philly grad",
+            "russian": "Russian hockey", "first basket": "First basket"}
     intros = ["Ladies and gentlemen, the heavyweights have entered the ring.", "Clear the dohyo, the big boys are here.",
               "Weigh-in's done. Here's who tipped the scale.", "Stomp the ring, throw the salt.",
               "Chanko's on the stove and the card's on the board.", "Big bodies, big bets. Let's eat."]
@@ -1086,6 +1088,8 @@ class WeLikeBigBoys(Persona):
              "Somebody said speed kills. Mass also does pretty well."]
 
     def fit(self, c):
+        if c.get("lightest") and not c.get("school") and not c.get("birthplace"):
+            return 1.0   # the little guy: size doesn't count for or against him
         f = 1 + 0.6 * c["features"].get("heavy", 0.0)
         if c.get("heaviest"):
             f *= 1.25
@@ -1100,6 +1104,8 @@ class WeLikeBigBoys(Persona):
             return "first basket"
         if r.get("big_side"):
             return "the big side"
+        if r.get("tag") == "lightest":
+            return "lightest on his team"
         if r.get("heaviest"):
             return "heaviest player"
         return "big boy prop"
@@ -1121,13 +1127,15 @@ class WeLikeBigBoys(Persona):
         if not mine:
             return None
         r = dict(mine[0], tag=tag)   # rows are ranked: his favorite is first
+        r["signal"] = self.signal(r)
         r["forced"] = r["score"] <= 0
         r["units"] = self.stake(r, r["prob"], r["ev"], r["seg_mult"], recent)
         return r
 
     def select(self, cands, brain, recent):
-        """His Philly-grad prop, his Russian hockey prop and his first-basket pick first, then the heaviest player's
-        props, one per game; if that's short of a full card, the big side's game lines top it up."""
+        """Five picks, one of each: his Philly-grad prop, his Russian hockey prop, his first-basket pick, one prop on the
+        heaviest player in a game and one on the lightest player on a team. Any that can't be filled, the big side's
+        game lines top up."""
         rows = self.evaluate(cands, brain)
         prop_rows = [r for r in rows if r["market"] == "PROP" and not r.get("first_basket")]
         specials = []   # (why one is missing goes in the card note: bigboys.special_notes)
@@ -1141,13 +1149,18 @@ class WeLikeBigBoys(Persona):
                            {x["player"] for x in specials}, set())
         if fb:
             specials.append(fb)
-        positive = sum(1 for r in rows if r["score"] > 0)
-        target = max(self.min_picks, min(self.max_picks, positive))
-        main = self._fill([r for r in prop_rows if r.get("heaviest")], recent, specials, capped=False,
-                          target=target)
-        for r in specials + main:
+        # one heaviest player and one lightest player on a team: a different player from the rest, a different game
+        # if there's one to be had
+        for flag, tag in (("heaviest", "heaviest"), ("lightest", "lightest")):
+            players = {x["player"] for x in specials}
+            games = {x["event_id"] for x in specials if not x.get("first_basket")}
+            r = (self._special(prop_rows, flag, tag, recent, players, games)
+                 or self._special(prop_rows, flag, tag, recent, players, set()))
+            if r:
+                specials.append(r)
+        for r in specials:
             r["fallback"] = False
-        chosen = specials + main
+        chosen = specials
         if len(chosen) < self.min_picks:
             extra = self._fill([r for r in rows if r.get("big_side")], recent, chosen, target=self.min_picks)
             for r in extra:
@@ -1157,10 +1170,12 @@ class WeLikeBigBoys(Persona):
         return chosen
 
     def cut(self, ranked, m):
-        """The equal-cards cut always keeps his Philly-grad and Russian picks."""
+        """The equal-cards cut keeps his daily plays ahead of any big-side top-up, in this order: Philly grad, Russian,
+        first basket, heaviest, lightest."""
         if m <= 0:
             return []
-        keep = [r for r in ranked if r.get("tag") in self.TAGS][:m]
+        order = ["philly grad", "russian", "first basket", "heaviest", "lightest"]
+        keep = sorted((r for r in ranked if r.get("tag") in self.TAGS), key=lambda r: order.index(r["tag"]))[:m]
         return keep + [r for r in ranked if r.get("tag") not in self.TAGS][:m - len(keep)]
 
     def flavor(self, r, rnd):
@@ -1179,7 +1194,14 @@ class WeLikeBigBoys(Persona):
             lines.append(rnd.choice([f"First basket: {r['player']}. Big men win the tip and big men live at the rim.",
                                      f"Somebody has to score first tonight. Bet on the one who takes up the most room: "
                                      f"{name}."]))
-        if r.get("weight") and r.get("market") == "PROP":
+        if r.get("tag") == "lightest":
+            lines.append(rnd.choice([f"Even a dojo needs a little guy. {r['player']}, {r['weight']:g} pounds, the "
+                                     f"lightest priced man on the {r.get('player_team') or 'roster'}. I'll allow it once.",
+                                     f"My one small boy of the day: {name} at {r['weight']:g} pounds. Somebody has to "
+                                     f"carry the chanko.",
+                                     f"{r['weight']:g} pounds? That's a snack. But he's the lightest on the "
+                                     f"{r.get('player_team') or 'team'} and the little guy gets one shot a day."]))
+        elif r.get("weight") and r.get("market") == "PROP":
             lines.append(rnd.choice([f"{name} weighs in at {r['weight']:g} pounds" + (", the heaviest man in this game "
                                      f"with a prop on the board." if r.get("heaviest") else "."),
                                      f"{r['weight']:g} pounds of {name}. " + ("Heaviest priced player in the building."
@@ -1197,7 +1219,9 @@ class WeLikeBigBoys(Persona):
         extra = []
         if r.get("weight") and r.get("market") == "PROP":
             extra.append(f"Weigh-in: {r['player']} is listed at {r['weight']:g} lbs on the {r.get('player_team') or 'team'} "
-                         f"roster (ESPN)" + (", the heaviest player with a prop posted in this game." if r.get("heaviest")
+                         f"roster (ESPN)" + (", the lightest player on his team with a prop posted in this game."
+                                             if r.get("tag") == "lightest" else
+                                             ", the heaviest player with a prop posted in this game." if r.get("heaviest")
                                              else "."))
         if r.get("tag") == "philly grad":
             extra.append(f"Philly grad: played college ball at {r['school']} (ESPN roster).")

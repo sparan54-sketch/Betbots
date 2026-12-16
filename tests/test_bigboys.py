@@ -162,7 +162,7 @@ class FirstBasket(unittest.TestCase):
 
 
 class Card(unittest.TestCase):
-    def test_philly_and_russian_first_then_heaviest_one_per_game(self):
+    def test_philly_and_russian_first_then_one_heaviest(self):
         card = BIG.select(cands()[0], st()["brain"], [])
         tags = [r.get("tag") for r in card]
         self.assertEqual(tags[:2], ["philly grad", "russian"])
@@ -170,10 +170,32 @@ class Card(unittest.TestCase):
         self.assertEqual(card[1]["player"], "Ivan Sniper")
         rest = card[2:]
         self.assertNotIn("first basket", tags)   # none priced in this board
-        self.assertEqual({r["player"] for r in rest}, {"Plain Big"})   # games 2 and 3 already carry a special
-        self.assertTrue(all(r["heaviest"] for r in rest))
+        self.assertEqual([r["player"] for r in rest], ["Plain Big"])   # one heaviest; games 2 and 3 carry a special
+        self.assertEqual(rest[0]["tag"], "heaviest")   # and no lightest: Nova Guard, his team's lightest, is taken
         self.assertTrue(all(1 <= r["units"] <= 3 for r in card))
         self.assertIsNone(BIG.last_note)
+
+    def test_one_heaviest_and_one_lightest_on_a_team(self):
+        ROSTERS["A4"].append(P("Tiny Guard", 175, "Arizona"))
+        ROSTERS["A4"].append(P("Mid Wing", 215, "Oregon"))
+        board = dict(BOARD, oa4=odds([("player_points", "Plain Big", 16.5, -110, -110),
+                                      ("player_points", "Tiny Guard", 8.5, -110, -110),
+                                      ("player_assists", "Mid Wing", 3.5, -110, -110),
+                                      ("player_points", "Plain Small", 10.5, -110, -110)]))
+        try:
+            rows, _ = cands(board=board)
+        finally:
+            del ROSTERS["A4"][1:]
+        light = {r["player"] for r in rows if r.get("lightest")}
+        self.assertEqual(light, {"Nova Guard", "Tiny Guard"})   # Plain Small is alone on his team: not tagged
+        card = BIG.select(rows, st()["brain"], [])
+        self.assertEqual([r["tag"] for r in card], ["philly grad", "russian", "heaviest", "lightest"])
+        self.assertEqual(len([r for r in card if r.get("heaviest") and r["tag"] != "philly grad"]), 1)
+        lt = card[3]
+        self.assertEqual((lt["player"], lt["signal"]), ("Tiny Guard", "lightest on his team"))
+        self.assertEqual(B.segment_keys(lt)[0], "Play: Lightest on team")
+        self.assertIn("the lightest player on his team with a prop posted", BIG.reasoning(lt, st()["brain"], "s"))
+        self.assertEqual(BIG.cut(list(reversed(card)), 3)[-1]["tag"], "heaviest")
 
     def test_missing_specials_are_noted(self):
         rows, _ = cands(games=[GAMES[2]])

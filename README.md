@@ -115,11 +115,15 @@ with his own range:
 ### We Like Big Boys Bot, "The Yokozuna" (tab: The Big Boys Dojo)
 
 A sumo-loving props man who bets on the biggest body in the building, at a sumo dojo with a weigh-in scale. Same shared
-rules (5-7 picks, 1u-3u, -175 to +1000, verified prices, equal cards):
+rules (1u-3u, -175 to +1000, verified prices, equal cards). His card is five picks a day, one of each play below:
 
-- **Player props on the heaviest rostered player.** In each NBA, NFL and NHL game he reads, he weighs both teams'
-  ESPN rosters and backs the heaviest player who has a prop posted (a lineman with no prop can't be bet). Markets:
-  NBA points, rebounds and assists; NFL passing, rushing and receiving yards; NHL shots on goal.
+- **One heaviest player.** In each NBA, NFL and NHL game he reads, he weighs both teams' ESPN rosters; the heaviest
+  player who has a prop posted (a lineman with no prop can't be bet) is that game's big boy. He bets one of them a
+  day, his favorite. Markets: NBA points, rebounds and assists; NFL passing, rushing and receiving yards; NHL shots
+  on goal.
+- **One lightest player on a team.** Of one team's players with a prop posted in a game (at least two of them), the
+  one who weighs least. One a day, his favorite, in a different game from his other picks when there's one to be
+  had.
 - **The Philly grad:** every day one pick is a prop on a player who went to college at a Philadelphia university:
   Villanova, Temple, Penn, Saint Joseph's, La Salle or Drexel (from the college on his ESPN roster page; Penn State
   doesn't count). On days no Philly grad plays, or none has a prop priced, the card says so.
@@ -127,8 +131,8 @@ rules (5-7 picks, 1u-3u, -175 to +1000, verified prices, equal cards):
 - **First basket:** every day one pick is an NBA first-basket scorer (FanDuel and DraftKings post the market), his
   favorite of the priced players, so size counts. Always 1u. Graded on the game's first made field goal (free throws
   don't count).
-- The Philly-grad, Russian and first-basket picks are always kept when cards are cut to equal size.
-- **The big side:** if too few props are priced to fill his card, he tops up with a moneyline or spread on the team
+- When cards are cut to equal size he keeps, in order: Philly grad, Russian, first basket, heaviest, lightest.
+- **The big side:** if one of the five can't be filled, he tops up with a moneyline or spread on the team
   whose heaviest rostered player outweighs the other team's.
 - **He learns and grows.** His brain weighs size, the Philly grads and the Russians, and moves those weights toward
   what actually cashes; plays that lose (by play type, prop and price range) get picked less and sized down. His

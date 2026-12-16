@@ -1,9 +1,11 @@
 """We Like Big Boys Bot's player props (see ODDS_POLICY.md).
 
-He loves player props on the heaviest rostered player. Every day:
-  * Heaviest player: in each NBA, NFL or NHL game he reads, the heaviest player on either team's ESPN roster who has a
-    prop posted (a 300-pound lineman with no prop can't be bet, so the heaviest one the books priced). His regular
-    picks come from these.
+He loves player props on the heaviest rostered player. Every day (five picks, one of each):
+  * Heaviest player: one prop on the heaviest player in a game: in each NBA, NFL or NHL game he reads, the heaviest
+    player on either team's ESPN roster who has a prop posted (a 300-pound lineman with no prop can't be bet, so the
+    heaviest one the books priced). One a day, his favorite of those.
+  * Lightest on a team: one prop on the lightest player on a team: of the players on one team with a prop posted in a
+    game (at least two of them), the one who weighs least. One a day, his favorite of those.
   * Philly grad: one pick is a prop on a player who went to college at a Philadelphia university (Villanova, Temple,
     Penn, Saint Joseph's, La Salle or Drexel), from the college on his ESPN roster page. Penn State is not in Philly.
   * Russian hockey: one pick is a prop on a Russian-born NHL player (birthplace country on his ESPN roster page).
@@ -116,7 +118,8 @@ def _order(pool, roster_of):
 def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CREDIT_BUDGET, fetch=None,
                list_events=None, roster_of=None):
     """Every main-line prop side priced today on the players he cares about, each tagged with the player's weight,
-    whether he's the heaviest priced player in his game, his Philly school and his Russian birthplace.
+    whether he's the heaviest priced player in his game or the lightest priced player on his team, his Philly school
+    and his Russian birthplace.
     Returns (candidates, note or None). Never raises."""
     roster_of = roster_of or roster
     ok_time = ok_time or (lambda t: espn.parse_time(t) > now + timedelta(minutes=10))
@@ -187,6 +190,12 @@ def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CRED
             top = max(r["weight"] for r in rows)
             for r in rows:
                 r["heaviest"] = r["weight"] == top
+            for team in {r["player_team"] for r in rows}:   # lightest priced player on each team (two or more priced)
+                mine = [r for r in rows if r["player_team"] == team]
+                if len({r["player"] for r in mine}) >= 2:
+                    low = min(r["weight"] for r in mine)
+                    for r in mine:
+                        r["lightest"] = r["weight"] == low and not r["heaviest"]
         out += rows
     left = altlines.CREDITS["left"]
     print(f"  Big Boys props: read {read} game(s), about {spent} credit(s), {len(out)} prop side(s) in range"

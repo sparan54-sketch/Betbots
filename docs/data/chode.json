@@ -2672,15 +2672,17 @@
    "id": "chode-2026-12-15-401918693-TOTAL-under",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "I've been on this couch since Thursday and here's what I know. KOK FADE. Kok Bot's owner put 1.0u on Over 144.5 -103. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Kalshi has Under 144.5 -148 (59.7% implied, 54.0% no-vig). My number: 51.3% to cash, EV -14.0% per unit. Memory: TOTAL plays are 1-3-0, -3.6u (sizing x0.63). Thin board: no true edge here; this is the daily-minimum play, kept small. *burps* Faded Kok's Over 144.5 -103: my number on it was 48.7%, EV -4.0%."
+   "reasoning": "I've been on this couch since Thursday and here's what I know. KOK FADE. Kok Bot's owner put 1.0u on Over 144.5 -103. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Kalshi has Under 144.5 -148 (59.7% implied, 54.0% no-vig). My number: 51.3% to cash, EV -14.0% per unit. Memory: TOTAL plays are 1-3-0, -3.6u (sizing x0.63). Thin board: no true edge here; this is the daily-minimum play, kept small. *burps* Faded Kok's Over 144.5 -103: my number on it was 48.7%, EV -4.0%.",
+   "final": "Charleston Cougars 66, Georgia Southern Eagles 79",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401910116",
@@ -2803,15 +2805,17 @@
    "id": "chode-2026-12-15-401874403-ML-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAF",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: sharp money"
    ],
-   "reasoning": "*belly scratch* The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ has Kennesaw State Owls ML +163 (38.0% implied, 36.5% no-vig). Opened +205; market has shifted 4.9% toward this side. Records say Kennesaw State Owls is undervalued by ~8.5%. My number: 43.5% to cash, EV +14.3% per unit. Memory: short dog (+100 to +199) plays are 5-9-0, -5.7u (sizing x0.42). Back to the game. Public split: 13% of tickets, 36% of the money on this side (Action Network)."
+   "reasoning": "*belly scratch* The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ has Kennesaw State Owls ML +163 (38.0% implied, 36.5% no-vig). Opened +205; market has shifted 4.9% toward this side. Records say Kennesaw State Owls is undervalued by ~8.5%. My number: 43.5% to cash, EV +14.3% per unit. Memory: short dog (+100 to +199) plays are 5-9-0, -5.7u (sizing x0.42). Back to the game. Public split: 13% of tickets, 36% of the money on this side (Action Network).",
+   "final": "Kennesaw State Owls 23, Tulsa Golden Hurricane 29",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401874404",
@@ -2882,30 +2886,30 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.32532,
-   "rec": -0.04571,
-   "dog": -0.13177,
-   "home": 0.07359,
-   "over": 0.11593,
-   "long": -0.23455,
-   "sharp": 0.37663
+   "move": 0.31298,
+   "rec": -0.05658,
+   "dog": -0.15751,
+   "home": 0.09947,
+   "over": 0.14643,
+   "long": -0.23447,
+   "sharp": 0.32742
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 7,
+    "n": 8,
     "w": 3,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 11.0,
-    "pl": -1.462
+    "risked": 12.5,
+    "pl": -2.962
    },
    "League: NCAAW": {
-    "n": 7,
+    "n": 8,
     "w": 3,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 11.0,
-    "pl": -1.462
+    "risked": 12.5,
+    "pl": -2.962
    },
    "Market: SPREAD": {
     "n": 16,
@@ -2916,12 +2920,12 @@
     "pl": -7.726
    },
    "Odds: fav (-149 to -101)": {
-    "n": 17,
+    "n": 18,
     "w": 9,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 26.0,
-    "pl": -0.759
+    "risked": 27.5,
+    "pl": -2.259
    },
    "League: NCAAB": {
     "n": 11,
@@ -2932,28 +2936,28 @@
     "pl": -11.664
    },
    "Market: ML": {
-    "n": 17,
+    "n": 18,
     "w": 7,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 29.0,
-    "pl": -5.69
+    "risked": 30.5,
+    "pl": -7.19
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 14,
+    "n": 15,
     "w": 5,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 25.5,
-    "pl": -5.74
+    "risked": 27.0,
+    "pl": -7.24
    },
    "Signal: sharp money": {
-    "n": 10,
+    "n": 11,
     "w": 4,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 19.5,
-    "pl": -4.827
+    "risked": 21.0,
+    "pl": -6.327
    },
    "Play: Public Fade": {
     "n": 7,
@@ -2964,12 +2968,12 @@
     "pl": -10.5
    },
    "Market: TOTAL": {
-    "n": 4,
+    "n": 5,
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 5.5,
-    "pl": -3.583
+    "risked": 7.0,
+    "pl": -5.083
    },
    "Odds: dog (+200 to +399)": {
     "n": 1,
@@ -3050,9 +3054,173 @@
     "p": 0,
     "risked": 1.5,
     "pl": -1.5
+   },
+   "League: NCAAF": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Chode notes: Graded 2: 0-2-0, -3.00u. Trusting sharp money (money % vs tickets %) less now (weight +0.377 -> +0.327). Cold spot: League: NCAAB (2-9, -11.7u). Sizing it down. Hot spot: Play: Philly Scummer (4-1, +4.6u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Under 144.5",
+        "price": -148,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Charleston Cougars 66, Georgia Southern Eagles 79"
+       },
+       {
+        "pick": "Kennesaw State Owls ML",
+        "price": 163,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Kennesaw State Owls 23, Tulsa Golden Hurricane 29"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.3766,
+      "new": 0.3274,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1159,
+      "new": 0.1464,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0736,
+      "new": 0.0995,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1318,
+      "new": -0.1575,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3253,
+      "new": 0.313,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0457,
+      "new": -0.0566,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "before": 1.0,
+      "after": 0.837
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Kok Fade",
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "pl": -2.96,
+      "before": 0.903,
+      "after": 0.824
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "pl": -2.96,
+      "before": 0.903,
+      "after": 0.824
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -5.08,
+      "before": 0.721,
+      "after": 0.652
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 9,
+      "l": 9,
+      "p": 0,
+      "pl": -2.26,
+      "before": 0.969,
+      "after": 0.913
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 9,
+      "pl": -11.66
+     },
+     {
+      "kind": "hot",
+      "key": "Play: Philly Scummer",
+      "w": 4,
+      "l": 1,
+      "pl": 4.56
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Chode notes: Graded 4: 2-2-0, +0.36u. Trusting home teams more now (weight +0.036 -> +0.074). Cold spot: League: NCAAB (2-9, -11.7u). Sizing it down. Hot spot: Play: Philly Scummer (4-1, +4.6u). Leaning in.",
@@ -4305,7 +4473,7 @@
     ]
    }
   ],
-  "graded": 37,
+  "graded": 39,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -4370,28 +4538,28 @@
    {
     "date": "2026-12-15",
     "w": {
-     "move": 0.32532,
-     "rec": -0.04571,
-     "dog": -0.13177,
-     "home": 0.07359,
-     "over": 0.11593,
-     "long": -0.23455,
-     "sharp": 0.37663
+     "move": 0.31298,
+     "rec": -0.05658,
+     "dog": -0.15751,
+     "home": 0.09947,
+     "over": 0.14643,
+     "long": -0.23447,
+     "sharp": 0.32742
     }
    }
   ]
  },
- "updated": "2026-12-15T19:15:21.450143+00:00",
+ "updated": "2026-12-16T04:03:29.682862+00:00",
  "summary": {
   "wins": 14,
-  "losses": 23,
+  "losses": 25,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -17.0,
-  "risked": 62.0,
-  "roi": -0.2742,
-  "win_pct": 0.3784
+  "pending": 2,
+  "units": -20.0,
+  "risked": 65.0,
+  "roi": -0.3077,
+  "win_pct": 0.359
  },
  "preseason": [],
  "season_start": "2026-12-07"

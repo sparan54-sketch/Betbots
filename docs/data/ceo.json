@@ -68,8 +68,8 @@
    "id": "ceo-2026-12-15-1-401918939-ML-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T17:54:21.477536+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "round": 16,
@@ -138,7 +138,9 @@
      }
     }
    },
-   "reasoning": "Nobody leaves this room until we agree. From Gunnin's card: Kalshi has Montana Lady Griz ML +2243. Every bot ranked all 30 picks on the table with its own model: Big Boys #3, Kok #5, Marty #6, Gunnin' #7, Joey #8, Chode #16. Agreed in round 16; last to sign was Chode, who had it #16. Pushed for it: Big Boys. On board: Joey, Kok, Marty, Gunnin'. Opposed: Chode. Last to sign: Chode (#16: 3.2% to hit vs the market's 4.3%, EV -25.5%; marks it down for the long price; his ML bets are 7-10, -5.7u; too swingy for his sizing math). Everything he liked more was blocked by someone else, so he came around in round 16. 6 of 6 signed. Ship it."
+   "reasoning": "Nobody leaves this room until we agree. From Gunnin's card: Kalshi has Montana Lady Griz ML +2243. Every bot ranked all 30 picks on the table with its own model: Big Boys #3, Kok #5, Marty #6, Gunnin' #7, Joey #8, Chode #16. Agreed in round 16; last to sign was Chode, who had it #16. Pushed for it: Big Boys. On board: Joey, Kok, Marty, Gunnin'. Opposed: Chode. Last to sign: Chode (#16: 3.2% to hit vs the market's 4.3%, EV -25.5%; marks it down for the long price; his ML bets are 7-10, -5.7u; too swingy for his sizing math). Everything he liked more was blocked by someone else, so he came around in round 16. 6 of 6 signed. Ship it.",
+   "final": "Montana Lady Griz 46, Utah Utes 86",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401920802",
@@ -199,8 +201,8 @@
    "id": "ceo-2026-12-15-2-401920802-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T17:54:21.477536+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.935,
    "units": 1.0,
    "ceo": {
     "round": 20,
@@ -269,7 +271,9 @@
      }
     }
    },
-   "reasoning": "One agenda item: the four best picks. From Joey's card: bet365 NJ has Middle Tennessee Blue Raiders +22.5 -107. Every bot ranked all 30 picks on the table with its own model: Joey #1, Marty #4, Kok #9, Gunnin' #11, Big Boys #11, Chode #20. Agreed in round 20; last to sign was Chode, who had it #20. Pushed for it: Joey. On board: Marty. Hesitant: Kok, Chode, Gunnin', Big Boys. Last to sign: Chode (#20: 48.8% to hit vs the market's 51.7%, EV -5.7%; likes the line movement; his NCAAB bets are 2-9, -11.7u). Everything he liked more was blocked by someone else, so he came around in round 20. 6 of 6 signed. Signed by all six."
+   "reasoning": "One agenda item: the four best picks. From Joey's card: bet365 NJ has Middle Tennessee Blue Raiders +22.5 -107. Every bot ranked all 30 picks on the table with its own model: Joey #1, Marty #4, Kok #9, Gunnin' #11, Big Boys #11, Chode #20. Agreed in round 20; last to sign was Chode, who had it #20. Pushed for it: Joey. On board: Marty. Hesitant: Kok, Chode, Gunnin', Big Boys. Last to sign: Chode (#20: 48.8% to hit vs the market's 51.7%, EV -5.7%; likes the line movement; his NCAAB bets are 2-9, -11.7u). Everything he liked more was blocked by someone else, so he came around in round 20. 6 of 6 signed. Signed by all six.",
+   "final": "Middle Tennessee Blue Raiders 87, Auburn Tigers 64",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401910116",
@@ -459,8 +463,8 @@
    "id": "ceo-2026-12-15-4-401892936-SHOTS-over",
    "date": "2026-12-15",
    "made_at": "2026-12-15T17:54:21.477536+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "round": 20,
@@ -529,7 +533,9 @@
      }
     }
    },
-   "reasoning": "Nobody leaves this room until we agree. From Kok's card: BetOnline.ag has Charlie Coyle Over 1.5 shots -108. Every bot ranked all 30 picks on the table with its own model: Chode #5, Marty #14, Kok #15, Joey #18, Big Boys #19, Gunnin' #20. Agreed in round 20; last to sign was Gunnin', who had it #20. On board: Chode. Hesitant: Joey, Kok, Marty, Gunnin', Big Boys. Last to sign: Gunnin' (#20: 48.8% to hit vs the market's 51.9%, EV -6.1%). Everything he liked more was blocked by someone else, so he came around in round 20. 6 of 6 signed. Good meeting, everyone."
+   "reasoning": "Nobody leaves this room until we agree. From Kok's card: BetOnline.ag has Charlie Coyle Over 1.5 shots -108. Every bot ranked all 30 picks on the table with its own model: Chode #5, Marty #14, Kok #15, Joey #18, Big Boys #19, Gunnin' #20. Agreed in round 20; last to sign was Gunnin', who had it #20. On board: Chode. Hesitant: Joey, Kok, Marty, Gunnin', Big Boys. Last to sign: Gunnin' (#20: 48.8% to hit vs the market's 51.9%, EV -6.1%). Everything he liked more was blocked by someone else, so he came around in round 20. 6 of 6 signed. Good meeting, everyone.",
+   "final": "Charlie Coyle: 1 shots on goal",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   }
  ],
  "brain": {
@@ -542,17 +548,259 @@
    "long": 0.0
   },
   "weights": {
-   "move": 0.0,
-   "rec": 0.0,
-   "dog": 0.0,
-   "home": 0.0,
+   "move": 0.00911,
+   "rec": 0.0276,
+   "dog": -0.0027,
+   "home": -0.02765,
    "over": 0.0,
-   "long": 0.0
+   "long": -0.0027
   },
-  "segments": {},
-  "lessons": [],
-  "graded": 0,
-  "weight_history": []
+  "segments": {
+   "Market: NHL player shots": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "NHL shots: Over": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "NHL shots odds: fav (-149 to -101)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "League: NCAAB": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.935
+   },
+   "Market: SPREAD": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.935
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.935
+   },
+   "Signal: steam (line moved our way)": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.935
+   },
+   "League: NCAAW": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Market: ML": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Odds: moonshot (+1001 and up)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Signal: too obvious": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   }
+  },
+  "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Board minutes: Graded 3: 1-2-0, -1.06u. Trusting home teams less now (weight +0.000 -> -0.028).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.06,
+      "picks": [
+       {
+        "pick": "Montana Lady Griz ML",
+        "price": 2243,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Montana Lady Griz 46, Utah Utes 86"
+       },
+       {
+        "pick": "Middle Tennessee Blue Raiders +22.5",
+        "price": -107,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Middle Tennessee Blue Raiders 87, Auburn Tigers 64"
+       },
+       {
+        "pick": "Charlie Coyle Over 1.5 shots",
+        "price": -108,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Charlie Coyle: 1 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0,
+      "new": -0.0277,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0,
+      "new": 0.0276,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0,
+      "new": 0.0091,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0,
+      "new": -0.0027,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0,
+      "new": -0.0027,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.94,
+      "before": 1.0,
+      "after": 1.122
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.94,
+      "before": 1.0,
+      "after": 1.122
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.94,
+      "before": 1.0,
+      "after": 1.122
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.94,
+      "before": 1.0,
+      "after": 1.122
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     }
+    ]
+   }
+  ],
+  "graded": 2,
+  "weight_history": [
+   {
+    "date": "2026-12-15",
+    "w": {
+     "move": 0.00911,
+     "rec": 0.0276,
+     "dog": -0.0027,
+     "home": -0.02765,
+     "over": 0.0,
+     "long": -0.0027
+    }
+   }
+  ]
  },
  "meetings": {
   "2026-12-15": {
@@ -780,17 +1028,17 @@
    ]
   }
  },
- "updated": "2026-12-15T19:15:21.450143+00:00",
+ "updated": "2026-12-16T04:03:29.682862+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 0,
-  "losses": 0,
+  "wins": 1,
+  "losses": 2,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "pending": 1,
+  "units": -1.06,
+  "risked": 3.0,
+  "roi": -0.3533,
+  "win_pct": 0.3333
  }
 }

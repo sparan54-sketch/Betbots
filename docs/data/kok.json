@@ -2217,15 +2217,17 @@
    "id": "kok-2026-12-15-401892934-ML-home",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: heavy fav (-250 to -176)",
     "Signal: record edge"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. It's a Devils night, darling, and in this trailer we wear red and black. DraftKings has New Jersey Devils ML -225 (69.2% implied, 66.4% no-vig). Opened -205; market has shifted 1.9% toward this side. Records say New Jersey Devils is undervalued by ~6.9%. My number: 64.8% to cash, EV -6.5% per unit. Memory: ML plays are 9-17-0, -7.7u (sizing x0.66). Don't be jealous when it hits."
+   "reasoning": "Pour the ros\u00e9, here's the tea. It's a Devils night, darling, and in this trailer we wear red and black. DraftKings has New Jersey Devils ML -225 (69.2% implied, 66.4% no-vig). Opened -205; market has shifted 1.9% toward this side. Records say New Jersey Devils is undervalued by ~6.9%. My number: 64.8% to cash, EV -6.5% per unit. Memory: ML plays are 9-17-0, -7.7u (sizing x0.66). Don't be jealous when it hits.",
+   "final": "New York Rangers 3, New Jersey Devils 2",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401918693",
@@ -2273,15 +2275,17 @@
    "id": "kok-2026-12-15-401918693-TOTAL-over",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.971,
    "segments": [
     "League: NCAAW",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Hunty, listen. I like my games like my brunches: high scoring and over the limit. Kalshi has Over 144.5 -103 (50.7% implied, 46.0% no-vig). My number: 46.7% to cash, EV -8.1% per unit. Memory: NCAAW plays are 12-22-0, -5.7u (sizing x0.37). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
+   "reasoning": "Hunty, listen. I like my games like my brunches: high scoring and over the limit. Kalshi has Over 144.5 -103 (50.7% implied, 46.0% no-vig). My number: 46.7% to cash, EV -8.1% per unit. Memory: NCAAW plays are 12-22-0, -5.7u (sizing x0.37). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses.",
+   "final": "Charleston Cougars 66, Georgia Southern Eagles 79",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401915601",
@@ -2388,14 +2392,16 @@
    "id": "kok-2026-12-15-401892936-SHOTS-over",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Kok Bot has spoken. Volume, darling. Coyle doesn't do shy. BetOnline.ag has Charlie Coyle Over 1.5 shots -108 (51.9% implied, 48.8% no-vig). My number: 49.5% to cash, EV -4.7% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Don't be jealous when it hits."
+   "reasoning": "Kok Bot has spoken. Volume, darling. Coyle doesn't do shy. BetOnline.ag has Charlie Coyle Over 1.5 shots -108 (51.9% implied, 48.8% no-vig). My number: 49.5% to cash, EV -4.7% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Don't be jealous when it hits.",
+   "final": "Charlie Coyle: 1 shots on goal",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401892935",
@@ -2444,14 +2450,16 @@
    "id": "kok-2026-12-15-401892935-SHOTS-over",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:37:35.296571+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Kok Bot has spoken. Volume, darling. Guentzel doesn't do shy. BetOnline.ag has Jake Guentzel Over 2.5 shots -123 (55.2% implied, 52.0% no-vig). My number: 52.7% to cash, EV -4.5% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
+   "reasoning": "Kok Bot has spoken. Volume, darling. Guentzel doesn't do shy. BetOnline.ag has Jake Guentzel Over 2.5 shots -123 (55.2% implied, 52.0% no-vig). My number: 52.7% to cash, EV -4.5% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses.",
+   "final": "Jake Guentzel: 2 shots on goal",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401892937",
@@ -2500,14 +2508,16 @@
    "id": "kok-2026-12-15-401892937-SHOTS-over",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:37:35.296571+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Okay, gather 'round, darlings. Thomas shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Robert Thomas Over 1.5 shots -110 (52.4% implied, 49.2% no-vig). My number: 49.9% to cash, EV -4.8% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab."
+   "reasoning": "Okay, gather 'round, darlings. Thomas shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Robert Thomas Over 1.5 shots -110 (52.4% implied, 49.2% no-vig). My number: 49.9% to cash, EV -4.8% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab.",
+   "final": "Robert Thomas did not play (void)",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401892938",
@@ -2557,14 +2567,16 @@
    "id": "kok-2026-12-15-401892938-SHOTS-over",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:37:35.296571+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.8,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. Josi shoots like he's got a reservation to make. I'm counting every puck. FanDuel has Roman Josi Over 2.5 shots -125 (55.6% implied, 52.1% no-vig). My number: 52.9% to cash, EV -4.9% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
+   "reasoning": "Pour the ros\u00e9, here's the tea. Josi shoots like he's got a reservation to make. I'm counting every puck. FanDuel has Roman Josi Over 2.5 shots -125 (55.6% implied, 52.1% no-vig). My number: 52.9% to cash, EV -4.9% per unit. Memory: NHL player shots plays are 1-2-0, -1.6u (sizing x0.61). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses.",
+   "final": "Roman Josi: 5 shots on goal",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   }
  ],
  "brain": {
@@ -2577,12 +2589,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.43051,
-   "rec": 0.22227,
-   "dog": -0.05507,
-   "home": -0.10209,
-   "over": 0.02847,
-   "long": 0.07145
+   "move": -0.43782,
+   "rec": 0.20965,
+   "dog": -0.05465,
+   "home": -0.14037,
+   "over": 0.06056,
+   "long": 0.07151
   },
   "segments": {
    "League: NCAAB": {
@@ -2594,12 +2606,12 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 27,
+    "n": 28,
     "w": 9,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 35.5,
-    "pl": -8.655
+    "risked": 36.5,
+    "pl": -9.655
    },
    "Odds: short dog (+100 to +199)": {
     "n": 14,
@@ -2634,20 +2646,20 @@
     "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 25,
+    "n": 26,
     "w": 8,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "risked": 28.5,
-    "pl": -6.239
+    "risked": 29.5,
+    "pl": -7.239
    },
    "League: NCAAW": {
-    "n": 35,
-    "w": 12,
+    "n": 36,
+    "w": 13,
     "l": 23,
     "p": 0,
-    "risked": 37.0,
-    "pl": -6.727
+    "risked": 38.0,
+    "pl": -5.756
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2666,20 +2678,20 @@
     "pl": -5.597
    },
    "Odds: fav (-149 to -101)": {
-    "n": 13,
-    "w": 5,
+    "n": 14,
+    "w": 6,
     "l": 8,
     "p": 0,
-    "risked": 13.5,
-    "pl": -3.407
+    "risked": 14.5,
+    "pl": -2.436
    },
    "Signal: no strong signal": {
-    "n": 7,
-    "w": 1,
+    "n": 8,
+    "w": 2,
     "l": 6,
     "p": 0,
-    "risked": 7.5,
-    "pl": -5.215
+    "risked": 8.5,
+    "pl": -4.244
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -2690,47 +2702,208 @@
     "pl": -2.0
    },
    "Market: TOTAL": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": -1.029
    },
    "Market: NHL player shots": {
-    "n": 3,
-    "w": 1,
-    "l": 2,
+    "n": 6,
+    "w": 2,
+    "l": 4,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.583
+    "risked": 6.5,
+    "pl": -2.783
    },
    "NHL shots: Over": {
-    "n": 3,
-    "w": 1,
-    "l": 2,
+    "n": 6,
+    "w": 2,
+    "l": 4,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.583
+    "risked": 6.5,
+    "pl": -2.783
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 3,
-    "w": 1,
-    "l": 2,
+    "n": 6,
+    "w": 2,
+    "l": 4,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.583
+    "risked": 6.5,
+    "pl": -2.783
    },
    "Odds: heavy fav (-250 to -176)": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 1.5,
-    "pl": 0.785
+    "risked": 2.5,
+    "pl": -0.215
+   },
+   "League: NHL": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Dear diary: Graded 5: 2-3-0, -1.23u. Trusting home teams less now (weight -0.102 -> -0.140). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.23,
+      "picks": [
+       {
+        "pick": "New Jersey Devils ML",
+        "price": -225,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "New York Rangers 3, New Jersey Devils 2"
+       },
+       {
+        "pick": "Over 144.5",
+        "price": -103,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.97,
+        "final": "Charleston Cougars 66, Georgia Southern Eagles 79"
+       },
+       {
+        "pick": "Charlie Coyle Over 1.5 shots",
+        "price": -108,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Charlie Coyle: 1 shots on goal"
+       },
+       {
+        "pick": "Jake Guentzel Over 2.5 shots",
+        "price": -123,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Jake Guentzel: 2 shots on goal"
+       },
+       {
+        "pick": "Roman Josi Over 2.5 shots",
+        "price": -125,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.8,
+        "final": "Roman Josi: 5 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1021,
+      "new": -0.1404,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0285,
+      "new": 0.0606,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2223,
+      "new": 0.2097,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.4305,
+      "new": -0.4378,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: heavy fav (-250 to -176)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.21,
+      "before": 1.098,
+      "after": 0.977
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.03,
+      "before": 0.796,
+      "after": 0.896
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -4.24,
+      "before": 0.652,
+      "after": 0.718
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": -2.78,
+      "before": 0.849,
+      "after": 0.786
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 9,
+      "pl": -9.74
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight -0.068 -> -0.102). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
@@ -3989,7 +4162,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 42,
+  "graded": 44,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -4060,27 +4233,27 @@
    {
     "date": "2026-12-15",
     "w": {
-     "move": -0.43051,
-     "rec": 0.22227,
-     "dog": -0.05507,
-     "home": -0.10209,
-     "over": 0.02847,
-     "long": 0.07145
+     "move": -0.43782,
+     "rec": 0.20965,
+     "dog": -0.05465,
+     "home": -0.14037,
+     "over": 0.06056,
+     "long": 0.07151
     }
    }
   ]
  },
- "updated": "2026-12-15T19:15:21.450143+00:00",
+ "updated": "2026-12-16T04:03:29.682862+00:00",
  "summary": {
-  "wins": 13,
-  "losses": 25,
+  "wins": 15,
+  "losses": 28,
   "pushes": 0,
-  "voids": 0,
-  "pending": 6,
-  "units": -8.31,
-  "risked": 40.5,
-  "roi": -0.2052,
-  "win_pct": 0.3421
+  "voids": 1,
+  "pending": 0,
+  "units": -9.54,
+  "risked": 45.5,
+  "roi": -0.2097,
+  "win_pct": 0.3488
  },
  "preseason": [
   {

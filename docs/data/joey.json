@@ -2990,22 +2990,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "win",
+     "pl": 1.415
     },
     "why_original": "I made some calls this morning. We don't chase longshots. We collect. DraftKings has UT Rio Grande Valley Vaqueros +12.5 -106 (51.5% implied, 49.1% no-vig). This thing opened +11.5 -111. Since then the market's moved 3.0% away from us. Win-loss books have UT Rio Grande Valley Vaqueros undervalued by roughly 22.4%. The family's number: 55.7% to cash, +8.3% per unit in expectation. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.80). Now get outta here."
    },
    "id": "joey-2026-12-15-401911192-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "I made some calls this morning. We don't chase longshots. We collect. DraftKings has UT Rio Grande Valley Vaqueros +12.5 -106 (51.5% implied, 49.1% no-vig). This thing opened +11.5 -111. Since then the market's moved 3.0% away from us. Win-loss books have UT Rio Grande Valley Vaqueros undervalued by roughly 22.4%. The family's number: 55.7% to cash, +8.3% per unit in expectation. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.80). Now get outta here. Alt-line trial: moved off UT Rio Grande Valley Vaqueros +12.5 -106 (DraftKings) to UT Rio Grande Valley Vaqueros +7.5 +205 at Bovada, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+   "reasoning": "I made some calls this morning. We don't chase longshots. We collect. DraftKings has UT Rio Grande Valley Vaqueros +12.5 -106 (51.5% implied, 49.1% no-vig). This thing opened +11.5 -111. Since then the market's moved 3.0% away from us. Win-loss books have UT Rio Grande Valley Vaqueros undervalued by roughly 22.4%. The family's number: 55.7% to cash, +8.3% per unit in expectation. Memory: SPREAD plays are 14-17-0, -6.8u (sizing x0.80). Now get outta here. Alt-line trial: moved off UT Rio Grande Valley Vaqueros +12.5 -106 (DraftKings) to UT Rio Grande Valley Vaqueros +7.5 +205 at Bovada, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside.",
+   "final": "UT Rio Grande Valley Vaqueros 55, Dayton Flyers 67",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401874404",
@@ -3167,22 +3171,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: record edge"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "Somebody get the door. Boring wins pay for the house. DraftKings is dealin' Stony Brook Seawolves +20.5 -115. Implied 53.5%; take the vig out and it's 51.1%. Records say Stony Brook Seawolves is undervalued by ~27.0%. Bottom line: 58.2% to cash, EV +8.8% per unit. The ledger on SPREAD plays reads 14-17-0, -6.8u; sizing x0.53. We collect Sunday."
    },
    "id": "joey-2026-12-15-401916322-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Somebody get the door. Boring wins pay for the house. DraftKings is dealin' Stony Brook Seawolves +20.5 -115. Implied 53.5%; take the vig out and it's 51.1%. Records say Stony Brook Seawolves is undervalued by ~27.0%. Bottom line: 58.2% to cash, EV +8.8% per unit. The ledger on SPREAD plays reads 14-17-0, -6.8u; sizing x0.53. We collect Sunday. For the trial we moved off Stony Brook Seawolves +20.5 -115 (DraftKings) to Stony Brook Seawolves +14.5 +205 at Bovada: first alt at +200 or better. Same 1.5u stake; the original stays on the books."
+   "reasoning": "Somebody get the door. Boring wins pay for the house. DraftKings is dealin' Stony Brook Seawolves +20.5 -115. Implied 53.5%; take the vig out and it's 51.1%. Records say Stony Brook Seawolves is undervalued by ~27.0%. Bottom line: 58.2% to cash, EV +8.8% per unit. The ledger on SPREAD plays reads 14-17-0, -6.8u; sizing x0.53. We collect Sunday. For the trial we moved off Stony Brook Seawolves +20.5 -115 (DraftKings) to Stony Brook Seawolves +14.5 +205 at Bovada: first alt at +200 or better. Same 1.5u stake; the original stays on the books.",
+   "final": "Stony Brook Seawolves 76, Ohio State Buckeyes 99",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401892934",
@@ -3239,14 +3247,16 @@
    "id": "joey-2026-12-15-401892934-PROP-under",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL shots",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "Turn the radio down. I'm talkin'. One player a day gets the family's trust. Today that's Hughes. The number at BetOnline.ag: Luke Hughes Under 2.5 shots -172, 63.2% implied, 59.5% fair. Way I figure it: 59.7% to cash, EV -5.7% a unit. Out of 153 player prop sides I looked at, this is the likeliest to hit. The envelope comes Monday."
+   "reasoning": "Turn the radio down. I'm talkin'. One player a day gets the family's trust. Today that's Hughes. The number at BetOnline.ag: Luke Hughes Under 2.5 shots -172, 63.2% implied, 59.5% fair. Way I figure it: 59.7% to cash, EV -5.7% a unit. Out of 153 player prop sides I looked at, this is the likeliest to hit. The envelope comes Monday.",
+   "final": "Luke Hughes: 3 shots",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401920802",
@@ -3302,15 +3312,17 @@
    "id": "joey-2026-12-15-401920802-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T09:27:10.276041+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.402,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Pour yourself an espresso and pay attention. Big money walked in and moved this line. When the big boys talk, I listen. bet365 NJ has Middle Tennessee Blue Raiders +22.5 -107 (51.7% implied, 49.4% no-vig). Came out at +23.5 -112, and it's walked 3.0% toward this side since. Records say Middle Tennessee Blue Raiders is undervalued by ~21.0%. The family's number: 56.4% to cash, +9.2% per unit in expectation. Family history on steam (line moved our way) plays: 12-18-0, -12.4u (sizing x0.47). End of discussion."
+   "reasoning": "Pour yourself an espresso and pay attention. Big money walked in and moved this line. When the big boys talk, I listen. bet365 NJ has Middle Tennessee Blue Raiders +22.5 -107 (51.7% implied, 49.4% no-vig). Came out at +23.5 -112, and it's walked 3.0% toward this side since. Records say Middle Tennessee Blue Raiders is undervalued by ~21.0%. The family's number: 56.4% to cash, +9.2% per unit in expectation. Family history on steam (line moved our way) plays: 12-18-0, -12.4u (sizing x0.47). End of discussion.",
+   "final": "Middle Tennessee Blue Raiders 87, Auburn Tigers 64",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401874403",
@@ -3375,15 +3387,17 @@
    "id": "joey-2026-12-15-401874403-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T09:27:10.276041+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "The consigliere ran the numbers twice. The sharps got here first. No shame in followin' the right people. bet365 NJ is dealin' Kennesaw State Owls +3.5 -115. Implied 53.5%; take the vig out and it's 51.1%. Came out at +6.5 +102, and it's walked 7.5% toward this side since. The standings tell me Kennesaw State Owls is undervalued by about 5.1%. Bottom line: 57.2% to cash, EV +6.9% per unit. The ledger on steam (line moved our way) plays reads 12-18-0, -12.4u; sizing x0.49. The envelope comes Monday."
+   "reasoning": "The consigliere ran the numbers twice. The sharps got here first. No shame in followin' the right people. bet365 NJ is dealin' Kennesaw State Owls +3.5 -115. Implied 53.5%; take the vig out and it's 51.1%. Came out at +6.5 +102, and it's walked 7.5% toward this side since. The standings tell me Kennesaw State Owls is undervalued by about 5.1%. Bottom line: 57.2% to cash, EV +6.9% per unit. The ledger on steam (line moved our way) plays reads 12-18-0, -12.4u; sizing x0.49. The envelope comes Monday.",
+   "final": "Kennesaw State Owls 23, Tulsa Golden Hurricane 29",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
    "event_id": "401910115",
@@ -3447,15 +3461,17 @@
    "id": "joey-2026-12-15-401910115-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T09:27:10.276041+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Pull up a chair. Not that one. Steady hands, steady income. That's the family way. The number at bet365 NJ: San Antonio Spurs -4.5 -111, 52.6% implied, 50.2% fair. Opening number was -4.5 -109. The money's pushed it 1.3% toward our side. Win-loss books have San Antonio Spurs undervalued by roughly 3.8%. Way I figure it: 53.9% to cash, EV +2.5% a unit. The books on SPREAD plays: 14-17-0, -6.8u (sizing x0.60). We'll talk after the final whistle."
+   "reasoning": "Pull up a chair. Not that one. Steady hands, steady income. That's the family way. The number at bet365 NJ: San Antonio Spurs -4.5 -111, 52.6% implied, 50.2% fair. Opening number was -4.5 -109. The money's pushed it 1.3% toward our side. Win-loss books have San Antonio Spurs undervalued by roughly 3.8%. Way I figure it: 53.9% to cash, EV +2.5% a unit. The books on SPREAD plays: 14-17-0, -6.8u (sizing x0.60). We'll talk after the final whistle.",
+   "final": "San Antonio Spurs 117, Cleveland Cavaliers 113",
+   "graded_at": "2026-12-16T04:03:29.682862+00:00"
   }
  ],
  "brain": {
@@ -3468,45 +3484,45 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.25236,
-   "rec": 0.38803,
-   "dog": -0.23481,
-   "home": -0.05746,
-   "over": -0.00806,
+   "move": 0.22336,
+   "rec": 0.38358,
+   "dog": -0.23401,
+   "home": -0.00898,
+   "over": -0.00801,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 18,
-    "w": 10,
-    "l": 8,
+    "n": 21,
+    "w": 12,
+    "l": 9,
     "p": 0,
-    "risked": 21.0,
-    "pl": -0.841
+    "risked": 25.5,
+    "pl": 0.476
    },
    "Market: SPREAD": {
-    "n": 31,
-    "w": 14,
-    "l": 17,
+    "n": 36,
+    "w": 16,
+    "l": 20,
     "p": 0,
-    "risked": 40.5,
-    "pl": -6.776
+    "risked": 47.0,
+    "pl": -7.459
    },
    "Odds: fav (-149 to -101)": {
-    "n": 32,
-    "w": 16,
-    "l": 16,
+    "n": 37,
+    "w": 18,
+    "l": 19,
     "p": 0,
-    "risked": 40.0,
-    "pl": -4.695
+    "risked": 46.5,
+    "pl": -5.378
    },
    "Signal: steam (line moved our way)": {
-    "n": 30,
-    "w": 12,
-    "l": 18,
+    "n": 32,
+    "w": 13,
+    "l": 19,
     "p": 0,
-    "risked": 44.0,
-    "pl": -12.422
+    "risked": 46.5,
+    "pl": -12.02
    },
    "League: LALIGA": {
     "n": 1,
@@ -3533,12 +3549,12 @@
     "pl": 0.727
    },
    "League: NBA": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": -1.888
+    "risked": 8.5,
+    "pl": -2.888
    },
    "Market: ML": {
     "n": 7,
@@ -3549,12 +3565,12 @@
     "pl": -0.624
    },
    "Signal: record edge": {
-    "n": 10,
+    "n": 11,
     "w": 4,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 11.0,
-    "pl": -3.536
+    "risked": 12.5,
+    "pl": -5.036
    },
    "League: NHL": {
     "n": 8,
@@ -3581,12 +3597,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 4,
-    "w": 3,
+    "n": 5,
+    "w": 4,
     "l": 1,
     "p": 0,
-    "risked": 4.0,
-    "pl": 1.738
+    "risked": 5.5,
+    "pl": 3.153
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -3595,9 +3611,207 @@
     "p": 0,
     "risked": 4.0,
     "pl": -1.628
+   },
+   "League: NCAAF": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Market: player props": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop: NHL shots": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop odds: big fav (-175 to -150)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Signal: no strong signal": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-15",
+    "text": "Note to the family: Graded 6: 1-5-0, -4.60u. Trusting home teams more now (weight -0.057 -> -0.009). Cold spot: Signal: steam (line moved our way) (13-19, -12.0u). Sizing it down. Hot spot: Signal: fade (line moved against) (4-1, +3.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 6,
+      "w": 1,
+      "l": 5,
+      "p": 0,
+      "pl": -4.6,
+      "picks": [
+       {
+        "pick": "UT Rio Grande Valley Vaqueros +7.5",
+        "price": 205,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "UT Rio Grande Valley Vaqueros 55, Dayton Flyers 67"
+       },
+       {
+        "pick": "Stony Brook Seawolves +14.5",
+        "price": 205,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Stony Brook Seawolves 76, Ohio State Buckeyes 99"
+       },
+       {
+        "pick": "Luke Hughes Under 2.5 shots",
+        "price": -172,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Luke Hughes: 3 shots"
+       },
+       {
+        "pick": "Middle Tennessee Blue Raiders +22.5",
+        "price": -107,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.4,
+        "final": "Middle Tennessee Blue Raiders 87, Auburn Tigers 64"
+       },
+       {
+        "pick": "Kennesaw State Owls +3.5",
+        "price": -115,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Kennesaw State Owls 23, Tulsa Golden Hurricane 29"
+       },
+       {
+        "pick": "San Antonio Spurs -4.5",
+        "price": -111,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 117, Cleveland Cavaliers 113"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0575,
+      "new": -0.009,
+      "n": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2524,
+      "new": 0.2234,
+      "n": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.388,
+      "new": 0.3836,
+      "n": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 4,
+      "l": 1,
+      "p": 0,
+      "pl": 3.15,
+      "before": 1.19,
+      "after": 1.334
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL shots",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 13,
+      "l": 19,
+      "pl": -12.02
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 4,
+      "l": 1,
+      "pl": 3.15
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Note to the family: Graded 4: 2-2-0, +2.28u. Trusting team records more now (weight +0.343 -> +0.388). Cold spot: Signal: steam (line moved our way) (12-18, -12.4u). Sizing it down.",
@@ -4771,7 +4985,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 44,
+  "graded": 49,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -4842,27 +5056,27 @@
    {
     "date": "2026-12-15",
     "w": {
-     "move": 0.25236,
-     "rec": 0.38803,
-     "dog": -0.23481,
-     "home": -0.05746,
-     "over": -0.00806,
+     "move": 0.22336,
+     "rec": 0.38358,
+     "dog": -0.23401,
+     "home": -0.00898,
+     "over": -0.00801,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-15T19:15:21.450143+00:00",
+ "updated": "2026-12-16T04:03:29.682862+00:00",
  "summary": {
-  "wins": 15,
-  "losses": 22,
+  "wins": 16,
+  "losses": 27,
   "pushes": 0,
   "voids": 0,
-  "pending": 7,
-  "units": -7.09,
-  "risked": 45.5,
-  "roi": -0.1558,
-  "win_pct": 0.4054
+  "pending": 1,
+  "units": -11.69,
+  "risked": 53.0,
+  "roi": -0.2206,
+  "win_pct": 0.3721
  },
  "preseason": [
   {
@@ -5302,18 +5516,18 @@
   "status": "active",
   "target": 20,
   "skipped": [],
-  "graded": 13,
+  "graded": 15,
   "alt": {
    "w": 5,
-   "l": 8,
+   "l": 10,
    "p": 0,
-   "units": 0.18
+   "units": -2.82
   },
   "original": {
-   "w": 6,
-   "l": 7,
+   "w": 7,
+   "l": 8,
    "p": 0,
-   "units": -5.168
+   "units": -5.253
   },
   "series": [
    {
@@ -5393,9 +5607,21 @@
     "date": "2026-12-14",
     "alt": 0.18,
     "original": -5.168
+   },
+   {
+    "id": "joey-2026-12-15-401916322-SPREAD-away",
+    "date": "2026-12-15",
+    "alt": -1.32,
+    "original": -6.668
+   },
+   {
+    "id": "joey-2026-12-15-401911192-SPREAD-away",
+    "date": "2026-12-15",
+    "alt": -2.82,
+    "original": -5.253
    }
   ],
-  "pending": 3,
+  "pending": 1,
   "started": "2026-12-08"
  },
  "card_notes": {

@@ -430,6 +430,9 @@
   .race th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--ink2); font-weight: 700; padding: 4px 6px; border-bottom: 1px solid #3a3a3a; }
   .race td { padding: 6px; border-bottom: 1px solid #2a2a2a; } .race td.n, .race th.n { text-align: right; }
   .race .pos { color: #3fb950; } .race .neg { color: #f85149; }
+  .recap .rrow { display: grid; grid-template-columns: 12px 1fr auto; gap: 2px 8px; align-items: center; padding: 8px 0; border-top: 1px solid #2a2a2a; font-size: 13.5px; }
+  .recap .rrow svg { width: 12px; height: 12px; } .recap .rrow .u { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .recap .rrow .bw { grid-column: 2 / -1; font-size: 12px; color: var(--ink2); }
   .race .empty { color: var(--ink2); padding: 18px 0; }
   table.seg.splits th.n, table.seg.splits td.n { white-space: nowrap; }
   table.seg.splits td small { display: block; font-size: 11px; opacity: .7; font-weight: 400; }
@@ -1496,7 +1499,7 @@ function renderHood() {
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
   const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
-    <div class="below"><div class="race" id="race"></div><div class="plates">${bots.map(b => {
+    <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
       return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
@@ -1509,6 +1512,30 @@ function renderHood() {
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
   seasonRace(document.getElementById("race"), bots);
+  dayRecap(document.getElementById("recap"), bots);
+}
+// Yesterday's recap: the card date before the newest one, one line per bot (record, units, best hit, worst miss)
+function dayRecap(el, bots) {
+  if (!el) return;
+  const dates = [...new Set(bots.flatMap(b => b.picks.map(p => p.date)))].sort();
+  const day = dates.length > 1 ? dates.at(-2) : null;
+  const label = p => p.market === "H2H" ? "Joey vs Kok: " + p.pick : p.pick;
+  const rows = day ? bots.map(b => {
+    const ps = b.picks.filter(p => p.date === day), g = ps.filter(p => p.result && p.result !== "void");
+    const n = r => ps.filter(p => p.result === r).length, u = g.reduce((t, p) => t + p.pl, 0);
+    const best = g.filter(p => p.pl > 0).sort((a, c) => c.pl - a.pl)[0], worst = g.filter(p => p.pl < 0).sort((a, c) => a.pl - c.pl)[0];
+    return { k: b.bot.slug, ps, u, w: n("win"), l: n("loss"), pu: n("push"), v: n("void"), open: ps.filter(p => !p.result).length, best, worst };
+  }).filter(r => r.ps.length).sort((a, c) => c.u - a.u) : [];
+  if (!rows.length) { el.style.display = "none"; return; }
+  const tot = rows.reduce((t, r) => t + r.u, 0), up = rows.filter(r => r.u > 0);
+  const top = rows[0], bottom = rows.at(-1);
+  const head = up.length === 0 ? `Nobody made money. Least bad: ${RACE[top.k].nm} (${fmtU(top.u)}).`
+    : `${up.map(r => `${RACE[r.k].nm} (${fmtU(r.u)})`).join(", ")} ${up.length === 1 ? "was the only bot" : "were the bots"} in the green. Worst day: ${RACE[bottom.k].nm} (${fmtU(bottom.u)}). All bots together: ${fmtU(tot)}.`;
+  el.innerHTML = `<div class="cloth"></div><div class="in"><h3>Yesterday's Recap</h3><div class="sub">${esc(dayLabel(day))} · ${esc(head)}</div>
+    ${rows.map(r => `<div class="rrow"><svg viewBox="-7 -7 14 14" aria-hidden="true">${raceMark(RACE[r.k].shape, 0, 0, 5, `var(--s-${r.k})`)}</svg>
+      <span class="nm"><b>${esc(state.bots[r.k].bot.name)}</b> ${r.w}-${r.l}${r.pu ? "-" + r.pu : ""}${r.v ? ` · ${r.v} void` : ""}${r.open ? ` · ${r.open} pending` : ""}</span>
+      <span class="u ${cls(r.u)}">${fmtU(r.u)}</span>
+      <span class="bw">${r.best ? `Best: ${esc(label(r.best))} ${fmtOdds(r.best.price)} <span class="pos">${fmtU(r.best.pl)}</span>` : "No winners"}${r.worst ? ` · Worst: ${esc(label(r.worst))} <span class="neg">${fmtU(r.worst.pl)}</span>` : ""}</span></div>`).join("")}</div>`;
 }
 
 // Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.

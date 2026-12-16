@@ -3,8 +3,8 @@
   "slug": "ceo",
   "name": "Israeli CEO Bot",
   "nickname": "The Chairman",
-  "tagline": "Runs the table. Nobody leaves until all six bots agree on the day's four best picks.",
-  "style": "Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round table, puts every pick from every card in the middle, and has each bot rank the whole pile with its own model. Nobody leaves until they agree: each round every bot signs off on one more pick down its list, and a pick makes his card only once all six have signed it. Four picks a day, every one unanimous. Stakes 1u-3u: the faster the table agreed, the bigger the bet.",
+  "tagline": "Runs the table. The six bots vote picks off two at a time until the day's best four are left.",
+  "style": "Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round table and puts every real pick from every card in the middle: no fallbacks, nothing a bot only took to fill its card. Each bot ranks the whole pile with its own model, then the vote-off starts: every round each bot votes to cut the two picks it likes least, and the two with the most votes leave the table. Round after round, until four are left. Stakes 1u-3u: the more the whole table liked a survivor, the bigger the bet.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -540,343 +540,29 @@
    "graded_at": "2026-12-16T04:03:29.682862+00:00"
   },
   {
-   "event_id": "duel-2744813456719925250",
-   "source": "duel",
-   "league": "CS2",
-   "league_name": "CS2 - European Pro League Series 11",
-   "start": "2026-12-16T09:00:00Z",
-   "matchup": "FORZE Reload vs Tulpar",
-   "market": "ML",
+   "event_id": "401917576",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-17T02:00Z",
+   "matchup": "Portland Pilots @ Utah Utes",
+   "market": "SPREAD",
    "side": "away",
-   "team": "Tulpar",
-   "pick": "Tulpar ML",
-   "line": null,
+   "team": "Portland Pilots",
+   "pick": "Portland Pilots +5.5",
+   "line": 5.5,
    "open_line": null,
-   "price": 285,
+   "price": 210,
    "open_price": null,
-   "implied": 0.2597,
-   "fair": 0.2465,
-   "prob": 0.254,
-   "ev": -0.0223,
-   "signal": "form edge (bo3.gg)",
+   "implied": 0.3226,
+   "fair": 0.308,
+   "prob": 0.5681,
+   "ev": 0.0708,
+   "signal": "fade (line moved against)",
    "bucket": "dog (+200 to +399)",
    "features": {
-    "move": 0.0,
-    "rec": 0.8840953385829724,
-    "dog": 1.0,
-    "home": 0.0,
-    "over": 0.0,
-    "long": 0.0
-   },
-   "forced": true,
-   "seg_mult": 0.35,
-   "book": "Duel",
-   "source_name": "Duel",
-   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Feuropean-pro-league-series-11%2Fforze-reload-tulpar-2744813456719925250",
-   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
-   "read_at": "2026-12-16T07:32:26+00:00",
-   "books_checked": [
-    "Duel (Duel feed)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "market_label": "Match winner",
-   "market_id": "186",
-   "spec": "",
-   "duel_id": "2744813456719925250",
-   "competitors": [
-    "FORZE Reload",
-    "Tulpar"
-   ],
-   "bo3": {
-    "slug": "forze-reload-vs-tulpar-16-12-2026",
-    "flipped": false,
-    "bo": 3
-   },
-   "stats": [
-    {
-     "name": "FORZE Reload",
-     "rank": 71,
-     "n": 10,
-     "w": 4,
-     "l": 6,
-     "maps": "13-12",
-     "form": 0.42857142857142855,
-     "map_form": 0.5161290322580645
-    },
-    {
-     "name": "TulpaR",
-     "rank": null,
-     "n": 8,
-     "w": 7,
-     "l": 1,
-     "maps": "15-4",
-     "form": 0.75,
-     "map_form": 0.72
-    }
-   ],
-   "segments": [
-    "League: CS2",
-    "Market: Match winner",
-    "Odds: dog (+200 to +399)",
-    "Signal: form edge (bo3.gg)"
-   ],
-   "id": "ceo-2026-12-16-1-duel-2744813456719925250-ML-away",
-   "date": "2026-12-16",
-   "made_at": "2026-12-16T07:32:54.330634+00:00",
-   "result": null,
-   "pl": 0.0,
-   "units": 2.0,
-   "ceo": {
-    "round": 13,
-    "votes": {
-     "joey": 7,
-     "kok": 7,
-     "chode": 13,
-     "marty": 8,
-     "gunnin": 6,
-     "bigboys": 11
-    },
-    "holdout": "chode",
-    "backers": [
-     "marty"
-    ],
-    "pool": 29,
-    "total": 52,
-    "debate": {
-     "joey": {
-      "rank": 7,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.2691,
-      "ev": 0.036,
-      "why": "26.9% to hit vs the market's 26.0%, EV +3.6%; likes the records; not his kind of bet"
-     },
-     "kok": {
-      "rank": 7,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.2701,
-      "ev": 0.0397,
-      "why": "27.0% to hit vs the market's 26.0%, EV +4.0%; likes the records; right in his wheelhouse; his dog (+200 to +399) bets are 2-9, -9.7u"
-     },
-     "chode": {
-      "rank": 13,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.2167,
-      "ev": -0.1658,
-      "why": "21.7% to hit vs the market's 26.0%, EV -16.6%; marks it down for the underdog price"
-     },
-     "marty": {
-      "rank": 8,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.254,
-      "ev": -0.0223,
-      "why": "25.4% to hit vs the market's 26.0%, EV -2.2%; likes the records; his CS2 bets are 4-17, -13.0u"
-     },
-     "gunnin": {
-      "rank": 6,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.2641,
-      "ev": 0.0169,
-      "why": "26.4% to hit vs the market's 26.0%, EV +1.7%; likes the underdog price"
-     },
-     "bigboys": {
-      "rank": 11,
-      "of": 29,
-      "stance": "hesitant",
-      "prob": 0.2479,
-      "ev": -0.0455,
-      "why": "24.8% to hit vs the market's 26.0%, EV -4.5%; likes the records"
-     }
-    }
-   },
-   "reasoning": "Nobody leaves this room until we agree. From Marty's card: Duel has Tulpar ML +285. Every bot ranked all 29 picks on the table with its own model: Gunnin' #6, Joey #7, Kok #7, Marty #8, Big Boys #11, Chode #13. Agreed in round 13; last to sign was Chode, who had it #13. On board: Joey, Kok, Marty, Gunnin'. Hesitant: Big Boys. Opposed: Chode. Last to sign: Chode (#13: 21.7% to hit vs the market's 26.0%, EV -16.6%; marks it down for the underdog price). Everything he liked more was blocked by someone else, so he came around in round 13. 6 of 6 signed. Meeting adjourned."
-  },
-  {
-   "event_id": "duel-2744807957211439152",
-   "source": "duel",
-   "league": "CS2",
-   "league_name": "CS2 - Svenska Cupen 2026",
-   "start": "2026-12-16T09:00:00Z",
-   "matchup": "Alliance vs Coinstep United",
-   "market": "ML",
-   "side": "away",
-   "team": "Coinstep United",
-   "pick": "Coinstep United ML",
-   "line": null,
-   "open_line": null,
-   "price": 880,
-   "open_price": null,
-   "implied": 0.102,
-   "fair": 0.0976,
-   "prob": 0.0902,
-   "ev": -0.1158,
-   "signal": "form edge (bo3.gg)",
-   "bucket": "longshot (+400 to +1000)",
-   "features": {
-    "move": 0.0,
-    "rec": 1.0759281089482116,
-    "dog": 1.0,
-    "home": 0.0,
-    "over": 0.0,
-    "long": 1.0
-   },
-   "forced": true,
-   "seg_mult": 0.35,
-   "book": "Duel",
-   "source_name": "Duel",
-   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fsvenska-cupen-2026%2Falliance-coinstep-united-2744807957211439152",
-   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
-   "read_at": "2026-12-16T07:32:26+00:00",
-   "books_checked": [
-    "Duel (Duel feed)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "market_label": "Match winner",
-   "market_id": "186",
-   "spec": "",
-   "duel_id": "2744807957211439152",
-   "competitors": [
-    "Alliance",
-    "Coinstep United"
-   ],
-   "bo3": {
-    "slug": "alliance-cs-vs-coinstep-united-16-12-2026",
-    "flipped": false,
-    "bo": 3
-   },
-   "stats": [
-    {
-     "name": "Alliance",
-     "rank": 49,
-     "n": 10,
-     "w": 4,
-     "l": 6,
-     "maps": "12-14",
-     "form": 0.42857142857142855,
-     "map_form": 0.46875
-    },
-    {
-     "name": "Coinstep",
-     "rank": 182,
-     "n": 7,
-     "w": 4,
-     "l": 3,
-     "maps": "9-7",
-     "form": 0.5454545454545454,
-     "map_form": 0.5454545454545454
-    }
-   ],
-   "segments": [
-    "League: CS2",
-    "Market: Match winner",
-    "Odds: longshot (+400 to +1000)",
-    "Signal: form edge (bo3.gg)"
-   ],
-   "id": "ceo-2026-12-16-2-duel-2744807957211439152-ML-away",
-   "date": "2026-12-16",
-   "made_at": "2026-12-16T07:32:54.330634+00:00",
-   "result": null,
-   "pl": 0.0,
-   "units": 1.0,
-   "ceo": {
-    "round": 15,
-    "votes": {
-     "joey": 10,
-     "kok": 6,
-     "chode": 14,
-     "marty": 15,
-     "gunnin": 8,
-     "bigboys": 5
-    },
-    "holdout": "marty",
-    "backers": [
-     "marty"
-    ],
-    "pool": 29,
-    "total": 58,
-    "debate": {
-     "joey": {
-      "rank": 10,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.0896,
-      "ev": -0.1217,
-      "why": "9.0% to hit vs the market's 10.2%, EV -12.2%; likes the records; not his kind of bet; too swingy for his sizing math"
-     },
-     "kok": {
-      "rank": 6,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.1167,
-      "ev": 0.1441,
-      "why": "11.7% to hit vs the market's 10.2%, EV +14.4%; likes the records; too swingy for his sizing math"
-     },
-     "chode": {
-      "rank": 14,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.0764,
-      "ev": -0.2511,
-      "why": "7.6% to hit vs the market's 10.2%, EV -25.1%; marks it down for the long price; his longshot (+400 to +1000) bets are 0-5, -7.5u; too swingy for his sizing math"
-     },
-     "marty": {
-      "rank": 15,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.0902,
-      "ev": -0.1158,
-      "why": "9.0% to hit vs the market's 10.2%, EV -11.6%; likes the records; not his kind of bet; his CS2 bets are 4-17, -13.0u; too swingy for his sizing math"
-     },
-     "gunnin": {
-      "rank": 8,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.1078,
-      "ev": 0.0563,
-      "why": "10.8% to hit vs the market's 10.2%, EV +5.6%; likes the underdog price; his longshot (+400 to +1000) bets are 0-3, -5.0u; too swingy for his sizing math"
-     },
-     "bigboys": {
-      "rank": 5,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.0982,
-      "ev": -0.0374,
-      "why": "9.8% to hit vs the market's 10.2%, EV -3.7%; likes the records; too swingy for his sizing math"
-     }
-    }
-   },
-   "reasoning": "Nobody leaves this room until we agree. From Marty's card: Duel has Coinstep United ML +880. Every bot ranked all 29 picks on the table with its own model: Big Boys #5, Kok #6, Gunnin' #8, Joey #10, Chode #14, Marty #15. Agreed in round 15; last to sign was Marty, who had it #15. On board: Kok, Gunnin', Big Boys. Opposed: Joey, Chode, Marty. Last to sign: Marty (#15: 9.0% to hit vs the market's 10.2%, EV -11.6%; likes the records; not his kind of bet; his CS2 bets are 4-17, -13.0u; too swingy for his sizing math). Everything he liked more was blocked by someone else, so he came around in round 15. 6 of 6 signed. Meeting adjourned."
-  },
-  {
-   "event_id": "401910123",
-   "source": "espn",
-   "league": "NBA",
-   "league_name": "NBA",
-   "start": "2026-12-17T00:30Z",
-   "matchup": "San Antonio Spurs @ Toronto Raptors",
-   "market": "ML",
-   "side": "away",
-   "team": "San Antonio Spurs",
-   "pick": "San Antonio Spurs ML",
-   "line": null,
-   "open_line": null,
-   "price": -119,
-   "open_price": -123,
-   "implied": 0.5434,
-   "fair": 0.5208,
-   "prob": 0.5863,
-   "ev": 0.079,
-   "signal": "record edge",
-   "bucket": "fav (-149 to -101)",
-   "features": {
-    "move": -0.08668702175034015,
-    "rec": 0.9908202469752986,
+    "move": -0.3,
+    "rec": 0.9415883837357741,
     "dog": 0.0,
     "home": -1.0,
     "over": 0.0,
@@ -884,254 +570,630 @@
     "sharp": 0.0
    },
    "forced": false,
-   "seg_mult": 0.492,
+   "seg_mult": 1.109,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/de93a1b1ee596699cf7908e578f4a3c9/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/de93a1b1ee596699cf7908e578f4a3c9/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:54+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Portland Pilots +11.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 11.5,
+     "price": -113,
+     "implied": 0.5305,
+     "fair": 0.5065,
+     "prob": 0.5681,
+     "ev": 0.0708,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917576",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+     "read_at": "2026-12-16T07:32:20+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 10.5,
+     "open_price": -106,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Here's how it's gonna go. We don't chase longshots. We collect. The number at DraftKings: Portland Pilots +11.5 -113, 53.0% implied, 50.6% fair. Came out at +10.5 -106, and it's walked 3.0% away from this side since. Win-loss books have Portland Pilots undervalued by roughly 18.8%. I make it 56.8% to cash, EV +7.1% per unit. Family history on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The envelope comes Monday."
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "id": "ceo-2026-12-16-1-401917576-SPREAD-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:38:05.886313+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "voteoff",
+    "rounds": 7,
+    "votes": {
+     "joey": 1,
+     "kok": 1,
+     "chode": 15,
+     "marty": 1,
+     "gunnin": 7,
+     "bigboys": 5
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 17,
+    "total": 30,
+    "debate": {
+     "joey": {
+      "rank": 1,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.3632,
+      "ev": 0.1259,
+      "why": "36.3% to hit vs the market's 32.3%, EV +12.6%; likes the records; not his kind of bet; his fade (line moved against) bets are 5-1, +4.5u"
+     },
+     "kok": {
+      "rank": 1,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.3694,
+      "ev": 0.1452,
+      "why": "36.9% to hit vs the market's 32.3%, EV +14.5%; likes the records; his dog (+200 to +399) bets are 2-9, -9.7u"
+     },
+     "chode": {
+      "rank": 15,
+      "of": 17,
+      "stance": "opposed",
+      "prob": 0.278,
+      "ev": -0.1381,
+      "why": "27.8% to hit vs the market's 32.3%, EV -13.8%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     },
+     "marty": {
+      "rank": 1,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.3558,
+      "ev": 0.1029,
+      "why": "35.6% to hit vs the market's 32.3%, EV +10.3%; likes the records; his dog (+200 to +399) bets are 1-7, -9.2u"
+     },
+     "gunnin": {
+      "rank": 7,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.3117,
+      "ev": -0.0337,
+      "why": "31.2% to hit vs the market's 32.3%, EV -3.4%; likes the records; his NCAAB bets are 1-2, +2.8u"
+     },
+     "bigboys": {
+      "rank": 5,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.3149,
+      "ev": -0.024,
+      "why": "31.5% to hit vs the market's 32.3%, EV -2.4%; likes the records"
+     }
+    },
+    "cut_votes": {
+     "chode": 6,
+     "gunnin": 1,
+     "bigboys": 1
+    },
+    "cut_log": [
+     [
+      2,
+      "chode"
+     ],
+     [
+      3,
+      "chode"
+     ],
+     [
+      4,
+      "chode"
+     ],
+     [
+      5,
+      "chode"
+     ],
+     [
+      6,
+      "chode"
+     ],
+     [
+      7,
+      "chode"
+     ],
+     [
+      7,
+      "gunnin"
+     ],
+     [
+      7,
+      "bigboys"
+     ]
+    ]
+   },
+   "reasoning": "Let's not waste the room. From Joey's card: Bovada has Portland Pilots +5.5 +210. Every bot ranked all 17 picks on the table with its own model: Joey #1, Kok #1, Marty #1, Big Boys #5, Gunnin' #7, Chode #15. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Joey, Kok, Marty. On board: Gunnin', Big Boys. Opposed: Chode. Votes to cut it: Chode (rounds 2, 3, 4, 5, 6, 7); Gunnin' (round 7); Big Boys (round 7). Never enough to knock it off in 7 rounds. Same time tomorrow."
+  },
+  {
+   "event_id": "401920242",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-16T23:30Z",
+   "matchup": "Dartmouth Big Green @ Temple Owls",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Dartmouth Big Green",
+   "pick": "Dartmouth Big Green +2.5",
+   "line": 2.5,
+   "open_line": null,
+   "price": 239,
+   "open_price": null,
+   "implied": 0.295,
+   "fair": 0.2817,
+   "prob": 0.5709,
+   "ev": 0.0673,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.8988902081928974,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.109,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/99243c7f9e1dbc05fadd5f9eeef9bbca/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/99243c7f9e1dbc05fadd5f9eeef9bbca/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:54+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Dartmouth Big Green +10.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 10.5,
+     "price": -115,
+     "implied": 0.5349,
+     "fair": 0.5108,
+     "prob": 0.5709,
+     "ev": 0.0673,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920242",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+     "read_at": "2026-12-16T07:32:20+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 9.5,
+     "open_price": -109,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Lean in. The walls got ears. We don't chase longshots. We collect. DraftKings has Dartmouth Big Green +10.5 -115 (53.5% implied, 51.1% no-vig). This thing opened +9.5 -109. Since then the market's moved 3.0% away from us. Win-loss books have Dartmouth Big Green undervalued by roughly 18.0%. The family's number: 57.1% to cash, +6.7% per unit in expectation. The books on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The family thanks you."
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "id": "ceo-2026-12-16-2-401920242-SPREAD-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:38:05.886313+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "voteoff",
+    "rounds": 7,
+    "votes": {
+     "joey": 3,
+     "kok": 3,
+     "chode": 13,
+     "marty": 4,
+     "gunnin": 6,
+     "bigboys": 4
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 17,
+    "total": 33,
+    "debate": {
+     "joey": {
+      "rank": 3,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.3332,
+      "ev": 0.1295,
+      "why": "33.3% to hit vs the market's 29.5%, EV +13.0%; likes the records; not his kind of bet; his fade (line moved against) bets are 5-1, +4.5u"
+     },
+     "kok": {
+      "rank": 3,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.3401,
+      "ev": 0.153,
+      "why": "34.0% to hit vs the market's 29.5%, EV +15.3%; likes the records; his dog (+200 to +399) bets are 2-9, -9.7u"
+     },
+     "chode": {
+      "rank": 13,
+      "of": 17,
+      "stance": "opposed",
+      "prob": 0.2536,
+      "ev": -0.1404,
+      "why": "25.4% to hit vs the market's 29.5%, EV -14.0%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     },
+     "marty": {
+      "rank": 4,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.3263,
+      "ev": 0.106,
+      "why": "32.6% to hit vs the market's 29.5%, EV +10.6%; likes the records; his dog (+200 to +399) bets are 1-7, -9.2u"
+     },
+     "gunnin": {
+      "rank": 6,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.2848,
+      "ev": -0.0345,
+      "why": "28.5% to hit vs the market's 29.5%, EV -3.5%; likes the records; his NCAAB bets are 1-2, +2.8u"
+     },
+     "bigboys": {
+      "rank": 4,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.2878,
+      "ev": -0.0244,
+      "why": "28.8% to hit vs the market's 29.5%, EV -2.4%; likes the records"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "Okay, team. Let's align. From Joey's card: DraftKings has Dartmouth Big Green +2.5 +239. Every bot ranked all 17 picks on the table with its own model: Joey #3, Kok #3, Marty #4, Big Boys #4, Gunnin' #6, Chode #13. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Joey, Kok. On board: Marty, Gunnin', Big Boys. Opposed: Chode. Nobody voted to cut it in any of the 7 rounds. The board has spoken."
+  },
+  {
+   "event_id": "401906766",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-17T00:00Z",
+   "matchup": "Alabama Crimson Tide @ South Florida Bulls",
+   "market": "ML",
+   "side": "home",
+   "team": "South Florida Bulls",
+   "pick": "South Florida Bulls ML",
+   "line": null,
+   "open_line": null,
+   "price": 257,
+   "open_price": 270,
+   "implied": 0.2801,
+   "fair": 0.2688,
+   "prob": 0.2989,
+   "ev": 0.0672,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.09430730298943424,
+    "rec": 1.8941000997996051,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
    "book": "DraftKings",
    "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nba/game/_/gameId/401910123",
-   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500",
-   "read_at": "2026-12-16T07:32:19+00:00",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906766",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+   "read_at": "2026-12-16T07:32:20+00:00",
    "books_checked": [
     "DraftKings (ESPN)"
    ],
    "fallback": false,
    "wildcard": false,
+   "story": {},
    "segments": [
-    "League: NBA",
+    "League: NCAAB",
     "Market: ML",
-    "Odds: fav (-149 to -101)",
+    "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "id": "ceo-2026-12-16-3-401910123-ML-away",
+   "id": "ceo-2026-12-16-3-401906766-ML-home",
    "date": "2026-12-16",
-   "made_at": "2026-12-16T07:32:54.330634+00:00",
+   "made_at": "2026-12-16T07:38:05.886313+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
    "ceo": {
-    "round": 16,
+    "format": "voteoff",
+    "rounds": 7,
     "votes": {
-     "joey": 4,
-     "kok": 10,
-     "chode": 8,
-     "marty": 3,
-     "gunnin": 16,
-     "bigboys": 9
+     "joey": 6,
+     "kok": 4,
+     "chode": 12,
+     "marty": 6,
+     "gunnin": 4,
+     "bigboys": 2
     },
-    "holdout": "gunnin",
     "backers": [
-     "joey"
+     "gunnin"
     ],
-    "pool": 29,
-    "total": 50,
+    "pool": 17,
+    "total": 34,
     "debate": {
      "joey": {
-      "rank": 4,
-      "of": 29,
+      "rank": 6,
+      "of": 17,
       "stance": "on board",
-      "prob": 0.5863,
-      "ev": 0.079,
-      "why": "58.6% to hit vs the market's 54.3%, EV +7.9%; likes the records; his record edge bets are 4-7, -5.0u"
+      "prob": 0.3276,
+      "ev": 0.1696,
+      "why": "32.8% to hit vs the market's 28.0%, EV +17.0%; likes the records; not his kind of bet; his record edge bets are 4-7, -5.0u"
      },
      "kok": {
-      "rank": 10,
-      "of": 29,
-      "stance": "hesitant",
-      "prob": 0.5844,
-      "ev": 0.0754,
-      "why": "58.4% to hit vs the market's 54.3%, EV +7.5%; likes the records; not his kind of bet; his ML bets are 9-19, -9.7u"
+      "rank": 4,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.2986,
+      "ev": 0.0662,
+      "why": "29.9% to hit vs the market's 28.0%, EV +6.6%; likes the records; right in his wheelhouse; his dog (+200 to +399) bets are 2-9, -9.7u"
      },
      "chode": {
-      "rank": 8,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.4976,
-      "ev": -0.0843,
-      "why": "49.8% to hit vs the market's 54.3%, EV -8.4%; marks it down for the records; his ML bets are 7-11, -7.2u"
+      "rank": 12,
+      "of": 17,
+      "stance": "opposed",
+      "prob": 0.2404,
+      "ev": -0.1417,
+      "why": "24.0% to hit vs the market's 28.0%, EV -14.2%; marks it down for the underdog price; his NCAAB bets are 2-9, -11.7u"
      },
      "marty": {
-      "rank": 3,
-      "of": 29,
-      "stance": "pushed for it",
-      "prob": 0.5758,
-      "ev": 0.0596,
-      "why": "57.6% to hit vs the market's 54.3%, EV +6.0%; likes the records; his fav (-149 to -101) bets are 1-7, -7.6u"
+      "rank": 6,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.3055,
+      "ev": 0.0906,
+      "why": "30.6% to hit vs the market's 28.0%, EV +9.1%; likes the records; his dog (+200 to +399) bets are 1-7, -9.2u"
      },
      "gunnin": {
-      "rank": 16,
-      "of": 29,
-      "stance": "hesitant",
-      "prob": 0.5283,
-      "ev": -0.0277,
-      "why": "52.8% to hit vs the market's 54.3%, EV -2.8%; likes the records; his ML bets are 1-3, +1.8u"
+      "rank": 4,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.2989,
+      "ev": 0.0672,
+      "why": "29.9% to hit vs the market's 28.0%, EV +6.7%; likes the records; his NCAAB bets are 1-2, +2.8u"
      },
      "bigboys": {
-      "rank": 9,
-      "of": 29,
-      "stance": "hesitant",
-      "prob": 0.532,
-      "ev": -0.021,
-      "why": "53.2% to hit vs the market's 54.3%, EV -2.1%; likes the records"
+      "rank": 2,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.2811,
+      "ev": 0.0037,
+      "why": "28.1% to hit vs the market's 28.0%, EV +0.4%; likes the records"
      }
-    }
+    },
+    "cut_votes": {
+     "joey": 1,
+     "kok": 1,
+     "marty": 1
+    },
+    "cut_log": [
+     [
+      7,
+      "joey"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      7,
+      "marty"
+     ]
+    ]
    },
-   "reasoning": "One agenda item: the four best picks. From Joey's card: DraftKings has San Antonio Spurs ML -119. Every bot ranked all 29 picks on the table with its own model: Marty #3, Joey #4, Chode #8, Big Boys #9, Kok #10, Gunnin' #16. Agreed in round 16; last to sign was Gunnin', who had it #16. Pushed for it: Marty. On board: Joey, Chode. Hesitant: Kok, Gunnin', Big Boys. Last to sign: Gunnin' (#16: 52.8% to hit vs the market's 54.3%, EV -2.8%; likes the records; his ML bets are 1-3, +1.8u). Everything he liked more was blocked by someone else, so he came around in round 16. 6 of 6 signed. Ship it."
+   "reasoning": "Let's not waste the room. From Gunnin's card: DraftKings has South Florida Bulls ML +257. Every bot ranked all 17 picks on the table with its own model: Big Boys #2, Kok #4, Gunnin' #4, Joey #6, Marty #6, Chode #12. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Big Boys. On board: Joey, Kok, Marty, Gunnin'. Opposed: Chode. Votes to cut it: Joey (round 7); Kok (round 7); Marty (round 7). Never enough to knock it off in 7 rounds. Same time tomorrow."
   },
   {
-   "event_id": "duel-2743108375666532382",
-   "source": "duel",
-   "league": "CS2",
-   "league_name": "CS2 - Svenska Cupen 2026",
-   "start": "2026-12-16T13:00:00Z",
-   "matchup": "Johnny Speeds vs Lilmix",
+   "event_id": "401921758",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-17T00:00Z",
+   "matchup": "Florida International Panthers @ UCF Knights",
    "market": "ML",
    "side": "away",
-   "team": "Lilmix",
-   "pick": "Lilmix ML",
+   "team": "Florida International Panthers",
+   "pick": "Florida International Panthers ML",
    "line": null,
    "open_line": null,
-   "price": 840,
-   "open_price": null,
-   "implied": 0.1064,
-   "fair": 0.1022,
-   "prob": 0.0938,
-   "ev": -0.1187,
-   "signal": "form edge (bo3.gg)",
-   "bucket": "longshot (+400 to +1000)",
+   "price": 1240,
+   "open_price": 1240,
+   "implied": 0.0746,
+   "fair": 0.0725,
+   "prob": 0.0872,
+   "ev": 0.1689,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
    "features": {
     "move": 0.0,
-    "rec": 1.0325839470080367,
+    "rec": 1.6475723681371317,
     "dog": 1.0,
-    "home": 0.0,
+    "home": -1.0,
     "over": 0.0,
-    "long": 1.0
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
    },
-   "forced": true,
-   "seg_mult": 0.35,
-   "book": "Duel",
-   "source_name": "Duel",
-   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fsvenska-cupen-2026%2Fjohnny-speeds-lilmix-2743108375666532382",
-   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
-   "read_at": "2026-12-16T07:32:26+00:00",
+   "forced": false,
+   "seg_mult": 1.35,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921758",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+   "read_at": "2026-12-16T07:32:20+00:00",
    "books_checked": [
-    "Duel (Duel feed)"
+    "DraftKings (ESPN)"
    ],
    "fallback": false,
    "wildcard": false,
-   "market_label": "Match winner",
-   "market_id": "186",
-   "spec": "",
-   "duel_id": "2743108375666532382",
-   "competitors": [
-    "Johnny Speeds",
-    "Lilmix"
-   ],
-   "bo3": {
-    "slug": "johnny-speeds-vs-lilmix-16-12-2026",
-    "flipped": false,
-    "bo": 3
-   },
-   "stats": [
-    {
-     "name": "Johnny Speeds",
-     "rank": 112,
-     "n": 10,
-     "w": 4,
-     "l": 6,
-     "maps": "8-14",
-     "form": 0.42857142857142855,
-     "map_form": 0.39285714285714285
-    },
-    {
-     "name": "Lilmix",
-     "rank": 186,
-     "n": 10,
-     "w": 3,
-     "l": 7,
-     "maps": "11-16",
-     "form": 0.35714285714285715,
-     "map_form": 0.42424242424242425
+   "story": {
+    "obvious": {
+     "favorite": 0.927
     }
-   ],
+   },
    "segments": [
-    "League: CS2",
-    "Market: Match winner",
-    "Odds: longshot (+400 to +1000)",
-    "Signal: form edge (bo3.gg)"
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
    ],
-   "id": "ceo-2026-12-16-4-duel-2743108375666532382-ML-away",
+   "id": "ceo-2026-12-16-4-401921758-ML-away",
    "date": "2026-12-16",
-   "made_at": "2026-12-16T07:32:54.330634+00:00",
+   "made_at": "2026-12-16T07:38:05.886313+00:00",
    "result": null,
    "pl": 0.0,
-   "units": 1.0,
+   "units": 2.0,
    "ceo": {
-    "round": 16,
+    "format": "voteoff",
+    "rounds": 7,
     "votes": {
-     "joey": 11,
+     "joey": 7,
      "kok": 5,
-     "chode": 15,
-     "marty": 16,
-     "gunnin": 7,
-     "bigboys": 4
+     "chode": 7,
+     "marty": 7,
+     "gunnin": 5,
+     "bigboys": 3
     },
-    "holdout": "marty",
     "backers": [
-     "marty"
+     "gunnin"
     ],
-    "pool": 29,
-    "total": 58,
+    "pool": 17,
+    "total": 34,
     "debate": {
      "joey": {
-      "rank": 11,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.0926,
-      "ev": -0.1299,
-      "why": "9.3% to hit vs the market's 10.6%, EV -13.0%; likes the records; not his kind of bet; too swingy for his sizing math"
+      "rank": 7,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.0836,
+      "ev": 0.12,
+      "why": "8.4% to hit vs the market's 7.5%, EV +12.0%; likes the records; not his kind of bet; his record edge bets are 4-7, -5.0u; too swingy for his sizing math"
      },
      "kok": {
       "rank": 5,
-      "of": 29,
+      "of": 17,
       "stance": "on board",
-      "prob": 0.1216,
-      "ev": 0.1428,
-      "why": "12.2% to hit vs the market's 10.6%, EV +14.3%; likes the records; too swingy for his sizing math"
+      "prob": 0.0937,
+      "ev": 0.2556,
+      "why": "9.4% to hit vs the market's 7.5%, EV +25.6%; likes the records; his ML bets are 9-19, -9.7u; too swingy for his sizing math"
      },
      "chode": {
-      "rank": 15,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.0801,
-      "ev": -0.2468,
-      "why": "8.0% to hit vs the market's 10.6%, EV -24.7%; marks it down for the long price; his longshot (+400 to +1000) bets are 0-5, -7.5u; too swingy for his sizing math"
+      "rank": 7,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.0559,
+      "ev": -0.2507,
+      "why": "5.6% to hit vs the market's 7.5%, EV -25.1%; marks it down for the long price; his NCAAB bets are 2-9, -11.7u; too swingy for his sizing math"
      },
      "marty": {
-      "rank": 16,
-      "of": 29,
-      "stance": "opposed",
-      "prob": 0.0938,
-      "ev": -0.1187,
-      "why": "9.4% to hit vs the market's 10.6%, EV -11.9%; likes the records; not his kind of bet; his CS2 bets are 4-17, -13.0u; too swingy for his sizing math"
+      "rank": 7,
+      "of": 17,
+      "stance": "on board",
+      "prob": 0.0794,
+      "ev": 0.0642,
+      "why": "7.9% to hit vs the market's 7.5%, EV +6.4%; likes the records; not his kind of bet; his record edge bets are 0-5, -6.5u; too swingy for his sizing math"
      },
      "gunnin": {
-      "rank": 7,
-      "of": 29,
+      "rank": 5,
+      "of": 17,
       "stance": "on board",
-      "prob": 0.1126,
-      "ev": 0.0586,
-      "why": "11.3% to hit vs the market's 10.6%, EV +5.9%; likes the underdog price; his longshot (+400 to +1000) bets are 0-3, -5.0u; too swingy for his sizing math"
+      "prob": 0.0872,
+      "ev": 0.1689,
+      "why": "8.7% to hit vs the market's 7.5%, EV +16.9%; likes the \"too obvious\" story; his too obvious bets are 1-2, +3.3u; too swingy for his sizing math"
      },
      "bigboys": {
-      "rank": 4,
-      "of": 29,
-      "stance": "on board",
-      "prob": 0.1027,
-      "ev": -0.035,
-      "why": "10.3% to hit vs the market's 10.6%, EV -3.5%; likes the records; too swingy for his sizing math"
+      "rank": 3,
+      "of": 17,
+      "stance": "pushed for it",
+      "prob": 0.0749,
+      "ev": 0.004,
+      "why": "7.5% to hit vs the market's 7.5%, EV +0.4%; likes the records"
      }
-    }
+    },
+    "cut_votes": {
+     "joey": 2,
+     "kok": 1,
+     "marty": 2
+    },
+    "cut_log": [
+     [
+      6,
+      "joey"
+     ],
+     [
+      6,
+      "marty"
+     ],
+     [
+      7,
+      "joey"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      7,
+      "marty"
+     ]
+    ]
    },
-   "reasoning": "Let's not waste the room. From Marty's card: Duel has Lilmix ML +840. Every bot ranked all 29 picks on the table with its own model: Big Boys #4, Kok #5, Gunnin' #7, Joey #11, Chode #15, Marty #16. Agreed in round 16; last to sign was Marty, who had it #16. On board: Kok, Gunnin', Big Boys. Opposed: Joey, Chode, Marty. Last to sign: Marty (#16: 9.4% to hit vs the market's 10.6%, EV -11.9%; likes the records; not his kind of bet; his CS2 bets are 4-17, -13.0u; too swingy for his sizing math). Everything he liked more was blocked by someone else, so he came around in round 16. 6 of 6 signed. Same time tomorrow."
+   "reasoning": "One agenda item: the four best picks. From Gunnin's card: DraftKings has Florida International Panthers ML +1240. Every bot ranked all 17 picks on the table with its own model: Big Boys #3, Kok #5, Gunnin' #5, Joey #7, Chode #7, Marty #7. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Big Boys. On board: Joey, Kok, Chode, Marty, Gunnin'. Votes to cut it: Joey (rounds 6, 7); Marty (rounds 6, 7); Kok (round 7). Never enough to knock it off in 7 rounds. Last four standing."
   }
  ],
  "brain": {
@@ -1751,8 +1813,9 @@
    ]
   },
   "2026-12-16": {
-   "rounds": 16,
-   "pool": 29,
+   "format": "voteoff",
+   "rounds": 7,
+   "pool": 17,
    "voters": [
     "joey",
     "kok",
@@ -1769,16 +1832,226 @@
     "gunnin": "Boston Celtics -21.5",
     "bigboys": "Josh Hart Under 7.5 rebounds"
    },
+   "cuts": [
+    {
+     "round": 1,
+     "left": 17,
+     "out": [
+      {
+       "pick": "Columbia Lions ML",
+       "price": 114,
+       "backers": [
+        "kok"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "chode",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Grant Williams Under 3.5 rebounds",
+       "price": -164,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "gunnin"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 2,
+     "left": 15,
+     "out": [
+      {
+       "pick": "Over 55.5",
+       "price": -112,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "gunnin",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Boston Celtics -21.5",
+       "price": 310,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 2,
+       "by": [
+        "kok",
+        "marty"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 3,
+     "left": 13,
+     "out": [
+      {
+       "pick": "Radford Highlanders ML",
+       "price": 159,
+       "backers": [
+        "kok"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "marty",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Over 225.5",
+       "price": -110,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "kok",
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 4,
+     "left": 11,
+     "out": [
+      {
+       "pick": "New Orleans Pelicans +6.5",
+       "price": -118,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "kok",
+        "marty",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "San Antonio Spurs -10.5",
+       "price": 315,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "marty",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 5,
+     "left": 9,
+     "out": [
+      {
+       "pick": "Josh Hart Under 7.5 rebounds",
+       "price": -114,
+       "backers": [
+        "bigboys"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "kok",
+        "marty",
+        "gunnin"
+       ]
+      },
+      {
+       "pick": "North Florida Ospreys +23.5",
+       "price": -126,
+       "backers": [
+        "kok"
+       ],
+       "votes": 3,
+       "by": [
+        "kok",
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 6,
+     "left": 7,
+     "out": [
+      {
+       "pick": "Milwaukee Bucks ML",
+       "price": 620,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "kok",
+        "marty",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "San Antonio Spurs ML",
+       "price": -119,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "kok",
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 7,
+     "left": 5,
+     "out": [
+      {
+       "pick": "Utah Valley Wolverines +10.5",
+       "price": 203,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    }
+   ],
    "pitches": [
     {
      "bot": "joey",
      "pick": "Portland Pilots +5.5",
      "price": 210,
      "rank": 1,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 27,
-     "blocker_why": "27.8% to hit vs the market's 32.3%, EV -13.8%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "made_it": true
     },
     {
      "bot": "joey",
@@ -1786,29 +2059,29 @@
      "price": 203,
      "rank": 2,
      "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 28,
-     "blocker_why": "28.5% to hit vs the market's 33.0%, EV -13.7%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "cut_round": 7,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 16,
+     "cut_why": "28.5% to hit vs the market's 33.0%, EV -13.7%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
     },
     {
      "bot": "joey",
      "pick": "Dartmouth Big Green +2.5",
      "price": 239,
      "rank": 3,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 25,
-     "blocker_why": "25.4% to hit vs the market's 29.5%, EV -14.0%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "made_it": true
     },
     {
      "bot": "kok",
      "pick": "Portland Pilots +5.5",
      "price": 210,
      "rank": 1,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 27,
-     "blocker_why": "27.8% to hit vs the market's 32.3%, EV -13.8%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "made_it": true
     },
     {
      "bot": "kok",
@@ -1816,19 +2089,22 @@
      "price": 203,
      "rank": 2,
      "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 28,
-     "blocker_why": "28.5% to hit vs the market's 33.0%, EV -13.7%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "cut_round": 7,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 16,
+     "cut_why": "28.5% to hit vs the market's 33.0%, EV -13.7%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
     },
     {
      "bot": "kok",
      "pick": "Dartmouth Big Green +2.5",
      "price": 239,
      "rank": 3,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 25,
-     "blocker_why": "25.4% to hit vs the market's 29.5%, EV -14.0%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "made_it": true
     },
     {
      "bot": "chode",
@@ -1836,9 +2112,15 @@
      "price": -110,
      "rank": 1,
      "made_it": false,
-     "blocked_by": "kok",
-     "blocker_rank": 25,
-     "blocker_why": "49.3% to hit vs the market's 52.4%, EV -5.8%; marks it down for the line movement; not his kind of bet; his no strong signal bets are 2-6, -4.2u"
+     "cut_round": 3,
+     "cut_by": [
+      "kok",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 15,
+     "cut_why": "49.3% to hit vs the market's 52.4%, EV -5.8%; marks it down for the line movement; not his kind of bet; his no strong signal bets are 2-6, -4.2u"
     },
     {
      "bot": "chode",
@@ -1846,29 +2128,38 @@
      "price": -112,
      "rank": 2,
      "made_it": false,
-     "blocked_by": "bigboys",
-     "blocker_rank": 24,
-     "blocker_why": "49.2% to hit vs the market's 52.8%, EV -6.9%; marks it down for the over"
+     "cut_round": 2,
+     "cut_by": [
+      "joey",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "bigboys",
+     "cut_worst_rank": 16,
+     "cut_why": "49.2% to hit vs the market's 52.8%, EV -6.9%; marks it down for the over"
     },
     {
      "bot": "chode",
-     "pick": "Drew O'Connor Over 1.5 shots",
-     "price": -102,
+     "pick": "New Orleans Pelicans +6.5",
+     "price": -118,
      "rank": 3,
      "made_it": false,
-     "blocked_by": "bigboys",
-     "blocker_rank": 27,
-     "blocker_why": "46.2% to hit vs the market's 50.5%, EV -8.6%; marks it down for the over"
+     "cut_round": 4,
+     "cut_by": [
+      "kok",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 16,
+     "cut_why": "47.1% to hit vs the market's 54.1%, EV -13.1%; marks it down for home court/ice; not his kind of bet; his SPREAD bets are 4-9, -5.6u"
     },
     {
      "bot": "marty",
      "pick": "Portland Pilots +5.5",
      "price": 210,
      "rank": 1,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 27,
-     "blocker_why": "27.8% to hit vs the market's 32.3%, EV -13.8%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "made_it": true
     },
     {
      "bot": "marty",
@@ -1876,19 +2167,31 @@
      "price": 203,
      "rank": 2,
      "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 28,
-     "blocker_why": "28.5% to hit vs the market's 33.0%, EV -13.7%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
+     "cut_round": 7,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 16,
+     "cut_why": "28.5% to hit vs the market's 33.0%, EV -13.7%; marks it down for the line movement; his NCAAB bets are 2-9, -11.7u"
     },
     {
      "bot": "marty",
      "pick": "San Antonio Spurs ML",
      "price": -119,
      "rank": 3,
-     "made_it": true,
-     "blocked_by": null,
-     "blocker_rank": null,
-     "blocker_why": null
+     "made_it": false,
+     "cut_round": 6,
+     "cut_by": [
+      "kok",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "gunnin",
+     "cut_worst_rank": 11,
+     "cut_why": "52.8% to hit vs the market's 54.3%, EV -2.8%; likes the records; his ML bets are 1-3, +1.8u"
     },
     {
      "bot": "gunnin",
@@ -1896,9 +2199,14 @@
      "price": 310,
      "rank": 1,
      "made_it": false,
-     "blocked_by": "kok",
-     "blocker_rank": 29,
-     "blocker_why": "20.9% to hit vs the market's 24.4%, EV -14.3%; marks it down for home court/ice; his dog (+200 to +399) bets are 2-9, -9.7u"
+     "cut_round": 2,
+     "cut_by": [
+      "kok",
+      "marty"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 17,
+     "cut_why": "20.9% to hit vs the market's 24.4%, EV -14.3%; marks it down for home court/ice; his dog (+200 to +399) bets are 2-9, -9.7u"
     },
     {
      "bot": "gunnin",
@@ -1906,9 +2214,15 @@
      "price": 315,
      "rank": 2,
      "made_it": false,
-     "blocked_by": "marty",
-     "blocker_rank": 27,
-     "blocker_why": "19.1% to hit vs the market's 24.1%, EV -20.9%; marks it down for the long price; his dog (+200 to +399) bets are 1-7, -9.2u"
+     "cut_round": 4,
+     "cut_by": [
+      "joey",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "marty",
+     "cut_worst_rank": 16,
+     "cut_why": "19.1% to hit vs the market's 24.1%, EV -20.9%; marks it down for the long price; his dog (+200 to +399) bets are 1-7, -9.2u"
     },
     {
      "bot": "gunnin",
@@ -1916,9 +2230,16 @@
      "price": 620,
      "rank": 3,
      "made_it": false,
-     "blocked_by": "marty",
-     "blocker_rank": 20,
-     "blocker_why": "11.1% to hit vs the market's 13.9%, EV -19.8%; marks it down for the long price; not his kind of bet; his ML bets are 0-4, -6.0u; too swingy for his sizing math"
+     "cut_round": 6,
+     "cut_by": [
+      "joey",
+      "kok",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "marty",
+     "cut_worst_rank": 11,
+     "cut_why": "11.1% to hit vs the market's 13.9%, EV -19.8%; marks it down for the long price; not his kind of bet; his ML bets are 0-4, -6.0u; too swingy for his sizing math"
     },
     {
      "bot": "bigboys",
@@ -1926,56 +2247,54 @@
      "price": -114,
      "rank": 1,
      "made_it": false,
-     "blocked_by": "gunnin",
-     "blocker_rank": 26,
-     "blocker_why": "50.0% to hit vs the market's 53.3%, EV -6.1%"
+     "cut_round": 5,
+     "cut_by": [
+      "joey",
+      "kok",
+      "marty",
+      "gunnin"
+     ],
+     "cut_worst": "gunnin",
+     "cut_worst_rank": 16,
+     "cut_why": "50.0% to hit vs the market's 53.3%, EV -6.1%"
     },
     {
      "bot": "bigboys",
      "pick": "South Florida Bulls ML",
      "price": 257,
      "rank": 2,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 24,
-     "blocker_why": "24.0% to hit vs the market's 28.0%, EV -14.2%; marks it down for the underdog price; his NCAAB bets are 2-9, -11.7u"
+     "made_it": true
     },
     {
      "bot": "bigboys",
      "pick": "Florida International Panthers ML",
      "price": 1240,
      "rank": 3,
-     "made_it": false,
-     "blocked_by": "chode",
-     "blocker_rank": 17,
-     "blocker_why": "5.6% to hit vs the market's 7.5%, EV -25.1%; marks it down for the long price; his NCAAB bets are 2-9, -11.7u; too swingy for his sizing math"
+     "made_it": true
     }
    ],
+   "benched": 12,
    "agreed": [
     {
-     "pick": "Tulpar ML",
-     "round": 13,
-     "holdout": "chode"
+     "pick": "Portland Pilots +5.5",
+     "cut_votes": 8
     },
     {
-     "pick": "Coinstep United ML",
-     "round": 15,
-     "holdout": "marty"
+     "pick": "Dartmouth Big Green +2.5",
+     "cut_votes": 0
     },
     {
-     "pick": "San Antonio Spurs ML",
-     "round": 16,
-     "holdout": "gunnin"
+     "pick": "South Florida Bulls ML",
+     "cut_votes": 3
     },
     {
-     "pick": "Lilmix ML",
-     "round": 16,
-     "holdout": "marty"
+     "pick": "Florida International Panthers ML",
+     "cut_votes": 5
     }
    ]
   }
  },
- "updated": "2026-12-16T07:32:54.330634+00:00",
+ "updated": "2026-12-16T07:38:05.886313+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 1,

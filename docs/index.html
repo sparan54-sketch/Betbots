@@ -2462,7 +2462,7 @@ function seat(k, name, ang, signed) {
     ${signed ? `<g transform="translate(${x + 44} ${top + 18})"><circle r="13" fill="#78a832" stroke="#0b0f17" stroke-width="2"/><path d="M-6 0 l4 5 l8 -9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` : ""}</g>`;
 }
 function tableScene(card) {
-  const n = card.picks.length, met = n > 0;
+  const n = card.picks.length, met = n > 0, vo = met && (card.picks[0].ceo || {}).format === "voteoff";
   const back = SEATS.filter(s => Math.sin(s[2] * Math.PI / 180) < 0), front = SEATS.filter(s => Math.sin(s[2] * Math.PI / 180) >= 0);
   const cups = SEATS.map(([k, , ang]) => { const a = ang * Math.PI / 180, x = 600 + 232 * Math.cos(a), y = 410 + 76 * Math.sin(a);
     return `<g transform="translate(${x} ${y})"><ellipse cx="0" cy="6" rx="15" ry="5" fill="#e9e2cf"/><path d="M-9 -12 h18 l-2 16 h-14z" fill="#f4ead5"/><ellipse cx="0" cy="-12" rx="9" ry="3" fill="#4a2c18"/></g>`; }).join("");
@@ -2488,7 +2488,7 @@ function tableScene(card) {
     <ellipse cx="600" cy="410" rx="300" ry="110" fill="none" stroke="#2a1a10" stroke-width="3"/>
     ${cups}${papers}
     <g transform="translate(600 456)"><rect x="-86" y="-14" width="172" height="28" rx="6" fill="#121722" stroke="#e9c46a" stroke-width="2"/>
-      <text x="0" y="6" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#e9c46a">${met ? `${n} PICKS · 6 OF 6 SIGNED` : "AGENDA: 4 PICKS"}</text></g>
+      <text x="0" y="6" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#e9c46a">${!met ? "AGENDA: 4 PICKS" : vo ? `LAST ${n} STANDING` : `${n} PICKS · 6 OF 6 SIGNED`}</text></g>
     ${front.map(s => seat(s[0], s[1], s[2], met)).join("")}
   </svg>`;
 }
@@ -2501,6 +2501,15 @@ function ceoStand(c) {
   const by = {};
   Object.entries(c.debate).forEach(([k, d]) => (by[d.stance] = by[d.stance] || []).push(CEO_NAMES[k] || k));
   const groups = ["pushed for it", "on board", "hesitant", "opposed"].filter(st => by[st]).map(st => `${stBadge(st)}${esc(by[st].join(", "))}`).join(" &nbsp;");
+  if (c.format === "voteoff") {
+    const log = {};
+    (c.cut_log || []).forEach(([r, k]) => (log[k] = log[k] || []).push(r));
+    const ks = Object.keys(log).sort((a, b) => log[a][0] - log[b][0]);
+    const tail = !c.rounds ? " Not enough real picks for a vote: it went straight on the card."
+      : !ks.length ? ` Nobody voted to cut it in any of the ${c.rounds} rounds.`
+      : ` Votes to cut it: ${ks.map(k => `<b>${esc(CEO_NAMES[k] || k)}</b> (round${log[k].length > 1 ? "s" : ""} ${log[k].join(", ")})`).join("; ")}. Never enough to knock it off in ${c.rounds} rounds.`;
+    return `<div class="stand">${groups}.${tail}</div>`;
+  }
   const h = c.debate[c.holdout], name = CEO_NAMES[c.holdout] || c.holdout;
   const late = c.round > 3 ? ` Last to sign: <b>${esc(name)}</b>, who had it #${h.rank} of ${h.of}. Everything ${esc(name)} liked more was blocked by another bot, so ${esc(name)} came around in round ${c.round}.`
     : c.round === 1 ? " Every bot's favorite: signed in round 1." : ` Signed by round ${c.round}: every bot had it in its top ${c.round}.`;
@@ -2515,7 +2524,7 @@ function ceoRow(p) {
   const c = p.ceo || {}, votes = Object.entries(c.votes || {}).sort((a, b) => a[1] - b[1]);
   return `<div class="buy gbuy"><div class="bt"><span class="nm">${esc(p.pick)}${kxTag(p)}${altTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
     <div class="bm">From ${esc((c.backers || []).map(b => CEO_NAMES[b] || b).join(" + "))} · ${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>
-    <div class="votes"><span class="signed">${votes.length}/${votes.length} signed · round ${c.round}</span>${votes.map(([k, v]) => `<span class="vote" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)} #${v}</span>`).join("")}</div>
+    <div class="votes"><span class="signed">${c.format === "voteoff" ? (c.rounds ? `survived ${c.rounds} rounds · ${Object.values(c.cut_votes || {}).reduce((a, b) => a + b, 0)} cut votes` : "no vote needed") : `${votes.length}/${votes.length} signed · round ${c.round}`}</span>${votes.map(([k, v]) => `<span class="vote" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)} #${v}</span>`).join("")}</div>
     ${ceoStand(c)}
     ${c.debate ? `<details open><summary>Why each bot voted the way it did</summary>${ceoDebate(c)}</details>` : ""}
     <details><summary>The Chairman's notes</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
@@ -2526,16 +2535,20 @@ function ceoPitches(m) {
   m.pitches.forEach(x => (by[x.bot] = by[x.bot] || []).push(x));
   return `<h3 class="ch3" style="font:400 14px Bungee,sans-serif;color:#e9c46a;margin:16px 0 8px">What each bot pushed for</h3>` +
     Object.entries(by).map(([k, xs]) => `<p class="pitch">${whoChip(k)} ${xs.map(x => `<b>${esc(x.pick)}</b> ${fmtOdds(x.price)} (#${x.rank}) ` +
-      (x.made_it ? `<span class="ok">made the card</span>` : `<span class="no">blocked by ${esc(CEO_NAMES[x.blocked_by] || x.blocked_by)}</span>, who had it #${x.blocker_rank}: ${esc(x.blocker_why)}`)).join("; ")}.</p>`).join("");
+      (x.made_it ? `<span class="ok">made the card</span>` : x.cut_by ? `<span class="no">voted off in round ${x.cut_round}</span> by ${esc(x.cut_by.map(k => CEO_NAMES[k] || k).join(", "))}; ${esc(CEO_NAMES[x.cut_worst] || x.cut_worst)} had it #${x.cut_worst_rank}: ${esc(x.cut_why)}` : `<span class="no">blocked by ${esc(CEO_NAMES[x.blocked_by] || x.blocked_by)}</span>, who had it #${x.blocker_rank}: ${esc(x.blocker_why)}`)).join("; ")}.</p>`).join("");
 }
 function renderCeo() {
   const el = document.getElementById("tab-ceo"), b = state.bots.ceo;
   const card = b && b.picks.length ? latestCard(b) : { date: "", picks: [] };
   const head = `<div class="scene">${tableScene(card)}<div class="scene-title"><b>The Round Table</b><span>Israeli CEO Bot's boardroom</span></div></div>`;
-  const how = "Once every bot has posted its card, the Chairman puts every pick from every card on the table and each bot ranks the whole pile with its own model. Each round, every bot signs one more pick down its list. Nobody leaves until four picks have all six signatures.";
+  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks: nothing a bot only took to fill its card) and each bot ranks the whole pile with its own model. Then the vote-off: every round each bot votes to cut the two picks it likes least, and the two with the most votes leave the table, until four are left.";
   if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Israeli CEO Bot</h2><p class="muted">${esc(how)}</p><div class="empty">The table hasn't met yet.</div></div></div>`; return; }
   const s = b.summary, last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result), m = (b.meetings || {})[card.date];
-  const minutes = m ? [`${m.pool} picks on the table from ${m.voters.length} bots.`,
+  const minutes = m && m.format === "voteoff" ? [`${m.pool} real picks on the table from ${m.voters.length} bots${m.benched ? ` (${m.benched} fallback pick${m.benched === 1 ? "" : "s"} kept off)` : ""}.`,
+    `Favorites: ${Object.entries(m.favorites).map(([k, f]) => `${CEO_NAMES[k] || k}: ${f}`).join("; ")}.`,
+    ...m.cuts.map(c => `Round ${c.round} (${c.left} left): voted off ${c.out.map(o => `${o.pick} ${fmtOdds(o.price)} (${o.votes} vote${o.votes === 1 ? "" : "s"}: ${o.by.map(k => CEO_NAMES[k] || k).join(", ")})`).join(" and ")}.`),
+    m.rounds ? `Last ${m.agreed.length} standing: ${m.agreed.map(a => a.pick).join("; ")}.` : `No vote needed: only ${m.agreed.length} real pick${m.agreed.length === 1 ? "" : "s"}.`]
+    : m ? [`${m.pool} picks on the table from ${m.voters.length} bots.`,
     `Round 1 favorites: ${Object.entries(m.favorites).map(([k, f]) => `${CEO_NAMES[k] || k}: ${f}`).join("; ")}.`,
     ...m.agreed.map(a => `${a.pick}: agreed in round ${a.round}${a.round > 1 ? `, last to sign ${CEO_NAMES[a.holdout] || a.holdout}` : ""}.`),
     `Nobody left until round ${m.rounds}.`] : [];

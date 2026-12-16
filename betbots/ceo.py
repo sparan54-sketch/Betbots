@@ -1,23 +1,24 @@
 """Israeli CEO Bot: the daily table meeting.
 
-Once every other bot has posted its card for a date, the CEO puts every pick from every card on the table (the pool:
+Once every other bot has posted its card for a date, the CEO puts every real pick from every card on the table (the pool:
 the picks that haven't started, without Marty's Joey-vs-Kok call, one entry per bet when two bots made the same one;
-an alt-line pick is rated on its own line's price, see table_fair).
+an alt-line pick is rated on its own line's price, see table_fair). No fallbacks: a pick its own bot flagged as a
+filler (`forced`: the thin-board daily-minimum plays and the house-rule picks its model doesn't like; `fallback`: a
+pick from outside the bot's lane) never reaches the table. If fewer than four real picks are left, his card is shorter.
 Each bot ranks the whole pool with its own model and its own memory (Persona.evaluate with that bot's brain).
 
-Nobody leaves until all of them agree on four picks. Round 1, each bot will sign off only on its own top pick; every
-round each bot concedes one more place down its list (round k: its top k). A pick is agreed once it is inside every
-bot's list. The meeting ends in the first round with at least four agreed picks; if more than four clear in that round,
-the ones the table likes best overall (lowest total of ranks) are taken. Every pick on the CEO's card is unanimous.
+The vote-off: every round each bot votes to cut the two picks it likes least of those still on the table. The two with
+the most votes go (ties: the one the whole table ranks lower, by total of ranks), and the rounds go on until four are
+left. The last round cuts one if only one has to go.
 
 Every vote is explained (explain): the bot's own chance vs the market's, its EV, the signal in its memory that moved it
 most, whether the bet suits its style (Persona.fit) and its record on bets like it. Each vote gets a stance: pushed
 for it (its top 3), on board (top 8), hesitant (further down) or opposed (further down, and its model says the bet
-loses more than 10% per unit). The
-minutes keep each bot's top 3 pitches and, for those that never got six signatures, who blocked them.
+loses more than 10% per unit). The minutes keep every round's cuts and each bot's top 3 pitches with when they were
+voted off and by whom.
 
-Stakes (1u-3u) follow how quickly the table agreed: 3u when every bot had it in its top quarter of the pool, 2u in
-the top half, otherwise 1u. The picks are graded exactly like the originals.
+Stakes (1u-3u) follow how much the table liked the survivors: 3u when every bot had it in its top quarter of the
+pool, 2u in the top half, otherwise 1u. The picks are graded exactly like the originals.
 """
 from datetime import timedelta
 
@@ -39,7 +40,7 @@ def table_pool(cards, now):
     pool = {}
     for slug, picks in cards.items():
         for p in picks:
-            if p["market"] == "H2H" or p.get("withdrawn") or p.get("result") is not None:
+            if p["market"] == "H2H" or p.get("withdrawn") or p.get("result") is not None or is_fallback(p):
                 continue
             if espn.parse_time(p["start"]) < soon:
                 continue
@@ -49,6 +50,11 @@ def table_pool(cards, now):
             else:
                 pool[k] = dict(p, backers=[slug], fair=table_fair(p))
     return list(pool.values())
+
+
+def is_fallback(p):
+    """A filler its own bot put on the card without an edge: never on the CEO's table."""
+    return bool(p.get("forced") or p.get("fallback"))
 
 
 def table_fair(p):
@@ -105,62 +111,83 @@ def explain(bot, brain, row, rank, size):
             "why": "; ".join(why)}
 
 
-def meeting(pool, voters, n=CARD):
-    """voters: {slug: (persona, brain)}. Returns (agreed picks with their votes, minutes dict)."""
+def meeting(pool, voters, n=CARD, per_round=2):
+    """voters: {slug: (persona, brain)}. The vote-off: each round every bot votes to cut its two least favourite picks
+    still on the table; the two with the most votes go, until `n` are left. Returns (survivors with their votes,
+    minutes dict)."""
     if not pool or not voters:
-        return [], {"rounds": 0, "pool": len(pool), "voters": list(voters), "favorites": {}}
-    ranks, rows, order = {}, {}, {}
-    favorites = {}
+        return [], {"format": "voteoff", "rounds": 0, "pool": len(pool), "voters": list(voters), "favorites": {}, "cuts": []}
+    ranks, rows, order, favorites = {}, {}, {}, {}
     for slug, (bot, brain) in voters.items():
         ranked = bot.evaluate(pool, brain)
         ranks[slug] = {id_(r): i + 1 for i, r in enumerate(ranked)}
         rows[slug] = {id_(r): r for r in ranked}
         order[slug] = ranked
         favorites[slug] = ranked[0]["pick"]
-    want = min(n, len(pool))
-    agreed_at = {}
-    k = 0
-    while len(agreed_at) < want:
-        k += 1
-        for p in pool:
-            key = id_(p)
-            if key not in agreed_at and all(ranks[s][key] <= k for s in voters):
-                agreed_at[key] = k
-    total = lambda p: sum(ranks[s][id_(p)] for s in voters)
-    chosen = sorted((p for p in pool if id_(p) in agreed_at), key=lambda p: (agreed_at[id_(p)], total(p)))[:want]
-    taken = {id_(p) for p in chosen}
+    by_key = {id_(p): p for p in pool}
+    total = lambda key: sum(ranks[s][key] for s in voters)
+    alive = list(by_key)
+    against = {key: [] for key in by_key}          # [(round, voter)] every vote to cut it
+    cuts, out_at = [], {}
+    rnd = 0
+    while len(alive) > n:
+        rnd += 1
+        tally = {key: [] for key in alive}
+        for s in voters:
+            for key in sorted(alive, key=lambda k: ranks[s][k])[-per_round:]:
+                tally[key].append(s)
+                against[key].append((rnd, s))
+        gone = sorted(alive, key=lambda k: (-len(tally[k]), -total(k), k))[:min(per_round, len(alive) - n)]
+        cuts.append({"round": rnd, "left": len(alive), "out": [{"pick": by_key[k]["pick"], "price": by_key[k]["price"],
+                                                                 "backers": by_key[k]["backers"], "votes": len(tally[k]),
+                                                                 "by": tally[k]} for k in gone]})
+        for k in gone:
+            out_at[k] = (rnd, tally[k])
+        alive = [k for k in alive if k not in gone]
     out = []
-    for p in chosen:
-        key = id_(p)
+    for key in sorted(alive, key=total):
+        p = by_key[key]
         votes = {s: ranks[s][key] for s in voters}
-        last = max(votes, key=votes.get)
         debate = {s: explain(voters[s][0], voters[s][1], rows[s][key], votes[s], len(pool)) for s in voters}
-        out.append(dict(p, ceo={"round": agreed_at[key], "votes": votes, "holdout": last, "backers": p["backers"],
-                                "pool": len(pool), "total": total(p), "debate": debate}))
+        cut_votes = {s: sum(1 for _, v in against[key] if v == s) for s in voters}
+        out.append(dict(p, ceo={"format": "voteoff", "rounds": rnd, "votes": votes, "backers": p["backers"],
+                                "pool": len(pool), "total": total(key), "debate": debate,
+                                "cut_votes": {s: c for s, c in cut_votes.items() if c},
+                                "cut_log": [[r, v] for r, v in against[key]]}))
     pitches = []
     for s in voters:
         for r in order[s][:3]:
             key = id_(r)
-            blocker = max(voters, key=lambda o: ranks[o][key])
-            pitches.append({"bot": s, "pick": r["pick"], "price": r["price"], "rank": ranks[s][key], "made_it": key in taken,
-                            "blocked_by": None if key in taken else blocker,
-                            "blocker_rank": None if key in taken else ranks[blocker][key],
-                            "blocker_why": None if key in taken else explain(voters[blocker][0], voters[blocker][1],
-                                                                              rows[blocker][key], ranks[blocker][key],
-                                                                              len(pool))["why"]})
-    return out, {"rounds": k, "pool": len(pool), "voters": list(voters), "favorites": favorites, "pitches": pitches}
+            x = {"bot": s, "pick": r["pick"], "price": r["price"], "rank": ranks[s][key], "made_it": key not in out_at}
+            if key in out_at:
+                rd, by = out_at[key]
+                worst = max(by, key=lambda o: ranks[o][key])
+                x.update(cut_round=rd, cut_by=by, cut_worst=worst, cut_worst_rank=ranks[worst][key],
+                         cut_why=explain(voters[worst][0], voters[worst][1], rows[worst][key], ranks[worst][key],
+                                         len(pool))["why"])
+            pitches.append(x)
+    return out, {"format": "voteoff", "rounds": rnd, "pool": len(pool), "voters": list(voters), "favorites": favorites,
+                 "cuts": cuts, "pitches": pitches}
 
 
 def summary(c):
-    """One line on where the table stood: who pushed, who hesitated, who opposed, and why the holdout came around."""
+    """One line on where the table stood: who pushed, who hesitated, who opposed, and who tried to vote it off."""
     by = {}
     for s, d in c["debate"].items():
         by.setdefault(d["stance"], []).append(NAMES.get(s, s))
     bits = [f"{st.capitalize()}: {', '.join(by[st])}." for st in ("pushed for it", "on board", "hesitant", "opposed") if st in by]
-    h = c["debate"][c["holdout"]]
-    if c["round"] > 3:
-        bits.append(f"Last to sign: {NAMES.get(c['holdout'], c['holdout'])} (#{h['rank']}: {h['why']}). Everything "
-                    f"he liked more was blocked by someone else, so he came around in round {c['round']}.")
+    if not c.get("rounds"):
+        bits.append("Not enough real picks on the table for a vote: it went straight on the card.")
+        return " ".join(bits)
+    log = {}
+    for r, s in c.get("cut_log", []):
+        log.setdefault(s, []).append(r)
+    if not log:
+        bits.append(f"Nobody voted to cut it in any of the {c['rounds']} rounds.")
+    else:
+        who = "; ".join(f"{NAMES.get(s, s)} (round{'s' if len(rs) > 1 else ''} {', '.join(map(str, rs))})"
+                        for s, rs in sorted(log.items(), key=lambda x: x[1][0]))
+        bits.append(f"Votes to cut it: {who}. Never enough to knock it off in {c['rounds']} rounds.")
     return " ".join(bits)
 
 

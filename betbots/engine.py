@@ -698,8 +698,9 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
         return
     pool = ceo.table_pool(cards, now)
     agreed, minutes = ceo.meeting(pool, {s: (BOTS[s], o["brain"]) for s, o in others.items()})
+    benched = sum(1 for c in cards.values() for p in c if p["market"] != "H2H" and ceo.is_fallback(p))
     if not agreed:
-        print(f"Israeli CEO Bot: nothing left on the table for {label} (every pick has started)")
+        print(f"Israeli CEO Bot: no real picks on the table for {label} (every pick has started or is a fallback)")
         return
     skip = {"id", "result", "pl", "final", "graded_at", "made_at", "reasoning", "units", "backers", "date", "ceo"}
     picks = []
@@ -710,13 +711,18 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
         p["reasoning"] = bot.reasoning(p, st["brain"], seed=f"ceo{r['event_id']}{label}")
         picks.append(p)
     st["picks"].extend(picks)
-    minutes["agreed"] = [{"pick": p["pick"], "round": p["ceo"]["round"], "holdout": p["ceo"]["holdout"]} for p in picks]
+    minutes["benched"] = benched
+    minutes["agreed"] = [{"pick": p["pick"], "cut_votes": sum(p["ceo"]["cut_votes"].values())} for p in picks]
     st.setdefault("meetings", {})[label] = minutes
     st["meetings"] = dict(sorted(st["meetings"].items())[-30:])
     post = announcement(bot, picks, st)
     fav = "; ".join(f"{bot.NAMES.get(s, s)}: {f}" for s, f in minutes["favorites"].items())
-    post += (f"\n_The table: {minutes['pool']} picks from {len(minutes['voters'])} bots. Round 1 favorites: {fav}. "
-             f"Nobody left until round {minutes['rounds']}, when all {len(minutes['voters'])} had signed four picks._")
+    rounds = " ".join(f"R{c['round']}: " + ", ".join(f"{o['pick']} ({o['votes']})" for o in c["out"]) + "."
+                      for c in minutes["cuts"])
+    post += (f"\n_The table: {minutes['pool']} real picks from {len(minutes['voters'])} bots ({benched} fallback "
+             f"pick{'s' if benched != 1 else ''} kept off). Favorites: {fav}. "
+             + (f"Voted off two at a time: {rounds} Last {len(picks)} standing._" if minutes["rounds"]
+                else f"No vote needed: only {len(picks)} real pick{'s' if len(picks) != 1 else ''}._"))
     print("\n" + post + "\n")
     if not dry:
         save(bot, st, data_dir, now)

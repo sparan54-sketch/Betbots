@@ -1,4 +1,4 @@
-"""Israeli CEO Bot: the table pool, the unanimous meeting, stakes, and the run step."""
+"""Israeli CEO Bot: the table pool (no fallbacks), the vote-off meeting, stakes, and the run step."""
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -52,35 +52,57 @@ class Pool(unittest.TestCase):
 
 
 class Meeting(unittest.TestCase):
-    def test_four_unanimous_picks_and_the_rounds(self):
-        names = list("ABCDEFG")
+    def test_vote_off_two_at_a_time_until_four(self):
+        names = list("ABCDEFGH")
         pool = [dict(pick(n, n), backers=["joey"]) for n in names]
         br = B.new_brain({"move": 0.0})
-        voters = {"joey": (Ranker(list("ABCDEFG")), br), "kok": (Ranker(list("GFEDCBA")), br),
-                  "chode": (Ranker(list("DABCEFG")), br)}
+        voters = {"joey": (Ranker(list("ABCDEFGH")), br), "kok": (Ranker(list("HGFEDCBA")), br),
+                  "chode": (Ranker(list("DABCEFGH")), br)}
         agreed, mins = ceo.meeting(pool, voters)
         self.assertEqual(len(agreed), 4)
-        for p in agreed:                                   # every pick is inside every bot's list at that round
-            self.assertTrue(all(v <= p["ceo"]["round"] for v in p["ceo"]["votes"].values()))
-        self.assertEqual(mins["rounds"], max(p["ceo"]["round"] for p in agreed))
-        self.assertEqual(agreed[0]["pick"], "D")             # first to clear: D is in everyone's top 4
-        self.assertEqual(agreed[0]["ceo"]["round"], 4)
-        d = agreed[0]["ceo"]["debate"]                       # every vote explained, with a stance
+        self.assertEqual(mins["rounds"], 2)                       # 8 -> 6 -> 4
+        self.assertEqual([len(c["out"]) for c in mins["cuts"]], [2, 2])
+        # round 1: joey cuts G,H; kok cuts A,B; chode cuts G,H -> G and H go (2 votes each)
+        self.assertEqual(sorted(o["pick"] for o in mins["cuts"][0]["out"]), ["G", "H"])
+        self.assertTrue(all(o["votes"] == 2 for o in mins["cuts"][0]["out"]))
+        # round 2: joey cuts E,F; kok cuts A,B; chode cuts E,F -> E and F go
+        self.assertEqual(sorted(o["pick"] for o in mins["cuts"][1]["out"]), ["E", "F"])
+        self.assertEqual(sorted(p["pick"] for p in agreed), list("ABCD"))
+        a = next(p for p in agreed if p["pick"] == "A")["ceo"]
+        self.assertEqual(a["cut_votes"], {"kok": 2})               # kok voted to cut A in both rounds
+        self.assertIn("Votes to cut it: Kok (rounds 1, 2)", ceo.summary(a))
+        d = next(p for p in agreed if p["pick"] == "D")["ceo"]["debate"]
         self.assertEqual(set(d), {"joey", "kok", "chode"})
         self.assertEqual(d["chode"]["stance"], "pushed for it")       # D is Chode's #1
         self.assertEqual(d["joey"]["stance"], "on board")             # Joey's #4
         self.assertEqual(ceo.stance(12, -0.2), "opposed")
         self.assertEqual(ceo.stance(12, -0.05), "hesitant")
         self.assertIn("to hit vs the market's", d["joey"]["why"])
-        blocked = [x for x in mins["pitches"] if not x["made_it"]]
-        self.assertTrue(blocked and all(x["blocked_by"] for x in blocked))
+        cut = [x for x in mins["pitches"] if not x["made_it"]]       # kok's top 3 (H, G, F) were all voted off
+        self.assertEqual(sorted(x["pick"] for x in cut), ["F", "G", "H"])
+        self.assertTrue(all(x["cut_by"] and x["cut_round"] and x["cut_why"] for x in cut))
+
+    def test_odd_pool_last_round_cuts_one(self):
+        pool = [dict(pick(n, n), backers=["joey"]) for n in "ABCDE"]
+        br = B.new_brain({"move": 0.0})
+        agreed, mins = ceo.meeting(pool, {"joey": (Ranker(list("ABCDE")), br), "kok": (Ranker(list("ABCDE")), br)})
+        self.assertEqual([p["pick"] for p in agreed], list("ABCD"))
+        self.assertEqual(len(mins["cuts"]), 1)
+        self.assertEqual([o["pick"] for o in mins["cuts"][0]["out"]], ["E"])
+
+    def test_no_fallbacks_on_the_table(self):
+        cards = {"joey": [pick("1", "A ML"), pick("2", "Filler ML", forced=True)],
+                 "kok": [pick("3", "Outside lane ML", fallback=True)]}
+        self.assertEqual([p["pick"] for p in ceo.table_pool(cards, NOW)], ["A ML"])
 
     def test_small_pool_and_empty(self):
         pool = [dict(pick(n, n), backers=["joey"]) for n in "AB"]
         br = B.new_brain({"move": 0.0})
-        agreed, _ = ceo.meeting(pool, {"joey": (Ranker(["A", "B"]), br), "kok": (Ranker(["B", "A"]), br)})
+        agreed, mins = ceo.meeting(pool, {"joey": (Ranker(["A", "B"]), br), "kok": (Ranker(["B", "A"]), br)})
         self.assertEqual(sorted(p["pick"] for p in agreed), ["A", "B"])
-        self.assertEqual(ceo.meeting([], {}), ([], {"rounds": 0, "pool": 0, "voters": [], "favorites": {}}))
+        self.assertEqual(mins["rounds"], 0)
+        self.assertIn("straight on the card", ceo.summary(agreed[0]["ceo"]))
+        self.assertEqual(ceo.meeting([], {})[0], [])
 
     def test_stakes(self):
         self.assertEqual(ceo.stake({"votes": {"a": 2, "b": 5}, "pool": 20}), 3.0)
@@ -117,7 +139,7 @@ class RunStep(unittest.TestCase):
             self.assertEqual(len(p["ceo"]["votes"]), 6)
             self.assertIn(p["units"], (1.0, 2.0, 3.0))
             self.assertTrue(p["id"].startswith("ceo-2026-12-15-"))
-            self.assertIn("6 of 6 signed", p["reasoning"])
+            self.assertIn("vote-off", p["reasoning"])
         self.assertIn("2026-12-15", st["meetings"])
 
     def test_never_cards_from_the_board(self):

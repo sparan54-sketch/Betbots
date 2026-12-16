@@ -1,7 +1,7 @@
 # The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot vs We Like Big Boys Bot, chaired by Israeli CEO Bot
 
 Six independent sports-betting bots with their own personalities, picking styles and memories, plus a seventh, Israeli CEO Bot, who
-makes no picks of his own: he sits the other six at a round table and keeps them there until they agree on four.
+makes no picks of his own: he sits the other six at a round table and has them vote picks off until four are left.
 Each bot posts **5-7 wagers a day**: Joey from the major sports, Kok from women's college basketball and NHL shots
 props, Marty from Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
 **-250 to +250**; Gunnin' and Gunnin' Bot: **+250 to +2500**). A dashboard
@@ -143,22 +143,25 @@ He picks nothing from the board. Once all six bots have posted their cards for a
 (`betbots/ceo.py`), automatically after every `nightly`/`daily`/`picks` run, or by hand with
 `python -m betbots ceo --date YYYY-MM-DD`:
 
-- **The table:** every pick on every card for that date that hasn't started yet. Marty's Joey-vs-Kok call is left
-  off (it isn't a bet on a game), and a bet two bots both made is one entry.
+- **The table:** every real pick on every card for that date that hasn't started yet. **No fallbacks:** a pick its
+  own bot flagged as filler (`forced`: the thin-board daily-minimum plays and house-rule picks its model doesn't like;
+  `fallback`: picks from outside its lane) never reaches the table, and if fewer than four real picks are left his
+  card is shorter. Marty's Joey-vs-Kok call is left off (it isn't a bet on a game), and a bet two bots both made is
+  one entry.
 - **The votes:** each of the six ranks the whole table with its own model and memory.
-- **Nobody leaves:** round 1, each bot signs only its own favorite; every round, each signs one more pick down its
-  list. A pick is agreed once all six have signed it. The meeting ends in the first round with four agreed picks
-  (ties: the lowest total of ranks). Every pick on his card is unanimous.
+- **The vote-off:** every round each bot votes to cut the two picks it likes least of those still on the table. The
+  two with the most votes go (ties: the one the whole table ranks lower), and the rounds go on until four are left
+  (the last round cuts one if only one has to go).
 - **The debate:** every vote is explained from that bot's own model: its chance vs the market's, its EV, the signal
   in its memory that moved it most, whether the bet suits its style, and its record on bets like it. Each bot is
   marked *pushed for it* (its top 3), *on board* (top 8), *hesitant* or *opposed* (further down, and it thinks the
-  bet loses more than 10% per unit). The minutes list each bot's top 3 and, for those that didn't make it, who
-  blocked them and why. Joey's alt-line picks are rated on their own price (the original line's fair chance with
-  the alt price's margin), not on the easier original line.
+  bet loses more than 10% per unit). The minutes list every round's cuts with who voted for them, and each bot's
+  top 3 with the round it was voted off and why. Joey's alt-line picks are rated on their own price (the original
+  line's fair chance with the alt price's margin), not on the easier original line.
 - **Stakes:** 3u when every bot had it in its top quarter of the table, 2u in the top half, otherwise 1u.
 - **Grading:** exactly like the original pick (same line, book and price). His card is 4 picks and doesn't count
-  toward the equal-cards rule. His post and tab show each bot's vote, the round each pick was agreed in, and who
-  held out longest.
+  toward the equal-cards rule. His post and tab show each bot's rank for every survivor, the votes cast to cut it,
+  and every round of the vote-off.
 
 ## How picking works
 

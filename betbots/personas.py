@@ -23,7 +23,7 @@ GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and 
   blind in the other.
 
 ISRAELI CEO - "The Chairman". Makes no picks of his own. Once every bot has posted, he sits all six at a round table
-  and nobody leaves until they unanimously agree on the day's four best picks from their cards (see ceo.py).
+  and they vote the real picks off their cards (no fallbacks), two at a time, until four are left (see ceo.py).
 
 WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: player props on the heaviest rostered player in each game,
   plus a daily prop on a Philadelphia-college grad, one on a Russian-born NHL player and an NBA first-basket scorer.
@@ -1220,19 +1220,20 @@ class IsraeliCEO(Persona):
     slug = "ceo"
     name = "Israeli CEO Bot"
     nickname = "The Chairman"
-    tagline = "Runs the table. Nobody leaves until all six bots agree on the day's four best picks."
+    tagline = "Runs the table. The six bots vote picks off two at a time until the day's best four are left."
     style = ("Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round "
-             "table, puts every pick from every card in the middle, and has each bot rank the whole pile with its own "
-             "model. Nobody leaves until they agree: each round every bot signs off on one more pick down its list, and "
-             "a pick makes his card only once all six have signed it. Four picks a day, every one unanimous. Stakes 1u-3u: "
-             "the faster the table agreed, the bigger the bet.")
+             "table and puts every real pick from every card in the middle: no fallbacks, nothing a bot only took to "
+             "fill its card. Each bot ranks the whole pile with its own model, then the vote-off starts: every round "
+             "each bot votes to cut the two picks it likes least, and the two with the most votes leave the table. "
+             "Round after round, until four are left. Stakes 1u-3u: the more the whole table liked a survivor, the "
+             "bigger the bet.")
     meta = True
     prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
     min_picks = max_picks = 4
     lesson_prefix = "Board minutes:"
-    intros = ["Sit down. Phones on the table.", "Okay, team. Let's align.", "Nobody leaves this room until we agree.",
+    intros = ["Sit down. Phones on the table.", "Okay, team. Let's align.", "Nobody leaves this room until four are left.",
               "Doors are locked. Coffee's on the way.", "One agenda item: the four best picks.", "Let's not waste the room."]
-    outros = ["Meeting adjourned.", "Signed by all six.", "Approved. Unanimous.", "Ship it.",
+    outros = ["Meeting adjourned.", "Last four standing.", "The board has spoken.", "Ship it.",
               "Same time tomorrow.", "Good meeting, everyone."]
     NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys"}
 
@@ -1243,14 +1244,19 @@ class IsraeliCEO(Persona):
         made = " and ".join(nm.get(b, b) for b in c["backers"])
         made = made[:-1] + "'s" if made.endswith("'") else made + "'" if made.endswith("s") else made + "'s"
         votes = ", ".join(f"{nm.get(s, s)} #{v}" for s, v in sorted(c["votes"].items(), key=lambda x: x[1]))
-        when = ("Round 1, no argument." if c["round"] == 1 else
-                f"Agreed in round {c['round']}; last to sign was {nm.get(c['holdout'], c['holdout'])}, "
-                f"who had it #{c['votes'][c['holdout']]}.")
+        if c.get("format") != "voteoff":     # meetings before the vote-off: unanimous rounds
+            when = ("Round 1, no argument." if c["round"] == 1 else
+                    f"Agreed in round {c['round']}; last to sign was {nm.get(c['holdout'], c['holdout'])}, "
+                    f"who had it #{c['votes'][c['holdout']]}.")
+        elif c["rounds"]:
+            when = f"Then the vote-off: {c['rounds']} rounds, two cut at a time, until four were left."
+        else:
+            when = "Only a handful of real picks on the table, so no vote was needed."
         from .ceo import summary
         debate = (" " + summary(c)) if c.get("debate") else ""
         return (f"{rnd.choice(self.intros)} From {made} card: {r.get('book', 'the book')} has {r['pick']} "
                 f"{fmt(r['price'])}. Every bot ranked all {c['pool']} picks on the table with its own model: {votes}. "
-                f"{when}{debate} {len(c['votes'])} of {len(c['votes'])} signed. {rnd.choice(self.outros)}")
+                f"{when}{debate} {rnd.choice(self.outros)}")
 
 
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),

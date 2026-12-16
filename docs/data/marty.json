@@ -3338,13 +3338,445 @@
    "id": "marty-2026-12-15-h2h-2026-12-15-H2H-joey",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Joey"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Joey's card projects +0.30u (4 picks, 5.5u risked) vs Kok's -0.27u. Last 7 days: Joey -5.70u, Kok -4.89u; season ROI -15.6% vs -18.5%. My calls backing Joey: 1-3-0, -4.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. Joey's card projects +0.30u (4 picks, 5.5u risked) vs Kok's -0.27u. Last 7 days: Joey -5.70u, Kok -4.89u; season ROI -15.6% vs -18.5%. My calls backing Joey: 1-3-0, -4.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do.",
+   "final": "Joey -5.50u, Kok -2.03u",
+   "graded_at": "2026-12-16T07:32:18.729671+00:00"
+  },
+  {
+   "event_id": "duel-2744813456719925250",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - European Pro League Series 11",
+   "start": "2026-12-16T09:00:00Z",
+   "matchup": "FORZE Reload vs Tulpar",
+   "market": "ML",
+   "side": "away",
+   "team": "Tulpar",
+   "pick": "Tulpar ML",
+   "line": null,
+   "open_line": null,
+   "price": 285,
+   "open_price": null,
+   "implied": 0.2597,
+   "fair": 0.2465,
+   "prob": 0.254,
+   "ev": -0.0223,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.8840953385829724,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Feuropean-pro-league-series-11%2Fforze-reload-tulpar-2744813456719925250",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
+   "read_at": "2026-12-16T07:32:26+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2744813456719925250",
+   "competitors": [
+    "FORZE Reload",
+    "Tulpar"
+   ],
+   "bo3": {
+    "slug": "forze-reload-vs-tulpar-16-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "FORZE Reload",
+     "rank": 71,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "13-12",
+     "form": 0.42857142857142855,
+     "map_form": 0.5161290322580645
+    },
+    {
+     "name": "TulpaR",
+     "rank": null,
+     "n": 8,
+     "w": 7,
+     "l": 1,
+     "maps": "15-4",
+     "form": 0.75,
+     "map_form": 0.72
+    }
+   ],
+   "id": "marty-2026-12-16-duel-2744813456719925250-ML-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: dog (+200 to +399)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Tulpar ML +285 (Match winner, 26.0% implied, 24.6% no-vig). bo3.gg: FORZE Reload (#71, 4-6 last 10, maps 13-12) vs TulpaR (unranked, 7-1 last 8, maps 15-4). Ranks and form make this side better than the price by ~29.5%. My number: 25.4% to cash, EV -2.2% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+  },
+  {
+   "event_id": "duel-2744807957211439152",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - Svenska Cupen 2026",
+   "start": "2026-12-16T09:00:00Z",
+   "matchup": "Alliance vs Coinstep United",
+   "market": "ML",
+   "side": "away",
+   "team": "Coinstep United",
+   "pick": "Coinstep United ML",
+   "line": null,
+   "open_line": null,
+   "price": 880,
+   "open_price": null,
+   "implied": 0.102,
+   "fair": 0.0976,
+   "prob": 0.0902,
+   "ev": -0.1158,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.0759281089482116,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fsvenska-cupen-2026%2Falliance-coinstep-united-2744807957211439152",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
+   "read_at": "2026-12-16T07:32:26+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2744807957211439152",
+   "competitors": [
+    "Alliance",
+    "Coinstep United"
+   ],
+   "bo3": {
+    "slug": "alliance-cs-vs-coinstep-united-16-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Alliance",
+     "rank": 49,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "12-14",
+     "form": 0.42857142857142855,
+     "map_form": 0.46875
+    },
+    {
+     "name": "Coinstep",
+     "rank": 182,
+     "n": 7,
+     "w": 4,
+     "l": 3,
+     "maps": "9-7",
+     "form": 0.5454545454545454,
+     "map_form": 0.5454545454545454
+    }
+   ],
+   "id": "marty-2026-12-16-duel-2744807957211439152-ML-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Ran the numbers. Twice. This is a pricing bug and I'm reporting it with my wallet. Duel has Coinstep United ML +880 (Match winner, 10.2% implied, 9.8% no-vig). bo3.gg: Alliance (#49, 4-6 last 10, maps 12-14) vs Coinstep (#182, 4-3 last 7, maps 9-7). Ranks and form make this side better than the price by ~35.9%. My number: 9.0% to cash, EV -11.6% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+  },
+  {
+   "event_id": "duel-2743108375666532382",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - Svenska Cupen 2026",
+   "start": "2026-12-16T13:00:00Z",
+   "matchup": "Johnny Speeds vs Lilmix",
+   "market": "ML",
+   "side": "away",
+   "team": "Lilmix",
+   "pick": "Lilmix ML",
+   "line": null,
+   "open_line": null,
+   "price": 840,
+   "open_price": null,
+   "implied": 0.1064,
+   "fair": 0.1022,
+   "prob": 0.0938,
+   "ev": -0.1187,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.0325839470080367,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fsvenska-cupen-2026%2Fjohnny-speeds-lilmix-2743108375666532382",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
+   "read_at": "2026-12-16T07:32:26+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2743108375666532382",
+   "competitors": [
+    "Johnny Speeds",
+    "Lilmix"
+   ],
+   "bo3": {
+    "slug": "johnny-speeds-vs-lilmix-16-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Johnny Speeds",
+     "rank": 112,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "8-14",
+     "form": 0.42857142857142855,
+     "map_form": 0.39285714285714285
+    },
+    {
+     "name": "Lilmix",
+     "rank": 186,
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "maps": "11-16",
+     "form": 0.35714285714285715,
+     "map_form": 0.42424242424242425
+    }
+   ],
+   "id": "marty-2026-12-16-duel-2743108375666532382-ML-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. This is a pricing bug and I'm reporting it with my wallet. Duel has Lilmix ML +840 (Match winner, 10.6% implied, 10.2% no-vig). bo3.gg: Johnny Speeds (#112, 4-6 last 10, maps 8-14) vs Lilmix (#186, 3-7 last 10, maps 11-16). Ranks and form make this side better than the price by ~34.4%. My number: 9.4% to cash, EV -11.9% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Ez money (it's never ez)."
+  },
+  {
+   "event_id": "duel-2744073330825936930",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: North America",
+   "start": "2026-12-17T02:00:00Z",
+   "matchup": "Team Voca vs Chicken Coop",
+   "market": "MAP_RHCP",
+   "side": "home",
+   "team": "Team Voca",
+   "pick": "Team Voca -4.5 rounds (Map 3)",
+   "line": -4.5,
+   "open_line": null,
+   "price": -105,
+   "open_price": null,
+   "implied": 0.5122,
+   "fair": 0.4862,
+   "prob": 0.5006,
+   "ev": -0.0227,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.2576234996588147,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-north-america%2Fteam-voca-chicken-coop-2744073330825936930",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300124, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300125, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300126, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300127, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300128, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797406300129",
+   "read_at": "2026-12-16T07:32:26+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map round handicap",
+   "market_id": "331",
+   "spec": "mapnr=3|hcp=-4.5",
+   "mapnr": 3,
+   "duel_id": "2744073330825936930",
+   "competitors": [
+    "Team Voca",
+    "Chicken Coop"
+   ],
+   "bo3": {
+    "slug": "voca-vs-chicken-coop-esports-17-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "Voca",
+     "rank": 65,
+     "n": 10,
+     "w": 9,
+     "l": 1,
+     "maps": "20-4",
+     "form": 0.7857142857142857,
+     "map_form": 0.7666666666666667
+    },
+    {
+     "name": "Chicken Coop",
+     "rank": 220,
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "maps": "11-12",
+     "form": 0.5,
+     "map_form": 0.4827586206896552
+    }
+   ],
+   "id": "marty-2026-12-16-duel-2744073330825936930-MAP_RHCP-home",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map round handicap",
+    "Odds: fav (-149 to -101)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Respectfully, the model has spoken. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -4.5 rounds (Map 3) -105 (Map round handicap, 51.2% implied, 48.6% no-vig). bo3.gg: Voca (#65, 9-1 last 10, maps 20-4) vs Chicken Coop (#220, 5-5 last 10, maps 11-12). Ranks and form make this side better than the price by ~8.6%. My number: 50.1% to cash, EV -2.3% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. If it misses I'm blaming 128-tick."
+  },
+  {
+   "event_id": "h2h-2026-12-16",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-17T02:30Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "kok",
+   "team": "Kok Gobler Bot",
+   "pick": "Kok to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5015,
+   "ev": -0.0426,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-16T07:32:19+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-16",
+    "joey_ids": [
+     "joey-2026-12-16-401917576-SPREAD-away",
+     "joey-2026-12-16-401920437-SPREAD-away",
+     "joey-2026-12-16-401920242-SPREAD-away",
+     "joey-2026-12-16-401910123-ML-away",
+     "joey-2026-12-16-401910118-PROP-under"
+    ],
+    "kok_ids": [
+     "kok-2026-12-16-401911514-ML-away",
+     "kok-2026-12-16-401918946-SPREAD-away",
+     "kok-2026-12-16-401919329-ML-away",
+     "kok-2026-12-16-401911499-SPREAD-away",
+     "kok-2026-12-16-401892944-SHOTS-over"
+    ],
+    "why": "Kok's card projects +0.04u (5 picks, 5u risked) vs Joey's +0.48u. Last 7 days: Joey -2.80u, Kok -5.30u; season ROI -24.2% vs -21.0%. My calls backing Kok: 1-2-0, -2.18u. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-16-h2h-2026-12-16-H2H-kok",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Kok"
+   ],
+   "reasoning": "Okay, chat, look at this. Kok's card projects +0.04u (5 picks, 5u risked) vs Joey's +0.48u. Last 7 days: Joey -2.80u, Kok -5.30u; season ROI -24.2% vs -21.0%. My calls backing Kok: 1-2-0, -2.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do."
   }
  ],
  "brain": {
@@ -3454,12 +3886,12 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 7,
+    "n": 8,
     "w": 2,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 14.0,
-    "pl": -6.364
+    "risked": 16.0,
+    "pl": -8.364
    },
    "Matchup: backed Kok": {
     "n": 3,
@@ -3486,12 +3918,12 @@
     "pl": -3.5
    },
    "Matchup: backed Joey": {
-    "n": 4,
+    "n": 5,
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 8.0,
-    "pl": -4.182
+    "risked": 10.0,
+    "pl": -6.182
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 3,
@@ -3575,6 +4007,57 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Patch notes: Graded 1: 0-1-0, -2.00u. Cold spot: League: CS2 (4-17, -13.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "Joey to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Joey -5.50u, Kok -2.03u"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Joey",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -6.18,
+      "before": 0.716,
+      "after": 0.638
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Joey vs Kok",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -8.36,
+      "before": 0.676,
+      "after": 0.62
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 4,
+      "l": 17,
+      "pl": -13.02
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Patch notes: Graded 3: 0-3-0, -3.00u. Trusting overs less now (weight +0.009 -> -0.026). Cold spot: League: CS2 (4-17, -13.0u). Sizing it down.",
@@ -4761,20 +5244,31 @@
      "over": -0.02582,
      "long": -0.17261
     }
+   },
+   {
+    "date": "2026-12-16",
+    "w": {
+     "move": 0.01223,
+     "rec": 0.22611,
+     "dog": -0.15995,
+     "home": -0.06243,
+     "over": -0.02582,
+     "long": -0.17261
+    }
    }
   ]
  },
- "updated": "2026-12-16T04:03:29.682862+00:00",
+ "updated": "2026-12-16T07:32:19.178601+00:00",
  "summary": {
   "wins": 7,
-  "losses": 31,
+  "losses": 32,
   "pushes": 0,
   "voids": 2,
-  "pending": 1,
-  "units": -30.52,
-  "risked": 60.5,
-  "roi": -0.5045,
-  "win_pct": 0.1842
+  "pending": 5,
+  "units": -32.52,
+  "risked": 62.5,
+  "roi": -0.5203,
+  "win_pct": 0.1795
  },
  "preseason": [],
  "season_start": "2026-12-07"

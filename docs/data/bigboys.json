@@ -141,15 +141,17 @@
    "id": "bigboys-2026-12-15-401910116-PROP-yes",
    "date": "2026-12-15",
    "made_at": "2026-12-15T04:33:28.283095+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: First basket",
     "Prop: NBA first basket",
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Clear the dohyo, the big boys are here. First basket: Nikola Jokic. Big men win the tip and big men live at the rim. Jokic weighs in at 284 pounds. Small guys are fine. I just don't bet on them. FanDuel has Nikola Jokic first basket +500 (16.7% implied, 15.0% no-vig). My number: 17.4% to cash, EV +4.3% per unit. Bow, stomp, cash. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (9 players listed, implied chances adding to 111%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "Clear the dohyo, the big boys are here. First basket: Nikola Jokic. Big men win the tip and big men live at the rim. Jokic weighs in at 284 pounds. Small guys are fine. I just don't bet on them. FanDuel has Nikola Jokic first basket +500 (16.7% implied, 15.0% no-vig). My number: 17.4% to cash, EV +4.3% per unit. Bow, stomp, cash. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (9 players listed, implied chances adding to 111%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play.",
+   "final": "First basket: Ja Morant",
+   "graded_at": "2026-12-16T07:32:18.729671+00:00"
   },
   {
    "event_id": "401892934",
@@ -434,6 +436,360 @@
    "reasoning": "Clear the dohyo, the big boys are here. Seider weighs in at 211 pounds, the heaviest man in this game with a prop on the board. FanDuel has Moritz Seider Over 1.5 shots -146 (59.4% implied, 55.7% no-vig). My number: 57.6% to cash, EV -2.9% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Moritz Seider is listed at 211 lbs on the Detroit Red Wings roster (ESPN), the heaviest player with a prop posted in this game.",
    "final": "Moritz Seider: 1 shots",
    "graded_at": "2026-12-16T04:03:29.682862+00:00"
+  },
+  {
+   "event_id": "401910126",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-17T01:00Z",
+   "matchup": "New York Knicks @ New Orleans Pelicans",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Josh Hart Under 7.5 rebounds",
+   "line": 7.5,
+   "open_line": null,
+   "price": -114,
+   "open_price": null,
+   "implied": 0.5327,
+   "fair": 0.5,
+   "prob": 0.535,
+   "ev": 0.0043,
+   "units": 1.0,
+   "signal": "big boy prop",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 1.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.768,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/70168519507adc9713c8efb4db3d0947/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/70168519507adc9713c8efb4db3d0947/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:53+00:00",
+   "books_checked": [
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "philly grad",
+   "player": "Josh Hart",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "bigboy": true,
+   "weight": 215.0,
+   "player_team": "New York Knicks",
+   "school": "Villanova",
+   "heaviest": false,
+   "id": "bigboys-2026-12-16-401910126-PROP-under",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Philly grad",
+    "Prop: NBA rebounds",
+    "Prop side: Under",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Villanova produced Hart, and I produce the daily Philly pick. Everybody wins. Hart weighs in at 215 pounds. Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. FanDuel has Josh Hart Under 7.5 rebounds -114 (53.3% implied, 50.0% no-vig). My number: 53.5% to cash, EV +0.4% per unit. Memory: fav (-149 to -101) plays are 1-2-0, -1.3u (sizing x0.77). Heavy is the head that wears the belt. Weigh-in: Josh Hart is listed at 215 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster)."
+  },
+  {
+   "event_id": "401892942",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-17T00:30Z",
+   "matchup": "New York Rangers @ Philadelphia Flyers",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Matvei Michkov Over 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": 139,
+   "open_price": null,
+   "implied": 0.4184,
+   "fair": 0.3933,
+   "prob": 0.3886,
+   "ev": -0.0713,
+   "units": 1.0,
+   "signal": "big boy prop",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.417,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/eca1b2343384636713f0f0e21860024e/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/eca1b2343384636713f0f0e21860024e/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:48+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "russian",
+   "player": "Matvei Michkov",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 172.0,
+   "player_team": "Philadelphia Flyers",
+   "birthplace": "Perm, Russia",
+   "heaviest": false,
+   "id": "bigboys-2026-12-16-401892942-PROP-over",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Russian hockey",
+    "Prop: NHL shots",
+    "Prop side: Over",
+    "Prop odds: short dog (+100 to +199)"
+   ],
+   "reasoning": "Clear the dohyo, the big boys are here. From Perm, Russia to my card. Russian hockey players don't get pushed off the puck, they get pushed onto my card. 172 pounds of Michkov. Big enough. Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. BetOnline.ag has Matvei Michkov Over 2.5 shots +139 (41.8% implied, 39.3% no-vig). My number: 38.9% to cash, EV -7.1% per unit. Memory: NHL shots plays are 1-4-0, -3.8u (sizing x0.42). Thin board: no true edge here; this is the daily-minimum play, kept small. Heavy is the head that wears the belt. Weigh-in: Matvei Michkov is listed at 172 lbs on the Philadelphia Flyers roster (ESPN). Russian hockey: born in Perm, Russia (ESPN roster)."
+  },
+  {
+   "event_id": "401910118",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-17T00:00Z",
+   "matchup": "LA Clippers @ Charlotte Hornets",
+   "market": "PROP",
+   "side": "yes",
+   "team": null,
+   "pick": "Brook Lopez first basket",
+   "line": null,
+   "open_line": null,
+   "price": 700,
+   "open_price": null,
+   "implied": 0.125,
+   "fair": 0.108,
+   "prob": 0.118,
+   "ev": -0.0562,
+   "units": 1.0,
+   "signal": "first basket",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "heavy": 0.94,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.691,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/7cf4e4adc40a4d2ac7eeaae1ef52e091/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/7cf4e4adc40a4d2ac7eeaae1ef52e091/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:53+00:00",
+   "books_checked": [
+    "FanDuel (The Odds API)",
+    "BetMGM (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "first basket",
+   "player": "Brook Lopez",
+   "prop": {
+    "market": "player_first_basket",
+    "first_basket": true,
+    "label": "first basket",
+    "listed": 10,
+    "board_total": 1.158
+   },
+   "bigboy": true,
+   "weight": 282.0,
+   "player_team": "LA Clippers",
+   "id": "bigboys-2026-12-16-401910118-PROP-yes",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: First basket",
+    "Prop: NBA first basket",
+    "Prop side: Under",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "Clear the dohyo, the big boys are here. First basket: Brook Lopez. Big men win the tip and big men live at the rim. 282 pounds of Lopez. Big enough. Somebody said speed kills. Mass also does pretty well. FanDuel has Brook Lopez first basket +700 (12.5% implied, 10.8% no-vig). My number: 11.8% to cash, EV -5.6% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Pass the chanko. Weigh-in: Brook Lopez is listed at 282 lbs on the LA Clippers roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+  },
+  {
+   "event_id": "401892943",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-17T02:00Z",
+   "matchup": "New York Islanders @ Colorado Avalanche",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Bo Horvat Under 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": -106,
+   "open_price": null,
+   "implied": 0.5146,
+   "fair": 0.4836,
+   "prob": 0.5103,
+   "ev": -0.0083,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "heavy": 0.375,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.413,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/7271b9962406c9e10dd72674d962e942/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/7271b9962406c9e10dd72674d962e942/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:48+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Bo Horvat",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 220.0,
+   "player_team": "New York Islanders",
+   "heaviest": true,
+   "id": "bigboys-2026-12-16-401892943-PROP-under",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NHL shots",
+    "Prop side: Under",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Chanko's on the stove and the card's on the board. Horvat weighs in at 220 pounds, the heaviest man in this game with a prop on the board. Somebody said speed kills. Mass also does pretty well. FanDuel has Bo Horvat Under 2.5 shots -106 (51.5% implied, 48.4% no-vig). My number: 51.0% to cash, EV -0.8% per unit. Memory: NHL shots plays are 1-4-0, -3.8u (sizing x0.41). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Bo Horvat is listed at 220 lbs on the New York Islanders roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401910119",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-17T00:00Z",
+   "matchup": "Phoenix Suns @ Detroit Pistons",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Jalen Duren Under 1.5 assists",
+   "line": 1.5,
+   "open_line": null,
+   "price": -125,
+   "open_price": null,
+   "implied": 0.5556,
+   "fair": 0.5227,
+   "prob": 0.5467,
+   "ev": -0.016,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "heavy": 0.3,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.585,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/2d35573021ca035b35bd0414818bedd9/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/2d35573021ca035b35bd0414818bedd9/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:53+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Jalen Duren",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "bigboy": true,
+   "weight": 250.0,
+   "player_team": "Detroit Pistons",
+   "heaviest": true,
+   "id": "bigboys-2026-12-16-401910119-PROP-under",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NBA assists",
+    "Prop side: Under",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Chanko's on the stove and the card's on the board. 250 pounds of Duren. Heaviest priced player in the building. My scale goes to 400 and I've never once worried about it. BetOnline.ag has Jalen Duren Under 1.5 assists -125 (55.6% implied, 52.3% no-vig). My number: 54.7% to cash, EV -1.6% per unit. Memory: Heaviest player plays are 1-3-0, -2.8u (sizing x0.58). Thin board: no true edge here; this is the daily-minimum play, kept small. Heavy is the head that wears the belt. Weigh-in: Jalen Duren is listed at 250 lbs on the Detroit Pistons roster (ESPN), the heaviest player with a prop posted in this game."
   }
  ],
  "brain": {
@@ -451,13 +807,13 @@
   "weights": {
    "move": 0.05,
    "rec": 0.05,
-   "dog": -0.02656,
+   "dog": -0.0366,
    "home": 0.0,
-   "over": -0.05203,
-   "long": 0.0,
-   "heavy": 0.16956,
+   "over": -0.05191,
+   "long": -0.01008,
+   "heavy": 0.15972,
    "philly": 0.1,
-   "russian": 0.06857
+   "russian": 0.06861
   },
   "segments": {
    "Play: Russian hockey": {
@@ -515,9 +871,142 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "Play: First basket": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop: NBA first basket": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop side: Under": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop odds: longshot (+400 to +1000)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting longshots less now (weight +0.000 -> -0.010). Cold spot: Prop side: Over (1-4, -3.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Nikola Jokic first basket",
+        "price": 500,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "First basket: Ja Morant"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0,
+      "new": -0.0101,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0266,
+      "new": -0.0366,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.1696,
+      "new": 0.1597,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA first basket",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Under",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Play: First basket",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Over",
+      "w": 1,
+      "l": 4,
+      "pl": -3.81
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Dojo notes: Graded 5: 1-4-0, -3.81u. Trusting overs less now (weight +0.050 -> -0.052). Cold spot: Prop side: Over (1-4, -3.8u). Sizing it down.",
@@ -672,7 +1161,7 @@
     ]
    }
   ],
-  "graded": 5,
+  "graded": 6,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -687,6 +1176,20 @@
      "philly": 0.1,
      "russian": 0.06857
     }
+   },
+   {
+    "date": "2026-12-16",
+    "w": {
+     "move": 0.05,
+     "rec": 0.05,
+     "dog": -0.0366,
+     "home": 0.0,
+     "over": -0.05191,
+     "long": -0.01008,
+     "heavy": 0.15972,
+     "philly": 0.1,
+     "russian": 0.06861
+    }
    }
   ]
  },
@@ -695,17 +1198,17 @@
    "No Philly-college grad pick today: no prop on Cam Whitmore was priced in his range."
   ]
  },
- "updated": "2026-12-16T04:03:29.682862+00:00",
+ "updated": "2026-12-16T07:32:19.178601+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 1,
-  "losses": 4,
+  "losses": 5,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -3.81,
-  "risked": 5.5,
-  "roi": -0.6927,
-  "win_pct": 0.2
+  "pending": 5,
+  "units": -4.81,
+  "risked": 6.5,
+  "roi": -0.74,
+  "win_pct": 0.1667
  }
 }

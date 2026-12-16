@@ -3083,22 +3083,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "win",
+     "pl": 1.389
     },
     "why_original": "The family's been watchin' this one. Boring wins pay for the house. The number at DraftKings: Buffalo Bulls +12.5 -108, 51.9% implied, 49.6% fair. Came out at +11.5 -112, and it's walked 3.0% away from this side since. Win-loss books have Buffalo Bulls undervalued by roughly 16.4%. My accountant says 55.3% to cash, EV +6.4% per unit. The ledger on SPREAD plays reads 14-17-0, -6.8u; sizing x0.84. Put it on the books."
    },
    "id": "joey-2026-12-15-401874404-SPREAD-away",
    "date": "2026-12-15",
    "made_at": "2026-12-15T05:26:45.643254+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "The family's been watchin' this one. Boring wins pay for the house. The number at DraftKings: Buffalo Bulls +12.5 -108, 51.9% implied, 49.6% fair. Came out at +11.5 -112, and it's walked 3.0% away from this side since. Win-loss books have Buffalo Bulls undervalued by roughly 16.4%. My accountant says 55.3% to cash, EV +6.4% per unit. The ledger on SPREAD plays reads 14-17-0, -6.8u; sizing x0.84. Put it on the books. Alt-line trial says we get greedy: Buffalo Bulls +12.5 -108 (DraftKings) becomes Buffalo Bulls +4.5 +210 at FanDuel, the first alt line at +200 or better. Still 1.5u, and we track the original."
+   "reasoning": "The family's been watchin' this one. Boring wins pay for the house. The number at DraftKings: Buffalo Bulls +12.5 -108, 51.9% implied, 49.6% fair. Came out at +11.5 -112, and it's walked 3.0% away from this side since. Win-loss books have Buffalo Bulls undervalued by roughly 16.4%. My accountant says 55.3% to cash, EV +6.4% per unit. The ledger on SPREAD plays reads 14-17-0, -6.8u; sizing x0.84. Put it on the books. Alt-line trial says we get greedy: Buffalo Bulls +12.5 -108 (DraftKings) becomes Buffalo Bulls +4.5 +210 at FanDuel, the first alt line at +200 or better. Still 1.5u, and we track the original.",
+   "final": "Buffalo Bulls 35, North Texas Mean Green 44",
+   "graded_at": "2026-12-16T07:32:18.729671+00:00"
   },
   {
    "event_id": "401916322",
@@ -3472,6 +3476,391 @@
    "reasoning": "Pull up a chair. Not that one. Steady hands, steady income. That's the family way. The number at bet365 NJ: San Antonio Spurs -4.5 -111, 52.6% implied, 50.2% fair. Opening number was -4.5 -109. The money's pushed it 1.3% toward our side. Win-loss books have San Antonio Spurs undervalued by roughly 3.8%. Way I figure it: 53.9% to cash, EV +2.5% a unit. The books on SPREAD plays: 14-17-0, -6.8u (sizing x0.60). We'll talk after the final whistle.",
    "final": "San Antonio Spurs 117, Cleveland Cavaliers 113",
    "graded_at": "2026-12-16T04:03:29.682862+00:00"
+  },
+  {
+   "event_id": "401917576",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-17T02:00Z",
+   "matchup": "Portland Pilots @ Utah Utes",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Portland Pilots",
+   "pick": "Portland Pilots +5.5",
+   "line": 5.5,
+   "open_line": null,
+   "price": 210,
+   "open_price": null,
+   "implied": 0.3226,
+   "fair": 0.5065,
+   "prob": 0.5681,
+   "ev": 0.0708,
+   "units": 2.0,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.9415883837357741,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.109,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/de93a1b1ee596699cf7908e578f4a3c9/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/de93a1b1ee596699cf7908e578f4a3c9/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:54+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Portland Pilots +11.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 11.5,
+     "price": -113,
+     "implied": 0.5305,
+     "fair": 0.5065,
+     "prob": 0.5681,
+     "ev": 0.0708,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917576",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+     "read_at": "2026-12-16T07:32:20+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 10.5,
+     "open_price": -106,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Here's how it's gonna go. We don't chase longshots. We collect. The number at DraftKings: Portland Pilots +11.5 -113, 53.0% implied, 50.6% fair. Came out at +10.5 -106, and it's walked 3.0% away from this side since. Win-loss books have Portland Pilots undervalued by roughly 18.8%. I make it 56.8% to cash, EV +7.1% per unit. Family history on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The envelope comes Monday."
+   },
+   "id": "joey-2026-12-16-401917576-SPREAD-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Here's how it's gonna go. We don't chase longshots. We collect. The number at DraftKings: Portland Pilots +11.5 -113, 53.0% implied, 50.6% fair. Came out at +10.5 -106, and it's walked 3.0% away from this side since. Win-loss books have Portland Pilots undervalued by roughly 18.8%. I make it 56.8% to cash, EV +7.1% per unit. Family history on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The envelope comes Monday. Alt-line trial: moved off Portland Pilots +11.5 -113 (DraftKings) to Portland Pilots +5.5 +210 at Bovada, the first alt line at +200 or better. Same 2u stake; the original line is tracked alongside."
+  },
+  {
+   "event_id": "401920437",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-17T02:00Z",
+   "matchup": "Utah Valley Wolverines @ Boise State Broncos",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Utah Valley Wolverines",
+   "pick": "Utah Valley Wolverines +10.5",
+   "line": 10.5,
+   "open_line": null,
+   "price": 203,
+   "open_price": null,
+   "implied": 0.33,
+   "fair": 0.4957,
+   "prob": 0.5561,
+   "ev": 0.0711,
+   "units": 2.0,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.9018887698385432,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.109,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/c8dd4830445257c753e0753651dfd444/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/c8dd4830445257c753e0753651dfd444/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:54+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Utah Valley Wolverines +16.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 16.5,
+     "price": -108,
+     "implied": 0.5192,
+     "fair": 0.4957,
+     "prob": 0.5561,
+     "ev": 0.0711,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920437",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+     "read_at": "2026-12-16T07:32:20+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 15.5,
+     "open_price": -108,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Capisce? Here's the play. Boring wins pay for the house. DraftKings put up Utah Valley Wolverines +16.5 -108 (51.9% implied, 49.6% without the vig). Opening number was +15.5 -108. The money's pushed it 3.0% away from our side. The standings tell me Utah Valley Wolverines is undervalued by about 18.0%. Way I figure it: 55.6% to cash, EV +7.1% a unit. Family history on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). Fuggedaboutit."
+   },
+   "id": "joey-2026-12-16-401920437-SPREAD-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Capisce? Here's the play. Boring wins pay for the house. DraftKings put up Utah Valley Wolverines +16.5 -108 (51.9% implied, 49.6% without the vig). Opening number was +15.5 -108. The money's pushed it 3.0% away from our side. The standings tell me Utah Valley Wolverines is undervalued by about 18.0%. Way I figure it: 55.6% to cash, EV +7.1% a unit. Family history on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). Fuggedaboutit. For the trial we moved off Utah Valley Wolverines +16.5 -108 (DraftKings) to Utah Valley Wolverines +10.5 +203 at DraftKings: first alt at +200 or better. Same 2u stake; the original stays on the books."
+  },
+  {
+   "event_id": "401920242",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-16T23:30Z",
+   "matchup": "Dartmouth Big Green @ Temple Owls",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Dartmouth Big Green",
+   "pick": "Dartmouth Big Green +2.5",
+   "line": 2.5,
+   "open_line": null,
+   "price": 239,
+   "open_price": null,
+   "implied": 0.295,
+   "fair": 0.5108,
+   "prob": 0.5709,
+   "ev": 0.0673,
+   "units": 2.0,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.8988902081928974,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.109,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/99243c7f9e1dbc05fadd5f9eeef9bbca/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/99243c7f9e1dbc05fadd5f9eeef9bbca/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:54+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Dartmouth Big Green +10.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 10.5,
+     "price": -115,
+     "implied": 0.5349,
+     "fair": 0.5108,
+     "prob": 0.5709,
+     "ev": 0.0673,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920242",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261216&limit=500&groups=50",
+     "read_at": "2026-12-16T07:32:20+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 9.5,
+     "open_price": -109,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Lean in. The walls got ears. We don't chase longshots. We collect. DraftKings has Dartmouth Big Green +10.5 -115 (53.5% implied, 51.1% no-vig). This thing opened +9.5 -109. Since then the market's moved 3.0% away from us. Win-loss books have Dartmouth Big Green undervalued by roughly 18.0%. The family's number: 57.1% to cash, +6.7% per unit in expectation. The books on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The family thanks you."
+   },
+   "id": "joey-2026-12-16-401920242-SPREAD-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Lean in. The walls got ears. We don't chase longshots. We collect. DraftKings has Dartmouth Big Green +10.5 -115 (53.5% implied, 51.1% no-vig). This thing opened +9.5 -109. Since then the market's moved 3.0% away from us. Win-loss books have Dartmouth Big Green undervalued by roughly 18.0%. The family's number: 57.1% to cash, +6.7% per unit in expectation. The books on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The family thanks you. Then we sweeten it: off Dartmouth Big Green +10.5 -115 (DraftKings), onto Dartmouth Big Green +2.5 +239 at DraftKings, the first alt at +200 or better. Same 2u; the original line gets tracked too."
+  },
+  {
+   "event_id": "401910123",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-17T00:30Z",
+   "matchup": "San Antonio Spurs @ Toronto Raptors",
+   "market": "ML",
+   "side": "away",
+   "team": "San Antonio Spurs",
+   "pick": "San Antonio Spurs ML",
+   "line": null,
+   "open_line": null,
+   "price": -119,
+   "open_price": -123,
+   "implied": 0.5434,
+   "fair": 0.5208,
+   "prob": 0.5863,
+   "ev": 0.079,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.08668702175034015,
+    "rec": 0.9908202469752986,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.492,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910123",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=500",
+   "read_at": "2026-12-16T07:32:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-16-401910123-ML-away",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "I got a guy who knows a guy. This is a collection, not a gamble. Over at DraftKings: San Antonio Spurs ML -119. That's 54.3% implied, 52.1% no-vig. The standings tell me San Antonio Spurs is undervalued by about 19.8%. My number: 58.6% to cash, EV +7.9% per unit. The books on record edge plays: 4-7-0, -5.0u (sizing x0.49). Now get outta here."
+  },
+  {
+   "event_id": "401910118",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-17T00:00Z",
+   "matchup": "LA Clippers @ Charlotte Hornets",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Grant Williams Under 3.5 rebounds",
+   "line": 3.5,
+   "open_line": null,
+   "price": -164,
+   "open_price": null,
+   "implied": 0.6212,
+   "fair": 0.584,
+   "prob": 0.5859,
+   "ev": -0.0568,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.782,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/7cf4e4adc40a4d2ac7eeaae1ef52e091/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/7cf4e4adc40a4d2ac7eeaae1ef52e091/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-16T07:32:53+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Grant Williams",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "prop_of_day": true,
+   "prop_pool": 149,
+   "id": "joey-2026-12-16-401910118-PROP-under",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "I got a guy who knows a guy. One player a day gets the family's trust. Today that's Williams. BetOnline.ag is hangin' Grant Williams Under 3.5 rebounds at -164: 62.1% implied, 58.4% once you strip the juice. Bottom line: 58.6% to cash, EV -5.7% per unit. Prop of the day: I priced 149 player prop sides and this one's the surest. The family thanks you."
   }
  ],
  "brain": {
@@ -3484,11 +3873,11 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.22336,
-   "rec": 0.38358,
-   "dog": -0.23401,
-   "home": -0.00898,
-   "over": -0.00801,
+   "move": 0.21561,
+   "rec": 0.40567,
+   "dog": -0.23385,
+   "home": -0.03602,
+   "over": -0.008,
    "long": -0.3
   },
   "segments": {
@@ -3501,20 +3890,20 @@
     "pl": 0.476
    },
    "Market: SPREAD": {
-    "n": 36,
-    "w": 16,
+    "n": 37,
+    "w": 17,
     "l": 20,
     "p": 0,
-    "risked": 47.0,
-    "pl": -7.459
+    "risked": 48.5,
+    "pl": -6.07
    },
    "Odds: fav (-149 to -101)": {
-    "n": 37,
-    "w": 18,
+    "n": 38,
+    "w": 19,
     "l": 19,
     "p": 0,
-    "risked": 46.5,
-    "pl": -5.378
+    "risked": 48.0,
+    "pl": -3.989
    },
    "Signal: steam (line moved our way)": {
     "n": 32,
@@ -3597,12 +3986,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 5,
-    "w": 4,
+    "n": 6,
+    "w": 5,
     "l": 1,
     "p": 0,
-    "risked": 5.5,
-    "pl": 3.153
+    "risked": 7.0,
+    "pl": 4.542
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -3613,12 +4002,12 @@
     "pl": -1.628
    },
    "League: NCAAF": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.5,
+    "pl": 0.389
    },
    "Market: player props": {
     "n": 1,
@@ -3654,6 +4043,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Note to the family: Graded 1: 0-1-0, -1.50u. Trusting home teams less now (weight -0.009 -> -0.036). Cold spot: Signal: steam (line moved our way) (13-19, -12.0u). Sizing it down. Hot spot: Signal: fade (line moved against) (5-1, +4.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Buffalo Bulls +4.5",
+        "price": 210,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Buffalo Bulls 35, North Texas Mean Green 44"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.009,
+      "new": -0.036,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3836,
+      "new": 0.4057,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2234,
+      "new": 0.2156,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.39,
+      "before": 0.884,
+      "after": 1.044
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 5,
+      "l": 1,
+      "p": 0,
+      "pl": 4.54,
+      "before": 1.334,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 17,
+      "l": 20,
+      "p": 0,
+      "pl": -6.07,
+      "before": 0.817,
+      "after": 0.852
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 13,
+      "l": 19,
+      "pl": -12.02
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 5,
+      "l": 1,
+      "pl": 4.54
+     }
+    ]
+   },
    {
     "date": "2026-12-15",
     "text": "Note to the family: Graded 6: 1-5-0, -4.60u. Trusting home teams more now (weight -0.057 -> -0.009). Cold spot: Signal: steam (line moved our way) (13-19, -12.0u). Sizing it down. Hot spot: Signal: fade (line moved against) (4-1, +3.2u). Leaning in.",
@@ -4985,7 +5472,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 49,
+  "graded": 50,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -5063,20 +5550,31 @@
      "over": -0.00801,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-16",
+    "w": {
+     "move": 0.21561,
+     "rec": 0.40567,
+     "dog": -0.23385,
+     "home": -0.03602,
+     "over": -0.008,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-16T04:03:29.682862+00:00",
+ "updated": "2026-12-16T07:32:19.178601+00:00",
  "summary": {
   "wins": 16,
-  "losses": 27,
+  "losses": 28,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -11.69,
-  "risked": 53.0,
-  "roi": -0.2206,
-  "win_pct": 0.3721
+  "pending": 5,
+  "units": -13.19,
+  "risked": 54.5,
+  "roi": -0.242,
+  "win_pct": 0.3636
  },
  "preseason": [
   {
@@ -5516,18 +6014,18 @@
   "status": "active",
   "target": 20,
   "skipped": [],
-  "graded": 15,
+  "graded": 16,
   "alt": {
    "w": 5,
-   "l": 10,
+   "l": 11,
    "p": 0,
-   "units": -2.82
+   "units": -4.32
   },
   "original": {
-   "w": 7,
+   "w": 8,
    "l": 8,
    "p": 0,
-   "units": -5.253
+   "units": -3.864
   },
   "series": [
    {
@@ -5619,9 +6117,15 @@
     "date": "2026-12-15",
     "alt": -2.82,
     "original": -5.253
+   },
+   {
+    "id": "joey-2026-12-15-401874404-SPREAD-away",
+    "date": "2026-12-15",
+    "alt": -4.32,
+    "original": -3.864
    }
   ],
-  "pending": 1,
+  "pending": 3,
   "started": "2026-12-08"
  },
  "card_notes": {

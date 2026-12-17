@@ -31,7 +31,7 @@
   nav button[aria-selected="true"] { color: #fff; }
   nav button[data-tab="joey"][aria-selected="true"] { background: linear-gradient(90deg, #ff4fa3, #19d3c5); color: #111; }
   nav button[data-tab="kok"][aria-selected="true"] { background: #8a5a2b; color: #fff3d6; }
-  nav button[data-tab="lan"][aria-selected="true"] { background: repeating-linear-gradient(135deg, #ffd21f 0 10px, #1b1b1b 10px 20px); color: #fff; text-shadow: 0 0 3px #000, 0 0 6px #000; }
+  nav button[data-tab="lan"][aria-selected="true"] { background: #ffd21f; color: #141414; box-shadow: inset 0 -5px 0 #141414; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   nav button[data-tab="chode"][aria-selected="true"] { background: linear-gradient(#00606b, #004c54); color: #fff; }
   main section[hidden] { display: none; }
@@ -286,6 +286,10 @@
   .t-lan .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Bungee, sans-serif; color: #fff3c4; text-shadow: 0 2px 0 #7a4a22, 0 4px 14px #0008; letter-spacing: 1px; }
   .t-lan .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) "JetBrains Mono", ui-monospace, monospace; color: #1b1b1b; background: #ffd34d; padding: 2px 8px; border-radius: 3px; }
   .t-lan .card { background: #171a21ee; color: #e8ecf2; border: 1px solid #2c3340; box-shadow: 0 8px 24px #0008; }
+  .t-lan .scene-title b.struck { display: table; position: relative; }
+  .t-lan .scene-title b.struck::after { content: ""; position: absolute; left: -4%; right: -4%; top: 48%; height: .16em; background: #e4002b; border-radius: 3px; transform: rotate(-4deg); box-shadow: 0 2px 6px #0008; }
+  .t-lan .scene-title span.future { font: 400 clamp(13px, 2cqw, 20px) Bungee, sans-serif; color: #ffd34d; background: #7a0f1d; border: 2px solid #ffd34d; padding: 3px 10px; letter-spacing: 1px; }
+  nav button[data-tab="lan"] s { text-decoration: line-through #e4002b 3px; }
   .t-lan .retired h2 { color: #ffd34d; } .t-lan .monkey h2 { color: #8fb6e0; }
   .t-lan .card h2 { font: 400 18px Bungee, sans-serif; color: #ffd34d; margin: 0 0 12px; letter-spacing: 1px; }
   .sb { width: 100%; border-collapse: collapse; font: 600 14px ui-monospace, "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
@@ -548,7 +552,7 @@
   <nav role="tablist">
     <button role="tab" data-tab="joey" aria-selected="true">The "U" Boulevard</button>
     <button role="tab" data-tab="kok" aria-selected="false">Chiquito Kok Drive</button>
-    <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
+    <button role="tab" data-tab="lan" aria-selected="false" aria-label="The LAN Party, future home of Casino Loochachi"><s>The LAN Party</s></button>
     <button role="tab" data-tab="chode" aria-selected="false">Chode City Bot</button>
     <button role="tab" data-tab="gunnin" aria-selected="false">The Gunnin' Ranch</button>
     <button role="tab" data-tab="bigboys" aria-selected="false">The Big Boys Dojo</button>
@@ -1906,7 +1910,7 @@ function renderLan() {
   // The LAN Party, condemned since Marty Diamond Bot went to jail (Dec 17, 2026: money laundering, embezzlement). Give Me Monkey Bot holds the post now,
   // cleaning up what was left behind. Marty's last shift and his full record stay below, read-only (no more cards).
   const el = document.getElementById("tab-lan"), b = state.bots.marty, m = state.bots.monkey;
-  const head = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Condemned · Cleanup by Give Me Monkey Bot</span></div></div>`;
+  const head = `<div class="scene">${lanScene()}<div class="scene-title"><b class="struck">The LAN Party</b><span class="future">Future Home of Casino Loochachi</span></div></div>`;
   const monkey = m && m.picks.length ? "" : `<div class="card monkey"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Security. Took over the condemned LAN Party on Dec 17, 2026, and he's cleaning it up.</p>
       <div class="empty">On cleanup duty. His betting philosophy is on the way, and his first card posts once it's set.</div></div>`;
   if (!b) { el.innerHTML = head + `<div class="below">${monkey}</div>`; return; }

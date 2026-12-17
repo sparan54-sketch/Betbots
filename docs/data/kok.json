@@ -2857,6 +2857,290 @@
    "id": "kok-2026-12-16-401892944-SHOTS-over",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": "win",
+   "pl": 0.98,
+   "segments": [
+    "Market: NHL player shots",
+    "NHL shots: Over",
+    "NHL shots odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Pour the ros\u00e9, here's the tea. O'Connor shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Drew O'Connor Over 1.5 shots -102 (50.5% implied, 47.4% no-vig). My number: 48.9% to cash, EV -3.1% per unit. Memory: NHL player shots plays are 2-4-0, -2.8u (sizing x0.49). Thin board: no true edge here; this is the daily-minimum play, kept small. And that's on period.",
+   "final": "Drew O'Connor: 3 shots on goal",
+   "graded_at": "2026-12-17T10:03:35.680521+00:00"
+  },
+  {
+   "event_id": "401892948",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-18T00:30Z",
+   "matchup": "Toronto Maple Leafs @ New Jersey Devils",
+   "market": "ML",
+   "side": "home",
+   "team": "New Jersey Devils",
+   "pick": "New Jersey Devils ML",
+   "line": null,
+   "open_line": null,
+   "price": -230,
+   "open_price": -230,
+   "implied": 0.697,
+   "fair": 0.669,
+   "prob": 0.6569,
+   "ev": -0.0575,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "heavy fav (-250 to -176)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.48054763669982126,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.492,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nhl/game/_/gameId/401892948",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261217&limit=500",
+   "read_at": "2026-12-17T10:03:38+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "house": true,
+   "id": "kok-2026-12-17-401892948-ML-home",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NHL",
+    "Market: ML",
+    "Odds: heavy fav (-250 to -176)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Grab your fan, it's getting hot. It's a Devils night, darling, and in this trailer we wear red and black. DraftKings has New Jersey Devils ML -230 (69.7% implied, 66.9% no-vig). Records say New Jersey Devils is undervalued by ~9.6%. My number: 65.7% to cash, EV -5.8% per unit. Memory: ML plays are 10-20-0, -9.5u (sizing x0.49). Put it on my tab."
+  },
+  {
+   "event_id": "401918825",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-18T01:00Z",
+   "matchup": "Denver Pioneers @ Kansas City Roos",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Denver Pioneers",
+   "pick": "Denver Pioneers +3.5",
+   "line": 3.5,
+   "open_line": null,
+   "price": 129,
+   "open_price": null,
+   "implied": 0.4367,
+   "fair": 0.4187,
+   "prob": 0.4581,
+   "ev": 0.0491,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.45079222125235857,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.456,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-17T10:03:40+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-17-401918825-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Denver Pioneers +3.5 +129 (43.7% implied, 41.9% no-vig). Records say Denver Pioneers is undervalued by ~9.0%. My number: 45.8% to cash, EV +4.9% per unit. Memory: record edge plays are 9-19-0, -7.1u (sizing x0.46). Slay or lay, babe."
+  },
+  {
+   "event_id": "401913829",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-17T16:00Z",
+   "matchup": "Campbell Fighting Camels @ East Carolina Pirates",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Campbell Fighting Camels",
+   "pick": "Campbell Fighting Camels +7.5",
+   "line": 7.5,
+   "open_line": null,
+   "price": -107,
+   "open_price": null,
+   "implied": 0.5169,
+   "fair": 0.4856,
+   "prob": 0.5336,
+   "ev": 0.0323,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.4754146223579147,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.4,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-17T10:03:40+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-17-401913829-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Hunty, listen. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Campbell Fighting Camels +7.5 -107 (51.7% implied, 48.6% no-vig). Records say Campbell Fighting Camels is undervalued by ~9.5%. My number: 53.4% to cash, EV +3.2% per unit. Memory: record edge plays are 9-19-0, -7.1u (sizing x0.40). Put it on my tab."
+  },
+  {
+   "event_id": "401920319",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-18T00:00Z",
+   "matchup": "Northwestern State Lady Demons @ SE Louisiana Lady Lions",
+   "market": "ML",
+   "side": "away",
+   "team": "Northwestern State Lady Demons",
+   "pick": "Northwestern State Lady Demons ML",
+   "line": null,
+   "open_line": null,
+   "price": 114,
+   "open_price": null,
+   "implied": 0.4673,
+   "fair": 0.4433,
+   "prob": 0.47,
+   "ev": 0.0058,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.08581260766215709,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.451,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-17T10:03:40+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-17-401920319-ML-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Northwestern State Lady Demons ML +114 (46.7% implied, 44.3% no-vig). My number: 47.0% to cash, EV +0.6% per unit. Memory: ML plays are 10-20-0, -9.5u (sizing x0.45). Put it on my tab."
+  },
+  {
+   "event_id": "401892949",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-18T00:00Z",
+   "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+   "market": "SHOTS",
+   "side": "over",
+   "team": null,
+   "pick": "Tommy Novak Over 1.5 shots",
+   "line": 1.5,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4773,
+   "prob": 0.4922,
+   "ev": -0.0299,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.642,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/9f389d3b654443ab556f79e892f6ae37/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/9f389d3b654443ab556f79e892f6ae37/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:00+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Tommy Novak",
+   "id": "kok-2026-12-17-401892949-SHOTS-over",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -2864,7 +3148,7 @@
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. O'Connor shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Drew O'Connor Over 1.5 shots -102 (50.5% implied, 47.4% no-vig). My number: 48.9% to cash, EV -3.1% per unit. Memory: NHL player shots plays are 2-4-0, -2.8u (sizing x0.49). Thin board: no true edge here; this is the daily-minimum play, kept small. And that's on period."
+   "reasoning": "Okay, gather 'round, darlings. Volume, darling. Novak doesn't do shy. BetOnline.ag has Tommy Novak Over 1.5 shots -103 (50.7% implied, 47.7% no-vig). My number: 49.2% to cash, EV -3.0% per unit. Memory: NHL player shots plays are 3-4-0, -1.8u (sizing x0.64). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
   }
  ],
  "brain": {
@@ -2998,28 +3282,28 @@
     "pl": -1.029
    },
    "Market: NHL player shots": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 6.5,
-    "pl": -2.783
+    "risked": 7.5,
+    "pl": -1.803
    },
    "NHL shots: Over": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 6.5,
-    "pl": -2.783
+    "risked": 7.5,
+    "pl": -1.803
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 6.5,
-    "pl": -2.783
+    "risked": 7.5,
+    "pl": -1.803
    },
    "Odds: heavy fav (-250 to -176)": {
     "n": 2,
@@ -3039,6 +3323,67 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Dear diary: Graded 1: 1-0-0, +0.98u. Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.98,
+      "picks": [
+       {
+        "pick": "Drew O'Connor Over 1.5 shots",
+        "price": -102,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.98,
+        "final": "Drew O'Connor: 3 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots: Over",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.8,
+      "before": 0.786,
+      "after": 0.862
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.8,
+      "before": 0.786,
+      "after": 0.862
+     },
+     {
+      "kind": "segment",
+      "key": "Market: NHL player shots",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.8,
+      "before": 0.786,
+      "after": 0.862
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 9,
+      "pl": -9.74
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Dear diary: Graded 2: 1-1-0, +0.14u. Trusting underdogs more now (weight -0.054 -> -0.045). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
@@ -4707,20 +5052,31 @@
      "over": 0.06064,
      "long": 0.07163
     }
+   },
+   {
+    "date": "2026-12-17",
+    "w": {
+     "move": -0.43786,
+     "rec": 0.18098,
+     "dog": -0.04453,
+     "home": -0.14171,
+     "over": 0.06064,
+     "long": 0.07163
+    }
    }
   ]
  },
- "updated": "2026-12-17T04:13:21.661590+00:00",
+ "updated": "2026-12-17T10:03:36.452219+00:00",
  "summary": {
-  "wins": 17,
+  "wins": 18,
   "losses": 30,
   "pushes": 0,
   "voids": 1,
-  "pending": 1,
-  "units": -9.54,
-  "risked": 49.5,
-  "roi": -0.1927,
-  "win_pct": 0.3617
+  "pending": 5,
+  "units": -8.56,
+  "risked": 50.5,
+  "roi": -0.1695,
+  "win_pct": 0.375
  },
  "preseason": [
   {
@@ -5169,6 +5525,7 @@
   "2026-12-15": [
    "Topped up to 7 after the new always-7 rule: the 4 picks posted first, then 3 more NHL shots props. Marty's Joey-vs-Kok call counts the first 4."
   ],
-  "2026-12-16": []
+  "2026-12-16": [],
+  "2026-12-17": []
  }
 }

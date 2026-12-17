@@ -717,15 +717,17 @@
    "id": "bigboys-2026-12-16-401892943-PROP-under",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.943,
    "segments": [
     "Play: Heaviest player",
     "Prop: NHL shots",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. Horvat weighs in at 220 pounds, the heaviest man in this game with a prop on the board. Somebody said speed kills. Mass also does pretty well. FanDuel has Bo Horvat Under 2.5 shots -106 (51.5% implied, 48.4% no-vig). My number: 51.0% to cash, EV -0.8% per unit. Memory: NHL shots plays are 1-4-0, -3.8u (sizing x0.41). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Bo Horvat is listed at 220 lbs on the New York Islanders roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Chanko's on the stove and the card's on the board. Horvat weighs in at 220 pounds, the heaviest man in this game with a prop on the board. Somebody said speed kills. Mass also does pretty well. FanDuel has Bo Horvat Under 2.5 shots -106 (51.5% implied, 48.4% no-vig). My number: 51.0% to cash, EV -0.8% per unit. Memory: NHL shots plays are 1-4-0, -3.8u (sizing x0.41). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Bo Horvat is listed at 220 lbs on the New York Islanders roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Bo Horvat: 1 shots",
+   "graded_at": "2026-12-17T10:03:35.680521+00:00"
   },
   {
    "event_id": "401910119",
@@ -798,6 +800,363 @@
    "reasoning": "Chanko's on the stove and the card's on the board. 250 pounds of Duren. Heaviest priced player in the building. My scale goes to 400 and I've never once worried about it. BetOnline.ag has Jalen Duren Under 1.5 assists -125 (55.6% implied, 52.3% no-vig). My number: 54.7% to cash, EV -1.6% per unit. Memory: Heaviest player plays are 1-3-0, -2.8u (sizing x0.58). Thin board: no true edge here; this is the daily-minimum play, kept small. Heavy is the head that wears the belt. Weigh-in: Jalen Duren is listed at 250 lbs on the Detroit Pistons roster (ESPN), the heaviest player with a prop posted in this game.",
    "final": "Jalen Duren: 3 assists",
    "graded_at": "2026-12-17T04:13:21.661590+00:00"
+  },
+  {
+   "event_id": "401892951",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-18T00:00Z",
+   "matchup": "Seattle Kraken @ Columbus Blue Jackets",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Ivan Provorov Under 1.5 shots",
+   "line": 1.5,
+   "open_line": null,
+   "price": -115,
+   "open_price": null,
+   "implied": 0.5349,
+   "fair": 0.4951,
+   "prob": 0.5416,
+   "ev": 0.0125,
+   "units": 1.0,
+   "signal": "Russian hockey",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "heavy": 0.475,
+    "philly": 0.0,
+    "russian": 1.0
+   },
+   "forced": false,
+   "seg_mult": 0.623,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/f36d84cfb242735cb3fb2b8cdf3befea/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/f36d84cfb242735cb3fb2b8cdf3befea/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:04+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "russian",
+   "player": "Ivan Provorov",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 224.0,
+   "player_team": "Columbus Blue Jackets",
+   "birthplace": "Yaroslavl, Russia",
+   "heaviest": false,
+   "lightest": false,
+   "id": "bigboys-2026-12-17-401892951-PROP-under",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Russian hockey",
+    "Prop: NHL shots",
+    "Prop side: Under",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. From Yaroslavl, Russia to my card. Russian hockey players don't get pushed off the puck, they get pushed onto my card. 224 pounds of Provorov. Big enough. DraftKings has Ivan Provorov Under 1.5 shots -115 (53.5% implied, 49.5% no-vig). My number: 54.2% to cash, EV +1.2% per unit. Memory: NHL shots plays are 2-5-0, -3.9u (sizing x0.62). Pass the chanko. Weigh-in: Ivan Provorov is listed at 224 lbs on the Columbus Blue Jackets roster (ESPN). Russian hockey: born in Yaroslavl, Russia (ESPN roster)."
+  },
+  {
+   "event_id": "401910130",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-18T00:00Z",
+   "matchup": "Portland Trail Blazers @ Indiana Pacers",
+   "market": "PROP",
+   "side": "yes",
+   "team": null,
+   "pick": "Donovan Clingan first basket",
+   "line": null,
+   "open_line": null,
+   "price": 725,
+   "open_price": null,
+   "implied": 0.1212,
+   "fair": 0.1169,
+   "prob": 0.1226,
+   "ev": 0.0117,
+   "units": 1.0,
+   "signal": "first basket",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "heavy": 0.9,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.567,
+   "book": "BetMGM",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/e70266663a38061d0040939fdb73dfbf/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/e70266663a38061d0040939fdb73dfbf/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:04+00:00",
+   "books_checked": [
+    "FanDuel (The Odds API)",
+    "DraftKings (The Odds API)",
+    "BetMGM (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "first basket",
+   "player": "Donovan Clingan",
+   "prop": {
+    "market": "player_first_basket",
+    "first_basket": true,
+    "label": "first basket",
+    "listed": 8,
+    "board_total": 1.037
+   },
+   "bigboy": true,
+   "weight": 280.0,
+   "player_team": "Portland Trail Blazers",
+   "id": "bigboys-2026-12-17-401910130-PROP-yes",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: First basket",
+    "Prop: NBA first basket",
+    "Prop side: Under",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "Stomp the ring, throw the salt. First basket: Donovan Clingan. Big men win the tip and big men live at the rim. 280 pounds of Clingan. Big enough. BetMGM has Donovan Clingan first basket +725 (12.1% implied, 11.7% no-vig). My number: 12.3% to cash, EV +1.2% per unit. Memory: Under plays are 2-3-0, -1.2u (sizing x0.57). Size wins. Weigh-in: Donovan Clingan is listed at 280 lbs on the Portland Trail Blazers roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (8 players listed, implied chances adding to 104%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+  },
+  {
+   "event_id": "401910132",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-18T02:00Z",
+   "matchup": "Atlanta Hawks @ Denver Nuggets",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Nikola Jokic Under 25.5 points",
+   "line": 25.5,
+   "open_line": null,
+   "price": -108,
+   "open_price": null,
+   "implied": 0.5192,
+   "fair": 0.4896,
+   "prob": 0.5408,
+   "ev": 0.0415,
+   "units": 1.5,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "heavy": 0.98,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.668,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/1dd29cca19d34e7c3ce46c2f17be593f/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/1dd29cca19d34e7c3ce46c2f17be593f/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:04+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "heaviest",
+   "player": "Nikola Jokic",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "bigboy": true,
+   "weight": 284.0,
+   "player_team": "Denver Nuggets",
+   "heaviest": true,
+   "lightest": false,
+   "id": "bigboys-2026-12-17-401910132-PROP-under",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NBA points",
+    "Prop side: Under",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Chanko's on the stove and the card's on the board. Jokic weighs in at 284 pounds, the heaviest man in this game with a prop on the board. DraftKings has Nikola Jokic Under 25.5 points -108 (51.9% implied, 49.0% no-vig). My number: 54.1% to cash, EV +4.2% per unit. Memory: Heaviest player plays are 2-4-0, -2.9u (sizing x0.67). See you at the weigh-in. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401873124",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-18T01:15Z",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Ladd McConkey Under 65.5 receiving yards",
+   "line": 65.5,
+   "open_line": null,
+   "price": -111,
+   "open_price": null,
+   "implied": 0.5261,
+   "fair": 0.4979,
+   "prob": 0.5219,
+   "ev": -0.008,
+   "units": 1.0,
+   "signal": "lightest on his team",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.856,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/790af233087803c297861901ffa271d7/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/790af233087803c297861901ffa271d7/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:04+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lightest",
+   "player": "Ladd McConkey",
+   "prop": {
+    "market": "player_reception_yds",
+    "group": "receiving",
+    "stat": "YDS",
+    "label": "receiving yards"
+   },
+   "bigboy": true,
+   "weight": 185.0,
+   "player_team": "Los Angeles Chargers",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2026-12-17-401873124-PROP-under",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Lightest on team",
+    "Prop: NFL receiving yards",
+    "Prop side: Under",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. My one small boy of the day: McConkey at 185 pounds. Somebody has to carry the chanko. Small guys are fine. I just don't bet on them. DraftKings has Ladd McConkey Under 65.5 receiving yards -111 (52.6% implied, 49.8% no-vig). My number: 52.2% to cash, EV -0.8% per unit. Memory: Under plays are 2-3-0, -1.2u (sizing x0.86). Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Ladd McConkey is listed at 185 lbs on the Los Angeles Chargers roster (ESPN), the lightest player on his team with a prop posted in this game."
+  },
+  {
+   "event_id": "401892946",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-18T00:00Z",
+   "matchup": "St. Louis Blues @ Boston Bruins",
+   "market": "ML",
+   "side": "home",
+   "team": "Boston Bruins",
+   "pick": "Boston Bruins ML",
+   "line": null,
+   "open_line": null,
+   "price": -130,
+   "open_price": -135,
+   "implied": 0.5652,
+   "fair": 0.5427,
+   "prob": 0.58,
+   "ev": 0.0262,
+   "units": 1.5,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.08697575949153324,
+    "rec": 0.4150505602906279,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 0.975,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nhl/game/_/gameId/401892946",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261217&limit=500",
+   "read_at": "2026-12-17T10:03:38+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Nikita Zadorov",
+    "weight": 244.0,
+    "vs": "Ross Johnston",
+    "vs_weight": 235.0
+   },
+   "id": "bigboys-2026-12-17-401892946-ML-home",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NHL",
+    "Market: ML",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Nikita Zadorov (244 lbs) outweighs Ross Johnston (235 lbs). DraftKings has Boston Bruins ML -130 (56.5% implied, 54.3% no-vig). Records say Boston Bruins is undervalued by ~8.3%. My number: 58.0% to cash, EV +2.6% per unit. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Heavy is the head that wears the belt. Big side: Nikita Zadorov (244 lbs) vs Ross Johnston (235 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -815,13 +1174,13 @@
   "weights": {
    "move": 0.05,
    "rec": 0.05,
-   "dog": -0.06713,
+   "dog": -0.06705,
    "home": 0.0,
-   "over": -0.0704,
-   "long": -0.01709,
-   "heavy": 0.14347,
-   "philly": 0.12801,
-   "russian": 0.04511
+   "over": -0.09948,
+   "long": -0.01707,
+   "heavy": 0.1545,
+   "philly": 0.12798,
+   "russian": 0.04518
   },
   "segments": {
    "Play: Russian hockey": {
@@ -833,12 +1192,12 @@
     "pl": -2.0
    },
    "Prop: NHL shots": {
-    "n": 6,
-    "w": 1,
+    "n": 7,
+    "w": 2,
     "l": 5,
     "p": 0,
-    "risked": 6.5,
-    "pl": -4.815
+    "risked": 7.5,
+    "pl": -3.872
    },
    "Prop side: Over": {
     "n": 6,
@@ -849,20 +1208,20 @@
     "pl": -4.815
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 5,
-    "w": 2,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 5.0,
-    "pl": -1.438
+    "risked": 6.0,
+    "pl": -0.495
    },
    "Play: Heaviest player": {
-    "n": 5,
-    "w": 1,
+    "n": 6,
+    "w": 2,
     "l": 4,
     "p": 0,
-    "risked": 5.5,
-    "pl": -3.815
+    "risked": 6.5,
+    "pl": -2.872
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -897,12 +1256,12 @@
     "pl": -2.0
    },
    "Prop side: Under": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -2.123
+    "risked": 5.0,
+    "pl": -1.18
    },
    "Prop odds: longshot (+400 to +1000)": {
     "n": 2,
@@ -938,6 +1297,97 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Dojo notes: Graded 1: 1-0-0, +0.94u. Trusting overs less now (weight -0.070 -> -0.099). Cold spot: Prop side: Over (1-5, -4.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.94,
+      "picks": [
+       {
+        "pick": "Bo Horvat Under 2.5 shots",
+        "price": -106,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Bo Horvat: 1 shots"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": -0.0704,
+      "new": -0.0995,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.1435,
+      "new": 0.1545,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Under",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.18,
+      "before": 0.809,
+      "after": 0.895
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -0.49,
+      "before": 0.873,
+      "after": 0.957
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Heaviest player",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": -2.87,
+      "before": 0.706,
+      "after": 0.78
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL shots",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -3.87,
+      "before": 0.659,
+      "after": 0.728
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Over",
+      "w": 1,
+      "l": 5,
+      "pl": -4.82
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Dojo notes: Graded 4: 1-3-0, -2.12u. Trusting underdogs less now (weight -0.037 -> -0.067). Cold spot: Prop side: Over (1-5, -4.8u). Sizing it down.",
@@ -1358,7 +1808,7 @@
     ]
    }
   ],
-  "graded": 10,
+  "graded": 11,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -1387,25 +1837,42 @@
      "philly": 0.12801,
      "russian": 0.04511
     }
+   },
+   {
+    "date": "2026-12-17",
+    "w": {
+     "move": 0.05,
+     "rec": 0.05,
+     "dog": -0.06705,
+     "home": 0.0,
+     "over": -0.09948,
+     "long": -0.01707,
+     "heavy": 0.1545,
+     "philly": 0.12798,
+     "russian": 0.04518
+    }
    }
   ]
  },
  "card_notes": {
   "2026-12-15": [
    "No Philly-college grad pick today: no prop on Cam Whitmore was priced in his range."
+  ],
+  "2026-12-17": [
+   "No Philly-college grad pick today: no prop on Cam Whitmore, Isas Waxter was priced in his range."
   ]
  },
- "updated": "2026-12-17T04:13:21.661590+00:00",
+ "updated": "2026-12-17T10:03:36.452219+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 2,
+  "wins": 3,
   "losses": 8,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -6.94,
-  "risked": 10.5,
-  "roi": -0.661,
-  "win_pct": 0.2
+  "pending": 5,
+  "units": -6.0,
+  "risked": 11.5,
+  "roi": -0.5217,
+  "win_pct": 0.2727
  }
 }

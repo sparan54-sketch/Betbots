@@ -609,7 +609,9 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.885
     },
     "why_original": "Here's how it's gonna go. We don't chase longshots. We collect. The number at DraftKings: Portland Pilots +11.5 -113, 53.0% implied, 50.6% fair. Came out at +10.5 -106, and it's walked 3.0% away from this side since. Win-loss books have Portland Pilots undervalued by roughly 18.8%. I make it 56.8% to cash, EV +7.1% per unit. Family history on SPREAD plays: 17-20-0, -6.1u (sizing x1.11). The envelope comes Monday."
    },
@@ -622,8 +624,8 @@
    "id": "ceo-2026-12-16-1-401917576-SPREAD-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:38:05.886313+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "voteoff",
@@ -731,7 +733,9 @@
      ]
     ]
    },
-   "reasoning": "Let's not waste the room. From Joey's card: Bovada has Portland Pilots +5.5 +210. Every bot ranked all 17 picks on the table with its own model: Joey #1, Kok #1, Marty #1, Big Boys #5, Gunnin' #7, Chode #15. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Joey, Kok, Marty. On board: Gunnin', Big Boys. Opposed: Chode. Votes to cut it: Chode (rounds 2, 3, 4, 5, 6, 7); Gunnin' (round 7); Big Boys (round 7). Never enough to knock it off in 7 rounds. Same time tomorrow."
+   "reasoning": "Let's not waste the room. From Joey's card: Bovada has Portland Pilots +5.5 +210. Every bot ranked all 17 picks on the table with its own model: Joey #1, Kok #1, Marty #1, Big Boys #5, Gunnin' #7, Chode #15. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Joey, Kok, Marty. On board: Gunnin', Big Boys. Opposed: Chode. Votes to cut it: Chode (rounds 2, 3, 4, 5, 6, 7); Gunnin' (round 7); Big Boys (round 7). Never enough to knock it off in 7 rounds. Same time tomorrow.",
+   "final": "Portland Pilots 68, Utah Utes 75",
+   "graded_at": "2026-12-17T10:03:35.680521+00:00"
   },
   {
    "event_id": "401920242",
@@ -1202,6 +1206,753 @@
    "reasoning": "One agenda item: the four best picks. From Gunnin's card: DraftKings has Florida International Panthers ML +1240. Every bot ranked all 17 picks on the table with its own model: Big Boys #3, Kok #5, Gunnin' #5, Joey #7, Chode #7, Marty #7. Then the vote-off: 7 rounds, two cut at a time, until four were left. Pushed for it: Big Boys. On board: Joey, Kok, Chode, Marty, Gunnin'. Votes to cut it: Joey (rounds 6, 7); Marty (rounds 6, 7); Kok (round 7). Never enough to knock it off in 7 rounds. Last four standing.",
    "final": "Florida International Panthers 85, UCF Knights 76",
    "graded_at": "2026-12-17T04:13:21.661590+00:00"
+  },
+  {
+   "event_id": "401906812",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-18T02:00Z",
+   "matchup": "Jackson State Tigers @ Oklahoma Sooners",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Jackson State Tigers",
+   "pick": "Jackson State Tigers +20.5",
+   "line": 20.5,
+   "open_line": null,
+   "price": 200,
+   "open_price": null,
+   "implied": 0.3333,
+   "fair": 0.3189,
+   "prob": 0.5658,
+   "ev": 0.0803,
+   "signal": "steam (line moved our way)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.3,
+    "rec": 0.7877442806810654,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.491,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/36a4c02c3755ecee271b6cafce6ec777/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_ncaab/events/36a4c02c3755ecee271b6cafce6ec777/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:05+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt": {
+    "original": {
+     "pick": "Jackson State Tigers +27.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 27.5,
+     "price": -110,
+     "implied": 0.5238,
+     "fair": 0.5011,
+     "prob": 0.5658,
+     "ev": 0.0803,
+     "book": "DraftKings",
+     "source_name": "ESPN",
+     "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906812",
+     "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261217&limit=500&groups=50",
+     "read_at": "2026-12-17T10:03:37+00:00",
+     "books_checked": [
+      "DraftKings (ESPN)"
+     ],
+     "open_line": 28.5,
+     "open_price": -104,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAB",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: steam (line moved our way)"
+     ]
+    },
+    "why_original": "I got a guy who knows a guy. I seen this before. Heavy money shows up early, the number moves, we ride along. The number at DraftKings: Jackson State Tigers +27.5 -110, 52.4% implied, 50.1% fair. This thing opened +28.5 -104. Since then the market's moved 3.0% toward us. Check the ledger: Jackson State Tigers is undervalued by ~15.8%. Way I figure it: 56.6% to cash, EV +8.0% a unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.49). The envelope comes Monday."
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-17-1-401906812-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:04:05.763458+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 2.0,
+   "ceo": {
+    "format": "voteoff",
+    "rounds": 8,
+    "votes": {
+     "joey": 3,
+     "kok": 6,
+     "chode": 7,
+     "marty": 1,
+     "gunnin": 7,
+     "bigboys": 6
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 19,
+    "total": 30,
+    "debate": {
+     "joey": {
+      "rank": 3,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3779,
+      "ev": 0.1338,
+      "why": "37.8% to hit vs the market's 33.3%, EV +13.4%; likes the records; not his kind of bet; his steam (line moved our way) bets are 13-19, -12.0u"
+     },
+     "kok": {
+      "rank": 6,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3503,
+      "ev": 0.0508,
+      "why": "35.0% to hit vs the market's 33.3%, EV +5.1%; likes the records; his dog (+200 to +399) bets are 2-9, -9.7u"
+     },
+     "chode": {
+      "rank": 7,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3223,
+      "ev": -0.0331,
+      "why": "32.2% to hit vs the market's 33.3%, EV -3.3%; likes the line movement; his NCAAB bets are 2-9, -11.7u"
+     },
+     "marty": {
+      "rank": 1,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3617,
+      "ev": 0.0851,
+      "why": "36.2% to hit vs the market's 33.3%, EV +8.5%; likes the records; his dog (+200 to +399) bets are 1-8, -10.2u"
+     },
+     "gunnin": {
+      "rank": 7,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3589,
+      "ev": 0.0766,
+      "why": "35.9% to hit vs the market's 33.3%, EV +7.7%; likes home court/ice; his dog (+200 to +399) bets are 3-2, +14.2u"
+     },
+     "bigboys": {
+      "rank": 6,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3307,
+      "ev": -0.0079,
+      "why": "33.1% to hit vs the market's 33.3%, EV -0.8%; likes the records"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "Sit down. Phones on the table. From Joey's card: Bovada has Jackson State Tigers +20.5 +200. Every bot ranked all 19 picks on the table with its own model: Marty #1, Joey #3, Kok #6, Big Boys #6, Chode #7, Gunnin' #7. Then the vote-off: 8 rounds, two cut at a time, until four were left. Pushed for it: Joey, Marty. On board: Kok, Chode, Gunnin', Big Boys. Nobody voted to cut it in any of the 8 rounds. Good meeting, everyone."
+  },
+  {
+   "event_id": "401910132",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-18T02:00Z",
+   "matchup": "Atlanta Hawks @ Denver Nuggets",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Atlanta Hawks",
+   "pick": "Atlanta Hawks -3.5",
+   "line": -3.5,
+   "open_line": null,
+   "price": 225,
+   "open_price": null,
+   "implied": 0.3077,
+   "fair": 0.2939,
+   "prob": 0.5516,
+   "ev": 0.0769,
+   "signal": "steam (line moved our way)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.8400000000000001,
+    "rec": 0.3811159810503527,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.75
+   },
+   "forced": false,
+   "seg_mult": 0.466,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/1dd29cca19d34e7c3ce46c2f17be593f/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/1dd29cca19d34e7c3ce46c2f17be593f/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:05+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 36,
+    "money": 36,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-17T10:04:00+00:00",
+    "other": {
+     "tickets": 64,
+     "money": 64
+    }
+   },
+   "alt": {
+    "original": {
+     "pick": "Atlanta Hawks +4.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 4.5,
+     "price": -105,
+     "implied": 0.5122,
+     "fair": 0.4892,
+     "prob": 0.5516,
+     "ev": 0.0769,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nba/odds",
+     "fetched_from": "https://www.actionnetwork.com/nba/odds",
+     "read_at": "2026-12-17T10:04:00+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": 7.5,
+     "open_price": -114,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NBA",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: steam (line moved our way)"
+     ]
+    },
+    "why_original": "Listen to me. The line moved, and lines don't move by accident. Somebody knows something. Over at bet365 NJ: Atlanta Hawks +4.5 -105. That's 51.2% implied, 48.9% no-vig. Opening number was +7.5 -114. The money's pushed it 8.4% toward our side. Check the ledger: Atlanta Hawks is undervalued by ~7.6%. Bottom line: 55.2% to cash, EV +7.7% per unit. Memory: steam (line moved our way) plays are 13-19-0, -12.0u (sizing x0.47). Tell the boys."
+   },
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-17-2-401910132-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:04:05.763458+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "voteoff",
+    "rounds": 8,
+    "votes": {
+     "joey": 4,
+     "kok": 18,
+     "chode": 1,
+     "marty": 3,
+     "gunnin": 8,
+     "bigboys": 5
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 19,
+    "total": 39,
+    "debate": {
+     "joey": {
+      "rank": 4,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3484,
+      "ev": 0.1322,
+      "why": "34.8% to hit vs the market's 30.8%, EV +13.2%; likes the line movement; not his kind of bet; his steam (line moved our way) bets are 13-19, -12.0u"
+     },
+     "kok": {
+      "rank": 18,
+      "of": 19,
+      "stance": "opposed",
+      "prob": 0.2649,
+      "ev": -0.1391,
+      "why": "26.5% to hit vs the market's 30.8%, EV -13.9%; marks it down for the line movement; his dog (+200 to +399) bets are 2-9, -9.7u"
+     },
+     "chode": {
+      "rank": 1,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3529,
+      "ev": 0.147,
+      "why": "35.3% to hit vs the market's 30.8%, EV +14.7%; likes the line movement; his SPREAD bets are 7-12, -9.0u"
+     },
+     "marty": {
+      "rank": 3,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3234,
+      "ev": 0.0511,
+      "why": "32.3% to hit vs the market's 30.8%, EV +5.1%; likes the records; his dog (+200 to +399) bets are 1-8, -10.2u"
+     },
+     "gunnin": {
+      "rank": 8,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3298,
+      "ev": 0.0718,
+      "why": "33.0% to hit vs the market's 30.8%, EV +7.2%; likes home court/ice; his dog (+200 to +399) bets are 3-2, +14.2u"
+     },
+     "bigboys": {
+      "rank": 5,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3066,
+      "ev": -0.0037,
+      "why": "30.7% to hit vs the market's 30.8%, EV -0.4%; likes the line movement"
+     }
+    },
+    "cut_votes": {
+     "joey": 1,
+     "kok": 8
+    },
+    "cut_log": [
+     [
+      1,
+      "kok"
+     ],
+     [
+      2,
+      "kok"
+     ],
+     [
+      3,
+      "kok"
+     ],
+     [
+      4,
+      "kok"
+     ],
+     [
+      5,
+      "kok"
+     ],
+     [
+      6,
+      "kok"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      8,
+      "joey"
+     ],
+     [
+      8,
+      "kok"
+     ]
+    ]
+   },
+   "reasoning": "Okay, team. Let's align. From Joey's card: BetRivers has Atlanta Hawks -3.5 +225. Every bot ranked all 19 picks on the table with its own model: Chode #1, Marty #3, Joey #4, Big Boys #5, Gunnin' #8, Kok #18. Then the vote-off: 8 rounds, two cut at a time, until four were left. Pushed for it: Chode, Marty. On board: Joey, Gunnin', Big Boys. Opposed: Kok. Votes to cut it: Kok (rounds 1, 2, 3, 4, 5, 6, 7, 8); Joey (round 8). Never enough to knock it off in 8 rounds. Good meeting, everyone."
+  },
+  {
+   "event_id": "401873124",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-18T01:15Z",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "San Francisco 49ers",
+   "pick": "San Francisco 49ers -17.5",
+   "line": -17.5,
+   "open_line": null,
+   "price": 200,
+   "open_price": null,
+   "implied": 0.3333,
+   "fair": 0.3182,
+   "prob": 0.5696,
+   "ev": 0.0782,
+   "signal": "steam (line moved our way)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 2,
+    "rec": -0.16668399300162684,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.6
+   },
+   "forced": false,
+   "seg_mult": 0.551,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/790af233087803c297861901ffa271d7/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/790af233087803c297861901ffa271d7/odds?regions=us&markets=alternate_spreads%2Calternate_totals&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-17T10:04:05+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 84,
+    "money": 72,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-17T10:04:00+00:00",
+    "other": {
+     "tickets": 16,
+     "money": 28
+    }
+   },
+   "alt": {
+    "original": {
+     "pick": "San Francisco 49ers -10.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": -10.5,
+     "price": -112,
+     "implied": 0.5283,
+     "fair": 0.5043,
+     "prob": 0.5696,
+     "ev": 0.0782,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nfl/odds",
+     "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+     "read_at": "2026-12-17T10:04:00+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "HardRock NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": 2.5,
+     "open_price": -110,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NFL",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: steam (line moved our way)"
+     ]
+    },
+    "why_original": "Sit down, I'm only sayin' this once. Big money walked in and moved this line. When the big boys talk, I listen. bet365 NJ is dealin' San Francisco 49ers -10.5 -112. Implied 52.8%; take the vig out and it's 50.4%. Started life at +2.5 -110; 39.0% of movement toward this side since. Check the ledger: San Francisco 49ers is overvalued by ~3.3%. My number: 57.0% to cash, EV +7.8% per unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.55). Now get outta here."
+   },
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-17-3-401873124-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:04:05.763458+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "voteoff",
+    "rounds": 8,
+    "votes": {
+     "joey": 2,
+     "kok": 19,
+     "chode": 3,
+     "marty": 6,
+     "gunnin": 9,
+     "bigboys": 2
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 19,
+    "total": 41,
+    "debate": {
+     "joey": {
+      "rank": 2,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3778,
+      "ev": 0.1333,
+      "why": "37.8% to hit vs the market's 33.3%, EV +13.3%; likes the line movement; not his kind of bet; his steam (line moved our way) bets are 13-19, -12.0u"
+     },
+     "kok": {
+      "rank": 19,
+      "of": 19,
+      "stance": "opposed",
+      "prob": 0.2576,
+      "ev": -0.2272,
+      "why": "25.8% to hit vs the market's 33.3%, EV -22.7%; marks it down for the line movement; his dog (+200 to +399) bets are 2-9, -9.7u"
+     },
+     "chode": {
+      "rank": 3,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3759,
+      "ev": 0.1277,
+      "why": "37.6% to hit vs the market's 33.3%, EV +12.8%; likes the line movement; his SPREAD bets are 7-12, -9.0u"
+     },
+     "marty": {
+      "rank": 6,
+      "of": 19,
+      "stance": "on board",
+      "prob": 0.3297,
+      "ev": -0.011,
+      "why": "33.0% to hit vs the market's 33.3%, EV -1.1%; likes home court/ice; his dog (+200 to +399) bets are 1-8, -10.2u"
+     },
+     "gunnin": {
+      "rank": 9,
+      "of": 19,
+      "stance": "hesitant",
+      "prob": 0.3553,
+      "ev": 0.0659,
+      "why": "35.5% to hit vs the market's 33.3%, EV +6.6%; likes home court/ice; his dog (+200 to +399) bets are 3-2, +14.2u"
+     },
+     "bigboys": {
+      "rank": 2,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.3378,
+      "ev": 0.0134,
+      "why": "33.8% to hit vs the market's 33.3%, EV +1.3%; likes the line movement"
+     }
+    },
+    "cut_votes": {
+     "kok": 8,
+     "marty": 1,
+     "gunnin": 2
+    },
+    "cut_log": [
+     [
+      1,
+      "kok"
+     ],
+     [
+      2,
+      "kok"
+     ],
+     [
+      3,
+      "kok"
+     ],
+     [
+      4,
+      "kok"
+     ],
+     [
+      5,
+      "kok"
+     ],
+     [
+      6,
+      "kok"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      7,
+      "gunnin"
+     ],
+     [
+      8,
+      "kok"
+     ],
+     [
+      8,
+      "marty"
+     ],
+     [
+      8,
+      "gunnin"
+     ]
+    ]
+   },
+   "reasoning": "Nobody leaves this room until four are left. From Joey's card: DraftKings has San Francisco 49ers -17.5 +200. Every bot ranked all 19 picks on the table with its own model: Joey #2, Big Boys #2, Chode #3, Marty #6, Gunnin' #9, Kok #19. Then the vote-off: 8 rounds, two cut at a time, until four were left. Pushed for it: Joey, Chode, Big Boys. On board: Marty. Hesitant: Gunnin'. Opposed: Kok. Votes to cut it: Kok (rounds 1, 2, 3, 4, 5, 6, 7, 8); Gunnin' (rounds 7, 8); Marty (round 8). Never enough to knock it off in 8 rounds. Meeting adjourned."
+  },
+  {
+   "event_id": "401921172",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-18T02:30Z",
+   "matchup": "Cleveland State Vikings @ Oregon State Beavers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Cleveland State Vikings",
+   "pick": "Cleveland State Vikings +22.5",
+   "line": 22.5,
+   "open_line": 23.5,
+   "price": -114,
+   "open_price": -106,
+   "implied": 0.5327,
+   "fair": 0.5087,
+   "prob": 0.5685,
+   "ev": 0.0672,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 0.6212337005144997,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.491,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921172",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261217&limit=500&groups=50",
+   "read_at": "2026-12-17T10:03:37+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-17-4-401921172-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:04:05.763458+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "voteoff",
+    "rounds": 8,
+    "votes": {
+     "joey": 1,
+     "kok": 10,
+     "chode": 9,
+     "marty": 2,
+     "gunnin": 12,
+     "bigboys": 9
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 19,
+    "total": 43,
+    "debate": {
+     "joey": {
+      "rank": 1,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.5685,
+      "ev": 0.0672,
+      "why": "56.9% to hit vs the market's 53.3%, EV +6.7%; likes the records; his steam (line moved our way) bets are 13-19, -12.0u"
+     },
+     "kok": {
+      "rank": 10,
+      "of": 19,
+      "stance": "hesitant",
+      "prob": 0.5377,
+      "ev": 0.0094,
+      "why": "53.8% to hit vs the market's 53.3%, EV +0.9%; likes home court/ice; not his kind of bet; his NCAAB bets are 0-3, -6.0u"
+     },
+     "chode": {
+      "rank": 9,
+      "of": 19,
+      "stance": "hesitant",
+      "prob": 0.514,
+      "ev": -0.0351,
+      "why": "51.4% to hit vs the market's 53.3%, EV -3.5%; likes the line movement; his NCAAB bets are 2-9, -11.7u"
+     },
+     "marty": {
+      "rank": 2,
+      "of": 19,
+      "stance": "pushed for it",
+      "prob": 0.5508,
+      "ev": 0.034,
+      "why": "55.1% to hit vs the market's 53.3%, EV +3.4%; likes the records; his fav (-149 to -101) bets are 1-7, -7.6u"
+     },
+     "gunnin": {
+      "rank": 12,
+      "of": 19,
+      "stance": "hesitant",
+      "prob": 0.5503,
+      "ev": 0.0329,
+      "why": "55.0% to hit vs the market's 53.3%, EV +3.3%; likes home court/ice; his NCAAB bets are 2-3, +13.7u"
+     },
+     "bigboys": {
+      "rank": 9,
+      "of": 19,
+      "stance": "hesitant",
+      "prob": 0.5201,
+      "ev": -0.0236,
+      "why": "52.0% to hit vs the market's 53.3%, EV -2.4%; likes the records"
+     }
+    },
+    "cut_votes": {
+     "chode": 1,
+     "gunnin": 2,
+     "bigboys": 2
+    },
+    "cut_log": [
+     [
+      7,
+      "gunnin"
+     ],
+     [
+      7,
+      "bigboys"
+     ],
+     [
+      8,
+      "chode"
+     ],
+     [
+      8,
+      "gunnin"
+     ],
+     [
+      8,
+      "bigboys"
+     ]
+    ]
+   },
+   "reasoning": "Nobody leaves this room until four are left. From Joey's card: DraftKings has Cleveland State Vikings +22.5 -114. Every bot ranked all 19 picks on the table with its own model: Joey #1, Marty #2, Chode #9, Big Boys #9, Kok #10, Gunnin' #12. Then the vote-off: 8 rounds, two cut at a time, until four were left. Pushed for it: Joey, Marty. Hesitant: Kok, Chode, Gunnin', Big Boys. Votes to cut it: Gunnin' (rounds 7, 8); Big Boys (rounds 7, 8); Chode (round 8). Never enough to knock it off in 8 rounds. The board has spoken."
   }
  ],
  "brain": {
@@ -1214,12 +1965,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": 0.01278,
-   "rec": 0.07319,
-   "dog": 0.02804,
-   "home": -0.08201,
+   "move": 0.00084,
+   "rec": 0.11051,
+   "dog": 0.02801,
+   "home": -0.12164,
    "over": 0.0,
-   "long": 0.04417
+   "long": 0.04412
   },
   "segments": {
    "Market: NHL player shots": {
@@ -1247,28 +1998,28 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 4,
-    "w": 2,
+    "n": 5,
+    "w": 3,
     "l": 2,
     "p": 0,
-    "risked": 5.0,
-    "pl": 23.735
+    "risked": 6.0,
+    "pl": 24.62
    },
    "Market: SPREAD": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.065
+    "risked": 3.0,
+    "pl": 0.82
    },
    "Odds: fav (-149 to -101)": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.065
+    "risked": 3.0,
+    "pl": 0.82
    },
    "Signal: steam (line moved our way)": {
     "n": 1,
@@ -1343,12 +2094,12 @@
     "pl": -1.0
    },
    "Signal: fade (line moved against)": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.115
    },
    "Odds: dog (+200 to +399)": {
     "n": 1,
@@ -1368,6 +2119,87 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight -0.082 -> -0.122). Hot spot: League: NCAAB (3-2, +24.6u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Portland Pilots +5.5",
+        "price": 210,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Portland Pilots 68, Utah Utes 75"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.082,
+      "new": -0.1216,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0732,
+      "new": 0.1105,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0128,
+      "new": 0.0008,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.12,
+      "before": 0.884,
+      "after": 0.987
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.82,
+      "before": 0.993,
+      "after": 1.091
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAB",
+      "w": 3,
+      "l": 2,
+      "pl": 24.62
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Board minutes: Graded 3: 1-2-0, +22.80u. Trusting longshots more now (weight -0.012 -> +0.044). Hot spot: League: NCAAB (2-2, +23.7u). Leaning in.",
@@ -1740,7 +2572,7 @@
     ]
    }
   ],
-  "graded": 6,
+  "graded": 7,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -1762,6 +2594,17 @@
      "home": -0.08201,
      "over": 0.0,
      "long": 0.04417
+    }
+   },
+   {
+    "date": "2026-12-17",
+    "w": {
+     "move": 0.00084,
+     "rec": 0.11051,
+     "dog": 0.02801,
+     "home": -0.12164,
+     "over": 0.0,
+     "long": 0.04412
     }
    }
   ]
@@ -2471,19 +3314,508 @@
      "cut_votes": 5
     }
    ]
+  },
+  "2026-12-17": {
+   "format": "voteoff",
+   "rounds": 8,
+   "pool": 19,
+   "voters": [
+    "joey",
+    "kok",
+    "chode",
+    "marty",
+    "gunnin",
+    "bigboys"
+   ],
+   "favorites": {
+    "joey": "Cleveland State Vikings +22.5",
+    "kok": "Denver Pioneers ML",
+    "chode": "Atlanta Hawks -3.5",
+    "marty": "Jackson State Tigers +20.5",
+    "gunnin": "San Francisco 49ers -19.5",
+    "bigboys": "Nikola Jokic Under 25.5 points"
+   },
+   "cuts": [
+    {
+     "round": 1,
+     "left": 19,
+     "out": [
+      {
+       "pick": "Northwestern State Lady Demons ML",
+       "price": 114,
+       "backers": [
+        "kok"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "chode",
+        "marty"
+       ]
+      },
+      {
+       "pick": "Daniel Gafford Over 1.5 assists",
+       "price": -175,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 2,
+     "left": 17,
+     "out": [
+      {
+       "pick": "Ivan Provorov Under 1.5 shots",
+       "price": -115,
+       "backers": [
+        "bigboys"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "gunnin"
+       ]
+      },
+      {
+       "pick": "Nicholls Colonels ML",
+       "price": 365,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 2,
+       "by": [
+        "chode",
+        "marty"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 3,
+     "left": 15,
+     "out": [
+      {
+       "pick": "Denver Pioneers +3.5",
+       "price": 129,
+       "backers": [
+        "kok"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "chode"
+       ]
+      },
+      {
+       "pick": "Utah Mammoth +1.5",
+       "price": -155,
+       "backers": [
+        "chode"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "gunnin"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 4,
+     "left": 13,
+     "out": [
+      {
+       "pick": "San Francisco 49ers -19.5",
+       "price": 255,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "marty",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Over 50.5",
+       "price": -114,
+       "backers": [
+        "chode"
+       ],
+       "votes": 2,
+       "by": [
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 5,
+     "left": 11,
+     "out": [
+      {
+       "pick": "Illinois State Redbirds ML",
+       "price": 341,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "chode",
+        "marty",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Nikola Jokic Under 25.5 points",
+       "price": -108,
+       "backers": [
+        "bigboys"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "gunnin"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 6,
+     "left": 9,
+     "out": [
+      {
+       "pick": "Campbell Fighting Camels +7.5",
+       "price": -107,
+       "backers": [
+        "kok"
+       ],
+       "votes": 3,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Donovan Clingan first basket",
+       "price": 725,
+       "backers": [
+        "bigboys"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "marty",
+        "gunnin"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 7,
+     "left": 7,
+     "out": [
+      {
+       "pick": "Atlanta Hawks ML",
+       "price": 158,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "marty",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Coppin State Eagles ML",
+       "price": 1740,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "chode",
+        "marty"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 8,
+     "left": 5,
+     "out": [
+      {
+       "pick": "Denver Pioneers ML",
+       "price": 296,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "chode",
+        "marty",
+        "bigboys"
+       ]
+      }
+     ]
+    }
+   ],
+   "pitches": [
+    {
+     "bot": "joey",
+     "pick": "Cleveland State Vikings +22.5",
+     "price": -114,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "joey",
+     "pick": "San Francisco 49ers -17.5",
+     "price": 200,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "joey",
+     "pick": "Jackson State Tigers +20.5",
+     "price": 200,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "kok",
+     "pick": "Denver Pioneers ML",
+     "price": 296,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "joey",
+      "chode",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 15,
+     "cut_why": "21.4% to hit vs the market's 25.2%, EV -15.2%; marks it down for the underdog price; his ML bets are 7-13, -10.2u"
+    },
+    {
+     "bot": "kok",
+     "pick": "Nicholls Colonels ML",
+     "price": 365,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "chode",
+      "marty"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 17,
+     "cut_why": "16.5% to hit vs the market's 21.5%, EV -23.4%; marks it down for the long price; his NCAAB bets are 2-9, -11.7u"
+    },
+    {
+     "bot": "kok",
+     "pick": "Illinois State Redbirds ML",
+     "price": 341,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "joey",
+      "chode",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 18,
+     "cut_why": "17.5% to hit vs the market's 22.7%, EV -22.7%; marks it down for the long price; his NCAAB bets are 2-9, -11.7u"
+    },
+    {
+     "bot": "chode",
+     "pick": "Atlanta Hawks -3.5",
+     "price": 225,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "chode",
+     "pick": "Over 50.5",
+     "price": -114,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "bigboys",
+     "cut_worst_rank": 18,
+     "cut_why": "49.0% to hit vs the market's 53.3%, EV -8.0%; marks it down for the over"
+    },
+    {
+     "bot": "chode",
+     "pick": "San Francisco 49ers -17.5",
+     "price": 200,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "marty",
+     "pick": "Jackson State Tigers +20.5",
+     "price": 200,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "marty",
+     "pick": "Cleveland State Vikings +22.5",
+     "price": -114,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "marty",
+     "pick": "Atlanta Hawks -3.5",
+     "price": 225,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "gunnin",
+     "pick": "San Francisco 49ers -19.5",
+     "price": 255,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "joey",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "marty",
+     "cut_worst_rank": 16,
+     "cut_why": "24.3% to hit vs the market's 28.2%, EV -13.9%; marks it down for the underdog price; his dog (+200 to +399) bets are 1-8, -10.2u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Denver Pioneers ML",
+     "price": 296,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "joey",
+      "chode",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 15,
+     "cut_why": "21.4% to hit vs the market's 25.2%, EV -15.2%; marks it down for the underdog price; his ML bets are 7-13, -10.2u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Illinois State Redbirds ML",
+     "price": 341,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "joey",
+      "chode",
+      "marty",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 18,
+     "cut_why": "17.5% to hit vs the market's 22.7%, EV -22.7%; marks it down for the long price; his NCAAB bets are 2-9, -11.7u"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Nikola Jokic Under 25.5 points",
+     "price": -108,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "joey",
+      "gunnin"
+     ],
+     "cut_worst": "gunnin",
+     "cut_worst_rank": 16,
+     "cut_why": "49.0% to hit vs the market's 51.9%, EV -5.7%"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "San Francisco 49ers -17.5",
+     "price": 200,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Ivan Provorov Under 1.5 shots",
+     "price": -115,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "joey",
+      "gunnin"
+     ],
+     "cut_worst": "gunnin",
+     "cut_worst_rank": 19,
+     "cut_why": "49.5% to hit vs the market's 53.5%, EV -7.4%"
+    }
+   ],
+   "benched": 10,
+   "agreed": [
+    {
+     "pick": "Jackson State Tigers +20.5",
+     "cut_votes": 0
+    },
+    {
+     "pick": "Atlanta Hawks -3.5",
+     "cut_votes": 9
+    },
+    {
+     "pick": "San Francisco 49ers -17.5",
+     "cut_votes": 11
+    },
+    {
+     "pick": "Cleveland State Vikings +22.5",
+     "cut_votes": 5
+    }
+   ]
   }
  },
- "updated": "2026-12-17T04:13:21.661590+00:00",
+ "updated": "2026-12-17T10:04:05.763458+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 2,
-  "losses": 5,
+  "losses": 6,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": 20.73,
-  "risked": 8.0,
-  "roi": 2.5913,
-  "win_pct": 0.2857
+  "pending": 4,
+  "units": 19.73,
+  "risked": 9.0,
+  "roi": 2.1922,
+  "win_pct": 0.25
  }
 }

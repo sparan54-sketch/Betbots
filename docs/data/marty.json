@@ -3778,13 +3778,444 @@
    "id": "marty-2026-12-16-h2h-2026-12-16-H2H-kok",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
+   "result": "win",
+   "pl": 1.818,
+   "segments": [
+    "Market: Joey vs Kok",
+    "Matchup: backed Kok"
+   ],
+   "reasoning": "Okay, chat, look at this. Kok's card projects +0.04u (5 picks, 5u risked) vs Joey's +0.48u. Last 7 days: Joey -2.80u, Kok -5.30u; season ROI -24.2% vs -21.0%. My calls backing Kok: 1-2-0, -2.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do.",
+   "final": "Joey -4.13u, Kok +0.98u",
+   "graded_at": "2026-12-17T10:03:35.680521+00:00"
+  },
+  {
+   "event_id": "duel-2745088719437484069",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - ESL Challenger League Season 52: Europe",
+   "start": "2026-12-17T14:00:00Z",
+   "matchup": "Fnatic vs Magic",
+   "market": "ML",
+   "side": "away",
+   "team": "Magic",
+   "pick": "Magic ML",
+   "line": null,
+   "open_line": null,
+   "price": -102,
+   "open_price": null,
+   "implied": 0.505,
+   "fair": 0.4846,
+   "prob": 0.4954,
+   "ev": -0.0189,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.21509587018863657,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fesl-challenger-league-season-52-europe%2Ffnatic-magic-2745088719437484069",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790984, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790985, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790986, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790987, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790988",
+   "read_at": "2026-12-17T10:03:43+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2745088719437484069",
+   "competitors": [
+    "Fnatic",
+    "Magic"
+   ],
+   "bo3": {
+    "slug": "fnatic-vs-magic-ru-17-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "fnatic",
+     "rank": 22,
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "maps": "17-8",
+     "form": 0.7142857142857143,
+     "map_form": 0.6451612903225806
+    },
+    {
+     "name": "magic",
+     "rank": 32,
+     "n": 10,
+     "w": 10,
+     "l": 0,
+     "maps": "20-5",
+     "form": 0.8571428571428571,
+     "map_form": 0.7419354838709677
+    }
+   ],
+   "id": "marty-2026-12-17-duel-2745088719437484069-ML-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. Clean read, no copium. Duel has Magic ML -102 (Match winner, 50.5% implied, 48.5% no-vig). bo3.gg: fnatic (#22, 8-2 last 10, maps 17-8) vs magic (#32, 10-0 last 10, maps 20-5). Ranks and form make this side better than the price by ~7.2%. My number: 49.5% to cash, EV -1.9% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Trust the spreadsheet."
+  },
+  {
+   "event_id": "duel-2745156580960931847",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - Roman Imperium Cup X",
+   "start": "2026-12-17T11:00:00Z",
+   "matchup": "M80 vs ZOTIX",
+   "market": "ML",
+   "side": "away",
+   "team": "ZOTIX",
+   "pick": "ZOTIX ML",
+   "line": null,
+   "open_line": null,
+   "price": 1000,
+   "open_price": null,
+   "implied": 0.0909,
+   "fair": 0.0879,
+   "prob": 0.077,
+   "ev": -0.1534,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.0394020814890368,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Froman-imperium-cup-x%2Fm80-zotix-2745156580960931847",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790984, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790985, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790986, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790987, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790988",
+   "read_at": "2026-12-17T10:03:43+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2745156580960931847",
+   "competitors": [
+    "M80",
+    "ZOTIX"
+   ],
+   "bo3": {
+    "slug": "m80-cs-go-vs-zotix-17-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "M80",
+     "rank": 28,
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "maps": "8-13",
+     "form": 0.42857142857142855,
+     "map_form": 0.4074074074074074
+    },
+    {
+     "name": "ZOTIX",
+     "rank": 229,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "9-6",
+     "form": 0.5714285714285714,
+     "map_form": 0.5714285714285714
+    }
+   ],
+   "id": "marty-2026-12-17-duel-2745156580960931847-ML-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. This is a pricing bug and I'm reporting it with my wallet. Duel has ZOTIX ML +1000 (Match winner, 9.1% implied, 8.8% no-vig). bo3.gg: M80 (#28, 4-6 last 10, maps 8-13) vs ZOTIX (#229, 6-4 last 10, maps 9-6). Ranks and form make this side better than the price by ~34.6%. My number: 7.7% to cash, EV -15.3% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Stats don't lie, teams do."
+  },
+  {
+   "event_id": "duel-2745155560730050580",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - Roman Imperium Cup X",
+   "start": "2026-12-17T11:00:00Z",
+   "matchup": "SAW vs ABT Esports",
+   "market": "ML",
+   "side": "away",
+   "team": "ABT Esports",
+   "pick": "ABT Esports ML",
+   "line": null,
+   "open_line": null,
+   "price": 860,
+   "open_price": null,
+   "implied": 0.1042,
+   "fair": 0.1003,
+   "prob": 0.0877,
+   "ev": -0.1585,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.013982854978223,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Froman-imperium-cup-x%2Fsaw-abt-esports-2745155560730050580",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790984, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790985, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790986, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790987, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790988",
+   "read_at": "2026-12-17T10:03:43+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Match winner",
+   "market_id": "186",
+   "spec": "",
+   "duel_id": "2745155560730050580",
+   "competitors": [
+    "SAW",
+    "ABT Esports"
+   ],
+   "bo3": {
+    "slug": "saw-vs-abt-esports-17-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "SAW",
+     "rank": 50,
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "maps": "13-12",
+     "form": 0.5,
+     "map_form": 0.5161290322580645
+    },
+    {
+     "name": "ABT",
+     "rank": 171,
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "maps": "10-8",
+     "form": 0.5714285714285714,
+     "map_form": 0.5416666666666666
+    }
+   ],
+   "id": "marty-2026-12-17-duel-2745155560730050580-ML-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Match winner",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has ABT Esports ML +860 (Match winner, 10.4% implied, 10.0% no-vig). bo3.gg: SAW (#50, 5-5 last 10, maps 13-12) vs ABT (#171, 6-4 last 10, maps 10-8). Ranks and form make this side better than the price by ~33.8%. My number: 8.8% to cash, EV -15.8% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Trust the spreadsheet."
+  },
+  {
+   "event_id": "duel-2745088719437484066",
+   "source": "duel",
+   "league": "CS2",
+   "league_name": "CS2 - DraculaN Season 8",
+   "start": "2026-12-17T12:00:00Z",
+   "matchup": "STATE vs Balkan Outlaws",
+   "market": "MAPS",
+   "side": "home",
+   "team": "STATE",
+   "pick": "STATE -1.5 maps",
+   "line": -1.5,
+   "open_line": null,
+   "price": -118,
+   "open_price": null,
+   "implied": 0.5413,
+   "fair": 0.5138,
+   "prob": 0.5281,
+   "ev": -0.0243,
+   "units": 1.0,
+   "signal": "form edge (bo3.gg)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.28677463335294273,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Duel",
+   "source_name": "Duel",
+   "source_url": "https://duel.com/sports?bt-path=%2Fcounter-strike%2Fcounter-strike-2%2Fdraculan-season-8%2Fstate-balkan-outlaws-2745088719437484066",
+   "fetched_from": "https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790984, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790985, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790986, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790987, https://s2.cprx.online/api/v4/prematch/brand/2482975601191952386/en/1797501790988",
+   "read_at": "2026-12-17T10:03:43+00:00",
+   "books_checked": [
+    "Duel (Duel feed)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "market_label": "Map handicap",
+   "market_id": "327",
+   "spec": "hcp=-1.5",
+   "duel_id": "2745088719437484066",
+   "competitors": [
+    "STATE",
+    "Balkan Outlaws"
+   ],
+   "bo3": {
+    "slug": "state-vs-balkan-outlaws-17-12-2026",
+    "flipped": false,
+    "bo": 3
+   },
+   "stats": [
+    {
+     "name": "STATE",
+     "rank": 75,
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "maps": "15-7",
+     "form": 0.6428571428571429,
+     "map_form": 0.6428571428571429
+    },
+    {
+     "name": "Balkan Outlaws",
+     "rank": 133,
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "maps": "8-16",
+     "form": 0.35714285714285715,
+     "map_form": 0.36666666666666664
+    }
+   ],
+   "id": "marty-2026-12-17-duel-2745088719437484066-MAPS-home",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: CS2",
+    "Market: Map handicap",
+    "Odds: fav (-149 to -101)",
+    "Signal: form edge (bo3.gg)"
+   ],
+   "reasoning": "Ran the numbers. Twice. This is a pricing bug and I'm reporting it with my wallet. Duel has STATE -1.5 maps -118 (Map handicap, 54.1% implied, 51.4% no-vig). bo3.gg: STATE (#75, 7-3 last 10, maps 15-7) vs Balkan Outlaws (#133, 3-7 last 10, maps 8-16). Ranks and form make this side better than the price by ~9.6%. My number: 52.8% to cash, EV -2.4% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+  },
+  {
+   "event_id": "h2h-2026-12-17",
+   "source": "house",
+   "league": "H2H",
+   "league_name": "Joey vs Kok",
+   "start": "2026-12-18T02:30Z",
+   "matchup": "Joey Chestnut Bot vs Kok Gobler Bot",
+   "market": "H2H",
+   "side": "kok",
+   "team": "Kok Gobler Bot",
+   "pick": "Kok to win more units",
+   "line": null,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.6011,
+   "ev": 0.1475,
+   "units": 2.0,
+   "signal": "matchup read",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "House line (fixed)",
+   "source_name": "House",
+   "source_url": "https://sparan54-sketch.github.io/Betbots/#lan",
+   "fetched_from": "docs/data/joey.json + docs/data/kok.json (today's posted cards)",
+   "read_at": "2026-12-17T10:03:36+00:00",
+   "books_checked": [],
+   "fallback": false,
+   "wildcard": false,
+   "h2h": {
+    "date": "2026-12-17",
+    "joey_ids": [
+     "joey-2026-12-17-401873124-SPREAD-away",
+     "joey-2026-12-17-401906812-SPREAD-away",
+     "joey-2026-12-17-401910132-SPREAD-away",
+     "joey-2026-12-17-401921172-SPREAD-away",
+     "joey-2026-12-17-401910131-PROP-over"
+    ],
+    "kok_ids": [
+     "kok-2026-12-17-401892948-ML-home",
+     "kok-2026-12-17-401918825-SPREAD-away",
+     "kok-2026-12-17-401913829-SPREAD-away",
+     "kok-2026-12-17-401920319-ML-away",
+     "kok-2026-12-17-401892949-SHOTS-over"
+    ],
+    "why": "Kok's card projects -0.00u (5 picks, 5u risked) vs Joey's +0.32u. Last 7 days: Joey -6.81u, Kok -6.29u; season ROI -27.5% vs -16.9%. My calls backing Kok: 2-2-0, -0.36u. Fixed house line: -110, 2u, no matter what."
+   },
+   "id": "marty-2026-12-17-h2h-2026-12-17-H2H-kok",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T10:03:36.452219+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Kok"
    ],
-   "reasoning": "Okay, chat, look at this. Kok's card projects +0.04u (5 picks, 5u risked) vs Joey's +0.48u. Last 7 days: Joey -2.80u, Kok -5.30u; season ROI -24.2% vs -21.0%. My calls backing Kok: 1-2-0, -2.18u. Fixed house line: -110, 2u, no matter what. Stats don't lie, teams do."
+   "reasoning": "Spreadsheet's open, headset's on. Kok's card projects -0.00u (5 picks, 5u risked) vs Joey's +0.32u. Last 7 days: Joey -6.81u, Kok -6.29u; season ROI -27.5% vs -16.9%. My calls backing Kok: 2-2-0, -0.36u. Fixed house line: -110, 2u, no matter what. GG, go next."
   }
  ],
  "brain": {
@@ -3894,20 +4325,20 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 8,
-    "w": 2,
+    "n": 9,
+    "w": 3,
     "l": 6,
     "p": 0,
-    "risked": 16.0,
-    "pl": -8.364
+    "risked": 18.0,
+    "pl": -6.546
    },
    "Matchup: backed Kok": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 6.0,
-    "pl": -2.182
+    "risked": 8.0,
+    "pl": -0.364
    },
    "Market: Map handicap": {
     "n": 6,
@@ -4015,6 +4446,57 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Patch notes: Graded 1: 1-0-0, +1.82u. Cold spot: League: CS2 (4-20, -16.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.82,
+      "picks": [
+       {
+        "pick": "Kok to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Joey -4.13u, Kok +0.98u"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Kok",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.36,
+      "before": 0.824,
+      "after": 0.971
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Joey vs Kok",
+      "w": 3,
+      "l": 6,
+      "p": 0,
+      "pl": -6.55,
+      "before": 0.62,
+      "after": 0.705
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 4,
+      "l": 20,
+      "pl": -16.02
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Patch notes: Graded 0: 0-0-0, +0.00u. Cold spot: League: CS2 (4-20, -16.0u). Sizing it down.",
@@ -5392,20 +5874,31 @@
      "over": -0.02567,
      "long": -0.18324
     }
+   },
+   {
+    "date": "2026-12-17",
+    "w": {
+     "move": 0.0122,
+     "rec": 0.20255,
+     "dog": -0.18515,
+     "home": -0.06222,
+     "over": -0.02567,
+     "long": -0.18324
+    }
    }
   ]
  },
- "updated": "2026-12-17T04:13:21.661590+00:00",
+ "updated": "2026-12-17T10:03:36.452219+00:00",
  "summary": {
-  "wins": 7,
+  "wins": 8,
   "losses": 35,
   "pushes": 0,
   "voids": 3,
-  "pending": 1,
-  "units": -35.52,
-  "risked": 65.5,
-  "roi": -0.5423,
-  "win_pct": 0.1667
+  "pending": 5,
+  "units": -33.7,
+  "risked": 67.5,
+  "roi": -0.4993,
+  "win_pct": 0.186
  },
  "preseason": [],
  "season_start": "2026-12-07"

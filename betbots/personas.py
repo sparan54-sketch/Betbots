@@ -56,6 +56,7 @@ class Persona:
     exclude_leagues = ()  # leagues this bot never bets
     show_fallback = True  # False: fallback picks are still tracked, but never labelled as such in posts
     odds_range = (MIN_ODDS, MAX_ODDS)  # checked on the price actually recorded, after the book is chosen
+    retired = False  # True: off the roster: makes no more cards or CEO votes; his open picks still grade, his record stays
     meta = False  # True: makes no picks from the board (the CEO's card comes from the other bots' cards; see ceo.py)
     plan = None  # Kok: a fixed nightly card mix (see KokGobler.PLAN); engine.choose prices his props and Devils pick
 
@@ -497,6 +498,7 @@ class KokGobler(Persona):
 
 class MartyDiamond(Persona):
     slug = "marty"
+    retired = True   # relieved of his post on 2026-12-17; Give Me Monkey Bot took over the tab (The Mall)
     name = "Marty Diamond Bot"
     nickname = "The Spreadsheet"
     tagline = "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes."

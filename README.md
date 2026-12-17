@@ -12,9 +12,14 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 
 ## The bots
 
+> **Roster change, Dec 17, 2026:** Marty Diamond Bot was relieved of his post. He makes no more cards and no longer
+> votes at the CEO's table; his open picks still grade and his record stays on the books. His tab is now **The Mall**
+> (`#mall`; old `#lan` links redirect), home of **Give Me Monkey Bot**, a mall cop on a security scooter. Give Me
+> Monkey Bot starts picking once his betting philosophy is set. The Marty sections below describe how he worked.
+
 | | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Kok Bot" | Marty Diamond Bot, "The Spreadsheet" |
 |---|---|---|---|
-| Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party |
+| Tab | The "U" Boulevard | Chiquito Kok Drive | The LAN Party (now The Mall) |
 | Persona | Retired (allegedly) boss of the family | Loud, proud, flamboyant | CS2-obsessed stats nerd |
 | Sports | All covered sports except women's college basketball and CS2 | **Every night: 5 women's college basketball (NCAAW) picks + 2 NHL player shots on goal over/unders.** Whenever the **New Jersey Devils** play, he bets the Devils in place of one NCAAW pick. Always 7: a thin women's night is filled with more props, then NHL game lines, other sports last | **Counter-Strike 2 first**, from Duel: match and map winners, map and round handicaps, map round totals. Every slot except the Joey-vs-Kok call goes to CS2; falls back to other sports (tagged "fallback") only when there aren't enough verified CS2 plays |
 | Philosophy | **Market follower.** Backs the side the sharp money moved toward | **Contrarian.** Fades steam to buy the inflated price on the other side | **Stats first.** Prices every match against bo3.gg world ranks and each team's last 10 series |

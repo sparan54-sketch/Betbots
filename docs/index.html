@@ -31,7 +31,7 @@
   nav button[aria-selected="true"] { color: #fff; }
   nav button[data-tab="joey"][aria-selected="true"] { background: linear-gradient(90deg, #ff4fa3, #19d3c5); color: #111; }
   nav button[data-tab="kok"][aria-selected="true"] { background: #8a5a2b; color: #fff3d6; }
-  nav button[data-tab="lan"][aria-selected="true"] { background: linear-gradient(#e8cf98, #c9a364); color: #2a1d0a; }
+  nav button[data-tab="mall"][aria-selected="true"] { background: #8fb6e0; color: #141b29; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   nav button[data-tab="chode"][aria-selected="true"] { background: linear-gradient(#00606b, #004c54); color: #fff; }
   main section[hidden] { display: none; }
@@ -164,6 +164,8 @@
   @keyframes smoke { 0% { transform: translate(0,0) scale(.5); opacity: .55; } 100% { transform: translate(24px,-120px) scale(2.2); opacity: 0; } }
   .smoke circle, .flames + g circle { transform-box: fill-box; transform-origin: center; }
   @keyframes ember { 0% { transform: translate(0,0); opacity: 1; } 100% { transform: translate(10px,-70px); opacity: 0; } }
+  @keyframes patrol { 0%,100% { transform: translateX(-46px); } 50% { transform: translateX(46px); } }
+  @keyframes blink { 0%,94%,100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
   @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
   @keyframes flicker { 0%,100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: .2; } 44% { opacity: 1; } 71% { opacity: .3; } 72% { opacity: 1; } }
   @keyframes rise { 0% { transform: translate(0,0) scale(.6); opacity: .7; } 100% { transform: translate(14px,-90px) scale(1.6); opacity: 0; } }
@@ -282,6 +284,12 @@
   .t-lan .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Bungee, sans-serif; color: #fff3c4; text-shadow: 0 2px 0 #7a4a22, 0 4px 14px #0008; letter-spacing: 1px; }
   .t-lan .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) "JetBrains Mono", ui-monospace, monospace; color: #1b1b1b; background: #ffd34d; padding: 2px 8px; border-radius: 3px; }
   .t-lan .card { background: #171a21ee; color: #e8ecf2; border: 1px solid #2c3340; box-shadow: 0 8px 24px #0008; }
+  .t-mall { background: #14171c; }
+  .t-mall .scene-title { top: 4%; bottom: auto; }
+  .t-mall .scene-title b { display: block; font: 400 clamp(22px, 4.4cqw, 46px) Bungee, sans-serif; color: #1f2a3d; text-shadow: 0 2px 0 #fff; letter-spacing: 1px; }
+  .t-mall .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) Inter, sans-serif; color: #fff; background: #1f3a68; padding: 3px 9px; border-radius: 3px; }
+  .t-mall .card h2 { color: #8fb6e0; }
+  .t-mall .retired h2 { color: #ffd34d; }
   .t-lan .card h2 { font: 400 18px Bungee, sans-serif; color: #ffd34d; margin: 0 0 12px; letter-spacing: 1px; }
   .sb { width: 100%; border-collapse: collapse; font: 600 14px ui-monospace, "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
   .sb th { font: 700 10px Inter, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #8b93a3; text-align: right; padding: 6px 8px; border-bottom: 1px solid #2c3340; }
@@ -543,7 +551,7 @@
   <nav role="tablist">
     <button role="tab" data-tab="joey" aria-selected="true">The "U" Boulevard</button>
     <button role="tab" data-tab="kok" aria-selected="false">Chiquito Kok Drive</button>
-    <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
+    <button role="tab" data-tab="mall" aria-selected="false">The Mall</button>
     <button role="tab" data-tab="chode" aria-selected="false">Chode City Bot</button>
     <button role="tab" data-tab="gunnin" aria-selected="false">The Gunnin' Ranch</button>
     <button role="tab" data-tab="bigboys" aria-selected="false">The Big Boys Dojo</button>
@@ -554,7 +562,7 @@
 <main>
   <section id="tab-joey" class="t-joey"></section>
   <section id="tab-kok" class="t-kok" hidden></section>
-  <section id="tab-lan" class="t-lan" hidden></section>
+  <section id="tab-mall" class="t-lan t-mall" hidden></section>
   <section id="tab-chode" class="t-chode" hidden></section>
   <section id="tab-gunnin" class="t-gunnin" hidden></section>
   <section id="tab-bigboys" class="t-bigboys" hidden></section>
@@ -1169,11 +1177,11 @@ function hoodScene() {
   <g transform="translate(700 470)"><rect x="0" y="0" width="70" height="44" rx="6" fill="#2a7bd4"/><rect x="0" y="0" width="70" height="12" rx="6" fill="#fff"/></g>
   <g transform="translate(790 440)"><rect x="0" y="0" width="48" height="74" rx="8" fill="#222"/><circle cx="24" cy="24" r="12" fill="#444"/><circle cx="24" cy="54" r="14" fill="#444"/>
     ${[0, .8, 1.6].map((d, i) => `<text x="40" y="0" font-size="26" fill="${["#d7263d", "#2a7bd4", "#7a2fd0"][i]}" style="animation:note 2.4s ${d}s ease-out infinite">♪</text>`).join("")}</g>
+  ${monkeyBot(660, 506, .6, { still: true, aria: "Give Me Monkey Bot keeping the peace at the cookout" })}
   ${people.map(([x, s, o]) => person(x, s, o)).join("")}
   ${joeyBot(318, 550, .9)}
   ${chodeBot(454, 546, .95)}
   ${kokBot(574, 536, 1.04)}
-  ${martyBot(680, 550, 1.14)}
   ${gunninBot(752, 554, .8, { flip: true, tx: 70, ty: -10 })}
   ${bigBoyBot(884, 550, .72, false)}
   </svg>`;
@@ -1497,7 +1505,7 @@ function renderHood() {
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "from The LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "relieved of duty Dec 17"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
@@ -1541,7 +1549,7 @@ function dayRecap(el, bots) {
 // Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
-  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" },
+  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (ret.)", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" },
   bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" } };
 const RACE_ORDER = ["joey", "kok", "chode", "marty", "gunnin", "bigboys", "ceo"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
@@ -1639,7 +1647,135 @@ function seasonRace(el, bots) {
 }
 
 // ---------------------------------------------------------------- tabs
-// ---------------------------------------------------------------- LAN party
+// ---------------------------------------------------------------- The Mall (Give Me Monkey Bot)
+// An original cartoon mall cop on a two-wheel security scooter (flat fills only). x,y = ground under the wheels.
+function monkeyBot(x, y, s, o = {}) {
+  const sk = "#f0c4a4", skd = "#d9a07e", shirt = "#8fb6e0", shirtd = "#6f97c4", pants = "#1f2a3d", blk = "#1b1d21";
+  const wheel = cx => `<g transform="translate(${cx} -27)"><circle r="27" fill="${blk}"/><circle r="20" fill="#2b2e33"/><circle r="13" fill="#7b8189"/>
+      <g style="animation:spin 1.6s linear infinite;transform-box:fill-box;transform-origin:50% 50%"><path d="M-12 0 H12 M0 -12 V12" stroke="#4a4f56" stroke-width="3"/><circle r="5" fill="#c9ccd1"/></g>
+      <path d="M-27 -6 A27 27 0 0 1 ${cx < 0 ? -6 : 6} -27" stroke="#b9bec5" stroke-width="5" fill="none" stroke-linecap="round" transform="${cx < 0 ? "" : "scale(-1 1)"}"/></g>`;
+  const arm = d => `<path d="M${d * 25} -163 Q${d * 33} -150 ${d * 31} -140" stroke="${shirt}" stroke-width="13" stroke-linecap="round" fill="none"/>
+      <path d="M${d * 25} -152 q${d * 7} 1 ${d * 9} -6" stroke="${shirtd}" stroke-width="1.6" fill="none"/>
+      <path d="M${d * 31} -141 Q${d * 33} -133 ${d * 30} -126" stroke="${sk}" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <ellipse cx="${d * 30}" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})" role="img" aria-label="${o.aria || "Give Me Monkey Bot, a mall cop on a security scooter"}">
+    <ellipse cx="0" cy="2" rx="72" ry="7" fill="#000" opacity=".18"/>
+    <g style="${o.still ? "" : "animation:patrol 9s ease-in-out infinite"}">
+    ${wheel(-44)}${wheel(44)}
+    <rect x="-38" y="-38" width="76" height="14" rx="5" fill="#2a2d31"/><rect x="-30" y="-42" width="60" height="6" rx="2" fill="#3c4047"/>
+    <g>
+      <!-- legs and shoes -->
+      <rect x="-15" y="-104" width="15" height="64" rx="4" fill="${pants}"/><rect x="2" y="-104" width="15" height="64" rx="4" fill="${pants}"/>
+      <path d="M-18 -40 h19 v-6 h-15z M1 -40 h20 l-4 -6 h-16z" fill="${blk}"/>
+      <!-- shirt -->
+      <path d="M-25 -104 V-160 Q-25 -170 -14 -171 H16 Q27 -170 27 -160 V-104 Z" fill="${shirt}"/>
+      <path d="M1 -170 V-104" stroke="${shirtd}" stroke-width="1.6"/>${[-160, -146, -132, -118].map(v => `<circle cx="3" cy="${v}" r="1.3" fill="#e9eef5"/>`).join("")}
+      <path d="M-19 -150 h14 v11 h-14z M8 -150 h14 v11 h-14z" fill="${shirtd}" opacity=".55"/><path d="M-19 -150 h14 l-7 4z M8 -150 h14 l-7 4z" fill="${shirtd}"/>
+      <path d="M13 -159 l2 -5 l2 5 l5 0 l-4 3 l1.6 5 l-4.6 -3 l-4.6 3 l1.6 -5 l-4 -3z" fill="#d9b13b" stroke="#a8841f" stroke-width=".6"/>
+      <rect x="-19" y="-157" width="13" height="3.2" rx="1" fill="#c9ccd1"/>
+      <path d="M-14 -171 L1 -162 L16 -171 L10 -174 H-8 Z" fill="#7aa3cf"/><path d="M-6 -171 L1 -166 L8 -171" fill="#141b29"/>
+      <!-- belt, radio, keys -->
+      <rect x="-25" y="-108" width="52" height="7" fill="${blk}"/><rect x="-1" y="-108" width="8" height="7" rx="1" fill="#c9ccd1"/>
+      <rect x="21" y="-114" width="9" height="18" rx="2" fill="${blk}"/><path d="M27 -114 v-12" stroke="${blk}" stroke-width="2.4" stroke-linecap="round"/>
+      <g style="animation:sway 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0"><path d="M-17 -101 v8" stroke="#9aa0a8" stroke-width="1.4"/><circle cx="-17" cy="-90" r="3.4" fill="none" stroke="#c9ccd1" stroke-width="1.6"/>
+        <path d="M-19 -88 l-2 9 M-16 -88 l1 8 M-14 -89 l4 6" stroke="#d9b13b" stroke-width="2" stroke-linecap="round"/></g>
+      <!-- shoulder patch, shoulder mic -->
+      <ellipse cx="-27" cy="-161" rx="5" ry="6.5" fill="#1f3a68" stroke="#d9b13b" stroke-width="1"/>
+      <rect x="-21" y="-172" width="8" height="11" rx="2" fill="${blk}"/><path d="M-17 -161 q-6 10 2 18 q6 6 -1 14" stroke="${blk}" stroke-width="1.4" fill="none"/>
+      ${arm(-1)}${arm(1)}
+      <!-- head -->
+      <rect x="-6" y="-182" width="14" height="12" fill="${skd}"/>
+      <ellipse cx="-17" cy="-195" rx="3.6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/><ellipse cx="19" cy="-195" rx="3.6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>
+      <ellipse cx="1" cy="-196" rx="17" ry="19" fill="${sk}" stroke="${skd}" stroke-width="1.2"/>
+      <path d="M-16 -200 Q-17 -219 1 -218 Q19 -219 18 -200 Q15 -210 6 -211 Q-4 -213 -16 -200 Z" fill="#3b2a20"/>
+      <path d="M-9 -201 h7 M5 -201 h7" stroke="#3b2a20" stroke-width="2.4" stroke-linecap="round"/>
+      <g style="animation:blink 5s infinite;transform-box:fill-box;transform-origin:50% 50%"><circle cx="-5" cy="-195" r="2.1" fill="#2a1f1a"/><circle cx="8" cy="-195" r="2.1" fill="#2a1f1a"/></g>
+      <path d="M1 -193 q2 5 -1 7" stroke="${skd}" stroke-width="1.6" fill="none"/><path d="M-4 -183 h9" stroke="#9a5a48" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <!-- scooter stem, security shield, handlebar, beacon -->
+    <path d="M2 -40 L6 -130" stroke="#2a2d31" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-26 -114 H34 Q38 -114 38 -108 V-80 Q38 -66 4 -62 Q-30 -66 -30 -80 V-108 Q-30 -114 -26 -114 Z" fill="#f4f5f6" stroke="#2a2d31" stroke-width="2.4"/>
+    <rect x="-24" y="-111" width="58" height="7" rx="2" fill="#2a2d31"/>
+    <text x="4" y="-91" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="11" fill="${blk}">SECURITY</text>
+    <path d="M4 -86 l7 3 v5 q0 5 -7 8 q-7 -3 -7 -8 v-5z" fill="#1f3a68" stroke="#d9b13b" stroke-width=".8"/>
+    <path d="M-32 -128 H40" stroke="${blk}" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-30" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/><ellipse cx="38" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>
+    <rect x="1" y="-137" width="10" height="5" rx="1" fill="#2a2d31"/><path d="M0 -137 a6 7 0 0 1 12 0z" fill="#ff8a1f" style="animation:twinkle 1s infinite"/>
+    </g></g>`;
+}
+
+function mallScene() {
+  const VX = 560, VY = 262;   // vanishing point down the concourse
+  const toward = (x, y, t) => [x + (VX - x) * t, y + (VY - y) * t];
+  const quad = (pts, fill, extra = "") => `<path d="M${pts.map(p => p.map(n => n.toFixed(1)).join(" ")).join(" L")} Z" fill="${fill}"${extra}/>`;
+  // left storefronts: each a slice of the left wall between two depths
+  const shops = [[0, .26, "PRETZEL PIT", "#c8102e"], [.26, .46, "SOCK STOP", "#2f7a8c"], [.46, .6, "CASE KIOSK", "#5b3a8c"], [.6, .7, "", "#555"]];
+  const wall = (t0, t1, yTop, yBot) => [toward(0, yTop, t0), toward(0, yTop, t1), toward(0, yBot, t1), toward(0, yBot, t0)];
+  const storefront = ([t0, t1, name, c]) => {
+    const band = wall(t0, t1, 120, 178), glass = wall(t0 + .015, t1 - .015, 186, 470);
+    const [bx, by] = toward(0, 150, (t0 + t1) / 2), fs = 20 * (1 - (t0 + t1) / 2);
+    return quad(band, "#2b2f36") + quad(glass, "#3b4652") + quad(wall(t0 + .03, t0 + .06, 196, 460), "#55657a") +
+      (name ? `<text x="${bx.toFixed(1)}" y="${(by + fs * .35).toFixed(1)}" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="${fs.toFixed(1)}" fill="#fff" letter-spacing="1">${name}</text>
+        <rect x="${(bx - fs * 2.2).toFixed(1)}" y="${(by + fs * .6).toFixed(1)}" width="${(fs * 4.4).toFixed(1)}" height="${(fs * .22).toFixed(1)}" fill="${c}"/>` : "");
+  };
+  // floor tiles: rays from the vanishing point and depth lines
+  const rays = [-1400, -900, -560, -300, -80, 120, 320, 540, 800, 1100, 1500, 2100].map(x => `<path d="M${(VX + (x - VX) * (300 - VY) / (560 - VY)).toFixed(1)} 300 L${x} 560"/>`).join("");
+  const depths = [300, 318, 342, 374, 416, 470, 540].map(y => `<path d="M0 ${y} H1200"/>`).join("");
+  const plant = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:sway 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%" fill="#3f7d3a">
+      ${[-60, -35, -12, 12, 35, 60].map((a, i) => `<path d="M0 -52 q${a * .5} -40 ${a} -${50 + (i % 2) * 22} q${-a * .3} 30 ${-a} ${48 + (i % 2) * 22}z" fill="${i % 2 ? "#4f9a45" : "#3f7d3a"}"/>`).join("")}</g>
+      <path d="M-34 -56 H34 L28 0 H-28 Z" fill="#f2efe8" stroke="#d8d2c4" stroke-width="2"/><rect x="-36" y="-60" width="72" height="8" rx="3" fill="#e4dfd2"/></g>`;
+  const shopper = (x, y, s, c, d = 0) => `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:wave 3s ease-in-out ${d}s infinite alternate">
+      <rect x="-7" y="-40" width="14" height="24" rx="5" fill="${c}"/><rect x="-6" y="-17" width="5" height="17" fill="#2c2f36"/><rect x="1" y="-17" width="5" height="17" fill="#2c2f36"/>
+      <circle cy="-47" r="6.5" fill="${SKIN[(x / 7 | 0) % 7]}"/><rect x="8" y="-30" width="9" height="11" rx="1" fill="#f4e3c3"/></g></g>`;
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <rect width="1200" height="560" fill="#efe8dc"/>
+  <!-- skylight vault down the concourse -->
+  <path d="M120 0 H1080 L700 196 H430 Z" fill="#e3dccd"/>
+  <path d="M260 0 H960 L652 168 H476 Z" fill="#cfe4f3"/>
+  <g stroke="#ffffff" stroke-width="4" fill="none">${[0, 1, 2, 3, 4, 5, 6].map(i => `<path d="M${260 + i * 116.7} 0 L${476 + i * 29.3} 168"/>`).join("")}${[30, 70, 110, 145].map(y => { const t = y / 168; return `<path d="M${260 + 216 * t} ${y} H${960 - 308 * t}"/>`; }).join("")}</g>
+  <path d="M430 196 H700 L652 168 H476 Z" fill="#d6cfbf"/>
+  ${[[180, 40], [330, 70], [800, 60], [930, 40], [1040, 90], [100, 90]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="#fff8e1" stroke="#d9d2c2" stroke-width="2"/>`).join("")}
+  <!-- far end of the concourse -->
+  <rect x="470" y="196" width="190" height="104" fill="#e9e1d1"/><rect x="520" y="220" width="90" height="70" fill="#5d6b78"/><rect x="532" y="206" width="66" height="10" fill="#2b2f36"/>
+  <text x="565" y="214" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="7" fill="#fff">FOOD COURT</text>
+  <!-- floor -->
+  <path d="M0 300 H1200 V560 H0 Z" fill="#e6d9c3"/>
+  <g stroke="#cdbd9f" stroke-width="2" fill="none" opacity=".8">${rays}${depths}</g>
+  <path d="M300 560 L ${VX} ${VY} L820 560 Z" fill="#fff" opacity=".18"/>
+  <!-- left wall with storefronts -->
+  ${quad([[0, 0], toward(0, 0, .7), toward(0, 300, .7), [0, 560]], "#e2d8c6")}
+  ${shops.map(storefront).join("")}
+  ${quad([toward(0, 470, 0), toward(0, 470, .7), toward(0, 476, .7), [0, 480]], "#cbbd9f")}
+  <!-- right side: upper-level balcony, glass rail, escalator, lower shops -->
+  <path d="M700 196 H1200 V250 H700 Z" fill="#f2ede3"/><path d="M700 236 H1200 V250 H700 Z" fill="#d9d0bf"/>
+  <rect x="700" y="146" width="500" height="50" fill="#bcd9ea" opacity=".55"/><path d="M700 146 H1200" stroke="#c9a25a" stroke-width="5"/>
+  <g stroke="#9fc3d8" stroke-width="2">${[760, 840, 920, 1000, 1080, 1160].map(x => `<path d="M${x} 146 V196"/>`).join("")}</g>
+  <rect x="820" y="80" width="140" height="66" fill="#d0c6b2"/><rect x="836" y="96" width="108" height="50" fill="#4a5664"/><rect x="980" y="70" width="200" height="76" fill="#d8cfbc"/><rect x="996" y="88" width="168" height="58" fill="#56636f"/>
+  <text x="1080" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="12" fill="#2b2f36">GAME LOFT</text>
+  <!-- escalator up to the balcony -->
+  <path d="M640 300 L800 196 H836 L676 300 Z" fill="#2f3439"/>
+  <g stroke="#59616a" stroke-width="2">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => { const t = i / 8; return `<path d="M${646 + 160 * t} ${296 - 104 * t} h30"/>`; }).join("")}</g>
+  <path d="M632 300 L792 196 L800 196 L640 300 Z M676 300 L836 196 L846 200 L686 304 Z" fill="#bcd9ea" opacity=".7"/>
+  <path d="M628 286 L790 182 M682 292 L842 188" stroke="#1d2125" stroke-width="5" stroke-linecap="round"/>
+  <!-- lower right storefronts under the balcony -->
+  <rect x="860" y="250" width="340" height="150" fill="#ddd3c0"/><rect x="880" y="272" width="140" height="128" fill="#3b4652"/><rect x="1040" y="272" width="150" height="128" fill="#3b4652"/>
+  <rect x="890" y="256" width="120" height="13" fill="#2b2f36"/><text x="950" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="10" fill="#fff">CINNAMON CO.</text>
+  <rect x="1052" y="256" width="126" height="13" fill="#2b2f36"/><text x="1115" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="10" fill="#fff">SNEAKER BARN</text>
+  <path d="M890 290 l30 -12 M1050 300 l40 -16" stroke="#8ea3b8" stroke-width="5" opacity=".5"/>
+  <rect x="700" y="250" width="22" height="150" fill="#f6f2ea"/><rect x="694" y="392" width="34" height="10" fill="#e1d9c8"/>
+  <path d="M860 400 H1200" stroke="#cbbd9f" stroke-width="4"/>
+  <!-- distant shoppers -->
+  ${shopper(500, 312, .7, "#c8102e", 0)}${shopper(610, 318, .75, "#2f7a8c", 1.2)}${shopper(1100, 404, 1.1, "#d28e05", .6)}${shopper(380, 352, 1, "#5b3a8c", 2)}
+  <!-- planters -->
+  ${plant(820, 470, 1.3)}${plant(1140, 520, 1.6)}${plant(200, 520, 1.5)}${plant(980, 404, .9)}
+  <!-- sandwich board sign -->
+  <g transform="translate(300 486)"><path d="M0 0 L16 -70 H52 L68 0" fill="none" stroke="#6b5a40" stroke-width="4"/><rect x="12" y="-66" width="44" height="54" fill="#2b2f36"/>
+    <text x="34" y="-48" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="9" fill="#ffd34d">MALL</text><text x="34" y="-37" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="9" fill="#ffd34d">WALKERS</text><text x="34" y="-24" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" fill="#fff">7 AM DAILY</text></g>
+  ${monkeyBot(600, 548, 1.42, { aria: "Give Me Monkey Bot on patrol at the mall" })}
+  </svg>`;
+}
+
+// ---------------------------------------------------------------- LAN party (Marty's old post)
 function nerd(x, o) {
   const s = o.s || 1, hair = {
     mop: `<path d="M-19 -6 q-2 -26 19 -28 q21 2 19 28 q-6 -14 -19 -14 q-13 0 -19 14z" fill="${o.hc}"/>`,
@@ -1803,17 +1939,21 @@ function chodeBoard(card) {
   return `<div class="sumb cb"><div class="bar"><span class="net">CCSN</span><h3>Chode's Card</h3><span class="live">${live ? "LIVE" : card.picks.every(p => p.result) ? "FINAL" : "TONIGHT"}</span></div>
     <div class="date">${esc(dayLabel(card.date))} · live from the couch</div><div class="rows">${sumRows(card.picks, kind)}</div>${sumTotals(card.picks)}</div>`;
 }
-function renderLan() {
-  // The LAN Party belongs to Marty Diamond Bot. Joey and Kok only show up as the subject of his daily call.
-  const el = document.getElementById("tab-lan"), b = state.bots.marty;
-  const head = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Home of Marty Diamond Bot · Live LAN Event at Dust 2</span></div></div>`;
-  if (!b) { el.innerHTML = head + `<div class="below"><div class="card"><div class="empty">Marty Diamond Bot hasn't logged in yet.</div></div></div>`; return; }
+function renderMall() {
+  // The Mall: Give Me Monkey Bot's post since Dec 17, 2026. Marty Diamond Bot was relieved of duty; his last shift
+  // and his full record stay below, read-only (he makes no more cards).
+  const el = document.getElementById("tab-mall"), b = state.bots.marty, m = state.bots.monkey;
+  const head = `<div class="scene">${mallScene()}<div class="scene-title"><b>The Mall</b><span>Home of Give Me Monkey Bot · Mall Security, On Patrol</span></div></div>`;
+  const monkey = m && m.picks.length ? "" : `<div class="card"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Mall security. Took over this post on Dec 17, 2026.</p>
+      <div class="empty">Reporting for duty. His betting philosophy is on the way, and his first card posts once it's set.</div></div>`;
+  if (!b) { el.innerHTML = head + `<div class="below">${monkey}</div>`; return; }
   const s = b.summary, br = b.brain, card = latestCard(b), open = b.picks.filter(p => !p.result);
   const regular = card.picks.filter(p => p.market !== "H2H"), last10 = graded(b.picks).slice(-10);
-  el.innerHTML = head + `<div class="below">
+  el.innerHTML = head + `<div class="below">${monkey}
+      <div class="card retired"><h2>Marty Diamond Bot · Relieved of Duty</h2><p class="muted" style="margin:-4px 0 0;font-size:13px">Marty was removed from his post on Dec 17, 2026. He makes no more cards; his last card grades as usual and his record stays on the books below.</p></div>
       ${martyBoard(card)}
       <div class="grid2">
-        <div class="card"><h2>Marty's Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
+        <div class="card"><h2>Marty's Last Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
           ${regular.length ? regular.map(martyRow).join("") : '<div class="empty">No card yet.</div>'}
 </div>
         ${matchupCard(b)}
@@ -2609,10 +2749,10 @@ function renderCeo() {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.ceo[sel.dataset.f] || ""; sel.onchange = () => { state.filters.ceo[sel.dataset.f] = sel.value; renderLog("ceo"); }; });
   renderLog("ceo");
 }
-function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "mall") renderMall(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "mall", "chode", "gunnin", "bigboys", "ceo", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -2639,7 +2779,8 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
     document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
-  const h = location.hash.slice(1); show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].includes(h) ? h : "joey");
+  const h = location.hash.slice(1) === "lan" ? "mall" : location.hash.slice(1);   // old #lan links land on The Mall
+  show(["joey", "kok", "mall", "chode", "gunnin", "bigboys", "ceo", "hood"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

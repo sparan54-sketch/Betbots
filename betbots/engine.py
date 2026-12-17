@@ -630,7 +630,7 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
     print(f"Slate: {len(games)} games with lines " + (f"on {day}" if day else f"in the next {hours}h")
           + f" ({', '.join(sorted({g['league'] for g in games}))})")
     today = day.strftime("%Y-%m-%d") if day else now.astimezone(ET).strftime("%Y-%m-%d")
-    states = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
+    states = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta and not b.retired}
     done = {s for s, st in states.items() if any(p["date"] == today for p in st["picks"])}
     early = [p for p in states.get("marty", {}).get("picks", []) if p["date"] == today]
     needs_call = bool(early) and not any(p["market"] == "H2H" for p in early)
@@ -690,7 +690,7 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
             print(f"Israeli CEO Bot: {label} already has graded picks; not re-holding the meeting")
             return
         st["picks"] = [p for p in st["picks"] if p["date"] != label]
-    others = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
+    others = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta and not b.retired}
     cards = {s: [p for p in o["picks"] if p["date"] == label] for s, o in others.items()}
     missing = [BOTS[s].name for s, c in cards.items() if not c]
     if missing:
@@ -751,6 +751,9 @@ def cmd_early(data_dir, day, now=None, dry=False):
     day's regular run, once their cards are up."""
     now = now or datetime.now(timezone.utc)
     bot = BOTS["marty"]
+    if bot.retired:
+        print("Marty Diamond Bot is retired; no early CS2 card")
+        return
     st = load(bot, data_dir)
     label = day.strftime("%Y-%m-%d")
     existing = [p for p in st["picks"] if p["date"] == label]
@@ -777,7 +780,7 @@ def cmd_backtest(data_dir, start, end, leagues=None):
     if os.path.isdir(data_dir):
         shutil.rmtree(data_dir)
     d = start
-    states = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta}
+    states = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta and not b.retired}
     while d <= end:
         ds = d.strftime("%Y%m%d")
         games = espn.historical_slate(ds, leagues)
@@ -787,7 +790,7 @@ def cmd_backtest(data_dir, start, end, leagues=None):
             results = {g["event_id"]: {"status": "final", "home": int(float(g["home"]["score"] or 0)),
                                        "away": int(float(g["away"]["score"] or 0))} for g in games}
             cards = make_cards(states, games, pick_time, label=d.strftime("%Y-%m-%d"))
-            for bot in (b for b in BOTS.values() if not b.meta):
+            for bot in (b for b in BOTS.values() if not b.meta and not b.retired):
                 st, made = states[bot.slug], cards[bot.slug]
                 grade(bot, st, pick_time + timedelta(days=1), results=results, others=states)
                 s = summarize(made)
@@ -796,5 +799,5 @@ def cmd_backtest(data_dir, start, end, leagues=None):
         else:
             print(f"{d:%Y-%m-%d} no games")
         d += timedelta(days=1)
-    for bot in (b for b in BOTS.values() if not b.meta):
+    for bot in (b for b in BOTS.values() if not b.meta and not b.retired):
         save(bot, states[bot.slug], data_dir, datetime.now(timezone.utc))

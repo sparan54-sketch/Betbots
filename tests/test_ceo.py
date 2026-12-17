@@ -136,11 +136,22 @@ class RunStep(unittest.TestCase):
         st = engine.load(BOTS["ceo"], self.dir)
         self.assertEqual(len(st["picks"]), 4)
         for p in st["picks"]:
-            self.assertEqual(len(p["ceo"]["votes"]), 6)
+            self.assertEqual(len(p["ceo"]["votes"]), 5)               # six bots, Marty retired: five at the table
+            self.assertNotIn("marty", p["ceo"]["votes"])
             self.assertIn(p["units"], (1.0, 2.0, 3.0))
             self.assertTrue(p["id"].startswith("ceo-2026-12-15-"))
             self.assertIn("vote-off", p["reasoning"])
         self.assertIn("2026-12-15", st["meetings"])
+
+    def test_retired_bot_skips_the_meeting_and_the_wait(self):
+        self.assertTrue(BOTS["marty"].retired)
+        for s in (b for b in BOTS if b not in ("ceo", "marty")):
+            self.states[s]["picks"] = [dict(pick(f"{s}{j}", f"{s} pick {j}", fair=0.4 + 0.02 * j), id=f"{s}-{j}")
+                                       for j in range(3)]
+        self.save_all()                                                   # Marty posted nothing: no waiting on him
+        with mock.patch.object(engine, "post_discord"):
+            engine.cmd_ceo(self.dir, "2026-12-15", now=NOW)
+        self.assertEqual(len(engine.load(BOTS["ceo"], self.dir)["picks"]), 4)
 
     def test_never_cards_from_the_board(self):
         self.assertTrue(BOTS["ceo"].meta)

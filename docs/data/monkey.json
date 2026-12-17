@@ -8,7 +8,383 @@
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment.",
   "prompt": "You are Give Me Monkey Bot, the security guard on the mall-cop scooter who took over the condemned LAN Party. Every day you post 5 to 7 picks, each priced between -175 and +400 and staked 1u to 3u, on any bet posted at a few sportsbooks or on Kalshi. Your orders:\n1. Only bet CS2 when it is tier-1 quality: the big international events (IEM, BLAST, ESL Pro League, PGL, the Majors). Skip everything below that.\n2. Stay away from international soccer. Club soccer is fine; national teams are off limits.\n3. Nothing larger than +400.\n4. Take an interest in teams on back-to-backs in the NBA and NHL. Flag every team playing the second night, track how they do straight up and against the spread, and lean on what the trend says.\n5. Predict the score of every game in the big four (NFL, NBA, NHL, MLB). Your Lock of the day is the game your projection has covering the line by the most.\nAfter every day, go through each win and loss, and adjust how much you trust your projections, the rest edge and the market's moves, so tomorrow's card is better than today's."
  },
- "picks": [],
+ "picks": [
+  {
+   "event_id": "401910132",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-18T02:00Z",
+   "matchup": "Atlanta Hawks @ Denver Nuggets",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Atlanta Hawks",
+   "pick": "Atlanta Hawks +4.5",
+   "line": 4.5,
+   "open_line": 7.5,
+   "price": -110,
+   "open_price": -114,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5207,
+   "ev": -0.0059,
+   "units": 2.0,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8400000000000001,
+    "rec": 0.33586731204715864,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.75,
+    "rest": 0.0,
+    "proj": 0.3167
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-17T23:56:21+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "public": {
+    "tickets": 31,
+    "money": 31,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-17T23:56:21+00:00",
+    "other": {
+     "tickets": 69,
+     "money": 69
+    }
+   },
+   "projection": {
+    "home": 115.5,
+    "away": 114.8,
+    "z": 0.317,
+    "cover": 3.8,
+    "cover_prob": 0.624,
+    "lock_edge": 0.1243
+   },
+   "id": "monkey-2026-12-17-401910132-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T23:56:11.195571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: The Lock",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Atlanta Hawks 114.8, Denver Nuggets 115.5, so this covers by +3.8 (62% to cover by my numbers). bet365 NJ has Atlanta Hawks +4.5 -110 (52.4% implied, 50.0% no-vig). Opened +7.5 -114; market has shifted 8.4% toward this side. Records say Atlanta Hawks is undervalued by ~6.7%. My number: 52.1% to cash, EV -0.6% per unit. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.32 typical margins."
+  },
+  {
+   "event_id": "401873124",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-18T01:15Z",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "San Francisco 49ers",
+   "pick": "San Francisco 49ers -9.5",
+   "line": -9.5,
+   "open_line": 2.5,
+   "price": -114,
+   "open_price": -110,
+   "implied": 0.5327,
+   "fair": 0.5087,
+   "prob": 0.5344,
+   "ev": 0.0031,
+   "units": 1.0,
+   "signal": "score sheet edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.12137865854023254,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.6,
+    "rest": 0.0,
+    "proj": 0.2667
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-17T23:56:21+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 80,
+    "money": 68,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-17T23:56:21+00:00",
+    "other": {
+     "tickets": 20,
+     "money": 32
+    }
+   },
+   "projection": {
+    "home": 17.7,
+    "away": 30.8,
+    "z": 0.267,
+    "cover": 3.6,
+    "cover_prob": 0.605,
+    "lock_edge": 0.0964
+   },
+   "id": "monkey-2026-12-17-401873124-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T23:56:11.195571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Score Sheet: San Francisco 49ers 30.8, Los Angeles Chargers 17.7, so this covers by +3.6 (60% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. bet365 NJ has San Francisco 49ers -9.5 -114 (53.3% implied, 50.9% no-vig). Opened +2.5 -110; market has shifted 37.5% toward this side. Records say San Francisco 49ers is overvalued by ~2.4%. My number: 53.4% to cash, EV +0.3% per unit. Keep it moving, folks. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.27 typical margins."
+  },
+  {
+   "event_id": "401915988",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-18T03:00Z",
+   "matchup": "Arizona State Sun Devils @ Stanford Cardinal",
+   "market": "ML",
+   "side": "home",
+   "team": "Stanford Cardinal",
+   "pick": "Stanford Cardinal ML",
+   "line": null,
+   "open_line": null,
+   "price": 373,
+   "open_price": 320,
+   "implied": 0.2114,
+   "fair": 0.2048,
+   "prob": 0.2109,
+   "ev": -0.0023,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.9371349186653527,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.05,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": true,
+   "seg_mult": 1.0,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-17T23:56:15+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Kalshi (Kalshi)",
+    "Parx NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 3,
+    "money": 4,
+    "source_url": "https://www.actionnetwork.com/ncaaw/odds",
+    "read_at": "2026-12-17T23:56:15+00:00",
+    "other": {
+     "tickets": 97,
+     "money": 96
+    }
+   },
+   "id": "monkey-2026-12-17-401915988-ML-home",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T23:56:11.195571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. I patrol the food court at noon. I patrol the board at night. Kalshi has Stanford Cardinal ML +373 (21.1% implied, 20.5% no-vig). Records say Stanford Cardinal is undervalued by ~18.7%. My number: 21.1% to cash, EV -0.2% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Keep it moving, folks."
+  },
+  {
+   "event_id": "401906812",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-18T02:00Z",
+   "matchup": "Jackson State Tigers @ Oklahoma Sooners",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Jackson State Tigers",
+   "pick": "Jackson State Tigers +24.5",
+   "line": 24.5,
+   "open_line": 28.5,
+   "price": -105,
+   "open_price": -104,
+   "implied": 0.5122,
+   "fair": 0.4892,
+   "prob": 0.5085,
+   "ev": -0.0072,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.2,
+    "rec": 0.7757266715123569,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.6,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": true,
+   "seg_mult": 1.0,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-17T23:56:15+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 34,
+    "money": 31,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-17T23:56:15+00:00",
+    "other": {
+     "tickets": 66,
+     "money": 69
+    }
+   },
+   "id": "monkey-2026-12-17-401906812-SPREAD-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T23:56:11.195571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Radio check. Copy. Here's the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. bet365 NJ has Jackson State Tigers +24.5 -105 (51.2% implied, 48.9% no-vig). Opened +28.5 -104; market has shifted 12.0% toward this side. Records say Jackson State Tigers is undervalued by ~15.5%. My number: 50.8% to cash, EV -0.7% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Keep it moving, folks."
+  },
+  {
+   "event_id": "401918825",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-18T01:00Z",
+   "matchup": "Denver Pioneers @ Kansas City Roos",
+   "market": "ML",
+   "side": "away",
+   "team": "Denver Pioneers",
+   "pick": "Denver Pioneers ML",
+   "line": null,
+   "open_line": null,
+   "price": 240,
+   "open_price": null,
+   "implied": 0.2941,
+   "fair": 0.2861,
+   "prob": 0.2908,
+   "ev": -0.0112,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.5758314425180466,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": true,
+   "seg_mult": 1.0,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-17T23:56:15+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "monkey-2026-12-17-401918825-ML-away",
+   "date": "2026-12-17",
+   "made_at": "2026-12-17T23:56:11.195571+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Mall's quiet, board's not.  Kalshi has Denver Pioneers ML +240 (29.4% implied, 28.6% no-vig). Records say Denver Pioneers is undervalued by ~11.5%. My number: 29.1% to cash, EV -1.1% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Report filed."
+  }
+ ],
  "brain": {
   "prior": {
    "move": 0.04,
@@ -59,17 +435,132 @@
    ]
   }
  },
- "updated": "2026-12-17T23:54:49.074594+00:00",
+ "updated": "2026-12-17T23:56:11.195571+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 0,
   "losses": 0,
   "pushes": 0,
   "voids": 0,
-  "pending": 0,
+  "pending": 5,
   "units": 0,
   "risked": 0,
   "roi": 0.0,
   "win_pct": 0.0
- }
+ },
+ "scoresheets": {
+  "2026-12-17": [
+   {
+    "event_id": "401910132",
+    "league": "NBA",
+    "start": "2026-12-18T02:00Z",
+    "away": "Atlanta Hawks",
+    "home": "Denver Nuggets",
+    "proj": {
+     "home": 115.5,
+     "away": 114.8
+    },
+    "home_line": -4.5,
+    "total": 234.5,
+    "b2b": [],
+    "best": {
+     "pick": "Atlanta Hawks +4.5",
+     "price": -110,
+     "cover": 3.8,
+     "z": 0.317,
+     "cover_prob": 0.624,
+     "edge": 0.1243
+    }
+   },
+   {
+    "event_id": "401873124",
+    "league": "NFL",
+    "start": "2026-12-18T01:15Z",
+    "away": "San Francisco 49ers",
+    "home": "Los Angeles Chargers",
+    "proj": {
+     "home": 17.7,
+     "away": 30.8
+    },
+    "home_line": 10.0,
+    "total": 50.5,
+    "b2b": [],
+    "best": {
+     "pick": "San Francisco 49ers -9.5",
+     "price": -114,
+     "cover": 3.6,
+     "z": 0.267,
+     "cover_prob": 0.605,
+     "edge": 0.0964
+    }
+   },
+   {
+    "event_id": "401892953",
+    "league": "NHL",
+    "start": "2026-12-18T02:00Z",
+    "away": "Carolina Hurricanes",
+    "home": "Utah Mammoth",
+    "proj": {
+     "home": 2.6,
+     "away": 4.0
+    },
+    "home_line": 1.5,
+    "total": 6.5,
+    "b2b": [],
+    "best": {
+     "pick": "Carolina Hurricanes -1.5",
+     "price": 127,
+     "cover": -0.1,
+     "z": -0.042,
+     "cover_prob": 0.483,
+     "edge": 0.0613
+    }
+   },
+   {
+    "event_id": "401892948",
+    "league": "NHL",
+    "start": "2026-12-18T00:30Z",
+    "away": "Toronto Maple Leafs",
+    "home": "New Jersey Devils",
+    "proj": {
+     "home": 4.1,
+     "away": 2.7
+    },
+    "home_line": -1.5,
+    "total": 6.5,
+    "b2b": [],
+    "best": {
+     "pick": "New Jersey Devils -1.5",
+     "price": 116,
+     "cover": -0.1,
+     "z": -0.042,
+     "cover_prob": 0.483,
+     "edge": 0.0379
+    }
+   },
+   {
+    "event_id": "401892952",
+    "league": "NHL",
+    "start": "2026-12-18T01:00Z",
+    "away": "Dallas Stars",
+    "home": "Edmonton Oilers",
+    "proj": {
+     "home": 3.1,
+     "away": 2.7
+    },
+    "home_line": -1.5,
+    "total": 5.5,
+    "b2b": [],
+    "best": {
+     "pick": "Edmonton Oilers -1.5",
+     "price": 230,
+     "cover": -1.1,
+     "z": -0.458,
+     "cover_prob": 0.323,
+     "edge": 0.0329
+    }
+   }
+  ]
+ },
+ "b2b": []
 }

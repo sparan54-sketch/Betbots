@@ -71,7 +71,7 @@ FEATURE = {"move": "the line movement", "rec": "the records", "dog": "the underd
            "over": "the over", "long": "the long price", "sharp": "the sharp money", "heavy": "the big man",
            "philly": "the Philly grad", "russian": "the Russian", "due": "the \"they're due\" story",
            "hot": "the \"he's hot\" story", "obvious": "the \"too obvious\" story", "tennis": "the tennis"}
-NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys"}
+NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey"}
 
 
 def stance(rank, ev):

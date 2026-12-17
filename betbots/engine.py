@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bigboys, bo3, ceo, duel, espn, gunnin, joeyprops, pricing, props
+from . import altlines, bigboys, bo3, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -39,11 +39,17 @@ def save(bot, st, data_dir, now):
         altlines.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname, "tagline": bot.tagline,
                  "style": bot.style + (altlines.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
+    if getattr(bot, "PROMPT", None):
+        st["bot"]["prompt"] = bot.PROMPT
+    if bot.slug == "monkey":
+        st["b2b_trend"] = {lg: monkey.b2b_trend(st, lg) for lg in monkey.B2B_LEAGUES}
     st.pop("_drops", None)
     st.pop("_equalized", None)
     st.pop("_mix", None)
     st.pop("_cs2_note", None)
     st.pop("_early", None)
+    st.pop("_scores", None)
+    st.pop("_tired", None)
     for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note", "_gun_note"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
@@ -366,9 +372,18 @@ def choose(bot, st, games, extra=None):
         if len(extra) > 2 and extra[2]:
             st["_gun_note"] = extra[2]
         cands += [c for c in ec if c["event_id"] not in taken]
-        tag = "CS2" if bot.slug == "marty" else "Extras"
+        tag = "CS2" if bot.slug in ("marty", "monkey") else "Extras"
         for k, v in ed.items():
             drops[f"{tag}: {k}"] = drops.get(f"{tag}: {k}", 0) + v
+    if bot.slug == "monkey" and not any(g.get("historical") for g in games):
+        # his orders: tier-1 CS2 only, no international soccer, nothing past +400; then the Score Sheet and the
+        # back-to-back read on everything that's left
+        fam = {g["event_id"]: g.get("family") for g in games}
+        kept = [c for c in cands if monkey.allowed(c, fam)]
+        if len(kept) < len(cands):
+            drops["his orders (tier-1 CS2 only, no international soccer, +400 max)"] = len(cands) - len(kept)
+        cands, st["_scores"], st["_tired"] = monkey.annotate(kept, games)
+        bot.trend = monkey.b2b_trend(st)
     st["_drops"] = drops
     graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
     card = bot.select(cands, st["brain"], graded)
@@ -390,7 +405,7 @@ def record(bot, st, chosen, now, label=None):
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
                   "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
                   "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
-                  "lightest", "big_side"):
+                  "lightest", "big_side", "projection", "b2b"):
             if r.get(k) is not None:
                 p[k] = r[k]
         p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
@@ -436,7 +451,11 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
             card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
-        if slug == "bigboys" and st.get("_gun_note"):   # why a daily special is missing, kept for the tab
+        if slug == "monkey":   # his Score Sheet for the day, and every back-to-back game on the slate for the tracker
+            st.setdefault("scoresheets", {})[label] = st.pop("_scores", None) or []
+            st["scoresheets"] = dict(sorted(st["scoresheets"].items())[-14:])
+            monkey.track_b2b(st, games, st.pop("_tired", None) or {}, label)
+        if slug in ("bigboys", "monkey") and st.get("_gun_note"):   # why a daily special is missing, kept for the tab
             st.setdefault("card_notes", {})[label] = [st["_gun_note"]]
             st["card_notes"] = dict(sorted(st["card_notes"].items())[-30:])
         if st.get("_mix") is not None:
@@ -606,6 +625,8 @@ def cmd_grade(data_dir, now=None):
         st = states[bot.slug]
         n = grade(bot, st, now, others=states)
         print(f"{bot.name}: graded {len(n)}")
+        if bot.slug == "monkey":
+            print(f"  back-to-back tracker: {monkey.settle_b2b(st, now)} game(s) settled")
         save(bot, st, data_dir, now)
 
 
@@ -644,6 +665,14 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
         print(f"Already carded today ({today}); use --force for a second card")
         return today
     cs2 = None
+    extras = {}
+    if "monkey" in active:   # Give Me Monkey Bot: the same CS2 board, tier-1 events only
+        cc, cd, note = cs2_candidates(now, hours)
+        soon = now + timedelta(minutes=10)
+        cc = [c for c in cc if espn.parse_time(c["start"]) >= soon and (not within or within(c["start"]))
+              and monkey.tier1_cs2(c)]
+        print(f"CS2 for Give Me Monkey Bot: {len(cc)} tier-1 side(s)" + (f"; {note}" if note else ""))
+        extras["monkey"] = (cc, {})
     if "marty" in active and not needs_call:
         # Marty's CS2 matches are on the card's ET calendar date, like every other pick on every card
         cc, cd, note = cs2_candidates(now, hours)
@@ -654,7 +683,6 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
         if note:
             states["marty"]["_cs2_note"] = f"CS2 board unavailable: {note}. Using fallback picks."
         cs2 = (cc, cd)
-    extras = {}
     if "gunnin" in active:
         # Gunnin's tennis, alt lines and longshot props: on the card's ET calendar date, like everything else
         taken = {p["event_id"] for p in states["gunnin"]["picks"]}

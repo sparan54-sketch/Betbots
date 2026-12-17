@@ -1,13 +1,13 @@
-# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot vs We Like Big Boys Bot, chaired by Israeli CEO Bot
+# The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot vs We Like Big Boys Bot vs Give Me Monkey Bot, chaired by Israeli CEO Bot
 
-Six independent sports-betting bots with their own personalities, picking styles and memories, plus a seventh, Israeli CEO Bot, who
-makes no picks of his own: he sits the other six at a round table and has them vote picks off until four are left.
+Six active sports-betting bots with their own personalities, picking styles and memories (Marty Diamond Bot is in jail; his record
+stays up), plus Israeli CEO Bot, who makes no picks of his own: he sits the six at a round table and has them vote picks off until four are left.
 Each bot posts **5-7 wagers a day**: Joey from the major sports, Kok from women's college basketball and NHL shots
-props, Marty from Counter-Strike 2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
+props, Give Me Monkey Bot from his Score Sheet of the big four and tier-1 CS2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
 **-250 to +250**; Gunnin' and Gunnin' Bot: **+250 to +2500**). A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.
 
-> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot and We Like Big Boys Bot are fictional bot characters, not affiliated with any real
+> Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Give Me Monkey Bot are fictional bot characters, not affiliated with any real
 > person who shares the name. The picks are for entertainment only.
 
 ## The bots
@@ -15,8 +15,9 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 > **Roster change, Dec 17, 2026:** Marty Diamond Bot (a fictional bot) was hauled off to jail, booked for money
 > laundering and embezzlement. He makes no more cards and no longer votes at the CEO's table; his open picks still
 > grade and his record stays on the books. **The LAN Party** is condemned: taped off, with **Give Me Monkey Bot**, a
-> security guard on a mall-cop scooter, riding through it cleaning up what was left behind. Give Me Monkey Bot starts
-> picking once his betting philosophy is set. The Marty sections below describe how he worked.
+> security guard on a mall-cop scooter, riding through it cleaning up what was left behind. Give Me Monkey Bot holds
+> the tab and Marty's seat at the table, and starts fresh at 0-0. Marty's record stays on the board permanently,
+> below Monkey's sections. The Marty sections below describe how he worked.
 
 | | Joey Chestnut Bot, "The Don" | Kok Gobler Bot, "Kok Bot" | Marty Diamond Bot, "The Spreadsheet" |
 |---|---|---|---|
@@ -146,6 +147,34 @@ rules (1u-3u, -175 to +1000, verified prices, equal cards). His card is five pic
 - Credits: his prop reads are the same as Joey's and Kok's, so a game another bot already read in the same run is
   free. At most 8 credits a day of his own for props plus 3 for first basket; below 50 left, or with no key, he plays the big side only.
 - Stakes: 1u-3u. Bigger edge and a bigger player both add to the stake.
+
+### Give Me Monkey Bot, "The Mall Cop" (tab: The LAN Party)
+
+The security guard cleaning up the condemned LAN Party (`betbots/monkey.py`, `GiveMeMonkey` in
+`betbots/personas.py`). His philosophy is written as a prompt, `GiveMeMonkey.PROMPT`, shown on his tab as
+**His Orders**, and the engine carries out each line of it:
+
+1. **CS2 only when it's tier 1:** IEM, BLAST, ESL Pro League, PGL, the Majors and the other top international
+   events. Challengers, qualifiers, academies, regional leagues and lower divisions are skipped.
+2. **No international soccer:** World Cup, Nations League, qualifiers, friendlies and the continental cups for
+   national teams are dropped. Club soccer is fine.
+3. **Nothing longer than +400.** His range is -175 to +400 (the house range is -175 to +1000; his cap is stricter).
+4. **Back-to-backs in the NBA and NHL:** every team playing the second night in a row (from the previous ET day's
+   scoreboard) is flagged, its projection takes a fatigue penalty, and the game goes in the **Back-to-Back Tracker**.
+   Once graded, the tracker keeps a straight-up and against-the-spread record for second-night teams in each league,
+   and that trend nudges how much he likes backing or fading them (after 12 or more games).
+5. **The Score Sheet:** he projects the final score of every NFL, NBA, NHL and MLB game on the slate from each
+   team's points scored and allowed per game (ESPN standings, shrunk toward the league average early in the season),
+   plus home edge and the back-to-back penalty. For every spread he works out how much his projection covers it by
+   and the chance it covers. **The Lock of the day** is the side whose cover chance beats the price by the most
+   (cover chance minus the no-vig chance). Ranking by raw margin would always pick hockey and baseball +1.5 lines,
+   which "cover" a coin-flip game. The Lock is staked 2u, or 3u when its edge is 8 points or more and the bet is
+   +EV. The rest of the card is filled the usual way, with the Score Sheet edge and the rest edge as two of his
+   brain's features.
+
+House rules, the same as every bot: **5-7 picks a day**, **1u-3u** each, bets posted at a few sportsbooks or on Kalshi,
+and every win and loss is reviewed the next day ("Incident Reports" on his tab), with his weights retrained, so
+his trust in the projections, the rest edge and line moves shifts as results come in.
 
 ### Israeli CEO Bot, "The Chairman" (tab: The Round Table)
 

@@ -70,6 +70,12 @@ def segment_keys(cand):
             return [f"Play: {play}", f"League: {cand['league']}", f"Market: {cand['market']}", f"Odds: {cand['bucket']}"]
         return [f"Play: {play}", f"Prop: {cand['league']} {(cand.get('prop') or {}).get('label', 'prop')}",
                 f"Prop side: {'Over' if cand['side'] == 'over' else 'Under'}", f"Prop odds: {cand['bucket']}"]
+    if cand.get("monkey"):  # Give Me Monkey Bot: memory by sport, market, price, the Lock and rest (back-to-backs)
+        r = (cand.get("b2b") or {}).get("rest", 0)
+        rest = ("backed rested team vs a back-to-back" if r > 0 else "backed the back-to-back team" if r < 0 else
+                "back-to-back game" if cand.get("b2b") else "no back-to-back")
+        keys = [f"League: {cand['league']}", f"Market: {cand['market']}", f"Odds: {cand['bucket']}", f"Rest: {rest}"]
+        return (["Play: The Lock"] if cand.get("tag") == "lock" else []) + keys
     if cand.get("tag") in PLAY_TAGS:  # Chode City Bot's special plays get their own memory
         return [f"Play: {PLAY_TAGS[cand['tag']]}", f"League: {cand['league']}", f"Market: {cand['market']}",
                 f"Odds: {cand['bucket']}"]

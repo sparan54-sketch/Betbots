@@ -290,7 +290,24 @@
   .t-lan .scene-title b.struck::after { content: ""; position: absolute; left: -4%; right: -4%; top: 48%; height: .16em; background: #e4002b; border-radius: 3px; transform: rotate(-4deg); box-shadow: 0 2px 6px #0008; }
   .t-lan .scene-title span.future { font: 400 clamp(13px, 2cqw, 20px) Bungee, sans-serif; color: #ffd34d; background: #7a0f1d; border: 2px solid #ffd34d; padding: 3px 10px; letter-spacing: 1px; }
   nav button[data-tab="lan"] s { text-decoration: line-through #e4002b 3px; }
-  .t-lan .retired h2 { color: #ffd34d; } .t-lan .monkey h2 { color: #8fb6e0; }
+  .t-lan .retired h2 { color: #ffd34d; }
+  .sumb.mk { background: #eef3f9; color: #141b29; border: 3px solid #1f3a68; box-shadow: 0 0 0 5px #ffd21f, 0 12px 28px #000a; }
+  .sumb.mk h3 { font: 400 clamp(22px, 3.4vw, 30px) Bungee, sans-serif; color: #1f3a68; letter-spacing: 1px; }
+  .sumb.mk h3 small { font: 400 11px Bungee, sans-serif; padding: 3px 6px; border-radius: 3px; vertical-align: 5px; margin: 0 8px; }
+  .sumb.mk .date { color: #c25b6b; font-weight: 700; letter-spacing: 3px; }
+  .sumb.mk .row { border-top: 1px solid #c4d2e4; } .sumb.mk .row .p { color: #141b29; } .sumb.mk .row .o { color: #1f3a68; font-weight: 700; }
+  .sumb.mk .tot { border-top: 2px solid #1f3a68; color: #3a4a62; } .sumb.mk .tot .pos { color: #1a7f37; } .sumb.mk .tot .neg { color: #b42318; }
+  .sumb.mk .st.win { color: #1a7f37; } .sumb.mk .st.loss { color: #b42318; }
+  .t-lan .orders { white-space: pre-wrap; font: 13px/1.55 "JetBrains Mono", ui-monospace, monospace; background: #0d1015; border: 1px dashed #ffd21f; border-radius: 6px; padding: 12px; color: #e8ecf2; margin: 0; }
+  .t-lan table.ss { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .t-lan table.ss th { text-align: left; color: #8b93a3; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; padding: 4px 6px; border-bottom: 1px solid #2c3340; }
+  .t-lan table.ss td { padding: 6px; border-bottom: 1px solid #222833; vertical-align: top; }
+  .t-lan table.ss tr.lock td { background: #c25b6b22; } .t-lan table.ss .n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .t-lan .chip { display: inline-block; font: 700 10px Inter, sans-serif; padding: 1px 5px; border-radius: 3px; background: #2c3340; color: #e8ecf2; margin-right: 4px; vertical-align: 1px; }
+  .t-lan .chip.b2b { background: #ffd21f; color: #141414; } .t-lan .chip.lock { background: #c25b6b; color: #fff; }
+  .t-lan .trend { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 10px; }
+  .t-lan .trend div { background: #0d1015; border: 1px solid #2c3340; border-radius: 6px; padding: 8px 10px; }
+  .t-lan .trend b { display: block; font: 400 15px Bungee, sans-serif; color: #ffd21f; } .t-lan .trend span { font-size: 13px; color: #c9d0db; } .t-lan .monkey h2 { color: #8fb6e0; }
   .t-lan .card h2 { font: 400 18px Bungee, sans-serif; color: #ffd34d; margin: 0 0 12px; letter-spacing: 1px; }
   .sb { width: 100%; border-collapse: collapse; font: 600 14px ui-monospace, "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
   .sb th { font: 700 10px Inter, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #8b93a3; text-align: right; padding: 6px 8px; border-bottom: 1px solid #2c3340; }
@@ -413,7 +430,7 @@
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
   /* Season race: cumulative units / record for all five bots (palette validated for this dark surface, adjacent order) */
   .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
-    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a; --s-ceo: #78a832;
+    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-monkey: #c25b6b; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a; --s-ceo: #78a832;
     background: var(--surface); color: var(--ink); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 22px #0007; margin-bottom: 18px; }
   .race .cloth { height: 14px; background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/14px 14px; }
   .race .in { padding: 14px 16px 12px; }
@@ -480,6 +497,11 @@
   .p-gunnin .stat { background: #fff6dc; border: 2px solid #8a5a30; }
   .p-gunnin .today h4, .p-gunnin .nm { color: #6b2a12; } .p-gunnin .tr { border-bottom: 1px dashed #a8834c; }
   .p-gunnin .deco { opacity: .3; }
+  .p-monkey { background: #e9f0f8; color: #141b29; }
+  .p-monkey .cloth { height: 18px; background: repeating-linear-gradient(135deg, #ffd21f 0 12px, #1b1b1b 12px 24px); }
+  .p-monkey .stat { background: #fff; border: 2px solid #1f3a68; }
+  .p-monkey .today h4, .p-monkey .nm { color: #1f3a68; } .p-monkey .tr { border-bottom: 1px solid #c4d2e4; }
+  .p-monkey .deco { opacity: .3; }
   .p-bigboys { background: #f5ecd7; color: #2a1d14; }
   .p-bigboys .cloth { height: 18px; background: repeating-linear-gradient(90deg, #5b3a8c 0 18px, #c9302c 18px 36px, #f5ecd7 36px 40px); }
   .p-bigboys .stat { background: #fffaf0; border: 2px solid #5b3a8c; }
@@ -576,8 +598,8 @@
 const PARAMS = new URLSearchParams(location.search);
 const DATA_DIR = PARAMS.get("data") || "data";
 const FORCE_MOOD = PARAMS.get("mood");
-const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c", ceo: "#1f2a44" };
-const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {}, bigboys: {}, ceo: {} }, tab: "joey" };
+const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c", monkey: "#1f3a68", ceo: "#1f2a44" };
+const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {}, bigboys: {}, monkey: {}, ceo: {} }, tab: "joey" };
 
 const fmtOdds = a => (a > 0 ? "+" : "") + a;
 const fmtU = u => (u > 0 ? "+" : "") + (+u).toFixed(2) + "u";
@@ -1296,7 +1318,7 @@ function lineChart(el, points, color) {
   sv.addEventListener("mouseleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); });
 }
 function niceStep(raw) { const p = Math.pow(10, Math.floor(Math.log10(Math.max(raw, 1e-6)))); const n = raw / p; return (n < 1.5 ? 1 : n < 3 ? 2 : n < 7 ? 5 : 10) * p; }
-const FEAT = { move: "Line movement", rec: "Team records", dog: "Underdogs", home: "Home side", over: "Overs", long: "Longshots" };
+const FEAT = { move: "Line movement", rec: "Team records", dog: "Underdogs", home: "Home side", over: "Overs", long: "Longshots", proj: "Score Sheet edge", rest: "Rest edge (B2B)" };
 function weightBar(f, w, p, color, label) {
   const pos = v => 50 + Math.max(-1, Math.min(1, v)) * 50, a = pos(0), b = pos(w);
   return `<div class="wbar"><span>${label || FEAT[f] || f}</span><div class="track"><div class="mid"></div><div class="fill" style="left:${Math.min(a, b)}%;width:${Math.abs(b - a)}%;background:${color}"></div><div class="prior" style="left:calc(${pos(p)}% - 1px)"></div></div>
@@ -1501,22 +1523,22 @@ function renderLog(k) {
 
 // ---------------------------------------------------------------- neighborhood
 function renderHood() {
-  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "chode", "gunnin", "bigboys", "ceo"].map(k => state.bots[k]).filter(Boolean);
+  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "in jail since Dec 17"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>
-        <div class="today"><h4>Today's plate · ${esc(dayLabel(c.date))}</h4>
+        <div class="today"><h4>Today's plate${c.date ? ` · ${esc(dayLabel(c.date))}` : " · next run"}</h4>
           ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
@@ -1550,15 +1572,16 @@ function dayRecap(el, bots) {
 // Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
-  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (jailed)", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" },
+  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (jailed)", shape: "diamond" }, monkey: { nm: "Monkey", shape: "x" }, gunnin: { nm: "Gunnin'", shape: "star" },
   bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" } };
-const RACE_ORDER = ["joey", "kok", "chode", "marty", "gunnin", "bigboys", "ceo"];  // fixed order = the validated palette order
+const RACE_ORDER = ["joey", "kok", "chode", "marty", "monkey", "gunnin", "bigboys", "ceo"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
   const st = ring ? ` stroke="${ring}" stroke-width="2"` : "";
   if (shape === "circle") return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${st}/>`;
   if (shape === "square") return `<rect x="${cx - r * .9}" y="${cy - r * .9}" width="${r * 1.8}" height="${r * 1.8}" rx="1.5" fill="${fill}"${st}/>`;
   if (shape === "star") return `<path d="${Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .55 : r * 1.3; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   if (shape === "plus") { const a = r * 1.25, t = r * .45; return `<path d="M${cx - t} ${cy - a} H${cx + t} V${cy - t} H${cx + a} V${cy + t} H${cx + t} V${cy + a} H${cx - t} V${cy + t} H${cx - a} V${cy - t} H${cx - t}Z" fill="${fill}"${st} stroke-linejoin="round"/>`; }
+  if (shape === "x") { const a = r * 1.15, t = r * .42; return `<path d="M${cx - a} ${cy - a + t} L${cx - a + t} ${cy - a} L${cx} ${cy - t} L${cx + a - t} ${cy - a} L${cx + a} ${cy - a + t} L${cx + t} ${cy} L${cx + a} ${cy + a - t} L${cx + a - t} ${cy + a} L${cx} ${cy + t} L${cx - a + t} ${cy + a} L${cx - a} ${cy + a - t} L${cx - t} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`; }
   if (shape === "hexagon") return `<path d="${Array.from({ length: 6 }, (_, i) => { const a = i * Math.PI / 3, rr = r * 1.1; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   if (shape === "triangle") return `<path d="M${cx} ${cy - r * 1.15} L${cx + r * 1.1} ${cy + r * .8} L${cx - r * 1.1} ${cy + r * .8}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   return `<path d="M${cx} ${cy - r * 1.2} L${cx + r * 1.2} ${cy} L${cx} ${cy + r * 1.2} L${cx - r * 1.2} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
@@ -1906,18 +1929,94 @@ function chodeBoard(card) {
   return `<div class="sumb cb"><div class="bar"><span class="net">CCSN</span><h3>Chode's Card</h3><span class="live">${live ? "LIVE" : card.picks.every(p => p.result) ? "FINAL" : "TONIGHT"}</span></div>
     <div class="date">${esc(dayLabel(card.date))} · live from the couch</div><div class="rows">${sumRows(card.picks, kind)}</div>${sumTotals(card.picks)}</div>`;
 }
+// ---------------------------------------------------------------- Give Me Monkey Bot's sections (top of the LAN tab)
+function monkeyBoard(card) {
+  if (!card.picks.length) return "";
+  const picks = [...card.picks].sort((a, b) => (b.tag === "lock") - (a.tag === "lock") || a.start.localeCompare(b.start));
+  const kind = p => p.tag === "lock" ? ["LOCK", "#c25b6b"] : p.b2b ? ["B2B", "#1f3a68"] : [(LEAGUE_CHIP[p.league] || [/SOCCER|LIGA|EPL|SERIE|BUNDES|LIGUE|UEFA|MLS/i.test(p.league + p.league_name) ? "SOC" : String(p.league || "").slice(0, 4)])[0], "#5b6b80"];
+  return `<div class="sumb mk"><h3><small style="background:#1f3a68;color:#fff">SEC</small>Monkey's Card<small style="background:#ffd21f;color:#141414">B2B</small></h3>
+    <div class="date">${esc(dayLabel(card.date))}</div><div class="rows">${sumRows(picks, kind)}</div>${sumTotals(picks)}</div>`;
+}
+function monkeyRow(p) {
+  const pj = p.projection, [away, home] = p.matchup.split(" @ ");
+  const sheet = pj ? `<div class="bm">Score Sheet: ${esc(away)} ${pj.away} · ${esc(home)} ${pj.home}${pj.cover != null ? ` · covers by ${pj.cover >= 0 ? "+" : ""}${pj.cover}` : ""}${pj.cover_prob ? ` (${Math.round(pj.cover_prob * 100)}% to cover)` : ""}</div>` : "";
+  return `<div class="buy"><div class="bt"><span class="nm">${p.tag === "lock" ? '<span class="chip lock">LOCK</span>' : ""}${p.b2b ? '<span class="chip b2b">B2B</span>' : ""}${esc(p.pick)}${kxTag(p)}</span><span class="od">${fmtOdds(p.price)}</span><span class="un">${p.units}u</span><span class="pill ${status(p)}">${status(p)}</span></div>
+    <div class="bm">${esc(p.league_name)} · ${esc(p.matchup)} · ${timeET(p.start)}${p.final ? ` · Final: ${esc(p.final)}` : ""}</div>${sheet}
+    ${p.b2b ? `<div class="bm">Back-to-back: ${esc(p.b2b.tired.join(" and "))} played last night</div>` : ""}
+    <details><summary>Monkey's read</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
+}
+function scoreSheet(m, date) {
+  const rows = (m.scoresheets || {})[date] || [];
+  if (!rows.length) return '<div class="empty">No big-four games on this card date.</div>';
+  const lockId = (m.picks.find(p => p.date === date && p.tag === "lock") || {}).event_id;
+  return `<div class="sbwrap"><table class="ss"><tr><th>Game</th><th class="n">Projected</th><th class="n">Line</th><th>His side</th></tr>${rows.map(r => `<tr class="${r.event_id === lockId ? "lock" : ""}">
+    <td><span class="chip">${esc(r.league)}</span>${r.b2b.length ? '<span class="chip b2b">B2B</span>' : ""}${esc(r.away)} @ ${esc(r.home)}</td>
+    <td class="n">${r.proj.away}–${r.proj.home}</td><td class="n">${r.home_line != null ? `${r.home_line > 0 ? "+" : ""}${r.home_line}` : "–"}${r.total != null ? ` · o/u ${r.total}` : ""}</td>
+    <td>${r.best ? `${r.event_id === lockId ? '<span class="chip lock">LOCK</span>' : ""}${esc(r.best.pick)} <span class="muted">${r.best.cover >= 0 ? "+" : ""}${r.best.cover} · ${Math.round(r.best.cover_prob * 100)}%</span>` : '<span class="muted">no line</span>'}</td></tr>`).join("")}</table></div>
+    <p class="sub" style="margin-top:8px">Projected away–home score from each team's points scored and allowed per game, home edge and back-to-back fatigue. Line is the home spread. His side: the spread he has covering by the most, and his chance it covers. The Lock is the biggest edge over the price on the whole sheet.</p>`;
+}
+function b2bTracker(m) {
+  const t = m.b2b_trend || {}, log = (m.b2b || []).filter(e => e.result && e.result !== "void").slice(-8).reverse();
+  const box = lg => { const x = t[lg] || { su: [0, 0], ats: [0, 0, 0] }; return `<div><b>${lg}</b><span>Second-night teams: ${x.su[0]}-${x.su[1]} straight up · ${x.ats[0]}-${x.ats[1]}${x.ats[2] ? "-" + x.ats[2] : ""} ATS</span></div>`; };
+  const open = (m.b2b || []).filter(e => !e.result).length;
+  return `<div class="trend">${box("NBA")}${box("NHL")}</div>
+    ${log.length ? log.map(e => { const side = e.tired.length === 1 ? e.tired[0] : null, opp = side === "home" ? "away" : "home";
+      const won = side && e.result[side] > e.result[opp];
+      return `<div class="log-row"><div><b>${esc(e.matchup)}</b><div class="sub">${esc(e.date)} · ${esc(e.league)} · ${e.result.away}–${e.result.home}</div></div>
+        <div class="r"><span class="sub">${side ? `${esc(e.teams[side])} (B2B) ${won ? "won" : "lost"}` : "both on a B2B"}</span></div></div>`; }).join("")
+      : '<div class="empty">Tracking starts with his first card: every NBA and NHL team on the second night of a back-to-back gets logged, then graded.</div>'}
+    ${open ? `<div class="sub" style="margin-top:6px">${open} back-to-back game${open === 1 ? "" : "s"} waiting on a final.</div>` : ""}`;
+}
+function monkeySections(m) {
+  const orders = `<div class="card monkey"><h2>His Orders</h2><pre class="orders">${esc((m && m.bot.prompt) || "")}</pre></div>`;
+  if (!m || !m.picks.length) return `<div class="card monkey"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Security. Took over the condemned LAN Party on Dec 17, 2026, and he's cleaning it up.</p>
+      <div class="empty">Fresh start: 0-0. His first card posts with the next scheduled run.</div></div>${m ? orders : ""}`;
+  const s = m.summary, br = m.brain, card = latestCard(m), last10 = graded(m.picks).slice(-10);
+  const note = (m.card_notes || {})[card.date];
+  return `${monkeyBoard(card)}
+    <div class="grid2">
+      <div class="card monkey"><h2>Monkey's Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(m.bot.tagline)}</p>
+        ${card.picks.map(monkeyRow).join("")}${note ? note.map(n => `<div class="sub" style="margin-top:6px">${esc(n)}</div>`).join("") : ""}</div>
+      <div class="card monkey"><h2>The Score Sheet · ${esc(dayLabel(card.date))}</h2>${scoreSheet(m, card.date)}</div>
+    </div>
+    <div class="grid2"><div class="card monkey"><h2>Back-to-Back Tracker</h2>${b2bTracker(m)}</div>${orders}</div>
+    <div class="card monkey"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
+      <tbody><tr class="md"><td class="who"><b>${esc(m.bot.name)}</b><small>${esc(m.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
+      <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(m)}</td>
+      <td><span class="l10">${last10.map(p => `<i class="${p.result}" title="${esc(p.pick)}"></i>`).join("") || "-"}</span></td></tr></tbody></table></div>
+      <div class="sub" style="margin-top:8px">${m.picks.filter(p => !p.result).length} open · ${s.risked.toFixed(1)}u risked</div></div>
+    <div class="grid2">
+      <div class="card monkey"><h2>Running Units</h2><div id="monkey-chart"></div></div>
+      <div class="card monkey"><h2>Incident Reports</h2>${lessonDays(br)}</div>
+    </div>
+    <div class="grid2">
+      <div class="card monkey"><h2>The Brain</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(m.bot.style)}</p>
+        ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#c25b6b")).join("")}<h3 style="font-size:14px;margin:14px 0 6px">Hot and cold spots</h3>${segTable(br)}</div>
+      <div class="card monkey"><h2>Patrol Log</h2>
+        <div class="filters"><select data-m="league" aria-label="League"><option value="">All sports</option>${[...new Set(m.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+          <select data-m="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
+          <span class="muted" id="monkey-count" style="font-size:13px"></span></div>
+        <div class="scroll" id="monkey-log"></div></div>
+    </div>`;
+}
+function wireMonkey(el) {
+  const m = state.bots.monkey;
+  if (!m || !m.picks.length) return;
+  lineChart(document.getElementById("monkey-chart"), dailySeries(m.picks), "#c25b6b");
+  el.querySelectorAll("select[data-m]").forEach(sel => { sel.value = state.filters.monkey[sel.dataset.m] || ""; sel.onchange = () => { state.filters.monkey[sel.dataset.m] = sel.value; renderLog("monkey"); }; });
+  renderLog("monkey");
+}
 function renderLan() {
   // The LAN Party, condemned since Marty Diamond Bot went to jail (Dec 17, 2026: money laundering, embezzlement). Give Me Monkey Bot holds the post now,
   // cleaning up what was left behind. Marty's last shift and his full record stay below, read-only (no more cards).
   const el = document.getElementById("tab-lan"), b = state.bots.marty, m = state.bots.monkey;
   const head = `<div class="scene">${lanScene()}<div class="scene-title"><b class="struck">The LAN Party</b><span class="future">Future Home of Casino Loochachi</span></div></div>`;
-  const monkey = m && m.picks.length ? "" : `<div class="card monkey"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Security. Took over the condemned LAN Party on Dec 17, 2026, and he's cleaning it up.</p>
-      <div class="empty">On cleanup duty. His betting philosophy is on the way, and his first card posts once it's set.</div></div>`;
-  if (!b) { el.innerHTML = head + `<div class="below">${monkey}</div>`; return; }
+  const monkey = monkeySections(m);
+  if (!b) { el.innerHTML = head + `<div class="below">${monkey}</div>`; wireMonkey(el); return; }
   const s = b.summary, br = b.brain, card = latestCard(b), open = b.picks.filter(p => !p.result);
   const regular = card.picks.filter(p => p.market !== "H2H"), last10 = graded(b.picks).slice(-10);
   el.innerHTML = head + `<div class="below">${monkey}
-      <div class="card retired"><h2>Marty Diamond Bot · Locked Up</h2><p class="muted" style="margin:-4px 0 0;font-size:13px">Marty Diamond Bot was hauled off to jail on Dec 17, 2026, booked for money laundering and embezzlement. He makes no more cards; his last card grades as usual and his record stays on the books below.</p></div>
+      <div class="card retired" style="margin-top:28px"><h2>Marty Diamond Bot · Locked Up</h2><p class="muted" style="margin:-4px 0 0;font-size:13px">Marty Diamond Bot was hauled off to jail on Dec 17, 2026, booked for money laundering and embezzlement. He makes no more cards; his last card grades as usual and his record stays on the books below.</p></div>
       ${martyBoard(card)}
       <div class="grid2">
         <div class="card"><h2>Marty's Last Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
@@ -1947,6 +2046,7 @@ function renderLan() {
   lineChart(document.getElementById("marty-chart"), dailySeries(b.picks), "#f5c518");
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.marty[sel.dataset.f] || ""; sel.onchange = () => { state.filters.marty[sel.dataset.f] = sel.value; renderLog("marty"); }; });
   renderLog("marty");
+  wireMonkey(el);
 }
 // ---------------------------------------------------------------- Chode City
 function chodeScene() {
@@ -2590,7 +2690,7 @@ function renderBigBoys() {
   renderLog("bigboys");
 }
 // ---------------------------------------------------------------- the round table (Israeli CEO Bot)
-const SEATS = [["joey", "JOEY", 210], ["kok", "KOK", 270], ["marty", "MARTY", 330], ["chode", "CHODE", 30], ["gunnin", "GUNNIN'", 90], ["bigboys", "BIG BOYS", 150]];
+const SEATS = [["joey", "JOEY", 210], ["kok", "KOK", 270], ["monkey", "MONKEY", 330], ["chode", "CHODE", 30], ["gunnin", "GUNNIN'", 90], ["bigboys", "BIG BOYS", 150]];
 function seat(k, name, ang, signed) {
   const a = ang * Math.PI / 180, back = Math.sin(a) < 0, x = 600 + 340 * Math.cos(a), y = back ? 410 + 150 * Math.sin(a) : 452 + 70 * Math.sin(a);
   const col = COLORS[k], w = 124, h = 116, top = back ? y - h : y - 30;
@@ -2631,7 +2731,7 @@ function tableScene(card) {
     ${front.map(s => seat(s[0], s[1], s[2], met)).join("")}
   </svg>`;
 }
-const CEO_NAMES = { joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys" };
+const CEO_NAMES = { joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey" };
 const STANCE = { "pushed for it": ["pushed", "Pushed for it"], "on board": ["board", "On board"], hesitant: ["hesitant", "Hesitant"], opposed: ["opposed", "Opposed"] };
 const stBadge = st => `<span class="stb ${(STANCE[st] || ["board"])[0]}">${esc((STANCE[st] || [0, st])[1])}</span>`;
 const whoChip = k => `<span class="who" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)}</span>`;
@@ -2734,7 +2834,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     const RAW = location.hostname.endsWith("github.io") && DATA_DIR === "data"
       ? "https://raw.githubusercontent.com/sparan54-sketch/Betbots/main/docs/data" : null;
     const get = async url => { try { const r = await fetch(`${url}?ts=${Date.now()}`, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "ceo"].map(async k => {
+    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "monkey", "ceo"].map(async k => {
       const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
       const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
       if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; }

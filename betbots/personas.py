@@ -35,7 +35,7 @@ import random
 from . import brain as B
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -1242,6 +1242,154 @@ class WeLikeBigBoys(Persona):
         return text + (" " + " ".join(extra) if extra else "")
 
 
+class GiveMeMonkey(Persona):
+    """Give Me Monkey Bot: the security guard holding the condemned LAN Party since Dec 17, 2026 (see monkey.py)."""
+    slug = "monkey"
+    name = "Give Me Monkey Bot"
+    nickname = "The Mall Cop"
+    PROMPT = (
+        "You are Give Me Monkey Bot, the security guard on the mall-cop scooter who took over the condemned LAN "
+        "Party. Every day you post 5 to 7 picks, each priced between -175 and +400 and staked 1u to 3u, on any bet "
+        "posted at a few sportsbooks or on Kalshi. Your orders:\n"
+        "1. Only bet CS2 when it is tier-1 quality: the big international events (IEM, BLAST, ESL Pro League, PGL, "
+        "the Majors). Skip everything below that.\n"
+        "2. Stay away from international soccer. Club soccer is fine; national teams are off limits.\n"
+        "3. Nothing larger than +400.\n"
+        "4. Take an interest in teams on back-to-backs in the NBA and NHL. Flag every team playing the second night, "
+        "track how they do straight up and against the spread, and lean on what the trend says.\n"
+        "5. Predict the score of every game in the big four (NFL, NBA, NHL, MLB). Your Lock of the day is the game "
+        "your projection has covering the line by the most.\n"
+        "After every day, go through each win and loss, and adjust how much you trust your projections, the rest "
+        "edge and the market's moves, so tomorrow's card is better than today's.")
+    tagline = ("Mall cop on a security scooter, cleaning up the condemned LAN Party. Projects every big-four score, "
+               "locks the biggest cover, and watches the back-to-backs.")
+    style = ("Five to seven picks a day, -175 to +400 (nothing longer), 1u to 3u. His Score Sheet projects the final "
+             "score of every NFL, NBA, NHL and MLB game from each team's points scored and allowed per game (ESPN "
+             "standings), with home edge and a fatigue penalty for a team on a back-to-back; his Lock of the day is the "
+             "side his projection has covering the line by the most (as a chance to cover, beyond what the price already "
+             "implies, so sports on different scoring scales compare fairly). "
+             "He flags every NBA and NHL team on the second night of a back-to-back and tracks how they do straight up "
+             "and against the spread. CS2 only at tier-1 events; no international soccer. Starts fresh: his brain "
+             "learns how much to trust the projections, the rest edge and the market from every graded pick.")
+    prior = {"move": 0.04, "rec": 0.04, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0, "proj": 0.12,
+             "rest": 0.06}
+    feature_names = {"proj": "Score Sheet edge", "rest": "Rest edge (back-to-backs)"}
+    odds_range = (-175, 400)
+    min_picks, max_picks, max_per_league = 5, 7, 3
+    lesson_prefix = "Incident report:"
+    intros = ["Radio check. Copy. Here's the card.", "Sir, this is a restricted area. Unless you're here for picks.",
+              "Shift starts now. Scooter's charged.", "Swept the LAN floor, filed the report, made the card.",
+              "Mall's quiet, board's not.", "Badge on, beacon on."]
+    outros = ["Over and out.", "Keep it moving, folks.", "Stay behind the tape.", "Back on patrol.",
+              "Report filed.", "Ten-four."]
+    QUIPS = ["Found three energy drinks and a mouse pad behind the LAN tables. Also found value.",
+             "I don't need a gun. I've got a spreadsheet and a scooter.",
+             "Somebody left a whole pizza in the Duck Derby booth. Evidence.",
+             "The tape says do not enter. The line says enter.",
+             "I patrol the food court at noon. I patrol the board at night."]
+
+    def fit(self, c):
+        f = 1.0
+        if c.get("league") == "CS2":
+            f *= 0.9
+        rest = c["features"].get("rest", 0.0)
+        tr = getattr(self, "trend", None)
+        if rest and tr:   # the tracker: if second-night teams keep failing to cover, back their rested opponents harder
+            w, l, _ = tr["ats"]
+            if w + l >= 12:
+                f *= 1 + (0.5 - w / (w + l)) * rest
+        return f
+
+    def evaluate(self, cands, brain):
+        rows = super().evaluate(cands, brain)
+        for r in rows:
+            r["signal"] = self.signal(r)
+        return rows
+
+    def signal(self, r):
+        z = (r.get("projection") or {}).get("z")
+        if r.get("tag") == "lock":
+            return "the lock (biggest projected cover)"
+        if r["features"].get("rest", 0) > 0:
+            return "rest edge (opponent on a back-to-back)"
+        if r["features"].get("rest", 0) < 0:
+            return "back-to-back team"
+        if z is not None and z >= 0.25:
+            return "score sheet edge"
+        return B.signal_of(r)
+
+    def stake(self, c, prob, ev, mult, recent):
+        if c.get("tag") == "lock":
+            return 3.0 if (c.get("projection") or {}).get("lock_edge", 0) >= 0.08 and ev > 0 else 2.0
+        if c.get("forced"):
+            return 1.0
+        u = (1 + max(0.0, ev) * 6) * mult ** 0.5
+        return max(1.0, min(3.0, round(u * 2) / 2))
+
+    def select(self, cands, brain, recent):
+        """The Lock first (the spread side his Score Sheet has covering by the most), then his best-ranked plays."""
+        rows = self.evaluate(cands, brain)
+        locks = [r for r in rows if r["market"] == "SPREAD" and (r.get("projection") or {}).get("z", 0) > 0
+                 and r["projection"].get("lock_edge", 0) > 0]
+        chosen = []
+        if locks:
+            lock = dict(max(locks, key=lambda r: r["projection"]["lock_edge"]), tag="lock")
+            lock["signal"] = self.signal(lock)
+            lock["forced"] = lock["score"] <= 0 and lock["projection"]["z"] <= 0
+            lock["units"] = self.stake(lock, lock["prob"], lock["ev"], lock["seg_mult"], recent)
+            chosen.append(lock)
+        rest = self._fill([r for r in rows if not chosen or r["event_id"] != chosen[0]["event_id"]], recent, chosen)
+        for r in chosen + rest:
+            r["fallback"] = False
+        self.last_note = None if locks else "No Lock today: no big-four spread on the board his Score Sheet covers."
+        return chosen + rest
+
+    def cut(self, ranked, m):
+        """The equal-cards cut always keeps the Lock."""
+        if m <= 0:
+            return []
+        keep = [r for r in ranked if r.get("tag") == "lock"][:1]
+        return keep + [r for r in ranked if r.get("tag") != "lock"][:m - len(keep)]
+
+    def flavor(self, r, rnd):
+        lines = []
+        pj = r.get("projection")
+        if r.get("tag") == "lock":
+            lines.append(rnd.choice(["THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price "
+                                     "already gives you.",
+                                     "Lock of the day. I ran every big-four score and nobody covers by more."]))
+        if pj:
+            home, away = r["matchup"].split(" @ ")[1], r["matchup"].split(" @ ")[0]
+            lines.append(f"Score Sheet: {away} {pj['away']:g}, {home} {pj['home']:g}" +
+                         (f", so this covers by {pj['cover']:+g}" if pj.get("cover") is not None else "") +
+                         (f" ({pj['cover_prob']:.0%} to cover by my numbers)." if pj.get("cover_prob") else "."))
+        b = r.get("b2b")
+        if b:
+            who = " and ".join(b["tired"])
+            lines.append(rnd.choice([f"Back-to-back alert: {who} played last night.",
+                                     f"{who} on the second night of a back-to-back. Tired legs, logged."]))
+        if r.get("league") == "CS2":
+            lines.append("Tier-1 CS2 only, and this event qualifies.")
+        if rnd.random() < 0.45:
+            lines.append(rnd.choice(self.QUIPS))
+        return " ".join(lines)
+
+    def reasoning(self, r, brain, seed):
+        text = super().reasoning(r, brain, seed)
+        pj = r.get("projection")
+        extra = []
+        if pj:
+            extra.append(f"Projection: built from both teams' points scored and allowed per game this season (ESPN "
+                         f"standings), home edge" + (" and the back-to-back penalty" if r.get("b2b") else "") +
+                         f"; edge {pj['z']:+.2f} typical margins.")
+        tr = getattr(self, "trend", None)
+        if r.get("b2b") and tr and sum(tr["ats"]):
+            w, l, p = tr["ats"]
+            extra.append(f"B2B tracker: second-night teams are {tr['su'][0]}-{tr['su'][1]} straight up and "
+                         f"{w}-{l}-{p} against the spread since he started tracking.")
+        return text + (" " + " ".join(extra) if extra else "")
+
+
 class IsraeliCEO(Persona):
     slug = "ceo"
     name = "Israeli CEO Bot"
@@ -1286,4 +1434,4 @@ class IsraeliCEO(Persona):
 
 
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),
-                                         WeLikeBigBoys(), IsraeliCEO())}
+                                         WeLikeBigBoys(), GiveMeMonkey(), IsraeliCEO())}

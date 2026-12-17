@@ -136,8 +136,9 @@ class RunStep(unittest.TestCase):
         st = engine.load(BOTS["ceo"], self.dir)
         self.assertEqual(len(st["picks"]), 4)
         for p in st["picks"]:
-            self.assertEqual(len(p["ceo"]["votes"]), 5)               # six bots, Marty retired: five at the table
+            self.assertEqual(len(p["ceo"]["votes"]), 6)               # Marty's seat went to Give Me Monkey Bot
             self.assertNotIn("marty", p["ceo"]["votes"])
+            self.assertIn("monkey", p["ceo"]["votes"])
             self.assertIn(p["units"], (1.0, 2.0, 3.0))
             self.assertTrue(p["id"].startswith("ceo-2026-12-15-"))
             self.assertIn("vote-off", p["reasoning"])

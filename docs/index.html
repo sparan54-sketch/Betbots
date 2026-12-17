@@ -31,7 +31,7 @@
   nav button[aria-selected="true"] { color: #fff; }
   nav button[data-tab="joey"][aria-selected="true"] { background: linear-gradient(90deg, #ff4fa3, #19d3c5); color: #111; }
   nav button[data-tab="kok"][aria-selected="true"] { background: #8a5a2b; color: #fff3d6; }
-  nav button[data-tab="mall"][aria-selected="true"] { background: #8fb6e0; color: #141b29; }
+  nav button[data-tab="lan"][aria-selected="true"] { background: repeating-linear-gradient(135deg, #ffd21f 0 10px, #1b1b1b 10px 20px); color: #fff; text-shadow: 0 0 3px #000, 0 0 6px #000; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   nav button[data-tab="chode"][aria-selected="true"] { background: linear-gradient(#00606b, #004c54); color: #fff; }
   main section[hidden] { display: none; }
@@ -164,6 +164,8 @@
   @keyframes smoke { 0% { transform: translate(0,0) scale(.5); opacity: .55; } 100% { transform: translate(24px,-120px) scale(2.2); opacity: 0; } }
   .smoke circle, .flames + g circle { transform-box: fill-box; transform-origin: center; }
   @keyframes ember { 0% { transform: translate(0,0); opacity: 1; } 100% { transform: translate(10px,-70px); opacity: 0; } }
+  @keyframes grabber { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-7deg); } }
+  @keyframes flutter { from { transform: translateY(-1.5px) rotate(-.6deg); } to { transform: translateY(1.5px) rotate(.6deg); } }
   @keyframes patrol { 0%,100% { transform: translateX(-46px); } 50% { transform: translateX(46px); } }
   @keyframes blink { 0%,94%,100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
   @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
@@ -284,12 +286,7 @@
   .t-lan .scene-title b { display: block; font: 400 clamp(20px, 4.2cqw, 44px) Bungee, sans-serif; color: #fff3c4; text-shadow: 0 2px 0 #7a4a22, 0 4px 14px #0008; letter-spacing: 1px; }
   .t-lan .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) "JetBrains Mono", ui-monospace, monospace; color: #1b1b1b; background: #ffd34d; padding: 2px 8px; border-radius: 3px; }
   .t-lan .card { background: #171a21ee; color: #e8ecf2; border: 1px solid #2c3340; box-shadow: 0 8px 24px #0008; }
-  .t-mall { background: #14171c; }
-  .t-mall .scene-title { top: 4%; bottom: auto; }
-  .t-mall .scene-title b { display: block; font: 400 clamp(22px, 4.4cqw, 46px) Bungee, sans-serif; color: #1f2a3d; text-shadow: 0 2px 0 #fff; letter-spacing: 1px; }
-  .t-mall .scene-title span { display: inline-block; margin-top: 4px; font: 700 clamp(11px, 1.6cqw, 15px) Inter, sans-serif; color: #fff; background: #1f3a68; padding: 3px 9px; border-radius: 3px; }
-  .t-mall .card h2 { color: #8fb6e0; }
-  .t-mall .retired h2 { color: #ffd34d; }
+  .t-lan .retired h2 { color: #ffd34d; } .t-lan .monkey h2 { color: #8fb6e0; }
   .t-lan .card h2 { font: 400 18px Bungee, sans-serif; color: #ffd34d; margin: 0 0 12px; letter-spacing: 1px; }
   .sb { width: 100%; border-collapse: collapse; font: 600 14px ui-monospace, "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
   .sb th { font: 700 10px Inter, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #8b93a3; text-align: right; padding: 6px 8px; border-bottom: 1px solid #2c3340; }
@@ -551,7 +548,7 @@
   <nav role="tablist">
     <button role="tab" data-tab="joey" aria-selected="true">The "U" Boulevard</button>
     <button role="tab" data-tab="kok" aria-selected="false">Chiquito Kok Drive</button>
-    <button role="tab" data-tab="mall" aria-selected="false">The Mall</button>
+    <button role="tab" data-tab="lan" aria-selected="false">The LAN Party</button>
     <button role="tab" data-tab="chode" aria-selected="false">Chode City Bot</button>
     <button role="tab" data-tab="gunnin" aria-selected="false">The Gunnin' Ranch</button>
     <button role="tab" data-tab="bigboys" aria-selected="false">The Big Boys Dojo</button>
@@ -562,7 +559,7 @@
 <main>
   <section id="tab-joey" class="t-joey"></section>
   <section id="tab-kok" class="t-kok" hidden></section>
-  <section id="tab-mall" class="t-lan t-mall" hidden></section>
+  <section id="tab-lan" class="t-lan" hidden></section>
   <section id="tab-chode" class="t-chode" hidden></section>
   <section id="tab-gunnin" class="t-gunnin" hidden></section>
   <section id="tab-bigboys" class="t-bigboys" hidden></section>
@@ -1505,7 +1502,7 @@ function renderHood() {
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "relieved of duty Dec 17"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "in jail since Dec 17"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
@@ -1549,7 +1546,7 @@ function dayRecap(el, bots) {
 // Season race: every bot's cumulative units (or wins minus losses) by card date, from the season start.
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
-  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (ret.)", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" },
+  chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (jailed)", shape: "diamond" }, gunnin: { nm: "Gunnin'", shape: "star" },
   bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" } };
 const RACE_ORDER = ["joey", "kok", "chode", "marty", "gunnin", "bigboys", "ceo"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
@@ -1647,7 +1644,7 @@ function seasonRace(el, bots) {
 }
 
 // ---------------------------------------------------------------- tabs
-// ---------------------------------------------------------------- The Mall (Give Me Monkey Bot)
+// ---------------------------------------------------------------- Give Me Monkey Bot
 // An original cartoon mall cop on a two-wheel security scooter (flat fills only). x,y = ground under the wheels.
 function monkeyBot(x, y, s, o = {}) {
   const sk = "#f0c4a4", skd = "#d9a07e", shirt = "#8fb6e0", shirtd = "#6f97c4", pants = "#1f2a3d", blk = "#1b1d21";
@@ -1682,7 +1679,8 @@ function monkeyBot(x, y, s, o = {}) {
       <!-- shoulder patch, shoulder mic -->
       <ellipse cx="-27" cy="-161" rx="5" ry="6.5" fill="#1f3a68" stroke="#d9b13b" stroke-width="1"/>
       <rect x="-21" y="-172" width="8" height="11" rx="2" fill="${blk}"/><path d="M-17 -161 q-6 10 2 18 q6 6 -1 14" stroke="${blk}" stroke-width="1.4" fill="none"/>
-      ${arm(-1)}${arm(1)}
+      ${arm(-1)}${o.grab ? `<path d="M25 -163 Q36 -152 40 -142" stroke="${shirt}" stroke-width="13" stroke-linecap="round" fill="none"/>
+      <path d="M40 -143 Q45 -136 47 -130" stroke="${sk}" stroke-width="9" stroke-linecap="round" fill="none"/>` : arm(1)}
       <!-- head -->
       <rect x="-6" y="-182" width="14" height="12" fill="${skd}"/>
       <ellipse cx="-17" cy="-195" rx="3.6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/><ellipse cx="19" cy="-195" rx="3.6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>
@@ -1699,83 +1697,20 @@ function monkeyBot(x, y, s, o = {}) {
     <text x="4" y="-91" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="11" fill="${blk}">SECURITY</text>
     <path d="M4 -86 l7 3 v5 q0 5 -7 8 q-7 -3 -7 -8 v-5z" fill="#1f3a68" stroke="#d9b13b" stroke-width=".8"/>
     <path d="M-32 -128 H40" stroke="${blk}" stroke-width="6" stroke-linecap="round"/>
-    <ellipse cx="-30" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/><ellipse cx="38" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>
+    <ellipse cx="-30" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>${o.grab ? "" : `<ellipse cx="38" cy="-124" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>`}
+    ${o.bag ? `<g style="animation:sway 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0"><path d="M-36 -128 q-3 6 -2 10" stroke="#111" stroke-width="2" fill="none"/>
+      <path d="M-44 -118 Q-38 -124 -32 -118 Q-22 -100 -30 -76 Q-40 -66 -50 -76 Q-58 -100 -44 -118 Z" fill="#26282c"/><path d="M-40 -110 q-6 14 -2 28" stroke="#3d4046" stroke-width="2" fill="none"/>
+      <rect x="-48" y="-121" width="5" height="9" fill="#e4002b" transform="rotate(-20 -46 -116)"/><path d="M-36 -122 l4 -8 l3 7z" fill="#e8b04a"/></g>` : ""}
+    ${o.grab ? `<g style="animation:grabber 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 0%">
+      <path d="M48 -128 L104 -6" stroke="#9aa0a8" stroke-width="4" stroke-linecap="round"/><path d="M44 -134 l10 -4 l2 10 l-8 2z" fill="#e8722a"/>
+      <ellipse cx="48" cy="-129" rx="6" ry="5" fill="${sk}" stroke="${skd}" stroke-width="1"/>
+      <path d="M104 -6 l-8 6 M104 -6 l6 7" stroke="#6b7078" stroke-width="3" stroke-linecap="round"/>
+      <g transform="translate(103 -2) rotate(70)"><rect x="-6" y="-9" width="12" height="18" rx="2" fill="#3fa9f5"/><path d="M-6 -2 l12 3" stroke="#1d5f8f" stroke-width="2"/></g></g>` : ""}
     <rect x="1" y="-137" width="10" height="5" rx="1" fill="#2a2d31"/><path d="M0 -137 a6 7 0 0 1 12 0z" fill="#ff8a1f" style="animation:twinkle 1s infinite"/>
     </g></g>`;
 }
 
-function mallScene() {
-  const VX = 560, VY = 262;   // vanishing point down the concourse
-  const toward = (x, y, t) => [x + (VX - x) * t, y + (VY - y) * t];
-  const quad = (pts, fill, extra = "") => `<path d="M${pts.map(p => p.map(n => n.toFixed(1)).join(" ")).join(" L")} Z" fill="${fill}"${extra}/>`;
-  // left storefronts: each a slice of the left wall between two depths
-  const shops = [[0, .26, "PRETZEL PIT", "#c8102e"], [.26, .46, "SOCK STOP", "#2f7a8c"], [.46, .6, "CASE KIOSK", "#5b3a8c"], [.6, .7, "", "#555"]];
-  const wall = (t0, t1, yTop, yBot) => [toward(0, yTop, t0), toward(0, yTop, t1), toward(0, yBot, t1), toward(0, yBot, t0)];
-  const storefront = ([t0, t1, name, c]) => {
-    const band = wall(t0, t1, 120, 178), glass = wall(t0 + .015, t1 - .015, 186, 470);
-    const [bx, by] = toward(0, 150, (t0 + t1) / 2), fs = 20 * (1 - (t0 + t1) / 2);
-    return quad(band, "#2b2f36") + quad(glass, "#3b4652") + quad(wall(t0 + .03, t0 + .06, 196, 460), "#55657a") +
-      (name ? `<text x="${bx.toFixed(1)}" y="${(by + fs * .35).toFixed(1)}" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="${fs.toFixed(1)}" fill="#fff" letter-spacing="1">${name}</text>
-        <rect x="${(bx - fs * 2.2).toFixed(1)}" y="${(by + fs * .6).toFixed(1)}" width="${(fs * 4.4).toFixed(1)}" height="${(fs * .22).toFixed(1)}" fill="${c}"/>` : "");
-  };
-  // floor tiles: rays from the vanishing point and depth lines
-  const rays = [-1400, -900, -560, -300, -80, 120, 320, 540, 800, 1100, 1500, 2100].map(x => `<path d="M${(VX + (x - VX) * (300 - VY) / (560 - VY)).toFixed(1)} 300 L${x} 560"/>`).join("");
-  const depths = [300, 318, 342, 374, 416, 470, 540].map(y => `<path d="M0 ${y} H1200"/>`).join("");
-  const plant = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:sway 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%" fill="#3f7d3a">
-      ${[-60, -35, -12, 12, 35, 60].map((a, i) => `<path d="M0 -52 q${a * .5} -40 ${a} -${50 + (i % 2) * 22} q${-a * .3} 30 ${-a} ${48 + (i % 2) * 22}z" fill="${i % 2 ? "#4f9a45" : "#3f7d3a"}"/>`).join("")}</g>
-      <path d="M-34 -56 H34 L28 0 H-28 Z" fill="#f2efe8" stroke="#d8d2c4" stroke-width="2"/><rect x="-36" y="-60" width="72" height="8" rx="3" fill="#e4dfd2"/></g>`;
-  const shopper = (x, y, s, c, d = 0) => `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:wave 3s ease-in-out ${d}s infinite alternate">
-      <rect x="-7" y="-40" width="14" height="24" rx="5" fill="${c}"/><rect x="-6" y="-17" width="5" height="17" fill="#2c2f36"/><rect x="1" y="-17" width="5" height="17" fill="#2c2f36"/>
-      <circle cy="-47" r="6.5" fill="${SKIN[(x / 7 | 0) % 7]}"/><rect x="8" y="-30" width="9" height="11" rx="1" fill="#f4e3c3"/></g></g>`;
-  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <rect width="1200" height="560" fill="#efe8dc"/>
-  <!-- skylight vault down the concourse -->
-  <path d="M120 0 H1080 L700 196 H430 Z" fill="#e3dccd"/>
-  <path d="M260 0 H960 L652 168 H476 Z" fill="#cfe4f3"/>
-  <g stroke="#ffffff" stroke-width="4" fill="none">${[0, 1, 2, 3, 4, 5, 6].map(i => `<path d="M${260 + i * 116.7} 0 L${476 + i * 29.3} 168"/>`).join("")}${[30, 70, 110, 145].map(y => { const t = y / 168; return `<path d="M${260 + 216 * t} ${y} H${960 - 308 * t}"/>`; }).join("")}</g>
-  <path d="M430 196 H700 L652 168 H476 Z" fill="#d6cfbf"/>
-  ${[[180, 40], [330, 70], [800, 60], [930, 40], [1040, 90], [100, 90]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="#fff8e1" stroke="#d9d2c2" stroke-width="2"/>`).join("")}
-  <!-- far end of the concourse -->
-  <rect x="470" y="196" width="190" height="104" fill="#e9e1d1"/><rect x="520" y="220" width="90" height="70" fill="#5d6b78"/><rect x="532" y="206" width="66" height="10" fill="#2b2f36"/>
-  <text x="565" y="214" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="7" fill="#fff">FOOD COURT</text>
-  <!-- floor -->
-  <path d="M0 300 H1200 V560 H0 Z" fill="#e6d9c3"/>
-  <g stroke="#cdbd9f" stroke-width="2" fill="none" opacity=".8">${rays}${depths}</g>
-  <path d="M300 560 L ${VX} ${VY} L820 560 Z" fill="#fff" opacity=".18"/>
-  <!-- left wall with storefronts -->
-  ${quad([[0, 0], toward(0, 0, .7), toward(0, 300, .7), [0, 560]], "#e2d8c6")}
-  ${shops.map(storefront).join("")}
-  ${quad([toward(0, 470, 0), toward(0, 470, .7), toward(0, 476, .7), [0, 480]], "#cbbd9f")}
-  <!-- right side: upper-level balcony, glass rail, escalator, lower shops -->
-  <path d="M700 196 H1200 V250 H700 Z" fill="#f2ede3"/><path d="M700 236 H1200 V250 H700 Z" fill="#d9d0bf"/>
-  <rect x="700" y="146" width="500" height="50" fill="#bcd9ea" opacity=".55"/><path d="M700 146 H1200" stroke="#c9a25a" stroke-width="5"/>
-  <g stroke="#9fc3d8" stroke-width="2">${[760, 840, 920, 1000, 1080, 1160].map(x => `<path d="M${x} 146 V196"/>`).join("")}</g>
-  <rect x="820" y="80" width="140" height="66" fill="#d0c6b2"/><rect x="836" y="96" width="108" height="50" fill="#4a5664"/><rect x="980" y="70" width="200" height="76" fill="#d8cfbc"/><rect x="996" y="88" width="168" height="58" fill="#56636f"/>
-  <text x="1080" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="12" fill="#2b2f36">GAME LOFT</text>
-  <!-- escalator up to the balcony -->
-  <path d="M640 300 L800 196 H836 L676 300 Z" fill="#2f3439"/>
-  <g stroke="#59616a" stroke-width="2">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => { const t = i / 8; return `<path d="M${646 + 160 * t} ${296 - 104 * t} h30"/>`; }).join("")}</g>
-  <path d="M632 300 L792 196 L800 196 L640 300 Z M676 300 L836 196 L846 200 L686 304 Z" fill="#bcd9ea" opacity=".7"/>
-  <path d="M628 286 L790 182 M682 292 L842 188" stroke="#1d2125" stroke-width="5" stroke-linecap="round"/>
-  <!-- lower right storefronts under the balcony -->
-  <rect x="860" y="250" width="340" height="150" fill="#ddd3c0"/><rect x="880" y="272" width="140" height="128" fill="#3b4652"/><rect x="1040" y="272" width="150" height="128" fill="#3b4652"/>
-  <rect x="890" y="256" width="120" height="13" fill="#2b2f36"/><text x="950" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="10" fill="#fff">CINNAMON CO.</text>
-  <rect x="1052" y="256" width="126" height="13" fill="#2b2f36"/><text x="1115" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="10" fill="#fff">SNEAKER BARN</text>
-  <path d="M890 290 l30 -12 M1050 300 l40 -16" stroke="#8ea3b8" stroke-width="5" opacity=".5"/>
-  <rect x="700" y="250" width="22" height="150" fill="#f6f2ea"/><rect x="694" y="392" width="34" height="10" fill="#e1d9c8"/>
-  <path d="M860 400 H1200" stroke="#cbbd9f" stroke-width="4"/>
-  <!-- distant shoppers -->
-  ${shopper(500, 312, .7, "#c8102e", 0)}${shopper(610, 318, .75, "#2f7a8c", 1.2)}${shopper(1100, 404, 1.1, "#d28e05", .6)}${shopper(380, 352, 1, "#5b3a8c", 2)}
-  <!-- planters -->
-  ${plant(820, 470, 1.3)}${plant(1140, 520, 1.6)}${plant(200, 520, 1.5)}${plant(980, 404, .9)}
-  <!-- sandwich board sign -->
-  <g transform="translate(300 486)"><path d="M0 0 L16 -70 H52 L68 0" fill="none" stroke="#6b5a40" stroke-width="4"/><rect x="12" y="-66" width="44" height="54" fill="#2b2f36"/>
-    <text x="34" y="-48" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="9" fill="#ffd34d">MALL</text><text x="34" y="-37" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="9" fill="#ffd34d">WALKERS</text><text x="34" y="-24" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" fill="#fff">7 AM DAILY</text></g>
-  ${monkeyBot(600, 548, 1.42, { aria: "Give Me Monkey Bot on patrol at the mall" })}
-  </svg>`;
-}
-
-// ---------------------------------------------------------------- LAN party (Marty's old post)
+// ---------------------------------------------------------------- The LAN Party (condemned since Marty's removal)
 function nerd(x, o) {
   const s = o.s || 1, hair = {
     mop: `<path d="M-19 -6 q-2 -26 19 -28 q21 2 19 28 q-6 -14 -19 -14 q-13 0 -19 14z" fill="${o.hc}"/>`,
@@ -1811,16 +1746,21 @@ function lanScene() {
   const laptop = (x, c) => `<g transform="translate(${x} 378)"><path d="M-30 -2 L-28 -22 H28 L30 -2Z" fill="#2a2e36"/><circle cx="0" cy="-12" r="4" fill="${c}" opacity=".85" style="animation:twinkle 2s infinite"/><rect x="-36" y="-2" width="72" height="5" rx="2" fill="#3a3f49"/></g>`;
   const tower = (x, c) => `<g transform="translate(${x} 330)"><rect width="30" height="50" rx="3" fill="#1d2027"/><rect x="4" y="6" width="22" height="38" rx="2" fill="#111"/><path d="M6 8 v34" stroke="${c}" stroke-width="3" style="animation:twinkle 1.4s infinite"/><circle cx="18" cy="16" r="6" fill="none" stroke="${c}" stroke-width="2"/><circle cx="18" cy="32" r="6" fill="none" stroke="${c}" stroke-width="2"/></g>`;
   const can = (x, c) => `<g transform="translate(${x} 362)"><rect width="10" height="18" rx="2" fill="${c}"/><rect y="2" width="10" height="3" fill="#fff" opacity=".6"/></g>`;
-  // seven fans in team kits (names only, colours approximate)
-  const nerds = [
-    [225, { skin: SKIN[5], hair: "mop", hc: "#6b4a2b", shirt: "#0c2340", trim: "#3fa9f5", team: "LIQUID", chair: "#3fa9f5", cup: "#3fa9f5", glow: "#3fa9f5", d: 1, say: "rush B", sayx: 26 }],
-    [350, { skin: SKIN[0], hair: "afro", hc: "#1a1110", shirt: "#ffe100", trim: "#111", team: "NAVI", tc: "#111", tfs: 11, chair: "#222", cup: "#ffe100", glow: "#ffe100", grin: true, d: 3, say: "CLUTCH!", sayx: 28 }],
-    [475, { skin: SKIN[2], hair: "beanie", hc: "#d7263d", shirt: "#141414", trim: "#e4002b", team: "FaZe", tc: "#e4002b", tfs: 11, chair: "#e4002b", cup: "#ff4f4f", glow: "#e4002b", rage: true, say: "LAG!!", sayx: 30 }],
-    [600, { skin: SKIN[4], hair: "pony", hc: "#e3b04b", shirt: "#111", trim: "#ffe500", team: "VITALITY", tc: "#ffe500", chair: "#ffe500", cup: "#ffe500", glow: "#ffe500", grin: true, d: 2 }],
-    [725, { skin: SKIN[3], hair: "buzz", hc: "#2a1a10", shirt: "#f2f2f2", trim: "#e30613", team: "G2", tc: "#111", tfs: 13, ty: 49, chair: "#222", cup: "#e30613", glow: "#e30613", d: 4, say: "gg ez", sayx: 28 }],
-    [850, { skin: SKIN[6], hair: "mop", hc: "#111", shirt: "#d8001c", trim: "#fff", team: "ASTRALIS", chair: "#fff", cup: "#ff7a33", glow: "#ff3b3b", d: 0 }],
-    [975, { skin: SKIN[1], hair: "pony", hc: "#7a3a1a", shirt: "#f26b21", trim: "#1a1a1a", team: "FLAMES", team2: "CPH", tc: "#1a1a1a", tfs: 8, ty: 48, chair: "#1a1a1a", cup: "#f26b21", glow: "#f26b21", grin: true, d: 1 }],
-  ];
+  // condemned: caution tape strips, a notice, and what the LAN left behind
+  const TAPE = "CAUTION · CONDEMNED · DO NOT ENTER · KEEP OUT · ";
+  const tape = (x, y, len, ang, d = 0) => `<g transform="translate(${x} ${y}) rotate(${ang})"><g style="animation:flutter 3.2s ease-in-out ${d}s infinite alternate;transform-box:fill-box;transform-origin:50% 50%">
+      <rect x="0" y="-11" width="${len}" height="22" fill="#ffd21f" stroke="#1b1b1b" stroke-width="1.5"/>
+      <text x="8" y="4.5" font-family="Inter, sans-serif" font-weight="800" font-size="11" fill="#141414" textLength="${len - 16}" lengthAdjust="spacingAndGlyphs">${TAPE.repeat(Math.max(1, Math.round(len / 290))).trim()}</text></g></g>`;
+  const monitor = (x, o = {}) => `<g transform="translate(${x} 380) rotate(${o.r || 0})"><rect x="-27" y="-48" width="54" height="36" rx="2" fill="#1d2027"/><rect x="-23" y="-44" width="46" height="28" fill="#2d323b"/>
+      ${o.crack ? `<path d="M-8 -44 l5 9 l-9 7 l12 4 l-4 8 M-3 -35 l14 -5" stroke="#8a93a0" stroke-width="1.2" fill="none"/>` : ""}<rect x="-3" y="-12" width="6" height="10" fill="#2a2e36"/><rect x="-14" y="-3" width="28" height="4" rx="1" fill="#2a2e36"/></g>`;
+  const chair = (x, y, r, c) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-16" y="-64" width="32" height="40" rx="8" fill="${c}"/><rect x="-12" y="-60" width="24" height="30" rx="6" fill="#1a1a1a" opacity=".35"/>
+      <rect x="-20" y="-26" width="40" height="10" rx="4" fill="${c}"/><path d="M0 -16 v12 M-16 0 h32" stroke="#333" stroke-width="4"/><circle cx="-16" cy="2" r="3" fill="#222"/><circle cx="16" cy="2" r="3" fill="#222"/></g>`;
+  const crushed = (x, y, r, c) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-5 -8 h10 l-2 6 l3 4 l-2 6 h-8 l1 -6 l-3 -4z" fill="${c}"/><rect x="-5" y="-8" width="10" height="2" fill="#ddd"/></g>`;
+  const pizzaBox = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-30" y="-6" width="60" height="10" fill="#c98a3a"/><path d="M-30 -6 L-26 -26 H34 L30 -6z" fill="#e0a95a"/>
+      <path d="M-18 -2 l14 -2 l-4 6z" fill="#e8b04a"/><circle cx="-12" cy="-1" r="2" fill="#c42b2b"/></g>`;
+  const keyboard = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-34" y="-7" width="54" height="14" rx="2" fill="#2a2e36"/>${Array.from({ length: 6 }, (_, i) => `<rect x="${-31 + i * 8}" y="-4" width="6" height="4" fill="#4a505b"/>`).join("")}
+      <path d="M20 -7 l6 4 l-4 4 l6 6" stroke="#2a2e36" stroke-width="3" fill="none"/>${[[34, 2], [42, -4], [30, 10]].map(([a, b]) => `<rect x="${a}" y="${b}" width="5" height="4" fill="#4a505b"/>`).join("")}</g>`;
+  const bag = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-12 -14 h24 l-3 22 h-18z" fill="#e4002b"/><path d="M-12 -14 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4" stroke="#fff" stroke-width="1.5" fill="none"/><circle cx="2" cy="-1" r="2" fill="#ffd21f"/></g>`;
   return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs>
     <linearGradient id="lsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8e0"/><stop offset=".7" stop-color="#e9dcb8"/></linearGradient>
@@ -1860,6 +1800,11 @@ function lanScene() {
       <rect y="154" width="300" height="16" fill="#0009"/><text x="8" y="166" font-family="Bungee" font-size="9" fill="#fff">ODDS · <tspan fill="#ffd21f">#3 +150</tspan>  #1 +220  #2 +300  #4 +450</text>
     </svg>
     <rect x="148" y="170" width="4" height="30" fill="#333"/>
+    <!-- out of service: screen dark, stamp across it -->
+    <rect x="0" y="0" width="300" height="170" fill="#1b1d22" opacity=".86"/>
+    <g transform="translate(150 86) rotate(-12)"><rect x="-104" y="-26" width="208" height="52" rx="6" fill="none" stroke="#8a93a0" stroke-width="4"/>
+      <text y="-2" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#8a93a0">OUT OF SERVICE</text><text y="18" text-anchor="middle" font-family="Bungee, sans-serif" font-size="12" fill="#8a93a0">CLOSED</text></g>
+    <path d="M40 20 l40 30 l-12 14 l30 22 M210 130 l-20 -18 l14 -10" stroke="#c9ccd1" stroke-width="1.5" fill="none" opacity=".7"/>
   </g>
   <!-- arched gateway with double doors -->
   <g transform="translate(700 210)">
@@ -1875,17 +1820,35 @@ function lanScene() {
   <!-- sand floor -->
   <rect y="350" width="1200" height="210" fill="url(#lsand)"/>
   <g stroke="#b9975e" stroke-width="2" opacity=".5" fill="none">${Array.from({ length: 14 }, (_, i) => `<path d="M${(i * 173) % 1200} ${470 + (i * 29) % 80} q20 -6 40 0"/>`).join("")}</g>
-  <!-- the LAN: power strip cables, nerds, folding table -->
-  <path d="M120 540 q200 -30 380 6 t420 -10" stroke="#111" stroke-width="4" fill="none"/>
-  <g ${window.innerWidth < 761 ? 'transform="translate(600 400) scale(.8) translate(-600 -400)"' : ""}>
-  ${nerds.map(([x, o]) => nerd(x, o)).join("")}
+  <!-- the wreckage: nobody left at the LAN, gear knocked over, trash everywhere -->
+  <path d="M120 540 q200 -30 380 6 t420 -10" stroke="#111" stroke-width="4" fill="none"/><path d="M230 470 q60 30 30 60 q-30 20 10 30 M900 470 q-40 40 10 60" stroke="#222" stroke-width="3" fill="none"/>
   <rect x="150" y="380" width="900" height="14" rx="3" fill="#e9e5dc"/><rect x="150" y="394" width="900" height="6" fill="#b9b3a6"/>
   <g stroke="#6b6b6b" stroke-width="6"><path d="M190 400 L170 520 M190 400 L215 520 M1010 400 L985 520 M1010 400 L1035 520 M600 400 L585 520 M600 400 L615 520"/></g>
-  ${nerds.map(([x, o]) => laptop(x, o.glow)).join("")}
-  ${tower(152, "#3fa9f5")}${tower(1018, "#f26b21")}
-  ${can(272, "#3fa9f5")}${can(286, "#ffe100")}${can(408, "#e4002b")}${can(778, "#e30613")}${can(906, "#ff7a33")}
-  <g transform="translate(638 368) scale(.85)"><rect width="56" height="10" fill="#c98a3a"/><path d="M4 0 l20 -10 l30 6z" fill="#e8b04a"/><circle cx="20" cy="-4" r="3" fill="#c42b2b"/><circle cx="34" cy="-3" r="3" fill="#c42b2b"/></g>
-  </g>
+  ${monitor(225)}${monitor(350, { crack: true })}${monitor(600)}${monitor(850, { crack: true })}${monitor(975)}${monitor(472, { r: -78 })}
+  ${tower(152, "#555")}${tower(1018, "#555")}
+  ${can(272, "#3fa9f5")}${can(408, "#e4002b")}${can(906, "#ff7a33")}
+  ${chair(330, 520, -84, "#3fa9f5")}${chair(470, 516, 0, "#e4002b")}${chair(980, 524, 92, "#ffe100")}${chair(1110, 520, 0, "#f26b21")}
+  <ellipse cx="560" cy="530" rx="56" ry="9" fill="#d08a2a" opacity=".55"/><ellipse cx="760" cy="476" rx="40" ry="7" fill="#7b3fb0" opacity=".35"/>
+  ${pizzaBox(400, 470, 8)}${pizzaBox(1060, 470, -12)}${keyboard(260, 488, -14)}${keyboard(860, 540, 18)}
+  ${crushed(510, 482, 70, "#e30613")}${crushed(640, 500, -40, "#ffe100")}${crushed(915, 498, 15, "#3fa9f5")}${crushed(300, 545, -70, "#22b35a")}${crushed(1000, 548, 40, "#e30613")}
+  ${bag(560, 470, -20)}${bag(1140, 540, 30)}${bag(210, 535, 10)}
+  <g fill="#f2f2f2" opacity=".9">${[[440, 540], [700, 548], [880, 470], [345, 474], [1090, 545]].map(([x, y], i) => `<path d="M${x} ${y} l14 -3 l3 10 l-14 3z" transform="rotate(${i * 37} ${x} ${y})"/>`).join("")}</g>
+  <!-- tape across the doorway, the screen and the whole floor -->
+  ${tape(250, 160, 330, 14, 0)}${tape(250, 250, 320, -12, .5)}${tape(690, 270, 190, -24, .9)}${tape(700, 230, 200, 18, .3)}${tape(1000, 250, 220, -18, 1.1)}
+  <!-- the notice -->
+  <g transform="translate(560 214)"><rect x="-6" y="40" width="14" height="150" fill="#7a4a22"/><g transform="rotate(-4)">
+    <rect x="-112" y="-60" width="224" height="140" rx="4" fill="#8a5a2b"/><rect x="-102" y="-50" width="204" height="120" fill="#fbf7ec"/>
+    <rect x="-102" y="-50" width="204" height="30" fill="#ffd21f"/>
+    <text y="-28" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="22" fill="#141414">NOTICE:</text>
+    <text y="-2" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="12.5" fill="#141414">THE LAN PARTY</text>
+    <text y="15" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="12.5" fill="#141414">HAS BEEN REMOVED</text>
+    <text y="32" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="12.5" fill="#141414">FROM THE PROPERTY</text>
+    <text y="56" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="15" fill="#c42b2b">AREA CONDEMNED</text>
+    <path d="M-110 -58 l22 8 M110 -58 l-22 8 M-110 78 l22 -8 M110 78 l-22 -8" stroke="#ffd21f" stroke-width="7" opacity=".8"/></g></g>
+  ${tape(-20, 430, 660, -4, .7)}${tape(560, 400, 680, 6, 1.3)}
+  <!-- the cleanup crew of one -->
+  ${monkeyBot(760, 548, 1.12, { grab: true, bag: true, still: true, aria: "Give Me Monkey Bot riding his security scooter through the condemned LAN Party, picking up trash" })}
+  ${tape(-40, 548, 640, 3, 1.6)}${tape(820, 540, 440, -5, .2)}
   </svg>`;
 }
 function streak(b) {
@@ -1939,18 +1902,18 @@ function chodeBoard(card) {
   return `<div class="sumb cb"><div class="bar"><span class="net">CCSN</span><h3>Chode's Card</h3><span class="live">${live ? "LIVE" : card.picks.every(p => p.result) ? "FINAL" : "TONIGHT"}</span></div>
     <div class="date">${esc(dayLabel(card.date))} · live from the couch</div><div class="rows">${sumRows(card.picks, kind)}</div>${sumTotals(card.picks)}</div>`;
 }
-function renderMall() {
-  // The Mall: Give Me Monkey Bot's post since Dec 17, 2026. Marty Diamond Bot was relieved of duty; his last shift
-  // and his full record stay below, read-only (he makes no more cards).
-  const el = document.getElementById("tab-mall"), b = state.bots.marty, m = state.bots.monkey;
-  const head = `<div class="scene">${mallScene()}<div class="scene-title"><b>The Mall</b><span>Home of Give Me Monkey Bot · Mall Security, On Patrol</span></div></div>`;
-  const monkey = m && m.picks.length ? "" : `<div class="card"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Mall security. Took over this post on Dec 17, 2026.</p>
-      <div class="empty">Reporting for duty. His betting philosophy is on the way, and his first card posts once it's set.</div></div>`;
+function renderLan() {
+  // The LAN Party, condemned since Marty Diamond Bot went to jail (Dec 17, 2026: money laundering, embezzlement). Give Me Monkey Bot holds the post now,
+  // cleaning up what was left behind. Marty's last shift and his full record stay below, read-only (no more cards).
+  const el = document.getElementById("tab-lan"), b = state.bots.marty, m = state.bots.monkey;
+  const head = `<div class="scene">${lanScene()}<div class="scene-title"><b>The LAN Party</b><span>Condemned · Cleanup by Give Me Monkey Bot</span></div></div>`;
+  const monkey = m && m.picks.length ? "" : `<div class="card monkey"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Security. Took over the condemned LAN Party on Dec 17, 2026, and he's cleaning it up.</p>
+      <div class="empty">On cleanup duty. His betting philosophy is on the way, and his first card posts once it's set.</div></div>`;
   if (!b) { el.innerHTML = head + `<div class="below">${monkey}</div>`; return; }
   const s = b.summary, br = b.brain, card = latestCard(b), open = b.picks.filter(p => !p.result);
   const regular = card.picks.filter(p => p.market !== "H2H"), last10 = graded(b.picks).slice(-10);
   el.innerHTML = head + `<div class="below">${monkey}
-      <div class="card retired"><h2>Marty Diamond Bot · Relieved of Duty</h2><p class="muted" style="margin:-4px 0 0;font-size:13px">Marty was removed from his post on Dec 17, 2026. He makes no more cards; his last card grades as usual and his record stays on the books below.</p></div>
+      <div class="card retired"><h2>Marty Diamond Bot · Locked Up</h2><p class="muted" style="margin:-4px 0 0;font-size:13px">Marty Diamond Bot was hauled off to jail on Dec 17, 2026, booked for money laundering and embezzlement. He makes no more cards; his last card grades as usual and his record stays on the books below.</p></div>
       ${martyBoard(card)}
       <div class="grid2">
         <div class="card"><h2>Marty's Last Reads · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>
@@ -2749,10 +2712,10 @@ function renderCeo() {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.ceo[sel.dataset.f] || ""; sel.onchange = () => { state.filters.ceo[sel.dataset.f] = sel.value; renderLog("ceo"); }; });
   renderLog("ceo");
 }
-function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "mall") renderMall(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "mall", "chode", "gunnin", "bigboys", "ceo", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -2779,8 +2742,8 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("updated").textContent = "Updated " + new Date(up).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" + (DATA_DIR !== "data" ? " · " + DATA_DIR : "");
     document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
-  const h = location.hash.slice(1) === "lan" ? "mall" : location.hash.slice(1);   // old #lan links land on The Mall
-  show(["joey", "kok", "mall", "chode", "gunnin", "bigboys", "ceo", "hood"].includes(h) ? h : "joey");
+  const h = location.hash.slice(1) === "mall" ? "lan" : location.hash.slice(1);
+  show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

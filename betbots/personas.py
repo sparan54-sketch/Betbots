@@ -498,7 +498,7 @@ class KokGobler(Persona):
 
 class MartyDiamond(Persona):
     slug = "marty"
-    retired = True   # relieved of his post on 2026-12-17; Give Me Monkey Bot took over the tab (The Mall)
+    retired = True   # in jail since 2026-12-17 (money laundering, embezzlement); Give Me Monkey Bot holds his tab
     name = "Marty Diamond Bot"
     nickname = "The Spreadsheet"
     tagline = "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes."

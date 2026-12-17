@@ -3868,15 +3868,17 @@
    "id": "marty-2026-12-17-duel-2745088719437484069-ML-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.98,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. Clean read, no copium. Duel has Magic ML -102 (Match winner, 50.5% implied, 48.5% no-vig). bo3.gg: fnatic (#22, 8-2 last 10, maps 17-8) vs magic (#32, 10-0 last 10, maps 20-5). Ranks and form make this side better than the price by ~7.2%. My number: 49.5% to cash, EV -1.9% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Trust the spreadsheet."
+   "reasoning": "Alt-tabbed out of a ranked game for this. Clean read, no copium. Duel has Magic ML -102 (Match winner, 50.5% implied, 48.5% no-vig). bo3.gg: fnatic (#22, 8-2 last 10, maps 17-8) vs magic (#32, 10-0 last 10, maps 20-5). Ranks and form make this side better than the price by ~7.2%. My number: 49.5% to cash, EV -1.9% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Trust the spreadsheet.",
+   "final": "Fnatic 1-2 Magic",
+   "graded_at": "2026-12-17T19:39:49.710974+00:00"
   },
   {
    "event_id": "duel-2745156580960931847",
@@ -3958,7 +3960,7 @@
    "id": "marty-2026-12-17-duel-2745156580960931847-ML-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: CS2",
@@ -3966,7 +3968,9 @@
     "Odds: longshot (+400 to +1000)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. This is a pricing bug and I'm reporting it with my wallet. Duel has ZOTIX ML +1000 (Match winner, 9.1% implied, 8.8% no-vig). bo3.gg: M80 (#28, 4-6 last 10, maps 8-13) vs ZOTIX (#229, 6-4 last 10, maps 9-6). Ranks and form make this side better than the price by ~34.6%. My number: 7.7% to cash, EV -15.3% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Stats don't lie, teams do."
+   "reasoning": "Pulled the last ten series. Here's the tea, nerd edition. This is a pricing bug and I'm reporting it with my wallet. Duel has ZOTIX ML +1000 (Match winner, 9.1% implied, 8.8% no-vig). bo3.gg: M80 (#28, 4-6 last 10, maps 8-13) vs ZOTIX (#229, 6-4 last 10, maps 9-6). Ranks and form make this side better than the price by ~34.6%. My number: 7.7% to cash, EV -15.3% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Stats don't lie, teams do.",
+   "final": "bo3.gg: match defwin (forfeit/cancelled)",
+   "graded_at": "2026-12-17T19:39:49.710974+00:00"
   },
   {
    "event_id": "duel-2745155560730050580",
@@ -4048,15 +4052,17 @@
    "id": "marty-2026-12-17-duel-2745155560730050580-ML-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: CS2",
     "Market: Match winner",
     "Odds: longshot (+400 to +1000)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has ABT Esports ML +860 (Match winner, 10.4% implied, 10.0% no-vig). bo3.gg: SAW (#50, 5-5 last 10, maps 13-12) vs ABT (#171, 6-4 last 10, maps 10-8). Ranks and form make this side better than the price by ~33.8%. My number: 8.8% to cash, EV -15.8% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Trust the spreadsheet."
+   "reasoning": "Alt-tabbed out of a ranked game for this. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has ABT Esports ML +860 (Match winner, 10.4% implied, 10.0% no-vig). bo3.gg: SAW (#50, 5-5 last 10, maps 13-12) vs ABT (#171, 6-4 last 10, maps 10-8). Ranks and form make this side better than the price by ~33.8%. My number: 8.8% to cash, EV -15.8% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. Trust the spreadsheet.",
+   "final": "SAW 2-0 ABT Esports",
+   "graded_at": "2026-12-17T19:39:49.710974+00:00"
   },
   {
    "event_id": "duel-2745088719437484066",
@@ -4138,15 +4144,17 @@
    "id": "marty-2026-12-17-duel-2745088719437484066-MAPS-home",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.847,
    "segments": [
     "League: CS2",
     "Market: Map handicap",
     "Odds: fav (-149 to -101)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Ran the numbers. Twice. This is a pricing bug and I'm reporting it with my wallet. Duel has STATE -1.5 maps -118 (Map handicap, 54.1% implied, 51.4% no-vig). bo3.gg: STATE (#75, 7-3 last 10, maps 15-7) vs Balkan Outlaws (#133, 3-7 last 10, maps 8-16). Ranks and form make this side better than the price by ~9.6%. My number: 52.8% to cash, EV -2.4% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next."
+   "reasoning": "Ran the numbers. Twice. This is a pricing bug and I'm reporting it with my wallet. Duel has STATE -1.5 maps -118 (Map handicap, 54.1% implied, 51.4% no-vig). bo3.gg: STATE (#75, 7-3 last 10, maps 15-7) vs Balkan Outlaws (#133, 3-7 last 10, maps 8-16). Ranks and form make this side better than the price by ~9.6%. My number: 52.8% to cash, EV -2.4% per unit. Memory: CS2 plays are 4-20-0, -16.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. GG, go next.",
+   "final": "STATE 2-0 Balkan Outlaws",
+   "graded_at": "2026-12-17T19:39:49.710974+00:00"
   },
   {
    "event_id": "h2h-2026-12-17",
@@ -4228,29 +4236,29 @@
    "long": -0.15
   },
   "weights": {
-   "move": 0.0122,
-   "rec": 0.20255,
-   "dog": -0.18515,
-   "home": -0.06222,
-   "over": -0.02567,
-   "long": -0.18324
+   "move": 0.01217,
+   "rec": 0.2131,
+   "dog": -0.18958,
+   "home": -0.06201,
+   "over": -0.02552,
+   "long": -0.18836
   },
   "segments": {
    "League: CS2": {
-    "n": 24,
-    "w": 4,
-    "l": 20,
+    "n": 27,
+    "w": 6,
+    "l": 21,
     "p": 0,
-    "risked": 35.5,
-    "pl": -16.019
+    "risked": 38.5,
+    "pl": -15.192
    },
    "Market: Match winner": {
-    "n": 8,
-    "w": 1,
-    "l": 7,
+    "n": 10,
+    "w": 2,
+    "l": 8,
     "p": 0,
-    "risked": 13.0,
-    "pl": -6.7
+    "risked": 15.0,
+    "pl": -6.72
    },
    "Odds: short dog (+100 to +199)": {
     "n": 9,
@@ -4261,12 +4269,12 @@
     "pl": -2.44
    },
    "Signal: form edge (bo3.gg)": {
-    "n": 21,
-    "w": 3,
-    "l": 18,
+    "n": 23,
+    "w": 4,
+    "l": 19,
     "p": 0,
-    "risked": 32.5,
-    "pl": -14.64
+    "risked": 34.5,
+    "pl": -14.793
    },
    "Odds: dog (+200 to +399)": {
     "n": 9,
@@ -4293,12 +4301,12 @@
     "pl": -6.0
    },
    "Odds: fav (-149 to -101)": {
-    "n": 8,
-    "w": 1,
+    "n": 10,
+    "w": 3,
     "l": 7,
     "p": 0,
-    "risked": 10.5,
-    "pl": -7.636
+    "risked": 12.5,
+    "pl": -5.809
    },
    "Signal: record edge": {
     "n": 5,
@@ -4341,12 +4349,12 @@
     "pl": -0.364
    },
    "Market: Map handicap": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 10.5,
-    "pl": 1.06
+    "risked": 11.5,
+    "pl": 1.907
    },
    "Market: Map winner": {
     "n": 2,
@@ -4365,12 +4373,12 @@
     "pl": -6.182
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 5.5,
-    "pl": -5.5
+    "risked": 6.5,
+    "pl": -6.5
    },
    "Market: Map round handicap": {
     "n": 4,
@@ -4437,15 +4445,132 @@
     "pl": -1.379
    },
    "Signal: no strong signal": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.379
+    "risked": 4.0,
+    "pl": -0.399
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Patch notes: Graded 3: 2-1-0, +0.83u. Trusting team form (bo3.gg ranks + last 10 series) more now (weight +0.203 -> +0.213). Cold spot: League: CS2 (6-21, -15.2u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.83,
+      "picks": [
+       {
+        "pick": "Magic ML",
+        "price": -102,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.98,
+        "final": "Fnatic 1-2 Magic"
+       },
+       {
+        "pick": "ABT Esports ML",
+        "price": 860,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "SAW 2-0 ABT Esports"
+       },
+       {
+        "pick": "STATE -1.5 maps",
+        "price": -118,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.85,
+        "final": "STATE 2-0 Balkan Outlaws"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team form (bo3.gg ranks + last 10 series)",
+      "old": 0.2026,
+      "new": 0.2131,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.1832,
+      "new": -0.1884,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1852,
+      "new": -0.1896,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.4,
+      "before": 0.863,
+      "after": 0.961
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 7,
+      "p": 0,
+      "pl": -5.81,
+      "before": 0.607,
+      "after": 0.684
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Map handicap",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": 1.91,
+      "before": 1.078,
+      "after": 1.139
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Match winner",
+      "w": 2,
+      "l": 8,
+      "p": 0,
+      "pl": -6.72,
+      "before": 0.651,
+      "after": 0.672
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 6,
+      "l": 21,
+      "pl": -15.19
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Patch notes: Graded 1: 1-0-0, +1.82u. Cold spot: League: CS2 (4-20, -16.0u). Sizing it down.",
@@ -5796,7 +5921,7 @@
     ]
    }
   ],
-  "graded": 34,
+  "graded": 37,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -5878,27 +6003,27 @@
    {
     "date": "2026-12-17",
     "w": {
-     "move": 0.0122,
-     "rec": 0.20255,
-     "dog": -0.18515,
-     "home": -0.06222,
-     "over": -0.02567,
-     "long": -0.18324
+     "move": 0.01217,
+     "rec": 0.2131,
+     "dog": -0.18958,
+     "home": -0.06201,
+     "over": -0.02552,
+     "long": -0.18836
     }
    }
   ]
  },
- "updated": "2026-12-17T10:03:36.452219+00:00",
+ "updated": "2026-12-17T19:39:49.710974+00:00",
  "summary": {
-  "wins": 8,
-  "losses": 35,
+  "wins": 10,
+  "losses": 36,
   "pushes": 0,
-  "voids": 3,
-  "pending": 5,
-  "units": -33.7,
-  "risked": 67.5,
-  "roi": -0.4993,
-  "win_pct": 0.186
+  "voids": 4,
+  "pending": 1,
+  "units": -32.87,
+  "risked": 70.5,
+  "roi": -0.4662,
+  "win_pct": 0.2174
  },
  "preseason": [],
  "season_start": "2026-12-07"

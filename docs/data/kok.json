@@ -2624,15 +2624,17 @@
    "id": "kok-2026-12-16-401911514-ML-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Kok Bot has spoken. Underdog energy is my whole personality. Kalshi has Radford Highlanders ML +159 (38.6% implied, 36.4% no-vig). Records say Radford Highlanders is undervalued by ~4.2%. My number: 39.3% to cash, EV +1.7% per unit. Memory: ML plays are 9-19-0, -9.7u (sizing x0.42). Serve."
+   "reasoning": "Kok Bot has spoken. Underdog energy is my whole personality. Kalshi has Radford Highlanders ML +159 (38.6% implied, 36.4% no-vig). Records say Radford Highlanders is undervalued by ~4.2%. My number: 39.3% to cash, EV +1.7% per unit. Memory: ML plays are 9-19-0, -9.7u (sizing x0.42). Serve.",
+   "final": "Radford Highlanders 51, Chattanooga Mocs 53",
+   "graded_at": "2026-12-17T04:13:21.661590+00:00"
   },
   {
    "event_id": "401918946",
@@ -2738,15 +2740,17 @@
    "id": "kok-2026-12-16-401919329-ML-away",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.14,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Columbia Lions ML +114 (46.7% implied, 43.5% no-vig). Records say Columbia Lions is undervalued by ~6.5%. My number: 47.0% to cash, EV +0.7% per unit. Memory: ML plays are 9-19-0, -9.7u (sizing x0.45). Serve."
+   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Columbia Lions ML +114 (46.7% implied, 43.5% no-vig). Records say Columbia Lions is undervalued by ~6.5%. My number: 47.0% to cash, EV +0.7% per unit. Memory: ML plays are 9-19-0, -9.7u (sizing x0.45). Serve.",
+   "final": "Columbia Lions 85, Fairfield Stags 84",
+   "graded_at": "2026-12-17T04:13:21.661590+00:00"
   },
   {
    "event_id": "401911499",
@@ -2873,12 +2877,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.43784,
-   "rec": 0.17459,
-   "dog": -0.05423,
-   "home": -0.13265,
-   "over": 0.0606,
-   "long": 0.07157
+   "move": -0.43786,
+   "rec": 0.18098,
+   "dog": -0.04453,
+   "home": -0.14171,
+   "over": 0.06064,
+   "long": 0.07163
   },
   "segments": {
    "League: NCAAB": {
@@ -2890,20 +2894,20 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 28,
-    "w": 9,
-    "l": 19,
+    "n": 30,
+    "w": 10,
+    "l": 20,
     "p": 0,
-    "risked": 36.5,
-    "pl": -9.655
+    "risked": 38.5,
+    "pl": -9.515
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 14,
-    "w": 5,
-    "l": 9,
+    "n": 16,
+    "w": 6,
+    "l": 10,
     "p": 0,
-    "risked": 16.0,
-    "pl": -0.39
+    "risked": 18.0,
+    "pl": -0.25
    },
    "Signal: fade (line moved against)": {
     "n": 10,
@@ -2930,20 +2934,20 @@
     "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 27,
-    "w": 8,
+    "n": 28,
+    "w": 9,
     "l": 19,
     "p": 0,
-    "risked": 30.5,
-    "pl": -8.239
+    "risked": 31.5,
+    "pl": -7.099
    },
    "League: NCAAW": {
-    "n": 38,
-    "w": 14,
-    "l": 24,
+    "n": 40,
+    "w": 15,
+    "l": 25,
     "p": 0,
-    "risked": 40.0,
-    "pl": -5.894
+    "risked": 42.0,
+    "pl": -5.754
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -2970,12 +2974,12 @@
     "pl": -2.574
    },
    "Signal: no strong signal": {
-    "n": 9,
+    "n": 10,
     "w": 3,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 9.5,
-    "pl": -3.382
+    "risked": 10.5,
+    "pl": -4.382
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -3035,6 +3039,95 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Dear diary: Graded 2: 1-1-0, +0.14u. Trusting underdogs more now (weight -0.054 -> -0.045). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.14,
+      "picks": [
+       {
+        "pick": "Radford Highlanders ML",
+        "price": 159,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Radford Highlanders 51, Chattanooga Mocs 53"
+       },
+       {
+        "pick": "Columbia Lions ML",
+        "price": 114,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.14,
+        "final": "Columbia Lions 85, Fairfield Stags 84"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0542,
+      "new": -0.0445,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1326,
+      "new": -0.1417,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1746,
+      "new": 0.181,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 3,
+      "l": 7,
+      "p": 0,
+      "pl": -4.38,
+      "before": 0.777,
+      "after": 0.732
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 9,
+      "l": 19,
+      "p": 0,
+      "pl": -7.1,
+      "before": 0.733,
+      "after": 0.77
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 9,
+      "pl": -9.74
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Dear diary: Graded 2: 1-1-0, -0.14u. Trusting team records less now (weight +0.210 -> +0.175). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
@@ -4525,7 +4618,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 46,
+  "graded": 48,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -4607,27 +4700,27 @@
    {
     "date": "2026-12-16",
     "w": {
-     "move": -0.43784,
-     "rec": 0.17459,
-     "dog": -0.05423,
-     "home": -0.13265,
-     "over": 0.0606,
-     "long": 0.07157
+     "move": -0.43786,
+     "rec": 0.18098,
+     "dog": -0.04453,
+     "home": -0.14171,
+     "over": 0.06064,
+     "long": 0.07163
     }
    }
   ]
  },
- "updated": "2026-12-16T22:34:43.144302+00:00",
+ "updated": "2026-12-17T04:13:21.661590+00:00",
  "summary": {
-  "wins": 16,
-  "losses": 29,
+  "wins": 17,
+  "losses": 30,
   "pushes": 0,
   "voids": 1,
-  "pending": 3,
-  "units": -9.68,
-  "risked": 47.5,
-  "roi": -0.2038,
-  "win_pct": 0.3556
+  "pending": 1,
+  "units": -9.54,
+  "risked": 49.5,
+  "roi": -0.1927,
+  "win_pct": 0.3617
  },
  "preseason": [
   {

@@ -3705,7 +3705,7 @@
    "id": "marty-2026-12-16-duel-2744073330825936930-MAP_RHCP-home",
    "date": "2026-12-16",
    "made_at": "2026-12-16T07:32:19.178601+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: CS2",
@@ -3713,7 +3713,9 @@
     "Odds: fav (-149 to -101)",
     "Signal: form edge (bo3.gg)"
    ],
-   "reasoning": "Respectfully, the model has spoken. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -4.5 rounds (Map 3) -105 (Map round handicap, 51.2% implied, 48.6% no-vig). bo3.gg: Voca (#65, 9-1 last 10, maps 20-4) vs Chicken Coop (#220, 5-5 last 10, maps 11-12). Ranks and form make this side better than the price by ~8.6%. My number: 50.1% to cash, EV -2.3% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. If it misses I'm blaming 128-tick."
+   "reasoning": "Respectfully, the model has spoken. The form numbers and the price don't agree. When that happens, I side with the numbers. Duel has Team Voca -4.5 rounds (Map 3) -105 (Map round handicap, 51.2% implied, 48.6% no-vig). bo3.gg: Voca (#65, 9-1 last 10, maps 20-4) vs Chicken Coop (#220, 5-5 last 10, maps 11-12). Ranks and form make this side better than the price by ~8.6%. My number: 50.1% to cash, EV -2.3% per unit. Memory: CS2 plays are 4-17-0, -13.0u (sizing x0.35). Thin board: no real edge, this is the daily-minimum play, kept small. If it misses I'm blaming 128-tick.",
+   "final": "Team Voca 2-0 Chicken Coop; map 3 not played",
+   "graded_at": "2026-12-17T04:13:21.661590+00:00"
   },
   {
    "event_id": "h2h-2026-12-16",
@@ -4013,6 +4015,28 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-16",
+    "text": "Patch notes: Graded 0: 0-0-0, +0.00u. Cold spot: League: CS2 (4-20, -16.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "pl": 0,
+      "picks": []
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 4,
+      "l": 20,
+      "pl": -16.02
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "text": "Patch notes: Graded 3: 0-3-0, -3.00u. Trusting underdogs less now (weight -0.160 -> -0.185). Cold spot: League: CS2 (4-20, -16.0u). Sizing it down.",
@@ -5371,13 +5395,13 @@
    }
   ]
  },
- "updated": "2026-12-16T22:34:43.144302+00:00",
+ "updated": "2026-12-17T04:13:21.661590+00:00",
  "summary": {
   "wins": 7,
   "losses": 35,
   "pushes": 0,
-  "voids": 2,
-  "pending": 2,
+  "voids": 3,
+  "pending": 1,
   "units": -35.52,
   "risked": 65.5,
   "roi": -0.5423,

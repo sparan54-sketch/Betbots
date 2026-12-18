@@ -1184,6 +1184,416 @@
    "reasoning": "Pull up a r-rocker, y'all. Long odds, b-big dreams. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. DraftKings has Nicholls Colonels ML +365 (21.5% implied, 20.7% no-vig). Records say Nicholls Colonels is undervalued by ~5.5%. My number: 24.9% to cash, EV +15.6% per unit. Memory: dog (+200 to +399) plays are 3-2-0, +14.2u (sizing x1.60). See y'all at high noon.",
    "final": "Nicholls Colonels 61, Houston Christian Huskies 85",
    "graded_at": "2026-12-18T04:53:57.217669+00:00"
+  },
+  {
+   "event_id": "401909714",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T00:00Z",
+   "matchup": "Georgia State Panthers @ Pittsburgh Panthers",
+   "market": "ML",
+   "side": "away",
+   "team": "Georgia State Panthers",
+   "pick": "Georgia State Panthers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 1500,
+   "open_price": 1720,
+   "implied": 0.0625,
+   "fair": 0.0599,
+   "prob": 0.078,
+   "ev": 0.2473,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.06557982235766126,
+    "rec": 0.8685789297949689,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": -0.05,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-18T12:49:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "high noon",
+   "public": {
+    "tickets": 1,
+    "money": 0,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-18T12:49:30+00:00",
+    "other": {
+     "tickets": 99,
+     "money": 100
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 100
+    }
+   },
+   "id": "gunnin-2026-12-18-401909714-ML-away",
+   "date": "2026-12-18",
+   "made_at": "2026-12-18T12:49:26.588413+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: High Noon (+500 or longer)",
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "Saddle up, d-darlin'. It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it. 100% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Georgia State Panthers ML +1500 (6.2% implied, 6.0% no-vig). Records say Georgia State Panthers is undervalued by ~17.4%. My number: 7.8% to cash, EV +24.7% per unit. Memory: moonshot (+1001 and up) plays are 1-2-0, +10.4u (sizing x1.60). Now if y'all'll excuse me, there's b-boots at the mall need shinin'. Story: 100% of the money is on the other side (Action Network)."
+  },
+  {
+   "event_id": "401891810",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-18T18:00Z",
+   "matchup": "Chicago Blackhawks @ Ottawa Senators",
+   "market": "ML",
+   "side": "away",
+   "team": "Chicago Blackhawks",
+   "pick": "Chicago Blackhawks ML",
+   "line": 0,
+   "open_line": null,
+   "price": 280,
+   "open_price": 280,
+   "implied": 0.2632,
+   "fair": 0.2516,
+   "prob": 0.3113,
+   "ev": 0.1831,
+   "units": 3.0,
+   "signal": "they're due",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.13610586235744626,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.05,
+    "due": 1.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-18T12:49:47+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 6,
+    "money": 5,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-18T12:49:47+00:00",
+    "other": {
+     "tickets": 94,
+     "money": 95
+    }
+   },
+   "story": {
+    "due": 6,
+    "obvious": {
+     "money": 95
+    }
+   },
+   "id": "gunnin-2026-12-18-401891810-ML-away",
+   "date": "2026-12-18",
+   "made_at": "2026-12-18T12:49:26.588413+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NHL",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: they're due"
+   ],
+   "reasoning": "Saddle up, d-darlin'. Chicago Blackhawks done lost 6 straight. Law of averages says they're D-D-DUE, sure as sunrise. 95% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Chicago Blackhawks ML +280 (26.3% implied, 25.2% no-vig). Records say Chicago Blackhawks is undervalued by ~2.7%. My number: 31.1% to cash, EV +18.3% per unit. Memory: dog (+200 to +399) plays are 3-6-0, +7.2u (sizing x1.60). Ride or die, p-partner. Story: Chicago Blackhawks have lost 6 straight (ESPN standings). Story: 95% of the money is on the other side (Action Network)."
+  },
+  {
+   "event_id": "401910134",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-19T01:00Z",
+   "matchup": "LA Clippers @ Miami Heat",
+   "market": "ML",
+   "side": "away",
+   "team": "LA Clippers",
+   "pick": "LA Clippers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 360,
+   "open_price": 392,
+   "implied": 0.2174,
+   "fair": 0.2086,
+   "prob": 0.2618,
+   "ev": 0.2045,
+   "units": 3.0,
+   "signal": "they're due",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.18703183404441492,
+    "rec": -0.13695165575591986,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.7,
+    "due": 1.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-18T12:49:47+00:00",
+   "books_checked": [
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 4,
+    "money": 3,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-18T12:49:47+00:00",
+    "other": {
+     "tickets": 96,
+     "money": 97
+    }
+   },
+   "story": {
+    "due": 5,
+    "obvious": {
+     "money": 97
+    }
+   },
+   "id": "gunnin-2026-12-18-401910134-ML-away",
+   "date": "2026-12-18",
+   "made_at": "2026-12-18T12:49:26.588413+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: they're due"
+   ],
+   "reasoning": "Saddle up, d-darlin'. LA Clippers done lost 5 straight. Law of averages says they're D-D-DUE, sure as sunrise. 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has LA Clippers ML +360 (21.7% implied, 20.9% no-vig). Opened +392; market has shifted 1.9% toward this side. Records say LA Clippers is overvalued by ~2.7%. My number: 26.2% to cash, EV +20.4% per unit. Memory: dog (+200 to +399) plays are 3-6-0, +7.2u (sizing x1.60). Y-yeehaw. Story: LA Clippers have lost 5 straight (ESPN standings). Story: 97% of the money is on the other side (Action Network)."
+  },
+  {
+   "event_id": "401920419",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T01:00Z",
+   "matchup": "High Point Panthers @ LSU Tigers",
+   "market": "ML",
+   "side": "away",
+   "team": "High Point Panthers",
+   "pick": "High Point Panthers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 270,
+   "open_price": 327,
+   "implied": 0.2703,
+   "fair": 0.2591,
+   "prob": 0.316,
+   "ev": 0.1693,
+   "units": 2.5,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.3291388127207698,
+    "rec": 0.8768684994367424,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.8,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-18T12:49:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 3,
+    "money": 4,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-18T12:49:30+00:00",
+    "other": {
+     "tickets": 97,
+     "money": 96
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 96
+    }
+   },
+   "id": "gunnin-2026-12-18-401920419-ML-away",
+   "date": "2026-12-18",
+   "made_at": "2026-12-18T12:49:26.588413+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*spits* L-listen here, sugar. 96% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. My good eye's color blind and the other one don't work at all, so I don't read jerseys. I read the s-s-story. bet365 NJ has High Point Panthers ML +270 (27.0% implied, 25.9% no-vig). Opened +327; market has shifted 3.3% toward this side. Records say High Point Panthers is undervalued by ~17.5%. My number: 31.6% to cash, EV +16.9% per unit. Memory: too obvious plays are 2-2-0, +15.7u (sizing x1.60). Ride or die, p-partner. Story: 96% of the money is on the other side (Action Network)."
+  },
+  {
+   "event_id": "401916294",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-18T22:30Z",
+   "matchup": "Missouri Tigers @ Indiana Hoosiers",
+   "market": "ML",
+   "side": "away",
+   "team": "Missouri Tigers",
+   "pick": "Missouri Tigers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 355,
+   "open_price": 322,
+   "implied": 0.2198,
+   "fair": 0.2111,
+   "prob": 0.2608,
+   "ev": 0.1865,
+   "units": 2.5,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.10818388835659803,
+    "rec": 0.3461098217426313,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": -0.05,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-18T12:49:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 4,
+    "money": 3,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-18T12:49:30+00:00",
+    "other": {
+     "tickets": 96,
+     "money": 97
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 97
+    }
+   },
+   "id": "gunnin-2026-12-18-401916294-ML-away",
+   "date": "2026-12-18",
+   "made_at": "2026-12-18T12:49:26.588413+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*spits* L-listen here, sugar. 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ has Missouri Tigers ML +355 (22.0% implied, 21.1% no-vig). Records say Missouri Tigers is undervalued by ~6.9%. My number: 26.1% to cash, EV +18.6% per unit. Memory: too obvious plays are 2-2-0, +15.7u (sizing x1.60). See y'all at high noon. Story: 97% of the money is on the other side (Action Network)."
   }
  ],
  "brain": {
@@ -1928,14 +2338,14 @@
    }
   ]
  },
- "updated": "2026-12-18T04:53:57.217669+00:00",
+ "updated": "2026-12-18T12:49:26.588413+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 4,
   "losses": 12,
   "pushes": 0,
   "voids": 1,
-  "pending": 0,
+  "pending": 5,
   "units": 11.05,
   "risked": 25.5,
   "roi": 0.4333,

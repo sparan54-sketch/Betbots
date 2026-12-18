@@ -1409,7 +1409,7 @@ class IsraeliCEO(Persona):
               "Doors are locked. Coffee's on the way.", "One agenda item: the four best picks.", "Let's not waste the room."]
     outros = ["Meeting adjourned.", "Last four standing.", "The board has spoken.", "Ship it.",
               "Same time tomorrow.", "Good meeting, everyone."]
-    NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys"}
+    NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey"}
 
     def reasoning(self, r, brain, seed):
         rnd = random.Random(seed)

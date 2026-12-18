@@ -298,8 +298,6 @@
   .sumb.mk .row { border-top: 1px solid #c4d2e4; } .sumb.mk .row .p { color: #141b29; } .sumb.mk .row .o { color: #1f3a68; font-weight: 700; }
   .sumb.mk .tot { border-top: 2px solid #1f3a68; color: #3a4a62; } .sumb.mk .tot .pos { color: #1a7f37; } .sumb.mk .tot .neg { color: #b42318; }
   .sumb.mk .st.win { color: #1a7f37; } .sumb.mk .st.loss { color: #b42318; }
-  .t-lan .orders .gap { height: .8em; } .t-lan .orders .oh { color: #ffd21f; font-weight: 700; letter-spacing: .5px; }
-  .t-lan .orders { font: 13px/1.55 "JetBrains Mono", ui-monospace, monospace; background: #0d1015; border: 1px dashed #ffd21f; border-radius: 6px; padding: 12px; color: #e8ecf2; margin: 0; }
   .t-lan table.ss { width: 100%; border-collapse: collapse; font-size: 13px; }
   .t-lan table.ss th { text-align: left; color: #8b93a3; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; padding: 4px 6px; border-bottom: 1px solid #2c3340; }
   .t-lan table.ss td { padding: 6px; border-bottom: 1px solid #222833; vertical-align: top; }
@@ -1965,22 +1963,12 @@ function b2bTracker(m) {
       const won = side && e.result[side] > e.result[opp];
       return `<div class="log-row"><div><b>${esc(e.matchup)}</b><div class="sub">${esc(e.date)} · ${esc(e.league)} · ${e.result.away}–${e.result.home}</div></div>
         <div class="r"><span class="sub">${side ? `${esc(e.teams[side])} (B2B) ${won ? "won" : "lost"}` : "both on a B2B"}</span></div></div>`; }).join("")
-      : '<div class="empty">Tracking starts with his first card: every NBA and NHL team on the second night of a back-to-back gets logged, then graded.</div>'}
+      : `<div class="empty">${open ? "No graded back-to-back games yet." : "Tracking starts with his first card: every NBA and NHL team on the second night of a back-to-back gets logged, then graded."}</div>`}
     ${open ? `<div class="sub" style="margin-top:6px">${open} back-to-back game${open === 1 ? "" : "s"} waiting on a final.</div>` : ""}`;
 }
-// His Orders: one prompt line per rule or bullet, laid out with hanging indents so wrapped lines line up
-function ordersHtml(t) {
-  return t.split("\n").map(l => {
-    if (!l.trim()) return '<div class="gap"></div>';
-    const m = l.match(/^(\s*)(- |\d+\. )?/), ind = m[1].length, mk = m[2] || "", body = l.trim();
-    if (!mk && /^[A-Z][A-Z' -]{3,}(\(|$)/.test(body)) return `<div class="oh">${esc(body)}</div>`;
-    return `<div style="padding-left:${ind + mk.length}ch;text-indent:-${mk.length}ch">${esc(body)}</div>`;
-  }).join("");
-}
 function monkeySections(m) {
-  const orders = `<div class="card monkey"><h2>His Orders</h2><div class="orders">${ordersHtml((m && m.bot.prompt) || "")}</div></div>`;
   if (!m || !m.picks.length) return `<div class="card monkey"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Security. Took over the condemned LAN Party on Dec 17, 2026, and he's cleaning it up.</p>
-      <div class="empty">Fresh start: 0-0. His first card posts with the next scheduled run.</div></div>${m ? orders : ""}`;
+      <div class="empty">Fresh start: 0-0. His first card posts with the next scheduled run.</div></div>`;
   const s = m.summary, br = m.brain, card = latestCard(m), last10 = graded(m.picks).slice(-10);
   const note = (m.card_notes || {})[card.date];
   return `${monkeyBoard(card)}
@@ -1989,7 +1977,7 @@ function monkeySections(m) {
         ${card.picks.map(monkeyRow).join("")}${note ? note.map(n => `<div class="sub" style="margin-top:6px">${esc(n)}</div>`).join("") : ""}</div>
       <div class="card monkey"><h2>The Score Sheet · ${esc(dayLabel(card.date))}</h2>${scoreSheet(m, card.date)}</div>
     </div>
-    <div class="grid2"><div class="card monkey"><h2>Back-to-Back Tracker</h2>${b2bTracker(m)}</div>${orders}</div>
+    <div class="card monkey"><h2>Back-to-Back Tracker</h2>${b2bTracker(m)}</div>
     <div class="card monkey"><h2>Scoreboard</h2><div class="sbwrap"><table class="sb"><thead><tr><th>Player</th><th>W</th><th>L</th><th class="hide-m">P</th><th>Units</th><th>ROI</th><th class="hide-m">Streak</th><th>Last 10</th></tr></thead>
       <tbody><tr class="md"><td class="who"><b>${esc(m.bot.name)}</b><small>${esc(m.bot.nickname)}</small></td><td>${s.wins}</td><td>${s.losses}</td><td class="hide-m">${s.pushes}</td>
       <td class="${cls(s.units)}">${fmtU(s.units)}</td><td class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</td><td class="hide-m">${streak(m)}</td>

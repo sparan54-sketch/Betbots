@@ -39,8 +39,7 @@ def save(bot, st, data_dir, now):
         altlines.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname, "tagline": bot.tagline,
                  "style": bot.style + (altlines.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
-    if getattr(bot, "PROMPT", None):
-        st["bot"]["prompt"] = bot.PROMPT
+    # a bot's PROMPT stays private: it drives the bot's picks but is never written to the public data
     if bot.slug == "monkey":
         st["b2b_trend"] = {lg: monkey.b2b_trend(st, lg) for lg in monkey.B2B_LEAGUES}
     st.pop("_drops", None)

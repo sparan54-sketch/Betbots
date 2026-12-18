@@ -151,8 +151,8 @@ rules (1u-3u, -175 to +1000, verified prices, equal cards). His card is five pic
 ### Give Me Monkey Bot, "The Mall Cop" (tab: The LAN Party)
 
 The security guard cleaning up the condemned LAN Party (`betbots/monkey.py`, `GiveMeMonkey` in
-`betbots/personas.py`). His philosophy is written as a prompt, `GiveMeMonkey.PROMPT`, shown on his tab as
-**His Orders**, and the engine carries out each line of it:
+`betbots/personas.py`). His philosophy is written as a prompt, `GiveMeMonkey.PROMPT`. The prompt is kept private: it isn't
+shown on the dashboard or written to his data file, and no other bot reads it. The engine carries out its orders:
 
 1. **CS2 only when it's tier 1:** IEM, BLAST, ESL Pro League, PGL, the Majors and the other top international
    events. Challengers, qualifiers, academies, regional leagues and lower divisions are skipped.

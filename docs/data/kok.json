@@ -5,7 +5,7 @@
   "nickname": "Kok Bot",
   "tagline": "Loud, proud, and allergic to chalk. Women's college hoops specialist who hunts underdogs and fades the herd.",
   "style": "Women's college basketball specialist with a hockey habit. Every night: 5 women's college basketball picks plus 2 NHL player shots on goal over/unders. Whenever the New Jersey Devils play he rides with them on the moneyline (the -1.5 puck line if the moneyline is worse than -250), in place of one women's pick. He always posts 7: on a thin women's night he fills the gap with more shots props (then more women's picks, then NHL game lines, and only as a last resort another sport). Contrarian dog hunter: bets from -250 to +250, leans toward plus-money underdogs, fades steam to buy the inflated price, looks for dogs whose record beats the market's view, and presses the bet on a heater.",
-  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
   {
@@ -2915,15 +2915,17 @@
    "id": "kok-2026-12-17-401892948-ML-home",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.435,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: heavy fav (-250 to -176)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab your fan, it's getting hot. It's a Devils night, darling, and in this trailer we wear red and black. DraftKings has New Jersey Devils ML -230 (69.7% implied, 66.9% no-vig). Records say New Jersey Devils is undervalued by ~9.6%. My number: 65.7% to cash, EV -5.8% per unit. Memory: ML plays are 10-20-0, -9.5u (sizing x0.49). Put it on my tab."
+   "reasoning": "Grab your fan, it's getting hot. It's a Devils night, darling, and in this trailer we wear red and black. DraftKings has New Jersey Devils ML -230 (69.7% implied, 66.9% no-vig). Records say New Jersey Devils is undervalued by ~9.6%. My number: 65.7% to cash, EV -5.8% per unit. Memory: ML plays are 10-20-0, -9.5u (sizing x0.49). Put it on my tab.",
+   "final": "Toronto Maple Leafs 1, New Jersey Devils 2",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401918825",
@@ -2971,15 +2973,17 @@
    "id": "kok-2026-12-17-401918825-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Denver Pioneers +3.5 +129 (43.7% implied, 41.9% no-vig). Records say Denver Pioneers is undervalued by ~9.0%. My number: 45.8% to cash, EV +4.9% per unit. Memory: record edge plays are 9-19-0, -7.1u (sizing x0.46). Slay or lay, babe."
+   "reasoning": "Sweetie, I have NOTES. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Denver Pioneers +3.5 +129 (43.7% implied, 41.9% no-vig). Records say Denver Pioneers is undervalued by ~9.0%. My number: 45.8% to cash, EV +4.9% per unit. Memory: record edge plays are 9-19-0, -7.1u (sizing x0.46). Slay or lay, babe.",
+   "final": "Denver Pioneers 56, Kansas City Roos 80",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401913829",
@@ -3085,15 +3089,17 @@
    "id": "kok-2026-12-17-401920319-ML-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Northwestern State Lady Demons ML +114 (46.7% implied, 44.3% no-vig). My number: 47.0% to cash, EV +0.6% per unit. Memory: ML plays are 10-20-0, -9.5u (sizing x0.45). Put it on my tab."
+   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Northwestern State Lady Demons ML +114 (46.7% implied, 44.3% no-vig). My number: 47.0% to cash, EV +0.6% per unit. Memory: ML plays are 10-20-0, -9.5u (sizing x0.45). Put it on my tab.",
+   "final": "Northwestern State Lady Demons 52, SE Louisiana Lady Lions 60",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401892949",
@@ -3143,14 +3149,16 @@
    "id": "kok-2026-12-17-401892949-SHOTS-over",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.971,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Okay, gather 'round, darlings. Volume, darling. Novak doesn't do shy. BetOnline.ag has Tommy Novak Over 1.5 shots -103 (50.7% implied, 47.7% no-vig). My number: 49.2% to cash, EV -3.0% per unit. Memory: NHL player shots plays are 3-4-0, -1.8u (sizing x0.64). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses."
+   "reasoning": "Okay, gather 'round, darlings. Volume, darling. Novak doesn't do shy. BetOnline.ag has Tommy Novak Over 1.5 shots -103 (50.7% implied, 47.7% no-vig). My number: 49.2% to cash, EV -3.0% per unit. Memory: NHL player shots plays are 3-4-0, -1.8u (sizing x0.64). Thin board: no true edge here; this is the daily-minimum play, kept small. Kisses.",
+   "final": "Tommy Novak: 2 shots on goal",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   }
  ],
  "brain": {
@@ -3163,12 +3171,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.43787,
-   "rec": 0.16614,
-   "dog": -0.04433,
-   "home": -0.10957,
-   "over": 0.06066,
-   "long": 0.07166
+   "move": -0.4379,
+   "rec": 0.16274,
+   "dog": -0.09754,
+   "home": -0.03564,
+   "over": 0.06072,
+   "long": 0.07175
   },
   "segments": {
    "League: NCAAB": {
@@ -3180,20 +3188,20 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 30,
-    "w": 10,
-    "l": 20,
+    "n": 32,
+    "w": 11,
+    "l": 21,
     "p": 0,
-    "risked": 38.5,
-    "pl": -9.515
+    "risked": 40.5,
+    "pl": -10.08
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 16,
+    "n": 18,
     "w": 6,
-    "l": 10,
+    "l": 12,
     "p": 0,
-    "risked": 18.0,
-    "pl": -0.25
+    "risked": 20.0,
+    "pl": -2.25
    },
    "Signal: fade (line moved against)": {
     "n": 10,
@@ -3220,20 +3228,20 @@
     "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 29,
-    "w": 9,
-    "l": 20,
+    "n": 31,
+    "w": 10,
+    "l": 21,
     "p": 0,
-    "risked": 32.5,
-    "pl": -8.099
+    "risked": 34.5,
+    "pl": -8.664
    },
    "League: NCAAW": {
-    "n": 41,
+    "n": 43,
     "w": 15,
-    "l": 26,
+    "l": 28,
     "p": 0,
-    "risked": 43.0,
-    "pl": -6.754
+    "risked": 45.0,
+    "pl": -8.754
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -3244,12 +3252,12 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 16,
+    "n": 17,
     "w": 5,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 16.0,
-    "pl": -6.735
+    "risked": 17.0,
+    "pl": -7.735
    },
    "Odds: fav (-149 to -101)": {
     "n": 17,
@@ -3260,12 +3268,12 @@
     "pl": -3.574
    },
    "Signal: no strong signal": {
-    "n": 10,
+    "n": 11,
     "w": 3,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 10.5,
-    "pl": -4.382
+    "risked": 11.5,
+    "pl": -5.382
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -3284,47 +3292,182 @@
     "pl": -1.029
    },
    "Market: NHL player shots": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": -1.803
+    "risked": 8.5,
+    "pl": -0.832
    },
    "NHL shots: Over": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": -1.803
+    "risked": 8.5,
+    "pl": -0.832
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 7.5,
-    "pl": -1.803
+    "risked": 8.5,
+    "pl": -0.832
    },
    "Odds: heavy fav (-250 to -176)": {
+    "n": 3,
+    "w": 2,
+    "l": 1,
+    "p": 0,
+    "risked": 3.5,
+    "pl": 0.22
+   },
+   "League: NHL": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 2.5,
-    "pl": -0.215
-   },
-   "League: NHL": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.565
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Dear diary: Graded 4: 2-2-0, -0.59u. Trusting home teams more now (weight -0.110 -> -0.036). Cold spot: Market: ML (11-21, -10.1u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.59,
+      "picks": [
+       {
+        "pick": "New Jersey Devils ML",
+        "price": -230,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.43,
+        "final": "Toronto Maple Leafs 1, New Jersey Devils 2"
+       },
+       {
+        "pick": "Denver Pioneers +3.5",
+        "price": 129,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Denver Pioneers 56, Kansas City Roos 80"
+       },
+       {
+        "pick": "Northwestern State Lady Demons ML",
+        "price": 114,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Northwestern State Lady Demons 52, SE Louisiana Lady Lions 60"
+       },
+       {
+        "pick": "Tommy Novak Over 1.5 shots",
+        "price": -103,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.97,
+        "final": "Tommy Novak: 2 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1096,
+      "new": -0.0356,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0443,
+      "new": -0.0975,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1661,
+      "new": 0.1627,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 6,
+      "l": 12,
+      "p": 0,
+      "pl": -2.25,
+      "before": 0.987,
+      "after": 0.894
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots: Over",
+      "w": 4,
+      "l": 4,
+      "p": 0,
+      "pl": -0.83,
+      "before": 0.862,
+      "after": 0.937
+     },
+     {
+      "kind": "segment",
+      "key": "Market: NHL player shots",
+      "w": 4,
+      "l": 4,
+      "p": 0,
+      "pl": -0.83,
+      "before": 0.862,
+      "after": 0.937
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 4,
+      "p": 0,
+      "pl": -0.83,
+      "before": 0.862,
+      "after": 0.937
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.56,
+      "before": 0.884,
+      "after": 0.937
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 11,
+      "l": 21,
+      "pl": -10.08
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.142 -> -0.110). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
@@ -5056,7 +5199,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 49,
+  "graded": 52,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -5149,27 +5292,27 @@
    {
     "date": "2026-12-17",
     "w": {
-     "move": -0.43787,
-     "rec": 0.16614,
-     "dog": -0.04433,
-     "home": -0.10957,
-     "over": 0.06066,
-     "long": 0.07166
+     "move": -0.4379,
+     "rec": 0.16274,
+     "dog": -0.09754,
+     "home": -0.03564,
+     "over": 0.06072,
+     "long": 0.07175
     }
    }
   ]
  },
- "updated": "2026-12-17T23:29:55.490101+00:00",
+ "updated": "2026-12-18T04:53:57.217669+00:00",
  "summary": {
-  "wins": 18,
-  "losses": 31,
+  "wins": 20,
+  "losses": 33,
   "pushes": 0,
   "voids": 1,
-  "pending": 4,
-  "units": -9.56,
-  "risked": 51.5,
-  "roi": -0.1856,
-  "win_pct": 0.3673
+  "pending": 0,
+  "units": -10.15,
+  "risked": 55.5,
+  "roi": -0.1829,
+  "win_pct": 0.3774
  },
  "preseason": [
   {

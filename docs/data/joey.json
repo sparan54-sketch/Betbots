@@ -4,8 +4,8 @@
   "name": "Joey Chestnut Bot",
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
-  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt-line trial: each day his three best-ranked picks with a +200 alt line are moved to that alt line (same stake), and the original lines are tracked alongside until at least 20 have been graded.",
-  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player.",
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
   {
@@ -3969,22 +3969,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "Sit down, I'm only sayin' this once. Big money walked in and moved this line. When the big boys talk, I listen. bet365 NJ is dealin' San Francisco 49ers -10.5 -112. Implied 52.8%; take the vig out and it's 50.4%. Started life at +2.5 -110; 39.0% of movement toward this side since. Check the ledger: San Francisco 49ers is overvalued by ~3.3%. My number: 57.0% to cash, EV +7.8% per unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.55). Now get outta here."
    },
    "id": "joey-2026-12-17-401873124-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Sit down, I'm only sayin' this once. Big money walked in and moved this line. When the big boys talk, I listen. bet365 NJ is dealin' San Francisco 49ers -10.5 -112. Implied 52.8%; take the vig out and it's 50.4%. Started life at +2.5 -110; 39.0% of movement toward this side since. Check the ledger: San Francisco 49ers is overvalued by ~3.3%. My number: 57.0% to cash, EV +7.8% per unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.55). Now get outta here. Alt-line trial: moved off San Francisco 49ers -10.5 -112 (bet365 NJ) to San Francisco 49ers -17.5 +200 at DraftKings, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside."
+   "reasoning": "Sit down, I'm only sayin' this once. Big money walked in and moved this line. When the big boys talk, I listen. bet365 NJ is dealin' San Francisco 49ers -10.5 -112. Implied 52.8%; take the vig out and it's 50.4%. Started life at +2.5 -110; 39.0% of movement toward this side since. Check the ledger: San Francisco 49ers is overvalued by ~3.3%. My number: 57.0% to cash, EV +7.8% per unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.55). Now get outta here. Alt-line trial: moved off San Francisco 49ers -10.5 -112 (bet365 NJ) to San Francisco 49ers -17.5 +200 at DraftKings, the first alt line at +200 or better. Same 1.5u stake; the original line is tracked alongside.",
+   "final": "San Francisco 49ers 31, Los Angeles Chargers 21",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401906812",
@@ -4057,22 +4061,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "I got a guy who knows a guy. I seen this before. Heavy money shows up early, the number moves, we ride along. The number at DraftKings: Jackson State Tigers +27.5 -110, 52.4% implied, 50.1% fair. This thing opened +28.5 -104. Since then the market's moved 3.0% toward us. Check the ledger: Jackson State Tigers is undervalued by ~15.8%. Way I figure it: 56.6% to cash, EV +8.0% a unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.49). The envelope comes Monday."
    },
    "id": "joey-2026-12-17-401906812-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "I got a guy who knows a guy. I seen this before. Heavy money shows up early, the number moves, we ride along. The number at DraftKings: Jackson State Tigers +27.5 -110, 52.4% implied, 50.1% fair. This thing opened +28.5 -104. Since then the market's moved 3.0% toward us. Check the ledger: Jackson State Tigers is undervalued by ~15.8%. Way I figure it: 56.6% to cash, EV +8.0% a unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.49). The envelope comes Monday. Alt-line trial says we get greedy: Jackson State Tigers +27.5 -110 (DraftKings) becomes Jackson State Tigers +20.5 +200 at Bovada, the first alt line at +200 or better. Still 1.5u, and we track the original."
+   "reasoning": "I got a guy who knows a guy. I seen this before. Heavy money shows up early, the number moves, we ride along. The number at DraftKings: Jackson State Tigers +27.5 -110, 52.4% implied, 50.1% fair. This thing opened +28.5 -104. Since then the market's moved 3.0% toward us. Check the ledger: Jackson State Tigers is undervalued by ~15.8%. Way I figure it: 56.6% to cash, EV +8.0% a unit. Family history on steam (line moved our way) plays: 13-19-0, -12.0u (sizing x0.49). The envelope comes Monday. Alt-line trial says we get greedy: Jackson State Tigers +27.5 -110 (DraftKings) becomes Jackson State Tigers +20.5 +200 at Bovada, the first alt line at +200 or better. Still 1.5u, and we track the original.",
+   "final": "Jackson State Tigers 58, Oklahoma Sooners 100",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401910132",
@@ -4162,22 +4170,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.952
     },
     "why_original": "Listen to me. The line moved, and lines don't move by accident. Somebody knows something. Over at bet365 NJ: Atlanta Hawks +4.5 -105. That's 51.2% implied, 48.9% no-vig. Opening number was +7.5 -114. The money's pushed it 8.4% toward our side. Check the ledger: Atlanta Hawks is undervalued by ~7.6%. Bottom line: 55.2% to cash, EV +7.7% per unit. Memory: steam (line moved our way) plays are 13-19-0, -12.0u (sizing x0.47). Tell the boys."
    },
    "id": "joey-2026-12-17-401910132-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.25,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Listen to me. The line moved, and lines don't move by accident. Somebody knows something. Over at bet365 NJ: Atlanta Hawks +4.5 -105. That's 51.2% implied, 48.9% no-vig. Opening number was +7.5 -114. The money's pushed it 8.4% toward our side. Check the ledger: Atlanta Hawks is undervalued by ~7.6%. Bottom line: 55.2% to cash, EV +7.7% per unit. Memory: steam (line moved our way) plays are 13-19-0, -12.0u (sizing x0.47). Tell the boys. For the trial we moved off Atlanta Hawks +4.5 -105 (bet365 NJ) to Atlanta Hawks -3.5 +225 at BetRivers: first alt at +200 or better. Same 1u stake; the original stays on the books."
+   "reasoning": "Listen to me. The line moved, and lines don't move by accident. Somebody knows something. Over at bet365 NJ: Atlanta Hawks +4.5 -105. That's 51.2% implied, 48.9% no-vig. Opening number was +7.5 -114. The money's pushed it 8.4% toward our side. Check the ledger: Atlanta Hawks is undervalued by ~7.6%. Bottom line: 55.2% to cash, EV +7.7% per unit. Memory: steam (line moved our way) plays are 13-19-0, -12.0u (sizing x0.47). Tell the boys. For the trial we moved off Atlanta Hawks +4.5 -105 (bet365 NJ) to Atlanta Hawks -3.5 +225 at BetRivers: first alt at +200 or better. Same 1u stake; the original stays on the books.",
+   "final": "Atlanta Hawks 122, Denver Nuggets 115",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401921172",
@@ -4225,15 +4237,17 @@
    "id": "joey-2026-12-17-401921172-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Somebody get the door. The smart money already came through. We follow the money, we don't fight it. DraftKings is hangin' Cleveland State Vikings +22.5 at -114: 53.3% implied, 50.9% once you strip the juice. This thing opened +23.5 -106. Since then the market's moved 3.0% toward us. Win-loss books have Cleveland State Vikings undervalued by roughly 12.4%. I make it 56.9% to cash, EV +6.7% per unit. The ledger on steam (line moved our way) plays reads 13-19-0, -12.0u; sizing x0.49. That's business."
+   "reasoning": "Somebody get the door. The smart money already came through. We follow the money, we don't fight it. DraftKings is hangin' Cleveland State Vikings +22.5 at -114: 53.3% implied, 50.9% once you strip the juice. This thing opened +23.5 -106. Since then the market's moved 3.0% toward us. Win-loss books have Cleveland State Vikings undervalued by roughly 12.4%. I make it 56.9% to cash, EV +6.7% per unit. The ledger on steam (line moved our way) plays reads 13-19-0, -12.0u; sizing x0.49. That's business.",
+   "final": "Cleveland State Vikings 76, Oregon State Beavers 107",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401910131",
@@ -4292,14 +4306,16 @@
    "id": "joey-2026-12-17-401910131-PROP-over",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NBA assists",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "You didn't hear this from me. One player a day gets the family's trust. Today that's Gafford. Over at BetOnline.ag: Daniel Gafford Over 1.5 assists -175. That's 63.6% implied, 59.9% no-vig. Way I figure it: 59.7% to cash, EV -6.1% a unit. Player prop of the day: the likeliest to hit of the 145 player prop sides I priced today. Now get outta here."
+   "reasoning": "You didn't hear this from me. One player a day gets the family's trust. Today that's Gafford. Over at BetOnline.ag: Daniel Gafford Over 1.5 assists -175. That's 63.6% implied, 59.9% no-vig. Way I figure it: 59.7% to cash, EV -6.1% a unit. Player prop of the day: the likeliest to hit of the 145 player prop sides I priced today. Now get outta here.",
+   "final": "Daniel Gafford: 0 assists",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   }
  ],
  "brain": {
@@ -4312,45 +4328,45 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.22733,
-   "rec": 0.39392,
-   "dog": -0.23321,
-   "home": -0.01952,
-   "over": -0.00796,
+   "move": 0.16392,
+   "rec": 0.36204,
+   "dog": -0.23257,
+   "home": 0.05458,
+   "over": -0.00792,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 24,
+    "n": 26,
     "w": 13,
-    "l": 11,
+    "l": 13,
     "p": 0,
-    "risked": 31.5,
-    "pl": -1.754
+    "risked": 34.0,
+    "pl": -4.254
    },
    "Market: SPREAD": {
-    "n": 40,
-    "w": 18,
-    "l": 22,
+    "n": 44,
+    "w": 19,
+    "l": 25,
     "p": 0,
-    "risked": 54.5,
-    "pl": -8.3
+    "risked": 59.5,
+    "pl": -11.348
    },
    "Odds: fav (-149 to -101)": {
-    "n": 42,
-    "w": 21,
-    "l": 21,
+    "n": 46,
+    "w": 22,
+    "l": 24,
     "p": 0,
-    "risked": 55.5,
-    "pl": -4.958
+    "risked": 60.5,
+    "pl": -8.006
    },
    "Signal: steam (line moved our way)": {
-    "n": 32,
-    "w": 13,
-    "l": 19,
+    "n": 36,
+    "w": 14,
+    "l": 22,
     "p": 0,
-    "risked": 46.5,
-    "pl": -12.02
+    "risked": 51.5,
+    "pl": -15.068
    },
    "League: LALIGA": {
     "n": 1,
@@ -4369,20 +4385,20 @@
     "pl": -7.897
    },
    "League: NFL": {
-    "n": 7,
+    "n": 8,
     "w": 4,
-    "l": 3,
-    "p": 0,
-    "risked": 11.5,
-    "pl": 0.727
-   },
-   "League: NBA": {
-    "n": 7,
-    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 10.0,
-    "pl": -1.627
+    "risked": 13.0,
+    "pl": -0.773
+   },
+   "League: NBA": {
+    "n": 8,
+    "w": 4,
+    "l": 4,
+    "p": 0,
+    "risked": 11.0,
+    "pl": -0.675
    },
    "Market: ML": {
     "n": 8,
@@ -4449,12 +4465,12 @@
     "pl": 0.389
    },
    "Market: player props": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.39
+    "risked": 3.0,
+    "pl": -1.39
    },
    "Prop: NHL shots": {
     "n": 1,
@@ -4465,12 +4481,12 @@
     "pl": -1.0
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.39
+    "risked": 3.0,
+    "pl": -1.39
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -4487,9 +4503,167 @@
     "p": 0,
     "risked": 1.0,
     "pl": 0.61
+   },
+   "Prop: NBA assists": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Note to the family: Graded 5: 1-4-0, -2.75u. Trusting home teams more now (weight -0.020 -> +0.055). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -2.75,
+      "picks": [
+       {
+        "pick": "San Francisco 49ers -17.5",
+        "price": 200,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "San Francisco 49ers 31, Los Angeles Chargers 21"
+       },
+       {
+        "pick": "Jackson State Tigers +20.5",
+        "price": 200,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Jackson State Tigers 58, Oklahoma Sooners 100"
+       },
+       {
+        "pick": "Atlanta Hawks -3.5",
+        "price": 225,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.25,
+        "final": "Atlanta Hawks 122, Denver Nuggets 115"
+       },
+       {
+        "pick": "Cleveland State Vikings +22.5",
+        "price": -114,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Cleveland State Vikings 76, Oregon State Beavers 107"
+       },
+       {
+        "pick": "Daniel Gafford Over 1.5 assists",
+        "price": -175,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Daniel Gafford: 0 assists"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0195,
+      "new": 0.0546,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2273,
+      "new": 0.1639,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3939,
+      "new": 0.362,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA assists",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 4,
+      "l": 4,
+      "p": 0,
+      "pl": -0.77,
+      "before": 1.051,
+      "after": 0.952
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.39,
+      "before": 0.956,
+      "after": 0.862
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.39,
+      "before": 0.956,
+      "after": 0.862
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 13,
+      "l": 13,
+      "p": 0,
+      "pl": -4.25,
+      "before": 0.938,
+      "after": 0.862
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 6,
+      "l": 3,
+      "pl": 2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Note to the family: Graded 1: 0-1-0, -2.00u. Trusting home teams less now (weight +0.007 -> -0.020). Cold spot: Signal: steam (line moved our way) (13-19, -12.0u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
@@ -6152,7 +6326,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 54,
+  "graded": 58,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -6245,27 +6419,27 @@
    {
     "date": "2026-12-17",
     "w": {
-     "move": 0.22733,
-     "rec": 0.39392,
-     "dog": -0.23321,
-     "home": -0.01952,
-     "over": -0.00796,
+     "move": 0.16392,
+     "rec": 0.36204,
+     "dog": -0.23257,
+     "home": 0.05458,
+     "over": -0.00792,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-17T23:29:55.490101+00:00",
+ "updated": "2026-12-18T04:53:57.217669+00:00",
  "summary": {
-  "wins": 18,
-  "losses": 31,
+  "wins": 19,
+  "losses": 35,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -17.32,
-  "risked": 63.0,
-  "roi": -0.2749,
-  "win_pct": 0.3673
+  "pending": 0,
+  "units": -20.07,
+  "risked": 69.0,
+  "roi": -0.2909,
+  "win_pct": 0.3519
  },
  "preseason": [
   {
@@ -6702,21 +6876,21 @@
  ],
  "season_start": "2026-12-07",
  "alt_trial": {
-  "status": "active",
+  "status": "ended",
   "target": 20,
   "skipped": [],
-  "graded": 19,
+  "graded": 22,
   "alt": {
-   "w": 5,
-   "l": 14,
+   "w": 6,
+   "l": 16,
    "p": 0,
-   "units": -10.32
+   "units": -11.07
   },
   "original": {
-   "w": 9,
-   "l": 10,
+   "w": 10,
+   "l": 12,
    "p": 0,
-   "units": -6.094
+   "units": -8.142
   },
   "series": [
    {
@@ -6832,10 +7006,30 @@
     "date": "2026-12-16",
     "alt": -10.32,
     "original": -6.094
+   },
+   {
+    "id": "joey-2026-12-17-401873124-SPREAD-away",
+    "date": "2026-12-17",
+    "alt": -11.82,
+    "original": -7.594
+   },
+   {
+    "id": "joey-2026-12-17-401906812-SPREAD-away",
+    "date": "2026-12-17",
+    "alt": -13.32,
+    "original": -9.094
+   },
+   {
+    "id": "joey-2026-12-17-401910132-SPREAD-away",
+    "date": "2026-12-17",
+    "alt": -11.07,
+    "original": -8.142
    }
   ],
-  "pending": 3,
-  "started": "2026-12-08"
+  "pending": 0,
+  "started": "2026-12-08",
+  "ended_on": "2026-12-17",
+  "ended_why": "After 22 graded alt picks the original lines were ahead: -8.14u vs -11.07u."
  },
  "card_notes": {
   "2026-12-15": [

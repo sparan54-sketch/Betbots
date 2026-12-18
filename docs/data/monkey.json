@@ -82,8 +82,8 @@
    "id": "monkey-2026-12-17-401910132-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T23:56:11.195571+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.818,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -91,7 +91,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Atlanta Hawks 114.8, Denver Nuggets 115.5, so this covers by +3.8 (62% to cover by my numbers). bet365 NJ has Atlanta Hawks +4.5 -110 (52.4% implied, 50.0% no-vig). Opened +7.5 -114; market has shifted 8.4% toward this side. Records say Atlanta Hawks is undervalued by ~6.7%. My number: 52.1% to cash, EV -0.6% per unit. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.32 typical margins."
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Atlanta Hawks 114.8, Denver Nuggets 115.5, so this covers by +3.8 (62% to cover by my numbers). bet365 NJ has Atlanta Hawks +4.5 -110 (52.4% implied, 50.0% no-vig). Opened +7.5 -114; market has shifted 8.4% toward this side. Records say Atlanta Hawks is undervalued by ~6.7%. My number: 52.1% to cash, EV -0.6% per unit. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.32 typical margins.",
+   "final": "Atlanta Hawks 122, Denver Nuggets 115",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401873124",
@@ -166,15 +168,17 @@
    "id": "monkey-2026-12-17-401873124-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T23:56:11.195571+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.877,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Score Sheet: San Francisco 49ers 30.8, Los Angeles Chargers 17.7, so this covers by +3.6 (60% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. bet365 NJ has San Francisco 49ers -9.5 -114 (53.3% implied, 50.9% no-vig). Opened +2.5 -110; market has shifted 37.5% toward this side. Records say San Francisco 49ers is overvalued by ~2.4%. My number: 53.4% to cash, EV +0.3% per unit. Keep it moving, folks. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.27 typical margins."
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Score Sheet: San Francisco 49ers 30.8, Los Angeles Chargers 17.7, so this covers by +3.6 (60% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. bet365 NJ has San Francisco 49ers -9.5 -114 (53.3% implied, 50.9% no-vig). Opened +2.5 -110; market has shifted 37.5% toward this side. Records say San Francisco 49ers is overvalued by ~2.4%. My number: 53.4% to cash, EV +0.3% per unit. Keep it moving, folks. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.27 typical margins.",
+   "final": "San Francisco 49ers 31, Los Angeles Chargers 21",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401915988",
@@ -316,15 +320,17 @@
    "id": "monkey-2026-12-17-401906812-SPREAD-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T23:56:11.195571+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Radio check. Copy. Here's the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. bet365 NJ has Jackson State Tigers +24.5 -105 (51.2% implied, 48.9% no-vig). Opened +28.5 -104; market has shifted 12.0% toward this side. Records say Jackson State Tigers is undervalued by ~15.5%. My number: 50.8% to cash, EV -0.7% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Keep it moving, folks."
+   "reasoning": "Radio check. Copy. Here's the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. bet365 NJ has Jackson State Tigers +24.5 -105 (51.2% implied, 48.9% no-vig). Opened +28.5 -104; market has shifted 12.0% toward this side. Records say Jackson State Tigers is undervalued by ~15.5%. My number: 50.8% to cash, EV -0.7% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Keep it moving, folks.",
+   "final": "Jackson State Tigers 58, Oklahoma Sooners 100",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   },
   {
    "event_id": "401918825",
@@ -374,15 +380,17 @@
    "id": "monkey-2026-12-17-401918825-ML-away",
    "date": "2026-12-17",
    "made_at": "2026-12-17T23:56:11.195571+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Mall's quiet, board's not.  Kalshi has Denver Pioneers ML +240 (29.4% implied, 28.6% no-vig). Records say Denver Pioneers is undervalued by ~11.5%. My number: 29.1% to cash, EV -1.1% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Report filed."
+   "reasoning": "Mall's quiet, board's not.  Kalshi has Denver Pioneers ML +240 (29.4% implied, 28.6% no-vig). Records say Denver Pioneers is undervalued by ~11.5%. My number: 29.1% to cash, EV -1.1% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Report filed.",
+   "final": "Denver Pioneers 56, Kansas City Roos 80",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   }
  ],
  "brain": {
@@ -397,19 +405,263 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.04,
-   "rec": 0.04,
-   "dog": 0.0,
-   "home": 0.0,
+   "move": 0.08121,
+   "rec": 0.0111,
+   "dog": -0.01739,
+   "home": -0.00663,
    "over": 0.0,
    "long": 0.0,
-   "proj": 0.12,
+   "proj": 0.13636,
    "rest": 0.06
   },
-  "segments": {},
-  "lessons": [],
-  "graded": 0,
-  "weight_history": []
+  "segments": {
+   "League: NCAAW": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Market: ML": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Odds: dog (+200 to +399)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Rest: no back-to-back": {
+    "n": 4,
+    "w": 2,
+    "l": 2,
+    "p": 0,
+    "risked": 5.0,
+    "pl": 0.695
+   },
+   "League: NFL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.877
+   },
+   "Market: SPREAD": {
+    "n": 3,
+    "w": 2,
+    "l": 1,
+    "p": 0,
+    "risked": 4.0,
+    "pl": 1.695
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 3,
+    "w": 2,
+    "l": 1,
+    "p": 0,
+    "risked": 4.0,
+    "pl": 1.695
+   },
+   "Play: The Lock": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 1.818
+   },
+   "League: NBA": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 1.818
+   },
+   "League: NCAAB": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   }
+  },
+  "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Incident report: Graded 4: 2-2-0, +0.70u. Trusting line movement more now (weight +0.040 -> +0.081).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 0.7,
+      "picks": [
+       {
+        "pick": "Atlanta Hawks +4.5",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Atlanta Hawks 122, Denver Nuggets 115"
+       },
+       {
+        "pick": "San Francisco 49ers -9.5",
+        "price": -114,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.88,
+        "final": "San Francisco 49ers 31, Los Angeles Chargers 21"
+       },
+       {
+        "pick": "Jackson State Tigers +24.5",
+        "price": -105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Jackson State Tigers 58, Oklahoma Sooners 100"
+       },
+       {
+        "pick": "Denver Pioneers ML",
+        "price": 240,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Denver Pioneers 56, Kansas City Roos 80"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.04,
+      "new": 0.0812,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.04,
+      "new": 0.0111,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0,
+      "new": -0.0174,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.12,
+      "new": 0.1364,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0,
+      "new": -0.0066,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.82,
+      "before": 1.0,
+      "after": 1.231
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.82,
+      "before": 1.0,
+      "after": 1.231
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.7,
+      "before": 1.0,
+      "after": 1.185
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.7,
+      "before": 1.0,
+      "after": 1.185
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     }
+    ]
+   }
+  ],
+  "graded": 4,
+  "weight_history": [
+   {
+    "date": "2026-12-17",
+    "w": {
+     "move": 0.08121,
+     "rec": 0.0111,
+     "dog": -0.01739,
+     "home": -0.00663,
+     "over": 0.0,
+     "long": 0.0,
+     "proj": 0.13636,
+     "rest": 0.06
+    }
+   }
+  ]
  },
  "b2b_trend": {
   "NBA": {
@@ -435,18 +687,18 @@
    ]
   }
  },
- "updated": "2026-12-17T23:56:11.195571+00:00",
+ "updated": "2026-12-18T04:53:57.217669+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 0,
-  "losses": 0,
+  "wins": 2,
+  "losses": 2,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "pending": 1,
+  "units": 0.7,
+  "risked": 5.0,
+  "roi": 0.14,
+  "win_pct": 0.5
  },
  "scoresheets": {
   "2026-12-17": [

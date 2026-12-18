@@ -5,7 +5,7 @@
   "nickname": "The Spreadsheet",
   "tagline": "Lives at the LAN. CS2 or bust. Trusts the spreadsheet, not the vibes.",
   "style": "Counter-Strike 2 specialist. Bets CS2 from Duel's board (match winners, map winners, map and round handicaps, map round totals). Every slot on his card except his Joey-vs-Kok call goes to CS2 first; he falls back to other sports only when there aren't enough verified CS2 plays. Prices every match against bo3.gg world ranks and the last 10 series of form, likes short dogs the numbers say are mispriced, and makes one fixed 2u call a day on whether Joey or Kok wins more units.",
-  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
+  "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
   {
@@ -4217,13 +4217,15 @@
    "id": "marty-2026-12-17-h2h-2026-12-17-H2H-kok",
    "date": "2026-12-17",
    "made_at": "2026-12-17T10:03:36.452219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.818,
    "segments": [
     "Market: Joey vs Kok",
     "Matchup: backed Kok"
    ],
-   "reasoning": "Spreadsheet's open, headset's on. Kok's card projects -0.00u (5 picks, 5u risked) vs Joey's +0.32u. Last 7 days: Joey -6.81u, Kok -6.29u; season ROI -27.5% vs -16.9%. My calls backing Kok: 2-2-0, -0.36u. Fixed house line: -110, 2u, no matter what. GG, go next."
+   "reasoning": "Spreadsheet's open, headset's on. Kok's card projects -0.00u (5 picks, 5u risked) vs Joey's +0.32u. Last 7 days: Joey -6.81u, Kok -6.29u; season ROI -27.5% vs -16.9%. My calls backing Kok: 2-2-0, -0.36u. Fixed house line: -110, 2u, no matter what. GG, go next.",
+   "final": "Joey -2.75u, Kok -1.59u",
+   "graded_at": "2026-12-18T04:53:57.217669+00:00"
   }
  ],
  "brain": {
@@ -4333,20 +4335,20 @@
     "pl": -2.5
    },
    "Market: Joey vs Kok": {
-    "n": 9,
-    "w": 3,
+    "n": 10,
+    "w": 4,
     "l": 6,
     "p": 0,
-    "risked": 18.0,
-    "pl": -6.546
+    "risked": 20.0,
+    "pl": -4.728
    },
    "Matchup: backed Kok": {
-    "n": 4,
-    "w": 2,
+    "n": 5,
+    "w": 3,
     "l": 2,
     "p": 0,
-    "risked": 8.0,
-    "pl": -0.364
+    "risked": 10.0,
+    "pl": 1.454
    },
    "Market: Map handicap": {
     "n": 7,
@@ -4454,6 +4456,57 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-17",
+    "text": "Patch notes: Graded 1: 1-0-0, +1.82u. Cold spot: League: CS2 (6-21, -15.2u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.82,
+      "picks": [
+       {
+        "pick": "Kok to win more units",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Joey -2.75u, Kok -1.59u"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Matchup: backed Kok",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 1.45,
+      "before": 0.971,
+      "after": 1.112
+     },
+     {
+      "kind": "segment",
+      "key": "Market: Joey vs Kok",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -4.73,
+      "before": 0.705,
+      "after": 0.789
+     },
+     {
+      "kind": "cold",
+      "key": "League: CS2",
+      "w": 6,
+      "l": 21,
+      "pl": -15.19
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Patch notes: Graded 3: 2-1-0, +0.83u. Trusting team form (bo3.gg ranks + last 10 series) more now (weight +0.203 -> +0.213). Cold spot: League: CS2 (6-21, -15.2u). Sizing it down.",
@@ -6013,17 +6066,17 @@
    }
   ]
  },
- "updated": "2026-12-17T23:29:55.490101+00:00",
+ "updated": "2026-12-18T04:53:57.217669+00:00",
  "summary": {
-  "wins": 10,
+  "wins": 11,
   "losses": 36,
   "pushes": 0,
   "voids": 4,
-  "pending": 1,
-  "units": -32.87,
-  "risked": 70.5,
-  "roi": -0.4662,
-  "win_pct": 0.2174
+  "pending": 0,
+  "units": -31.06,
+  "risked": 72.5,
+  "roi": -0.4284,
+  "win_pct": 0.234
  },
  "preseason": [],
  "season_start": "2026-12-07"

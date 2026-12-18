@@ -54,10 +54,14 @@ class Orders(unittest.TestCase):
         self.assertFalse(monkey.tier1_cs2({"league_name": "CS2 - European Pro League Series 11"}))
         self.assertFalse(monkey.tier1_cs2({"league_name": "CS2 - IEM Katowice 2027 Closed Qualifier"}))
 
-    def test_no_international_soccer_and_nothing_past_400(self):
+    def test_soccer_only_in_his_seven_leagues_and_nothing_past_400(self):
         fam = {"1": "soccer", "2": "soccer", "3": "basketball"}
         self.assertTrue(monkey.allowed({"event_id": "1", "league": "EPL", "league_name": "Premier League", "price": 150}, fam))
         self.assertFalse(monkey.allowed({"event_id": "2", "league": "WCQ", "league_name": "World Cup Qualifying", "price": 150}, fam))
+        for lg in ("EPL", "LALIGA", "LIGUE1", "MLS", "UCL", "SERIEA", "BUNDESLIGA"):
+            self.assertTrue(monkey.allowed({"event_id": "1", "league": lg, "league_name": lg, "price": 120}, fam), lg)
+        self.assertFalse(monkey.allowed({"event_id": "1", "league": "EREDIVISIE", "league_name": "Eredivisie", "price": 120}, fam))
+        self.assertFalse(monkey.allowed({"event_id": "1", "league": "UCL", "league_name": "UEFA Nations League", "price": 120}, fam))
         self.assertFalse(monkey.allowed({"event_id": "3", "league": "NBA", "league_name": "NBA", "price": 410}, fam))
         self.assertEqual(M.odds_range, (-175, 400))
 

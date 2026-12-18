@@ -2,7 +2,8 @@
 
 His orders, in short:
   1. CS2 only when it's tier-1 quality (the big international events: IEM, BLAST, ESL Pro League, PGL, the Majors...).
-  2. No international soccer (national teams); club soccer is fine.
+  2. Soccer only in seven leagues: Premier League, La Liga, Ligue 1, MLS, Champions League, Serie A, Bundesliga.
+     Every other league is out, and so is all international soccer (national teams).
   3. Nothing longer than +400 (his own ceiling, inside the house's -175 to +1000).
   4. Back-to-backs in the NBA and NHL: he tags every team playing the night after a game, tracks how those teams do
      (straight up and against the spread) and leans on what the trend says.
@@ -32,7 +33,7 @@ SHRINK = {"NFL": 4, "NBA": 10, "NHL": 12, "MLB": 25}             # games of leag
 B2B_PENALTY = {"NBA": 1.8, "NHL": 0.18}                          # margin lost by the team on the second night
 STANDINGS = "https://site.api.espn.com/apis/v2/sports/{path}/standings"
 
-CLUB_SOCCER = {"EPL", "LALIGA", "SERIEA", "BUNDESLIGA", "LIGUE1", "UCL", "MLS"}
+SOCCER_LEAGUES = {"EPL", "LALIGA", "LIGUE1", "MLS", "UCL", "SERIEA", "BUNDESLIGA"}   # the only soccer he bets
 INTL_WORDS = re.compile(r"world cup|qualif|nations league|friendl|euro 20|copa am|african cup|afcon|gold cup|"
                         r"international|fifa", re.I)
 TIER1 = re.compile(r"\b(IEM|Intel Extreme Masters|BLAST|ESL Pro League|PGL|Major|Perfect World|StarLadder|FISSURE|"
@@ -47,10 +48,11 @@ def tier1_cs2(c):
     return bool(TIER1.search(tour)) and not NOT_TIER1.search(tour)
 
 
-def international_soccer(c, family=None):
+def banned_soccer(c, family=None):
+    """True for any soccer he may not bet: a league outside his seven, or a national-team competition."""
     lg = c.get("league") or ""
-    if family == "soccer" or lg in CLUB_SOCCER:
-        return lg not in CLUB_SOCCER or bool(INTL_WORDS.search(c.get("league_name") or ""))
+    if family == "soccer" or lg in SOCCER_LEAGUES:
+        return lg not in SOCCER_LEAGUES or bool(INTL_WORDS.search(c.get("league_name") or ""))
     return False
 
 
@@ -59,7 +61,7 @@ def allowed(c, families):
         return False
     if c.get("league") == "CS2":
         return tier1_cs2(c)
-    return not international_soccer(c, families.get(c["event_id"]))
+    return not banned_soccer(c, families.get(c["event_id"]))
 
 
 # ---- team strength from points for / against -------------------------------------------------------------------

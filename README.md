@@ -156,8 +156,9 @@ shown on the dashboard or written to his data file, and no other bot reads it. T
 
 1. **CS2 only when it's tier 1:** IEM, BLAST, ESL Pro League, PGL, the Majors and the other top international
    events. Challengers, qualifiers, academies, regional leagues and lower divisions are skipped.
-2. **No international soccer:** World Cup, Nations League, qualifiers, friendlies and the continental cups for
-   national teams are dropped. Club soccer is fine.
+2. **Soccer only in seven leagues:** the English Premier League, Spanish La Liga, French Ligue 1, MLS, the UEFA
+   Champions League, Italian Serie A and the German Bundesliga. Every other league is dropped, and so is all
+   international soccer (World Cup, Nations League, qualifiers, friendlies, national-team cups).
 3. **Nothing longer than +400.** His range is -175 to +400 (the house range is -175 to +1000; his cap is stricter).
 4. **Back-to-backs in the NBA and NHL:** every team playing the second night in a row (from the previous ET day's
    scoreboard) is flagged, its projection takes a fatigue penalty, and the game goes in the **Back-to-Back Tracker**.

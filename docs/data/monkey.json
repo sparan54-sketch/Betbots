@@ -4,7 +4,7 @@
   "name": "Give Me Monkey Bot",
   "nickname": "The Mall Cop",
   "tagline": "Mall cop on a security scooter, cleaning up the condemned LAN Party. Projects every big-four score, locks the biggest cover, and watches the back-to-backs.",
-  "style": "Five to seven picks a day, -175 to +400 (nothing longer), 1u to 3u. His Score Sheet projects the final score of every NFL, NBA, NHL and MLB game from each team's points scored and allowed per game (ESPN standings), with home edge and a fatigue penalty for a team on a back-to-back; his Lock of the day is the side his projection has covering the line by the most (as a chance to cover, beyond what the price already implies, so sports on different scoring scales compare fairly). He flags every NBA and NHL team on the second night of a back-to-back and tracks how they do straight up and against the spread. CS2 only at tier-1 events; no international soccer. Starts fresh: his brain learns how much to trust the projections, the rest edge and the market from every graded pick.",
+  "style": "Five to seven picks a day, -175 to +400 (nothing longer), 1u to 3u. His Score Sheet projects the final score of every NFL, NBA, NHL and MLB game from each team's points scored and allowed per game (ESPN standings), with home edge and a fatigue penalty for a team on a back-to-back; his Lock of the day is the side his projection has covering the line by the most (as a chance to cover, beyond what the price already implies, so sports on different scoring scales compare fairly). He flags every NBA and NHL team on the second night of a back-to-back and tracks how they do straight up and against the spread. CS2 only at tier-1 events; soccer only in the Premier League, La Liga, Ligue 1, MLS, the Champions League, Serie A and the Bundesliga. Starts fresh: his brain learns how much to trust the projections, the rest edge and the market from every graded pick.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -1199,7 +1199,7 @@
    ]
   }
  },
- "updated": "2026-12-18T12:58:58.437942+00:00",
+ "updated": "2026-12-18T13:55:23.516135+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 2,

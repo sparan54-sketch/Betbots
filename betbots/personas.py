@@ -1262,8 +1262,10 @@ class GiveMeMonkey(Persona):
         "- No more than 3 picks from one league.\n"
         "\n"
         "OFF LIMITS\n"
-        "1. International soccer: national teams, World Cup, Nations League, qualifiers, friendlies. Club "
-        "soccer is allowed.\n"
+        "1. Soccer outside seven leagues. The only soccer you may bet is the English Premier League, Spanish "
+        "La Liga, French Ligue 1, MLS, the UEFA Champions League, Italian Serie A and the German Bundesliga. "
+        "Every other soccer league is off limits, and so is all international soccer: national teams, World "
+        "Cup, Nations League, qualifiers, friendlies.\n"
         "2. CS2 below tier 1. Bet CS2 only at the top international events: IEM, BLAST, ESL Pro League, PGL "
         "and the Majors. Skip challengers, qualifiers, academies, regional leagues and lower divisions. If "
         "there's no tier-1 match, there's no CS2 that day.\n"
@@ -1324,7 +1326,7 @@ class GiveMeMonkey(Persona):
              "side his projection has covering the line by the most (as a chance to cover, beyond what the price already "
              "implies, so sports on different scoring scales compare fairly). "
              "He flags every NBA and NHL team on the second night of a back-to-back and tracks how they do straight up "
-             "and against the spread. CS2 only at tier-1 events; no international soccer. Starts fresh: his brain "
+             "and against the spread. CS2 only at tier-1 events; soccer only in the Premier League, La Liga, Ligue 1, MLS, the Champions League, Serie A and the Bundesliga. Starts fresh: his brain "
              "learns how much to trust the projections, the rest edge and the market from every graded pick.")
     prior = {"move": 0.04, "rec": 0.04, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0, "proj": 0.12,
              "rest": 0.06}

@@ -375,12 +375,12 @@ def choose(bot, st, games, extra=None):
         for k, v in ed.items():
             drops[f"{tag}: {k}"] = drops.get(f"{tag}: {k}", 0) + v
     if bot.slug == "monkey" and not any(g.get("historical") for g in games):
-        # his orders: tier-1 CS2 only, no international soccer, nothing past +400; then the Score Sheet and the
+        # his orders: tier-1 CS2 only, soccer only in his seven leagues, nothing past +400; then the Score Sheet and the
         # back-to-back read on everything that's left
         fam = {g["event_id"]: g.get("family") for g in games}
         kept = [c for c in cands if monkey.allowed(c, fam)]
         if len(kept) < len(cands):
-            drops["his orders (tier-1 CS2 only, no international soccer, +400 max)"] = len(cands) - len(kept)
+            drops["his orders (tier-1 CS2 only, soccer only in his seven leagues, +400 max)"] = len(cands) - len(kept)
         cands, st["_scores"], st["_tired"] = monkey.annotate(kept, games)
         bot.trend = monkey.b2b_trend(st)
     st["_drops"] = drops

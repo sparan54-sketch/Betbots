@@ -1310,15 +1310,17 @@
    "id": "bigboys-2026-12-18-401891810-PROP-under",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Russian hockey",
     "Prop: NHL shots",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Big bodies, big bets. Let's eat. Roman Kantserov, born in Magnitogorsk, Russia. My daily Russian, and he's built for January. Kantserov weighs in at 176 pounds. BetMGM has Roman Kantserov Under 1.5 shots -120 (54.5% implied, 50.9% no-vig). My number: 52.8% to cash, EV -3.2% per unit. Memory: NHL shots plays are 2-6-0, -4.9u (sizing x0.44). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Roman Kantserov is listed at 176 lbs on the Chicago Blackhawks roster (ESPN). Russian hockey: born in Magnitogorsk, Russia (ESPN roster)."
+   "reasoning": "Big bodies, big bets. Let's eat. Roman Kantserov, born in Magnitogorsk, Russia. My daily Russian, and he's built for January. Kantserov weighs in at 176 pounds. BetMGM has Roman Kantserov Under 1.5 shots -120 (54.5% implied, 50.9% no-vig). My number: 52.8% to cash, EV -3.2% per unit. Memory: NHL shots plays are 2-6-0, -4.9u (sizing x0.44). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Roman Kantserov is listed at 176 lbs on the Chicago Blackhawks roster (ESPN). Russian hockey: born in Magnitogorsk, Russia (ESPN roster).",
+   "final": "Roman Kantserov: 2 shots",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   },
   {
    "event_id": "401910135",
@@ -1557,31 +1559,31 @@
   },
   "weights": {
    "move": 0.05301,
-   "rec": 0.0357,
-   "dog": -0.07389,
-   "home": -0.03448,
-   "over": -0.06343,
-   "long": -0.02421,
-   "heavy": 0.06799,
-   "philly": 0.12783,
-   "russian": 0.01315
+   "rec": 0.03572,
+   "dog": -0.0738,
+   "home": -0.03444,
+   "over": -0.03163,
+   "long": -0.02418,
+   "heavy": 0.06815,
+   "philly": 0.1278,
+   "russian": -0.01841
   },
   "segments": {
    "Play: Russian hockey": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 4.0,
+    "pl": -4.0
    },
    "Prop: NHL shots": {
-    "n": 8,
+    "n": 9,
     "w": 2,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 8.5,
-    "pl": -4.872
+    "risked": 9.5,
+    "pl": -5.872
    },
    "Prop side: Over": {
     "n": 6,
@@ -1592,12 +1594,12 @@
     "pl": -4.815
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 9,
+    "n": 10,
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 9.5,
-    "pl": -2.094
+    "risked": 10.5,
+    "pl": -3.094
    },
    "Play: Heaviest player": {
     "n": 7,
@@ -1640,12 +1642,12 @@
     "pl": -3.0
    },
    "Prop side: Under": {
-    "n": 9,
+    "n": 10,
     "w": 3,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 9.5,
-    "pl": -3.779
+    "risked": 10.5,
+    "pl": -4.779
    },
    "Prop odds: longshot (+400 to +1000)": {
     "n": 3,
@@ -1737,6 +1739,97 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting overs more now (weight -0.063 -> -0.032). Cold spot: Prop: NHL shots (2-7, -5.9u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Roman Kantserov Under 1.5 shots",
+        "price": -120,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Roman Kantserov: 2 shots"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": -0.0634,
+      "new": -0.0316,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "russian",
+      "name": "Russian hockey players",
+      "old": 0.0132,
+      "new": -0.0184,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Russian hockey",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.0,
+      "before": 0.726,
+      "after": 0.67
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -3.09,
+      "before": 0.856,
+      "after": 0.803
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 7,
+      "p": 0,
+      "pl": -4.78,
+      "before": 0.755,
+      "after": 0.712
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL shots",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -5.87,
+      "before": 0.684,
+      "after": 0.646
+     },
+     {
+      "kind": "cold",
+      "key": "Prop: NHL shots",
+      "w": 2,
+      "l": 7,
+      "pl": -5.87
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Dojo notes: Graded 5: 1-4-0, -4.10u. Trusting the bigger the better less now (weight +0.154 -> +0.068). Cold spot: Prop: NHL shots (2-6, -4.9u). Sizing it down.",
@@ -2441,7 +2534,7 @@
     ]
    }
   ],
-  "graded": 16,
+  "graded": 17,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -2484,6 +2577,20 @@
      "philly": 0.12783,
      "russian": 0.01315
     }
+   },
+   {
+    "date": "2026-12-18",
+    "w": {
+     "move": 0.05301,
+     "rec": 0.03572,
+     "dog": -0.0738,
+     "home": -0.03444,
+     "over": -0.03163,
+     "long": -0.02418,
+     "heavy": 0.06815,
+     "philly": 0.1278,
+     "russian": -0.01841
+    }
    }
   ]
  },
@@ -2495,17 +2602,17 @@
    "No Philly-college grad pick today: no prop on Cam Whitmore, Isas Waxter was priced in his range."
   ]
  },
- "updated": "2026-12-18T19:38:49.886131+00:00",
+ "updated": "2026-12-18T23:31:57.286819+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 4,
-  "losses": 12,
+  "losses": 13,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -10.09,
-  "risked": 17.5,
-  "roi": -0.5766,
-  "win_pct": 0.25
+  "pending": 4,
+  "units": -11.09,
+  "risked": 18.5,
+  "roi": -0.5995,
+  "win_pct": 0.2353
  }
 }

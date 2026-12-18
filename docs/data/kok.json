@@ -3378,15 +3378,17 @@
    "id": "kok-2026-12-18-401925628-SPREAD-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.59,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has North Carolina Central Eagles +8.5 +159 (38.6% implied, 36.7% no-vig). Records say North Carolina Central Eagles is undervalued by ~24.3%. My number: 38.2% to cash, EV -1.1% per unit. Memory: NCAAW plays are 15-28-0, -8.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Slay or lay, babe."
+   "reasoning": "Pour the ros\u00e9, here's the tea. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has North Carolina Central Eagles +8.5 +159 (38.6% implied, 36.7% no-vig). Records say North Carolina Central Eagles is undervalued by ~24.3%. My number: 38.2% to cash, EV -1.1% per unit. Memory: NCAAW plays are 15-28-0, -8.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Slay or lay, babe.",
+   "final": "Hampton Lady Pirates 67, North Carolina Central Eagles 72",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   },
   {
    "event_id": "401891810",
@@ -3435,14 +3437,16 @@
    "id": "kok-2026-12-18-401891810-SHOTS-over",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Kok Bot has spoken. Volume, darling. Halliday doesn't do shy. BetMGM has Stephen Halliday Over 1.5 shots -105 (51.2% implied, 48.0% no-vig). My number: 49.5% to cash, EV -3.4% per unit. Memory: NHL player shots plays are 4-4-0, -0.8u (sizing x0.82). Thin board: no true edge here; this is the daily-minimum play, kept small. Slay or lay, babe."
+   "reasoning": "Kok Bot has spoken. Volume, darling. Halliday doesn't do shy. BetMGM has Stephen Halliday Over 1.5 shots -105 (51.2% implied, 48.0% no-vig). My number: 49.5% to cash, EV -3.4% per unit. Memory: NHL player shots plays are 4-4-0, -0.8u (sizing x0.82). Thin board: no true edge here; this is the daily-minimum play, kept small. Slay or lay, babe.",
+   "final": "Stephen Halliday: 1 shots on goal",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   }
  ],
  "brain": {
@@ -3456,11 +3460,11 @@
   },
   "weights": {
    "move": -0.44709,
-   "rec": 0.13468,
-   "dog": -0.09728,
-   "home": -0.00508,
-   "over": 0.06074,
-   "long": 0.07178
+   "rec": 0.18028,
+   "dog": -0.0599,
+   "home": 0.032,
+   "over": 0.06076,
+   "long": 0.07181
   },
   "segments": {
    "League: NCAAB": {
@@ -3480,12 +3484,12 @@
     "pl": -10.08
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 18,
-    "w": 6,
+    "n": 19,
+    "w": 7,
     "l": 12,
     "p": 0,
-    "risked": 20.0,
-    "pl": -2.25
+    "risked": 21.0,
+    "pl": -0.66
    },
    "Signal: fade (line moved against)": {
     "n": 10,
@@ -3512,20 +3516,20 @@
     "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 31,
-    "w": 10,
+    "n": 32,
+    "w": 11,
     "l": 21,
     "p": 0,
-    "risked": 34.5,
-    "pl": -8.664
+    "risked": 35.5,
+    "pl": -7.074
    },
    "League: NCAAW": {
-    "n": 44,
-    "w": 15,
+    "n": 45,
+    "w": 16,
     "l": 29,
     "p": 0,
-    "risked": 46.0,
-    "pl": -9.754
+    "risked": 47.0,
+    "pl": -8.164
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -3536,12 +3540,12 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 18,
-    "w": 5,
+    "n": 19,
+    "w": 6,
     "l": 13,
     "p": 0,
-    "risked": 18.0,
-    "pl": -8.735
+    "risked": 19.0,
+    "pl": -7.145
    },
    "Odds: fav (-149 to -101)": {
     "n": 18,
@@ -3576,28 +3580,28 @@
     "pl": -1.029
    },
    "Market: NHL player shots": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 8.5,
-    "pl": -0.832
+    "risked": 9.5,
+    "pl": -1.832
    },
    "NHL shots: Over": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 8.5,
-    "pl": -0.832
+    "risked": 9.5,
+    "pl": -1.832
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 8.5,
-    "pl": -0.832
+    "risked": 9.5,
+    "pl": -1.832
    },
    "Odds: heavy fav (-250 to -176)": {
     "n": 3,
@@ -3625,6 +3629,125 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Dear diary: Graded 2: 1-1-0, +0.59u. Trusting team records more now (weight +0.135 -> +0.180). Cold spot: Market: ML (11-21, -10.1u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.59,
+      "picks": [
+       {
+        "pick": "North Carolina Central Eagles +8.5",
+        "price": 159,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.59,
+        "final": "Hampton Lady Pirates 67, North Carolina Central Eagles 72"
+       },
+       {
+        "pick": "Stephen Halliday Over 1.5 shots",
+        "price": -105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Stephen Halliday: 1 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1347,
+      "new": 0.1803,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0973,
+      "new": -0.0599,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0051,
+      "new": 0.032,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 7,
+      "l": 12,
+      "p": 0,
+      "pl": -0.66,
+      "before": 0.894,
+      "after": 0.969
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots: Over",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -1.83,
+      "before": 0.937,
+      "after": 0.873
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -1.83,
+      "before": 0.937,
+      "after": 0.873
+     },
+     {
+      "kind": "segment",
+      "key": "Market: NHL player shots",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -1.83,
+      "before": 0.937,
+      "after": 0.873
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 6,
+      "l": 13,
+      "p": 0,
+      "pl": -7.14,
+      "before": 0.628,
+      "after": 0.692
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 11,
+      "l": 21,
+      "pl": -10.08
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.036 -> -0.005). Cold spot: Market: ML (11-21, -10.1u). Sizing it down.",
@@ -5582,7 +5705,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 53,
+  "graded": 54,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -5687,26 +5810,26 @@
     "date": "2026-12-18",
     "w": {
      "move": -0.44709,
-     "rec": 0.13468,
-     "dog": -0.09728,
-     "home": -0.00508,
-     "over": 0.06074,
-     "long": 0.07178
+     "rec": 0.18028,
+     "dog": -0.0599,
+     "home": 0.032,
+     "over": 0.06076,
+     "long": 0.07181
     }
    }
   ]
  },
- "updated": "2026-12-18T19:38:49.886131+00:00",
+ "updated": "2026-12-18T23:31:57.286819+00:00",
  "summary": {
-  "wins": 20,
-  "losses": 34,
+  "wins": 21,
+  "losses": 35,
   "pushes": 0,
   "voids": 1,
-  "pending": 4,
-  "units": -11.15,
-  "risked": 56.5,
-  "roi": -0.1973,
-  "win_pct": 0.3704
+  "pending": 2,
+  "units": -10.56,
+  "risked": 58.5,
+  "roi": -0.1805,
+  "win_pct": 0.375
  },
  "preseason": [
   {

@@ -4658,14 +4658,16 @@
    "id": "joey-2026-12-18-401891810-PROP-under",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL shots",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "Word came down from the top floor. Prop of the day goes to St\u00fctzle. Reliable, like a good mechanic. BetOnline.ag is hangin' Tim St\u00fctzle Under 2.5 shots at -172: 63.2% implied, 59.5% once you strip the juice. I make it 59.7% to cash, EV -5.7% per unit. Memory: player props plays are 1-2-0, -1.4u (sizing x0.66). Out of 241 player prop sides I looked at, this is the likeliest to hit. Now get outta here."
+   "reasoning": "Word came down from the top floor. Prop of the day goes to St\u00fctzle. Reliable, like a good mechanic. BetOnline.ag is hangin' Tim St\u00fctzle Under 2.5 shots at -172: 63.2% implied, 59.5% once you strip the juice. I make it 59.7% to cash, EV -5.7% per unit. Memory: player props plays are 1-2-0, -1.4u (sizing x0.66). Out of 241 player prop sides I looked at, this is the likeliest to hit. Now get outta here.",
+   "final": "Tim St\u00fctzle: 3 shots",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   }
  ],
  "brain": {
@@ -4815,28 +4817,28 @@
     "pl": 0.389
    },
    "Market: player props": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.39
+    "risked": 4.0,
+    "pl": -2.39
    },
    "Prop: NHL shots": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
-   },
-   "Prop odds: big fav (-175 to -150)": {
-    "n": 3,
-    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.39
+    "risked": 2.0,
+    "pl": -2.0
+   },
+   "Prop odds: big fav (-175 to -150)": {
+    "n": 4,
+    "w": 1,
+    "l": 3,
+    "p": 0,
+    "risked": 4.0,
+    "pl": -2.39
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -4864,6 +4866,74 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Note to the family: Graded 1: 0-1-0, -1.00u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Tim St\u00fctzle Under 2.5 shots",
+        "price": -172,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Tim St\u00fctzle: 3 shots"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL shots",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 0.884,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.39,
+      "before": 0.862,
+      "after": 0.787
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.39,
+      "before": 0.862,
+      "after": 0.787
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 6,
+      "l": 3,
+      "pl": 2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Note to the family: Graded 5: 1-4-0, -2.75u. Trusting home teams more now (weight -0.020 -> +0.055). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
@@ -6776,20 +6846,31 @@
      "over": -0.00792,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-18",
+    "w": {
+     "move": 0.16392,
+     "rec": 0.36204,
+     "dog": -0.23257,
+     "home": 0.05458,
+     "over": -0.00792,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-18T19:38:49.886131+00:00",
+ "updated": "2026-12-18T23:31:57.286819+00:00",
  "summary": {
   "wins": 19,
-  "losses": 35,
+  "losses": 36,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -20.07,
-  "risked": 69.0,
-  "roi": -0.2909,
-  "win_pct": 0.3519
+  "pending": 4,
+  "units": -21.07,
+  "risked": 70.0,
+  "roi": -0.301,
+  "win_pct": 0.3455
  },
  "preseason": [
   {

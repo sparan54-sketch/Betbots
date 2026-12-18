@@ -1339,15 +1339,17 @@
    "id": "gunnin-2026-12-18-401891810-ML-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 8.4,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: they're due"
    ],
-   "reasoning": "Saddle up, d-darlin'. Chicago Blackhawks done lost 6 straight. Law of averages says they're D-D-DUE, sure as sunrise. 95% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Chicago Blackhawks ML +280 (26.3% implied, 25.2% no-vig). Records say Chicago Blackhawks is undervalued by ~2.7%. My number: 31.1% to cash, EV +18.3% per unit. Memory: dog (+200 to +399) plays are 3-6-0, +7.2u (sizing x1.60). Ride or die, p-partner. Story: Chicago Blackhawks have lost 6 straight (ESPN standings). Story: 95% of the money is on the other side (Action Network)."
+   "reasoning": "Saddle up, d-darlin'. Chicago Blackhawks done lost 6 straight. Law of averages says they're D-D-DUE, sure as sunrise. 95% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Chicago Blackhawks ML +280 (26.3% implied, 25.2% no-vig). Records say Chicago Blackhawks is undervalued by ~2.7%. My number: 31.1% to cash, EV +18.3% per unit. Memory: dog (+200 to +399) plays are 3-6-0, +7.2u (sizing x1.60). Ride or die, p-partner. Story: Chicago Blackhawks have lost 6 straight (ESPN standings). Story: 95% of the money is on the other side (Action Network).",
+   "final": "Chicago Blackhawks 5, Ottawa Senators 1",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   },
   {
    "event_id": "401910134",
@@ -1611,14 +1613,14 @@
   },
   "weights": {
    "move": 0.04782,
-   "rec": 0.07912,
-   "dog": 0.03564,
-   "home": -0.03768,
+   "rec": 0.08471,
+   "dog": 0.07692,
+   "home": -0.07895,
    "over": 0.0,
-   "long": 0.0478,
-   "due": 0.33858,
-   "hot": 0.29479,
-   "obvious": 0.33585,
+   "long": 0.04774,
+   "due": 0.37985,
+   "hot": 0.2948,
+   "obvious": 0.37713,
    "tennis": 0.12
   },
   "segments": {
@@ -1639,12 +1641,12 @@
     "pl": 9.7
    },
    "Market: ML": {
-    "n": 11,
-    "w": 2,
+    "n": 12,
+    "w": 3,
     "l": 9,
     "p": 0,
-    "risked": 15.5,
-    "pl": 5.7
+    "risked": 18.5,
+    "pl": 14.1
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 4,
@@ -1655,12 +1657,12 @@
     "pl": -6.5
    },
    "Odds: dog (+200 to +399)": {
-    "n": 9,
-    "w": 3,
+    "n": 10,
+    "w": 4,
     "l": 6,
     "p": 0,
-    "risked": 16.0,
-    "pl": 7.15
+    "risked": 19.0,
+    "pl": 15.55
    },
    "Signal: too obvious": {
     "n": 4,
@@ -1671,12 +1673,12 @@
     "pl": 15.7
    },
    "League: NHL": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 3.5,
-    "pl": 3.55
+    "risked": 6.5,
+    "pl": 11.95
    },
    "Market: SPREAD": {
     "n": 5,
@@ -1695,12 +1697,12 @@
     "pl": -0.2
    },
    "Signal: they're due": {
-    "n": 1,
-    "w": 1,
+    "n": 2,
+    "w": 2,
     "l": 0,
     "p": 0,
-    "risked": 1.5,
-    "pl": 5.55
+    "risked": 4.5,
+    "pl": 13.95
    },
    "League: NCAAW": {
     "n": 2,
@@ -1744,6 +1746,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Campfire notes: Graded 1: 1-0-0, +8.40u. Trusting it's too obvious (public on the other side) more now (weight +0.336 -> +0.377). Cold spot: Odds: longshot (+400 to +1000) (0-4, -6.5u). Sizing it down. Hot spot: Signal: too obvious (2-2, +15.7u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 8.4,
+      "picks": [
+       {
+        "pick": "Chicago Blackhawks ML",
+        "price": 280,
+        "units": 3.0,
+        "result": "win",
+        "pl": 8.4,
+        "final": "Chicago Blackhawks 5, Ottawa Senators 1"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.3358,
+      "new": 0.3771,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0356,
+      "new": 0.0769,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "due",
+      "name": "they're due (losing streak)",
+      "old": 0.3386,
+      "new": 0.3799,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0377,
+      "new": -0.079,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0791,
+      "new": 0.0847,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 3,
+      "l": 9,
+      "p": 0,
+      "pl": 14.1,
+      "before": 1.393,
+      "after": 1.419
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 4,
+      "pl": -6.5
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: too obvious",
+      "w": 2,
+      "l": 2,
+      "pl": 15.7
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Campfire notes: Graded 5: 0-5-0, -8.00u. Trusting home teams more now (weight -0.109 -> -0.038). Cold spot: Odds: longshot (+400 to +1000) (0-4, -6.5u). Sizing it down. Hot spot: Signal: too obvious (2-2, +15.7u). Leaning in.",
@@ -2289,7 +2389,7 @@
     ]
    }
   ],
-  "graded": 16,
+  "graded": 17,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -2335,20 +2435,35 @@
      "obvious": 0.33585,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-18",
+    "w": {
+     "move": 0.04782,
+     "rec": 0.08471,
+     "dog": 0.07692,
+     "home": -0.07895,
+     "over": 0.0,
+     "long": 0.04774,
+     "due": 0.37985,
+     "hot": 0.2948,
+     "obvious": 0.37713,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-18T19:38:49.886131+00:00",
+ "updated": "2026-12-18T23:31:57.286819+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 4,
+  "wins": 5,
   "losses": 12,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 11.05,
-  "risked": 25.5,
-  "roi": 0.4333,
-  "win_pct": 0.25
+  "pending": 4,
+  "units": 19.45,
+  "risked": 28.5,
+  "roi": 0.6825,
+  "win_pct": 0.2941
  }
 }

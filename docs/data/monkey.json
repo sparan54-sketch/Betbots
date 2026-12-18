@@ -531,15 +531,17 @@
    "id": "monkey-2026-12-18-401884700-SPREAD-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: BUNDESLIGA",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Swept the LAN floor, filed the report, made the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Kalshi has Werder Bremen +1.5 +105 (48.8% implied, 46.7% no-vig). Opened +2.5 -170; market has shifted 15.0% toward this side. Records say Werder Bremen is undervalued by ~11.4%. My number: 49.3% to cash, EV +1.1% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.15). Over and out."
+   "reasoning": "Swept the LAN floor, filed the report, made the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Kalshi has Werder Bremen +1.5 +105 (48.8% implied, 46.7% no-vig). Opened +2.5 -170; market has shifted 15.0% toward this side. Records say Werder Bremen is undervalued by ~11.4%. My number: 49.3% to cash, EV +1.1% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.15). Over and out.",
+   "final": "Werder Bremen 0, Bayern Munich 2",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   },
   {
    "event_id": "401874406",
@@ -606,15 +608,17 @@
    "id": "monkey-2026-12-18-401874406-SPREAD-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Badge on, beacon on. I patrol the food court at noon. I patrol the board at night. bet365 NJ has Alabama Crimson Tide -16.5 -110 (52.4% implied, 50.0% no-vig). Opened -11.5 -108; market has shifted 15.0% toward this side. Records say Alabama Crimson Tide is overvalued by ~14.5%. My number: 52.5% to cash, EV +0.2% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.37). Over and out."
+   "reasoning": "Badge on, beacon on. I patrol the food court at noon. I patrol the board at night. bet365 NJ has Alabama Crimson Tide -16.5 -110 (52.4% implied, 50.0% no-vig). Opened -11.5 -108; market has shifted 15.0% toward this side. Records say Alabama Crimson Tide is overvalued by ~14.5%. My number: 52.5% to cash, EV +0.2% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.37). Over and out.",
+   "final": "Cincinnati Bearcats 27, Alabama Crimson Tide 37",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   },
   {
    "event_id": "401892960",
@@ -800,13 +804,13 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.08116,
-   "rec": -0.00026,
-   "dog": -0.02952,
-   "home": -0.01878,
+   "move": -0.00999,
+   "rec": 0.00565,
+   "dog": -0.059,
+   "home": -0.02033,
    "over": 0.0,
-   "long": -0.01216,
-   "proj": 0.13634,
+   "long": -0.01214,
+   "proj": 0.1363,
    "rest": 0.06
   },
   "segments": {
@@ -835,12 +839,12 @@
     "pl": -2.0
    },
    "Rest: no back-to-back": {
-    "n": 5,
+    "n": 7,
     "w": 2,
-    "l": 3,
+    "l": 5,
     "p": 0,
-    "risked": 6.0,
-    "pl": -0.305
+    "risked": 8.0,
+    "pl": -2.305
    },
    "League: NFL": {
     "n": 1,
@@ -851,20 +855,20 @@
     "pl": 0.877
    },
    "Market: SPREAD": {
-    "n": 3,
+    "n": 5,
     "w": 2,
-    "l": 1,
+    "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": 1.695
+    "risked": 6.0,
+    "pl": -0.305
    },
    "Odds: fav (-149 to -101)": {
-    "n": 3,
+    "n": 4,
     "w": 2,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": 1.695
+    "risked": 5.0,
+    "pl": 0.695
    },
    "Play: The Lock": {
     "n": 1,
@@ -889,9 +893,152 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "League: BUNDESLIGA": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Odds: short dog (+100 to +199)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "League: NCAAF": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Incident report: Graded 2: 0-2-0, -2.00u. Trusting line movement less now (weight +0.081 -> -0.010). Cold spot: Rest: no back-to-back (2-5, -2.3u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "Werder Bremen +1.5",
+        "price": 105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Werder Bremen 0, Bayern Munich 2"
+       },
+       {
+        "pick": "Alabama Crimson Tide -16.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Cincinnati Bearcats 27, Alabama Crimson Tide 37"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0812,
+      "new": -0.01,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0295,
+      "new": -0.059,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0003,
+      "new": 0.0056,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -0.3,
+      "before": 1.185,
+      "after": 0.973
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -2.31,
+      "before": 0.973,
+      "after": 0.832
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 0.69,
+      "before": 1.185,
+      "after": 1.068
+     },
+     {
+      "kind": "segment",
+      "key": "League: BUNDESLIGA",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "cold",
+      "key": "Rest: no back-to-back",
+      "w": 2,
+      "l": 5,
+      "pl": -2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Incident report: Graded 1: 0-1-0, -1.00u. Trusting longshots less now (weight +0.000 -> -0.012).",
@@ -1145,7 +1292,7 @@
     ]
    }
   ],
-  "graded": 5,
+  "graded": 7,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -1163,13 +1310,13 @@
    {
     "date": "2026-12-18",
     "w": {
-     "move": 0.08116,
-     "rec": -0.00026,
-     "dog": -0.02952,
-     "home": -0.01878,
+     "move": -0.00999,
+     "rec": 0.00565,
+     "dog": -0.059,
+     "home": -0.02033,
      "over": 0.0,
-     "long": -0.01216,
-     "proj": 0.13634,
+     "long": -0.01214,
+     "proj": 0.1363,
      "rest": 0.06
     }
    }
@@ -1199,18 +1346,18 @@
    ]
   }
  },
- "updated": "2026-12-18T19:38:49.886131+00:00",
+ "updated": "2026-12-18T23:31:57.286819+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 2,
-  "losses": 3,
+  "losses": 5,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -0.3,
-  "risked": 6.0,
-  "roi": -0.05,
-  "win_pct": 0.4
+  "pending": 3,
+  "units": -2.3,
+  "risked": 8.0,
+  "roi": -0.2875,
+  "win_pct": 0.2857
  },
  "scoresheets": {
   "2026-12-17": [

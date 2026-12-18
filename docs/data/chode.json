@@ -3882,15 +3882,17 @@
    "id": "chode-2026-12-18-401874406-TOTAL-over",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.901,
    "segments": [
     "League: NCAAF",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: sharp money"
    ],
-   "reasoning": "*cracks a beer* The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ has Over 54.5 -111 (52.6% implied, 50.2% no-vig). Opened 54.5 -105; market has shifted 2.2% toward this side. My number: 56.7% to cash, EV +7.8% per unit. Memory: sharp money plays are 5-7-0, -5.5u (sizing x0.48). Wake me up when it cashes. Public split: 58% of tickets, 67% of the money on this side (Action Network)."
+   "reasoning": "*cracks a beer* The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ has Over 54.5 -111 (52.6% implied, 50.2% no-vig). Opened 54.5 -105; market has shifted 2.2% toward this side. My number: 56.7% to cash, EV +7.8% per unit. Memory: sharp money plays are 5-7-0, -5.5u (sizing x0.48). Wake me up when it cashes. Public split: 58% of tickets, 67% of the money on this side (Action Network).",
+   "final": "Cincinnati Bearcats 27, Alabama Crimson Tide 37",
+   "graded_at": "2026-12-18T23:31:57.286819+00:00"
   }
  ],
  "brain": {
@@ -3904,13 +3906,13 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.35268,
-   "rec": -0.02372,
-   "dog": -0.15824,
-   "home": 0.07882,
-   "over": 0.16508,
-   "long": -0.23399,
-   "sharp": 0.36482
+   "move": 0.35842,
+   "rec": -0.02363,
+   "dog": -0.15805,
+   "home": 0.07873,
+   "over": 0.19084,
+   "long": -0.23395,
+   "sharp": 0.37666
   },
   "segments": {
    "Play: Kok Fade": {
@@ -3938,12 +3940,12 @@
     "pl": -7.987
    },
    "Odds: fav (-149 to -101)": {
-    "n": 25,
-    "w": 13,
+    "n": 26,
+    "w": 14,
     "l": 12,
     "p": 0,
-    "risked": 36.0,
-    "pl": -1.646
+    "risked": 37.0,
+    "pl": -0.745
    },
    "League: NCAAB": {
     "n": 11,
@@ -3970,12 +3972,12 @@
     "pl": -6.37
    },
    "Signal: sharp money": {
-    "n": 12,
-    "w": 5,
+    "n": 13,
+    "w": 6,
     "l": 7,
     "p": 0,
-    "risked": 22.0,
-    "pl": -5.45
+    "risked": 23.0,
+    "pl": -4.549
    },
    "Play: Public Fade": {
     "n": 8,
@@ -3986,12 +3988,12 @@
     "pl": -8.13
    },
    "Market: TOTAL": {
-    "n": 8,
-    "w": 3,
+    "n": 9,
+    "w": 4,
     "l": 5,
     "p": 0,
-    "risked": 10.0,
-    "pl": -4.297
+    "risked": 11.0,
+    "pl": -3.396
    },
    "Odds: dog (+200 to +399)": {
     "n": 2,
@@ -4074,12 +4076,12 @@
     "pl": -1.5
    },
    "League: NCAAF": {
-    "n": 3,
-    "w": 0,
+    "n": 4,
+    "w": 1,
     "l": 3,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 4.5,
+    "pl": -2.599
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -4099,6 +4101,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Chode notes: Graded 1: 1-0-0, +0.90u. Trusting overs more now (weight +0.165 -> +0.191). Cold spot: League: NCAAB (2-9, -11.7u). Sizing it down. Hot spot: League: NBA (8-4, +5.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.9,
+      "picks": [
+       {
+        "pick": "Over 54.5",
+        "price": -111,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.9,
+        "final": "Cincinnati Bearcats 27, Alabama Crimson Tide 37"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1651,
+      "new": 0.1908,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.3648,
+      "new": 0.3767,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3527,
+      "new": 0.3584,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.6,
+      "before": 0.697,
+      "after": 0.777
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -3.4,
+      "before": 0.732,
+      "after": 0.79
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: sharp money",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -4.55,
+      "before": 0.774,
+      "after": 0.812
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 14,
+      "l": 12,
+      "p": 0,
+      "pl": -0.74,
+      "before": 0.947,
+      "after": 0.976
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 9,
+      "pl": -11.66
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 8,
+      "l": 4,
+      "pl": 5.87
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "text": "Chode notes: Graded 5: 4-1-0, +3.77u. Trusting line movement more now (weight +0.310 -> +0.353). Cold spot: League: NCAAB (2-9, -11.7u). Sizing it down. Hot spot: League: NBA (8-4, +5.9u). Leaning in.",
@@ -6073,7 +6183,7 @@
     ]
    }
   ],
-  "graded": 51,
+  "graded": 52,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -6170,20 +6280,32 @@
      "long": -0.23399,
      "sharp": 0.36482
     }
+   },
+   {
+    "date": "2026-12-18",
+    "w": {
+     "move": 0.35842,
+     "rec": -0.02363,
+     "dog": -0.15805,
+     "home": 0.07873,
+     "over": 0.19084,
+     "long": -0.23395,
+     "sharp": 0.37666
+    }
    }
   ]
  },
- "updated": "2026-12-18T19:38:49.886131+00:00",
+ "updated": "2026-12-18T23:31:57.286819+00:00",
  "summary": {
-  "wins": 20,
+  "wins": 21,
   "losses": 31,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -20.55,
-  "risked": 81.0,
-  "roi": -0.2537,
-  "win_pct": 0.3922
+  "pending": 4,
+  "units": -19.65,
+  "risked": 82.0,
+  "roi": -0.2396,
+  "win_pct": 0.4038
  },
  "preseason": [],
  "season_start": "2026-12-07"

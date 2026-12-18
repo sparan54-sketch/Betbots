@@ -298,7 +298,8 @@
   .sumb.mk .row { border-top: 1px solid #c4d2e4; } .sumb.mk .row .p { color: #141b29; } .sumb.mk .row .o { color: #1f3a68; font-weight: 700; }
   .sumb.mk .tot { border-top: 2px solid #1f3a68; color: #3a4a62; } .sumb.mk .tot .pos { color: #1a7f37; } .sumb.mk .tot .neg { color: #b42318; }
   .sumb.mk .st.win { color: #1a7f37; } .sumb.mk .st.loss { color: #b42318; }
-  .t-lan .orders { white-space: pre-wrap; font: 13px/1.55 "JetBrains Mono", ui-monospace, monospace; background: #0d1015; border: 1px dashed #ffd21f; border-radius: 6px; padding: 12px; color: #e8ecf2; margin: 0; }
+  .t-lan .orders .gap { height: .8em; } .t-lan .orders .oh { color: #ffd21f; font-weight: 700; letter-spacing: .5px; }
+  .t-lan .orders { font: 13px/1.55 "JetBrains Mono", ui-monospace, monospace; background: #0d1015; border: 1px dashed #ffd21f; border-radius: 6px; padding: 12px; color: #e8ecf2; margin: 0; }
   .t-lan table.ss { width: 100%; border-collapse: collapse; font-size: 13px; }
   .t-lan table.ss th { text-align: left; color: #8b93a3; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; padding: 4px 6px; border-bottom: 1px solid #2c3340; }
   .t-lan table.ss td { padding: 6px; border-bottom: 1px solid #222833; vertical-align: top; }
@@ -1967,8 +1968,17 @@ function b2bTracker(m) {
       : '<div class="empty">Tracking starts with his first card: every NBA and NHL team on the second night of a back-to-back gets logged, then graded.</div>'}
     ${open ? `<div class="sub" style="margin-top:6px">${open} back-to-back game${open === 1 ? "" : "s"} waiting on a final.</div>` : ""}`;
 }
+// His Orders: one prompt line per rule or bullet, laid out with hanging indents so wrapped lines line up
+function ordersHtml(t) {
+  return t.split("\n").map(l => {
+    if (!l.trim()) return '<div class="gap"></div>';
+    const m = l.match(/^(\s*)(- |\d+\. )?/), ind = m[1].length, mk = m[2] || "", body = l.trim();
+    if (!mk && /^[A-Z][A-Z' -]{3,}(\(|$)/.test(body)) return `<div class="oh">${esc(body)}</div>`;
+    return `<div style="padding-left:${ind + mk.length}ch;text-indent:-${mk.length}ch">${esc(body)}</div>`;
+  }).join("");
+}
 function monkeySections(m) {
-  const orders = `<div class="card monkey"><h2>His Orders</h2><pre class="orders">${esc((m && m.bot.prompt) || "")}</pre></div>`;
+  const orders = `<div class="card monkey"><h2>His Orders</h2><div class="orders">${ordersHtml((m && m.bot.prompt) || "")}</div></div>`;
   if (!m || !m.picks.length) return `<div class="card monkey"><h2>Give Me Monkey Bot</h2><p class="muted" style="margin-top:-4px;font-size:13px">Security. Took over the condemned LAN Party on Dec 17, 2026, and he's cleaning it up.</p>
       <div class="empty">Fresh start: 0-0. His first card posts with the next scheduled run.</div></div>${m ? orders : ""}`;
   const s = m.summary, br = m.brain, card = latestCard(m), last10 = graded(m.picks).slice(-10);

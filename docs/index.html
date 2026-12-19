@@ -1486,7 +1486,7 @@ function renderHouse(k) {
         <div class="card"><h2>${room.lessons}</h2>${lessonDays(br, b.season_start)}</div>
       </div>
       <div class="card" style="margin-top:14px"><h2>${room.log}</h2>
-        <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+        <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set((b.history || b.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
           <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
           <span class="muted" id="${k}-count" style="font-size:13px"></span></div>
         <div class="scroll" id="${k}-log"></div></div>
@@ -1532,9 +1532,21 @@ function preseason(b) {
   return `<div class="card" style="margin-top:14px"><details><summary style="font-size:14px;opacity:1"><b>Preseason</b> · ${w}-${l}-${g.length - w - l}, <span class="${cls(pl)}">${fmtU(pl)}</span> · not counted (the competition started ${esc(dayLabel(b.season_start))})</summary>
     ${ps.slice().sort((a, c) => c.start.localeCompare(a.start)).map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u${altFrom(p)}<div class="sub">${esc(p.date)} · ${esc(p.league_name)} · ${esc(p.final || p.matchup)}</div></div><div class="r"><span class="pill ${status(p)}">${status(p)}</span>${p.result && p.result !== "void" ? `<div class="${cls(p.pl)}" style="font-weight:700">${fmtU(p.pl)}</div>` : ""}</div></div>`).join("")}</details></div>`;
 }
+// Records reset: once a bot's first card on or after its record_start is out, b.picks holds only the picks that count
+// toward its record and b.history keeps every pick (match history, recap, and the pre-reset line on its notice).
+function resetRecord(d) {
+  if (!d.record_start || !d.picks.some(p => p.date >= d.record_start)) return;
+  d.history = d.picks;
+  d.picks = d.picks.filter(p => p.date >= d.record_start);
+  // same formula as engine.summarize, so the board can never disagree with the picks it shows
+  const g = graded(d.picks), w = g.filter(p => p.result === "win").length, l = g.filter(p => p.result === "loss").length;
+  const risked = g.reduce((t, p) => t + p.units, 0), pl = Math.round(g.reduce((t, p) => t + p.pl, 0) * 100) / 100;
+  d.summary = { wins: w, losses: l, pushes: g.length - w - l, voids: d.picks.filter(p => p.result === "void").length,
+    pending: d.picks.filter(p => !p.result).length, units: pl, risked, roi: risked ? pl / risked : 0, win_pct: w + l ? w / (w + l) : 0 };
+}
 function renderLog(k) {
   const b = state.bots[k], f = state.filters[k], run = runningTotals(b.picks);
-  const rows = b.picks.filter(p => (!f.league || p.league_name === f.league) && (!f.result || (f.result === "pending" ? !p.result : p.result === f.result))).sort((a, c) => c.start.localeCompare(a.start));
+  const rows = (b.history || b.picks).filter(p => (!f.league || p.league_name === f.league) && (!f.result || (f.result === "pending" ? !p.result : p.result === f.result))).sort((a, c) => c.start.localeCompare(a.start));
   document.getElementById(k + "-count").textContent = `${rows.length} wagers`;
   document.getElementById(k + "-log").innerHTML = rows.length ? rows.map(p => `<div class="log-row"><div><b>${esc(p.pick)}</b> ${fmtOdds(p.price)} · ${p.units}u${altFrom(p)}
       <div class="sub">${esc(p.date)} · ${esc(p.league_name)} · ${esc(p.final || p.matchup)}${p.book ? ` · ${esc(p.book)}` : ""}</div></div>
@@ -1568,11 +1580,11 @@ function renderHood() {
 // Yesterday's recap: the card date before the newest one, one line per bot (record, units, best hit, worst miss)
 function dayRecap(el, bots) {
   if (!el) return;
-  const dates = [...new Set(bots.flatMap(b => b.picks.map(p => p.date)))].sort();
+  const dates = [...new Set(bots.flatMap(b => (b.history || b.picks).map(p => p.date)))].sort();
   const day = dates.length > 1 ? dates.at(-2) : null;
   const label = p => p.market === "H2H" ? "Joey vs Kok: " + p.pick : p.pick;
   const rows = day ? bots.map(b => {
-    const ps = b.picks.filter(p => p.date === day), g = ps.filter(p => p.result && p.result !== "void");
+    const ps = (b.history || b.picks).filter(p => p.date === day), g = ps.filter(p => p.result && p.result !== "void");
     const n = r => ps.filter(p => p.result === r).length, u = g.reduce((t, p) => t + p.pl, 0);
     const best = g.filter(p => p.pl > 0).sort((a, c) => c.pl - a.pl)[0], worst = g.filter(p => p.pl < 0).sort((a, c) => a.pl - c.pl)[0];
     return { k: b.bot.slug, ps, u, w: n("win"), l: n("loss"), pu: n("push"), v: n("void"), open: ps.filter(p => !p.result).length, best, worst };
@@ -1632,7 +1644,7 @@ function seasonRace(el, bots) {
   const color = k => `var(--s-${k})`;
   const legend = keys.map(k => `<span><svg viewBox="-7 -7 14 14" aria-hidden="true">${raceMark(RACE[k].shape, 0, 0, 5, color(k))}</svg>${esc(state.bots[k].bot.name)}</span>`).join("");
   el.innerHTML = `<div class="cloth"></div><div class="in">
-    <h3>Season Race</h3><div class="sub">Every bot, cumulative${start ? ` since ${esc(dayLabel(start))}` : ""}. Graded picks only; voids don't count.</div>
+    <h3>Season Race</h3><div class="sub">Every bot, cumulative${start ? ` since ${esc(dayLabel(start))}` : ""}. Graded picks only; voids don't count.${bots.some(b => b.history) ? ` Records reset on ${esc(dayLabel(bots.find(b => b.history).record_start))} for every bot but Gunnin' (and Marty's frozen record).` : ""}</div>
     <div class="ctl"><div class="legend">${legend}</div>
       <div class="seg" role="group" aria-label="Compare by"><button type="button" data-m="units" aria-pressed="${metric === "units"}">Units</button><button type="button" data-m="record" aria-pressed="${metric === "record"}">Record (W − L)</button></div></div>
     <div class="plot"></div>
@@ -2012,7 +2024,7 @@ function monkeySections(m) {
       <div class="card monkey"><h2>The Brain</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(m.bot.style)}</p>
         ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#c25b6b")).join("")}<h3 style="font-size:14px;margin:14px 0 6px">Hot and cold spots</h3>${segTable(br)}</div>
       <div class="card monkey"><h2>Patrol Log</h2>
-        <div class="filters"><select data-m="league" aria-label="League"><option value="">All sports</option>${[...new Set(m.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+        <div class="filters"><select data-m="league" aria-label="League"><option value="">All sports</option>${[...new Set((m.history || m.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
           <select data-m="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
           <span class="muted" id="monkey-count" style="font-size:13px"></span></div>
         <div class="scroll" id="monkey-log"></div></div>
@@ -2056,7 +2068,7 @@ function renderLan() {
         <div class="card"><h2>The Spreadsheet</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
           ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#f5c518", f === "rec" ? "Team form" : null)).join("")}<h3 style="font-size:14px;margin:14px 0 6px">Hot and cold spots</h3>${segTable(br)}</div>
         <div class="card"><h2>Match History</h2>
-          <div class="filters"><select data-f="league" aria-label="League"><option value="">All events</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All events</option>${[...new Set((b.history || b.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
             <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
             <span class="muted" id="marty-count" style="font-size:13px"></span></div>
           <div class="scroll" id="marty-log"></div></div>
@@ -2314,7 +2326,7 @@ function renderChode() {
         <div class="card"><h2>The Brain (what's left of it)</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
           ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#1b9aa0", f === "sharp" ? "Sharp money" : null)).join("")}<h3 class="ch3">Hot and cold spots</h3>${segTable(br)}</div>
         <div class="card"><h2>Bet History</h2>
-          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set((b.history || b.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
             <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
             <span class="muted" id="chode-count" style="font-size:13px"></span></div>
           <div class="scroll" id="chode-log"></div></div>
@@ -2542,7 +2554,7 @@ function renderGunnin() {
         <div class="card"><h2>What He Believes</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
           ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#e8b923", GUN_FEAT[f] || null)).join("")}<h3 class="ch3">Hot and cold spots</h3>${segTable(br)}</div>
         <div class="card"><h2>Bet History</h2>
-          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set((b.history || b.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
             <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
             <span class="muted" id="gunnin-count" style="font-size:13px"></span></div>
           <div class="scroll" id="gunnin-log"></div></div>
@@ -2698,7 +2710,7 @@ function renderBigBoys() {
         <div class="card"><h2>What He Believes</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.style)}</p>
           ${Object.keys(br.weights).map(f => weightBar(f, br.weights[f], br.prior[f], "#f2b64a", BB_FEAT[f] || null)).join("")}<h3 class="ch3">Hot and cold spots</h3>${segTable(br)}</div>
         <div class="card"><h2>Bet History</h2>
-          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set((b.history || b.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
             <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
             <span class="muted" id="bigboys-count" style="font-size:13px"></span></div>
           <div class="scroll" id="bigboys-log"></div></div>
@@ -2825,7 +2837,7 @@ function renderCeo() {
       <div class="grid2">
         <div class="card"><h2>Running Units</h2><div id="ceo-chart"></div></div>
         <div class="card"><h2>Bet History</h2>
-          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set(b.picks.map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
+          <div class="filters"><select data-f="league" aria-label="League"><option value="">All leagues</option>${[...new Set((b.history || b.picks).map(p => p.league_name))].sort().map(l => `<option>${esc(l)}</option>`).join("")}</select>
             <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
             <span class="muted" id="ceo-count" style="font-size:13px"></span></div>
           <div class="scroll" id="ceo-log"></div></div>
@@ -2920,18 +2932,26 @@ const NOTICES = {
   bigboys: { art: "timmy", name: "Lil' Timmy", quote: "\"Whatever, bro.\"" },
   ceo: { art: "blorp", name: "Mr. Blorp", quote: "\"Sorry, I wasn't listening. Is there lunch?\"" },
 };
-function noticeHtml(n) {
+const NOTICE_BOT = { joey: "joey", kok: "kok", lan: "monkey", chode: "chode", bigboys: "bigboys", ceo: "ceo" };
+function noticeHtml(n, b) {
+  const done = b && b.history, when = done ? `Records reset ${esc(dayLabel(b.record_start))}....` : "Tomorrow records reset....";
+  let before = "";
+  if (done) {
+    const g = graded(b.history.filter(p => p.date < b.record_start)), pl = g.reduce((t, p) => t + p.pl, 0);
+    const c = r => g.filter(p => p.result === r).length;
+    before = `<p class="fine" style="border:0;padding:0;margin:0 0 6px">${esc(b.bot.name)} before the reset: ${c("win")}-${c("loss")}-${c("push")}, ${fmtU(pl)} (kept in the match history; his learning carries over)</p>`;
+  }
   return `<aside class="notice" role="note" aria-label="Notice from management">
     <svg viewBox="0 0 200 220" role="img" aria-label="${esc(n.name)}, the replacement">${NOTICE_ART[n.art]}</svg>
     <div><h3>NOTICE</h3>
-      <p class="msg">Tomorrow records reset.... All bots <b>retired/terminated</b> and replaced with him if <b>-25 units</b> at any point.</p>
+      <p class="msg">${when} All bots <b>retired/terminated</b> and replaced with him if <b>-25 units</b> at any point.</p>
       <p class="who">Meet your replacement: <span>${esc(n.name)}</span></p>
       <p class="quote">${esc(n.quote)}</p>
-      <p class="fine">Posted Sat, Dec 19, 2026 · Management</p></div></aside>`;
+      ${before}<p class="fine">Posted Fri, Dec 18, 2026 · Management</p></div></aside>`;
 }
 function postNotice(tab) {
   const n = NOTICES[tab], below = n && document.querySelector(`#tab-${tab} .below`);
-  if (below && !below.querySelector(".notice")) below.insertAdjacentHTML("afterbegin", noticeHtml(n));
+  if (below && !below.querySelector(".notice")) below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
 }
 function draw(tab) { drawTab(tab); postNotice(tab); }
 function drawTab(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
@@ -2955,7 +2975,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "monkey", "ceo"].map(async k => {
       const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
       const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
-      if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); state.bots[k] = d; }
+      if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); resetRecord(d); state.bots[k] = d; }
     }));
   }
   const any = Object.values(state.bots)[0];

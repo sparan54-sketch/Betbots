@@ -12,6 +12,14 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 
 ## The bots
 
+> **Records reset, Dec 19, 2026:** every bot's record (W-L, units, ROI, streak, charts, the season race line and its
+> neighborhood plate) counts only picks from Dec 19 on, once its first Dec 19 card is out (`RECORD_RESET` in
+> `betbots/engine.py`). Nothing is deleted: older picks stay in each bot's match history and yesterday's recap, the
+> pre-reset record is printed on the tab's notice, and every bot's learning (weights, memory, lessons) carries over
+> untouched. Gunnin' and Gunnin' Bot keeps his record, and so does Marty Diamond Bot (jailed, frozen). Each reset bot's
+> tab carries a management notice: any bot at -25 units is retired and replaced by the goofy character on its poster
+> (the -25u replacement itself isn't automated).
+
 > **Roster change, Dec 17, 2026:** Marty Diamond Bot (a fictional bot) was hauled off to jail, booked for money
 > laundering and embezzlement. He makes no more cards and no longer votes at the CEO's table; his open picks still
 > grade and his record stays on the books. **The LAN Party** is condemned: taped off, with **Give Me Monkey Bot**, a

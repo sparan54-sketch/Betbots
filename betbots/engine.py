@@ -33,6 +33,19 @@ def load(bot, data_dir):
 # (shown, never counted in records, units, standings or the Joey-vs-Kok form numbers).
 SEASON_START = "2026-12-07"
 
+# Records reset (announced Dec 18): from Dec 19, every bot's record (W-L, units, ROI) counts only picks dated on or
+# after this day. Nothing is deleted: every pick stays in the ledger and match history, and the brain (weights,
+# memory, lessons) is untouched. Gunnin' keeps his record, and Marty's frozen jail-time record stays as it was.
+RECORD_RESET = "2026-12-19"
+RESET_KEEPS_RECORD = {"gunnin", "marty"}
+
+
+def record_picks(slug, picks):
+    """The picks that count toward a bot's record: since the reset once its first post-reset card is out."""
+    if slug in RESET_KEEPS_RECORD or not any(p["date"] >= RECORD_RESET for p in picks):
+        return picks
+    return [p for p in picks if p["date"] >= RECORD_RESET]
+
 
 def save(bot, st, data_dir, now):
     if bot.slug == "joey":   # alt-line trial: running totals and the exit rule, recomputed from the ledger
@@ -53,7 +66,9 @@ def save(bot, st, data_dir, now):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
-    st["summary"] = summarize(st["picks"])
+    if bot.slug not in RESET_KEEPS_RECORD:
+        st["record_start"] = RECORD_RESET
+    st["summary"] = summarize(record_picks(bot.slug, st["picks"]))
     os.makedirs(data_dir, exist_ok=True)
     with open(os.path.join(data_dir, f"{bot.slug}.json"), "w") as f:
         json.dump(st, f, indent=1)
@@ -534,7 +549,7 @@ def card_notes(mix, card, equalized):
 
 
 def announcement(bot, picks, st):
-    s = summarize(st["picks"])
+    s = summarize(record_picks(bot.slug, st["picks"]))
     head = (f"**{bot.name}** ({bot.nickname}) | season {s['wins']}-{s['losses']}-{s['pushes']}, "
             f"{s['units']:+.2f}u, ROI {s['roi']:+.1%}")
     lines = [head]

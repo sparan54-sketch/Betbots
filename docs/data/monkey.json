@@ -466,8 +466,8 @@
    "id": "monkey-2026-12-18-401910140-SPREAD-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -475,7 +475,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Radio check. Copy. Here's the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Houston Rockets 112.5, Memphis Grizzlies 114.2, so this covers by +5.2 (67% to cover by my numbers). I don't need a gun. I've got a spreadsheet and a scooter. bet365 NJ has Memphis Grizzlies +3.5 -102 (50.5% implied, 48.3% no-vig). Opened +3.5 -107; market has shifted 2.8% away from this side. Records say Memphis Grizzlies is undervalued by ~7.5%. My number: 48.7% to cash, EV -3.6% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.60). Report filed. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.43 typical margins."
+   "reasoning": "Radio check. Copy. Here's the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Houston Rockets 112.5, Memphis Grizzlies 114.2, so this covers by +5.2 (67% to cover by my numbers). I don't need a gun. I've got a spreadsheet and a scooter. bet365 NJ has Memphis Grizzlies +3.5 -102 (50.5% implied, 48.3% no-vig). Opened +3.5 -107; market has shifted 2.8% away from this side. Records say Memphis Grizzlies is undervalued by ~7.5%. My number: 48.7% to cash, EV -3.6% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.60). Report filed. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.43 typical margins.",
+   "final": "Houston Rockets 131, Memphis Grizzlies 104",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401884700",
@@ -781,15 +783,17 @@
    "id": "monkey-2026-12-18-401892957-SPREAD-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.654,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: big fav (-175 to -150)",
     "Rest: back-to-back game"
    ],
-   "reasoning": "Mall's quiet, board's not. Score Sheet: Seattle Kraken 3.4, Pittsburgh Penguins 3.4, so this covers by +1.5 (73% to cover by my numbers). Pittsburgh Penguins and Seattle Kraken on the second night of a back-to-back. Tired legs, logged. bet365 NJ has Seattle Kraken +1.5 -153 (60.5% implied, 58.0% no-vig). Records say Seattle Kraken is undervalued by ~6.5%. My number: 60.2% to cash, EV -0.5% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.19). Thin board: no true edge here; this is the daily-minimum play, kept small. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.62 typical margins."
+   "reasoning": "Mall's quiet, board's not. Score Sheet: Seattle Kraken 3.4, Pittsburgh Penguins 3.4, so this covers by +1.5 (73% to cover by my numbers). Pittsburgh Penguins and Seattle Kraken on the second night of a back-to-back. Tired legs, logged. bet365 NJ has Seattle Kraken +1.5 -153 (60.5% implied, 58.0% no-vig). Records say Seattle Kraken is undervalued by ~6.5%. My number: 60.2% to cash, EV -0.5% per unit. Memory: SPREAD plays are 2-1-0, +1.7u (sizing x1.19). Thin board: no true edge here; this is the daily-minimum play, kept small. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.62 typical margins.",
+   "final": "Seattle Kraken 4, Pittsburgh Penguins 5",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   }
  ],
  "brain": {
@@ -804,13 +808,13 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.00999,
-   "rec": 0.00565,
-   "dog": -0.059,
-   "home": -0.02033,
+   "move": -0.00409,
+   "rec": 0.00236,
+   "dog": -0.05886,
+   "home": -0.07337,
    "over": 0.0,
-   "long": -0.01214,
-   "proj": 0.1363,
+   "long": -0.01212,
+   "proj": 0.13832,
    "rest": 0.06
   },
   "segments": {
@@ -839,12 +843,12 @@
     "pl": -2.0
    },
    "Rest: no back-to-back": {
-    "n": 7,
+    "n": 8,
     "w": 2,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 8.0,
-    "pl": -2.305
+    "risked": 10.0,
+    "pl": -4.305
    },
    "League: NFL": {
     "n": 1,
@@ -855,36 +859,36 @@
     "pl": 0.877
    },
    "Market: SPREAD": {
+    "n": 7,
+    "w": 3,
+    "l": 4,
+    "p": 0,
+    "risked": 9.0,
+    "pl": -1.651
+   },
+   "Odds: fav (-149 to -101)": {
     "n": 5,
     "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 6.0,
-    "pl": -0.305
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 4,
-    "w": 2,
-    "l": 2,
-    "p": 0,
-    "risked": 5.0,
-    "pl": 0.695
+    "risked": 7.0,
+    "pl": -1.305
    },
    "Play: The Lock": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": 1.818
+    "risked": 4.0,
+    "pl": -0.182
    },
    "League: NBA": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": 1.818
+    "risked": 4.0,
+    "pl": -0.182
    },
    "League: NCAAB": {
     "n": 1,
@@ -917,9 +921,162 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "League: NHL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.654
+   },
+   "Odds: big fav (-175 to -150)": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.654
+   },
+   "Rest: back-to-back game": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.654
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Incident report: Graded 2: 1-1-0, -1.35u. Trusting home teams less now (weight -0.020 -> -0.073). Cold spot: Rest: no back-to-back (2-6, -4.3u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -1.35,
+      "picks": [
+       {
+        "pick": "Memphis Grizzlies +3.5",
+        "price": -102,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Houston Rockets 131, Memphis Grizzlies 104"
+       },
+       {
+        "pick": "Seattle Kraken +1.5",
+        "price": -153,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.65,
+        "final": "Seattle Kraken 4, Pittsburgh Penguins 5"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0203,
+      "new": -0.0734,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.01,
+      "new": -0.0041,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0056,
+      "new": 0.0024,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1363,
+      "new": 0.1383,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.18,
+      "before": 1.231,
+      "after": 0.982
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.18,
+      "before": 1.231,
+      "after": 0.982
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.3,
+      "before": 1.068,
+      "after": 0.896
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -4.3,
+      "before": 0.832,
+      "after": 0.731
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.65,
+      "before": 0.973,
+      "after": 0.882
+     },
+     {
+      "kind": "cold",
+      "key": "Rest: no back-to-back",
+      "w": 2,
+      "l": 6,
+      "pl": -4.3
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Incident report: Graded 2: 0-2-0, -2.00u. Trusting line movement less now (weight +0.081 -> -0.010). Cold spot: Rest: no back-to-back (2-5, -2.3u). Sizing it down.",
@@ -1292,7 +1449,7 @@
     ]
    }
   ],
-  "graded": 7,
+  "graded": 9,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -1310,13 +1467,13 @@
    {
     "date": "2026-12-18",
     "w": {
-     "move": -0.00999,
-     "rec": 0.00565,
-     "dog": -0.059,
-     "home": -0.02033,
+     "move": -0.00409,
+     "rec": 0.00236,
+     "dog": -0.05886,
+     "home": -0.07337,
      "over": 0.0,
-     "long": -0.01214,
-     "proj": 0.1363,
+     "long": -0.01212,
+     "proj": 0.13832,
      "rest": 0.06
     }
    }
@@ -1337,27 +1494,27 @@
   "NHL": {
    "su": [
     0,
-    0
+    1
    ],
    "ats": [
     0,
-    0,
+    1,
     0
    ]
   }
  },
- "updated": "2026-12-19T01:39:31.509059+00:00",
+ "updated": "2026-12-19T04:45:41.597848+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 2,
-  "losses": 5,
+  "wins": 3,
+  "losses": 6,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -2.3,
-  "risked": 8.0,
-  "roi": -0.2875,
-  "win_pct": 0.2857
+  "pending": 1,
+  "units": -3.65,
+  "risked": 11.0,
+  "roi": -0.3318,
+  "win_pct": 0.3333
  },
  "scoresheets": {
   "2026-12-17": [
@@ -1921,7 +2078,10 @@
     "away": "Detroit Red Wings"
    },
    "home_line": -1.5,
-   "result": null
+   "result": {
+    "home": 5,
+    "away": 2
+   }
   },
   {
    "date": "2026-12-18",
@@ -1938,7 +2098,10 @@
     "away": "Seattle Kraken"
    },
    "home_line": -1.5,
-   "result": null
+   "result": {
+    "home": 5,
+    "away": 4
+   }
   },
   {
    "date": "2026-12-18",

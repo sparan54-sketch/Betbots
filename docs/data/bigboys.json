@@ -1235,15 +1235,17 @@
    "id": "bigboys-2026-12-18-401910135-PROP-under",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Philly grad",
     "Prop: NBA points",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Weigh-in's done. Here's who tipped the scale. Philly-made big man: Mikal Bridges went to Villanova. City of Brotherly Love, city of brotherly props. Bridges weighs in at 209 pounds. DraftKings has Mikal Bridges Under 13.5 points -103 (50.7% implied, 47.9% no-vig). My number: 52.1% to cash, EV +2.7% per unit. Memory: Under plays are 3-6-0, -3.8u (sizing x0.54). See you at the weigh-in. Weigh-in: Mikal Bridges is listed at 209 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster)."
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. Philly-made big man: Mikal Bridges went to Villanova. City of Brotherly Love, city of brotherly props. Bridges weighs in at 209 pounds. DraftKings has Mikal Bridges Under 13.5 points -103 (50.7% implied, 47.9% no-vig). My number: 52.1% to cash, EV +2.7% per unit. Memory: Under plays are 3-6-0, -3.8u (sizing x0.54). See you at the weigh-in. Weigh-in: Mikal Bridges is listed at 209 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster).",
+   "final": "Mikal Bridges: 18 points",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401891810",
@@ -1386,15 +1388,17 @@
    "id": "bigboys-2026-12-18-401910135-PROP-yes",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: First basket",
     "Prop: NBA first basket",
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Weigh-in's done. Here's who tipped the scale. First basket: Jalen Brunson. Big men win the tip and big men live at the rim. Brunson weighs in at 190 pounds. FanDuel has Jalen Brunson first basket +500 (16.7% implied, 14.3% no-vig). My number: 14.7% to cash, EV -11.7% per unit. Memory: Under plays are 3-6-0, -3.8u (sizing x0.40). Thin board: no true edge here; this is the daily-minimum play, kept small. See you at the weigh-in. Weigh-in: Jalen Brunson is listed at 190 lbs on the New York Knicks roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. First basket: Jalen Brunson. Big men win the tip and big men live at the rim. Brunson weighs in at 190 pounds. FanDuel has Jalen Brunson first basket +500 (16.7% implied, 14.3% no-vig). My number: 14.7% to cash, EV -11.7% per unit. Memory: Under plays are 3-6-0, -3.8u (sizing x0.40). Thin board: no true edge here; this is the daily-minimum play, kept small. See you at the weigh-in. Weigh-in: Jalen Brunson is listed at 190 lbs on the New York Knicks roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play.",
+   "final": "First basket: Kyshawn George",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401910141",
@@ -1461,15 +1465,17 @@
    "id": "bigboys-2026-12-18-401910141-PROP-under",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Heaviest player",
     "Prop: NBA points",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Big bodies, big bets. Let's eat. 250 pounds of Ware. Heaviest priced player in the building. DraftKings has Kel'el Ware Under 14.5 points -117 (53.9% implied, 50.8% no-vig). My number: 52.9% to cash, EV -1.9% per unit. Memory: Heaviest player plays are 2-5-0, -4.4u (sizing x0.38). Thin board: no true edge here; this is the daily-minimum play, kept small. Pass the chanko. Weigh-in: Kel'el Ware is listed at 250 lbs on the Milwaukee Bucks roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Big bodies, big bets. Let's eat. 250 pounds of Ware. Heaviest priced player in the building. DraftKings has Kel'el Ware Under 14.5 points -117 (53.9% implied, 50.8% no-vig). My number: 52.9% to cash, EV -1.9% per unit. Memory: Heaviest player plays are 2-5-0, -4.4u (sizing x0.38). Thin board: no true edge here; this is the daily-minimum play, kept small. Pass the chanko. Weigh-in: Kel'el Ware is listed at 250 lbs on the Milwaukee Bucks roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Kel'el Ware: 27 points",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401892958",
@@ -1534,15 +1540,17 @@
    "id": "bigboys-2026-12-18-401892958-PROP-under",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Lightest on team",
     "Prop: NHL shots",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. 167 pounds? That's a snack. But he's the lightest on the Minnesota Wild and the little guy gets one shot a day. DraftKings has Maxim Shabanov Under 1.5 shots -105 (51.2% implied, 47.5% no-vig). My number: 49.4% to cash, EV -3.5% per unit. Memory: NHL shots plays are 2-6-0, -4.9u (sizing x0.44). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Maxim Shabanov is listed at 167 lbs on the Minnesota Wild roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Chanko's on the stove and the card's on the board. 167 pounds? That's a snack. But he's the lightest on the Minnesota Wild and the little guy gets one shot a day. DraftKings has Maxim Shabanov Under 1.5 shots -105 (51.2% implied, 47.5% no-vig). My number: 49.4% to cash, EV -3.5% per unit. Memory: NHL shots plays are 2-6-0, -4.9u (sizing x0.44). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Maxim Shabanov is listed at 167 lbs on the Minnesota Wild roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Maxim Shabanov: 2 shots",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   }
  ],
  "brain": {
@@ -1559,14 +1567,14 @@
   },
   "weights": {
    "move": 0.05301,
-   "rec": 0.03572,
-   "dog": -0.0738,
-   "home": -0.03444,
-   "over": -0.03163,
-   "long": -0.02418,
-   "heavy": 0.06815,
-   "philly": 0.1278,
-   "russian": -0.01841
+   "rec": 0.0358,
+   "dog": -0.08202,
+   "home": -0.03428,
+   "over": 0.05816,
+   "long": -0.03264,
+   "heavy": 0.05955,
+   "philly": 0.08825,
+   "russian": -0.04566
   },
   "segments": {
    "Play: Russian hockey": {
@@ -1578,12 +1586,12 @@
     "pl": -4.0
    },
    "Prop: NHL shots": {
-    "n": 9,
+    "n": 10,
     "w": 2,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 9.5,
-    "pl": -5.872
+    "risked": 10.5,
+    "pl": -6.872
    },
    "Prop side: Over": {
     "n": 6,
@@ -1594,20 +1602,20 @@
     "pl": -4.815
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 10,
+    "n": 13,
     "w": 4,
-    "l": 6,
+    "l": 9,
     "p": 0,
-    "risked": 10.5,
-    "pl": -3.094
+    "risked": 13.5,
+    "pl": -6.094
    },
    "Play: Heaviest player": {
-    "n": 7,
+    "n": 8,
     "w": 2,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 8.0,
-    "pl": -4.372
+    "risked": 9.0,
+    "pl": -5.372
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -1626,36 +1634,36 @@
     "pl": -1.0
    },
    "Play: First basket": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 4.0,
+    "pl": -4.0
    },
    "Prop: NBA first basket": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 4.0,
+    "pl": -4.0
    },
    "Prop side: Under": {
-    "n": 10,
+    "n": 14,
     "w": 3,
-    "l": 7,
+    "l": 11,
     "p": 0,
-    "risked": 10.5,
-    "pl": -4.779
+    "risked": 14.5,
+    "pl": -8.779
    },
    "Prop odds: longshot (+400 to +1000)": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 4.0,
+    "pl": -4.0
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -1666,12 +1674,12 @@
     "pl": -1.0
    },
    "Play: Philly grad": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.877
+    "risked": 2.0,
+    "pl": -0.123
    },
    "Prop: NBA rebounds": {
     "n": 1,
@@ -1714,12 +1722,12 @@
     "pl": -1.5
    },
    "Play: Lightest on team": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.901
+    "risked": 2.0,
+    "pl": -0.099
    },
    "Prop: NFL receiving yards": {
     "n": 1,
@@ -1730,15 +1738,180 @@
     "pl": 0.901
    },
    "Prop: NBA points": {
-    "n": 1,
+    "n": 3,
     "w": 0,
-    "l": 1,
+    "l": 3,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 3.5,
+    "pl": -3.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Dojo notes: Graded 4: 0-4-0, -4.00u. Trusting overs more now (weight -0.032 -> +0.058). Cold spot: Prop side: Under (3-11, -8.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.0,
+      "picks": [
+       {
+        "pick": "Mikal Bridges Under 13.5 points",
+        "price": -103,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Mikal Bridges: 18 points"
+       },
+       {
+        "pick": "Jalen Brunson first basket",
+        "price": 500,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "First basket: Kyshawn George"
+       },
+       {
+        "pick": "Kel'el Ware Under 14.5 points",
+        "price": -117,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Kel'el Ware: 27 points"
+       },
+       {
+        "pick": "Maxim Shabanov Under 1.5 shots",
+        "price": -105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Maxim Shabanov: 2 shots"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": -0.0316,
+      "new": 0.0582,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "philly",
+      "name": "Philly-college grads",
+      "old": 0.1278,
+      "new": 0.0882,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "russian",
+      "name": "Russian hockey players",
+      "old": -0.0184,
+      "new": -0.0457,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0682,
+      "new": 0.0595,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0242,
+      "new": -0.0326,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0738,
+      "new": -0.082,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.5,
+      "before": 0.837,
+      "after": 0.697
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.1,
+      "before": 1.117,
+      "after": 0.989
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly grad",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.12,
+      "before": 1.114,
+      "after": 0.986
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 9,
+      "p": 0,
+      "pl": -6.09,
+      "before": 0.803,
+      "after": 0.682
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 11,
+      "p": 0,
+      "pl": -8.78,
+      "before": 0.712,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 11,
+      "pl": -8.78
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting overs more now (weight -0.063 -> -0.032). Cold spot: Prop: NHL shots (2-7, -5.9u). Sizing it down.",
@@ -2534,7 +2707,7 @@
     ]
    }
   ],
-  "graded": 17,
+  "graded": 21,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -2582,14 +2755,14 @@
     "date": "2026-12-18",
     "w": {
      "move": 0.05301,
-     "rec": 0.03572,
-     "dog": -0.0738,
-     "home": -0.03444,
-     "over": -0.03163,
-     "long": -0.02418,
-     "heavy": 0.06815,
-     "philly": 0.1278,
-     "russian": -0.01841
+     "rec": 0.0358,
+     "dog": -0.08202,
+     "home": -0.03428,
+     "over": 0.05816,
+     "long": -0.03264,
+     "heavy": 0.05955,
+     "philly": 0.08825,
+     "russian": -0.04566
     }
    }
   ]
@@ -2602,18 +2775,18 @@
    "No Philly-college grad pick today: no prop on Cam Whitmore, Isas Waxter was priced in his range."
   ]
  },
- "updated": "2026-12-19T01:39:31.506013+00:00",
+ "updated": "2026-12-19T04:45:41.597848+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 4,
-  "losses": 13,
+  "losses": 17,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -11.09,
-  "risked": 18.5,
-  "roi": -0.5995,
-  "win_pct": 0.2353
+  "pending": 0,
+  "units": -15.09,
+  "risked": 22.5,
+  "roi": -0.6707,
+  "win_pct": 0.1905
  },
  "record_start": "2026-12-19"
 }

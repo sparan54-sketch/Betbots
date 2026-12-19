@@ -4378,15 +4378,17 @@
    "id": "joey-2026-12-18-401910138-ML-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.25,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Pull up a chair. Not that one. Boring wins pay for the house. Over at bet365 NJ: Detroit Pistons ML -120. That's 54.5% implied, 52.2% no-vig. Check the ledger: Detroit Pistons is undervalued by ~11.8%. The family's number: 57.3% to cash, +5.0% per unit in expectation. Memory: fav (-149 to -101) plays are 22-24-0, -8.0u (sizing x0.66). That's the way it's done."
+   "reasoning": "Pull up a chair. Not that one. Boring wins pay for the house. Over at bet365 NJ: Detroit Pistons ML -120. That's 54.5% implied, 52.2% no-vig. Check the ledger: Detroit Pistons is undervalued by ~11.8%. The family's number: 57.3% to cash, +5.0% per unit in expectation. Memory: fav (-149 to -101) plays are 22-24-0, -8.0u (sizing x0.66). That's the way it's done.",
+   "final": "Cleveland Cavaliers 109, Detroit Pistons 118",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401929626",
@@ -4516,15 +4518,17 @@
    "id": "joey-2026-12-18-401911353-SPREAD-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.943,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "This stays between us. We don't need 'em to win. We need 'em to stay close. Different business. The number at bet365 NJ: Grand Canyon Lopes +10.5 -106, 51.5% implied, 49.1% fair. Win-loss books have Grand Canyon Lopes undervalued by roughly 17.0%. My accountant says 54.4% to cash, EV +5.6% per unit. The books on SPREAD plays: 19-25-0, -11.3u (sizing x0.44). My door's always open. Knock first."
+   "reasoning": "This stays between us. We don't need 'em to win. We need 'em to stay close. Different business. The number at bet365 NJ: Grand Canyon Lopes +10.5 -106, 51.5% implied, 49.1% fair. Win-loss books have Grand Canyon Lopes undervalued by roughly 17.0%. My accountant says 54.4% to cash, EV +5.6% per unit. The books on SPREAD plays: 19-25-0, -11.3u (sizing x0.44). My door's always open. Knock first.",
+   "final": "Grand Canyon Lopes 88, Florida Gators 92",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401918984",
@@ -4590,15 +4594,17 @@
    "id": "joey-2026-12-18-401918984-ML-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab a cannoli and listen. Boring wins pay for the house. The number at bet365 NJ: East Carolina Pirates ML -109, 52.1% implied, 49.8% fair. The record don't lie: East Carolina Pirates is undervalued by ~9.2%. My accountant says 54.2% to cash, EV +4.0% per unit. I remember every fav (-149 to -101) play: 22-24-0, -8.0u, so the size is x0.60. It's not personal. It's business."
+   "reasoning": "Grab a cannoli and listen. Boring wins pay for the house. The number at bet365 NJ: East Carolina Pirates ML -109, 52.1% implied, 49.8% fair. The record don't lie: East Carolina Pirates is undervalued by ~9.2%. My accountant says 54.2% to cash, EV +4.0% per unit. I remember every fav (-149 to -101) play: 22-24-0, -8.0u, so the size is x0.60. It's not personal. It's business.",
+   "final": "Campbell Fighting Camels 89, East Carolina Pirates 80",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401891810",
@@ -4680,37 +4686,37 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.16392,
-   "rec": 0.36204,
-   "dog": -0.23257,
-   "home": 0.05458,
-   "over": -0.00792,
+   "move": 0.16673,
+   "rec": 0.38538,
+   "dog": -0.23209,
+   "home": 0.02115,
+   "over": -0.00789,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 26,
-    "w": 13,
-    "l": 13,
+    "n": 28,
+    "w": 14,
+    "l": 14,
     "p": 0,
-    "risked": 34.0,
-    "pl": -4.254
+    "risked": 36.0,
+    "pl": -4.311
    },
    "Market: SPREAD": {
-    "n": 44,
-    "w": 19,
+    "n": 45,
+    "w": 20,
     "l": 25,
     "p": 0,
-    "risked": 59.5,
-    "pl": -11.348
+    "risked": 60.5,
+    "pl": -10.405
    },
    "Odds: fav (-149 to -101)": {
-    "n": 46,
-    "w": 22,
-    "l": 24,
+    "n": 49,
+    "w": 24,
+    "l": 25,
     "p": 0,
-    "risked": 60.5,
-    "pl": -8.006
+    "risked": 64.0,
+    "pl": -6.813
    },
    "Signal: steam (line moved our way)": {
     "n": 36,
@@ -4745,28 +4751,28 @@
     "pl": -0.773
    },
    "League: NBA": {
-    "n": 8,
-    "w": 4,
+    "n": 9,
+    "w": 5,
     "l": 4,
     "p": 0,
-    "risked": 11.0,
-    "pl": -0.675
+    "risked": 12.5,
+    "pl": 0.575
    },
    "Market: ML": {
-    "n": 8,
-    "w": 5,
-    "l": 3,
+    "n": 10,
+    "w": 6,
+    "l": 4,
     "p": 0,
-    "risked": 10.0,
-    "pl": 0.637
+    "risked": 12.5,
+    "pl": 0.887
    },
    "Signal: record edge": {
-    "n": 12,
-    "w": 5,
-    "l": 7,
+    "n": 15,
+    "w": 7,
+    "l": 8,
     "p": 0,
-    "risked": 14.0,
-    "pl": -3.775
+    "risked": 17.5,
+    "pl": -2.582
    },
    "League: NHL": {
     "n": 8,
@@ -4866,6 +4872,120 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Note to the family: Graded 3: 2-1-0, +1.19u. Trusting home teams less now (weight +0.055 -> +0.021). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.19,
+      "picks": [
+       {
+        "pick": "Detroit Pistons ML",
+        "price": -120,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.25,
+        "final": "Cleveland Cavaliers 109, Detroit Pistons 118"
+       },
+       {
+        "pick": "Grand Canyon Lopes +10.5",
+        "price": -106,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Grand Canyon Lopes 88, Florida Gators 92"
+       },
+       {
+        "pick": "East Carolina Pirates ML",
+        "price": -109,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Campbell Fighting Camels 89, East Carolina Pirates 80"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0546,
+      "new": 0.0211,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.362,
+      "new": 0.3854,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1639,
+      "new": 0.1667,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 5,
+      "l": 4,
+      "p": 0,
+      "pl": 0.57,
+      "before": 0.954,
+      "after": 1.038
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 7,
+      "l": 8,
+      "p": 0,
+      "pl": -2.58,
+      "before": 0.793,
+      "after": 0.869
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 24,
+      "l": 25,
+      "p": 0,
+      "pl": -6.81,
+      "before": 0.838,
+      "after": 0.866
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 6,
+      "l": 3,
+      "pl": 2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Note to the family: Graded 1: 0-1-0, -1.00u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
@@ -6746,7 +6866,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 58,
+  "graded": 61,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -6850,27 +6970,27 @@
    {
     "date": "2026-12-18",
     "w": {
-     "move": 0.16392,
-     "rec": 0.36204,
-     "dog": -0.23257,
-     "home": 0.05458,
-     "over": -0.00792,
+     "move": 0.16673,
+     "rec": 0.38538,
+     "dog": -0.23209,
+     "home": 0.02115,
+     "over": -0.00789,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-19T01:39:31.479654+00:00",
+ "updated": "2026-12-19T04:45:41.597848+00:00",
  "summary": {
-  "wins": 19,
-  "losses": 36,
+  "wins": 21,
+  "losses": 37,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -21.07,
-  "risked": 70.0,
-  "roi": -0.301,
-  "win_pct": 0.3455
+  "pending": 1,
+  "units": -19.88,
+  "risked": 73.5,
+  "roi": -0.2705,
+  "win_pct": 0.3621
  },
  "preseason": [
   {

@@ -3207,15 +3207,17 @@
    "id": "kok-2026-12-18-401927065-SPREAD-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Hunty, listen. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Illinois Fighting Illini -34.5 -110 (52.4% implied, 50.0% no-vig). Opened -35.5 -110; market has shifted 3.0% away from this side. My number: 52.3% to cash, EV -0.1% per unit. Memory: NCAAW plays are 15-28-0, -8.8u (sizing x0.35). Put it on my tab."
+   "reasoning": "Hunty, listen. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Illinois Fighting Illini -34.5 -110 (52.4% implied, 50.0% no-vig). Opened -35.5 -110; market has shifted 3.0% away from this side. My number: 52.3% to cash, EV -0.1% per unit. Memory: NCAAW plays are 15-28-0, -8.8u (sizing x0.35). Put it on my tab.",
+   "final": "Western Illinois Leathernecks 43, Illinois Fighting Illini 85",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401916042",
@@ -3322,15 +3324,17 @@
    "id": "kok-2026-12-18-401912962-TOTAL-over",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "League: NCAAW",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. I like my games like my brunches: high scoring and over the limit. DraftKings has Over 171.5 -110 (52.4% implied, 50.0% no-vig). My number: 51.5% to cash, EV -1.7% per unit. Memory: NCAAW plays are 15-28-0, -8.8u (sizing x0.40). Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab."
+   "reasoning": "Pour the ros\u00e9, here's the tea. I like my games like my brunches: high scoring and over the limit. DraftKings has Over 171.5 -110 (52.4% implied, 50.0% no-vig). My number: 51.5% to cash, EV -1.7% per unit. Memory: NCAAW plays are 15-28-0, -8.8u (sizing x0.40). Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab.",
+   "final": "Baylor Bears 86, Tennessee Lady Volunteers 88",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401925628",
@@ -3459,12 +3463,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.44709,
-   "rec": 0.18028,
-   "dog": -0.0599,
-   "home": 0.032,
-   "over": 0.06076,
-   "long": 0.07181
+   "move": -0.45542,
+   "rec": 0.18104,
+   "dog": -0.05946,
+   "home": 0.05956,
+   "over": 0.08987,
+   "long": 0.07187
   },
   "segments": {
    "League: NCAAB": {
@@ -3492,12 +3496,12 @@
     "pl": -0.66
    },
    "Signal: fade (line moved against)": {
-    "n": 10,
-    "w": 4,
+    "n": 11,
+    "w": 5,
     "l": 6,
     "p": 0,
-    "risked": 14.5,
-    "pl": -4.798
+    "risked": 15.5,
+    "pl": -3.889
    },
    "League: NFL": {
     "n": 4,
@@ -3524,12 +3528,12 @@
     "pl": -7.074
    },
    "League: NCAAW": {
-    "n": 45,
-    "w": 16,
+    "n": 47,
+    "w": 18,
     "l": 29,
     "p": 0,
-    "risked": 47.0,
-    "pl": -8.164
+    "risked": 49.0,
+    "pl": -6.346
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -3540,28 +3544,28 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 19,
-    "w": 6,
+    "n": 20,
+    "w": 7,
     "l": 13,
     "p": 0,
-    "risked": 19.0,
-    "pl": -7.145
+    "risked": 20.0,
+    "pl": -6.236
    },
    "Odds: fav (-149 to -101)": {
-    "n": 18,
-    "w": 7,
+    "n": 20,
+    "w": 9,
     "l": 11,
     "p": 0,
-    "risked": 18.5,
-    "pl": -4.574
+    "risked": 20.5,
+    "pl": -2.756
    },
    "Signal: no strong signal": {
-    "n": 11,
-    "w": 3,
+    "n": 12,
+    "w": 4,
     "l": 8,
     "p": 0,
-    "risked": 11.5,
-    "pl": -5.382
+    "risked": 12.5,
+    "pl": -4.473
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -3572,12 +3576,12 @@
     "pl": -2.0
    },
    "Market: TOTAL": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.029
+    "risked": 4.0,
+    "pl": -0.12
    },
    "Market: NHL player shots": {
     "n": 9,
@@ -3629,6 +3633,125 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Dear diary: Graded 2: 2-0-0, +1.82u. Trusting overs more now (weight +0.061 -> +0.090). Cold spot: Market: ML (11-21, -10.1u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 1.82,
+      "picks": [
+       {
+        "pick": "Illinois Fighting Illini -34.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Western Illinois Leathernecks 43, Illinois Fighting Illini 85"
+       },
+       {
+        "pick": "Over 171.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Baylor Bears 86, Tennessee Lady Volunteers 88"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0608,
+      "new": 0.0899,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.032,
+      "new": 0.0596,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.4471,
+      "new": -0.4554,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.12,
+      "before": 0.896,
+      "after": 0.988
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 9,
+      "l": 11,
+      "p": 0,
+      "pl": -2.76,
+      "before": 0.787,
+      "after": 0.873
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 4,
+      "l": 8,
+      "p": 0,
+      "pl": -4.47,
+      "before": 0.693,
+      "after": 0.747
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 5,
+      "l": 6,
+      "p": 0,
+      "pl": -3.89,
+      "before": 0.748,
+      "after": 0.798
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 18,
+      "l": 29,
+      "p": 0,
+      "pl": -6.35,
+      "before": 0.801,
+      "after": 0.847
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 11,
+      "l": 21,
+      "pl": -10.08
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Dear diary: Graded 2: 1-1-0, +0.59u. Trusting team records more now (weight +0.135 -> +0.180). Cold spot: Market: ML (11-21, -10.1u). Sizing it down.",
@@ -5705,7 +5828,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 54,
+  "graded": 56,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -5809,27 +5932,27 @@
    {
     "date": "2026-12-18",
     "w": {
-     "move": -0.44709,
-     "rec": 0.18028,
-     "dog": -0.0599,
-     "home": 0.032,
-     "over": 0.06076,
-     "long": 0.07181
+     "move": -0.45542,
+     "rec": 0.18104,
+     "dog": -0.05946,
+     "home": 0.05956,
+     "over": 0.08987,
+     "long": 0.07187
     }
    }
   ]
  },
- "updated": "2026-12-19T01:39:31.486316+00:00",
+ "updated": "2026-12-19T04:45:41.597848+00:00",
  "summary": {
-  "wins": 21,
+  "wins": 23,
   "losses": 35,
   "pushes": 0,
   "voids": 1,
-  "pending": 2,
-  "units": -10.56,
-  "risked": 58.5,
-  "roi": -0.1805,
-  "win_pct": 0.375
+  "pending": 0,
+  "units": -8.74,
+  "risked": 60.5,
+  "roi": -0.1445,
+  "win_pct": 0.3966
  },
  "preseason": [
   {

@@ -1257,15 +1257,17 @@
    "id": "gunnin-2026-12-18-401909714-ML-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Saddle up, d-darlin'. It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it. 100% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Georgia State Panthers ML +1500 (6.2% implied, 6.0% no-vig). Records say Georgia State Panthers is undervalued by ~17.4%. My number: 7.8% to cash, EV +24.7% per unit. Memory: moonshot (+1001 and up) plays are 1-2-0, +10.4u (sizing x1.60). Now if y'all'll excuse me, there's b-boots at the mall need shinin'. Story: 100% of the money is on the other side (Action Network)."
+   "reasoning": "Saddle up, d-darlin'. It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it. 100% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Georgia State Panthers ML +1500 (6.2% implied, 6.0% no-vig). Records say Georgia State Panthers is undervalued by ~17.4%. My number: 7.8% to cash, EV +24.7% per unit. Memory: moonshot (+1001 and up) plays are 1-2-0, +10.4u (sizing x1.60). Now if y'all'll excuse me, there's b-boots at the mall need shinin'. Story: 100% of the money is on the other side (Action Network).",
+   "final": "Georgia State Panthers 70, Pittsburgh Panthers 77",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401891810",
@@ -1422,15 +1424,17 @@
    "id": "gunnin-2026-12-18-401910134-ML-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -3.0,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: they're due"
    ],
-   "reasoning": "Saddle up, d-darlin'. LA Clippers done lost 5 straight. Law of averages says they're D-D-DUE, sure as sunrise. 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has LA Clippers ML +360 (21.7% implied, 20.9% no-vig). Opened +392; market has shifted 1.9% toward this side. Records say LA Clippers is overvalued by ~2.7%. My number: 26.2% to cash, EV +20.4% per unit. Memory: dog (+200 to +399) plays are 3-6-0, +7.2u (sizing x1.60). Y-yeehaw. Story: LA Clippers have lost 5 straight (ESPN standings). Story: 97% of the money is on the other side (Action Network)."
+   "reasoning": "Saddle up, d-darlin'. LA Clippers done lost 5 straight. Law of averages says they're D-D-DUE, sure as sunrise. 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has LA Clippers ML +360 (21.7% implied, 20.9% no-vig). Opened +392; market has shifted 1.9% toward this side. Records say LA Clippers is overvalued by ~2.7%. My number: 26.2% to cash, EV +20.4% per unit. Memory: dog (+200 to +399) plays are 3-6-0, +7.2u (sizing x1.60). Y-yeehaw. Story: LA Clippers have lost 5 straight (ESPN standings). Story: 97% of the money is on the other side (Action Network).",
+   "final": "LA Clippers 106, Miami Heat 117",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401920419",
@@ -1505,15 +1509,17 @@
    "id": "gunnin-2026-12-18-401920419-ML-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "*spits* L-listen here, sugar. 96% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. My good eye's color blind and the other one don't work at all, so I don't read jerseys. I read the s-s-story. bet365 NJ has High Point Panthers ML +270 (27.0% implied, 25.9% no-vig). Opened +327; market has shifted 3.3% toward this side. Records say High Point Panthers is undervalued by ~17.5%. My number: 31.6% to cash, EV +16.9% per unit. Memory: too obvious plays are 2-2-0, +15.7u (sizing x1.60). Ride or die, p-partner. Story: 96% of the money is on the other side (Action Network)."
+   "reasoning": "*spits* L-listen here, sugar. 96% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. My good eye's color blind and the other one don't work at all, so I don't read jerseys. I read the s-s-story. bet365 NJ has High Point Panthers ML +270 (27.0% implied, 25.9% no-vig). Opened +327; market has shifted 3.3% toward this side. Records say High Point Panthers is undervalued by ~17.5%. My number: 31.6% to cash, EV +16.9% per unit. Memory: too obvious plays are 2-2-0, +15.7u (sizing x1.60). Ride or die, p-partner. Story: 96% of the money is on the other side (Action Network).",
+   "final": "High Point Panthers 74, LSU Tigers 113",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
    "event_id": "401916294",
@@ -1587,15 +1593,17 @@
    "id": "gunnin-2026-12-18-401916294-ML-away",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "*spits* L-listen here, sugar. 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ has Missouri Tigers ML +355 (22.0% implied, 21.1% no-vig). Records say Missouri Tigers is undervalued by ~6.9%. My number: 26.1% to cash, EV +18.6% per unit. Memory: too obvious plays are 2-2-0, +15.7u (sizing x1.60). See y'all at high noon. Story: 97% of the money is on the other side (Action Network)."
+   "reasoning": "*spits* L-listen here, sugar. 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ has Missouri Tigers ML +355 (22.0% implied, 21.1% no-vig). Records say Missouri Tigers is undervalued by ~6.9%. My number: 26.1% to cash, EV +18.6% per unit. Memory: too obvious plays are 2-2-0, +15.7u (sizing x1.60). See y'all at high noon. Story: 97% of the money is on the other side (Action Network).",
+   "final": "Missouri Tigers 57, Indiana Hoosiers 92",
+   "graded_at": "2026-12-19T04:45:41.597848+00:00"
   }
  ],
  "brain": {
@@ -1612,41 +1620,41 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.04782,
-   "rec": 0.08471,
-   "dog": 0.07692,
-   "home": -0.07895,
+   "move": 0.04004,
+   "rec": 0.06052,
+   "dog": 0.02144,
+   "home": -0.02345,
    "over": 0.0,
-   "long": 0.04774,
-   "due": 0.37985,
-   "hot": 0.2948,
-   "obvious": 0.37713,
+   "long": 0.01137,
+   "due": 0.36375,
+   "hot": 0.29484,
+   "obvious": 0.32165,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 5.0,
+    "pl": -5.0
    },
    "League: NCAAB": {
-    "n": 8,
+    "n": 11,
     "w": 2,
-    "l": 6,
-    "p": 0,
-    "risked": 11.5,
-    "pl": 9.7
-   },
-   "Market: ML": {
-    "n": 12,
-    "w": 3,
     "l": 9,
     "p": 0,
-    "risked": 18.5,
-    "pl": 14.1
+    "risked": 17.5,
+    "pl": 3.7
+   },
+   "Market: ML": {
+    "n": 16,
+    "w": 3,
+    "l": 13,
+    "p": 0,
+    "risked": 27.5,
+    "pl": 5.1
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 4,
@@ -1657,20 +1665,20 @@
     "pl": -6.5
    },
    "Odds: dog (+200 to +399)": {
-    "n": 10,
+    "n": 13,
     "w": 4,
-    "l": 6,
+    "l": 9,
     "p": 0,
-    "risked": 19.0,
-    "pl": 15.55
+    "risked": 27.0,
+    "pl": 7.55
    },
    "Signal: too obvious": {
-    "n": 4,
+    "n": 6,
     "w": 2,
-    "l": 2,
+    "l": 4,
     "p": 0,
-    "risked": 5.5,
-    "pl": 15.7
+    "risked": 10.5,
+    "pl": 10.7
    },
    "League: NHL": {
     "n": 3,
@@ -1697,12 +1705,12 @@
     "pl": -0.2
    },
    "Signal: they're due": {
-    "n": 2,
+    "n": 3,
     "w": 2,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 4.5,
-    "pl": 13.95
+    "risked": 7.5,
+    "pl": 10.95
    },
    "League: NCAAW": {
     "n": 2,
@@ -1713,20 +1721,20 @@
     "pl": -2.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": 10.4
+    "risked": 4.0,
+    "pl": 9.4
    },
    "League: NBA": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 5.5,
-    "pl": 2.8
+    "risked": 8.5,
+    "pl": -0.2
    },
    "Signal: record edge": {
     "n": 4,
@@ -1746,6 +1754,188 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-18",
+    "text": "Campfire notes: Graded 4: 0-4-0, -9.00u. Trusting home teams more now (weight -0.079 -> -0.023). Cold spot: Odds: longshot (+400 to +1000) (0-4, -6.5u). Sizing it down. Hot spot: Signal: too obvious (2-4, +10.7u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -9.0,
+      "picks": [
+       {
+        "pick": "Georgia State Panthers ML",
+        "price": 1500,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Georgia State Panthers 70, Pittsburgh Panthers 77"
+       },
+       {
+        "pick": "LA Clippers ML",
+        "price": 360,
+        "units": 3.0,
+        "result": "loss",
+        "pl": -3.0,
+        "final": "LA Clippers 106, Miami Heat 117"
+       },
+       {
+        "pick": "High Point Panthers ML",
+        "price": 270,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "High Point Panthers 74, LSU Tigers 113"
+       },
+       {
+        "pick": "Missouri Tigers ML",
+        "price": 355,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "Missouri Tigers 57, Indiana Hoosiers 92"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.079,
+      "new": -0.0234,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.3771,
+      "new": 0.3216,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0769,
+      "new": 0.0214,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0477,
+      "new": 0.0114,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0847,
+      "new": 0.0605,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "due",
+      "name": "they're due (losing streak)",
+      "old": 0.3799,
+      "new": 0.3638,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0478,
+      "new": 0.04,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -0.2,
+      "before": 1.292,
+      "after": 0.985
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 9,
+      "p": 0,
+      "pl": 3.7,
+      "before": 1.419,
+      "after": 1.222
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 3,
+      "l": 13,
+      "p": 0,
+      "pl": 5.1,
+      "before": 1.419,
+      "after": 1.229
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 9,
+      "p": 0,
+      "pl": 7.55,
+      "before": 1.419,
+      "after": 1.363
+     },
+     {
+      "kind": "segment",
+      "key": "Play: High Noon (+500 or longer)",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -5.0,
+      "before": 0.67,
+      "after": 0.625
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 4,
+      "pl": -6.5
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: too obvious",
+      "w": 2,
+      "l": 4,
+      "pl": 10.7
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Campfire notes: Graded 1: 1-0-0, +8.40u. Trusting it's too obvious (public on the other side) more now (weight +0.336 -> +0.377). Cold spot: Odds: longshot (+400 to +1000) (0-4, -6.5u). Sizing it down. Hot spot: Signal: too obvious (2-2, +15.7u). Leaning in.",
@@ -2389,7 +2579,7 @@
     ]
    }
   ],
-  "graded": 17,
+  "graded": 21,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -2439,31 +2629,31 @@
    {
     "date": "2026-12-18",
     "w": {
-     "move": 0.04782,
-     "rec": 0.08471,
-     "dog": 0.07692,
-     "home": -0.07895,
+     "move": 0.04004,
+     "rec": 0.06052,
+     "dog": 0.02144,
+     "home": -0.02345,
      "over": 0.0,
-     "long": 0.04774,
-     "due": 0.37985,
-     "hot": 0.2948,
-     "obvious": 0.37713,
+     "long": 0.01137,
+     "due": 0.36375,
+     "hot": 0.29484,
+     "obvious": 0.32165,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-19T01:39:31.502893+00:00",
+ "updated": "2026-12-19T04:45:41.597848+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 5,
-  "losses": 12,
+  "losses": 16,
   "pushes": 0,
   "voids": 1,
-  "pending": 4,
-  "units": 19.45,
-  "risked": 28.5,
-  "roi": 0.6825,
-  "win_pct": 0.2941
+  "pending": 0,
+  "units": 10.45,
+  "risked": 37.5,
+  "roi": 0.2787,
+  "win_pct": 0.2381
  }
 }

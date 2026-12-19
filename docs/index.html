@@ -290,6 +290,27 @@
   .t-lan .scene-title b.struck::after { content: ""; position: absolute; left: -4%; right: -4%; top: 48%; height: .16em; background: #e4002b; border-radius: 3px; transform: rotate(-4deg); box-shadow: 0 2px 6px #0008; }
   .t-lan .scene-title span.future { font: 400 clamp(13px, 2cqw, 20px) Bungee, sans-serif; color: #ffd34d; background: #7a0f1d; border: 2px solid #ffd34d; padding: 3px 10px; letter-spacing: 1px; }
   nav button[data-tab="lan"] s { text-decoration: line-through #e4002b 3px; }
+  /* management notice: a taped-up paper poster at the top of each bot's tab (not the Gunnin' Ranch) */
+  .below .notice { display: grid; grid-template-columns: 190px 1fr; gap: 20px; align-items: center; max-width: 880px; margin: 4px auto 30px;
+    background: #f3ead0; color: #1b1b1b; border: 2px solid #d6c79c; border-radius: 4px; padding: 20px 24px 16px; position: relative;
+    transform: rotate(-.7deg); box-shadow: 0 12px 26px #0009, inset 0 0 40px #d9c89a66; }
+  .below .notice::before, .below .notice::after { content: ""; position: absolute; top: -12px; width: 92px; height: 26px; background: #e9dcae; opacity: .85;
+    border: 1px solid #cbb983; }
+  .below .notice::before { left: 22px; transform: rotate(-8deg); } .below .notice::after { right: 22px; transform: rotate(7deg); }
+  .below .notice svg { width: 190px; height: auto; display: block; }
+  .below .notice h3 { font: 400 38px/1 Bungee, sans-serif; color: #c62828; letter-spacing: 6px; margin: 0 0 10px; text-shadow: none; }
+  .below .notice .msg { font: 800 19px/1.35 Inter, system-ui, sans-serif; text-transform: uppercase; margin: 0 0 12px; color: #1b1b1b; }
+  .below .notice .msg b { color: #c62828; }
+  .below .notice .who { font: 400 15px Bungee, sans-serif; color: #1b1b1b; margin: 0; letter-spacing: .5px; }
+  .below .notice .who span { background: #ffd21f; padding: 1px 6px; }
+  .below .notice .quote { font: italic 500 14px Inter, system-ui, sans-serif; color: #4a4232; margin: 4px 0 10px; }
+  .below .notice .fine { font: 600 11px Inter, system-ui, sans-serif; color: #7a6d4f; letter-spacing: .5px; text-transform: uppercase; margin: 0;
+    border-top: 1px dashed #b9a978; padding-top: 7px; }
+  @media (max-width: 640px) {
+    .below .notice { grid-template-columns: 1fr; text-align: center; gap: 8px; padding: 18px 16px 14px; transform: rotate(-1deg); }
+    .below .notice svg { width: 170px; margin: 0 auto; }
+    .below .notice h3 { font-size: 32px; } .below .notice .msg { font-size: 16px; }
+  }
   .t-lan .retired h2 { color: #ffd34d; }
   .sumb.mk { background: #eef3f9; color: #141b29; border: 3px solid #1f3a68; box-shadow: 0 0 0 5px #ffd21f, 0 12px 28px #000a; }
   .sumb.mk h3 { font: 400 clamp(22px, 3.4vw, 30px) Bungee, sans-serif; color: #1f3a68; letter-spacing: 1px; }
@@ -2814,7 +2835,106 @@ function renderCeo() {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters.ceo[sel.dataset.f] || ""; sel.onchange = () => { state.filters.ceo[sel.dataset.f] = sel.value; renderLog("ceo"); }; });
   renderLog("ceo");
 }
-function draw(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+// ---------------------------------------------------------------- management notice (every bot's tab but the Gunnin' Ranch)
+// Each tab gets its own replacement: an original goofy, aloof cartoon who takes over any bot that hits -25 units.
+const NK = 'stroke="#1b1b1b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+const NOTICE_ART = {
+  // Gary: a lumpy potato with a unibrow, sipping a juice box and looking off at nothing
+  gary: `<path d="M48 220 Q54 172 100 166 Q146 172 152 220Z" fill="#c0392b" ${NK}/>
+    <ellipse cx="55" cy="102" rx="8" ry="13" fill="#c9a26b" ${NK}/><ellipse cx="150" cy="94" rx="6" ry="9" fill="#c9a26b" ${NK}/>
+    <path d="M60 70 Q58 35 95 30 Q140 26 148 62 Q158 100 140 140 Q120 172 88 166 Q55 160 52 125 Q46 98 60 70Z" fill="#c9a26b" ${NK}/>
+    <circle cx="78" cy="58" r="3" fill="#a8834f"/><circle cx="132" cy="124" r="4" fill="#a8834f"/><circle cx="70" cy="142" r="2.5" fill="#a8834f"/>
+    <path d="M95 31 q-4 -14 3 -20 M103 30 q2 -12 10 -14 M89 33 q-10 -8 -8 -18" fill="none" ${NK}/>
+    <path d="M70 80 Q100 66 132 80" fill="none" stroke="#3b2a1a" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="86" cy="94" rx="11" ry="8" fill="#fff" ${NK}/><ellipse cx="120" cy="94" rx="11" ry="8" fill="#fff" ${NK}/>
+    <circle cx="92" cy="97" r="3.5" fill="#1b1b1b"/><circle cx="126" cy="97" r="3.5" fill="#1b1b1b"/>
+    <path d="M75 94 a11 8 0 0 1 22 0Z M109 94 a11 8 0 0 1 22 0Z" fill="#c9a26b" ${NK}/>
+    <path d="M103 102 q9 14 -4 18" fill="none" ${NK}/>
+    <ellipse cx="104" cy="138" rx="5" ry="4" fill="#5a2a1a" ${NK}/>
+    <path d="M106 136 L136 118" stroke="#e74c3c" stroke-width="4" stroke-linecap="round"/>
+    <rect x="128" y="132" width="26" height="34" rx="2" fill="#ffd21f" ${NK}/><path d="M133 142 h16 M133 150 h12" stroke="#1b1b1b" stroke-width="2"/>
+    <ellipse cx="140" cy="172" rx="15" ry="9" fill="#c9a26b" ${NK}/>`,
+  // Dale: a noodle-shaped man with a bowl cut, crossed eyes and two big buck teeth
+  dale: `<path d="M60 220 Q62 180 100 176 Q138 180 140 220Z" fill="#2e8b57" ${NK}/>
+    <rect x="90" y="150" width="20" height="32" fill="#f1c9a5" ${NK}/>
+    <ellipse cx="61" cy="106" rx="10" ry="16" fill="#f1c9a5" ${NK}/><ellipse cx="139" cy="106" rx="10" ry="16" fill="#f1c9a5" ${NK}/>
+    <ellipse cx="100" cy="100" rx="38" ry="62" fill="#f1c9a5" ${NK}/>
+    <path d="M60 96 Q58 36 100 36 Q142 36 140 96 L130 88 L119 96 L108 87 L97 96 L86 87 L75 96 L66 89Z" fill="#6b4423" ${NK}/>
+    <circle cx="84" cy="110" r="12" fill="#fff" ${NK}/><circle cx="116" cy="110" r="12" fill="#fff" ${NK}/>
+    <circle cx="91" cy="112" r="5" fill="#1b1b1b"/><circle cx="109" cy="112" r="5" fill="#1b1b1b"/>
+    <path d="M100 114 q-5 18 6 22" fill="none" ${NK}/>
+    <path d="M82 142 Q100 156 118 142Z" fill="#5a2a1a" ${NK}/>
+    <rect x="93" y="142" width="7" height="11" fill="#fff" ${NK}/><rect x="100" y="142" width="7" height="11" fill="#fff" ${NK}/>`,
+  // Skeeter: a traffic cone for a hat, mismatched eyes, tongue out, holding one limp fry
+  skeeter: `<path d="M46 220 Q52 172 100 168 Q148 172 154 220Z" fill="#8e8e8e" ${NK}/><path d="M86 172 L92 206 M114 172 L108 206" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="100" cy="118" r="52" fill="#e8b996" ${NK}/>
+    <path d="M73 72 L100 6 L127 72Z" fill="#ff7a1a" ${NK}/><path d="M87 38 L113 38 L118 50 L82 50Z" fill="#fff"/>
+    <rect x="60" y="66" width="80" height="11" rx="3" fill="#ff7a1a" ${NK}/>
+    <circle cx="80" cy="112" r="15" fill="#fff" ${NK}/><circle cx="80" cy="116" r="5.5" fill="#1b1b1b"/>
+    <circle cx="121" cy="110" r="7" fill="#fff" ${NK}/><circle cx="122" cy="111" r="3" fill="#1b1b1b"/>
+    <path d="M98 118 q6 8 -2 12" fill="none" ${NK}/>
+    <path d="M84 142 Q100 152 118 140" fill="none" ${NK}/><path d="M97 147 q3 17 13 5Z" fill="#ff7aa2" ${NK}/>
+    <g fill="#9b7a5f"><circle cx="76" cy="150" r="1.6"/><circle cx="84" cy="158" r="1.6"/><circle cx="96" cy="163" r="1.6"/><circle cx="110" cy="162" r="1.6"/><circle cx="122" cy="155" r="1.6"/><circle cx="128" cy="146" r="1.6"/></g>
+    <path d="M148 152 q22 -8 14 -36" fill="none" stroke="#e8c547" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="148" cy="162" rx="12" ry="9" fill="#e8b996" ${NK}/>`,
+  // Wendell: a giant nose under a bucket hat, eyes like two dots, mouth hanging open, drooling a little
+  wendell: `<path d="M42 220 Q48 168 100 164 Q152 168 158 220Z" fill="#f4d35e" ${NK}/>
+    <circle cx="70" cy="200" r="7" fill="#e76f51"/><circle cx="130" cy="194" r="7" fill="#e76f51"/><circle cx="104" cy="212" r="5" fill="#2a9d8f"/>
+    <ellipse cx="100" cy="118" rx="56" ry="50" fill="#f0c8a0" ${NK}/>
+    <path d="M70 152 Q100 180 130 152" fill="none" ${NK}/>
+    <path d="M58 92 Q60 48 100 46 Q140 48 142 92Z" fill="#6a8caf" ${NK}/>
+    <path d="M36 96 Q100 70 164 96 L154 104 Q100 84 46 104Z" fill="#5a7ba0" ${NK}/>
+    <circle cx="80" cy="110" r="3.2" fill="#1b1b1b"/><circle cx="120" cy="110" r="3.2" fill="#1b1b1b"/>
+    <path d="M71 105 l13 -3 M116 102 l13 3" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="100" cy="128" rx="21" ry="18" fill="#e89a8a" ${NK}/><circle cx="93" cy="134" r="2.5" fill="#1b1b1b"/><circle cx="107" cy="134" r="2.5" fill="#1b1b1b"/>
+    <ellipse cx="100" cy="155" rx="12" ry="7" fill="#5a2a1a" ${NK}/>
+    <path d="M109 159 q3 12 -1 17 q-5 -2 -2 -9Z" fill="#9fd3ff" stroke="#1b1b1b" stroke-width="2"/>`,
+  // Lil' Timmy: a tiny head on a long stick neck, giant shades slid down, one tooth, arms crossed
+  timmy: `<path d="M60 220 L64 172 Q100 160 136 172 L140 220Z" fill="#fff" ${NK}/>
+    <path d="M78 176 Q100 196 122 176" fill="none" stroke="#e8b923" stroke-width="3"/>
+    <path d="M58 194 L140 200" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M58 194 L140 200" stroke="#e0b48c" stroke-width="11" stroke-linecap="round"/>
+    <path d="M60 204 L142 190" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round"/><path d="M60 204 L142 190" stroke="#e0b48c" stroke-width="11" stroke-linecap="round"/>
+    <rect x="95" y="108" width="10" height="62" fill="#e0b48c" ${NK}/>
+    <circle cx="100" cy="94" r="26" fill="#e0b48c" ${NK}/>
+    <path d="M80 76 q18 -26 42 -6 q-14 -6 -22 2 q-8 -6 -20 4Z" fill="#2b2b2b" ${NK}/>
+    <circle cx="90" cy="84" r="3" fill="#1b1b1b"/><circle cx="111" cy="84" r="3" fill="#1b1b1b"/>
+    <rect x="60" y="90" width="36" height="22" rx="8" fill="#1b1b1b"/><rect x="104" y="90" width="36" height="22" rx="8" fill="#1b1b1b"/>
+    <path d="M96 97 h8" stroke="#1b1b1b" stroke-width="3"/><path d="M66 95 l10 -2" stroke="#fff" stroke-width="2" opacity=".6"/>
+    <path d="M89 112 q11 -4 22 0" fill="none" stroke="#3b2a1a" stroke-width="2.5"/>
+    <rect x="99" y="114" width="5" height="6" fill="#fff" stroke="#1b1b1b" stroke-width="1.5"/>`,
+  // Mr. Blorp: a green blob in a tiny tie, crooked glasses, eyes rolled up, blowing a gum bubble
+  blorp: `<path d="M38 214 Q26 122 68 70 Q100 38 132 70 Q174 122 162 214Q146 206 134 214 Q118 204 100 214 Q82 204 66 214 Q52 206 38 214Z" fill="#9bc53d" ${NK}/>
+    <ellipse cx="78" cy="62" rx="8" ry="5" fill="#c3e07d" transform="rotate(-30 78 62)"/>
+    <path d="M94 158 h12 l3 6 l-9 24 l-9 -24Z" fill="#c0392b" ${NK}/><rect x="94" y="152" width="12" height="8" fill="#a83226" ${NK}/>
+    <path d="M68 88 Q100 76 132 88" fill="none" stroke="#2f3d12" stroke-width="7" stroke-linecap="round"/>
+    <g transform="rotate(-9 100 104)"><circle cx="84" cy="104" r="13" fill="#fff" ${NK}/><circle cx="116" cy="104" r="13" fill="#fff" ${NK}/><path d="M97 104 h6" ${NK}/>
+    <circle cx="84" cy="96" r="4" fill="#1b1b1b"/><circle cx="116" cy="96" r="4" fill="#1b1b1b"/></g>
+    <circle cx="112" cy="134" r="19" fill="#ff8fc7" ${NK}/><path d="M104 126 q4 -5 10 -4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M86 136 q6 4 10 0" fill="none" ${NK}/>`,
+};
+const NOTICES = {
+  joey: { art: "gary", name: "Gary", quote: "\"Oh, the bets? Yeah. I'll do the bets, I guess.\"" },
+  kok: { art: "dale", name: "Dale", quote: "\"I don't really watch sports. Which one has the hoops?\"" },
+  lan: { art: "skeeter", name: "Skeeter", quote: "\"Is this the line for the bathroom?\"" },
+  chode: { art: "wendell", name: "Wendell", quote: "\"I'd put it all on the blue team. No reason.\"" },
+  bigboys: { art: "timmy", name: "Lil' Timmy", quote: "\"Whatever, bro.\"" },
+  ceo: { art: "blorp", name: "Mr. Blorp", quote: "\"Sorry, I wasn't listening. Is there lunch?\"" },
+};
+function noticeHtml(n) {
+  return `<aside class="notice" role="note" aria-label="Notice from management">
+    <svg viewBox="0 0 200 220" role="img" aria-label="${esc(n.name)}, the replacement">${NOTICE_ART[n.art]}</svg>
+    <div><h3>NOTICE</h3>
+      <p class="msg">Tomorrow records reset.... All bots <b>retired/terminated</b> and replaced with him if <b>-25 units</b> at any point.</p>
+      <p class="who">Meet your replacement: <span>${esc(n.name)}</span></p>
+      <p class="quote">${esc(n.quote)}</p>
+      <p class="fine">Posted Sat, Dec 19, 2026 · Management</p></div></aside>`;
+}
+function postNotice(tab) {
+  const n = NOTICES[tab], below = n && document.querySelector(`#tab-${tab} .below`);
+  if (below && !below.querySelector(".notice")) below.insertAdjacentHTML("afterbegin", noticeHtml(n));
+}
+function draw(tab) { drawTab(tab); postNotice(tab); }
+function drawTab(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
   ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);

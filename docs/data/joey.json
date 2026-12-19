@@ -4444,15 +4444,17 @@
    "id": "joey-2026-12-18-401929626-SPREAD-home",
    "date": "2026-12-18",
    "made_at": "2026-12-18T12:49:26.588413+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.833,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "You didn't hear this from me. We don't chase longshots. We collect. bet365 NJ put up UC Irvine Anteaters +4.5 -120 (54.5% implied, 52.2% without the vig). This thing opened +4.5 -117. Since then the market's moved 1.5% away from us. Win-loss books have UC Irvine Anteaters undervalued by roughly 14.8%. My accountant says 57.8% to cash, EV +6.0% per unit. Family history on SPREAD plays: 19-25-0, -11.3u (sizing x0.44). Tell the bookie to get the cash ready."
+   "reasoning": "You didn't hear this from me. We don't chase longshots. We collect. bet365 NJ put up UC Irvine Anteaters +4.5 -120 (54.5% implied, 52.2% without the vig). This thing opened +4.5 -117. Since then the market's moved 1.5% away from us. Win-loss books have UC Irvine Anteaters undervalued by roughly 14.8%. My accountant says 57.8% to cash, EV +6.0% per unit. Family history on SPREAD plays: 19-25-0, -11.3u (sizing x0.44). Tell the bookie to get the cash ready.",
+   "final": "New Mexico Lobos 79, UC Irvine Anteaters 88",
+   "graded_at": "2026-12-19T05:53:13.584721+00:00"
   },
   {
    "event_id": "401911353",
@@ -4674,6 +4676,310 @@
    "reasoning": "Word came down from the top floor. Prop of the day goes to St\u00fctzle. Reliable, like a good mechanic. BetOnline.ag is hangin' Tim St\u00fctzle Under 2.5 shots at -172: 63.2% implied, 59.5% once you strip the juice. I make it 59.7% to cash, EV -5.7% per unit. Memory: player props plays are 1-2-0, -1.4u (sizing x0.66). Out of 241 player prop sides I looked at, this is the likeliest to hit. Now get outta here.",
    "final": "Tim St\u00fctzle: 3 shots",
    "graded_at": "2026-12-18T23:31:57.286819+00:00"
+  },
+  {
+   "event_id": "401911825",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T18:00Z",
+   "matchup": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "The Citadel Bulldogs",
+   "pick": "The Citadel Bulldogs +12.5",
+   "line": 12.5,
+   "open_line": 11.5,
+   "price": -107,
+   "open_price": -105,
+   "implied": 0.5169,
+   "fair": 0.4935,
+   "prob": 0.5616,
+   "ev": 0.0864,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.1476586987432582,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.742,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911825",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
+   "read_at": "2026-12-19T05:53:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-19-401911825-SPREAD-home",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Sit down, I'm only sayin' this once. We don't chase longshots. We collect. DraftKings has The Citadel Bulldogs +12.5 -107 (51.7% implied, 49.4% no-vig). This thing opened +11.5 -105. Since then the market's moved 3.0% away from us. Check the ledger: The Citadel Bulldogs is undervalued by ~22.9%. I make it 56.2% to cash, EV +8.6% per unit. Memory: SPREAD plays are 21-25-0, -9.6u (sizing x0.74). Don't make me come down there."
+  },
+  {
+   "event_id": "401921675",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T22:00Z",
+   "matchup": "Gonzaga Bulldogs @ Michigan State Spartans",
+   "market": "ML",
+   "side": "home",
+   "team": "Michigan State Spartans",
+   "pick": "Michigan State Spartans ML",
+   "line": null,
+   "open_line": null,
+   "price": -115,
+   "open_price": -159,
+   "implied": 0.5349,
+   "fair": 0.5108,
+   "prob": 0.5675,
+   "ev": 0.061,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.7561932366611568,
+    "rec": 0.932843209879306,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.969,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921675",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
+   "read_at": "2026-12-19T05:53:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-19-401921675-ML-home",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Capisce? Here's the play. You don't build an empire on hunches. You build it on favorites. DraftKings is hangin' Michigan State Spartans ML at -115: 53.5% implied, 51.1% once you strip the juice. This thing opened -159. Since then the market's moved 7.6% away from us. Records say Michigan State Spartans is undervalued by ~18.7%. The family's number: 56.8% to cash, +6.1% per unit in expectation. The ledger on fav (-149 to -101) plays reads 25-25-0, -6.0u; sizing x0.97. Salute."
+  },
+  {
+   "event_id": "401918954",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T18:30Z",
+   "matchup": "Eastern Michigan Eagles @ Louisville Cardinals",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Eastern Michigan Eagles",
+   "pick": "Eastern Michigan Eagles +24.5",
+   "line": 24.5,
+   "open_line": 23.5,
+   "price": -106,
+   "open_price": -112,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.551,
+   "ev": 0.0708,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.0486340861344399,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.742,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918954",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
+   "read_at": "2026-12-19T05:53:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-19-401918954-SPREAD-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Somebody get the door. Boring wins pay for the house. The number at DraftKings: Eastern Michigan Eagles +24.5 -106, 51.5% implied, 49.1% fair. Came out at +23.5 -112, and it's walked 3.0% away from this side since. Records say Eastern Michigan Eagles is undervalued by ~21.0%. I make it 55.1% to cash, EV +7.1% per unit. The ledger on SPREAD plays reads 21-25-0, -9.6u; sizing x0.74. Kiss the ring."
+  },
+  {
+   "event_id": "401874297",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-19T20:30Z",
+   "matchup": "Boise State Broncos @ Texas Longhorns",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Boise State Broncos",
+   "pick": "Boise State Broncos +17.5",
+   "line": 17.5,
+   "open_line": 21.0,
+   "price": -110,
+   "open_price": -110,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.571,
+   "ev": 0.0901,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.05,
+    "rec": 1.0786863388361008,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.65
+   },
+   "forced": false,
+   "seg_mult": 0.512,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-19T05:53:37+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 61,
+    "money": 74,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-19T05:53:37+00:00",
+    "other": {
+     "tickets": 39,
+     "money": 26
+    }
+   },
+   "id": "joey-2026-12-19-401874297-SPREAD-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Somebody get the door. The sharps got here first. No shame in followin' the right people. bet365 NJ is dealin' Boise State Broncos +17.5 -110. Implied 52.4%; take the vig out and it's 50.0%. This thing opened +21 -110. Since then the market's moved 10.5% toward us. Win-loss books have Boise State Broncos undervalued by roughly 21.6%. I make it 57.1% to cash, EV +9.0% per unit. The books on steam (line moved our way) plays: 14-22-0, -15.1u (sizing x0.51). Tell the boys."
+  },
+  {
+   "event_id": "401910146",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-20T00:00Z",
+   "matchup": "Orlando Magic @ Atlanta Hawks",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Corey Kispert Over 2.5 rebounds",
+   "line": 2.5,
+   "open_line": null,
+   "price": -174,
+   "open_price": null,
+   "implied": 0.635,
+   "fair": 0.5936,
+   "prob": 0.5917,
+   "ev": -0.0682,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.668,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/eb144fd68b70fe42e639abfb73c195cd/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/eb144fd68b70fe42e639abfb73c195cd/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-19T05:53:45+00:00",
+   "books_checked": [
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Corey Kispert",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "prop_of_day": true,
+   "prop_pool": 114,
+   "id": "joey-2026-12-19-401910146-PROP-over",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "Pour yourself an espresso and pay attention. I don't bet on fireworks. I bet on Kispert doing what Kispert does. The number at FanDuel: Corey Kispert Over 2.5 rebounds -174, 63.5% implied, 59.4% fair. Bottom line: 59.2% to cash, EV -6.8% per unit. The ledger on player props plays reads 1-3-0, -2.4u; sizing x0.67. I went through 114 player prop sides today. This one's the safest bet in the building. We'll talk after the final whistle."
   }
  ],
  "brain": {
@@ -4686,37 +4992,37 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.16673,
-   "rec": 0.38538,
-   "dog": -0.23209,
-   "home": 0.02115,
-   "over": -0.00789,
+   "move": 0.16333,
+   "rec": 0.40407,
+   "dog": -0.23193,
+   "home": 0.04665,
+   "over": -0.00788,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 28,
-    "w": 14,
+    "n": 29,
+    "w": 15,
     "l": 14,
     "p": 0,
-    "risked": 36.0,
-    "pl": -4.311
+    "risked": 37.0,
+    "pl": -3.478
    },
    "Market: SPREAD": {
-    "n": 45,
-    "w": 20,
+    "n": 46,
+    "w": 21,
     "l": 25,
     "p": 0,
-    "risked": 60.5,
-    "pl": -10.405
+    "risked": 61.5,
+    "pl": -9.572
    },
    "Odds: fav (-149 to -101)": {
-    "n": 49,
-    "w": 24,
+    "n": 50,
+    "w": 25,
     "l": 25,
     "p": 0,
-    "risked": 64.0,
-    "pl": -6.813
+    "risked": 65.0,
+    "pl": -5.98
    },
    "Signal: steam (line moved our way)": {
     "n": 36,
@@ -4767,12 +5073,12 @@
     "pl": 0.887
    },
    "Signal: record edge": {
-    "n": 15,
-    "w": 7,
+    "n": 16,
+    "w": 8,
     "l": 8,
     "p": 0,
-    "risked": 17.5,
-    "pl": -2.582
+    "risked": 18.5,
+    "pl": -1.749
    },
    "League: NHL": {
     "n": 8,
@@ -4872,6 +5178,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Note to the family: Graded 1: 1-0-0, +0.83u. Trusting home teams more now (weight +0.021 -> +0.047). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.83,
+      "picks": [
+       {
+        "pick": "UC Irvine Anteaters +4.5",
+        "price": -120,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.83,
+        "final": "New Mexico Lobos 79, UC Irvine Anteaters 88"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0211,
+      "new": 0.0466,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3854,
+      "new": 0.4041,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1667,
+      "new": 0.1633,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 8,
+      "l": 8,
+      "p": 0,
+      "pl": -1.75,
+      "before": 0.869,
+      "after": 0.912
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 15,
+      "l": 14,
+      "p": 0,
+      "pl": -3.48,
+      "before": 0.866,
+      "after": 0.893
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 6,
+      "l": 3,
+      "pl": 2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Note to the family: Graded 3: 2-1-0, +1.19u. Trusting home teams less now (weight +0.055 -> +0.021). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
@@ -6866,7 +7260,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 61,
+  "graded": 62,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -6977,20 +7371,31 @@
      "over": -0.00789,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-19",
+    "w": {
+     "move": 0.16333,
+     "rec": 0.40407,
+     "dog": -0.23193,
+     "home": 0.04665,
+     "over": -0.00788,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-19T04:45:41.597848+00:00",
+ "updated": "2026-12-19T05:53:14.114219+00:00",
  "summary": {
-  "wins": 21,
-  "losses": 37,
+  "wins": 0,
+  "losses": 0,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -19.88,
-  "risked": 73.5,
-  "roi": -0.2705,
-  "win_pct": 0.3621
+  "pending": 5,
+  "units": 0,
+  "risked": 0,
+  "roi": 0.0,
+  "win_pct": 0.0
  },
  "preseason": [
   {

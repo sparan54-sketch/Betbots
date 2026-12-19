@@ -142,7 +142,20 @@ class Persona:
 
     def say(self, key, rnd, default, **kw):
         opts = self.PHRASES.get(key)
-        return (rnd.choice(opts) if opts else default).format(**kw)
+        return (self.fresh(key, opts, rnd) if opts else default).format(**kw)
+
+    def fresh(self, tag, pool, rnd):
+        """A line from `pool` this bot hasn't used lately (the last two-thirds of the pool are off limits), so a card
+        never repeats an opener, a sign-off or a wording."""
+        if not pool:
+            return ""
+        recent = self.__dict__.setdefault("_recent_lines", {}).setdefault(tag, [])
+        keep = min(len(pool) - 1, (2 * len(pool)) // 3)
+        opts = [x for x in pool if x not in recent[-keep:]] if keep > 0 else list(pool)
+        line = rnd.choice(opts or list(pool))
+        recent.append(line)
+        del recent[:-max(1, len(pool))]
+        return line
 
     def reasoning(self, r, brain, seed):
         if r.get("alt"):         # Joey's alt-line trial: his read on the original line, then the swap
@@ -189,7 +202,7 @@ class Persona:
             facts.append(self.say("prop", rnd, "Player prop of the day: the likeliest to hit of the {n} player prop "
                                   "sides I priced today.", n=r.get("prop_pool", "priced")))
         flavor = self.flavor(r, rnd)
-        return f"{rnd.choice(self.intros)} {flavor} " + " ".join(facts) + f" {rnd.choice(self.outros)}"
+        return f"{self.fresh("intro", self.intros, rnd)} {flavor} " + " ".join(facts) + f" {self.fresh("outro", self.outros, rnd)}"
 
     def flavor(self, r, rnd):
         return ""
@@ -586,7 +599,7 @@ class MartyDiamond(Persona):
             return super().reasoning(r, brain, seed)
         rnd = random.Random(seed)
         if r.get("market") == "H2H":
-            return f"{rnd.choice(self.intros)} {r['h2h']['why']} {rnd.choice(self.outros)}"
+            return f"{self.fresh("intro", self.intros, rnd)} {r['h2h']['why']} {self.fresh("outro", self.outros, rnd)}"
         facts = [f"Duel has {r['pick']} {fmt(r['price'])} ({r['market_label']}, {r['implied']:.1%} implied, "
                  f"{r['fair']:.1%} no-vig)."]
         st = r.get("stats")
@@ -609,7 +622,7 @@ class MartyDiamond(Persona):
             facts.append("Thin board: no real edge, this is the daily-minimum play, kept small.")
         if r.get("wildcard"):
             facts.append("Wildcard: one of the two plays I liked most today from any sport.")
-        return f"{rnd.choice(self.intros)} {self.flavor(r, rnd)} " + " ".join(facts) + f" {rnd.choice(self.outros)}"
+        return f"{self.fresh("intro", self.intros, rnd)} {self.flavor(r, rnd)} " + " ".join(facts) + f" {self.fresh("outro", self.outros, rnd)}"
 
     # ---- the daily Joey-vs-Kok call --------------------------------------
     H2H_PRICE, H2H_UNITS = -110, 2.0
@@ -1007,62 +1020,47 @@ class GunninAndGunnin(Persona):
         return hn + [r for r in ranked if r.get("tag") != "high noon"][:m - len(hn)]
 
     def flavor(self, r, rnd):
+        F = self.FLAVOR
+        say = lambda key, **kw: self.fresh(key, F[key], rnd).format(**kw)
         lines = []
         st = r.get("story") or {}
         if r.get("tag") == "high noon":
-            lines.append(rnd.choice(["HIGH NOON, y'all. One sh-sh-shot a day at +500 or longer, and this here's the one.",
-                                     "It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it."]))
+            lines.append(say("high_noon"))
         if r.get("league") == "TENNIS":
-            lines.append(rnd.choice([f"T-t-tennis, darlin'. Ain't nothin' purtier than a fuzzy yellow ball. {r['team']} at "
-                                     f"this price? I'd rock right off my porch for it.",
-                                     "Tennis is on, so the Gunslinger's on. One racket, one d-d-dream."]))
+            lines.append(say("tennis", team=r["team"]))
         if "due" in st:
-            lines.append(rnd.choice([f"{r['team']} done lost {st['due']} straight. Law of averages says they're D-D-DUE, "
-                                     f"sure as sunrise.",
-                                     f"{st['due']} losses in a row. Nobody stays cold forever, sugar. They're d-due."]))
+            lines.append(say("due", team=r["team"], n=st["due"]))
         if "hot" in st:
-            lines.append(rnd.choice([f"{r['team']} done won {st['hot']} straight. He's H-H-HOT, and you don't step in "
-                                     f"front of a hot streak.",
-                                     f"{st['hot']} wins in a row. Hot hands stay hot. Ride that heater, y'all."]))
+            lines.append(say("hot", team=r["team"], n=st["hot"]))
         if "obvious" in st:
             o = st["obvious"]
-            if o.get("money") is not None:
-                lines.append(f"{o['money']}% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't "
-                             f"build them casinos on obvious.")
-            else:
-                lines.append(rnd.choice(["Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious.",
-                                         "When a game looks this easy, p-partner, it's a trap. Too obvious.",
-                                         "The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke."]))
+            lines.append(say("obvious_money", n=o["money"]) if o.get("money") is not None else say("obvious"))
         if r.get("market") == "PROP":
-            name = r["player"].split()[-1]
-            lines.append(rnd.choice([f"{name} {r['prop']['label']}. I got a f-f-feelin' in my spurs.",
-                                     f"Sometimes you just know a fella's fixin' to find the end zone. Or the net. "
-                                     f"Tonight it's {name}."]))
+            lines.append(say("prop", name=r["player"].split()[-1], label=(r.get("prop") or {}).get("label", "prop")))
         if r.get("alt_line"):
-            lines.append("Why take the regular line when the alt line p-p-pays like this?")
+            lines.append(say("alt_line"))
         if not lines:
-            lines.append(rnd.choice(["Long odds, b-big dreams.", "Ain't nobody ever got rich on -110, darlin'."]))
+            lines.append(say("plain"))
         if rnd.random() < 0.5:
-            lines.append(rnd.choice(self.QUIPS))
+            lines.append(self.fresh("quip", self.QUIPS, rnd))
         return " ".join(lines)
 
     def reasoning(self, r, brain, seed):
         text = super().reasoning(r, brain, seed)
         extra = []
         st = r.get("story") or {}
-        if "due" in st:
-            extra.append(f"Story: {r['team']} have lost {st['due']} straight (ESPN standings).")
-        if "hot" in st:
-            extra.append(f"Story: {r['team']} have won {st['hot']} straight (ESPN standings).")
+        rnd = random.Random(seed + "src")
+        src = lambda key, **kw: self.fresh("src_" + key, self.SOURCE[key], rnd).format(**kw)
+        if "due" in st or "hot" in st:          # the flavor told the story; this just says where it's from
+            extra.append(src("streak"))
         if "obvious" in st:
             o = st["obvious"]
-            extra.append(f"Story: {o['money']}% of the money is on the other side (Action Network)." if o.get("money")
-                         is not None else f"Story: the favorite is {o['favorite']:.0%} to win, no-vig.")
+            extra.append(src("money") if o.get("money") is not None else src("favorite", fav=f"{o['favorite']:.0%}"))
         if (r.get("prop") or {}).get("fair_from") == "one-way":
             extra.append("No two-way price on this prop, so the fair chance is the median book's implied chance less "
                          "an assumed 8% margin (never better than this price's own).")
         if r.get("alt_line"):
-            extra.append("Alt line: an alternate point spread priced +250 or longer.")
+            extra.append(src("alt_line"))
         return text + (" " + " ".join(extra) if extra else "")
 
 
@@ -1222,7 +1220,7 @@ class WeLikeBigBoys(Persona):
             lines.append(f"Not enough props today, so I take the big side: {b['player']} ({b['weight']:g} lbs) outweighs "
                          f"{b['vs']} ({b['vs_weight']:g} lbs).")
         if rnd.random() < 0.5:
-            lines.append(rnd.choice(self.QUIPS))
+            lines.append(self.fresh("quip", self.QUIPS, rnd))
         return " ".join(lines)
 
     def reasoning(self, r, brain, seed):
@@ -1437,7 +1435,7 @@ class GiveMeMonkey(Persona):
         if r.get("league") == "CS2":
             lines.append("Tier-1 CS2 only, and this event qualifies.")
         if rnd.random() < 0.45:
-            lines.append(rnd.choice(self.QUIPS))
+            lines.append(self.fresh("quip", self.QUIPS, rnd))
         return " ".join(lines)
 
     def reasoning(self, r, brain, seed):
@@ -1498,11 +1496,14 @@ class IsraeliCEO(Persona):
             when = "Only a handful of real picks on the table, so no vote was needed."
         from .ceo import summary
         debate = (" " + summary(c)) if c.get("debate") else ""
-        return (f"{rnd.choice(self.intros)} From {made} card: {r.get('book', 'the book')} has {r['pick']} "
+        return (f"{self.fresh("intro", self.intros, rnd)} From {made} card: {r.get('book', 'the book')} has {r['pick']} "
                 f"{fmt(r['price'])}. Every bot ranked all {c['pool']} picks on the table with its own model"
                 f"{' after the debate' if c.get('format') == 'debate' else ''}: {votes}. "
-                f"{when}{debate} {rnd.choice(self.outros)}")
+                f"{when}{debate} {self.fresh("outro", self.outros, rnd)}")
 
 
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),
                                          WeLikeBigBoys(), GiveMeMonkey(), IsraeliCEO())}
+
+from . import voices as _voices      # each bot's bigger vocabulary (voices.py)
+_voices.apply(BOTS)

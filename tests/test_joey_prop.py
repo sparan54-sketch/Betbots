@@ -150,7 +150,7 @@ class EndToEnd(unittest.TestCase):
         prop = cards["joey"][-1]
         self.assertEqual((prop["market"], prop["pick"]), ("PROP", "Glass Man Over 9.5 rebounds"))
         self.assertEqual(prop["prop"]["stat"], "REB")
-        self.assertIn("Player prop of the day", prop["reasoning"])
+        self.assertIn("player prop sides", prop["reasoning"])
         self.assertEqual(prop["segments"][0], "Market: player props")
         self.assertFalse(any(p["market"] == "PROP" for p in cards["kok"]))
 

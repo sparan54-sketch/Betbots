@@ -123,9 +123,10 @@ class Card(unittest.TestCase):
     def test_reasoning_tells_the_story(self):
         r = GUN.select([cand(1, price=600, team="Cold", story={"Cold": -4}, public=72)], brain(), [])[0]
         text = GUN.reasoning(r, brain(), "x")
-        self.assertIn("lost 4 straight", text)
-        self.assertIn("72% of the money", text)
-        self.assertIn("HIGH NOON", text)
+        self.assertRegex(text, r"lost 4 straight|4 (straight )?losses")      # however he says it, the streak is there
+        self.assertRegex(text, r"72% of (the|folks') (money|cash)")
+        self.assertRegex(text, r"(?i)high noon")
+        self.assertIn("ESPN", text)                                           # and where the story comes from
 
 
 GAME = {"event_id": "g1", "source": "espn", "league": "NHL", "league_name": "NHL", "start": "2026-12-07T23:00Z",

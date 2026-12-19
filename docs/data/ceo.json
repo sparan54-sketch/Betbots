@@ -2688,29 +2688,29 @@
    "graded_at": "2026-12-19T05:53:13.584721+00:00"
   },
   {
-   "event_id": "401922856",
+   "event_id": "401928018",
    "source": "espn",
    "league": "NCAAW",
    "league_name": "Women's College Basketball",
-   "start": "2026-12-19T21:00Z",
-   "matchup": "BYU Cougars @ Arizona Wildcats",
+   "start": "2026-12-19T17:00Z",
+   "matchup": "Kent State Golden Flashes @ SIU Edwardsville Cougars",
    "market": "ML",
    "side": "home",
-   "team": "Arizona Wildcats",
-   "pick": "Arizona Wildcats ML",
+   "team": "SIU Edwardsville Cougars",
+   "pick": "SIU Edwardsville Cougars ML",
    "line": null,
    "open_line": null,
-   "price": 166,
+   "price": 124,
    "open_price": null,
-   "implied": 0.3759,
-   "fair": 0.3642,
-   "prob": 0.4076,
-   "ev": 0.0841,
+   "implied": 0.4464,
+   "fair": 0.4321,
+   "prob": 0.4825,
+   "ev": 0.0809,
    "signal": "record edge",
    "bucket": "short dog (+100 to +199)",
    "features": {
     "move": 0.0,
-    "rec": 1.1757100374312839,
+    "rec": 1.3668743564296535,
     "dog": 1.0,
     "home": 1.0,
     "over": 0.0,
@@ -2723,7 +2723,7 @@
    "source_name": "Kalshi",
    "source_url": "https://kalshi.com/markets/kxncaawbgame",
    "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
-   "read_at": "2026-12-19T05:53:19+00:00",
+   "read_at": "2026-12-19T15:14:51+00:00",
    "books_checked": [
     "Kalshi (Kalshi)"
    ],
@@ -2735,97 +2735,107 @@
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "id": "ceo-2026-12-19-1-401922856-ML-home",
+   "id": "ceo-2026-12-19-1-401928018-ML-home",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T06:12:10.843387+00:00",
+   "made_at": "2026-12-19T15:14:46.822401+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
-    "rounds": 8,
+    "rounds": 9,
     "votes": {
-     "joey": 5,
-     "kok": 5,
-     "chode": 7,
-     "gunnin": 5,
-     "bigboys": 5,
-     "monkey": 14
+     "joey": 2,
+     "kok": 3,
+     "chode": 10,
+     "gunnin": 6,
+     "bigboys": 7,
+     "monkey": 16
     },
     "backers": [
      "kok"
     ],
-    "pool": 22,
-    "total": 41,
+    "pool": 21,
+    "total": 44,
     "agree": 3,
     "seats": 6,
-    "table_kelly": 0.0093,
+    "table_kelly": 0.0108,
     "debate": {
      "joey": {
-      "rank": 5,
-      "of": 22,
-      "stance": "on board",
-      "prob": 0.4022,
-      "ev": 0.0698,
-      "opening": 0.4175,
+      "rank": 2,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.4771,
+      "ev": 0.0686,
+      "opening": 0.4947,
       "backs": true,
-      "why": "opened at 41.8%, came down to 40.2% after hearing the table vs the market's 37.6%, EV +7.0%; likes the records; not his kind of bet; his short dog (+100 to +199) bets are 2-7, -7.9u"
+      "why": "opened at 49.5%, came down to 47.7% after hearing the table vs the market's 44.6%, EV +6.9%; likes the records; his short dog (+100 to +199) bets are 2-7, -7.9u"
      },
      "kok": {
-      "rank": 5,
-      "of": 22,
-      "stance": "on board",
-      "prob": 0.4086,
-      "ev": 0.0868,
-      "opening": 0.4076,
+      "rank": 3,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.4832,
+      "ev": 0.0824,
+      "opening": 0.4825,
       "backs": true,
-      "why": "opened at 40.8%, came up to 40.9% after hearing the table vs the market's 37.6%, EV +8.7%; likes the records; right in his wheelhouse; his ML bets are 11-21, -10.1u; it's his own pick"
+      "why": "opened at 48.2%, came up to 48.3% after hearing the table vs the market's 44.6%, EV +8.2%; likes the records; his ML bets are 11-21, -10.1u; it's his own pick"
      },
      "chode": {
-      "rank": 7,
-      "of": 22,
+      "rank": 10,
+      "of": 21,
       "stance": "hesitant",
-      "prob": 0.369,
-      "ev": -0.0185,
-      "opening": 0.3711,
+      "prob": 0.4391,
+      "ev": -0.0164,
+      "opening": 0.4393,
       "backs": false,
-      "why": "opened at 37.1%, came down to 36.9% after hearing the table vs the market's 37.6%, EV -1.8%; likes home court/ice; his short dog (+100 to +199) bets are 7-12, -5.5u"
+      "why": "43.9% to hit vs the market's 44.6%, EV -1.6%; likes home court/ice; his short dog (+100 to +199) bets are 7-12, -5.5u"
      },
      "gunnin": {
-      "rank": 5,
-      "of": 22,
+      "rank": 6,
+      "of": 21,
       "stance": "on board",
-      "prob": 0.3841,
-      "ev": 0.0217,
-      "opening": 0.3801,
+      "prob": 0.4538,
+      "ev": 0.0165,
+      "opening": 0.4515,
       "backs": true,
-      "why": "opened at 38.0%, came up to 38.4% after hearing the table vs the market's 37.6%, EV +2.2%; likes the records; his record edge bets are 0-4, -6.0u"
+      "why": "opened at 45.1%, came up to 45.4% after hearing the table vs the market's 44.6%, EV +1.7%; likes the records; his record edge bets are 0-4, -6.0u"
      },
      "bigboys": {
-      "rank": 5,
-      "of": 22,
+      "rank": 7,
+      "of": 21,
       "stance": "hesitant",
-      "prob": 0.3729,
-      "ev": -0.0081,
-      "opening": 0.3475,
+      "prob": 0.4408,
+      "ev": -0.0126,
+      "opening": 0.4159,
       "backs": false,
-      "why": "opened at 34.8%, came up to 37.3% after hearing the table vs the market's 37.6%, EV -0.8%; marks it down for the underdog price"
+      "why": "opened at 41.6%, came up to 44.1% after hearing the table vs the market's 44.6%, EV -1.3%; marks it down for the underdog price"
      },
      "monkey": {
-      "rank": 14,
-      "of": 22,
+      "rank": 16,
+      "of": 21,
       "stance": "hesitant",
-      "prob": 0.3536,
-      "ev": -0.0594,
-      "opening": 0.3331,
+      "prob": 0.4203,
+      "ev": -0.0585,
+      "opening": 0.399,
       "backs": false,
-      "why": "opened at 33.3%, came up to 35.4% after hearing the table vs the market's 37.6%, EV -5.9%; marks it down for home court/ice"
+      "why": "opened at 39.9%, came up to 42.0% after hearing the table vs the market's 44.6%, EV -5.9%; marks it down for home court/ice"
      }
     },
     "cut_votes": {
-     "monkey": 2
+     "gunnin": 1,
+     "bigboys": 1,
+     "monkey": 5
     },
     "cut_log": [
+     [
+      5,
+      "monkey"
+     ],
+     [
+      6,
+      "monkey"
+     ],
      [
       7,
       "monkey"
@@ -2833,48 +2843,64 @@
      [
       8,
       "monkey"
+     ],
+     [
+      9,
+      "gunnin"
+     ],
+     [
+      9,
+      "bigboys"
+     ],
+     [
+      9,
+      "monkey"
      ]
     ]
    },
-   "reasoning": "Let's not waste the room. From Kok's card: Kalshi has Arizona Wildcats ML +166. Every bot ranked all 22 picks on the table with its own model after the debate: Joey #5, Kok #5, Gunnin' #5, Big Boys #5, Chode #7, Monkey #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. On board: Joey, Kok, Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Monkey (rounds 7, 8). Never enough to knock it off in 8 rounds. Last four standing."
+   "reasoning": "Okay, team. Let's align. From Kok's card: Kalshi has SIU Edwardsville Cougars ML +124. Every bot ranked all 21 picks on the table with its own model after the debate: Joey #2, Kok #3, Gunnin' #6, Big Boys #7, Chode #10, Monkey #16. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Joey, Kok. On board: Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Monkey (rounds 5, 6, 7, 8, 9); Gunnin' (round 9); Big Boys (round 9). Never enough to knock it off in 9 rounds. Ship it."
   },
   {
-   "event_id": "401874297",
+   "event_id": "401919741",
    "source": "espn",
-   "league": "NCAAF",
-   "league_name": "College Football",
-   "start": "2026-12-19T20:30Z",
-   "matchup": "Boise State Broncos @ Texas Longhorns",
-   "market": "SPREAD",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T17:00Z",
+   "matchup": "Chicago State Cougars @ South Dakota Coyotes",
+   "market": "ML",
    "side": "away",
-   "team": "Boise State Broncos",
-   "pick": "Boise State Broncos +17.5",
-   "line": 17.5,
-   "open_line": 21.0,
-   "price": -110,
-   "open_price": -110,
-   "implied": 0.5238,
-   "fair": 0.5,
-   "prob": 0.571,
-   "ev": 0.0901,
-   "signal": "steam (line moved our way)",
-   "bucket": "fav (-149 to -101)",
+   "team": "Chicago State Cougars",
+   "pick": "Chicago State Cougars ML",
+   "line": 0,
+   "open_line": null,
+   "price": 300,
+   "open_price": 302,
+   "implied": 0.25,
+   "fair": 0.24,
+   "prob": 0.2919,
+   "ev": 0.1676,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
    "features": {
-    "move": 1.05,
-    "rec": 1.0786863388361008,
-    "dog": 0.0,
+    "move": -0.023797424032358794,
+    "rec": 0.7833302567957787,
+    "dog": 1.0,
     "home": -1.0,
     "over": 0.0,
-    "long": 0.0,
-    "sharp": 0.65
+    "long": 1.0,
+    "sharp": 0.2,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
    },
    "forced": false,
-   "seg_mult": 0.512,
+   "seg_mult": 1.242,
    "book": "bet365 NJ",
    "source_name": "Action Network",
-   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
-   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
-   "read_at": "2026-12-19T05:53:37+00:00",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-19T15:14:51+00:00",
    "books_checked": [
     "BetMGM NJ (Action Network)",
     "BetRivers NJ (Action Network)",
@@ -2882,302 +2908,133 @@
     "DraftKings (ESPN)",
     "FanDuel NJ (Action Network)",
     "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
     "bet365 NJ (Action Network)",
     "theScore Bet NJ (Action Network)"
    ],
    "fallback": false,
    "wildcard": false,
    "public": {
-    "tickets": 61,
-    "money": 74,
-    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
-    "read_at": "2026-12-19T05:53:37+00:00",
+    "tickets": 5,
+    "money": 9,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-19T15:14:51+00:00",
     "other": {
-     "tickets": 39,
-     "money": 26
+     "tickets": 95,
+     "money": 91
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 91
     }
    },
    "segments": [
-    "League: NCAAF",
-    "Market: SPREAD",
-    "Odds: fav (-149 to -101)",
-    "Signal: steam (line moved our way)"
-   ],
-   "id": "ceo-2026-12-19-2-401874297-SPREAD-away",
-   "date": "2026-12-19",
-   "made_at": "2026-12-19T06:12:10.843387+00:00",
-   "result": null,
-   "pl": 0.0,
-   "units": 1.0,
-   "ceo": {
-    "format": "debate",
-    "rounds": 8,
-    "votes": {
-     "joey": 1,
-     "kok": 22,
-     "chode": 1,
-     "gunnin": 10,
-     "bigboys": 1,
-     "monkey": 2
-    },
-    "backers": [
-     "joey"
-    ],
-    "pool": 22,
-    "total": 37,
-    "agree": 4,
-    "seats": 6,
-    "table_kelly": 0.0089,
-    "debate": {
-     "joey": {
-      "rank": 1,
-      "of": 22,
-      "stance": "pushed for it",
-      "prob": 0.5821,
-      "ev": 0.1114,
-      "opening": 0.571,
-      "backs": true,
-      "why": "opened at 57.1%, came up to 58.2% after hearing the table vs the market's 52.4%, EV +11.1%; likes the records; his steam (line moved our way) bets are 14-22, -15.1u; it's his own pick"
-     },
-     "kok": {
-      "rank": 22,
-      "of": 22,
-      "stance": "opposed",
-      "prob": 0.4307,
-      "ev": -0.1777,
-      "opening": 0.4392,
-      "backs": false,
-      "why": "opened at 43.9%, came down to 43.1% after hearing the table vs the market's 52.4%, EV -17.8%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 7-13, -6.2u"
-     },
-     "chode": {
-      "rank": 1,
-      "of": 22,
-      "stance": "pushed for it",
-      "prob": 0.5716,
-      "ev": 0.0912,
-      "opening": 0.5692,
-      "backs": true,
-      "why": "opened at 56.9%, came up to 57.2% after hearing the table vs the market's 52.4%, EV +9.1%; likes the line movement; his SPREAD bets are 8-13, -9.5u"
-     },
-     "gunnin": {
-      "rank": 10,
-      "of": 22,
-      "stance": "hesitant",
-      "prob": 0.5236,
-      "ev": -0.0004,
-      "opening": 0.5307,
-      "backs": false,
-      "why": "opened at 53.1%, came down to 52.4% after hearing the table vs the market's 52.4%, EV -0.0%; likes the records; his SPREAD bets are 2-3, +5.3u; talked around by Kok"
-     },
-     "bigboys": {
-      "rank": 1,
-      "of": 22,
-      "stance": "pushed for it",
-      "prob": 0.5314,
-      "ev": 0.0145,
-      "opening": 0.5303,
-      "backs": true,
-      "why": "opened at 53.0%, came up to 53.1% after hearing the table vs the market's 52.4%, EV +1.5%; likes the line movement"
-     },
-     "monkey": {
-      "rank": 2,
-      "of": 22,
-      "stance": "pushed for it",
-      "prob": 0.5288,
-      "ev": 0.0096,
-      "opening": 0.5247,
-      "backs": true,
-      "why": "opened at 52.5%, came up to 52.9% after hearing the table vs the market's 52.4%, EV +1.0%; likes home court/ice; his fav (-149 to -101) bets are 2-3, -1.3u"
-     }
-    },
-    "cut_votes": {
-     "kok": 8,
-     "gunnin": 1
-    },
-    "cut_log": [
-     [
-      1,
-      "kok"
-     ],
-     [
-      2,
-      "kok"
-     ],
-     [
-      3,
-      "kok"
-     ],
-     [
-      4,
-      "kok"
-     ],
-     [
-      5,
-      "kok"
-     ],
-     [
-      6,
-      "kok"
-     ],
-     [
-      7,
-      "kok"
-     ],
-     [
-      8,
-      "kok"
-     ],
-     [
-      8,
-      "gunnin"
-     ]
-    ]
-   },
-   "reasoning": "Doors are locked. Coffee's on the way. From Joey's card: bet365 NJ has Boise State Broncos +17.5 -110. Every bot ranked all 22 picks on the table with its own model after the debate: Joey #1, Chode #1, Big Boys #1, Monkey #2, Gunnin' #10, Kok #22. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 6 back it. Pushed for it: Joey, Chode, Big Boys, Monkey. Hesitant: Gunnin'. Opposed: Kok. Votes to cut it: Kok (rounds 1, 2, 3, 4, 5, 6, 7, 8); Gunnin' (round 8). Never enough to knock it off in 8 rounds. Same time tomorrow."
-  },
-  {
-   "event_id": "401918954",
-   "source": "espn",
-   "league": "NCAAB",
-   "league_name": "College Basketball",
-   "start": "2026-12-19T18:30Z",
-   "matchup": "Eastern Michigan Eagles @ Louisville Cardinals",
-   "market": "SPREAD",
-   "side": "away",
-   "team": "Eastern Michigan Eagles",
-   "pick": "Eastern Michigan Eagles +24.5",
-   "line": 24.5,
-   "open_line": 23.5,
-   "price": -106,
-   "open_price": -112,
-   "implied": 0.5146,
-   "fair": 0.4913,
-   "prob": 0.551,
-   "ev": 0.0708,
-   "signal": "fade (line moved against)",
-   "bucket": "fav (-149 to -101)",
-   "features": {
-    "move": -0.3,
-    "rec": 1.0486340861344399,
-    "dog": 0.0,
-    "home": -1.0,
-    "over": 0.0,
-    "long": 0.0,
-    "sharp": 0.0
-   },
-   "forced": false,
-   "seg_mult": 0.742,
-   "book": "DraftKings",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918954",
-   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
-   "read_at": "2026-12-19T05:53:15+00:00",
-   "books_checked": [
-    "DraftKings (ESPN)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "segments": [
     "League: NCAAB",
-    "Market: SPREAD",
-    "Odds: fav (-149 to -101)",
-    "Signal: fade (line moved against)"
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
    ],
-   "id": "ceo-2026-12-19-3-401918954-SPREAD-away",
+   "id": "ceo-2026-12-19-2-401919741-ML-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T06:12:10.843387+00:00",
+   "made_at": "2026-12-19T15:14:46.822401+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
-    "rounds": 8,
+    "rounds": 9,
     "votes": {
-     "joey": 3,
-     "kok": 3,
-     "chode": 20,
-     "gunnin": 11,
-     "bigboys": 7,
-     "monkey": 4
+     "joey": 17,
+     "kok": 7,
+     "chode": 15,
+     "gunnin": 1,
+     "bigboys": 2,
+     "monkey": 6
     },
     "backers": [
-     "joey"
+     "gunnin"
     ],
-    "pool": 22,
+    "pool": 21,
     "total": 48,
     "agree": 3,
     "seats": 6,
-    "table_kelly": 0.0011,
+    "table_kelly": -0.0014,
     "debate": {
      "joey": {
-      "rank": 3,
-      "of": 22,
-      "stance": "pushed for it",
-      "prob": 0.5451,
-      "ev": 0.0593,
-      "opening": 0.551,
-      "backs": true,
-      "why": "opened at 55.1%, came down to 54.5% after hearing the table vs the market's 51.5%, EV +5.9%; likes the records; his SPREAD bets are 21-25, -9.6u; it's his own pick"
+      "rank": 17,
+      "of": 21,
+      "stance": "opposed",
+      "prob": 0.203,
+      "ev": -0.1881,
+      "opening": 0.2033,
+      "backs": false,
+      "why": "20.3% to hit vs the market's 25.0%, EV -18.8%; likes the records; not his kind of bet"
      },
      "kok": {
-      "rank": 3,
-      "of": 22,
-      "stance": "pushed for it",
-      "prob": 0.5458,
-      "ev": 0.0607,
-      "opening": 0.5445,
+      "rank": 7,
+      "of": 21,
+      "stance": "on board",
+      "prob": 0.2731,
+      "ev": 0.0923,
+      "opening": 0.259,
       "backs": true,
-      "why": "opened at 54.4%, came up to 54.6% after hearing the table vs the market's 51.5%, EV +6.1%; likes the records; not his kind of bet; his SPREAD bets are 7-13, -6.2u"
+      "why": "opened at 25.9%, came up to 27.3% after hearing the table vs the market's 25.0%, EV +9.2%; likes the records; right in his wheelhouse; his ML bets are 11-21, -10.1u"
      },
      "chode": {
-      "rank": 20,
-      "of": 22,
-      "stance": "hesitant",
-      "prob": 0.4684,
-      "ev": -0.0897,
-      "opening": 0.4415,
+      "rank": 15,
+      "of": 21,
+      "stance": "opposed",
+      "prob": 0.2233,
+      "ev": -0.1067,
+      "opening": 0.1958,
       "backs": false,
-      "why": "opened at 44.1%, came up to 46.8% after hearing the table vs the market's 51.5%, EV -9.0%; marks it down for home court/ice; his SPREAD bets are 8-13, -9.5u"
+      "why": "opened at 19.6%, came up to 22.3% after hearing the table vs the market's 25.0%, EV -10.7%; marks it down for the long price; his NCAAB bets are 3-9, -9.3u"
      },
      "gunnin": {
-      "rank": 11,
-      "of": 22,
-      "stance": "hesitant",
-      "prob": 0.5052,
-      "ev": -0.0182,
-      "opening": 0.5096,
-      "backs": false,
-      "why": "opened at 51.0%, came down to 50.5% after hearing the table vs the market's 51.5%, EV -1.8%; likes the records; his SPREAD bets are 2-3, +5.3u"
+      "rank": 1,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.2965,
+      "ev": 0.1861,
+      "opening": 0.2919,
+      "backs": true,
+      "why": "opened at 29.2%, came up to 29.6% after hearing the table vs the market's 25.0%, EV +18.6%; likes the \"too obvious\" story; right in his wheelhouse; his too obvious bets are 2-4, +10.7u; it's his own pick"
      },
      "bigboys": {
-      "rank": 7,
-      "of": 22,
-      "stance": "hesitant",
-      "prob": 0.5103,
-      "ev": -0.0083,
-      "opening": 0.5051,
-      "backs": false,
-      "why": "opened at 50.5%, came up to 51.0% after hearing the table vs the market's 51.5%, EV -0.8%; likes the records"
+      "rank": 2,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.2517,
+      "ev": 0.0066,
+      "opening": 0.2305,
+      "backs": true,
+      "why": "opened at 23.1%, came up to 25.2% after hearing the table vs the market's 25.0%, EV +0.7%; marks it down for the underdog price; talked around by Gunnin'"
      },
      "monkey": {
-      "rank": 4,
-      "of": 22,
-      "stance": "on board",
-      "prob": 0.5159,
-      "ev": 0.0026,
-      "opening": 0.5154,
-      "backs": true,
-      "why": "opened at 51.5%, came up to 51.6% after hearing the table vs the market's 51.5%, EV +0.3%; likes home court/ice; his fav (-149 to -101) bets are 2-3, -1.3u"
+      "rank": 6,
+      "of": 21,
+      "stance": "hesitant",
+      "prob": 0.246,
+      "ev": -0.016,
+      "opening": 0.2452,
+      "backs": false,
+      "why": "opened at 24.5%, came up to 24.6% after hearing the table vs the market's 25.0%, EV -1.6%; likes home court/ice"
      }
     },
     "cut_votes": {
-     "chode": 6,
-     "gunnin": 4
+     "joey": 7,
+     "kok": 1,
+     "chode": 6
     },
     "cut_log": [
      [
       3,
-      "chode"
+      "joey"
+     ],
+     [
+      4,
+      "joey"
      ],
      [
       4,
@@ -3185,39 +3042,243 @@
      ],
      [
       5,
-      "chode"
+      "joey"
      ],
      [
       5,
-      "gunnin"
+      "chode"
+     ],
+     [
+      6,
+      "joey"
      ],
      [
       6,
       "chode"
      ],
      [
-      6,
-      "gunnin"
+      7,
+      "joey"
      ],
      [
       7,
       "chode"
      ],
      [
-      7,
-      "gunnin"
+      8,
+      "joey"
      ],
      [
       8,
       "chode"
      ],
      [
-      8,
-      "gunnin"
+      9,
+      "joey"
+     ],
+     [
+      9,
+      "kok"
+     ],
+     [
+      9,
+      "chode"
      ]
     ]
    },
-   "reasoning": "Okay, team. Let's align. From Joey's card: DraftKings has Eastern Michigan Eagles +24.5 -106. Every bot ranked all 22 picks on the table with its own model after the debate: Joey #3, Kok #3, Monkey #4, Big Boys #7, Gunnin' #11, Chode #20. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Joey, Kok. On board: Monkey. Hesitant: Chode, Gunnin', Big Boys. Votes to cut it: Chode (rounds 3, 4, 5, 6, 7, 8); Gunnin' (rounds 5, 6, 7, 8). Never enough to knock it off in 8 rounds. Ship it."
+   "reasoning": "Nobody leaves this room until four are left. From Gunnin's card: bet365 NJ has Chicago State Cougars ML +300. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #1, Big Boys #2, Monkey #6, Kok #7, Chode #15, Joey #17. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Gunnin', Big Boys. On board: Kok. Hesitant: Monkey. Opposed: Joey, Chode. Votes to cut it: Joey (rounds 3, 4, 5, 6, 7, 8, 9); Chode (rounds 4, 5, 6, 7, 8, 9); Kok (round 9). Never enough to knock it off in 9 rounds. Let's execute."
+  },
+  {
+   "event_id": "401924958",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T21:30Z",
+   "matchup": "LSU New Orleans Privateers @ Houston Christian Huskies",
+   "market": "ML",
+   "side": "away",
+   "team": "LSU New Orleans Privateers",
+   "pick": "LSU New Orleans Privateers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 265,
+   "open_price": 303,
+   "implied": 0.274,
+   "fair": 0.2631,
+   "prob": 0.3158,
+   "ev": 0.1528,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.2607636763341567,
+    "rec": 0.11396591795166888,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.7,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-19T15:14:51+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 1,
+    "money": 0,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-19T15:14:51+00:00",
+    "other": {
+     "tickets": 99,
+     "money": 100
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 100
+    }
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "id": "ceo-2026-12-19-3-401924958-ML-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T15:14:46.822401+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 9,
+    "votes": {
+     "joey": 13,
+     "kok": 16,
+     "chode": 4,
+     "gunnin": 3,
+     "bigboys": 9,
+     "monkey": 10
+    },
+    "backers": [
+     "gunnin"
+    ],
+    "pool": 21,
+    "total": 55,
+    "agree": 2,
+    "seats": 6,
+    "table_kelly": -0.0067,
+    "debate": {
+     "joey": {
+      "rank": 13,
+      "of": 21,
+      "stance": "opposed",
+      "prob": 0.2408,
+      "ev": -0.1209,
+      "opening": 0.2318,
+      "backs": false,
+      "why": "opened at 23.2%, came up to 24.1% after hearing the table vs the market's 27.4%, EV -12.1%; marks it down for the underdog price; not his kind of bet; his NCAAB bets are 15-14, -3.5u"
+     },
+     "kok": {
+      "rank": 16,
+      "of": 21,
+      "stance": "opposed",
+      "prob": 0.2353,
+      "ev": -0.141,
+      "opening": 0.2287,
+      "backs": false,
+      "why": "opened at 22.9%, came up to 23.5% after hearing the table vs the market's 27.4%, EV -14.1%; marks it down for the line movement; right in his wheelhouse; his ML bets are 11-21, -10.1u"
+     },
+     "chode": {
+      "rank": 4,
+      "of": 21,
+      "stance": "on board",
+      "prob": 0.295,
+      "ev": 0.0766,
+      "opening": 0.2887,
+      "backs": true,
+      "why": "opened at 28.9%, came up to 29.5% after hearing the table vs the market's 27.4%, EV +7.7%; likes the sharp money; his NCAAB bets are 3-9, -9.3u"
+     },
+     "gunnin": {
+      "rank": 3,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.3165,
+      "ev": 0.1554,
+      "opening": 0.3158,
+      "backs": true,
+      "why": "opened at 31.6%, came up to 31.6% after hearing the table vs the market's 27.4%, EV +15.5%; likes the \"too obvious\" story; right in his wheelhouse; his too obvious bets are 2-4, +10.7u; it's his own pick"
+     },
+     "bigboys": {
+      "rank": 9,
+      "of": 21,
+      "stance": "hesitant",
+      "prob": 0.2655,
+      "ev": -0.0308,
+      "opening": 0.2574,
+      "backs": false,
+      "why": "opened at 25.7%, came up to 26.6% after hearing the table vs the market's 27.4%, EV -3.1%; marks it down for the underdog price"
+     },
+     "monkey": {
+      "rank": 10,
+      "of": 21,
+      "stance": "hesitant",
+      "prob": 0.2614,
+      "ev": -0.0458,
+      "opening": 0.2704,
+      "backs": false,
+      "why": "opened at 27.0%, came down to 26.1% after hearing the table vs the market's 27.4%, EV -4.6%; likes home court/ice"
+     }
+    },
+    "cut_votes": {
+     "joey": 2,
+     "kok": 4
+    },
+    "cut_log": [
+     [
+      6,
+      "kok"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      8,
+      "joey"
+     ],
+     [
+      8,
+      "kok"
+     ],
+     [
+      9,
+      "joey"
+     ],
+     [
+      9,
+      "kok"
+     ]
+    ]
+   },
+   "reasoning": "Quick sync, then we ship. From Gunnin's card: bet365 NJ has LSU New Orleans Privateers ML +265. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #3, Chode #4, Big Boys #9, Monkey #10, Joey #13, Kok #16. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 2 of 6 back it. Pushed for it: Gunnin'. On board: Chode. Hesitant: Big Boys, Monkey. Opposed: Joey, Kok. Votes to cut it: Kok (rounds 6, 7, 8, 9); Joey (rounds 8, 9). Never enough to knock it off in 9 rounds. Same time tomorrow."
   },
   {
    "event_id": "401879203",
@@ -6286,8 +6347,8 @@
   },
   "2026-12-19": {
    "format": "debate",
-   "rounds": 8,
-   "pool": 22,
+   "rounds": 9,
+   "pool": 21,
    "voters": [
     "joey",
     "kok",
@@ -6297,21 +6358,35 @@
     "monkey"
    ],
    "favorites": {
-    "joey": "Boise State Broncos +17.5",
+    "joey": "SIU Edwardsville Cougars ML",
     "kok": "Michigan State Spartans ML",
     "chode": "Seattle Seahawks -11.5",
-    "gunnin": "Chicago Bears -4",
-    "bigboys": "Boise State Broncos +17.5",
-    "monkey": "Portland Trail Blazers -4.5"
+    "gunnin": "LSU New Orleans Privateers ML",
+    "bigboys": "Seattle Seahawks -11.5",
+    "monkey": "St. Louis Blues +1.5"
    },
    "cuts": [
     {
      "round": 1,
-     "left": 19,
+     "left": 20,
      "out": [
       {
+       "pick": "Mikael Backlund Under 2.5 shots",
+       "price": -175,
+       "backers": [
+        "joey"
+       ],
+       "votes": 4,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys",
+        "monkey"
+       ]
+      },
+      {
        "pick": "Boston Bruins +1.5",
-       "price": -148,
+       "price": -146,
        "backers": [
         "monkey"
        ],
@@ -6322,48 +6397,36 @@
         "gunnin",
         "bigboys"
        ]
-      },
-      {
-       "pick": "Corey Kispert Over 2.5 rebounds",
-       "price": -174,
-       "backers": [
-        "joey"
-       ],
-       "votes": 3,
-       "by": [
-        "gunnin",
-        "bigboys",
-        "monkey"
-       ]
       }
      ]
     },
     {
      "round": 2,
-     "left": 17,
+     "left": 18,
      "out": [
       {
-       "pick": "Charlotte Hornets +4.5",
-       "price": -108,
+       "pick": "Portland Trail Blazers -4.5",
+       "price": -113,
        "backers": [
-        "chode"
+        "monkey"
        ],
        "votes": 3,
        "by": [
+        "joey",
         "gunnin",
-        "bigboys",
-        "monkey"
+        "bigboys"
        ]
       },
       {
        "pick": "Michigan State Spartans ML",
-       "price": -115,
+       "price": -113,
        "backers": [
         "joey"
        ],
-       "votes": 2,
+       "votes": 3,
        "by": [
         "chode",
+        "bigboys",
         "monkey"
        ]
       }
@@ -6371,29 +6434,30 @@
     },
     {
      "round": 3,
-     "left": 15,
+     "left": 16,
      "out": [
       {
-       "pick": "Calgary Flames +1.5",
-       "price": -130,
+       "pick": "St. Louis Blues +1.5",
+       "price": -170,
        "backers": [
         "monkey"
        ],
-       "votes": 2,
+       "votes": 3,
        "by": [
+        "chode",
         "gunnin",
         "bigboys"
        ]
       },
       {
-       "pick": "Charlotte Hornets -5.5",
-       "price": 280,
+       "pick": "Louisiana Ragin' Cajuns ML",
+       "price": 129,
        "backers": [
-        "gunnin"
+        "chode"
        ],
        "votes": 2,
        "by": [
-        "joey",
+        "bigboys",
         "monkey"
        ]
       }
@@ -6401,115 +6465,55 @@
     },
     {
      "round": 4,
-     "left": 13,
+     "left": 14,
      "out": [
       {
-       "pick": "Portland Trail Blazers -4.5",
+       "pick": "Charlotte Hornets +4.5",
+       "price": -107,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "gunnin",
+        "bigboys",
+        "monkey"
+       ]
+      },
+      {
+       "pick": "Los Angeles Lakers +5.5",
        "price": -112,
        "backers": [
         "monkey"
        ],
        "votes": 3,
        "by": [
-        "joey",
+        "chode",
         "gunnin",
         "bigboys"
-       ]
-      },
-      {
-       "pick": "The Citadel Bulldogs +12.5",
-       "price": -107,
-       "backers": [
-        "joey"
-       ],
-       "votes": 2,
-       "by": [
-        "gunnin",
-        "monkey"
        ]
       }
      ]
     },
     {
      "round": 5,
-     "left": 11,
+     "left": 12,
      "out": [
       {
-       "pick": "Under 36.5",
-       "price": -107,
+       "pick": "Liberty Flames ML",
+       "price": -103,
        "backers": [
-        "chode"
-       ],
-       "votes": 2,
-       "by": [
-        "gunnin",
-        "bigboys"
-       ]
-      },
-      {
-       "pick": "Seattle Seahawks -11.5",
-       "price": -109,
-       "backers": [
-        "chode"
-       ],
-       "votes": 2,
-       "by": [
-        "joey",
-        "kok"
-       ]
-      }
-     ]
-    },
-    {
-     "round": 6,
-     "left": 9,
-     "out": [
-      {
-       "pick": "Los Angeles Lakers +4.5",
-       "price": -112,
-       "backers": [
-        "monkey"
+        "joey"
        ],
        "votes": 3,
        "by": [
-        "chode",
         "gunnin",
-        "bigboys"
-       ]
-      },
-      {
-       "pick": "Notre Dame Fighting Irish ML",
-       "price": 152,
-       "backers": [
-        "kok"
-       ],
-       "votes": 2,
-       "by": [
-        "bigboys",
-        "monkey"
-       ]
-      }
-     ]
-    },
-    {
-     "round": 7,
-     "left": 7,
-     "out": [
-      {
-       "pick": "UT Arlington Mavericks ML",
-       "price": 198,
-       "backers": [
-        "kok"
-       ],
-       "votes": 3,
-       "by": [
-        "chode",
         "bigboys",
         "monkey"
        ]
       },
       {
-       "pick": "Over 56.5",
+       "pick": "Over 55.5",
        "price": -111,
        "backers": [
         "chode"
@@ -6523,19 +6527,110 @@
      ]
     },
     {
-     "round": 8,
-     "left": 5,
+     "round": 6,
+     "left": 10,
      "out": [
+      {
+       "pick": "Seattle Seahawks -11.5",
+       "price": -109,
+       "backers": [
+        "chode"
+       ],
+       "votes": 2,
+       "by": [
+        "kok",
+        "gunnin"
+       ]
+      },
       {
        "pick": "Chicago Bears -4",
        "price": 275,
        "backers": [
         "gunnin"
        ],
-       "votes": 4,
+       "votes": 2,
        "by": [
         "joey",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 7,
+     "left": 8,
+     "out": [
+      {
+       "pick": "Emanuel Wilson Over 9.5 receiving yards",
+       "price": 220,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "kok",
+        "gunnin"
+       ]
+      },
+      {
+       "pick": "UAlbany Great Danes ML",
+       "price": 320,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "chode"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 8,
+     "left": 6,
+     "out": [
+      {
+       "pick": "Arizona Wildcats ML",
+       "price": 159,
+       "backers": [
+        "kok"
+       ],
+       "votes": 3,
+       "by": [
         "chode",
+        "bigboys",
+        "monkey"
+       ]
+      },
+      {
+       "pick": "Rashid Shaheed Over 29.5 receiving yards",
+       "price": 215,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "kok",
+        "gunnin"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 9,
+     "left": 4,
+     "out": [
+      {
+       "pick": "UT Arlington Mavericks ML",
+       "price": 198,
+       "backers": [
+        "kok"
+       ],
+       "votes": 4,
+       "by": [
+        "chode",
+        "gunnin",
         "bigboys",
         "monkey"
        ]
@@ -6546,62 +6641,55 @@
    "chairman": [
     {
      "pick": "Boise State Broncos ML",
-     "price": 650,
+     "price": 600,
      "backers": [
       "gunnin"
      ],
-     "why": "the table has it at 14.6%; a +650 needs 15.3% to stay"
-    },
-    {
-     "pick": "Real Sociedad ML",
-     "price": 1464,
-     "backers": [
-      "gunnin"
-     ],
-     "why": "the table has it at 6.9%; a +1464 needs 7.4% to stay"
-    },
-    {
-     "pick": "Mercyhurst Lakers ML",
-     "price": 1140,
-     "backers": [
-      "gunnin"
-     ],
-     "why": "the table has it at 8.0%; a +1140 needs 9.3% to stay"
+     "why": "the table has it at 15.6%; a +600 needs 16.4% to stay"
     }
    ],
    "changed": [
     {
      "bot": "joey",
-     "pick": "Los Angeles Lakers +4.5",
-     "from": 0.5372,
-     "to": 0.524,
+     "pick": "Los Angeles Lakers +5.5",
+     "from": 0.5378,
+     "to": 0.5239,
      "now": "dropped it",
      "by": "chode",
      "how": "convinced"
     },
     {
+     "bot": "kok",
+     "pick": "Rashid Shaheed Over 29.5 receiving yards",
+     "from": 0.3194,
+     "to": 0.3163,
+     "now": "dropped it",
+     "by": "gunnin",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Emanuel Wilson Over 9.5 receiving yards",
+     "from": 0.3144,
+     "to": 0.3115,
+     "now": "dropped it",
+     "by": "gunnin",
+     "how": "convinced"
+    },
+    {
      "bot": "chode",
-     "pick": "Charlotte Hornets +4.5",
-     "from": 0.5235,
-     "to": 0.5133,
+     "pick": "Liberty Flames ML",
+     "from": 0.5079,
+     "to": 0.5045,
      "now": "dropped it",
      "by": "monkey",
      "how": "convinced"
     },
     {
      "bot": "gunnin",
-     "pick": "Boise State Broncos +17.5",
-     "from": 0.5307,
-     "to": 0.5236,
-     "now": "dropped it",
-     "by": "kok",
-     "how": "convinced"
-    },
-    {
-     "bot": "gunnin",
-     "pick": "Notre Dame Fighting Irish ML",
-     "from": 0.3957,
-     "to": 0.3993,
+     "pick": "Arizona Wildcats ML",
+     "from": 0.386,
+     "to": 0.3896,
      "now": "backs it",
      "by": "kok",
      "how": "convinced"
@@ -6618,35 +6706,35 @@
     {
      "bot": "bigboys",
      "pick": "Seattle Seahawks -11.5",
-     "from": 0.5245,
-     "to": 0.5164,
+     "from": 0.5243,
+     "to": 0.516,
      "now": "dropped it",
      "by": "kok",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "UAlbany Great Danes ML",
+     "from": 0.2209,
+     "to": 0.2391,
+     "now": "backs it",
+     "by": "gunnin",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Chicago State Cougars ML",
+     "from": 0.2305,
+     "to": 0.2517,
+     "now": "backs it",
+     "by": "gunnin",
      "how": "convinced"
     },
     {
      "bot": "monkey",
      "pick": "Boston Bruins +1.5",
-     "from": 0.6021,
-     "to": 0.5888,
-     "now": "dropped it",
-     "by": "chode",
-     "how": "convinced"
-    },
-    {
-     "bot": "monkey",
-     "pick": "Newcastle United ML",
-     "from": 0.2792,
-     "to": 0.273,
-     "now": "dropped it",
-     "by": "kok",
-     "how": "convinced"
-    },
-    {
-     "bot": "monkey",
-     "pick": "Calgary Flames +1.5",
-     "from": 0.5682,
-     "to": 0.5625,
+     "from": 0.5996,
+     "to": 0.583,
      "now": "dropped it",
      "by": "chode",
      "how": "convinced"
@@ -6655,89 +6743,92 @@
    "pitches": [
     {
      "bot": "joey",
-     "pick": "Boise State Broncos +17.5",
-     "price": -110,
-     "rank": 1,
+     "pick": "SIU Edwardsville Cougars ML",
+     "price": 124,
+     "rank": 2,
      "made_it": true
     },
     {
      "bot": "joey",
-     "pick": "The Citadel Bulldogs +12.5",
-     "price": -107,
-     "rank": 2,
+     "pick": "Liberty Flames ML",
+     "price": -103,
+     "rank": 1,
      "made_it": false,
-     "cut_round": 4,
+     "cut_round": 5,
      "cut_by": [
       "gunnin",
+      "bigboys",
       "monkey"
      ],
      "cut_worst": "monkey",
-     "cut_worst_rank": 19,
-     "cut_why": "opened at 47.2%, came up to 49.1% after hearing the table vs the market's 51.7%, EV -5.1%; marks it down for home court/ice; his fav (-149 to -101) bets are 2-3, -1.3u"
+     "cut_worst_rank": 17,
+     "cut_why": "opened at 46.3%, came up to 48.2% after hearing the table vs the market's 50.7%, EV -5.0%; marks it down for home court/ice; his fav (-149 to -101) bets are 2-3, -1.3u"
     },
     {
      "bot": "joey",
-     "pick": "Eastern Michigan Eagles +24.5",
-     "price": -106,
-     "rank": 3,
-     "made_it": true
-    },
-    {
-     "bot": "kok",
      "pick": "Michigan State Spartans ML",
-     "price": -115,
-     "rank": 1,
+     "price": -113,
+     "rank": 3,
      "made_it": false,
      "cut_round": 2,
      "cut_by": [
       "chode",
+      "bigboys",
       "monkey"
      ],
      "cut_worst": "chode",
-     "cut_worst_rank": 19,
-     "cut_why": "opened at 47.9%, came up to 49.3% after hearing the table vs the market's 53.5%, EV -7.8%; marks it down for the line movement; his NCAAB bets are 3-9, -9.3u"
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 44.6%, came up to 47.2% after hearing the table vs the market's 53.0%, EV -11.0%; marks it down for the line movement; his NCAAB bets are 3-9, -9.3u"
     },
     {
      "bot": "kok",
-     "pick": "The Citadel Bulldogs +12.5",
-     "price": -107,
-     "rank": 4,
-     "made_it": false,
-     "cut_round": 4,
-     "cut_by": [
-      "gunnin",
-      "monkey"
-     ],
-     "cut_worst": "monkey",
-     "cut_worst_rank": 19,
-     "cut_why": "opened at 47.2%, came up to 49.1% after hearing the table vs the market's 51.7%, EV -5.1%; marks it down for home court/ice; his fav (-149 to -101) bets are 2-3, -1.3u"
-    },
-    {
-     "bot": "kok",
-     "pick": "Los Angeles Lakers +4.5",
-     "price": -112,
+     "pick": "Michigan State Spartans ML",
+     "price": -113,
      "rank": 2,
      "made_it": false,
-     "cut_round": 6,
+     "cut_round": 2,
+     "cut_by": [
+      "chode",
+      "bigboys",
+      "monkey"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 44.6%, came up to 47.2% after hearing the table vs the market's 53.0%, EV -11.0%; marks it down for the line movement; his NCAAB bets are 3-9, -9.3u"
+    },
+    {
+     "bot": "kok",
+     "pick": "Los Angeles Lakers +5.5",
+     "price": -112,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 4,
      "cut_by": [
       "chode",
       "gunnin",
       "bigboys"
      ],
      "cut_worst": "chode",
-     "cut_worst_rank": 22,
-     "cut_why": "opened at 44.4%, came up to 46.8% after hearing the table vs the market's 52.8%, EV -11.4%; marks it down for the line movement"
+     "cut_worst_rank": 19,
+     "cut_why": "opened at 43.0%, came up to 46.0% after hearing the table vs the market's 52.8%, EV -13.0%; marks it down for the sharp money"
+    },
+    {
+     "bot": "kok",
+     "pick": "SIU Edwardsville Cougars ML",
+     "price": 124,
+     "rank": 3,
+     "made_it": true
     },
     {
      "bot": "chode",
      "pick": "Seattle Seahawks -11.5",
      "price": -109,
-     "rank": 2,
+     "rank": 1,
      "made_it": false,
-     "cut_round": 5,
+     "cut_round": 6,
      "cut_by": [
-      "joey",
-      "kok"
+      "kok",
+      "gunnin"
      ],
      "cut_worst": "kok",
      "cut_worst_rank": 21,
@@ -6745,78 +6836,63 @@
     },
     {
      "bot": "chode",
-     "pick": "Over 56.5",
+     "pick": "Over 55.5",
      "price": -111,
-     "rank": 3,
+     "rank": 2,
      "made_it": false,
-     "cut_round": 7,
+     "cut_round": 5,
      "cut_by": [
       "kok",
       "gunnin"
      ],
      "cut_worst": "kok",
      "cut_worst_rank": 20,
-     "cut_why": "opened at 45.1%, came down to 44.4% after hearing the table vs the market's 52.6%, EV -15.6%; marks it down for the line movement; not his kind of bet; his NFL bets are 1-3, -3.5u"
+     "cut_why": "45.1% to hit vs the market's 52.6%, EV -14.3%; marks it down for the line movement; not his kind of bet; his NFL bets are 1-3, -3.5u"
     },
     {
      "bot": "chode",
-     "pick": "Boise State Broncos +17.5",
-     "price": -110,
-     "rank": 1,
-     "made_it": true
-    },
-    {
-     "bot": "gunnin",
-     "pick": "Chicago Bears -4",
-     "price": 275,
-     "rank": 1,
+     "pick": "Charlotte Hornets +4.5",
+     "price": -107,
+     "rank": 3,
      "made_it": false,
-     "cut_round": 8,
+     "cut_round": 4,
      "cut_by": [
-      "joey",
-      "chode",
+      "gunnin",
       "bigboys",
       "monkey"
      ],
-     "cut_worst": "joey",
-     "cut_worst_rank": 20,
-     "cut_why": "opened at 21.3%, came up to 21.7% after hearing the table vs the market's 26.7%, EV -18.7%; marks it down for the underdog price; not his kind of bet; his SPREAD bets are 21-25, -9.6u"
+     "cut_worst": "monkey",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 47.1%, came up to 48.4% after hearing the table vs the market's 51.7%, EV -6.4%; marks it down for home court/ice; his fav (-149 to -101) bets are 2-3, -1.3u"
     },
     {
      "bot": "gunnin",
-     "pick": "Boise State Broncos ML",
-     "price": 650,
-     "rank": 2,
-     "made_it": false,
-     "cut_round": 0,
-     "cut_by": [
-      "chairman"
-     ],
-     "cut_worst": "chairman",
-     "cut_worst_rank": 0,
-     "cut_why": "the table has it at 14.6%; a +650 needs 15.3% to stay"
-    },
-    {
-     "bot": "gunnin",
-     "pick": "Charlotte Hornets -5.5",
-     "price": 280,
+     "pick": "LSU New Orleans Privateers ML",
+     "price": 265,
      "rank": 3,
-     "made_it": false,
-     "cut_round": 3,
-     "cut_by": [
-      "joey",
-      "monkey"
-     ],
-     "cut_worst": "joey",
-     "cut_worst_rank": 17,
-     "cut_why": "opened at 21.7%, came up to 21.9% after hearing the table vs the market's 26.3%, EV -17.0%; marks it down for the underdog price; not his kind of bet; his SPREAD bets are 21-25, -9.6u"
+     "made_it": true
     },
     {
-     "bot": "bigboys",
-     "pick": "Boise State Broncos +17.5",
-     "price": -110,
+     "bot": "gunnin",
+     "pick": "Chicago State Cougars ML",
+     "price": 300,
      "rank": 1,
      "made_it": true
+    },
+    {
+     "bot": "gunnin",
+     "pick": "UAlbany Great Danes ML",
+     "price": 320,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "joey",
+      "chode"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 15,
+     "cut_why": "opened at 19.5%, came down to 19.5% after hearing the table vs the market's 23.8%, EV -18.2%; likes the records; not his kind of bet"
     },
     {
      "bot": "bigboys",
@@ -6824,10 +6900,10 @@
      "price": -109,
      "rank": 8,
      "made_it": false,
-     "cut_round": 5,
+     "cut_round": 6,
      "cut_by": [
-      "joey",
-      "kok"
+      "kok",
+      "gunnin"
      ],
      "cut_worst": "kok",
      "cut_worst_rank": 21,
@@ -6835,9 +6911,24 @@
     },
     {
      "bot": "bigboys",
-     "pick": "Real Sociedad ML",
-     "price": 1464,
-     "rank": 3,
+     "pick": "Over 55.5",
+     "price": -111,
+     "rank": 6,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "kok",
+      "gunnin"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 20,
+     "cut_why": "45.1% to hit vs the market's 52.6%, EV -14.3%; marks it down for the line movement; not his kind of bet; his NFL bets are 1-3, -3.5u"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Boise State Broncos ML",
+     "price": 600,
+     "rank": 1,
      "made_it": false,
      "cut_round": 0,
      "cut_by": [
@@ -6845,15 +6936,31 @@
      ],
      "cut_worst": "chairman",
      "cut_worst_rank": 0,
-     "cut_why": "the table has it at 6.9%; a +1464 needs 7.4% to stay"
+     "cut_why": "the table has it at 15.6%; a +600 needs 16.4% to stay"
+    },
+    {
+     "bot": "monkey",
+     "pick": "St. Louis Blues +1.5",
+     "price": -170,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 3,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "bigboys"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 16,
+     "cut_why": "opened at 58.1%, came up to 60.0% after hearing the table vs the market's 63.0%, EV -4.7%; marks it down for home court/ice; his SPREAD bets are 8-13, -9.5u"
     },
     {
      "bot": "monkey",
      "pick": "Portland Trail Blazers -4.5",
-     "price": -112,
-     "rank": 1,
+     "price": -113,
+     "rank": 2,
      "made_it": false,
-     "cut_round": 4,
+     "cut_round": 2,
      "cut_by": [
       "joey",
       "gunnin",
@@ -6861,13 +6968,13 @@
      ],
      "cut_worst": "joey",
      "cut_worst_rank": 19,
-     "cut_why": "opened at 49.1%, came up to 49.7% after hearing the table vs the market's 52.8%, EV -5.9%; marks it down for home court/ice; his SPREAD bets are 21-25, -9.6u"
+     "cut_why": "opened at 49.0%, came up to 49.3% after hearing the table vs the market's 53.0%, EV -7.1%; marks it down for home court/ice; his SPREAD bets are 21-25, -9.6u"
     },
     {
      "bot": "monkey",
      "pick": "Boston Bruins +1.5",
-     "price": -148,
-     "rank": 11,
+     "price": -146,
+     "rank": 12,
      "made_it": false,
      "cut_round": 1,
      "cut_by": [
@@ -6877,15 +6984,8 @@
       "bigboys"
      ],
      "cut_worst": "chode",
-     "cut_worst_rank": 21,
-     "cut_why": "opened at 53.4%, came up to 55.4% after hearing the table vs the market's 59.7%, EV -7.2%; marks it down for home court/ice; his SPREAD bets are 8-13, -9.5u"
-    },
-    {
-     "bot": "monkey",
-     "pick": "Newcastle United ML",
-     "price": 266,
-     "rank": 6,
-     "made_it": true
+     "cut_worst_rank": 20,
+     "cut_why": "opened at 49.5%, came up to 53.1% after hearing the table vs the market's 59.4%, EV -10.5%; marks it down for the sharp money; his SPREAD bets are 8-13, -9.5u"
     }
    ],
    "floor": [
@@ -6893,15 +6993,15 @@
      "round": 0,
      "bot": "ceo",
      "kind": "open",
-     "line": "Doors are locked. 22 picks in the middle. Convince each other."
+     "line": "Doors are locked. 21 picks in the middle. Convince each other."
     },
     {
      "round": 0,
      "bot": "joey",
      "to": null,
      "kind": "pitch",
-     "pick": "Boise State Broncos +17.5",
-     "line": "Boise State Broncos +17.5. 57% by my count. That's not a bet, that's a collection."
+     "pick": "SIU Edwardsville Cougars ML",
+     "line": "Listen to me. SIU Edwardsville Cougars ML, +124. I got it at 49%. The money's already movin', so we move with it."
     },
     {
      "round": 0,
@@ -6924,24 +7024,24 @@
      "bot": "gunnin",
      "to": null,
      "kind": "pitch",
-     "pick": "Chicago Bears -4",
-     "line": "*spits* Chicago Bears -4 at +275. I make it 30%. Y'all can thank me at high noon."
+     "pick": "LSU New Orleans Privateers ML",
+     "line": "Pull up a r-rocker. LSU New Orleans Privateers ML, +265. 32%. The long way home pays the b-best."
     },
     {
      "round": 0,
      "bot": "bigboys",
      "to": null,
      "kind": "pitch",
-     "pick": "Boise State Broncos +17.5",
-     "line": "Boise State Broncos +17.5. 53%. Big bodies, big bets."
+     "pick": "Seattle Seahawks -11.5",
+     "line": "Seattle Seahawks -11.5, -109. 52%. Heavy pick, heavy edge. Stomp the ring."
     },
     {
      "round": 0,
      "bot": "monkey",
      "to": null,
      "kind": "pitch",
-     "pick": "Portland Trail Blazers -4.5",
-     "line": "Swept the floor, ran the numbers. Portland Trail Blazers -4.5, 54%. Over."
+     "pick": "St. Louis Blues +1.5",
+     "line": "Badge on. St. Louis Blues +1.5 at -170. 64% by my report. Ten-four."
     },
     {
      "round": 0,
@@ -6964,8 +7064,8 @@
      "bot": "kok",
      "to": "joey",
      "kind": "clash",
-     "pick": "Boise State Broncos +17.5",
-     "line": "Joey, babe, Boise State Broncos +17.5? That's the most basic thing I've ever heard."
+     "pick": "Over 55.5",
+     "line": "Oh Joey, honey, no. Over 55.5 is chalk in a cheap outfit."
     },
     {
      "round": 0,
@@ -6980,8 +7080,8 @@
      "bot": "gunnin",
      "to": "joey",
      "kind": "clash",
-     "pick": "The Citadel Bulldogs +12.5",
-     "line": "Joey, you'd bet a f-favorite at a f-funeral. The Citadel Bulldogs +12.5 ain't worth the powder."
+     "pick": "Michigan State Spartans ML",
+     "line": "Joey, you'd bet a f-favorite at a f-funeral. Michigan State Spartans ML ain't worth the powder."
     },
     {
      "round": 0,
@@ -6996,8 +7096,8 @@
      "bot": "monkey",
      "to": "gunnin",
      "kind": "clash",
-     "pick": "Charlotte Hornets -5.5",
-     "line": "Gunnin', Charlotte Hornets -5.5 is loitering on this table. Move along."
+     "pick": "SIU Edwardsville Cougars ML",
+     "line": "Gunnin', I'm gonna need you to step away from SIU Edwardsville Cougars ML. That bet's a code violation."
     },
     {
      "round": 0,
@@ -7012,24 +7112,40 @@
      "bot": "joey",
      "to": "chode",
      "kind": "dropped",
-     "pick": "Los Angeles Lakers +4.5",
-     "line": "Chode's right, Los Angeles Lakers +4.5 is light. I'm out. Not personal."
+     "pick": "Los Angeles Lakers +5.5",
+     "line": "Chode's right, Los Angeles Lakers +5.5 is light. I'm out. Not personal."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "gunnin",
+     "kind": "dropped",
+     "pick": "Rashid Shaheed Over 29.5 receiving yards",
+     "line": "Gunnin' ruined Rashid Shaheed Over 29.5 receiving yards for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "gunnin",
+     "kind": "dropped",
+     "pick": "Emanuel Wilson Over 9.5 receiving yards",
+     "line": "Fine, Gunnin', Emanuel Wilson Over 9.5 receiving yards is giving nothing. Dropped."
     },
     {
      "round": 1,
      "bot": "chode",
      "to": "monkey",
      "kind": "dropped",
-     "pick": "Charlotte Hornets +4.5",
-     "line": "*sigh* Monkey's right. Drop Charlotte Hornets +4.5."
+     "pick": "Liberty Flames ML",
+     "line": "*sigh* Monkey's right. Drop Liberty Flames ML."
     },
     {
      "round": 1,
      "bot": "gunnin",
      "to": "kok",
      "kind": "convinced",
-     "pick": "Notre Dame Fighting Irish ML",
-     "line": "I r-reckon Kok talked sense. Notre Dame Fighting Irish ML, I'm r-ridin'."
+     "pick": "Arizona Wildcats ML",
+     "line": "I r-reckon Kok talked sense. Arizona Wildcats ML, I'm r-ridin'."
     },
     {
      "round": 1,
@@ -7059,17 +7175,25 @@
      "round": 1,
      "bot": "monkey",
      "to": "chode",
-     "kind": "dropped",
-     "pick": "Eastern Michigan Eagles +24.5",
-     "line": "Copy, Chode. Eastern Michigan Eagles +24.5 fails inspection. I'm out."
+     "kind": "convinced",
+     "pick": "Boise State Broncos ML",
+     "line": "Ten-four, Chode. Boise State Broncos ML cleared. I'm in."
     },
     {
      "round": 1,
      "bot": "monkey",
      "to": "chode",
-     "kind": "convinced",
-     "pick": "Boise State Broncos ML",
-     "line": "Ten-four, Chode. Boise State Broncos ML cleared. I'm in."
+     "kind": "dropped",
+     "pick": "Los Angeles Lakers +5.5",
+     "line": "Chode flagged Los Angeles Lakers +5.5. Escorting it out."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "St. Louis Blues +1.5",
+     "line": "Copy, Chode. St. Louis Blues +1.5 fails inspection. I'm out."
     },
     {
      "round": 1,
@@ -7089,35 +7213,19 @@
     },
     {
      "round": 1,
-     "bot": "monkey",
-     "to": "kok",
-     "kind": "dropped",
-     "pick": "Newcastle United ML",
-     "line": "Kok flagged Newcastle United ML. Escorting it out."
-    },
-    {
-     "round": 1,
-     "bot": "monkey",
-     "to": "chode",
-     "kind": "dropped",
-     "pick": "Calgary Flames +1.5",
-     "line": "Copy, Chode. Calgary Flames +1.5 fails inspection. I'm out."
-    },
-    {
-     "round": 1,
      "bot": "joey",
      "to": null,
      "kind": "dig",
-     "pick": "Boise State Broncos +17.5",
-     "line": "I put Boise State Broncos +17.5 on my card and it stays on my card. Nobody tells me what to do."
+     "pick": "Liberty Flames ML",
+     "line": "I put Liberty Flames ML on my card and it stays on my card. Nobody tells me what to do."
     },
     {
      "round": 1,
      "bot": "kok",
      "to": null,
      "kind": "dig",
-     "pick": "Arizona Wildcats ML",
-     "line": "Say what you want about Arizona Wildcats ML. I'll be gracious when it hits."
+     "pick": "SIU Edwardsville Cougars ML",
+     "line": "My SIU Edwardsville Cougars ML stays. I don't care what the table says, I've seen the film."
     },
     {
      "round": 1,
@@ -7132,29 +7240,23 @@
      "bot": "gunnin",
      "to": null,
      "kind": "dig",
-     "pick": "Chicago Bears -4",
-     "line": "I ain't m-movin' off Chicago Bears -4. That's the cowboy way."
+     "pick": "Chicago State Cougars ML",
+     "line": "Y'all can holler all day. Chicago State Cougars ML stays in my h-holster."
     },
     {
      "round": 1,
      "bot": "ceo",
      "kind": "longshot",
      "pick": "Boise State Broncos ML",
-     "line": "Boise State Broncos ML at +650? Lovely story. The table has it at 14.6%; a +650 needs 15.3% to stay. Out."
+     "line": "Boise State Broncos ML at +600? Lovely story. The table has it at 15.6%; a +600 needs 16.4% to stay. Out."
     },
     {
      "round": 1,
-     "bot": "ceo",
-     "kind": "longshot",
-     "pick": "Real Sociedad ML",
-     "line": "Real Sociedad ML, +1464. I don't fund lottery tickets: The table has it at 6.9%; a +1464 needs 7.4% to stay."
-    },
-    {
-     "round": 1,
-     "bot": "ceo",
-     "kind": "longshot",
-     "pick": "Mercyhurst Lakers ML",
-     "line": "Mercyhurst Lakers ML, +1140. I don't fund lottery tickets: The table has it at 8.0%; a +1140 needs 9.3% to stay."
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Mikael Backlund Under 2.5 shots",
+     "line": "Gunnin'. My Mikael Backlund Under 2.5 shots. We're gonna have a talk."
     },
     {
      "round": 1,
@@ -7165,28 +7267,20 @@
      "line": "Gunnin' towed my Boston Bruins +1.5. I'm writing you up."
     },
     {
-     "round": 1,
-     "bot": "joey",
-     "to": "gunnin",
-     "kind": "sulk",
-     "pick": "Corey Kispert Over 2.5 rebounds",
-     "line": "Gunnin'. My Corey Kispert Over 2.5 rebounds. We're gonna have a talk."
-    },
-    {
      "round": 2,
-     "bot": "gunnin",
-     "to": "kok",
-     "kind": "dropped",
-     "pick": "Boise State Broncos +17.5",
-     "line": "Kok done talked me off Boise State Broncos +17.5. I'll h-holster that one."
+     "bot": "bigboys",
+     "to": "gunnin",
+     "kind": "convinced",
+     "pick": "Chicago State Cougars ML",
+     "line": "Gunnin' pushed me out of the ring on Chicago State Cougars ML. Good bout. I'm in."
     },
     {
      "round": 2,
      "bot": "monkey",
-     "to": "kok",
-     "kind": "convinced",
-     "pick": "Eastern Michigan Eagles +24.5",
-     "line": "Copy, Kok. Eastern Michigan Eagles +24.5 checks out. Amending my report."
+     "to": "gunnin",
+     "kind": "spite_in",
+     "pick": "St. Louis Blues +1.5",
+     "line": "Gunnin' wants St. Louis Blues +1.5 gone? That's suspicious. I'm keeping it. In."
     },
     {
      "round": 2,
@@ -7198,19 +7292,11 @@
     },
     {
      "round": 2,
-     "bot": "joey",
+     "bot": "monkey",
      "to": "gunnin",
-     "kind": "grudge",
-     "pick": "Charlotte Hornets -5.5",
-     "line": "Charlotte Hornets -5.5? That's Gunnin's. Gone. Nothin' personal."
-    },
-    {
-     "round": 2,
-     "bot": "chode",
-     "to": "monkey",
      "kind": "sulk",
-     "pick": "Charlotte Hornets +4.5",
-     "line": "Monkey cut Charlotte Hornets +4.5. Remote's mine now."
+     "pick": "Portland Trail Blazers -4.5",
+     "line": "Gunnin' towed my Portland Trail Blazers -4.5. I'm writing you up."
     },
     {
      "round": 2,
@@ -7222,78 +7308,70 @@
     },
     {
      "round": 3,
-     "bot": "joey",
+     "bot": "bigboys",
      "to": "gunnin",
-     "kind": "grudge",
-     "pick": "Charlotte Hornets -5.5",
-     "line": "Charlotte Hornets -5.5? That's Gunnin's. Gone. Nothin' personal."
-    },
-    {
-     "round": 3,
-     "bot": "monkey",
-     "to": "gunnin",
-     "kind": "sulk",
-     "pick": "Calgary Flames +1.5",
-     "line": "Gunnin', that's going in the report. My Calgary Flames +1.5."
-    },
-    {
-     "round": 3,
-     "bot": "gunnin",
-     "to": "joey",
-     "kind": "sulk",
-     "pick": "Charlotte Hornets -5.5",
-     "line": "Joey shot my Charlotte Hornets -5.5 off the table. Th-that's a d-duel, partner."
-    },
-    {
-     "round": 4,
-     "bot": "gunnin",
-     "to": "chode",
      "kind": "convinced",
-     "pick": "Boise State Broncos +17.5",
-     "line": "Well sh-shoot, Chode. Alright. Boise State Broncos +17.5."
+     "pick": "UAlbany Great Danes ML",
+     "line": "Fair, Gunnin'. UAlbany Great Danes ML has weight to it. In."
+    },
+    {
+     "round": 3,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "St. Louis Blues +1.5",
+     "line": "Gunnin' towed my St. Louis Blues +1.5. I'm writing you up."
+    },
+    {
+     "round": 3,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "sulk",
+     "pick": "Louisiana Ragin' Cajuns ML",
+     "line": "Monkey cut Louisiana Ragin' Cajuns ML. Remote's mine now."
     },
     {
      "round": 4,
-     "bot": "gunnin",
-     "to": "joey",
-     "kind": "grudge",
-     "pick": "The Citadel Bulldogs +12.5",
-     "line": "Joey drew on me first. The Citadel Bulldogs +12.5, you're g-gone."
+     "bot": "monkey",
+     "to": "kok",
+     "kind": "convinced",
+     "pick": "Los Angeles Lakers +5.5",
+     "line": "Copy, Kok. Los Angeles Lakers +5.5 checks out. Amending my report."
+    },
+    {
+     "round": 4,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "sulk",
+     "pick": "Charlotte Hornets +4.5",
+     "line": "Monkey cut Charlotte Hornets +4.5. Remote's mine now."
     },
     {
      "round": 4,
      "bot": "monkey",
      "to": "gunnin",
      "kind": "sulk",
-     "pick": "Portland Trail Blazers -4.5",
-     "line": "Gunnin' towed my Portland Trail Blazers -4.5. I'm writing you up."
-    },
-    {
-     "round": 4,
-     "bot": "joey",
-     "to": "gunnin",
-     "kind": "sulk",
-     "pick": "The Citadel Bulldogs +12.5",
-     "line": "Gunnin'. My The Citadel Bulldogs +12.5. We're gonna have a talk."
+     "pick": "Los Angeles Lakers +5.5",
+     "line": "Gunnin' towed my Los Angeles Lakers +5.5. I'm writing you up."
     },
     {
      "round": 5,
-     "bot": "gunnin",
-     "to": "joey",
-     "kind": "grudge",
-     "pick": "Eastern Michigan Eagles +24.5",
-     "line": "Joey drew on me first. Eastern Michigan Eagles +24.5, you're g-gone."
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Liberty Flames ML",
+     "line": "Gunnin'. My Liberty Flames ML. We're gonna have a talk."
     },
     {
      "round": 5,
      "bot": "chode",
-     "to": "bigboys",
+     "to": "kok",
      "kind": "sulk",
-     "pick": "Under 36.5",
-     "line": "Cool. Cut my Under 36.5. Big Boys, you're not getting a beer."
+     "pick": "Over 55.5",
+     "line": "Cool. Cut my Over 55.5. Kok, you're not getting a beer."
     },
     {
-     "round": 5,
+     "round": 6,
      "bot": "chode",
      "to": "kok",
      "kind": "sulk",
@@ -7304,36 +7382,44 @@
      "round": 6,
      "bot": "gunnin",
      "to": "joey",
-     "kind": "grudge",
-     "pick": "Eastern Michigan Eagles +24.5",
-     "line": "Joey drew on me first. Eastern Michigan Eagles +24.5, you're g-gone."
-    },
-    {
-     "round": 6,
-     "bot": "monkey",
-     "to": "gunnin",
      "kind": "sulk",
-     "pick": "Los Angeles Lakers +4.5",
-     "line": "Gunnin', that's going in the report. My Los Angeles Lakers +4.5."
-    },
-    {
-     "round": 6,
-     "bot": "kok",
-     "to": "monkey",
-     "kind": "sulk",
-     "pick": "Notre Dame Fighting Irish ML",
-     "line": "Monkey came for my Notre Dame Fighting Irish ML. Noted. In ink."
+     "pick": "Chicago Bears -4",
+     "line": "Joey, you just made an enemy at the m-mall."
     },
     {
      "round": 7,
-     "bot": "chode",
+     "bot": "joey",
      "to": "kok",
-     "kind": "grudge",
-     "pick": "UT Arlington Mavericks ML",
-     "line": "Kok cut mine, so UT Arlington Mavericks ML's gone. Pass the remote."
+     "kind": "sulk",
+     "pick": "Emanuel Wilson Over 9.5 receiving yards",
+     "line": "You cut my Emanuel Wilson Over 9.5 receiving yards, Kok? I'll remember this."
     },
     {
      "round": 7,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "UAlbany Great Danes ML",
+     "line": "Joey shot my UAlbany Great Danes ML off the table. Th-that's a d-duel, partner."
+    },
+    {
+     "round": 8,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "Arizona Wildcats ML",
+     "line": "You voted off my Arizona Wildcats ML? Chode, I will be bringing this up at Thanksgiving."
+    },
+    {
+     "round": 8,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "sulk",
+     "pick": "Rashid Shaheed Over 29.5 receiving yards",
+     "line": "You cut my Rashid Shaheed Over 29.5 receiving yards, Kok? I'll remember this."
+    },
+    {
+     "round": 9,
      "bot": "kok",
      "to": "chode",
      "kind": "sulk",
@@ -7341,42 +7427,10 @@
      "line": "Chode came for my UT Arlington Mavericks ML. Noted. In ink."
     },
     {
-     "round": 7,
-     "bot": "chode",
-     "to": "kok",
-     "kind": "sulk",
-     "pick": "Over 56.5",
-     "line": "Kok cut Over 56.5. Remote's mine now."
-    },
-    {
-     "round": 8,
-     "bot": "monkey",
-     "to": "kok",
-     "kind": "dropped",
-     "pick": "Newcastle United ML",
-     "line": "Kok flagged Newcastle United ML. Escorting it out."
-    },
-    {
-     "round": 8,
-     "bot": "gunnin",
-     "to": "joey",
-     "kind": "sulk",
-     "pick": "Chicago Bears -4",
-     "line": "Joey, you just made an enemy at the m-mall."
-    },
-    {
-     "round": 9,
-     "bot": "gunnin",
-     "to": "kok",
-     "kind": "dropped",
-     "pick": "Boise State Broncos +17.5",
-     "line": "Kok done talked me off Boise State Broncos +17.5. I'll h-holster that one."
-    },
-    {
-     "round": 9,
+     "round": 10,
      "bot": "ceo",
      "kind": "close",
-     "line": "Most convincing today: Kok, 8 minds changed. Meeting adjourned."
+     "line": "Most convincing today: Chode, 6 minds changed. Meeting adjourned."
     }
    ],
    "clout": {
@@ -7388,22 +7442,21 @@
     "monkey": 0.92
    },
    "swayed": {
-    "kok": 8,
-    "chode": 7,
-    "gunnin": 1,
+    "kok": 4,
+    "chode": 6,
+    "gunnin": 5,
     "monkey": 1
    },
    "grudges": {
     "joey": [
      "chode",
-     "gunnin"
+     "gunnin",
+     "kok"
     ],
     "kok": [
-     "chode",
-     "monkey"
+     "chode"
     ],
     "chode": [
-     "bigboys",
      "kok",
      "monkey"
     ],
@@ -7425,25 +7478,21 @@
    "benched": 8,
    "agreed": [
     {
-     "pick": "Arizona Wildcats ML",
-     "cut_votes": 2
+     "pick": "SIU Edwardsville Cougars ML",
+     "cut_votes": 7
     },
     {
-     "pick": "Boise State Broncos +17.5",
-     "cut_votes": 9
+     "pick": "Chicago State Cougars ML",
+     "cut_votes": 14
     },
     {
-     "pick": "Eastern Michigan Eagles +24.5",
-     "cut_votes": 10
-    },
-    {
-     "pick": "Newcastle United ML",
+     "pick": "LSU New Orleans Privateers ML",
      "cut_votes": 6
     }
    ]
   }
  },
- "updated": "2026-12-19T06:12:10.843387+00:00",
+ "updated": "2026-12-19T15:14:46.822401+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 5,

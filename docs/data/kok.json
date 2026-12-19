@@ -3463,14 +3463,14 @@
    "side": "home",
    "team": "New Jersey Devils",
    "pick": "New Jersey Devils ML",
-   "line": null,
+   "line": 0,
    "open_line": null,
-   "price": -205,
+   "price": -210,
    "open_price": -185,
-   "implied": 0.6721,
-   "fair": 0.6447,
-   "prob": 0.6405,
-   "ev": -0.047,
+   "implied": 0.6774,
+   "fair": 0.6507,
+   "prob": 0.6465,
+   "ev": -0.0456,
    "units": 1.0,
    "signal": "no strong signal",
    "bucket": "heavy fav (-250 to -176)",
@@ -3481,24 +3481,40 @@
     "home": 1.0,
     "over": 0.0,
     "long": 0.0,
-    "sharp": 0.0
+    "sharp": 0.05
    },
    "forced": true,
    "seg_mult": 0.527,
-   "book": "DraftKings",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nhl/game/_/gameId/401892961",
-   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261219&limit=500",
-   "read_at": "2026-12-19T05:53:16+00:00",
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-19T15:15:04+00:00",
    "books_checked": [
-    "DraftKings (ESPN)"
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
    ],
    "fallback": false,
    "wildcard": false,
+   "public": {
+    "tickets": 93,
+    "money": 94,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-19T15:15:04+00:00",
+    "other": {
+     "tickets": 7,
+     "money": 6
+    }
+   },
    "house": true,
    "id": "kok-2026-12-19-401892961-ML-home",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -3507,7 +3523,7 @@
     "Odds: heavy fav (-250 to -176)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Okay, gather 'round, darlings. It's a Devils night, darling, and in this trailer we wear red and black. DraftKings has New Jersey Devils ML -205 (67.2% implied, 64.5% no-vig). Opened -185; market has shifted 2.2% toward this side. Records say New Jersey Devils is undervalued by ~2.6%. My number: 64.0% to cash, EV -4.7% per unit. Memory: ML plays are 11-21-0, -10.1u (sizing x0.53). Kisses."
+   "reasoning": "Sweetie, I have NOTES. House rule: Kok Bot rides with the Devils. No spreadsheet, no notes, just loyalty. New Jersey Devils ML at -210 on bet365 NJ, darling: 67.7% implied and 65.1% once you take the makeup off. Opened -185; the line's moved 2.2% toward us since, and I noticed. Records read New Jersey Devils as undervalued by ~2.6%. I'm just the messenger. I have it at 64.6%, darling, so -4.6% per unit. My diary on ML plays: 11-21-0, -10.1u, so it's sized x0.53. Put it on my tab."
   },
   {
    "event_id": "401922856",
@@ -3522,18 +3538,18 @@
    "pick": "Arizona Wildcats ML",
    "line": null,
    "open_line": null,
-   "price": 166,
+   "price": 159,
    "open_price": null,
-   "implied": 0.3759,
-   "fair": 0.3642,
-   "prob": 0.4076,
-   "ev": 0.0841,
+   "implied": 0.3861,
+   "fair": 0.3704,
+   "prob": 0.4132,
+   "ev": 0.0701,
    "units": 1.5,
    "signal": "record edge",
    "bucket": "short dog (+100 to +199)",
    "features": {
     "move": 0.0,
-    "rec": 1.1757100374312839,
+    "rec": 1.1447241610429717,
     "dog": 1.0,
     "home": 1.0,
     "over": 0.0,
@@ -3546,7 +3562,7 @@
    "source_name": "Kalshi",
    "source_url": "https://kalshi.com/markets/kxncaawbgame",
    "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
-   "read_at": "2026-12-19T05:53:19+00:00",
+   "read_at": "2026-12-19T15:14:51+00:00",
    "books_checked": [
     "Kalshi (Kalshi)"
    ],
@@ -3554,7 +3570,7 @@
    "wildcard": false,
    "id": "kok-2026-12-19-401922856-ML-home",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -3563,33 +3579,33 @@
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab your fan, it's getting hot. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Arizona Wildcats ML +166 (37.6% implied, 36.4% no-vig). Records say Arizona Wildcats is undervalued by ~23.5%. My number: 40.8% to cash, EV +8.4% per unit. Memory: ML plays are 11-21-0, -10.1u (sizing x0.47). Don't be jealous when it hits."
+   "reasoning": "Kok Bot has spoken. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Spotted at Kalshi: Arizona Wildcats ML +159 (38.6% on paper, 37.0% without the juice). Arizona Wildcats is undervalued by roughly 22.9% by the win-loss tea. My read: 41.3% to land, +7.0% on every unit. Memory: ML plays are 11-21-0, -10.1u (sizing x0.47). Toodles."
   },
   {
-   "event_id": "401915937",
+   "event_id": "401928018",
    "source": "espn",
    "league": "NCAAW",
    "league_name": "Women's College Basketball",
-   "start": "2026-12-20T04:00Z",
-   "matchup": "USC Trojans @ Notre Dame Fighting Irish",
+   "start": "2026-12-19T17:00Z",
+   "matchup": "Kent State Golden Flashes @ SIU Edwardsville Cougars",
    "market": "ML",
    "side": "home",
-   "team": "Notre Dame Fighting Irish",
-   "pick": "Notre Dame Fighting Irish ML",
+   "team": "SIU Edwardsville Cougars",
+   "pick": "SIU Edwardsville Cougars ML",
    "line": null,
    "open_line": null,
-   "price": 152,
+   "price": 124,
    "open_price": null,
-   "implied": 0.3968,
-   "fair": 0.3803,
-   "prob": 0.4229,
-   "ev": 0.0657,
+   "implied": 0.4464,
+   "fair": 0.4321,
+   "prob": 0.4825,
+   "ev": 0.0809,
    "units": 1.5,
    "signal": "record edge",
    "bucket": "short dog (+100 to +199)",
    "features": {
     "move": 0.0,
-    "rec": 1.1252621028230485,
+    "rec": 1.3668743564296535,
     "dog": 1.0,
     "home": 1.0,
     "over": 0.0,
@@ -3602,15 +3618,15 @@
    "source_name": "Kalshi",
    "source_url": "https://kalshi.com/markets/kxncaawbgame",
    "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
-   "read_at": "2026-12-19T05:53:19+00:00",
+   "read_at": "2026-12-19T15:14:51+00:00",
    "books_checked": [
     "Kalshi (Kalshi)"
    ],
    "fallback": false,
    "wildcard": false,
-   "id": "kok-2026-12-19-401915937-ML-home",
+   "id": "kok-2026-12-19-401928018-ML-home",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -3619,7 +3635,7 @@
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab your fan, it's getting hot. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Notre Dame Fighting Irish ML +152 (39.7% implied, 38.0% no-vig). Records say Notre Dame Fighting Irish is undervalued by ~22.5%. My number: 42.3% to cash, EV +6.6% per unit. Memory: ML plays are 11-21-0, -10.1u (sizing x0.47). Put it on my tab."
+   "reasoning": "Okay, hold my iced latte. Underdog energy is my whole personality. Kalshi is serving SIU Edwardsville Cougars ML at +124: 44.6% implied, 43.2% with the vig removed, sweetie. Check the standings, sweetie: SIU Edwardsville Cougars is undervalued by ~27.3%. The math says 48.2%, EV +8.1%. Numbers never lie to me, babe. Past ML looks went 11-21-0, -10.1u; we size it x0.47, darling. Screenshot this."
   },
   {
    "event_id": "401923337",
@@ -3658,7 +3674,7 @@
    "source_name": "Kalshi",
    "source_url": "https://kalshi.com/markets/kxncaawbgame",
    "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
-   "read_at": "2026-12-19T05:53:19+00:00",
+   "read_at": "2026-12-19T15:14:51+00:00",
    "books_checked": [
     "Kalshi (Kalshi)"
    ],
@@ -3666,7 +3682,7 @@
    "wildcard": false,
    "id": "kok-2026-12-19-401923337-ML-home",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -3675,27 +3691,27 @@
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab your fan, it's getting hot. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has UT Arlington Mavericks ML +198 (33.6% implied, 31.9% no-vig). Records say UT Arlington Mavericks is undervalued by ~22.7%. My number: 35.9% to cash, EV +7.1% per unit. Memory: ML plays are 11-21-0, -10.1u (sizing x0.47). Serve."
+   "reasoning": "Hunty, listen. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi priced UT Arlington Mavericks ML at +198. That's 33.6% implied and only 31.9% real. Rude of them, honestly. The records say UT Arlington Mavericks is undervalued by about 22.7%. The receipts don't lie. I'm seeing 35.9% to cash and +7.1% per unit. Mother is pleased. I never forget a ML play: 11-21-0, -10.1u. Sizing x0.47. Bye, haters."
   },
   {
-   "event_id": "401892965",
+   "event_id": "401892962",
    "source": "espn",
    "league": "NHL",
    "league_name": "NHL",
-   "start": "2026-12-20T00:00Z",
-   "matchup": "St. Louis Blues @ Washington Capitals",
+   "start": "2026-12-19T18:00Z",
+   "matchup": "Calgary Flames @ Florida Panthers",
    "market": "SHOTS",
    "side": "over",
    "team": null,
-   "pick": "Alex Tuch Over 2.5 shots",
-   "line": 2.5,
+   "pick": "Gustav Forsling Over 1.5 shots",
+   "line": 1.5,
    "open_line": null,
-   "price": -112,
+   "price": -101,
    "open_price": null,
-   "implied": 0.5283,
-   "fair": 0.4969,
-   "prob": 0.5187,
-   "ev": -0.0182,
+   "implied": 0.5025,
+   "fair": 0.4723,
+   "prob": 0.4941,
+   "ev": -0.0167,
    "units": 1.5,
    "signal": "no strong signal",
    "bucket": "fav (-149 to -101)",
@@ -3712,19 +3728,20 @@
    "seg_mult": 0.664,
    "book": "BetOnline.ag",
    "source_name": "The Odds API",
-   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/8cd25497e7db938f5eb7557c5a4bcb10/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
-   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/8cd25497e7db938f5eb7557c5a4bcb10/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:39+00:00",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/a4a55417717b7089683e992491c27877/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/a4a55417717b7089683e992491c27877/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-19T15:15:05+00:00",
    "books_checked": [
     "BetOnline.ag (The Odds API)",
-    "FanDuel (The Odds API)"
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
    ],
    "fallback": false,
    "wildcard": false,
-   "player": "Alex Tuch",
-   "id": "kok-2026-12-19-401892965-SHOTS-over",
+   "player": "Gustav Forsling",
+   "id": "kok-2026-12-19-401892962-SHOTS-over",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -3732,7 +3749,7 @@
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. Tuch shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Alex Tuch Over 2.5 shots -112 (52.8% implied, 49.7% no-vig). My number: 51.9% to cash, EV -1.8% per unit. Memory: NHL player shots plays are 4-5-0, -1.8u (sizing x0.66). Thin board: no true edge here; this is the daily-minimum play, kept small. Put it on my tab."
+   "reasoning": "I woke up and chose underdogs. Forsling shoots like he's got a reservation to make. I'm counting every puck. BetOnline.ag has Gustav Forsling Over 1.5 shots -101 (50.2% implied, 47.2% no-vig). My number: 49.4% to cash, EV -1.7% per unit. Memory: NHL player shots plays are 4-5-0, -1.8u (sizing x0.66). The slate is giving nothing. Daily-minimum play, small and cute. The audacity, and I love it."
   }
  ],
  "brain": {
@@ -6224,7 +6241,7 @@
    }
   ]
  },
- "updated": "2026-12-19T05:53:14.114219+00:00",
+ "updated": "2026-12-19T15:14:46.856916+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,

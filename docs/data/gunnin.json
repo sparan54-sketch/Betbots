@@ -1606,71 +1606,331 @@
    "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
-   "event_id": "401882762",
+   "event_id": "401874297",
    "source": "espn",
-   "league": "LALIGA",
-   "league_name": "La Liga",
-   "start": "2026-12-19T20:00Z",
-   "matchup": "Real Sociedad @ Barcelona",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-19T20:30Z",
+   "matchup": "Boise State Broncos @ Texas Longhorns",
    "market": "ML",
    "side": "away",
-   "team": "Real Sociedad",
-   "pick": "Real Sociedad ML",
-   "line": null,
+   "team": "Boise State Broncos",
+   "pick": "Boise State Broncos ML",
+   "line": 0,
    "open_line": null,
-   "price": 1464,
-   "open_price": 1300,
-   "implied": 0.0639,
-   "fair": 0.0685,
-   "prob": 0.0816,
-   "ev": 0.2756,
-   "units": 1.0,
+   "price": 600,
+   "open_price": 950,
+   "implied": 0.1429,
+   "fair": 0.137,
+   "prob": 0.1724,
+   "ev": 0.2065,
+   "units": 1.5,
    "signal": "too obvious",
-   "bucket": "moonshot (+1001 and up)",
+   "bucket": "longshot (+400 to +1000)",
    "features": {
-    "move": 0.017935783489470697,
-    "rec": 0.8629249041850082,
+    "move": 0.4054034530087407,
+    "rec": 1.7978105647268343,
     "dog": 1.0,
     "home": -1.0,
     "over": 0.0,
     "long": 1.0,
-    "sharp": 0.0,
+    "sharp": 1.5,
     "due": 0.0,
     "hot": 0.0,
-    "obvious": 0.35,
+    "obvious": 0.833,
     "tennis": 0.0
    },
    "forced": false,
-   "seg_mult": 1.058,
-   "book": "Kalshi",
-   "source_name": "Kalshi",
-   "source_url": "https://kalshi.com/markets/kxlaligagame",
-   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXLALIGAGAME&status=open&limit=1000",
-   "read_at": "2026-12-19T05:53:38+00:00",
+   "seg_mult": 0.746,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-19T15:15:03+00:00",
    "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
     "DraftKings (ESPN)",
-    "Kalshi (Kalshi)"
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
    ],
    "fallback": false,
    "wildcard": false,
    "tag": "high noon",
-   "story": {
-    "obvious": {
-     "favorite": 0.931
+   "public": {
+    "tickets": 5,
+    "money": 20,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-19T15:15:03+00:00",
+    "other": {
+     "tickets": 95,
+     "money": 80
     }
    },
-   "id": "gunnin-2026-12-19-401882762-ML-away",
+   "story": {
+    "obvious": {
+     "money": 80
+    }
+   },
+   "id": "gunnin-2026-12-19-401874297-ML-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
-    "League: LALIGA",
+    "League: NCAAF",
     "Market: ML",
-    "Odds: moonshot (+1001 and up)"
+    "Odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Pull up a r-rocker, y'all. It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Kalshi has Real Sociedad ML +1464 (6.4% implied, 6.9% no-vig). Records say Real Sociedad is undervalued by ~17.3%. My number: 8.2% to cash, EV +27.6% per unit. Memory: moonshot (+1001 and up) plays are 1-3-0, +9.4u (sizing x1.06). Gunnin' and g-gunnin'. Story: the favorite is 93% to win, no-vig."
+   "reasoning": "Sun's settin' and the odds are r-risin'. Clear the street, it's HIGH NOON. Today's long rifle shot. 80% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. Found Boise State Broncos ML at +600 on bet365 NJ; 14.3% implied, 13.7% with the vig sh-shook out. It was +950 at sunup; 4.0% of movement toward us since, darlin'. Records say Boise State Broncos is undervalued by ~36.0%. Gut and pencil both say 17.2%, EV +20.6%. Campfire tally on longshot (+400 to +1000) plays: 0-4-0, -6.5u. Sizin' x0.75. Back to the r-rocker. Money split's from Action Network."
+  },
+  {
+   "event_id": "401924958",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T21:30Z",
+   "matchup": "LSU New Orleans Privateers @ Houston Christian Huskies",
+   "market": "ML",
+   "side": "away",
+   "team": "LSU New Orleans Privateers",
+   "pick": "LSU New Orleans Privateers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 265,
+   "open_price": 303,
+   "implied": 0.274,
+   "fair": 0.2631,
+   "prob": 0.3158,
+   "ev": 0.1528,
+   "units": 2.5,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.2607636763341567,
+    "rec": 0.11396591795166888,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.7,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-19T15:14:51+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 1,
+    "money": 0,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-19T15:14:51+00:00",
+    "other": {
+     "tickets": 99,
+     "money": 100
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 100
+    }
+   },
+   "id": "gunnin-2026-12-19-401924958-ML-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Well, bless your heart, sit a sp-spell. 100% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Polished a stranger's boots by the escalator today and told him about this pick. He didn't ask. Shiny boots, though. bet365 NJ's hangin' LSU New Orleans Privateers ML at +265, partner: 27.4% on the board, 26.3% honest. Started out at +303, and she's drifted 2.6% toward us since. Accordin' to the records, LSU New Orleans Privateers's undervalued by roughly 2.3%. My number: 31.6% to cash, EV +15.3% per unit. I recollect every too obvious play: 2-4-0, +10.7u, so it's x1.60. Now if y'all'll excuse me, there's b-boots at the mall need shinin'. That money figure comes from Action Network."
+  },
+  {
+   "event_id": "401923320",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T21:00Z",
+   "matchup": "UAlbany Great Danes @ Drexel Dragons",
+   "market": "ML",
+   "side": "away",
+   "team": "UAlbany Great Danes",
+   "pick": "UAlbany Great Danes ML",
+   "line": 0,
+   "open_line": null,
+   "price": 320,
+   "open_price": 334,
+   "implied": 0.2381,
+   "fair": 0.2294,
+   "prob": 0.28,
+   "ev": 0.1761,
+   "units": 2.0,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.05753741731612194,
+    "rec": 0.7925109034619606,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": -0.05,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.242,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-19T15:14:51+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 1,
+    "money": 0,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-19T15:14:51+00:00",
+    "other": {
+     "tickets": 99,
+     "money": 100
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 100
+    }
+   },
+   "id": "gunnin-2026-12-19-401923320-ML-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Hitch your wagon, friend. The herd's got 100% of the money on the other side. I ain't part of no herd. UAlbany Great Danes ML pays +320 at bet365 NJ. Implied 23.8%, true 22.9%. The ledger's got UAlbany Great Danes undervalued by about 15.8%, s-sugar. Figure it 28.0% to hit, partner, and +17.6% on every unit. My too obvious shots have gone 2-4-0 for +10.7u; sizin' her x1.24. Lord willin' and the creek don't rise. Action Network keeps the money tally."
+  },
+  {
+   "event_id": "401919741",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T17:00Z",
+   "matchup": "Chicago State Cougars @ South Dakota Coyotes",
+   "market": "ML",
+   "side": "away",
+   "team": "Chicago State Cougars",
+   "pick": "Chicago State Cougars ML",
+   "line": 0,
+   "open_line": null,
+   "price": 300,
+   "open_price": 302,
+   "implied": 0.25,
+   "fair": 0.24,
+   "prob": 0.2919,
+   "ev": 0.1676,
+   "units": 2.0,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.023797424032358794,
+    "rec": 0.7833302567957787,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.2,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.242,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-19T15:14:51+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 5,
+    "money": 9,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-19T15:14:51+00:00",
+    "other": {
+     "tickets": 95,
+     "money": 91
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 91
+    }
+   },
+   "id": "gunnin-2026-12-19-401919741-ML-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*spurs jinglin'* Here we go. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Over yonder at bet365 NJ: Chicago State Cougars ML +300. That's 25.0% implied, 24.0% once ya drain the juice. Records say Chicago State Cougars is undervalued by ~15.7%. Ol' Gunnin' makes it 29.2% to cash and +16.8% per unit. Memory: too obvious plays are 2-4-0, +10.7u (sizing x1.24). Happy trails. Money split's from Action Network."
   },
   {
    "event_id": "401873126",
@@ -1713,7 +1973,7 @@
    "source_name": "The Odds API",
    "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/784568b1df055bf7eb8780c110d5e910/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
    "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/784568b1df055bf7eb8780c110d5e910/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:36+00:00",
+   "read_at": "2026-12-19T15:15:02+00:00",
    "books_checked": [
     "BetMGM (The Odds API)",
     "BetRivers (The Odds API)"
@@ -1726,7 +1986,7 @@
    "alt_line": true,
    "id": "gunnin-2026-12-19-401873126-SPREAD-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -1735,218 +1995,7 @@
     "Odds: dog (+200 to +399)",
     "Signal: he's hot"
    ],
-   "reasoning": "Pull up a r-rocker, y'all. Chicago Bears done won 8 straight. He's H-H-HOT, and you don't step in front of a hot streak. Why take the regular line when the alt line p-p-pays like this? BetMGM has Chicago Bears -4 +275 (26.7% implied, 25.2% no-vig). My number: 30.1% to cash, EV +12.9% per unit. Memory: dog (+200 to +399) plays are 4-9-0, +7.5u (sizing x1.47). Y-yeehaw. Story: Chicago Bears have won 8 straight (ESPN standings). Alt line: an alternate point spread priced +250 or longer."
-  },
-  {
-   "event_id": "401910145",
-   "source": "espn",
-   "league": "NBA",
-   "league_name": "NBA",
-   "start": "2026-12-19T23:00Z",
-   "matchup": "Portland Trail Blazers @ Charlotte Hornets",
-   "market": "SPREAD",
-   "side": "home",
-   "team": "Charlotte Hornets",
-   "pick": "Charlotte Hornets -5.5",
-   "line": -5.5,
-   "open_line": null,
-   "price": 280,
-   "open_price": null,
-   "implied": 0.2632,
-   "fair": 0.2466,
-   "prob": 0.2798,
-   "ev": 0.0632,
-   "units": 2.0,
-   "signal": "he's hot",
-   "bucket": "dog (+200 to +399)",
-   "features": {
-    "move": 0.0,
-    "rec": 0.0,
-    "dog": 1.0,
-    "home": 1.0,
-    "over": 0.0,
-    "long": 0.0,
-    "sharp": 0.0,
-    "tennis": 0.0,
-    "due": 0.0,
-    "hot": 0.667,
-    "obvious": 0.0
-   },
-   "forced": false,
-   "seg_mult": 1.6,
-   "book": "Bovada",
-   "source_name": "The Odds API",
-   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/6fd275fee7cbf5509870e05b57267375/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
-   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/6fd275fee7cbf5509870e05b57267375/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:36+00:00",
-   "books_checked": [
-    "Bovada (The Odds API)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "story": {
-    "hot": 4
-   },
-   "alt_line": true,
-   "id": "gunnin-2026-12-19-401910145-SPREAD-home",
-   "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
-   "result": null,
-   "pl": 0.0,
-   "segments": [
-    "League: NBA",
-    "Market: SPREAD",
-    "Odds: dog (+200 to +399)",
-    "Signal: he's hot"
-   ],
-   "reasoning": "I r-reckon it's time. 4 wins in a row. Hot hands stay hot. Ride that heater, y'all. Why take the regular line when the alt line p-p-pays like this? Bovada has Charlotte Hornets -5.5 +280 (26.3% implied, 24.7% no-vig). My number: 28.0% to cash, EV +6.3% per unit. Memory: dog (+200 to +399) plays are 4-9-0, +7.5u (sizing x1.60). Now if y'all'll excuse me, there's b-boots at the mall need shinin'. Story: Charlotte Hornets have won 4 straight (ESPN standings). Alt line: an alternate point spread priced +250 or longer."
-  },
-  {
-   "event_id": "401874297",
-   "source": "espn",
-   "league": "NCAAF",
-   "league_name": "College Football",
-   "start": "2026-12-19T20:30Z",
-   "matchup": "Boise State Broncos @ Texas Longhorns",
-   "market": "ML",
-   "side": "away",
-   "team": "Boise State Broncos",
-   "pick": "Boise State Broncos ML",
-   "line": 0,
-   "open_line": null,
-   "price": 650,
-   "open_price": 950,
-   "implied": 0.1333,
-   "fair": 0.1279,
-   "prob": 0.1608,
-   "ev": 0.2059,
-   "units": 1.5,
-   "signal": "too obvious",
-   "bucket": "longshot (+400 to +1000)",
-   "features": {
-    "move": 0.4054034530087407,
-    "rec": 1.7978105647268343,
-    "dog": 1.0,
-    "home": -1.0,
-    "over": 0.0,
-    "long": 1.0,
-    "sharp": 1.6,
-    "due": 0.0,
-    "hot": 0.0,
-    "obvious": 0.767,
-    "tennis": 0.0
-   },
-   "forced": false,
-   "seg_mult": 0.746,
-   "book": "bet365 NJ",
-   "source_name": "Action Network",
-   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
-   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
-   "read_at": "2026-12-19T05:53:37+00:00",
-   "books_checked": [
-    "BetMGM NJ (Action Network)",
-    "BetRivers NJ (Action Network)",
-    "DK NJ (Action Network)",
-    "DraftKings (ESPN)",
-    "FanDuel NJ (Action Network)",
-    "Fanatics NJ (Action Network)",
-    "bet365 NJ (Action Network)",
-    "theScore Bet NJ (Action Network)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "public": {
-    "tickets": 5,
-    "money": 22,
-    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
-    "read_at": "2026-12-19T05:53:37+00:00",
-    "other": {
-     "tickets": 95,
-     "money": 78
-    }
-   },
-   "story": {
-    "obvious": {
-     "money": 78
-    }
-   },
-   "id": "gunnin-2026-12-19-401874297-ML-away",
-   "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
-   "result": null,
-   "pl": 0.0,
-   "segments": [
-    "League: NCAAF",
-    "Market: ML",
-    "Odds: longshot (+400 to +1000)",
-    "Signal: too obvious"
-   ],
-   "reasoning": "Saddle up, d-darlin'. 78% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. bet365 NJ has Boise State Broncos ML +650 (13.3% implied, 12.8% no-vig). Opened +950; market has shifted 4.0% toward this side. Records say Boise State Broncos is undervalued by ~36.0%. My number: 16.1% to cash, EV +20.6% per unit. Memory: too obvious plays are 2-4-0, +10.7u (sizing x0.75). Now if y'all'll excuse me, there's b-boots at the mall need shinin'. Story: 78% of the money is on the other side (Action Network)."
-  },
-  {
-   "event_id": "401911268",
-   "source": "espn",
-   "league": "NCAAB",
-   "league_name": "College Basketball",
-   "start": "2026-12-19T17:00Z",
-   "matchup": "Mercyhurst Lakers @ St. Bonaventure Bonnies",
-   "market": "ML",
-   "side": "away",
-   "team": "Mercyhurst Lakers",
-   "pick": "Mercyhurst Lakers ML",
-   "line": null,
-   "open_line": null,
-   "price": 1140,
-   "open_price": 1140,
-   "implied": 0.0806,
-   "fair": 0.0783,
-   "prob": 0.0937,
-   "ev": 0.162,
-   "units": 1.0,
-   "signal": "too obvious",
-   "bucket": "moonshot (+1001 and up)",
-   "features": {
-    "move": 0.0,
-    "rec": 1.097594937626845,
-    "dog": 1.0,
-    "home": -1.0,
-    "over": 0.0,
-    "long": 1.0,
-    "sharp": 0.0,
-    "due": 0.0,
-    "hot": 0.0,
-    "obvious": 0.35,
-    "tennis": 0.0
-   },
-   "forced": false,
-   "seg_mult": 1.293,
-   "book": "DraftKings",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911268",
-   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
-   "read_at": "2026-12-19T05:53:15+00:00",
-   "books_checked": [
-    "DraftKings (ESPN)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "story": {
-    "obvious": {
-     "favorite": 0.922
-    }
-   },
-   "id": "gunnin-2026-12-19-401911268-ML-away",
-   "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
-   "result": null,
-   "pl": 0.0,
-   "segments": [
-    "League: NCAAB",
-    "Market: ML",
-    "Odds: moonshot (+1001 and up)",
-    "Signal: too obvious"
-   ],
-   "reasoning": "I r-reckon it's time. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. DraftKings has Mercyhurst Lakers ML +1140 (8.1% implied, 7.8% no-vig). Records say Mercyhurst Lakers is undervalued by ~21.9%. My number: 9.4% to cash, EV +16.2% per unit. Memory: too obvious plays are 2-4-0, +10.7u (sizing x1.29). Ride or die, p-partner. Story: the favorite is 92% to win, no-vig."
+   "reasoning": "Dust off your b-boots for this one. Chicago Bears done won 8 straight. He's H-H-HOT, and you don't step in front of a hot streak. Regular line pays like a church raffle. The alt line pays like a cattle drive. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. BetMGM has Chicago Bears -4 +275 (26.7% implied, 25.2% no-vig). 30.1% she comes home; that's +12.9% a unit by my c-count. Campfire tally on dog (+200 to +399) plays: 4-9-0, +7.5u. Sizin' x1.47. Don't let the screen door hit ya. Streak's straight off ESPN's standings. (Alt line: +250-or-longer alternate spread.)"
   }
  ],
  "brain": {
@@ -2986,7 +3035,7 @@
    }
   ]
  },
- "updated": "2026-12-19T05:53:14.114219+00:00",
+ "updated": "2026-12-19T15:14:46.856916+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 5,

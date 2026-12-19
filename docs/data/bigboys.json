@@ -1553,24 +1553,24 @@
    "graded_at": "2026-12-19T04:45:41.597848+00:00"
   },
   {
-   "event_id": "401892966",
+   "event_id": "401892962",
    "source": "espn",
    "league": "NHL",
    "league_name": "NHL",
-   "start": "2026-12-20T00:00Z",
-   "matchup": "Los Angeles Kings @ Columbus Blue Jackets",
+   "start": "2026-12-19T18:00Z",
+   "matchup": "Calgary Flames @ Florida Panthers",
    "market": "PROP",
    "side": "over",
    "team": null,
-   "pick": "Valeri Nichushkin Over 1.5 shots",
+   "pick": "Aydar Suniev Over 1.5 shots",
    "line": 1.5,
    "open_line": null,
-   "price": -149,
+   "price": -102,
    "open_price": null,
-   "implied": 0.5984,
-   "fair": 0.5627,
-   "prob": 0.5701,
-   "ev": -0.0472,
+   "implied": 0.505,
+   "fair": 0.4744,
+   "prob": 0.4775,
+   "ev": -0.0543,
    "units": 1.0,
    "signal": "Russian hockey",
    "bucket": "fav (-149 to -101)",
@@ -1581,7 +1581,7 @@
     "home": 0.0,
     "over": 1.0,
     "long": 0.0,
-    "heavy": 0.3,
+    "heavy": 0.0,
     "philly": 0.0,
     "russian": 1.0
    },
@@ -1589,17 +1589,17 @@
    "seg_mult": 0.35,
    "book": "BetOnline.ag",
    "source_name": "The Odds API",
-   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/8b5e0f0f038018d3a7fa55c2e4ec1227/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
-   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/8b5e0f0f038018d3a7fa55c2e4ec1227/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:40+00:00",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/a4a55417717b7089683e992491c27877/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/a4a55417717b7089683e992491c27877/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-19T15:15:05+00:00",
    "books_checked": [
     "BetOnline.ag (The Odds API)",
-    "FanDuel (The Odds API)"
+    "DraftKings (The Odds API)"
    ],
    "fallback": false,
    "wildcard": false,
    "tag": "russian",
-   "player": "Valeri Nichushkin",
+   "player": "Aydar Suniev",
    "prop": {
     "market": "player_shots_on_goal",
     "group": null,
@@ -1607,14 +1607,14 @@
     "label": "shots"
    },
    "bigboy": true,
-   "weight": 217.0,
-   "player_team": "Columbus Blue Jackets",
-   "birthplace": "Chelyabinsk, Russia",
+   "weight": 198.0,
+   "player_team": "Calgary Flames",
+   "birthplace": "Kazan, Russia",
    "heaviest": false,
    "lightest": false,
-   "id": "bigboys-2026-12-19-401892966-PROP-over",
+   "id": "bigboys-2026-12-19-401892962-PROP-over",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -1623,7 +1623,7 @@
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Clear the dohyo, the big boys are here. From Chelyabinsk, Russia to my card. Russian hockey players don't get pushed off the puck, they get pushed onto my card. 217 pounds of Nichushkin. Big enough. BetOnline.ag has Valeri Nichushkin Over 1.5 shots -149 (59.8% implied, 56.3% no-vig). My number: 57.0% to cash, EV -4.7% per unit. Memory: NHL shots plays are 2-8-0, -6.9u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Valeri Nichushkin is listed at 217 lbs on the Columbus Blue Jackets roster (ESPN). Russian hockey: born in Chelyabinsk, Russia (ESPN roster)."
+   "reasoning": "Big bodies, big bets. Let's eat. Aydar Suniev, born in Kazan, Russia. My daily Russian, and he's built for January. Suniev weighs in at 198 pounds. Some people count calories. We count pounds of advantage. Aydar Suniev Over 1.5 shots tips the scale at -102 on BetOnline.ag (50.5% implied, 47.4% lean). My number: 47.8% to cash, EV -5.4% per unit. Memory: NHL shots plays are 2-8-0, -6.9u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Aydar Suniev is listed at 198 lbs on the Calgary Flames roster (ESPN). Russian hockey: born in Kazan, Russia (ESPN roster)."
   },
   {
    "event_id": "401910145",
@@ -1641,9 +1641,9 @@
    "price": 1000,
    "open_price": null,
    "implied": 0.0909,
-   "fair": 0.0833,
-   "prob": 0.0753,
-   "ev": -0.1715,
+   "fair": 0.0819,
+   "prob": 0.074,
+   "ev": -0.1855,
    "units": 1.0,
    "signal": "first basket",
    "bucket": "longshot (+400 to +1000)",
@@ -1664,9 +1664,13 @@
    "source_name": "The Odds API",
    "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/6fd275fee7cbf5509870e05b57267375/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
    "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/6fd275fee7cbf5509870e05b57267375/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:44+00:00",
+   "read_at": "2026-12-19T15:15:10+00:00",
    "books_checked": [
-    "FanDuel (The Odds API)"
+    "FanDuel (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "BetRivers (The Odds API)",
+    "BetMGM (The Odds API)"
    ],
    "fallback": false,
    "wildcard": false,
@@ -1677,14 +1681,14 @@
     "first_basket": true,
     "label": "first basket",
     "listed": 9,
-    "board_total": 1.091
+    "board_total": 1.11
    },
    "bigboy": true,
    "weight": 210.0,
    "player_team": "Charlotte Hornets",
    "id": "bigboys-2026-12-19-401910145-PROP-yes",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -1693,7 +1697,7 @@
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Big bodies, big bets. Let's eat. First basket: Moussa Diabate. Big men win the tip and big men live at the rim. Diabate weighs in at 210 pounds. FanDuel has Moussa Diabate first basket +1000 (9.1% implied, 8.3% no-vig). My number: 7.5% to cash, EV -17.2% per unit. Memory: Under plays are 3-11-0, -8.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Pass the chanko. Weigh-in: Moussa Diabate is listed at 210 lbs on the Charlotte Hornets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (9 players listed, implied chances adding to 109%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "Heavy news from the weigh-in. Somebody has to score first tonight. Bet on the one who takes up the most room: Diabate. 210 pounds of Diabate. Big enough. A small man can have a big game. A big man IS a big game. FanDuel has Moussa Diabate first basket +1000 (9.1% implied, 8.2% no-vig). I put it at 7.4%, which is -18.6% per unit. Record in Under plays: 3-11-0, -8.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Out of the ring, into the money. Weigh-in: Moussa Diabate is listed at 210 lbs on the Charlotte Hornets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (9 players listed, implied chances adding to 111%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
   },
   {
    "event_id": "401910148",
@@ -1708,12 +1712,12 @@
    "pick": "Nikola Jokic Over 25.5 points",
    "line": 25.5,
    "open_line": null,
-   "price": -110,
+   "price": -115,
    "open_price": null,
-   "implied": 0.5238,
-   "fair": 0.4938,
-   "prob": 0.5215,
-   "ev": -0.0043,
+   "implied": 0.5349,
+   "fair": 0.5,
+   "prob": 0.5277,
+   "ev": -0.0134,
    "units": 1.0,
    "signal": "heaviest player",
    "bucket": "fav (-149 to -101)",
@@ -1730,13 +1734,15 @@
    },
    "forced": true,
    "seg_mult": 0.35,
-   "book": "DraftKings",
+   "book": "BetMGM",
    "source_name": "The Odds API",
    "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/8da3d43eeaf0f9bfd42607bad6dd5899/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
    "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/8da3d43eeaf0f9bfd42607bad6dd5899/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:44+00:00",
+   "read_at": "2026-12-19T15:15:10+00:00",
    "books_checked": [
-    "DraftKings (The Odds API)",
+    "BetMGM (The Odds API)",
+    "BetOnline.ag (The Odds API)",
+    "Bovada (The Odds API)",
     "FanDuel (The Odds API)"
    ],
    "fallback": false,
@@ -1756,7 +1762,7 @@
    "lightest": false,
    "id": "bigboys-2026-12-19-401910148-PROP-over",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -1765,7 +1771,7 @@
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Clear the dohyo, the big boys are here. Jokic weighs in at 284 pounds, the heaviest man in this game with a prop on the board. DraftKings has Nikola Jokic Over 25.5 points -110 (52.4% implied, 49.4% no-vig). My number: 52.1% to cash, EV -0.4% per unit. Memory: fav (-149 to -101) plays are 4-9-0, -6.1u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Heavy is the head that wears the belt. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Tachiai! Here's the charge. 284 pounds of Jokic. Heaviest priced player in the building. BetMGM weighs Nikola Jokic Over 25.5 points in at -115: 53.5% implied, 50.0% after the juice cut. Scale says 52.8% to hit and -1.3% per unit. Our fav (-149 to -101) bouts: 4-9-0, -6.1u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN), the heaviest player with a prop posted in this game."
   },
   {
    "event_id": "401873126",
@@ -1780,12 +1786,12 @@
    "pick": "Kalif Raymond Over 28.5 receiving yards",
    "line": 28.5,
    "open_line": null,
-   "price": -110,
+   "price": -111,
    "open_price": null,
-   "implied": 0.5238,
-   "fair": 0.4958,
-   "prob": 0.5102,
-   "ev": -0.0261,
+   "implied": 0.5261,
+   "fair": 0.4979,
+   "prob": 0.5123,
+   "ev": -0.0262,
    "units": 1.0,
    "signal": "lightest on his team",
    "bucket": "fav (-149 to -101)",
@@ -1806,7 +1812,7 @@
    "source_name": "The Odds API",
    "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/784568b1df055bf7eb8780c110d5e910/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
    "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/784568b1df055bf7eb8780c110d5e910/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
-   "read_at": "2026-12-19T05:53:44+00:00",
+   "read_at": "2026-12-19T15:15:09+00:00",
    "books_checked": [
     "BetOnline.ag (The Odds API)",
     "Bovada (The Odds API)",
@@ -1829,7 +1835,7 @@
    "lightest": true,
    "id": "bigboys-2026-12-19-401873126-PROP-over",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -1838,73 +1844,89 @@
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. Even a dojo needs a little guy. Kalif Raymond, 160 pounds, the lightest priced man on the Chicago Bears. I'll allow it once. My scale goes to 400 and I've never once worried about it. DraftKings has Kalif Raymond Over 28.5 receiving yards -110 (52.4% implied, 49.6% no-vig). My number: 51.0% to cash, EV -2.6% per unit. Memory: fav (-149 to -101) plays are 4-9-0, -6.1u (sizing x0.50). Thin board: no true edge here; this is the daily-minimum play, kept small. Bow, stomp, cash. Weigh-in: Kalif Raymond is listed at 160 lbs on the Chicago Bears roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Chanko's on the stove and the card's on the board. 160 pounds? That's a snack. But he's the lightest on the Chicago Bears and the little guy gets one shot a day. You can't teach size. You can only bet on it. On DraftKings's scale: Kalif Raymond Over 28.5 receiving yards -111, 52.6% implied, 49.8% fair. Weigh-in result: 51.2% to cash, -2.6% a unit. Memory: fav (-149 to -101) plays are 4-9-0, -6.1u (sizing x0.50). Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Kalif Raymond is listed at 160 lbs on the Chicago Bears roster (ESPN), the lightest player on his team with a prop posted in this game."
   },
   {
-   "event_id": "401892962",
+   "event_id": "401892968",
    "source": "espn",
    "league": "NHL",
    "league_name": "NHL",
-   "start": "2026-12-19T18:00Z",
-   "matchup": "Calgary Flames @ Florida Panthers",
-   "market": "SPREAD",
+   "start": "2026-12-20T00:00Z",
+   "matchup": "Dallas Stars @ Winnipeg Jets",
+   "market": "ML",
    "side": "away",
-   "team": "Calgary Flames",
-   "pick": "Calgary Flames +1.5",
-   "line": 1.5,
-   "open_line": 1.5,
-   "price": -130,
-   "open_price": -125,
-   "implied": 0.5652,
-   "fair": 0.5427,
-   "prob": 0.5629,
-   "ev": -0.004,
+   "team": "Dallas Stars",
+   "pick": "Dallas Stars ML",
+   "line": 0,
+   "open_line": null,
+   "price": -142,
+   "open_price": -130,
+   "implied": 0.5868,
+   "fair": 0.5646,
+   "prob": 0.5856,
+   "ev": -0.0021,
    "units": 1.0,
    "signal": "the big side",
    "bucket": "fav (-149 to -101)",
    "features": {
-    "move": 0.10276006299863139,
-    "rec": -0.01170561909276646,
+    "move": 0.20748524724667816,
+    "rec": -0.13024263782440315,
     "dog": 0.0,
     "home": -1.0,
     "over": 0.0,
     "long": 0.0,
-    "sharp": 0.0,
-    "heavy": 0.75,
+    "sharp": -0.3,
+    "heavy": 0.8,
     "philly": 0.0,
     "russian": 0.0
    },
    "forced": true,
-   "seg_mult": 0.587,
-   "book": "DraftKings",
-   "source_name": "ESPN",
-   "source_url": "https://www.espn.com/nhl/game/_/gameId/401892962",
-   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261219&limit=500",
-   "read_at": "2026-12-19T05:53:16+00:00",
+   "seg_mult": 0.491,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-19T15:15:04+00:00",
    "books_checked": [
-    "DraftKings (ESPN)"
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
    ],
    "fallback": true,
    "wildcard": false,
+   "public": {
+    "tickets": 86,
+    "money": 80,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-19T15:15:04+00:00",
+    "other": {
+     "tickets": 14,
+     "money": 20
+    }
+   },
    "bigboy": true,
    "big_side": {
-    "player": "Adam Klapka",
-    "weight": 235.0,
-    "vs": "Brady Tkachuk",
-    "vs_weight": 226.0
+    "player": "Lian Bichsel",
+    "weight": 237.0,
+    "vs": "Morgan Barron",
+    "vs_weight": 220.0
    },
-   "id": "bigboys-2026-12-19-401892962-SPREAD-away",
+   "id": "bigboys-2026-12-19-401892968-ML-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "made_at": "2026-12-19T15:14:46.856916+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
     "Play: Big side",
     "League: NHL",
-    "Market: SPREAD",
+    "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Adam Klapka (235 lbs) outweighs Brady Tkachuk (226 lbs). Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. DraftKings has Calgary Flames +1.5 -130 (56.5% implied, 54.3% no-vig). My number: 56.3% to cash, EV -0.4% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. We like big boys. Big side: Adam Klapka (235 lbs) vs Brady Tkachuk (226 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Somebody reinforce the floor. Not enough props today, so I take the big side: Lian Bichsel (237 lbs) outweighs Morgan Barron (220 lbs). Somebody said speed kills. Mass also does pretty well. Dallas Stars ML tips the scale at -142 on bet365 NJ (58.7% implied, 56.5% lean). Opened -130; market has shifted 2.1% toward this side. Records say Dallas Stars is overvalued by ~2.6%. My number: 58.6% to cash, EV -0.2% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. We like big boys. Big side: Lian Bichsel (237 lbs) vs Morgan Barron (220 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -3132,7 +3154,7 @@
    "No Philly-college grad pick today: no prop on Cam Whitmore, Christian Benford, Dion Dawkins, Sam Franklin Jr. was priced in his range."
   ]
  },
- "updated": "2026-12-19T05:53:14.114219+00:00",
+ "updated": "2026-12-19T15:14:46.856916+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 0,

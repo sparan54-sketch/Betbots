@@ -763,9 +763,16 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
     fav = "; ".join(f"{bot.NAMES.get(s, s)}: {f}" for s, f in minutes["favorites"].items())
     rounds = " ".join(f"R{c['round']}: " + ", ".join(f"{o['pick']} ({o['votes']})" for o in c["out"]) + "."
                       for c in minutes["cuts"])
+    chair = minutes.get("chairman") or []
+    chair = (f" Chairman's longshot rule sent off: " + "; ".join(f"{c['pick']} {fmt(c['price'])}" for c in chair) + "."
+             if chair else "")
+    moved = minutes.get("changed") or []
+    moved = f" {len(moved)} mind{'s' if len(moved) != 1 else ''} changed in the debate." if moved else ""
+    agree = "; ".join(f"{p['pick']} {p['ceo']['agree']}/{p['ceo']['seats']}" for p in picks if "agree" in p["ceo"])
     post += (f"\n_The table: {minutes['pool']} real picks from {len(minutes['voters'])} bots ({benched} fallback "
-             f"pick{'s' if benched != 1 else ''} kept off). Favorites: {fav}. "
-             + (f"Voted off two at a time: {rounds} Last {len(picks)} standing._" if minutes["rounds"]
+             f"pick{'s' if benched != 1 else ''} kept off). Favorites: {fav}.{chair}{moved} "
+             + (f"Debated, then voted off two at a time: {rounds} Last {len(picks)} standing"
+                f"{f' (backing after the debate: {agree})' if agree else ''}._" if minutes["rounds"]
                 else f"No vote needed: only {len(picks)} real pick{'s' if len(picks) != 1 else ''}._"))
     print("\n" + post + "\n")
     if not dry:

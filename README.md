@@ -192,24 +192,27 @@ He picks nothing from the board. Once all six bots have posted their cards for a
 `python -m betbots ceo --date YYYY-MM-DD`:
 
 - **The table:** every real pick on every card for that date that hasn't started yet. **No fallbacks:** a pick its
-  own bot flagged as filler (`forced`: the thin-board daily-minimum plays and house-rule picks its model doesn't like;
-  `fallback`: picks from outside its lane) never reaches the table, and if fewer than four real picks are left his
-  card is shorter. Marty's Joey-vs-Kok call is left off (it isn't a bet on a game), and a bet two bots both made is
-  one entry.
-- **The votes:** each of the six ranks the whole table with its own model and memory.
-- **The vote-off:** every round each bot votes to cut the two picks it likes least of those still on the table. The
-  two with the most votes go (ties: the one the whole table ranks lower), and the rounds go on until four are left
-  (the last round cuts one if only one has to go).
-- **The debate:** every vote is explained from that bot's own model: its chance vs the market's, its EV, the signal
-  in its memory that moved it most, whether the bet suits its style, and its record on bets like it. Each bot is
-  marked *pushed for it* (its top 3), *on board* (top 8), *hesitant* or *opposed* (further down, and it thinks the
-  bet loses more than 10% per unit). The minutes list every round's cuts with who voted for them, and each bot's
-  top 3 with the round it was voted off and why. Joey's alt-line picks are rated on their own price (the original
-  line's fair chance with the alt price's margin), not on the easier original line.
-- **Stakes:** 3u when every bot had it in its top quarter of the table, 2u in the top half, otherwise 1u.
+  own bot flagged as filler (`forced` or `fallback`) never reaches the table, and if fewer than four real picks are
+  left his card is shorter. Marty's Joey-vs-Kok call is left off, and a bet two bots both made is one entry. Joey's
+  alt-line picks are rated on their own price, not the easier original line.
+- **Opening statements:** each bot gives its own chance on every pick, from its own model and memory.
+- **The debate, before every vote:** each bot hears the table and revises. It keeps half of its opening view and
+  takes half from the others' current views, so the bots move toward each other without giving up their own
+  judgement (Friedkin-Johnsen opinion dynamics). The bot whose lane the bet is in speaks with double weight, one far
+  outside its lane with half. A bot **backs** a pick when its chance beats the price's break-even. The minutes list
+  every bot that changed its mind.
+- **The Chairman's longshot rule:** a pick at +400 or longer stays only if, after the debate, the table's average
+  chance beats its break-even by at least 15% (a +1464 needs about 7.4%, not 6.8%), and only the best such longshot
+  stays. Every bot's model leans a little toward underdogs, and a tiny edge on a huge price is mostly noise: before
+  this rule the table kept Gunnin's longest shot on 4 of 5 days.
+- **The vote-off:** every round each bot votes to cut the two picks it would risk least on, by its current chance
+  (its Kelly stake, the share of a bankroll its edge justifies; EV % makes a hair of edge on a +1500 look bigger than
+  a real edge on a -110). The two with the most votes leave, then the table debates again, until four are left.
+- **Stakes:** 3u when all six bots back a survivor after the debate, 2u when five do, otherwise 1u. Every survivor
+  shows how many bots back it.
 - **Grading:** exactly like the original pick (same line, book and price). His card is 4 picks and doesn't count
-  toward the equal-cards rule. His post and tab show each bot's rank for every survivor, the votes cast to cut it,
-  and every round of the vote-off.
+  toward the equal-cards rule. His tab shows the minutes: opening favorites, the Chairman's cuts, who changed their
+  mind, every round's cuts with who voted for them, and each bot's view of every survivor.
 
 ## How picking works
 

@@ -29,8 +29,9 @@ class Ranker(Persona):
 
     def evaluate(self, cands, brain):
         rows = sorted((dict(c) for c in cands), key=lambda c: self.order.index(c["pick"]))
-        for i, r in enumerate(rows):
-            r.update(prob=0.5, ev=0.05 - 0.02 * i, seg_mult=1.0, score=-i)
+        for i, r in enumerate(rows):       # +150 breaks even at 40%: its top picks it backs, the bottom ones it doesn't
+            p = 0.5 - 0.03 * i
+            r.update(prob=p, ev=round(p * 2.5 - 1, 4), seg_mult=1.0, score=-i)
         return rows
 
 
@@ -74,13 +75,54 @@ class Meeting(unittest.TestCase):
         d = next(p for p in agreed if p["pick"] == "D")["ceo"]["debate"]
         self.assertEqual(set(d), {"joey", "kok", "chode"})
         self.assertEqual(d["chode"]["stance"], "pushed for it")       # D is Chode's #1
-        self.assertEqual(d["joey"]["stance"], "on board")             # Joey's #4
+        self.assertIn(d["joey"]["stance"], ("pushed for it", "on board"))   # Joey backs it after the debate
         self.assertEqual(ceo.stance(12, -0.2), "opposed")
         self.assertEqual(ceo.stance(12, -0.05), "hesitant")
-        self.assertIn("to hit vs the market's", d["joey"]["why"])
+        self.assertIn("vs the market's", d["joey"]["why"])
         cut = [x for x in mins["pitches"] if not x["made_it"]]       # kok's top 3 (H, G, F) were all voted off
         self.assertEqual(sorted(x["pick"] for x in cut), ["F", "G", "H"])
         self.assertTrue(all(x["cut_by"] and x["cut_round"] and x["cut_why"] for x in cut))
+
+    def test_the_debate_changes_minds(self):
+        names = list("ABCDEFGH")
+        pool = [dict(pick(n, n), backers=["joey"]) for n in names]
+        br = B.new_brain({"move": 0.0})
+        voters = {"joey": (Ranker(list("ABCDEFGH")), br), "kok": (Ranker(list("HGFEDCBA")), br),
+                  "chode": (Ranker(list("DABCEFGH")), br)}
+        agreed, mins = ceo.meeting(pool, voters)
+        self.assertEqual(mins["format"], "debate")
+        # kok opened against D (38% at +150, break-even 40%) and came around once he heard Joey and Chode
+        self.assertIn({"bot": "kok", "pick": "D", "from": 0.38, "to": 0.4105, "now": "backs it"}, mins["changed"])
+        self.assertTrue(any(c["bot"] == "kok" and c["pick"] == "H" and c["now"] == "dropped it" for c in mins["changed"]))
+        d = next(p for p in agreed if p["pick"] == "D")["ceo"]
+        self.assertEqual((d["agree"], d["seats"]), (3, 3))
+        self.assertIn("opened at 38.0%, came up to 41.0% after hearing the table", d["debate"]["kok"]["why"])
+        self.assertIn("After the debate 3 of 3 back it.", ceo.summary(d))
+
+    def test_chairman_longshot_rule(self):
+        # +1400 breaks even at 6.7%: a table at 7.0% is a hair over, not the 15% margin (7.7%) the Chairman wants
+        thin = dict(pick("L1", "Thin longshot", price=1400, fair=0.065, implied=0.0667), backers=["gunnin"])
+        real = dict(pick("L2", "Real longshot", price=500, fair=0.16, implied=0.1667), backers=["gunnin"])
+        also = dict(pick("L3", "Second real longshot", price=450, fair=0.17, implied=0.1818), backers=["gunnin"])
+        rest = [dict(pick(n, n), backers=["joey"]) for n in "ABCD"]
+
+        class Fixed(Persona):
+            def evaluate(self, cands, brain):
+                ch = {"Thin longshot": 0.07, "Real longshot": 0.25, "Second real longshot": 0.25}
+                out = []
+                for c in cands:
+                    r = dict(c, prob=ch.get(c["pick"], 0.45), seg_mult=1.0, score=0)
+                    r["ev"] = round(r["prob"] * (ceo.b_of(r["price"]) + 1) - 1, 4)
+                    out.append(r)
+                return out
+        br = B.new_brain({"move": 0.0})
+        agreed, mins = ceo.meeting([thin, real, also] + rest, {"a": (Fixed(), br), "b": (Fixed(), br)})
+        sent = {c["pick"]: c["why"] for c in mins["chairman"]}
+        self.assertIn("needs 7.7% to stay", sent["Thin longshot"])
+        self.assertIn("one longshot per card", sent["Second real longshot"])
+        self.assertNotIn("Real longshot", sent)
+        self.assertEqual(sum(p["price"] >= 400 for p in agreed), 1)
+        self.assertEqual(len(agreed), 4)
 
     def test_odd_pool_last_round_cuts_one(self):
         pool = [dict(pick(n, n), backers=["joey"]) for n in "ABCDE"]
@@ -103,6 +145,14 @@ class Meeting(unittest.TestCase):
         self.assertEqual(mins["rounds"], 0)
         self.assertIn("straight on the card", ceo.summary(agreed[0]["ceo"]))
         self.assertEqual(ceo.meeting([], {})[0], [])
+
+    def test_stakes_follow_agreement(self):
+        self.assertEqual(ceo.stake({"agree": 6, "seats": 6, "votes": {}}), 3.0)
+        self.assertEqual(ceo.stake({"agree": 5, "seats": 6, "votes": {}}), 2.0)
+        self.assertEqual(ceo.stake({"agree": 3, "seats": 6, "votes": {}}), 1.0)
+        self.assertAlmostEqual(ceo.kelly(0.5, 100), 0.0)
+        self.assertGreater(ceo.kelly(0.07, 1400), 0)          # a hair over break-even...
+        self.assertLess(ceo.kelly(0.07, 1400), ceo.kelly(0.55, -110))   # ...is a much smaller bet than a real edge
 
     def test_stakes(self):
         self.assertEqual(ceo.stake({"votes": {"a": 2, "b": 5}, "pool": 20}), 3.0)

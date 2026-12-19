@@ -1451,13 +1451,16 @@ class IsraeliCEO(Persona):
     slug = "ceo"
     name = "Israeli CEO Bot"
     nickname = "The Chairman"
-    tagline = "Runs the table. The six bots vote picks off two at a time until the day's best four are left."
+    tagline = "Runs the table. The six bots debate, then vote picks off two at a time until the day's best four are left."
     style = ("Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round "
              "table and puts every real pick from every card in the middle: no fallbacks, nothing a bot only took to "
-             "fill its card. Each bot ranks the whole pile with its own model, then the vote-off starts: every round "
-             "each bot votes to cut the two picks it likes least, and the two with the most votes leave the table. "
-             "Round after round, until four are left. Stakes 1u-3u: the more the whole table liked a survivor, the "
-             "bigger the bet.")
+             "fill its card. Opening statements: each bot gives its own chance on every pick. Then the debate: before "
+             "every vote each bot hears the table and revises, keeping half its own view and taking half from the "
+             "others (the bot whose lane it is speaks loudest). The Chairman's longshot rule: a +400-or-longer pick "
+             "stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off: "
+             "each round every bot votes to cut the two picks it would risk least on (Kelly stake, so tiny edges on "
+             "huge prices don't win), and the two with the most votes leave, until four are left. Stakes 1u-3u: 3u "
+             "when all six back it after the debate, 2u when five do, else 1u.")
     meta = True
     prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
     min_picks = max_picks = 4
@@ -1475,18 +1478,21 @@ class IsraeliCEO(Persona):
         made = " and ".join(nm.get(b, b) for b in c["backers"])
         made = made[:-1] + "'s" if made.endswith("'") else made + "'" if made.endswith("s") else made + "'s"
         votes = ", ".join(f"{nm.get(s, s)} #{v}" for s, v in sorted(c["votes"].items(), key=lambda x: x[1]))
-        if c.get("format") != "voteoff":     # meetings before the vote-off: unanimous rounds
+        if c.get("format") not in ("voteoff", "debate"):     # meetings before the vote-off: unanimous rounds
             when = ("Round 1, no argument." if c["round"] == 1 else
                     f"Agreed in round {c['round']}; last to sign was {nm.get(c['holdout'], c['holdout'])}, "
                     f"who had it #{c['votes'][c['holdout']]}.")
         elif c["rounds"]:
-            when = f"Then the vote-off: {c['rounds']} rounds, two cut at a time, until four were left."
+            when = (f"Then {c['rounds']} rounds of debate and vote-off, two cut at a time, until four were left."
+                    if c.get("format") == "debate" else
+                    f"Then the vote-off: {c['rounds']} rounds, two cut at a time, until four were left.")
         else:
             when = "Only a handful of real picks on the table, so no vote was needed."
         from .ceo import summary
         debate = (" " + summary(c)) if c.get("debate") else ""
         return (f"{rnd.choice(self.intros)} From {made} card: {r.get('book', 'the book')} has {r['pick']} "
-                f"{fmt(r['price'])}. Every bot ranked all {c['pool']} picks on the table with its own model: {votes}. "
+                f"{fmt(r['price'])}. Every bot ranked all {c['pool']} picks on the table with its own model"
+                f"{' after the debate' if c.get('format') == 'debate' else ''}: {votes}. "
                 f"{when}{debate} {rnd.choice(self.outros)}")
 
 

@@ -4032,15 +4032,17 @@
    "id": "chode-2026-12-19-401923337-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Yeah, I watched the line all day. From the couch. KOK FADE. Kok Bot's owner put 1.5u on UT Arlington Mavericks ML +198. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Kalshi is hangin' Florida Gulf Coast Eagles -23.5 +756 (11.7% on the screen, 10.8% fair). Looked it up between commercials: Florida Gulf Coast Eagles, overvalued by ~13.6%. I got it 8.5% to hit, -27.7% a unit. Memory: SPREAD plays are 8-13-0, -9.5u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Chode has spoken. Faded Kok's UT Arlington Mavericks ML +198: my number on it was 32.6%, EV -2.9%; the exact other side was out of range, so this is the in-range fade of the same game."
+   "reasoning": "Yeah, I watched the line all day. From the couch. KOK FADE. Kok Bot's owner put 1.5u on UT Arlington Mavericks ML +198. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Kalshi is hangin' Florida Gulf Coast Eagles -23.5 +756 (11.7% on the screen, 10.8% fair). Looked it up between commercials: Florida Gulf Coast Eagles, overvalued by ~13.6%. I got it 8.5% to hit, -27.7% a unit. Memory: SPREAD plays are 8-13-0, -9.5u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Chode has spoken. Faded Kok's UT Arlington Mavericks ML +198: my number on it was 32.6%, EV -2.9%; the exact other side was out of range, so this is the in-range fade of the same game.",
+   "final": "Florida Gulf Coast Eagles 73, UT Arlington Mavericks 59",
+   "graded_at": "2026-12-19T22:55:29.815367+00:00"
   },
   {
    "event_id": "401911955",
@@ -4275,38 +4277,38 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.35417,
-   "rec": -0.00274,
-   "dog": -0.09943,
-   "home": 0.1325,
-   "over": 0.18992,
-   "long": -0.23379,
-   "sharp": 0.39552
+   "move": 0.35428,
+   "rec": 0.00077,
+   "dog": -0.10438,
+   "home": 0.13741,
+   "over": 0.18969,
+   "long": -0.23882,
+   "sharp": 0.39565
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 11,
+    "n": 12,
     "w": 4,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 17.0,
-    "pl": -4.906
+    "risked": 18.5,
+    "pl": -6.406
    },
    "League: NCAAW": {
-    "n": 11,
+    "n": 12,
     "w": 4,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 17.0,
-    "pl": -4.906
+    "risked": 18.5,
+    "pl": -6.406
    },
    "Market: SPREAD": {
-    "n": 21,
+    "n": 22,
     "w": 8,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 34.5,
-    "pl": -9.487
+    "risked": 36.0,
+    "pl": -10.987
    },
    "Odds: fav (-149 to -101)": {
     "n": 27,
@@ -4421,12 +4423,12 @@
     "pl": 9.171
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 7.5,
-    "pl": -7.5
+    "risked": 9.0,
+    "pl": -9.0
    },
    "League: NFL": {
     "n": 4,
@@ -4470,6 +4472,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Chode notes: Graded 1: 0-1-0, -1.50u. Trusting longshots less now (weight -0.234 -> -0.239). Cold spot: Market: SPREAD (8-14, -11.0u). Sizing it down. Hot spot: League: NBA (9-4, +9.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Florida Gulf Coast Eagles -23.5",
+        "price": 756,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Florida Gulf Coast Eagles 73, UT Arlington Mavericks 59"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.2338,
+      "new": -0.2388,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0994,
+      "new": -0.1044,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1325,
+      "new": 0.1374,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0027,
+      "new": 0.0008,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 4,
+      "l": 8,
+      "p": 0,
+      "pl": -6.41,
+      "before": 0.763,
+      "after": 0.715
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Kok Fade",
+      "w": 4,
+      "l": 8,
+      "p": 0,
+      "pl": -6.41,
+      "before": 0.763,
+      "after": 0.715
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 14,
+      "p": 0,
+      "pl": -10.99,
+      "before": 0.721,
+      "after": 0.693
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 14,
+      "pl": -10.99
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 9,
+      "l": 4,
+      "pl": 9.17
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Chode notes: Graded 4: 2-2-0, +2.68u. Trusting underdogs more now (weight -0.158 -> -0.099). Cold spot: Market: SPREAD (8-13, -9.5u). Sizing it down. Hot spot: League: NBA (9-4, +9.2u). Leaning in.",
@@ -6714,7 +6824,7 @@
     ]
    }
   ],
-  "graded": 56,
+  "graded": 57,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -6823,19 +6933,31 @@
      "long": -0.23379,
      "sharp": 0.39552
     }
+   },
+   {
+    "date": "2026-12-19",
+    "w": {
+     "move": 0.35428,
+     "rec": 0.00077,
+     "dog": -0.10438,
+     "home": 0.13741,
+     "over": 0.18969,
+     "long": -0.23882,
+     "sharp": 0.39565
+    }
    }
   ]
  },
- "updated": "2026-12-19T20:03:48.152894+00:00",
+ "updated": "2026-12-19T22:55:29.815367+00:00",
  "summary": {
   "wins": 0,
-  "losses": 0,
+  "losses": 1,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
+  "pending": 4,
+  "units": -1.5,
+  "risked": 1.5,
+  "roi": -1.0,
   "win_pct": 0.0
  },
  "preseason": [],

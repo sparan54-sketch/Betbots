@@ -1615,15 +1615,17 @@
    "id": "bigboys-2026-12-19-401892962-PROP-over",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Russian hockey",
     "Prop: NHL shots",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Big bodies, big bets. Let's eat. Aydar Suniev, born in Kazan, Russia. My daily Russian, and he's built for January. Suniev weighs in at 198 pounds. Some people count calories. We count pounds of advantage. Aydar Suniev Over 1.5 shots tips the scale at -102 on BetOnline.ag (50.5% implied, 47.4% lean). My number: 47.8% to cash, EV -5.4% per unit. Memory: NHL shots plays are 2-8-0, -6.9u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Aydar Suniev is listed at 198 lbs on the Calgary Flames roster (ESPN). Russian hockey: born in Kazan, Russia (ESPN roster)."
+   "reasoning": "Big bodies, big bets. Let's eat. Aydar Suniev, born in Kazan, Russia. My daily Russian, and he's built for January. Suniev weighs in at 198 pounds. Some people count calories. We count pounds of advantage. Aydar Suniev Over 1.5 shots tips the scale at -102 on BetOnline.ag (50.5% implied, 47.4% lean). My number: 47.8% to cash, EV -5.4% per unit. Memory: NHL shots plays are 2-8-0, -6.9u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Aydar Suniev is listed at 198 lbs on the Calgary Flames roster (ESPN). Russian hockey: born in Kazan, Russia (ESPN roster).",
+   "final": "Aydar Suniev: 0 shots",
+   "graded_at": "2026-12-19T22:55:29.815367+00:00"
   },
   {
    "event_id": "401910145",
@@ -1943,47 +1945,47 @@
   },
   "weights": {
    "move": 0.05301,
-   "rec": 0.0358,
-   "dog": -0.08202,
-   "home": -0.03428,
-   "over": 0.05816,
-   "long": -0.03264,
-   "heavy": 0.05955,
-   "philly": 0.08825,
-   "russian": -0.04566
+   "rec": 0.03582,
+   "dog": -0.08192,
+   "home": -0.03424,
+   "over": 0.0295,
+   "long": -0.0326,
+   "heavy": 0.05972,
+   "philly": 0.08826,
+   "russian": -0.07414
   },
   "segments": {
    "Play: Russian hockey": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
-    "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
-   },
-   "Prop: NHL shots": {
-    "n": 10,
-    "w": 2,
-    "l": 8,
-    "p": 0,
-    "risked": 10.5,
-    "pl": -6.872
-   },
-   "Prop side: Over": {
-    "n": 6,
-    "w": 1,
     "l": 5,
     "p": 0,
-    "risked": 6.5,
-    "pl": -4.815
+    "risked": 5.0,
+    "pl": -5.0
    },
-   "Prop odds: fav (-149 to -101)": {
-    "n": 13,
-    "w": 4,
+   "Prop: NHL shots": {
+    "n": 11,
+    "w": 2,
     "l": 9,
     "p": 0,
-    "risked": 13.5,
-    "pl": -6.094
+    "risked": 11.5,
+    "pl": -7.872
+   },
+   "Prop side: Over": {
+    "n": 7,
+    "w": 1,
+    "l": 6,
+    "p": 0,
+    "risked": 7.5,
+    "pl": -5.815
+   },
+   "Prop odds: fav (-149 to -101)": {
+    "n": 14,
+    "w": 4,
+    "l": 10,
+    "p": 0,
+    "risked": 14.5,
+    "pl": -7.094
    },
    "Play: Heaviest player": {
     "n": 8,
@@ -2123,6 +2125,87 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting overs less now (weight +0.058 -> +0.029). Cold spot: Prop side: Under (3-11, -8.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Aydar Suniev Over 1.5 shots",
+        "price": -102,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Aydar Suniev: 0 shots"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0582,
+      "new": 0.0295,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "russian",
+      "name": "Russian hockey players",
+      "old": -0.0457,
+      "new": -0.0741,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Russian hockey",
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -5.0,
+      "before": 0.67,
+      "after": 0.625
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Over",
+      "w": 1,
+      "l": 6,
+      "p": 0,
+      "pl": -5.82,
+      "before": 0.659,
+      "after": 0.621
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 10,
+      "p": 0,
+      "pl": -7.09,
+      "before": 0.682,
+      "after": 0.652
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 11,
+      "pl": -8.78
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Dojo notes: Graded 4: 0-4-0, -4.00u. Trusting overs more now (weight -0.032 -> +0.058). Cold spot: Prop side: Under (3-11, -8.8u). Sizing it down.",
@@ -3083,7 +3166,7 @@
     ]
    }
   ],
-  "graded": 21,
+  "graded": 22,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3140,6 +3223,20 @@
      "philly": 0.08825,
      "russian": -0.04566
     }
+   },
+   {
+    "date": "2026-12-19",
+    "w": {
+     "move": 0.05301,
+     "rec": 0.03582,
+     "dog": -0.08192,
+     "home": -0.03424,
+     "over": 0.0295,
+     "long": -0.0326,
+     "heavy": 0.05972,
+     "philly": 0.08826,
+     "russian": -0.07414
+    }
    }
   ]
  },
@@ -3154,17 +3251,17 @@
    "No Philly-college grad pick today: no prop on Cam Whitmore, Christian Benford, Dion Dawkins, Sam Franklin Jr. was priced in his range."
   ]
  },
- "updated": "2026-12-19T20:03:48.152894+00:00",
+ "updated": "2026-12-19T22:55:29.815367+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 0,
-  "losses": 0,
+  "losses": 1,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
+  "pending": 4,
+  "units": -1.0,
+  "risked": 1.0,
+  "roi": -1.0,
   "win_pct": 0.0
  },
  "record_start": "2026-12-19"

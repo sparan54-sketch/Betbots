@@ -4870,14 +4870,16 @@
    "id": "joey-2026-12-19-401892962-PROP-under",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.571,
    "segments": [
     "Market: player props",
     "Prop: NHL shots",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "Somebody get the door. One player a day gets the family's trust. Today that's Backlund. Bovada is hangin' Mikael Backlund Under 2.5 shots at -175: 63.6% implied, 59.9% once you strip the juice. 60.1% it comes through; the expected take is -5.5% per unit. History lesson, player props plays: 1-3-0 for -2.4u. That's why it's x0.49. Out of 202 player prop sides I looked at, this is the likeliest to hit. Lock it and leave it."
+   "reasoning": "Somebody get the door. One player a day gets the family's trust. Today that's Backlund. Bovada is hangin' Mikael Backlund Under 2.5 shots at -175: 63.6% implied, 59.9% once you strip the juice. 60.1% it comes through; the expected take is -5.5% per unit. History lesson, player props plays: 1-3-0 for -2.4u. That's why it's x0.49. Out of 202 player prop sides I looked at, this is the likeliest to hit. Lock it and leave it.",
+   "final": "Mikael Backlund: 1 shots",
+   "graded_at": "2026-12-19T22:55:29.815367+00:00"
   },
   {
    "event_id": "401873125",
@@ -5220,28 +5222,28 @@
     "pl": 0.389
    },
    "Market: player props": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -2.39
+    "risked": 5.0,
+    "pl": -1.819
    },
    "Prop: NHL shots": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": -1.429
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -2.39
+    "risked": 5.0,
+    "pl": -1.819
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -5269,6 +5271,74 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Note to the family: Graded 1: 1-0-0, +0.57u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.57,
+      "picks": [
+       {
+        "pick": "Mikael Backlund Under 2.5 shots",
+        "price": -175,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.57,
+        "final": "Mikael Backlund: 1 shots"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL shots",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.43,
+      "before": 0.796,
+      "after": 0.859
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.82,
+      "before": 0.787,
+      "after": 0.843
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.82,
+      "before": 0.787,
+      "after": 0.843
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 6,
+      "l": 3,
+      "pl": 2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Note to the family: Graded 1: 1-0-0, +0.83u. Trusting home teams more now (weight +0.021 -> +0.047). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (6-3, +2.3u). Leaning in.",
@@ -7476,17 +7546,17 @@
    }
   ]
  },
- "updated": "2026-12-19T20:03:48.152894+00:00",
+ "updated": "2026-12-19T22:55:29.815367+00:00",
  "summary": {
-  "wins": 0,
+  "wins": 1,
   "losses": 0,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "pending": 4,
+  "units": 0.57,
+  "risked": 1.0,
+  "roi": 0.57,
+  "win_pct": 1.0
  },
  "preseason": [
   {

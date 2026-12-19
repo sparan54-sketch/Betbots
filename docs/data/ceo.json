@@ -2737,7 +2737,7 @@
    ],
    "id": "ceo-2026-12-19-1-401922856-ML-home",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T06:10:37.246421+00:00",
+   "made_at": "2026-12-19T06:12:10.843387+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
@@ -2759,14 +2759,14 @@
     "total": 41,
     "agree": 3,
     "seats": 6,
-    "table_kelly": 0.0092,
+    "table_kelly": 0.0093,
     "debate": {
      "joey": {
       "rank": 5,
       "of": 22,
       "stance": "on board",
       "prob": 0.4022,
-      "ev": 0.0697,
+      "ev": 0.0698,
       "opening": 0.4175,
       "backs": true,
       "why": "opened at 41.8%, came down to 40.2% after hearing the table vs the market's 37.6%, EV +7.0%; likes the records; not his kind of bet; his short dog (+100 to +199) bets are 2-7, -7.9u"
@@ -2775,28 +2775,28 @@
       "rank": 5,
       "of": 22,
       "stance": "on board",
-      "prob": 0.4085,
-      "ev": 0.0867,
+      "prob": 0.4086,
+      "ev": 0.0868,
       "opening": 0.4076,
       "backs": true,
-      "why": "opened at 40.8%, came up to 40.8% after hearing the table vs the market's 37.6%, EV +8.7%; likes the records; right in his wheelhouse; his ML bets are 11-21, -10.1u; it's his own pick"
+      "why": "opened at 40.8%, came up to 40.9% after hearing the table vs the market's 37.6%, EV +8.7%; likes the records; right in his wheelhouse; his ML bets are 11-21, -10.1u; it's his own pick"
      },
      "chode": {
       "rank": 7,
       "of": 22,
       "stance": "hesitant",
       "prob": 0.369,
-      "ev": -0.0186,
+      "ev": -0.0185,
       "opening": 0.3711,
       "backs": false,
-      "why": "opened at 37.1%, came down to 36.9% after hearing the table vs the market's 37.6%, EV -1.9%; likes home court/ice; his short dog (+100 to +199) bets are 7-12, -5.5u"
+      "why": "opened at 37.1%, came down to 36.9% after hearing the table vs the market's 37.6%, EV -1.8%; likes home court/ice; his short dog (+100 to +199) bets are 7-12, -5.5u"
      },
      "gunnin": {
       "rank": 5,
       "of": 22,
       "stance": "on board",
       "prob": 0.3841,
-      "ev": 0.0216,
+      "ev": 0.0217,
       "opening": 0.3801,
       "backs": true,
       "why": "opened at 38.0%, came up to 38.4% after hearing the table vs the market's 37.6%, EV +2.2%; likes the records; his record edge bets are 0-4, -6.0u"
@@ -2806,7 +2806,7 @@
       "of": 22,
       "stance": "hesitant",
       "prob": 0.3729,
-      "ev": -0.0082,
+      "ev": -0.0081,
       "opening": 0.3475,
       "backs": false,
       "why": "opened at 34.8%, came up to 37.3% after hearing the table vs the market's 37.6%, EV -0.8%; marks it down for the underdog price"
@@ -2816,7 +2816,7 @@
       "of": 22,
       "stance": "hesitant",
       "prob": 0.3536,
-      "ev": -0.0595,
+      "ev": -0.0594,
       "opening": 0.3331,
       "backs": false,
       "why": "opened at 33.3%, came up to 35.4% after hearing the table vs the market's 37.6%, EV -5.9%; marks it down for home court/ice"
@@ -2905,7 +2905,7 @@
    ],
    "id": "ceo-2026-12-19-2-401874297-SPREAD-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T06:10:37.246421+00:00",
+   "made_at": "2026-12-19T06:12:10.843387+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
@@ -2934,7 +2934,7 @@
       "of": 22,
       "stance": "pushed for it",
       "prob": 0.5821,
-      "ev": 0.1112,
+      "ev": 0.1114,
       "opening": 0.571,
       "backs": true,
       "why": "opened at 57.1%, came up to 58.2% after hearing the table vs the market's 52.4%, EV +11.1%; likes the records; his steam (line moved our way) bets are 14-22, -15.1u; it's his own pick"
@@ -2943,28 +2943,28 @@
       "rank": 22,
       "of": 22,
       "stance": "opposed",
-      "prob": 0.4309,
-      "ev": -0.1774,
+      "prob": 0.4307,
+      "ev": -0.1777,
       "opening": 0.4392,
       "backs": false,
-      "why": "opened at 43.9%, came down to 43.1% after hearing the table vs the market's 52.4%, EV -17.7%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 7-13, -6.2u"
+      "why": "opened at 43.9%, came down to 43.1% after hearing the table vs the market's 52.4%, EV -17.8%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 7-13, -6.2u"
      },
      "chode": {
       "rank": 1,
       "of": 22,
       "stance": "pushed for it",
-      "prob": 0.5715,
-      "ev": 0.0911,
+      "prob": 0.5716,
+      "ev": 0.0912,
       "opening": 0.5692,
       "backs": true,
-      "why": "opened at 56.9%, came up to 57.1% after hearing the table vs the market's 52.4%, EV +9.1%; likes the line movement; his SPREAD bets are 8-13, -9.5u"
+      "why": "opened at 56.9%, came up to 57.2% after hearing the table vs the market's 52.4%, EV +9.1%; likes the line movement; his SPREAD bets are 8-13, -9.5u"
      },
      "gunnin": {
       "rank": 10,
       "of": 22,
       "stance": "hesitant",
-      "prob": 0.5237,
-      "ev": -0.0003,
+      "prob": 0.5236,
+      "ev": -0.0004,
       "opening": 0.5307,
       "backs": false,
       "why": "opened at 53.1%, came down to 52.4% after hearing the table vs the market's 52.4%, EV -0.0%; likes the records; his SPREAD bets are 2-3, +5.3u; talked around by Kok"
@@ -2974,7 +2974,7 @@
       "of": 22,
       "stance": "pushed for it",
       "prob": 0.5314,
-      "ev": 0.0146,
+      "ev": 0.0145,
       "opening": 0.5303,
       "backs": true,
       "why": "opened at 53.0%, came up to 53.1% after hearing the table vs the market's 52.4%, EV +1.5%; likes the line movement"
@@ -3085,7 +3085,7 @@
    ],
    "id": "ceo-2026-12-19-3-401918954-SPREAD-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T06:10:37.246421+00:00",
+   "made_at": "2026-12-19T06:12:10.843387+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
@@ -3114,7 +3114,7 @@
       "of": 22,
       "stance": "pushed for it",
       "prob": 0.5451,
-      "ev": 0.0594,
+      "ev": 0.0593,
       "opening": 0.551,
       "backs": true,
       "why": "opened at 55.1%, came down to 54.5% after hearing the table vs the market's 51.5%, EV +5.9%; likes the records; his SPREAD bets are 21-25, -9.6u; it's his own pick"
@@ -3123,11 +3123,11 @@
       "rank": 3,
       "of": 22,
       "stance": "pushed for it",
-      "prob": 0.5457,
-      "ev": 0.0605,
+      "prob": 0.5458,
+      "ev": 0.0607,
       "opening": 0.5445,
       "backs": true,
-      "why": "opened at 54.4%, came up to 54.6% after hearing the table vs the market's 51.5%, EV +6.0%; likes the records; not his kind of bet; his SPREAD bets are 7-13, -6.2u"
+      "why": "opened at 54.4%, came up to 54.6% after hearing the table vs the market's 51.5%, EV +6.1%; likes the records; not his kind of bet; his SPREAD bets are 7-13, -6.2u"
      },
      "chode": {
       "rank": 20,
@@ -3144,7 +3144,7 @@
       "of": 22,
       "stance": "hesitant",
       "prob": 0.5052,
-      "ev": -0.0183,
+      "ev": -0.0182,
       "opening": 0.5096,
       "backs": false,
       "why": "opened at 51.0%, came down to 50.5% after hearing the table vs the market's 51.5%, EV -1.8%; likes the records; his SPREAD bets are 2-3, +5.3u"
@@ -3272,7 +3272,7 @@
    ],
    "id": "ceo-2026-12-19-4-401879203-ML-away",
    "date": "2026-12-19",
-   "made_at": "2026-12-19T06:10:37.246421+00:00",
+   "made_at": "2026-12-19T06:12:10.843387+00:00",
    "result": null,
    "pl": 0.0,
    "units": 1.0,
@@ -3294,7 +3294,7 @@
     "total": 64,
     "agree": 1,
     "seats": 6,
-    "table_kelly": -0.0142,
+    "table_kelly": -0.0143,
     "debate": {
      "joey": {
       "rank": 14,
@@ -3311,7 +3311,7 @@
       "of": 22,
       "stance": "opposed",
       "prob": 0.2415,
-      "ev": -0.1159,
+      "ev": -0.1162,
       "opening": 0.238,
       "backs": false,
       "why": "opened at 23.8%, came up to 24.1% after hearing the table vs the market's 27.3%, EV -11.6%; marks it down for the line movement; right in his wheelhouse; his ML bets are 11-21, -10.1u"
@@ -3321,7 +3321,7 @@
       "of": 22,
       "stance": "hesitant",
       "prob": 0.2618,
-      "ev": -0.0419,
+      "ev": -0.042,
       "opening": 0.2503,
       "backs": false,
       "why": "opened at 25.0%, came up to 26.2% after hearing the table vs the market's 27.3%, EV -4.2%; marks it down for home court/ice; his steam (line moved our way) bets are 0-3, -5.0u"
@@ -3331,7 +3331,7 @@
       "of": 22,
       "stance": "on board",
       "prob": 0.2792,
-      "ev": 0.022,
+      "ev": 0.0217,
       "opening": 0.2874,
       "backs": true,
       "why": "opened at 28.7%, came down to 27.9% after hearing the table vs the market's 27.3%, EV +2.2%; likes home court/ice; his dog (+200 to +399) bets are 4-9, +7.5u"
@@ -3340,18 +3340,18 @@
       "rank": 12,
       "of": 22,
       "stance": "hesitant",
-      "prob": 0.2616,
-      "ev": -0.0424,
+      "prob": 0.2615,
+      "ev": -0.0428,
       "opening": 0.2682,
       "backs": false,
-      "why": "opened at 26.8%, came down to 26.2% after hearing the table vs the market's 27.3%, EV -4.2%; marks it down for the underdog price"
+      "why": "opened at 26.8%, came down to 26.2% after hearing the table vs the market's 27.3%, EV -4.3%; marks it down for the underdog price"
      },
      "monkey": {
       "rank": 6,
       "of": 22,
       "stance": "hesitant",
-      "prob": 0.2731,
-      "ev": -0.0005,
+      "prob": 0.273,
+      "ev": -0.0006,
       "opening": 0.2792,
       "backs": false,
       "why": "opened at 27.9%, came down to 27.3% after hearing the table vs the market's 27.3%, EV -0.1%; likes home court/ice; talked around by Kok; it's his own pick"
@@ -6592,7 +6592,7 @@
      "bot": "gunnin",
      "pick": "Boise State Broncos +17.5",
      "from": 0.5307,
-     "to": 0.5237,
+     "to": 0.5236,
      "now": "dropped it",
      "by": "kok",
      "how": "convinced"
@@ -6637,7 +6637,7 @@
      "bot": "monkey",
      "pick": "Newcastle United ML",
      "from": 0.2792,
-     "to": 0.2731,
+     "to": 0.273,
      "now": "dropped it",
      "by": "kok",
      "how": "convinced"
@@ -7443,7 +7443,7 @@
    ]
   }
  },
- "updated": "2026-12-19T06:10:37.246421+00:00",
+ "updated": "2026-12-19T06:12:10.843387+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 5,

@@ -94,7 +94,7 @@ class Meeting(unittest.TestCase):
         self.assertEqual(mins["format"], "debate")
         # b opened against D (38% at +150, break-even 40%) and came around once it heard a and c
         moved = next(c for c in mins["changed"] if c["bot"] == "b" and c["pick"] == "D")
-        self.assertEqual((moved["from"], moved["to"], moved["now"], moved["how"]), (0.38, 0.4105, "backs it", "convinced"))
+        self.assertEqual((moved["from"], moved["to"], moved["now"], moved["how"]), (0.38, 0.41, "backs it", "convinced"))
         self.assertIn(moved["by"], ("a", "c"))
         self.assertTrue(any(c["bot"] == "b" and c["pick"] == "H" and c["now"] == "dropped it" for c in mins["changed"]))
         d = next(p for p in agreed if p["pick"] == "D")["ceo"]

@@ -24,7 +24,8 @@ pick from outside the bot's lane) never reaches the table. If fewer than four re
    is voted off it blames one of the bots that cut it (a rival first, else the one that rated it lowest), and that
    bot's picks look a little worse to it (GRUDGE). The two with the most votes go
    (ties: the one with the lower table Kelly), debate, vote again, until four are left. The last round cuts one if
-   only one has to go.
+   only one has to go. Then the doors stay locked: the table keeps arguing over the last four until nobody's view
+   moves any more (up to LOCKED_IN sessions), and the stakes come from where they ended up.
 Every vote is explained (explain): the bot's opening chance and where the debate left it vs the price, its EV, the
 signal in its memory that moved it most, whether the bet suits its style and its record on bets like it. Stances, at the
 end of the debate: pushed for it (backs it, in its top 3), on board (backs it), hesitant (doesn't back it) or opposed
@@ -93,6 +94,7 @@ LONGSHOT_EDGE = 1.15    # the table's chance must beat break-even by 15%
 OWN_PRIDE = 0.15        # a bot is prouder about a pick it posted itself
 WOUNDED = 0.10          # ...and touchier once one of its picks has been voted off
 BACKLASH = 0.30         # how hard a rival's view pushes a bot the other way (times the rivalry's heat)
+LOCKED_IN = 25          # most closing sessions before the Chairman calls it
 GRUDGE = 0.015          # Kelly a pick loses in the eyes of a bot whose own pick its poster helped cut
 
 
@@ -296,8 +298,12 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
                 grudges[p].add(blame)
                 talk(rnd, p, "sulk", k, blame)
         alive = [k for k in alive if k not in gone]
-    if rnd:
-        debate(alive, rnd + 1)          # closing statements on the survivors
+    if rnd:                             # doors stay locked: they argue over the last four until nobody moves
+        for _ in range(LOCKED_IN):
+            before = {s: dict(view[s]) for s in voters}
+            debate(alive, rnd + 1)
+            if all(abs(view[s][k] - before[s][k]) < 0.0005 for s in voters for k in alive):
+                break
     top = max(voters, key=lambda s: (swayed[s], clout[s]))
     floor.append({"round": rnd + 1, "bot": "ceo", "kind": "close", "line":
                   RT.chair("close", seed, who=nm(top), k=f"{swayed[top]} mind{'s' if swayed[top] != 1 else ''} changed")

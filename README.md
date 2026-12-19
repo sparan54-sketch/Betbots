@@ -218,7 +218,8 @@ He picks nothing from the board. Once all six bots have posted their cards for a
   (its Kelly stake, the share of a bankroll its edge justifies; EV % makes a hair of edge on a +1500 look bigger than
   a real edge on a -110). Nobody votes off his own pick while there's anything else to cut, and a bot whose pick got
   voted off holds a grudge against the one it blames (a rival first): that bot's picks look a little worse to it. The two with the most votes
-  leave, then the table argues again, until four are left.
+  leave, then the table argues again, until four are left. Then the doors stay locked: they keep arguing over the
+  last four until nobody's view moves any more, and the stakes come from where they ended up. The card is always four.
 - **Stakes:** 3u when all six bots back a survivor after the debate, 2u when five do, otherwise 1u. Every survivor
   shows how many bots back it.
 - **Grading:** exactly like the original pick (same line, book and price). His card is 4 picks and doesn't count

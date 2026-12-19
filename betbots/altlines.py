@@ -244,26 +244,27 @@ def shadow(p):
     return {**p, **{k: v for k, v in o.items() if k in ("market", "side", "line", "price", "pick")}}
 
 
-def tracker(st, today=None):
-    """Recompute the trial's running totals from the ledger and apply the exit rule. Returns the trial state."""
-    t = trial(st)
-    rows = sorted([p for p in st["picks"] if p.get("alt") and p["result"] in ("win", "loss", "push")],
+def tracker(st, today=None, key="alt", start=None):
+    """Recompute a trial's running totals from the ledger and apply the exit rule. Returns the trial state.
+    key: where an alt pick keeps its original line ("alt" here, "alt_prop" for the alt prop trial)."""
+    t = (start or trial)(st)
+    rows = sorted([p for p in st["picks"] if p.get(key) and p["result"] in ("win", "loss", "push")],
                   key=lambda p: (p["start"], p["id"]))
     alt = {"w": 0, "l": 0, "p": 0, "units": 0.0}
     orig = {"w": 0, "l": 0, "p": 0, "units": 0.0}
     series = []
     for p in rows:
-        o = p["alt"]["original"]
+        o = p[key]["original"]
         for tot, res, pl in ((alt, p["result"], p["pl"]), (orig, o.get("result"), o.get("pl") or 0.0)):
             if res in ("win", "loss", "push"):
                 tot[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
                 tot["units"] = round(tot["units"] + pl, 3)
         series.append({"id": p["id"], "date": p["date"], "alt": alt["units"], "original": orig["units"]})
     t.update(graded=len(rows), alt=alt, original=orig, series=series,
-             pending=sum(1 for p in st["picks"] if p.get("alt") and p["result"] is None))
+             pending=sum(1 for p in st["picks"] if p.get(key) and p["result"] is None))
     if t["status"] == "active" and len(rows) >= t["target"] and orig["units"] > alt["units"]:
         t.update(status="ended", ended_on=today,
-                 ended_why=f"After {len(rows)} graded alt picks the original lines were ahead: "
+                 ended_why=f"After {len(rows)} graded alt {'props' if key == 'alt_prop' else 'picks'} the original lines were ahead: "
                            f"{orig['units']:+.2f}u vs {alt['units']:+.2f}u.")
     return t
 

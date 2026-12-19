@@ -4,7 +4,7 @@
   "name": "Joey Chestnut Bot",
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
-  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player.",
+  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt prop trial: each day his two best-ranked player props are moved up the alt ladder to the first +200 rung, 10u a day between them, and the main lines are tracked alongside until at least 20 have been graded.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -4835,7 +4835,7 @@
    "id": "joey-2026-12-19-401918954-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T05:53:14.114219+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: NCAAB",
@@ -4843,7 +4843,9 @@
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Somebody get the door. Boring wins pay for the house. The number at DraftKings: Eastern Michigan Eagles +24.5 -106, 51.5% implied, 49.1% fair. Came out at +23.5 -112, and it's walked 3.0% away from this side since. Records say Eastern Michigan Eagles is undervalued by ~21.0%. I make it 55.1% to cash, EV +7.1% per unit. The ledger on SPREAD plays reads 21-25-0, -9.6u; sizing x0.74. Kiss the ring."
+   "reasoning": "Somebody get the door. Boring wins pay for the house. The number at DraftKings: Eastern Michigan Eagles +24.5 -106, 51.5% implied, 49.1% fair. Came out at +23.5 -112, and it's walked 3.0% away from this side since. Records say Eastern Michigan Eagles is undervalued by ~21.0%. I make it 55.1% to cash, EV +7.1% per unit. The ledger on SPREAD plays reads 21-25-0, -9.6u; sizing x0.74. Kiss the ring.",
+   "withdrawn": true,
+   "final": "withdrawn before start for the alt prop trial (void, no units)"
   },
   {
    "event_id": "401874297",
@@ -4908,7 +4910,7 @@
    "id": "joey-2026-12-19-401874297-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T05:53:14.114219+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "League: NCAAF",
@@ -4916,7 +4918,9 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Somebody get the door. The sharps got here first. No shame in followin' the right people. bet365 NJ is dealin' Boise State Broncos +17.5 -110. Implied 52.4%; take the vig out and it's 50.0%. This thing opened +21 -110. Since then the market's moved 10.5% toward us. Win-loss books have Boise State Broncos undervalued by roughly 21.6%. I make it 57.1% to cash, EV +9.0% per unit. The books on steam (line moved our way) plays: 14-22-0, -15.1u (sizing x0.51). Tell the boys."
+   "reasoning": "Somebody get the door. The sharps got here first. No shame in followin' the right people. bet365 NJ is dealin' Boise State Broncos +17.5 -110. Implied 52.4%; take the vig out and it's 50.0%. This thing opened +21 -110. Since then the market's moved 10.5% toward us. Win-loss books have Boise State Broncos undervalued by roughly 21.6%. I make it 57.1% to cash, EV +9.0% per unit. The books on steam (line moved our way) plays: 14-22-0, -15.1u (sizing x0.51). Tell the boys.",
+   "withdrawn": true,
+   "final": "withdrawn before start for the alt prop trial (void, no units)"
   },
   {
    "event_id": "401910146",
@@ -4980,6 +4984,195 @@
     "Prop odds: big fav (-175 to -150)"
    ],
    "reasoning": "Pour yourself an espresso and pay attention. I don't bet on fireworks. I bet on Kispert doing what Kispert does. The number at FanDuel: Corey Kispert Over 2.5 rebounds -174, 63.5% implied, 59.4% fair. Bottom line: 59.2% to cash, EV -6.8% per unit. The ledger on player props plays reads 1-3-0, -2.4u; sizing x0.67. I went through 114 player prop sides today. This one's the safest bet in the building. We'll talk after the final whistle."
+  },
+  {
+   "event_id": "401873125",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-19T22:00Z",
+   "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Saquon Barkley Over 9.5 receiving yards",
+   "line": 9.5,
+   "open_line": null,
+   "price": 200,
+   "open_price": null,
+   "implied": 0.3333,
+   "fair": 0.4831,
+   "prob": 0.4811,
+   "ev": -0.0562,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.787,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_reception_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_reception_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-19T06:56:51+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Saquon Barkley Over 5.5 receiving yards",
+     "market": "PROP",
+     "side": "over",
+     "line": 5.5,
+     "price": -104,
+     "implied": 0.5098,
+     "fair": 0.4831,
+     "prob": 0.4811,
+     "ev": -0.0562,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-19T06:56:50+00:00",
+     "books_checked": [
+      "BetOnline.ag (The Odds API)",
+      "Bovada (The Odds API)",
+      "DraftKings (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NFL receiving yards",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "I made some calls this morning. Prop of the day goes to Barkley. Reliable, like a good mechanic. Over at DraftKings: Saquon Barkley Over 5.5 receiving yards -104. That's 51.0% implied, 48.3% no-vig. I make it 48.1% to cash, EV -5.6% per unit. Memory: player props plays are 1-3-0, -2.4u (sizing x0.79). My door's always open. Knock first."
+   },
+   "player": "Saquon Barkley",
+   "prop": {
+    "market": "player_reception_yds",
+    "group": "receiving",
+    "stat": "YDS",
+    "label": "receiving yards"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-19-401873125-PROP-over-alt-saquonbarkley",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T06:56:45.283402+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NFL receiving yards",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Listen to me. Barkley. I've watched him for years. He does his job, we get paid. Over at FanDuel: Saquon Barkley Over 9.5 receiving yards +200. That's 33.3% implied, 48.3% no-vig. Bottom line: 48.1% to cash, EV -5.6% per unit. I remember every player props play: 1-3-0, -2.4u, so the size is x0.79. Go light a candle."
+  },
+  {
+   "event_id": "401873125",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-19T22:00Z",
+   "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Elijah Moore Over 24.5 receiving yards",
+   "line": 24.5,
+   "open_line": null,
+   "price": 235,
+   "open_price": null,
+   "implied": 0.2985,
+   "fair": 0.4979,
+   "prob": 0.4959,
+   "ev": -0.0573,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.787,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_reception_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_reception_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-19T06:56:51+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Elijah Moore Over 11.5 receiving yards",
+     "market": "PROP",
+     "side": "over",
+     "line": 11.5,
+     "price": -111,
+     "implied": 0.5261,
+     "fair": 0.4979,
+     "prob": 0.4959,
+     "ev": -0.0573,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/171aba127aaad3dcbe32a02fc194eb32/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-19T06:56:50+00:00",
+     "books_checked": [
+      "BetOnline.ag (The Odds API)",
+      "Bovada (The Odds API)",
+      "DraftKings (The Odds API)",
+      "FanDuel (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NFL receiving yards",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "I made some calls this morning. Prop of the day goes to Moore. Reliable, like a good mechanic. Over at DraftKings: Elijah Moore Over 11.5 receiving yards -111. That's 52.6% implied, 49.8% no-vig. I make it 49.6% to cash, EV -5.7% per unit. Memory: player props plays are 1-3-0, -2.4u (sizing x0.79). My door's always open. Knock first."
+   },
+   "player": "Elijah Moore",
+   "prop": {
+    "market": "player_reception_yds",
+    "group": "receiving",
+    "stat": "YDS",
+    "label": "receiving yards"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-19-401873125-PROP-over-alt-elijahmoore",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T06:56:45.283402+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NFL receiving yards",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Listen to me. Moore. I've watched him for years. He does his job, we get paid. Over at DraftKings: Elijah Moore Over 24.5 receiving yards +235. That's 29.8% implied, 49.8% no-vig. Bottom line: 49.6% to cash, EV -5.7% per unit. I remember every player props play: 1-3-0, -2.4u, so the size is x0.79. Go light a candle."
   }
  ],
  "brain": {
@@ -7385,12 +7578,12 @@
    }
   ]
  },
- "updated": "2026-12-19T05:53:14.114219+00:00",
+ "updated": "2026-12-19T06:56:45.283402+00:00",
  "summary": {
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "voids": 0,
+  "voids": 2,
   "pending": 5,
   "units": 0,
   "risked": 0,
@@ -7992,5 +8185,26 @@
    "Topped up to 7: the 4 picks posted first, then his next 3 best plays. Marty's Joey-vs-Kok call counts the first 4."
   ]
  },
- "record_start": "2026-12-19"
+ "record_start": "2026-12-19",
+ "alt_prop_trial": {
+  "status": "active",
+  "target": 20,
+  "skipped": [],
+  "started": "2026-12-19",
+  "graded": 0,
+  "alt": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "units": 0.0
+  },
+  "original": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "units": 0.0
+  },
+  "series": [],
+  "pending": 2
+ }
 }

@@ -1303,8 +1303,8 @@ function scarecrow() {
 const fbTag = (p, k) => p.fallback && k !== "kok" ? ' <small class="fbtag">fallback</small>' : "";
 // priced on Kalshi (women's college games no sportsbook has a line on)
 // Joey's alt-line trial: the pick shown is the alt line actually bet; the line it moved off is always visible under it
-const altFrom = p => p.alt ? `<small class="altfrom">from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}${p.alt.original.book ? ` (${esc(p.alt.original.book)})` : ""}</small>` : "";
-const altTag = p => (p.taco ? ` <small class="alttag tacotag" title="Taco Tuesday special: Joey's favorite prop on a Mexican or Spanish-speaking player (${esc(p.taco_origin || "")})">TACO TUESDAY</small>` : "") + (p.prop_of_day ? ` <small class="alttag proptag" title="Joey's player prop of the day: the one he thinks is most likely to hit">PROP</small>` : "") + (p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>${altFrom(p)}` : "");
+const altFrom = p => { const a = p.alt || p.alt_prop; return a ? `<small class="altfrom">from ${esc(a.original.pick)} ${fmtOdds(a.original.price)}${a.original.book ? ` (${esc(a.original.book)})` : ""}</small>` : ""; };
+const altTag = p => (p.taco ? ` <small class="alttag tacotag" title="Taco Tuesday special: Joey's favorite prop on a Mexican or Spanish-speaking player (${esc(p.taco_origin || "")})">TACO TUESDAY</small>` : "") + (p.prop_of_day ? ` <small class="alttag proptag" title="Joey's player prop of the day: the one he thinks is most likely to hit">PROP</small>` : "") + (p.alt ? ` <small class="alttag" title="Alt-line trial: moved from ${esc(p.alt.original.pick)} ${fmtOdds(p.alt.original.price)}">ALT +200</small>${altFrom(p)}` : "") + (p.alt_prop ? ` <small class="alttag" title="Alt prop trial: moved up the ladder from ${esc(p.alt_prop.original.pick)} ${fmtOdds(p.alt_prop.original.price)}">ALT PROP +200</small>${altFrom(p)}` : "");
 const kxTag = p => p.book === "Kalshi" ? ' <small class="kxtag" title="Priced on Kalshi (exchange price, fee included)">Kalshi</small>' : "";
 function pickCard(p, k) {
   return `<div class="pick"><div class="top"><span class="title">${esc(p.pick)} ${fmtOdds(p.price)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}</span><span class="pill ${status(p)}">${p.units}u · ${status(p)}</span></div>
@@ -1478,7 +1478,7 @@ function renderHouse(k) {
         <div class="card tile"><div class="label">ROI</div><div class="value ${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</div><div class="note">profit / risked</div></div>
         <div class="card tile"><div class="label">Open bets</div><div class="value">${open.length}</div><div class="note">${s.voids} voided</div></div>
       </div>
-      ${k === "joey" ? altTrialCard(b) : ""}
+      ${k === "joey" ? altTrialCard(b.alt_prop_trial, ALT_PROP_TRIAL) + altTrialCard(b.alt_trial, ALT_LINE_TRIAL) : ""}
       <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${((b.card_notes || {})[card.date] || []).map(n => `<p class="cardnote">${esc(n)}</p>`).join("")}${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.res}</h2>${br.lessons[0] && lastResults.length ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(dayTakeaway(br))}</div>` : ""}
@@ -1501,8 +1501,11 @@ function renderHouse(k) {
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters[k][sel.dataset.f] || ""; sel.onchange = () => { state.filters[k][sel.dataset.f] = sel.value; renderLog(k); }; });
   renderLog(k);
 }
-function altTrialCard(b) {
-  const t = b.alt_trial;
+const ALT_LINE_TRIAL = { title: "Alt-Line Trial", what: "alt picks", alt: "Alt lines",
+  how: t => `Each day Joey moves his three best-ranked picks that have an alt line at +200 or better to that line, same stake. The original lines are graded alongside. After ${t} graded alt picks, the first time the original lines are ahead, the trial ends.` };
+const ALT_PROP_TRIAL = { title: "Alt Prop Trial", what: "alt props", alt: "Alt props",
+  how: t => `Each day Joey takes his two best-ranked player prop overs and moves them up the alt ladder to the first rung at +200 or better, in place of his two lowest-ranked game picks. 10u a day no matter what: 5u each, or all 10u on one when only one has a +200 rung. The main prop lines are graded alongside at the same stake. After ${t} graded alt props, the first time the main lines are ahead, the trial ends.` };
+function altTrialCard(t, cfg) {
   if (!t) return "";
   const a = t.alt || { w: 0, l: 0, p: 0, units: 0 }, o = t.original || { w: 0, l: 0, p: 0, units: 0 }, n = t.graded || 0, target = t.target || 20;
   const status = t.status === "ended" ? `Ended on ${esc(dayLabel(t.ended_on))}: original lines won. ${esc(t.ended_why || "")}`
@@ -1510,21 +1513,21 @@ function altTrialCard(b) {
     : n >= target ? `Past ${target}: alt ${a.units >= o.units ? "ahead or level" : "behind"}, continuing (it ends the first time the original lines are ahead after a grading).`
     : "Active";
   const skipped = (t.skipped || []).length, series = t.series || [];
-  let chart = '<div class="empty">The chart starts after the first alt picks are graded.</div>';
+  let chart = `<div class="empty">The chart starts after the first ${cfg.what} are graded.</div>`;
   if (series.length) {
     const W = 600, H = 170, m = { t: 12, r: 70, b: 18, l: 44 }, vals = series.flatMap(s => [s.alt, s.original]).concat([0]);
     let lo = Math.min(...vals), hi = Math.max(...vals); const pad = Math.max(1, (hi - lo) * .1); lo -= pad; hi += pad;
     const x = i => m.l + (series.length === 1 ? (W - m.l - m.r) / 2 : i * (W - m.l - m.r) / (series.length - 1)), y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
     const line = (key, col, dash) => { const pts = series.map((s, i) => `${x(i)},${y(s[key])}`).join(" "), L = series.length - 1;
       return `<polyline fill="none" stroke="${col}" stroke-width="2.5" ${dash ? 'stroke-dasharray="5 4"' : ""} points="${pts}"/><circle cx="${x(L)}" cy="${y(series[L][key])}" r="4" fill="${col}"/><text x="${x(L) + 8}" y="${y(series[L][key]) + 4}" style="font-weight:700;opacity:1" fill="${col}">${fmtU(series[L][key])}</text>`; };
-    chart = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Alt lines vs original lines, running units"><line x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}" stroke="currentColor" opacity=".35"/><text x="${m.l - 6}" y="${y(0) + 4}" text-anchor="end">0u</text>${line("original", "#8b93a3", true)}${line("alt", "#1b6fd1")}<text x="${m.l}" y="${H - 4}">pick 1</text><text x="${W - m.r}" y="${H - 4}" text-anchor="end">pick ${series.length}</text></svg>
-      <div class="muted" style="font-size:12px"><span style="color:#1b6fd1;font-weight:700">━ Alt lines</span> &nbsp; <span style="color:#8b93a3;font-weight:700">┅ Original lines</span></div>`;
+    chart = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${cfg.alt} vs original lines, running units"><line x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}" stroke="currentColor" opacity=".35"/><text x="${m.l - 6}" y="${y(0) + 4}" text-anchor="end">0u</text>${line("original", "#8b93a3", true)}${line("alt", "#1b6fd1")}<text x="${m.l}" y="${H - 4}">pick 1</text><text x="${W - m.r}" y="${H - 4}" text-anchor="end">pick ${series.length}</text></svg>
+      <div class="muted" style="font-size:12px"><span style="color:#1b6fd1;font-weight:700">━ ${cfg.alt}</span> &nbsp; <span style="color:#8b93a3;font-weight:700">┅ Original lines</span></div>`;
   }
-  return `<div class="card alt-trial" style="margin-top:14px"><h2>Alt-Line Trial</h2>
-    <p class="muted" style="margin-top:-4px;font-size:13px">Each day Joey moves his three best-ranked picks that have an alt line at +200 or better to that line, same stake. The original lines are graded alongside. After ${target} graded alt picks, the first time the original lines are ahead, the trial ends.</p>
-    <div><b>${Math.min(n, target)}/${target} graded</b>${n > target ? ` (+${n - target} more)` : ""}${t.pending ? ` · ${t.pending} pending` : ""} · ${skipped} day${skipped === 1 ? "" : "s"} skipped (no alt lines)</div>
+  return `<div class="card alt-trial" style="margin-top:14px"><h2>${cfg.title}</h2>
+    <p class="muted" style="margin-top:-4px;font-size:13px">${esc(cfg.how(target))}</p>
+    <div><b>${Math.min(n, target)}/${target} graded</b>${n > target ? ` (+${n - target} more)` : ""}${t.pending ? ` · ${t.pending} pending` : ""} · ${skipped} day${skipped === 1 ? "" : "s"} skipped (no ${cfg.what === "alt props" ? "+200 rung" : "alt lines"})</div>
     <div class="bar"><i style="width:${Math.min(100, n / target * 100)}%"></i></div>
-    <div class="vs"><div><b>Alt lines (counted)</b><span class="${cls(a.units)}">${fmtU(a.units)}</span><div class="muted">${a.w}-${a.l}-${a.p}</div></div>
+    <div class="vs"><div><b>${cfg.alt} (counted)</b><span class="${cls(a.units)}">${fmtU(a.units)}</span><div class="muted">${a.w}-${a.l}-${a.p}</div></div>
       <div><b>Original lines (tracked)</b><span class="${cls(o.units)}">${fmtU(o.units)}</span><div class="muted">${o.w}-${o.l}-${o.p}</div></div></div>
     ${chart}
     <div style="margin-top:8px"><b>Status:</b> ${status}</div></div>`;

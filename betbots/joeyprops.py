@@ -257,6 +257,7 @@ def apply(bot, st, card, games, now, cands=None, label=None, taco_cands=None, ro
     else:
         note = None
     cands = [c for c in cands if c["event_id"] not in taken and c["player"] not in players]
+    st["_prop_cands"] = cands          # the alt prop trial picks from the same reads (no extra credits)
     if not cands:
         why = note or "no player prop was priced in his range today"
         print(f"  Joey prop of the day skipped: {why}")
@@ -311,4 +312,9 @@ def settle(p, summary):
 
 
 def result(p):
-    return settle(p, espn.summary(p["league"], p["event_id"]))
+    summary = espn.summary(p["league"], p["event_id"])
+    r = settle(p, summary)
+    if p.get("alt_prop") and r["status"] == "final":     # the alt prop trial grades the main line alongside
+        from .altprops import shadow
+        r["shadow"] = settle(shadow(p), summary)
+    return r

@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, bigboys, bo3, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
+from . import altlines, altprops, bigboys, bo3, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -50,8 +50,9 @@ def record_picks(slug, picks):
 def save(bot, st, data_dir, now):
     if bot.slug == "joey":   # alt-line trial: running totals and the exit rule, recomputed from the ledger
         altlines.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
+        altprops.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname, "tagline": bot.tagline,
-                 "style": bot.style + (altlines.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
+                 "style": bot.style + (altlines.style(st) + altprops.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
     # a bot's PROMPT stays private: it drives the bot's picks but is never written to the public data
     if bot.slug == "monkey":
         st["b2b_trend"] = {lg: monkey.b2b_trend(st, lg) for lg in monkey.B2B_LEAGUES}
@@ -62,7 +63,7 @@ def save(bot, st, data_dir, now):
     st.pop("_early", None)
     st.pop("_scores", None)
     st.pop("_tired", None)
-    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note", "_gun_note"):
+    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note", "_gun_note", "_prop_cands"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
@@ -178,6 +179,13 @@ def grade(bot, st, now, results=None, others=None):
             continue
         if r["status"] == "final" and "outcome" in r:
             settle_direct(p, r)
+            if p.get("alt_prop") and r.get("shadow"):   # alt prop trial: the main line, same stake (tracked only)
+                sh = altprops.shadow(p)
+                if r["shadow"].get("outcome"):
+                    settle_direct(sh, r["shadow"])
+                else:
+                    sh.update(result="void", pl=0.0)
+                p["alt_prop"]["original"].update(result=sh["result"], pl=sh["pl"])
         elif r["status"] == "final":
             grade_pick(p, r["home"], r["away"])
             if p.get("alt"):     # alt-line trial: grade the original line too, same stake (tracked, never counted)
@@ -186,8 +194,9 @@ def grade(bot, st, now, results=None, others=None):
                 p["alt"]["original"].update(result=sh["result"], pl=sh["pl"])
         elif r["status"] == "void" or now > start + timedelta(days=6 if house else 4):
             p.update(result="void", pl=0.0, final=r.get("detail", "no result"))
-            if p.get("alt"):
-                p["alt"]["original"].update(result="void", pl=0.0)
+            for k in ("alt", "alt_prop"):
+                if p.get(k):
+                    p[k]["original"].update(result="void", pl=0.0)
         else:
             continue
         p["graded_at"] = now.isoformat()
@@ -196,9 +205,10 @@ def grade(bot, st, now, results=None, others=None):
               "segs": {k: dict(v) for k, v in st["brain"]["segments"].items()}}
     for p in sorted(newly, key=lambda x: x["start"]):
         # an alt pick teaches the brain from its original line: that's the line Joey's model actually rated
-        B.learn(st["brain"], {**altlines.shadow(p), "result": p["alt"]["original"].get("result"),
-                              "pl": p["alt"]["original"].get("pl") or 0.0,
-                              "segments": p["alt"]["original"]["segments"]} if p.get("alt") else p)
+        k = "alt" if p.get("alt") else "alt_prop" if p.get("alt_prop") else None
+        sh = altlines.shadow(p) if k == "alt" else altprops.shadow(p) if k else None
+        B.learn(st["brain"], {**sh, "result": p[k]["original"].get("result"), "pl": p[k]["original"].get("pl") or 0.0,
+                              "segments": p[k]["original"]["segments"]} if k else p)
     if newly:
         reflect(bot, st, newly, now, before)
     return newly
@@ -419,12 +429,13 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
+                  "tag", "public", "faded", "alt", "alt_prop", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
                   "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
                   "lightest", "big_side", "projection", "b2b"):
             if r.get(k) is not None:
                 p[k] = r[k]
-        p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}", date=label,
+        alt = ("-alt-" + "".join(ch for ch in r["player"].lower() if ch.isalnum())) if r.get("alt_prop") else ""
+        p.update(id=f"{bot.slug}-{label}-{r['event_id']}-{r['market']}-{r['side']}{alt}", date=label,
                  made_at=now.isoformat(), result=None, pl=0.0,
                  segments=B.segment_keys(r),
                  reasoning=bot.reasoning(r, st["brain"], seed=f"{bot.slug}{r['event_id']}{label}"))
@@ -465,6 +476,9 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
             # one pick a day is his player prop (the one he thinks is likeliest to hit), on Tuesdays another is the
             # Taco Tuesday special, then the alt-line trial
             card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
+            # the alt prop trial: his two best-ranked props moved up to a +200 rung, 10u a day between them
+            card, alt_note = altprops.apply(BOTS[slug], st, card, st.pop("_prop_cands", None), now, label)
+            st["_prop_note"] = " ".join(x for x in (st["_prop_note"], alt_note) if x) or None
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
         out[slug] = record(BOTS[slug], st, card, now, label)
         if slug == "monkey":   # his Score Sheet for the day, and every back-to-back game on the slate for the tracker
@@ -561,6 +575,8 @@ def announcement(bot, picks, st):
         tag = " [fallback]" if p.get("fallback") and bot.show_fallback else " [wildcard]" if p.get("wildcard") else \
             " [fixed house line]" if p.get("market") == "H2H" else f" [{p['tag']}]" if p.get("tag") else \
             (f" [alt +200, from {p['alt']['original']['pick']} {fmt(p['alt']['original']['price'])}]" if p.get("alt") else
+             f" [alt prop +200, from {p['alt_prop']['original']['pick']} {fmt(p['alt_prop']['original']['price'])}]"
+             if p.get("alt_prop") else
              " [alt line]" if p.get("alt_line") else "")
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")

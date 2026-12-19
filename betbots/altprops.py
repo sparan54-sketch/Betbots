@@ -1,0 +1,191 @@
+"""Joey Chestnut Bot's alt prop trial (from Dec 19, 2026; it follows the alt-line trial, which ended Dec 17).
+
+Every day his two best-ranked player prop overs (his own model's ranking of the main-line props priced that day; the
+books' alt ladders only run up, overs only) that have an alt line at +200 or better are moved up the alt ladder: the first rung from the main line that reaches +200 (the
+smallest move), same player, same stat, same side. They replace his two lowest-ranked game picks, so his card size
+doesn't change. The trial risks DAILY_RISK units a day no matter what: 5u each on two, or all 10u on one when only one
+has a +200 rung. No +200 rung on any of his props (or no key, or no credits): the day is skipped.
+
+The main line of every alt prop rides along on the pick (`alt_prop.original`) and is graded alongside it at the same
+stake, never counted in his record. Same exit rule as the alt-line trial: after TRIAL_SIZE graded alt props, the first
+time the original lines' running units are ahead, the trial ends for good.
+
+Alt ladders come from The Odds API's "_alternate" player prop markets, event by event (1 credit per market read), so
+only the stat of each candidate is read and reading stops at CREDIT_BUDGET credits a day.
+"""
+import re
+import urllib.parse
+from datetime import datetime, timezone
+
+from . import altlines, props
+from .odds import implied, in_range, odds_bucket
+
+MIN_PRICE = 200
+MAX_PRICE = 1000
+PICKS = 2
+DAILY_RISK = 10.0
+TRIAL_SIZE = 20
+CREDIT_BUDGET = 6
+KEY, TRIAL = "alt_prop", "alt_prop_trial"
+SOURCE = "The Odds API"
+
+
+def alt_market(market):
+    return market + "_alternate"
+
+
+def ladder_odds(league, event_id, market):
+    """One player prop's alt ladder for one event. Costs 1 credit (nothing when cached this run)."""
+    q = urllib.parse.urlencode({"regions": altlines.REGIONS, "markets": alt_market(market), "oddsFormat": "american",
+                                "dateFormat": "iso"})
+    url = f"{altlines.API}/sports/{altlines.SPORTS[league]}/events/{event_id}/odds?{q}"
+    if url not in altlines._cache:
+        d = altlines._get(url)
+        altlines._cache[url] = {"url": url, "read_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                "bookmakers": d.get("bookmakers") or []}
+    return altlines._cache[url]
+
+
+def odds_event(row):
+    """The Odds API's own event id for a prop row: it's in the URL its main line was read from (ESPN's id isn't)."""
+    m = re.search(r"/events/([^/?]+)/odds", row.get("source_url") or "")
+    if m:
+        return m.group(1)
+    e = altlines.match_event(altlines.events(row["league"]), row)
+    return e["id"] if e else row["event_id"]
+
+
+def find_rung(row, odds):
+    """The first rung up the alt ladder from the main line at +200..+1000, or None. An over moves up, an under down.
+    At that line bet365/Stake if either has it, otherwise the best price."""
+    key, over = alt_market(row["prop"]["market"]), row["side"] == "over"
+    rungs = []
+    for bm in odds.get("bookmakers") or []:
+        for m in bm.get("markets") or []:
+            if m.get("key") != key:
+                continue
+            for o in m.get("outcomes") or []:
+                pt, price = o.get("point"), o.get("price")
+                if pt is None or price is None or (o.get("name") or "").lower() != row["side"] \
+                        or not props.same_player(o.get("description"), row["player"]):
+                    continue
+                if (pt > row["line"]) if over else (pt < row["line"]):
+                    rungs.append({"book": bm.get("title") or bm.get("key"), "point": float(pt), "price": int(price)})
+    for pt in sorted({r["point"] for r in rungs}, key=lambda p: abs(p - row["line"])):
+        ok = [r for r in rungs if r["point"] == pt and MIN_PRICE <= r["price"] <= MAX_PRICE and in_range(r["price"])]
+        if ok:
+            best = max([r for r in ok if altlines._preferred(r["book"])] or ok, key=lambda r: r["price"])
+            return {**best, "books_checked": sorted({r["book"] for r in rungs if r["point"] == pt})}
+    return None
+
+
+ORIGINAL = ("pick", "market", "side", "line", "price", "implied", "fair", "prob", "ev", "book", "source_name",
+            "source_url", "fetched_from", "read_at", "books_checked", "bucket")
+
+
+def move(row, rung, odds, why_original, segments, units):
+    """The alt prop version of a main-line prop row; the main line rides along for the shadow tracker."""
+    from .joeyprops import pick_text
+    new = dict(row, forced=False, fallback=False, prop_of_day=False)
+    new[KEY] = {"original": {**{k: row.get(k) for k in ORIGINAL}, "segments": segments}, "why_original": why_original}
+    url = odds["url"]
+    new.update(line=rung["point"], price=rung["price"], implied=round(implied(rung["price"]), 4), book=rung["book"],
+               source_name=SOURCE, source_url=url, fetched_from=url, read_at=odds["read_at"],
+               books_checked=[f"{b} ({SOURCE})" for b in rung["books_checked"]], bucket=odds_bucket(rung["price"]),
+               pick=pick_text(row["player"], row["side"], rung["point"], row["prop"]["label"]), units=units)
+    return new
+
+
+def trial(st):
+    t = st.setdefault(TRIAL, {})
+    t.setdefault("status", "active")
+    t.setdefault("target", TRIAL_SIZE)
+    t.setdefault("skipped", [])
+    return t
+
+
+def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
+    """Move Joey's two best-ranked props up to their +200 rung, in place of his two lowest-ranked game picks.
+    `cands`: the main-line props priced today (joeyprops.candidates). Returns (card, note)."""
+    t = trial(st)
+    if t["status"] != "active" or not card:
+        return card, None
+    t.setdefault("started", label)
+
+    def skip(why):
+        print(f"  Alt prop trial skipped for {label}: {why}")
+        if not any(s["date"] == label for s in t["skipped"]):
+            t["skipped"].append({"date": label, "why": why})
+        return card, f"No alt props today: {why}."
+
+    game = [i for i, r in enumerate(card) if r.get("market") not in ("PROP", "SHOTS") and not r.get("taco")]
+    if not game:
+        return skip("no game picks on his card to swap out")
+    if ladder is None:
+        if not altlines.api_key():
+            return skip("no ODDS_API_KEY set")
+        left = altlines.CREDITS["left"]
+        if left is not None and left < props.MIN_CREDITS:
+            return skip(f"{props.PAUSED} ({left} left)")
+        ladder = ladder_odds
+    on_card = {r.get("player") for r in card if r.get("player")}
+    cands = [c for c in cands or [] if c["player"] not in on_card and c["league"] in altlines.SPORTS]
+    if not cands:
+        return skip("no player props priced today")
+    from . import brain as B
+    # alt ladders run up from the main line (books post overs only), so the trial takes his best-ranked overs
+    rows = sorted([r for r in bot.evaluate(cands, st["brain"]) if r["side"] == "over"],
+                  key=lambda r: (-r["score"], -r["prob"], r["pick"]))
+    chosen, players, spent, got = [], set(), 0, {}
+    for r in rows:
+        if len(chosen) >= PICKS:
+            break
+        if r["player"] in players:
+            continue
+        k = (r["league"], odds_event(r), r["prop"]["market"])
+        if k not in got:
+            if spent >= budget:
+                continue
+            used0 = altlines.CREDITS["used"]
+            try:
+                got[k] = ladder(*k)
+            except Exception as e:      # one bad read never sinks the card
+                print(f"  Alt prop read failed for {r['pick']} ({type(e).__name__})")
+                got[k] = None
+            spent += (altlines.CREDITS["used"] - used0) if ladder is ladder_odds else 1
+        odds = got[k]
+        rung = find_rung(r, odds) if odds else None
+        if rung:
+            chosen.append((r, rung, odds))
+            players.add(r["player"])
+    if not chosen:
+        return skip("no +200 alt rung on any of his top props")
+    each = round(DAILY_RISK / len(chosen), 2)
+    picks = [move(r, rung, odds, bot.reasoning(r, st["brain"], f"{bot.slug}{r['event_id']}{label}alt"),
+                  B.segment_keys(r), each) for r, rung, odds in chosen]
+    out = list(card)
+    for i in sorted(game[-len(picks):], reverse=True):
+        print(f"    (alt prop in place of {out[i]['pick']})")
+        del out[i]
+    for p in picks:
+        print(f"  Alt prop: {p['pick']} {p['price']:+d} {each:g}u (from {p[KEY]['original']['pick']} "
+              f"{p[KEY]['original']['price']:+d})")
+    return out + picks, None
+
+
+def shadow(p):
+    """The main line of an alt prop, as a gradeable pick at the same stake."""
+    o = p[KEY]["original"]
+    return {**p, **{k: v for k, v in o.items() if k in ("market", "side", "line", "price", "pick")}}
+
+
+def tracker(st, today=None):
+    return altlines.tracker(st, today, key=KEY, start=trial)
+
+
+STYLE = (" Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 "
+         "rung, 10u a day between them, and the main lines are tracked alongside until at least 20 have been graded.")
+
+
+def style(st):
+    return STYLE if (st.get(TRIAL) or {}).get("status", "active") == "active" else ""

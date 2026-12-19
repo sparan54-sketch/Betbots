@@ -286,7 +286,15 @@ their tabs, never counted); what their brains learned from them stays.
 **Joey's alt-line trial:** each day Joey moves his three best-ranked picks that have an alt line at +200 or better
 to that line (same stake) and tracks the original lines alongside. After 20 graded alt picks, the first time the
 original lines are ahead, the trial ends. Alt prices come from The Odds API: add the key as the GitHub Actions
-secret `ODDS_API_KEY` (without it the trial just skips each day). Rules in ODDS_POLICY.md; tracker on Joey's tab.
+secret `ODDS_API_KEY` (without it the trial just skips each day). Rules in ODDS_POLICY.md; tracker on Joey's tab. It ended Dec 17, 2026
+(original lines ahead, -8.14u vs -11.07u).
+
+**Joey's alt prop trial** (from Dec 19, 2026, `betbots/altprops.py`): each day his two best-ranked player prop overs
+(his own model's ranking of the main-line props he priced that day) are moved up The Odds API's alt ladder to the
+first rung at +200 or better (up to +1000), in place of his two lowest-ranked game picks, so his card size doesn't
+change. **10u a day no matter what:** 5u each, or all 10u on one when only one has a +200 rung (none: the day is
+skipped). The main prop lines are graded alongside at the same stake, never counted. Same exit rule: after 20 graded
+alt props, the first time the main lines are ahead, the trial ends. Each ladder read costs 1 credit; at most 6 a day.
 
 ## Schedule (GitHub Actions)
 

@@ -195,19 +195,30 @@ He picks nothing from the board. Once all six bots have posted their cards for a
   own bot flagged as filler (`forced` or `fallback`) never reaches the table, and if fewer than four real picks are
   left his card is shorter. Marty's Joey-vs-Kok call is left off, and a bet two bots both made is one entry. Joey's
   alt-line picks are rated on their own price, not the easier original line.
-- **Opening statements:** each bot gives its own chance on every pick, from its own model and memory.
-- **The debate, before every vote:** each bot hears the table and revises. It keeps half of its opening view and
-  takes half from the others' current views, so the bots move toward each other without giving up their own
-  judgement (Friedkin-Johnsen opinion dynamics). The bot whose lane the bet is in speaks with double weight, one far
-  outside its lane with half. A bot **backs** a pick when its chance beats the price's break-even. The minutes list
-  every bot that changed its mind.
+- **Opening statements:** each bot gives its own chance on every pick, from its own model and memory, and sells
+  its favorite to the room.
+- **The debate, before every vote, is a real room** (`betbots/roundtable.py`):
+  - **Pride:** each bot keeps a share of its own opening view (Kok 70%, Gunnin' 65%, Joey 60%, Monkey 55%, Chode 45%,
+    Big Boys 40%), 15 points more on a pick it posted itself, 10 more once one of its picks has been voted off. Pride
+    also shows when a bot digs in on its own pick against the whole table.
+  - **Convincingness:** a bot's view pulls on the others by its clout (Joey 1.35, Kok 1.25, Monkey 1.05, Chode 0.95,
+    Big Boys 0.9, Gunnin' 0.8) times its form (its units over the last week: up to 1.4x when hot, down to 0.7x when
+    cold), doubled when the bet is in its lane and halved when it's far outside it.
+  - **Clashes:** rivals don't listen to each other: Chode fades Kok, Joey feuds with Kok and with Gunnin' (chalk vs
+    long shots), and Monkey the mall cop keeps writing up Gunnin' the mall boot-shiner. A rival's view is left out of
+    what a bot hears and pushes it the other way, harder the hotter the rivalry.
+  - A bot **backs** a pick when its chance beats the price's break-even. The minutes list every mind changed and who
+    changed it (talked into it, or turned out of spite), who carried the room, and the whole transcript: "From the
+    floor", in each bot's own voice.
 - **The Chairman's longshot rule:** a pick at +400 or longer stays only if, after the debate, the table's average
   chance beats its break-even by at least 15% (a +1464 needs about 7.4%, not 6.8%), and only the best such longshot
   stays. Every bot's model leans a little toward underdogs, and a tiny edge on a huge price is mostly noise: before
   this rule the table kept Gunnin's longest shot on 4 of 5 days.
 - **The vote-off:** every round each bot votes to cut the two picks it would risk least on, by its current chance
   (its Kelly stake, the share of a bankroll its edge justifies; EV % makes a hair of edge on a +1500 look bigger than
-  a real edge on a -110). The two with the most votes leave, then the table debates again, until four are left.
+  a real edge on a -110). Nobody votes off his own pick while there's anything else to cut, and a bot whose pick got
+  voted off holds a grudge against the one it blames (a rival first): that bot's picks look a little worse to it. The two with the most votes
+  leave, then the table argues again, until four are left.
 - **Stakes:** 3u when all six bots back a survivor after the debate, 2u when five do, otherwise 1u. Every survivor
   shows how many bots back it.
 - **Grading:** exactly like the original pick (same line, book and price). His card is 4 picks and doesn't count

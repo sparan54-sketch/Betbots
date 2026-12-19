@@ -560,6 +560,11 @@
   .t-ceo .pitch { font-size: 13px; line-height: 1.45; margin: 0 0 6px; color: #dfe5f0; } .t-ceo .pitch b { color: #fff; }
   .t-ceo .ok { color: #9fd36a; font-weight: 700; } .t-ceo .no { color: #f28b82; font-weight: 700; }
   .t-ceo .minutes { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.5; } .t-ceo .minutes li { margin-bottom: 4px; }
+  .t-ceo .floor { display: grid; gap: 7px; margin: 4px 0 6px; } .t-ceo .floor .rd { font: 700 11px Inter, sans-serif; color: #8d97ab; text-transform: uppercase; letter-spacing: .6px; margin-top: 6px; }
+  .t-ceo .fl { display: grid; grid-template-columns: 92px 1fr; gap: 8px; align-items: start; font-size: 13px; line-height: 1.45; color: #dfe5f0; }
+  .t-ceo .fl q { quotes: "\201C" "\201D"; } .t-ceo .fl .k { display: inline-block; font: 700 10px Inter, sans-serif; text-transform: uppercase; letter-spacing: .4px; padding: 1px 5px; border-radius: 6px; margin-right: 5px; background: #2b3446; color: #c9d2e3; }
+  .t-ceo .fl .k.hot { background: #5a1f1f; color: #ffb4a8; } .t-ceo .fl .k.won { background: #1f4a2c; color: #a8f0b8; } .t-ceo .fl .k.chair { background: #4a3d12; color: #f3d77a; }
+  .t-ceo details.fd > summary { cursor: pointer; font: 400 14px Bungee, sans-serif; color: #e9c46a; margin: 16px 0 8px; }
   .p-ceo { background: #1f2a44; color: #f4ead5; } .p-ceo .cloth { height: 18px; background: repeating-linear-gradient(90deg, #e9c46a 0 10px, #1f2a44 10px 20px); }
   .p-ceo .stat { background: #283553; } .p-ceo .today h4, .p-ceo .nm { color: #e9c46a; } .p-ceo .tr { border-bottom: 1px dashed #3a4870; } .p-ceo .deco { opacity: .3; }
   .t-bigboys .scene-title b { display: block; font: 400 clamp(22px, 4.6cqw, 48px) Bungee, sans-serif; color: #fde9a8; text-shadow: 0 3px 0 #5b3a8c, 0 6px 14px #000a; letter-spacing: 1px; }
@@ -2762,7 +2767,7 @@ function tableScene(card) {
     ${front.map(s => seat(s[0], s[1], s[2], met)).join("")}
   </svg>`;
 }
-const CEO_NAMES = { joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey" };
+const CEO_NAMES = { ceo: "Chairman", joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey" };
 const STANCE = { "pushed for it": ["pushed", "Pushed for it"], "on board": ["board", "On board"], hesitant: ["hesitant", "Hesitant"], opposed: ["opposed", "Opposed"] };
 const stBadge = st => `<span class="stb ${(STANCE[st] || ["board"])[0]}">${esc((STANCE[st] || [0, st])[1])}</span>`;
 const whoChip = k => `<span class="who" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)}</span>`;
@@ -2799,6 +2804,19 @@ function ceoRow(p) {
     ${c.debate ? `<details open><summary>Why each bot voted the way it did</summary>${ceoDebate(c)}</details>` : ""}
     <details><summary>The Chairman's notes</summary><div class="why">${esc(p.reasoning)}</div>${srcLine(p)}</details></div>`;
 }
+function ceoFloor(m) {
+  if (!m || !(m.floor || []).length) return "";
+  const TAG = { pitch: ["opening", ""], clash: ["clash", "hot"], retort: ["fires back", "hot"], convinced: ["talked around", "won"],
+    dropped: ["backed off", "won"], spite_in: ["out of spite", "hot"], spite_out: ["out of spite", "hot"], dig: ["digs in", ""],
+    sulk: ["sulking", "hot"], grudge: ["grudge vote", "hot"], open: ["gavel", "chair"], longshot: ["longshot rule", "chair"], close: ["adjourned", "chair"] };
+  let last = -1, out = "";
+  m.floor.forEach(f => {
+    if (f.round !== last) { last = f.round; out += `<div class="rd">${f.round === 0 ? "Opening statements" : f.round > m.rounds ? "Closing" : m.rounds ? `Round ${f.round}` : "The debate"}</div>`; }
+    const t = TAG[f.kind] || [f.kind, ""];
+    out += `<div class="fl">${whoChip(f.bot)}<div><span class="k ${t[1]}">${esc(t[0])}</span><q>${esc(f.line)}</q></div></div>`;
+  });
+  return `<details class="fd" open><summary>From the floor</summary><div class="floor">${out}</div></details>`;
+}
 function ceoPitches(m) {
   if (!m || !m.pitches) return "";
   const by = {};
@@ -2811,13 +2829,15 @@ function renderCeo() {
   const el = document.getElementById("tab-ceo"), b = state.bots.ceo;
   const card = b && b.picks.length ? latestCard(b) : { date: "", picks: [] };
   const head = `<div class="scene">${tableScene(card)}<div class="scene-title"><b>The Round Table</b><span>Israeli CEO Bot's boardroom</span></div></div>`;
-  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks: nothing a bot only took to fill its card). Opening statements: each bot gives its own chance on every pick. The debate: before every vote each bot hears the table and revises, keeping half its own view and taking half from the others (the bot whose lane it is speaks loudest). The Chairman's longshot rule: a +400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off: every round each bot votes to cut the two picks it would risk least on, and the two with the most votes leave, until four are left. Stakes: 3u when all six back a survivor after the debate, 2u when five do, otherwise 1u.";
+  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks). Opening statements: each bot sells its favorite and gives its chance on every pick. The debate is a real room: proud bots barely budge (and dig in hardest on their own picks), the convincing ones pull hardest (Joey the old boss and loud Kok most, and anyone on a hot week), and rivals don't listen to each other at all: Chode fades Kok, Joey feuds with Kok and Gunnin', the mall cop keeps writing up the boot-shiner. A rival pushing a pick drives a bot the other way. The Chairman's longshot rule: a +400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose pick got cut holds a grudge against the bots that cut it. Stakes: 3u when all six back a survivor, 2u when five do, otherwise 1u.";
   if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Israeli CEO Bot</h2><p class="muted">${esc(how)}</p><div class="empty">The table hasn't met yet.</div></div></div>`; return; }
   const s = b.summary, last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result), m = (b.meetings || {})[card.date];
   const minutes = m && (m.format === "voteoff" || m.format === "debate") ? [`${m.pool} real picks on the table from ${m.voters.length} bots${m.benched ? ` (${m.benched} fallback pick${m.benched === 1 ? "" : "s"} kept off)` : ""}.`,
     `${m.format === "debate" ? "Opening favorites" : "Favorites"}: ${Object.entries(m.favorites).map(([k, f]) => `${CEO_NAMES[k] || k}: ${f}`).join("; ")}.`,
     ...(m.chairman || []).length ? [`The Chairman's longshot rule sent off ${m.chairman.map(c => `${c.pick} ${fmtOdds(c.price)} (${c.why})`).join("; ")}.`] : [],
-    ...(m.changed || []).length ? [`Minds changed in the debate: ${m.changed.map(c => `${CEO_NAMES[c.bot] || c.bot} ${c.now === "backs it" ? "came around on" : "dropped"} ${c.pick} (${(c.from * 100).toFixed(1)}% to ${(c.to * 100).toFixed(1)}%)`).join("; ")}.`] : m.format === "debate" ? ["Nobody changed sides in the debate."] : [],
+    ...(m.changed || []).length ? [`Minds changed in the debate: ${m.changed.map(c => `${CEO_NAMES[c.bot] || c.bot} ${c.now === "backs it" ? "came around on" : "dropped"} ${c.pick} (${(c.from * 100).toFixed(1)}% to ${(c.to * 100).toFixed(1)}%${c.by ? `, ${c.how === "spite" ? "to spite" : "talked into it by"} ${CEO_NAMES[c.by] || c.by}` : ""})`).join("; ")}.`] : m.format === "debate" ? ["Nobody changed sides in the debate."] : [],
+    ...Object.keys(m.swayed || {}).length ? [`Who carried the room: ${Object.entries(m.swayed).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${CEO_NAMES[k] || k} changed ${n} mind${n === 1 ? "" : "s"}`).join("; ")}.`] : [],
+    ...Object.keys(m.grudges || {}).length ? [`Grudges by the end: ${Object.entries(m.grudges).map(([k, g]) => `${CEO_NAMES[k] || k} vs ${g.map(x => CEO_NAMES[x] || x).join(" and ")}`).join("; ")}.`] : [],
     ...m.cuts.map(c => `Round ${c.round} (${c.left} left): voted off ${c.out.map(o => `${o.pick} ${fmtOdds(o.price)} (${o.votes} vote${o.votes === 1 ? "" : "s"}: ${o.by.map(k => CEO_NAMES[k] || k).join(", ")})`).join(" and ")}.`),
     m.rounds ? `Last ${m.agreed.length} standing: ${m.agreed.map(a => a.pick).join("; ")}.` : `No vote needed: only ${m.agreed.length} real pick${m.agreed.length === 1 ? "" : "s"}.`]
     : m ? [`${m.pool} picks on the table from ${m.voters.length} bots.`,
@@ -2828,6 +2848,7 @@ function renderCeo() {
       <div class="grid2" style="margin-top:0">
         <div class="card"><h2>Resolutions · ${esc(dayLabel(card.date))}</h2><p class="muted" style="margin-top:-4px;font-size:13px">${esc(b.bot.tagline)}</p>${card.picks.map(ceoRow).join("")}${sumTotals(card.picks)}</div>
         <div class="card"><h2>Meeting Minutes</h2>${minutes.length ? `<ol class="minutes">${minutes.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : '<div class="empty">No minutes for this meeting.</div>'}
+          ${ceoFloor(m)}
           ${ceoPitches(m)}
           <p class="muted" style="font-size:12px;margin-bottom:0">${esc(how)}</p></div>
       </div>

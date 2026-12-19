@@ -741,7 +741,12 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
         print(f"Israeli CEO Bot: no meeting for {label} yet; waiting on {', '.join(missing)}")
         return
     pool = ceo.table_pool(cards, now)
-    agreed, minutes = ceo.meeting(pool, {s: (BOTS[s], o["brain"]) for s, o in others.items()})
+    week = (datetime.strptime(label, "%Y-%m-%d") - timedelta(days=7)).strftime("%Y-%m-%d")
+    form = {s: round(sum(p.get("pl") or 0.0 for p in o["picks"] if p.get("result") and week <= p["date"] < label), 2)
+            for s, o in others.items()}
+    agreed, minutes = ceo.meeting(pool, {s: (BOTS[s], o["brain"]) for s, o in others.items()}, form=form,
+                                  seed=f"ceo{label}")
+    minutes["form"] = form
     benched = sum(1 for c in cards.values() for p in c if p["market"] != "H2H" and ceo.is_fallback(p))
     if not agreed:
         print(f"Israeli CEO Bot: no real picks on the table for {label} (every pick has started or is a fallback)")
@@ -769,11 +774,17 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
     moved = minutes.get("changed") or []
     moved = f" {len(moved)} mind{'s' if len(moved) != 1 else ''} changed in the debate." if moved else ""
     agree = "; ".join(f"{p['pick']} {p['ceo']['agree']}/{p['ceo']['seats']}" for p in picks if "agree" in p["ceo"])
+    floor = minutes.get("floor") or []
+    heated = [f for f in floor if f["kind"] in ("clash", "spite_in", "spite_out", "sulk", "grudge")][:3]
+    floor_txt = "".join(f"\n> **{bot.NAMES.get(f['bot'], f['bot'])}:** {f['line']}" for f in heated)
+    close = next((f["line"] for f in reversed(floor) if f["kind"] in ("close", "quiet")), "")
     post += (f"\n_The table: {minutes['pool']} real picks from {len(minutes['voters'])} bots ({benched} fallback "
              f"pick{'s' if benched != 1 else ''} kept off). Favorites: {fav}.{chair}{moved} "
              + (f"Debated, then voted off two at a time: {rounds} Last {len(picks)} standing"
                 f"{f' (backing after the debate: {agree})' if agree else ''}._" if minutes["rounds"]
                 else f"No vote needed: only {len(picks)} real pick{'s' if len(picks) != 1 else ''}._"))
+    if floor_txt:
+        post += f"\n__From the floor:__{floor_txt}" + (f"\n> **The Chairman:** {close}" if close else "")
     print("\n" + post + "\n")
     if not dry:
         save(bot, st, data_dir, now)

@@ -1451,16 +1451,15 @@ class IsraeliCEO(Persona):
     slug = "ceo"
     name = "Israeli CEO Bot"
     nickname = "The Chairman"
-    tagline = "Runs the table. The six bots debate, then vote picks off two at a time until the day's best four are left."
+    tagline = "Runs the table. Six proud bots argue, clash and hold grudges, then vote picks off two at a time until four are left."
     style = ("Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round "
-             "table and puts every real pick from every card in the middle: no fallbacks, nothing a bot only took to "
-             "fill its card. Opening statements: each bot gives its own chance on every pick. Then the debate: before "
-             "every vote each bot hears the table and revises, keeping half its own view and taking half from the "
-             "others (the bot whose lane it is speaks loudest). The Chairman's longshot rule: a +400-or-longer pick "
-             "stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off: "
-             "each round every bot votes to cut the two picks it would risk least on (Kelly stake, so tiny edges on "
-             "huge prices don't win), and the two with the most votes leave, until four are left. Stakes 1u-3u: 3u "
-             "when all six back it after the debate, 2u when five do, else 1u.")
+             "table and puts every real pick from every card in the middle: no fallbacks. Opening statements: each bot "
+             "sells its favorite. Then a real argument before every vote: proud bots barely budge and dig in on their "
+             "own picks, convincing ones (the old boss, the loud one, anyone on a hot week) pull hardest, and rivals "
+             "don't listen to each other at all and get pushed the other way. The Chairman's longshot rule: a "
+             "+400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. "
+             "Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose "
+             "pick got cut holds a grudge. Stakes 1u-3u: 3u when all six back it, 2u when five do, else 1u.")
     meta = True
     prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
     min_picks = max_picks = 4

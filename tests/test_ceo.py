@@ -87,17 +87,52 @@ class Meeting(unittest.TestCase):
         names = list("ABCDEFGH")
         pool = [dict(pick(n, n), backers=["joey"]) for n in names]
         br = B.new_brain({"move": 0.0})
-        voters = {"joey": (Ranker(list("ABCDEFGH")), br), "kok": (Ranker(list("HGFEDCBA")), br),
-                  "chode": (Ranker(list("DABCEFGH")), br)}
+        # plain seats (no temperament, no rivalries): each keeps half its own view, takes half from the table
+        voters = {"a": (Ranker(list("ABCDEFGH")), br), "b": (Ranker(list("HGFEDCBA")), br),
+                  "c": (Ranker(list("DABCEFGH")), br)}
         agreed, mins = ceo.meeting(pool, voters)
         self.assertEqual(mins["format"], "debate")
-        # kok opened against D (38% at +150, break-even 40%) and came around once he heard Joey and Chode
-        self.assertIn({"bot": "kok", "pick": "D", "from": 0.38, "to": 0.4105, "now": "backs it"}, mins["changed"])
-        self.assertTrue(any(c["bot"] == "kok" and c["pick"] == "H" and c["now"] == "dropped it" for c in mins["changed"]))
+        # b opened against D (38% at +150, break-even 40%) and came around once it heard a and c
+        moved = next(c for c in mins["changed"] if c["bot"] == "b" and c["pick"] == "D")
+        self.assertEqual((moved["from"], moved["to"], moved["now"], moved["how"]), (0.38, 0.4105, "backs it", "convinced"))
+        self.assertIn(moved["by"], ("a", "c"))
+        self.assertTrue(any(c["bot"] == "b" and c["pick"] == "H" and c["now"] == "dropped it" for c in mins["changed"]))
         d = next(p for p in agreed if p["pick"] == "D")["ceo"]
         self.assertEqual((d["agree"], d["seats"]), (3, 3))
-        self.assertIn("opened at 38.0%, came up to 41.0% after hearing the table", d["debate"]["kok"]["why"])
+        self.assertIn("opened at 38.0%, came up to 41.0% after hearing the table", d["debate"]["b"]["why"])
+        self.assertIn("talked around by", d["debate"]["b"]["why"])
         self.assertIn("After the debate 3 of 3 back it.", ceo.summary(d))
+        self.assertTrue(any(f["kind"] == "convinced" and f["bot"] == "b" for f in mins["floor"]))
+
+    def test_rivals_push_each_other_apart(self):
+        pool = [dict(pick(n, n), backers=["x"]) for n in "ABCDEF"]
+        br = B.new_brain({"move": 0.0})
+        def kok_view(fan):
+            voters = {"kok": (Ranker(list("FEDCBA")), br), fan: (Ranker(list("ABCDEF")), br), "a": (Ranker(list("ABCDEF")), br)}
+            agreed, mins = ceo.meeting(pool, voters, n=6)       # nothing cut: just the closing debate
+            return next(p for p in agreed if p["pick"] == "A")["ceo"]["debate"]["kok"]["prob"], mins
+        friendly, _ = kok_view("bigboys")
+        rival, mins = kok_view("chode")         # Chode fades Kok: Kok won't hear him and digs in the other way
+        self.assertLess(rival, friendly)
+        clash = [f for f in mins["floor"] if f["kind"] in ("clash", "retort")]
+        self.assertEqual({f["bot"] for f in clash}, {"kok", "chode"})
+
+    def test_pride_and_grudges(self):
+        names = list("ABCDEFGH")
+        pool = [dict(pick(n, n), backers=["gunnin" if n == "H" else "a"]) for n in names]
+        br = B.new_brain({"move": 0.0})
+        voters = {"gunnin": (Ranker(list("ABCDEFGH")), br), "a": (Ranker(list("ABCDEFGH")), br),
+                  "b": (Ranker(list("ABCDEFGH")), br)}
+        agreed, mins = ceo.meeting(pool, voters, seed="t")
+        r1 = mins["cuts"][0]
+        self.assertNotIn("gunnin", next(o for o in r1["out"] if o["pick"] == "H")["by"])   # never cuts his own pick
+        self.assertIn("H", [o["pick"] for o in r1["out"]])
+        self.assertEqual(len(mins["grudges"]["gunnin"]), 1)          # blames one bot, not the whole table
+        self.assertTrue(any(f["kind"] == "sulk" and f["bot"] == "gunnin" for f in mins["floor"]))
+        kinds = [f["kind"] for f in mins["floor"]]
+        self.assertEqual(kinds[0], "open")
+        self.assertEqual(kinds[-1], "close")
+        self.assertEqual(sum(k == "pitch" for k in kinds), 3)
 
     def test_chairman_longshot_rule(self):
         # +1400 breaks even at 6.7%: a table at 7.0% is a hair over, not the 15% margin (7.7%) the Chairman wants

@@ -1,0 +1,198 @@
+"""The people at the Round Table: who's proud, who's convincing, who can't stand whom, and what they say.
+
+Temperament (used by ceo.meeting):
+- pride: how much of its own opening view a bot keeps in every step of the debate (the rest it takes from the bots it
+  listens to). Proud bots barely move. A bot is prouder still about a pick it posted itself (OWN_PRIDE) and after one
+  of its own picks has been voted off (WOUNDED).
+- clout: how hard a bot's view pulls on the others. The former boss and the loud one carry the room; a bot that's hot
+  lately (FORM: its units over the last week) talks louder, one that's cold gets talked over.
+- rivals: pairs that don't listen to each other. A rival's view is left out of what a bot hears, and the further apart
+  they are the further the bot digs in the other way (BACKLASH, scaled by the heat of the rivalry).
+"""
+import random
+import re
+
+TEMPER = {
+    "joey":    {"pride": 0.60, "clout": 1.35},   # used to run the family; people listen
+    "kok":     {"pride": 0.70, "clout": 1.25},   # loud and proud
+    "chode":   {"pride": 0.45, "clout": 0.95},   # will follow the sharps off the couch
+    "gunnin":  {"pride": 0.65, "clout": 0.80},   # set in his ways, rambles
+    "bigboys": {"pride": 0.40, "clout": 0.90},   # easygoing, gets pushed around the ring
+    "monkey":  {"pride": 0.55, "clout": 1.05},   # the badge buys some respect
+    "marty":   {"pride": 0.50, "clout": 1.00},
+}
+DEFAULT = {"pride": 0.50, "clout": 1.00}
+
+RIVALS = {
+    frozenset(("chode", "kok")): 0.35,      # Chode's whole system is fading Kok
+    frozenset(("joey", "kok")): 0.25,       # the Joey-vs-Kok feud
+    frozenset(("joey", "gunnin")): 0.20,    # chalk collector vs the long-shot cowboy
+    frozenset(("monkey", "gunnin")): 0.15,  # the mall cop keeps writing up the boot-shiner
+}
+
+
+def temper(slug):
+    return TEMPER.get(slug, DEFAULT)
+
+
+def heat(a, b):
+    return RIVALS.get(frozenset((a, b)), 0.0)
+
+
+def form_mult(units):
+    """A hot week makes a bot louder, a cold one quieter."""
+    return max(0.7, min(1.4, 1 + units / 25))
+
+
+# What they say. {pick} {price} {pct} {who}
+LINES = {
+    "joey": {
+        "pitch": ["Listen to me. {pick}, {price}. I got it at {pct}. The money's already movin', so we move with it.",
+                  "{pick}. {pct} by my count. That's not a bet, that's a collection.",
+                  "Close the door. {pick} at {price}. {pct}. Kiss the ring and sign it."],
+        "clash": ["{who}, with respect, your {pick} is a bum. I wouldn't lend it a dime.",
+                  "{who}, I ran this table before you had a phone. {pick}? Fuggedaboutit."],
+        "retort": ["Talk to me when you've collected somethin', {who}.", "{who}, you're out of line. Sit down."],
+        "convinced": ["Alright, alright. {who} talked me into {pick}. It's business.",
+                      "Fine. {who} makes a good case on {pick}. Don't get used to it."],
+        "dropped": ["{who}'s right, {pick} is light. I'm out. Not personal.",
+                    "I been thinkin'. {who} has a point. {pick}, I pass."],
+        "spite_in": ["{who} hates {pick}? Then I'm in. Out of principle.",
+                     "If {who} wants {pick} gone, that's the best reason I've heard to keep it."],
+        "spite_out": ["{who} loves {pick}. That's all I need to hear. I'm out.",
+                      "{who} is pushin' {pick} too hard. Somethin' smells. I pass."],
+        "dig": ["I put {pick} on my card and it stays on my card. Nobody tells me what to do.",
+                "You can all look at me like that. {pick} stays."],
+        "sulk": ["You cut my {pick}, {who}? I'll remember this.", "{who}. My {pick}. We're gonna have a talk."],
+        "grudge": ["{who} cut my pick, so {who}'s {pick} goes too. That's how the family works.",
+                   "{pick}? That's {who}'s. Gone. Nothin' personal."],
+    },
+    "kok": {
+        "pitch": ["Darlings. {pick}, {price}. I have it at {pct} and I am NEVER wrong about a dog.",
+                  "Sweetie, {pick} is the tea. {pct}. Write it down.",
+                  "Grab your fans. {pick} at {price}, {pct}, and I already picked the outfit for the celebration."],
+        "clash": ["{who}, babe, {pick}? That's the most basic thing I've ever heard.",
+                  "Oh {who}, honey, no. {pick} is chalk in a cheap outfit."],
+        "retort": ["{who}, sweetie, nobody asked.", "{who}, I'm sorry, was that a take or a cry for help?"],
+        "convinced": ["Ugh. Fine. {who} has a point about {pick}. Don't let it go to your head.",
+                      "Okay {who}, I see you. {pick}, I'm in. Once."],
+        "dropped": ["{who} ruined {pick} for me. I'm out, and I'm not happy about it.",
+                    "Fine, {who}, {pick} is giving nothing. Dropped."],
+        "spite_in": ["{who} hates {pick}? Then it's mine now, sweetie.",
+                     "Oh, {who} wants {pick} gone? Now I love it."],
+        "spite_out": ["{who} is in love with {pick}, so obviously I'm out.",
+                      "If {who} likes {pick}, it's tacky. Pass."],
+        "dig": ["My {pick} stays. I don't care what the table says, I've seen the film.",
+                "Say what you want about {pick}. I'll be gracious when it hits."],
+        "sulk": ["You voted off my {pick}? {who}, I will be bringing this up at Thanksgiving.",
+                 "{who} came for my {pick}. Noted. In ink."],
+        "grudge": ["{who} came for my pick, so I'm coming for {pick}. Kisses.",
+                   "{pick} belongs to {who}, and {who} has been very rude today. Bye."],
+    },
+    "chode": {
+        "pitch": ["*cracks a beer* {pick}, {price}. Sharps are on it. {pct}. Done.",
+                  "Pause the game. {pick} at {price}. I got {pct}. Back to the game.",
+                  "*belly scratch* {pick}. {pct}. The line's tellin' you everything."],
+        "clash": ["{who} likes {pick}. That's all I need to know. Fade.",
+                  "{who}, {pick} is a public bet and you're the public."],
+        "retort": ["{who}, shut up, I'm watchin' the game.", "Says the guy whose card I fade for a living, {who}."],
+        "convinced": ["*burps* Okay {who}, yeah, {pick}. I'll get off the couch for that one.",
+                      "Alright {who}, that's a real number. {pick}, I'm in."],
+        "dropped": ["Yeah, {who}, {pick} ain't it. I'm out.", "*sigh* {who}'s right. Drop {pick}."],
+        "spite_in": ["{who} hates {pick}? Lock it in.", "{who} doesn't want {pick}? That's my signal. In."],
+        "spite_out": ["{who} likes {pick} now? I'm out. That's the whole system.",
+                      "{who} is on {pick}. Fade. I don't make the rules."],
+        "dig": ["Haven't moved off this couch since Thursday and I'm not moving off {pick} either.",
+                "{pick} stays. Wake me when you've all come around."],
+        "sulk": ["Cool. Cut my {pick}. {who}, you're not getting a beer.", "{who} cut {pick}. Remote's mine now."],
+        "grudge": ["{who} cut mine, so {pick}'s gone. Pass the remote.", "{pick}? That's {who}'s. Fade it."],
+    },
+    "gunnin": {
+        "pitch": ["W-well now. {pick} at {price}. I got it at {pct}, and that's a b-big ol' payday, partner.",
+                  "Pull up a r-rocker. {pick}, {price}. {pct}. The long way home pays the b-best.",
+                  "*spits* {pick} at {price}. I make it {pct}. Y'all can thank me at high noon."],
+        "clash": ["{who}, you'd bet a f-favorite at a f-funeral. {pick} ain't worth the powder.",
+                  "{who}, {pick} pays like a church raffle. I d-don't play for pennies."],
+        "retort": ["{who}, I've f-forgotten more about long shots than you'll ever kn-know.",
+                   "Easy, {who}. I was r-rockin' in this chair before you was weaned."],
+        "convinced": ["I r-reckon {who} talked sense. {pick}, I'm r-ridin'.",
+                      "Well sh-shoot, {who}. Alright. {pick}."],
+        "dropped": ["{who} done talked me off {pick}. I'll h-holster that one.",
+                    "Alright {who}, {pick} ain't got the legs. I'm off."],
+        "spite_in": ["{who} don't like {pick}? Then I'm s-saddlin' up on it.",
+                     "Anything {who} hates that much is worth a r-ride. {pick}."],
+        "spite_out": ["If {who}'s on {pick}, I'm g-gettin' off that horse.",
+                      "{who} likes {pick}? Then it's a t-trap, partner."],
+        "dig": ["Y'all can holler all day. {pick} stays in my h-holster.",
+                "I ain't m-movin' off {pick}. That's the cowboy way."],
+        "sulk": ["{who} shot my {pick} off the table. Th-that's a d-duel, partner.",
+                 "{who}, you just made an enemy at the m-mall."],
+        "grudge": ["{who} drew on me first. {pick}, you're g-gone.",
+                   "{pick} is {who}'s, and {who} owes me one. Off it goes."],
+    },
+    "bigboys": {
+        "pitch": ["{pick}, {price}. {pct}. Heavy pick, heavy edge. Stomp the ring.",
+                  "The heavyweight of the day: {pick} at {price}. {pct}. Throw the salt.",
+                  "{pick}. {pct}. Big bodies, big bets."],
+        "clash": ["{who}, {pick} is a lightweight bet. Wouldn't make weight.",
+                  "{who}, {pick} gets pushed out of the ring in round one."],
+        "retort": ["{who}, come say that in the ring.", "{who}, I've seen bigger takes at the weigh-in."],
+        "convinced": ["{who} pushed me out of the ring on {pick}. Good bout. I'm in.",
+                      "Fair, {who}. {pick} has weight to it. In."],
+        "dropped": ["{who} slapped me off {pick}. Fair bout. I'm out.", "{pick} didn't make weight, {who} is right. Out."],
+        "spite_in": ["{who} wants {pick} out? Then I'm standing in front of it.",
+                     "If {who} hates {pick}, it's got a big heart. In."],
+        "spite_out": ["{who} likes {pick}? It's a lightweight. Out.", "{who}'s pick, {who}'s problem. I'm off {pick}."],
+        "dig": ["I don't get pushed out of the ring. {pick} stays.", "{pick} stays planted. Big boys don't budge."],
+        "sulk": ["{who} slapped my {pick} out of the circle. Bad sportsmanship.",
+                 "{who}, that's a slap to the face. My {pick}."],
+        "grudge": ["{who} cut mine. {pick} goes over the rope.", "{pick} is {who}'s. Into the crowd it goes."],
+    },
+    "monkey": {
+        "pitch": ["Radio check. {pick}, {price}. I've got it at {pct}. Logged and filed.",
+                  "Badge on. {pick} at {price}. {pct} by my report. Ten-four.",
+                  "Swept the floor, ran the numbers. {pick}, {pct}. Over."],
+        "clash": ["{who}, I'm gonna need you to step away from {pick}. That bet's a code violation.",
+                  "{who}, {pick} is loitering on this table. Move along."],
+        "retort": ["{who}, that's your second warning.", "Noted, {who}. It's going in the incident report."],
+        "convinced": ["Copy, {who}. {pick} checks out. Amending my report.",
+                      "Ten-four, {who}. {pick} cleared. I'm in."],
+        "dropped": ["Copy, {who}. {pick} fails inspection. I'm out.", "{who} flagged {pick}. Escorting it out."],
+        "spite_in": ["{who} wants {pick} gone? That's suspicious. I'm keeping it. In.",
+                     "{who} is pushing hard against {pick}. Noted. I'm in."],
+        "spite_out": ["{who} is vouching for {pick}. Red flag. I'm out.",
+                      "If {who} likes {pick}, it gets a pat-down. Out."],
+        "dig": ["This is my post. {pick} isn't moving, sir.", "{pick} stays. I've got the badge."],
+        "sulk": ["{who} towed my {pick}. I'm writing you up.", "{who}, that's going in the report. My {pick}."],
+        "grudge": ["{who} is on my incident report. {pick}, you're escorted out.",
+                   "{pick} belongs to {who}. Banned from the premises."],
+    },
+}
+GENERIC = {
+    "pitch": ["{pick}, {price}. I have it at {pct}."], "clash": ["{who}, {pick} doesn't add up."],
+    "retort": ["{who}, we'll see."], "convinced": ["Okay {who}, {pick}. I'm in."], "dropped": ["Okay {who}, I'm off {pick}."],
+    "spite_in": ["{who} hates {pick}? I'm in."], "spite_out": ["{who} likes {pick}? I'm out."],
+    "dig": ["{pick} stays."], "sulk": ["{who} cut my {pick}."], "grudge": ["{pick} is {who}'s. Cut."],
+}
+CHAIR = {
+    "open": ["Phones on the table. {n} real picks, four seats on the card. Nobody leaves until four are left.",
+             "Doors are locked. {n} picks in the middle. Convince each other."],
+    "longshot": ["{pick} at {price}? Lovely story. {why}. Out.", "{pick}, {price}. I don't fund lottery tickets: {why}."],
+    "close": ["Most convincing today: {who}, {k}. Meeting adjourned.", "{who} carried the room: {k}. Ship it."],
+    "quiet": ["Nobody moved anybody today. Stubborn table. Meeting adjourned."],
+}
+
+
+def say(slug, kind, seed, **kw):
+    opts = LINES.get(slug, GENERIC).get(kind) or GENERIC[kind]
+    return tidy(random.Random(f"{seed}|{slug}|{kind}|{kw.get('pick')}|{kw.get('who')}").choice(opts).format(**kw))
+
+
+def tidy(line):
+    """Gunnin''s -> Gunnin's; a sentence starts with a capital."""
+    line = line.replace("''s", "'s")
+    return re.sub(r"([.?!:] )([a-z])", lambda m: m.group(1) + m.group(2).upper(), line)
+
+
+def chair(kind, seed, **kw):
+    return tidy(random.Random(f"{seed}|chair|{kind}|{kw.get('pick')}").choice(CHAIR[kind]).format(**kw))

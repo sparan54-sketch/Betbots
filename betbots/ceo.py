@@ -7,19 +7,24 @@ filler (`forced`: the thin-board daily-minimum plays and the house-rule picks it
 pick from outside the bot's lane) never reaches the table. If fewer than four real picks are left, his card is shorter.
 
 1. Opening statements: each bot gives its own chance for every pick (its model and its memory: Persona.evaluate).
-2. The debate, before every vote: each bot hears the table and revises. It keeps half of its opening view and takes
-   half from the others' current views (Friedkin-Johnsen opinion dynamics, so bots move toward each other without
-   losing their own judgement). A bot whose lane the bet is in (Persona.fit >= 1.15) speaks with double weight, one
-   far outside its lane (fit <= 0.6) with half. A bot "backs" a pick when its current chance beats the price's
-   break-even. The minutes record every bot that changed its mind (stopped or started backing a pick).
+2. The debate, before every vote: each bot hears the table and revises (Friedkin-Johnsen opinion dynamics with
+   personalities, see roundtable.py). It keeps a share of its opening view set by its pride (more on a pick it posted
+   itself, more again once one of its picks has been voted off) and takes the rest from the bots it listens to,
+   weighted by their clout (Joey and Kok carry the room; a hot week makes a bot louder) and their lane (Persona.fit
+   >= 1.15 doubles it, <= 0.6 halves it). Rivals don't listen to each other: a rival's view is left out, and pushes the
+   bot the other way. A bot "backs" a pick when its current chance beats the price's break-even. The minutes record
+   every mind changed and who changed it, and `floor`: what each bot said (pitches, clashes, conversions, spite,
+   digging in, sulking, grudge votes).
 3. The Chairman's longshot rule, after the first debate: a pick at +400 or longer stays only if the table's average
    chance beats its break-even by at least 15% (a +1400 needs about 7.7%, not 6.7%), and only the best such longshot
    stays. Small edges on huge prices are mostly noise, and every bot's model leans a little toward the underdog.
 4. The vote-off: every round each bot votes to cut the two picks it would risk least on, by its current chance
    (Kelly stake: the share of a bankroll its edge justifies, which doesn't blow up small edges on long prices the way
-   EV % does). The two with the most votes go (ties: the one with the lower table Kelly), debate, vote again, until
-   four are left. The last round cuts one if only one has to go.
-
+   EV % does). Pride: a bot never votes off its own pick while it has anything else to cut. Grudges: once a bot's pick
+   is voted off it blames one of the bots that cut it (a rival first, else the one that rated it lowest), and that
+   bot's picks look a little worse to it (GRUDGE). The two with the most votes go
+   (ties: the one with the lower table Kelly), debate, vote again, until four are left. The last round cuts one if
+   only one has to go.
 Every vote is explained (explain): the bot's opening chance and where the debate left it vs the price, its EV, the
 signal in its memory that moved it most, whether the bet suits its style and its record on bets like it. Stances, at the
 end of the debate: pushed for it (backs it, in its top 3), on board (backs it), hesitant (doesn't back it) or opposed
@@ -32,6 +37,7 @@ from datetime import timedelta
 
 from . import brain as B
 from . import espn
+from . import roundtable as RT
 from .odds import fmt
 
 CARD = 4
@@ -84,7 +90,10 @@ NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunn
 
 LONGSHOT = 400          # +400 or longer: the Chairman's longshot rule applies
 LONGSHOT_EDGE = 1.15    # the table's chance must beat break-even by 15%
-KEEP_OWN = 0.5          # in each debate step a bot keeps half its opening view
+OWN_PRIDE = 0.15        # a bot is prouder about a pick it posted itself
+WOUNDED = 0.10          # ...and touchier once one of its picks has been voted off
+BACKLASH = 0.30         # how hard a rival's view pushes a bot the other way (times the rivalry's heat)
+GRUDGE = 0.015          # Kelly a pick loses in the eyes of a bot whose own pick its poster helped cut
 
 
 def b_of(price):
@@ -141,14 +150,19 @@ def explain(bot, brain, row, rank, size, opening=None):
             "opening": opening if opening is not None else p, "backs": backs, "why": "; ".join(why)}
 
 
-def meeting(pool, voters, n=CARD, per_round=2):
-    """voters: {slug: (persona, brain)}. Opening statements, then rounds of debate and vote-off (see the module
-    docstring) until `n` are left. Returns (survivors with their votes, minutes dict)."""
+def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
+    """voters: {slug: (persona, brain)}; form: {slug: units over the last week} (louder when hot). Opening statements,
+    then rounds of debate and vote-off (see the module docstring) until `n` are left. Returns (survivors with their
+    votes, minutes dict). The minutes carry `floor`: what was said, in order."""
     if not pool or not voters:
         return [], {"format": "debate", "rounds": 0, "pool": len(pool), "voters": list(voters), "favorites": {},
-                    "cuts": [], "chairman": [], "changed": []}
+                    "cuts": [], "chairman": [], "changed": [], "floor": []}
+    form = form or {}
     by_key = {id_(p): p for p in pool}
     keys = list(by_key)
+    price = {k: by_key[k]["price"] for k in keys}
+    own = {k: set(by_key[k].get("backers") or []) for k in keys}
+    clout = {s: RT.temper(s)["clout"] * RT.form_mult(form.get(s, 0.0)) for s in voters}
     rows, weight, opening = {}, {}, {}
     for slug, (bot, brain) in voters.items():
         rows[slug] = {id_(r): r for r in bot.evaluate(pool, brain)}
@@ -156,22 +170,50 @@ def meeting(pool, voters, n=CARD, per_round=2):
         weight[slug] = {}
         for k in keys:
             f = bot.fit(rows[slug][k])
-            weight[slug][k] = 2.0 if f >= 1.15 else 0.5 if f <= 0.6 else 1.0
+            weight[slug][k] = (2.0 if f >= 1.15 else 0.5 if f <= 0.6 else 1.0) * clout[slug]
     view = {s: dict(opening[s]) for s in voters}
-    price = {k: by_key[k]["price"] for k in keys}
+    wounded, grudges = set(), {s: set() for s in voters}
+    floor, swayed, last_flip = [], {s: 0 for s in voters}, {}
+    nm = lambda s: NAMES.get(s, s)
 
-    def debate(alive):
+    def talk(rnd, s, kind, k=None, to=None):
+        kw = {"who": nm(to) if to else ""}
+        if k is not None:
+            kw.update(pick=by_key[k]["pick"], price=fmt(price[k]), pct=f"{view[s][k]:.0%}")
+        floor.append({"round": rnd, "bot": s, "to": to, "kind": kind, "pick": kw.get("pick"),
+                      "line": RT.say(s, kind, seed, **kw)})
+
+    def pride(s, k):
+        return min(0.9, RT.temper(s)["pride"] + (OWN_PRIDE if s in own[k] else 0) + (WOUNDED if s in wounded else 0))
+
+    def debate(alive, rnd):
         nonlocal view
-        new = {}
+        new = {s: dict(view[s]) for s in voters}
         for s in voters:
-            others = [o for o in voters if o != s]
-            new[s] = dict(view[s])
+            friends = [o for o in voters if o != s and not RT.heat(s, o)]
+            rivals = [o for o in voters if o != s and RT.heat(s, o)]
             for k in alive:
-                if not others:
-                    continue
-                w = sum(weight[o][k] for o in others)
-                table = sum(weight[o][k] * view[o][k] for o in others) / w
-                new[s][k] = KEEP_OWN * opening[s][k] + (1 - KEEP_OWN) * table
+                pr = pride(s, k)
+                w = sum(weight[o][k] for o in friends)
+                table = sum(weight[o][k] * view[o][k] for o in friends) / w if w else view[s][k]
+                pull = {o: (1 - pr) * weight[o][k] / w * (view[o][k] - view[s][k]) for o in friends} if w else {}
+                push = {r: RT.heat(s, r) * BACKLASH * (view[s][k] - view[r][k]) for r in rivals}
+                new[s][k] = min(0.99, max(0.01, pr * opening[s][k] + (1 - pr) * table + sum(push.values())))
+                be = breakeven(price[k])
+                if (view[s][k] > be) != (new[s][k] > be):
+                    up = new[s][k] > be
+                    cand = {**{o: d for o, d in pull.items()}, **{r: d for r, d in push.items()}}
+                    by = max(cand, key=lambda o: cand[o] if up else -cand[o]) if cand else None
+                    if by is None or (cand[by] > 0) != up:
+                        continue                # moved by its own opening view, nobody to credit
+                    spite = by in rivals
+                    last_flip[(s, k)] = (by, "spite" if spite else "convinced")
+                    if not spite:
+                        swayed[by] += 1
+                    new_view = view
+                    view = new                  # quote the new number
+                    talk(rnd, s, ("spite_in" if up else "spite_out") if spite else ("convinced" if up else "dropped"), k, by)
+                    view = new_view
         view = new
 
     k_of = lambda s, k: kelly(view[s][k], price[k])
@@ -179,7 +221,29 @@ def meeting(pool, voters, n=CARD, per_round=2):
     favorites = {s: by_key[max(keys, key=lambda k: kelly(opening[s][k], price[k]))]["pick"] for s in voters}
 
     alive = list(keys)
-    debate(alive)
+    floor.append({"round": 0, "bot": "ceo", "kind": "open", "line": RT.chair("open", seed, n=len(keys))})
+    for s in voters:                    # opening pitches: each bot sells its favorite
+        talk(0, s, "pitch", max(keys, key=lambda k: (kelly(opening[s][k], price[k]), k)))
+    for pair in RT.RIVALS:              # rivals go at each other over the pick they disagree on most
+        a, b = sorted(pair)
+        if a not in voters or b not in voters:
+            continue
+        split = [k for k in keys if (opening[a][k] > breakeven(price[k])) != (opening[b][k] > breakeven(price[k]))]
+        if not split:
+            continue
+        k = max(split, key=lambda k: (abs(kelly(opening[a][k], price[k]) - kelly(opening[b][k], price[k])), k))
+        fan, hater = (a, b) if opening[a][k] > breakeven(price[k]) else (b, a)
+        talk(0, hater, "clash", k, fan)
+        talk(0, fan, "retort", None, hater)
+    debate(alive, 1)
+    dug = set()
+    for s in voters:                    # pride: a bot standing by its own pick against the room
+        mine = [k for k in alive if s in own[k] and view[s][k] > breakeven(price[k])
+                and sum(view[o][k] for o in voters if o != s) / max(1, len(voters) - 1) < breakeven(price[k])]
+        if mine:
+            k = max(mine, key=lambda k: (k_of(s, k), k))
+            dug.add(s)
+            talk(1, s, "dig", k)
     # the Chairman's longshot rule
     chairman = []
     longs = [k for k in alive if price[k] >= LONGSHOT]
@@ -194,6 +258,8 @@ def meeting(pool, voters, n=CARD, per_round=2):
             why = (f"the table has it at {avg[k]:.1%}; a {fmt(price[k])} needs {need:.1%} to stay" if k not in ok else
                    f"one longshot per card, and {by_key[keep]['pick']} has the stronger case")
             chairman.append({"pick": by_key[k]["pick"], "price": price[k], "backers": by_key[k]["backers"], "why": why})
+            floor.append({"round": 1, "bot": "ceo", "kind": "longshot", "pick": by_key[k]["pick"],
+                          "line": RT.chair("longshot", seed, pick=by_key[k]["pick"], price=fmt(price[k]), why=why)})
             alive.remove(k)
 
     against = {k: [] for k in keys}          # [(round, voter)] every vote to cut it
@@ -202,21 +268,40 @@ def meeting(pool, voters, n=CARD, per_round=2):
     while len(alive) > n:
         rnd += 1
         if rnd > 1:
-            debate(alive)
+            debate(alive, rnd)
         tally = {k: [] for k in alive}
         for s in voters:
-            for k in sorted(alive, key=lambda k: (k_of(s, k), k))[:per_round]:
+            # pride: never votes off its own pick while it has anything else to cut; grudges: the picks of a bot
+            # that cut one of its own look a little worse
+            sore = lambda k: GRUDGE if grudges[s] & own[k] else 0.0
+            fair = sorted(alive, key=lambda k: (s in own[k], k_of(s, k), k))[:per_round]
+            mine = sorted(alive, key=lambda k: (s in own[k], k_of(s, k) - sore(k), k))[:per_round]
+            for k in mine:
                 tally[k].append(s)
                 against[k].append((rnd, s))
+                if k not in fair:
+                    talk(rnd, s, "grudge", k, next(g for g in sorted(grudges[s]) if g in own[k]))
         gone = sorted(alive, key=lambda k: (-len(tally[k]), table_kelly(k), k))[:min(per_round, len(alive) - n)]
         cuts.append({"round": rnd, "left": len(alive), "out": [{"pick": by_key[k]["pick"], "price": price[k],
                                                                  "backers": by_key[k]["backers"], "votes": len(tally[k]),
                                                                  "by": tally[k]} for k in gone]})
         for k in gone:
             out_at[k] = (rnd, tally[k])
+            for p in sorted(own[k] & set(voters)):
+                cutters = [v for v in tally[k] if v != p]
+                if not cutters:
+                    continue
+                blame = max(cutters, key=lambda v: (RT.heat(p, v), -k_of(v, k), v))   # a rival first, else the harshest
+                wounded.add(p)
+                grudges[p].add(blame)
+                talk(rnd, p, "sulk", k, blame)
         alive = [k for k in alive if k not in gone]
     if rnd:
-        debate(alive)                   # closing statements on the survivors
+        debate(alive, rnd + 1)          # closing statements on the survivors
+    top = max(voters, key=lambda s: (swayed[s], clout[s]))
+    floor.append({"round": rnd + 1, "bot": "ceo", "kind": "close", "line":
+                  RT.chair("close", seed, who=nm(top), k=f"{swayed[top]} mind{'s' if swayed[top] != 1 else ''} changed")
+                  if swayed[top] else RT.chair("quiet", seed)})
 
     def final_row(s, k):
         r = dict(rows[s][k], prob=round(view[s][k], 4))
@@ -229,13 +314,22 @@ def meeting(pool, voters, n=CARD, per_round=2):
         for k in keys:
             was, now = opening[s][k] > breakeven(price[k]), view[s][k] > breakeven(price[k])
             if was != now and (k in alive or k in out_at):
+                by, how = last_flip.get((s, k), (None, None))
                 changed.append({"bot": s, "pick": by_key[k]["pick"], "from": round(opening[s][k], 4),
-                                "to": round(view[s][k], 4), "now": "backs it" if now else "dropped it"})
+                                "to": round(view[s][k], 4), "now": "backs it" if now else "dropped it",
+                                "by": by, "how": how})
     out = []
     for k in sorted(alive, key=lambda k: -table_kelly(k)):
         p = by_key[k]
-        debate_ = {s: explain(voters[s][0], voters[s][1], final_row(s, k), ranks[s][k], len(pool), opening[s][k])
-                   for s in voters}
+        debate_ = {}
+        for s in voters:
+            d = explain(voters[s][0], voters[s][1], final_row(s, k), ranks[s][k], len(pool), opening[s][k])
+            by, how = last_flip.get((s, k), (None, None))
+            if by and (opening[s][k] > breakeven(price[k])) != d["backs"]:
+                d["why"] += f"; {'turned against ' + nm(by) if how == 'spite' else 'talked around by ' + nm(by)}"
+            if s in own[k]:
+                d["why"] += "; it's his own pick"
+            debate_[s] = d
         cut_votes = {s: sum(1 for _, v in against[k] if v == s) for s in voters}
         out.append(dict(p, ceo={"format": "debate", "rounds": rnd, "votes": {s: ranks[s][k] for s in voters},
                                 "backers": p["backers"], "pool": len(pool), "total": sum(ranks[s][k] for s in voters),
@@ -258,7 +352,9 @@ def meeting(pool, voters, n=CARD, per_round=2):
                          cut_why=next(c["why"] for c in chairman if c["pick"] == by_key[k]["pick"]))
             pitches.append(x)
     return out, {"format": "debate", "rounds": rnd, "pool": len(pool), "voters": list(voters), "favorites": favorites,
-                 "cuts": cuts, "chairman": chairman, "changed": changed, "pitches": pitches}
+                 "cuts": cuts, "chairman": chairman, "changed": changed, "pitches": pitches, "floor": floor,
+                 "clout": {s: round(clout[s], 2) for s in voters}, "swayed": {s: c for s, c in swayed.items() if c},
+                 "grudges": {s: sorted(g) for s, g in grudges.items() if g}}
 
 
 def summary(c):

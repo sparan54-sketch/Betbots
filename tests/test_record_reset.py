@@ -17,9 +17,10 @@ class RecordReset(unittest.TestCase):
         self.assertEqual((s["wins"], s["losses"], s["units"]), (1, 0, 1.0))
         self.assertEqual(len(new), 3)                                    # nothing is deleted
 
-    def test_gunnin_and_marty_keep_their_records(self):
+    def test_gunnin_ceo_and_marty_keep_their_records(self):
         ps = [pick("2026-12-17", "loss", -1.0), pick("2026-12-19")]
         self.assertEqual(engine.record_picks("gunnin", ps), ps)
+        self.assertEqual(engine.record_picks("ceo", ps), ps)
         self.assertEqual(engine.record_picks("marty", ps), ps)
 
     def test_save_marks_the_reset_but_keeps_picks_and_brain(self):

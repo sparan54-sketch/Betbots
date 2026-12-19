@@ -35,9 +35,9 @@ SEASON_START = "2026-12-07"
 
 # Records reset (announced Dec 18): from Dec 19, every bot's record (W-L, units, ROI) counts only picks dated on or
 # after this day. Nothing is deleted: every pick stays in the ledger and match history, and the brain (weights,
-# memory, lessons) is untouched. Gunnin' keeps his record, and Marty's frozen jail-time record stays as it was.
+# memory, lessons) is untouched. Gunnin' and Israeli CEO Bot keep their records, and Marty's frozen jail-time record stays as it was.
 RECORD_RESET = "2026-12-19"
-RESET_KEEPS_RECORD = {"gunnin", "marty"}
+RESET_KEEPS_RECORD = {"gunnin", "marty", "ceo"}
 
 
 def record_picks(slug, picks):
@@ -68,6 +68,8 @@ def save(bot, st, data_dir, now):
     st["season_start"] = SEASON_START
     if bot.slug not in RESET_KEEPS_RECORD:
         st["record_start"] = RECORD_RESET
+    else:
+        st.pop("record_start", None)
     st["summary"] = summarize(record_picks(bot.slug, st["picks"]))
     os.makedirs(data_dir, exist_ok=True)
     with open(os.path.join(data_dir, f"{bot.slug}.json"), "w") as f:

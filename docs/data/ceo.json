@@ -2940,8 +2940,8 @@
    "id": "ceo-2026-12-19-2-401919741-ML-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.822401+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -3088,7 +3088,9 @@
      ]
     ]
    },
-   "reasoning": "Nobody leaves this room until four are left. From Gunnin's card: bet365 NJ has Chicago State Cougars ML +300. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #1, Big Boys #2, Monkey #6, Kok #7, Chode #15, Joey #17. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Gunnin', Big Boys. On board: Kok. Hesitant: Monkey. Opposed: Joey, Chode. Votes to cut it: Joey (rounds 3, 4, 5, 6, 7, 8, 9); Chode (rounds 4, 5, 6, 7, 8, 9); Kok (round 9). Never enough to knock it off in 9 rounds. Let's execute."
+   "reasoning": "Nobody leaves this room until four are left. From Gunnin's card: bet365 NJ has Chicago State Cougars ML +300. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #1, Big Boys #2, Monkey #6, Kok #7, Chode #15, Joey #17. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Gunnin', Big Boys. On board: Kok. Hesitant: Monkey. Opposed: Joey, Chode. Votes to cut it: Joey (rounds 3, 4, 5, 6, 7, 8, 9); Chode (rounds 4, 5, 6, 7, 8, 9); Kok (round 9). Never enough to knock it off in 9 rounds. Let's execute.",
+   "final": "Chicago State Cougars 53, South Dakota Coyotes 71",
+   "graded_at": "2026-12-19T20:02:12.589349+00:00"
   },
   {
    "event_id": "401924958",
@@ -3467,12 +3469,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.04495,
-   "rec": 0.15922,
-   "dog": 0.06946,
-   "home": -0.11331,
+   "move": -0.04449,
+   "rec": 0.14551,
+   "dog": 0.05211,
+   "home": -0.09591,
    "over": 0.0,
-   "long": 0.03936
+   "long": 0.02205
   },
   "segments": {
    "Market: NHL player shots": {
@@ -3500,12 +3502,12 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 9,
+    "n": 10,
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": 21.563
+    "risked": 12.0,
+    "pl": 20.563
    },
    "Market: SPREAD": {
     "n": 10,
@@ -3540,12 +3542,12 @@
     "pl": 0.24
    },
    "Market: ML": {
-    "n": 6,
+    "n": 7,
     "w": 3,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 7.0,
-    "pl": 25.7
+    "risked": 8.0,
+    "pl": 24.7
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 3,
@@ -3556,12 +3558,12 @@
     "pl": 22.8
    },
    "Signal: too obvious": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": 23.8
+    "risked": 4.0,
+    "pl": 22.8
    },
    "Play: First basket": {
     "n": 1,
@@ -3604,12 +3606,12 @@
     "pl": -0.115
    },
    "Odds: dog (+200 to +399)": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": 1.66
+    "risked": 3.0,
+    "pl": 0.66
    },
    "Signal: record edge": {
     "n": 3,
@@ -3693,6 +3695,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.113 -> -0.096). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (3-4, +24.7u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Chicago State Cougars ML",
+        "price": 300,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Chicago State Cougars 53, South Dakota Coyotes 71"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1133,
+      "new": -0.0959,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0695,
+      "new": 0.0521,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0394,
+      "new": 0.0221,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1592,
+      "new": 0.1455,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": 0.66,
+      "before": 1.209,
+      "after": 1.073
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 3,
+      "pl": -2.11
+     },
+     {
+      "kind": "hot",
+      "key": "Market: ML",
+      "w": 3,
+      "l": 4,
+      "pl": 24.7
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Board minutes: Graded 2: 2-0-0, +3.90u. Trusting underdogs more now (weight -0.006 -> +0.069). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (3-3, +25.7u). Leaning in.",
@@ -4776,7 +4866,7 @@
     ]
    }
   ],
-  "graded": 17,
+  "graded": 18,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -4825,12 +4915,12 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": -0.04495,
-     "rec": 0.15922,
-     "dog": 0.06946,
-     "home": -0.11331,
+     "move": -0.04449,
+     "rec": 0.14551,
+     "dog": 0.05211,
+     "home": -0.09591,
      "over": 0.0,
-     "long": 0.03936
+     "long": 0.02205
     }
    }
   ]
@@ -7640,17 +7730,17 @@
    ]
   }
  },
- "updated": "2026-12-19T19:03:26.507538+00:00",
+ "updated": "2026-12-19T20:02:12.589349+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 7,
-  "losses": 11,
+  "losses": 12,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": 21.42,
-  "risked": 20.0,
-  "roi": 1.071,
-  "win_pct": 0.3889
+  "pending": 1,
+  "units": 20.42,
+  "risked": 21.0,
+  "roi": 0.9724,
+  "win_pct": 0.3684
  }
 }

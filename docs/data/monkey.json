@@ -1190,15 +1190,17 @@
    "id": "monkey-2026-12-19-401892961-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Lights flashing, but it's just for this pick. Score Sheet: Boston Bruins 3, New Jersey Devils 3.9, so this covers by +0.6 (60% to cover by my numbers). Logged at bet365 NJ: Boston Bruins +1.5 -146, 59.4% implied, 57.0% no-vig. Assessment: 60.0% to hit, EV +1.0% per unit. Prior incidents, no back-to-back plays: 3-6-0, -3.7u. Sizing x0.74. Back on patrol. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.25 typical margins."
+   "reasoning": "Lights flashing, but it's just for this pick. Score Sheet: Boston Bruins 3, New Jersey Devils 3.9, so this covers by +0.6 (60% to cover by my numbers). Logged at bet365 NJ: Boston Bruins +1.5 -146, 59.4% implied, 57.0% no-vig. Assessment: 60.0% to hit, EV +1.0% per unit. Prior incidents, no back-to-back plays: 3-6-0, -3.7u. Sizing x0.74. Back on patrol. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.25 typical margins.",
+   "final": "Boston Bruins 2, New Jersey Devils 5",
+   "graded_at": "2026-12-19T20:02:12.589349+00:00"
   }
  ],
  "brain": {
@@ -1213,13 +1215,13 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.01609,
-   "rec": 0.02132,
-   "dog": -0.01547,
-   "home": -0.13828,
+   "move": 0.0201,
+   "rec": 0.02419,
+   "dog": -0.01545,
+   "home": -0.10169,
    "over": 0.0,
-   "long": -0.0121,
-   "proj": 0.14738,
+   "long": -0.01209,
+   "proj": 0.13824,
    "rest": 0.06
   },
   "segments": {
@@ -1248,12 +1250,12 @@
     "pl": 0.66
    },
    "Rest: no back-to-back": {
-    "n": 10,
+    "n": 11,
     "w": 4,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 12.0,
-    "pl": -1.057
+    "risked": 13.0,
+    "pl": -2.057
    },
    "League: NFL": {
     "n": 1,
@@ -1264,20 +1266,20 @@
     "pl": 0.877
    },
    "Market: SPREAD": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 10.0,
-    "pl": -1.063
+    "risked": 11.0,
+    "pl": -2.063
    },
    "Odds: fav (-149 to -101)": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 7.0,
-    "pl": -1.305
+    "risked": 8.0,
+    "pl": -2.305
    },
    "Play: The Lock": {
     "n": 2,
@@ -1328,12 +1330,12 @@
     "pl": -1.0
    },
    "League: NHL": {
-    "n": 2,
+    "n": 3,
     "w": 2,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": 1.242
+    "risked": 3.0,
+    "pl": 0.242
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -1361,6 +1363,117 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Incident report: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.138 -> -0.102). Cold spot: Odds: fav (-149 to -101) (2-4, -2.3u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Boston Bruins +1.5",
+        "price": -146,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Boston Bruins 2, New Jersey Devils 5"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1383,
+      "new": -0.1017,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1474,
+      "new": 0.1382,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0161,
+      "new": 0.0201,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0213,
+      "new": 0.0242,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.24,
+      "before": 1.153,
+      "after": 1.026
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": -2.31,
+      "before": 0.896,
+      "after": 0.832
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -2.06,
+      "before": 0.926,
+      "after": 0.866
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 4,
+      "l": 7,
+      "p": 0,
+      "pl": -2.06,
+      "before": 0.932,
+      "after": 0.877
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 4,
+      "pl": -2.31
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Incident report: Graded 1: 1-0-0, +2.66u. Trusting underdogs more now (weight -0.059 -> -0.015).",
@@ -2077,7 +2190,7 @@
     ]
    }
   ],
-  "graded": 11,
+  "graded": 12,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -2108,13 +2221,13 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": 0.01609,
-     "rec": 0.02132,
-     "dog": -0.01547,
-     "home": -0.13828,
+     "move": 0.0201,
+     "rec": 0.02419,
+     "dog": -0.01545,
+     "home": -0.10169,
      "over": 0.0,
-     "long": -0.0121,
-     "proj": 0.14738,
+     "long": -0.01209,
+     "proj": 0.13824,
      "rest": 0.06
     }
    }
@@ -2144,18 +2257,18 @@
    ]
   }
  },
- "updated": "2026-12-19T19:03:26.507538+00:00",
+ "updated": "2026-12-19T20:02:12.589349+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 1,
-  "losses": 0,
+  "losses": 1,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 2.66,
-  "risked": 1.0,
-  "roi": 2.66,
-  "win_pct": 1.0
+  "pending": 3,
+  "units": 1.66,
+  "risked": 2.0,
+  "roi": 0.83,
+  "win_pct": 0.5
  },
  "scoresheets": {
   "2026-12-17": [

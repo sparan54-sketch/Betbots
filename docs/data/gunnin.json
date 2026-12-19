@@ -1922,15 +1922,17 @@
    "id": "gunnin-2026-12-19-401919741-ML-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "*spurs jinglin'* Here we go. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Over yonder at bet365 NJ: Chicago State Cougars ML +300. That's 25.0% implied, 24.0% once ya drain the juice. Records say Chicago State Cougars is undervalued by ~15.7%. Ol' Gunnin' makes it 29.2% to cash and +16.8% per unit. Memory: too obvious plays are 2-4-0, +10.7u (sizing x1.24). Happy trails. Money split's from Action Network."
+   "reasoning": "*spurs jinglin'* Here we go. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Over yonder at bet365 NJ: Chicago State Cougars ML +300. That's 25.0% implied, 24.0% once ya drain the juice. Records say Chicago State Cougars is undervalued by ~15.7%. Ol' Gunnin' makes it 29.2% to cash and +16.8% per unit. Memory: too obvious plays are 2-4-0, +10.7u (sizing x1.24). Happy trails. Money split's from Action Network.",
+   "final": "Chicago State Cougars 53, South Dakota Coyotes 71",
+   "graded_at": "2026-12-19T20:02:12.589349+00:00"
   },
   {
    "event_id": "401873126",
@@ -1996,6 +1998,73 @@
     "Signal: he's hot"
    ],
    "reasoning": "Dust off your b-boots for this one. Chicago Bears done won 8 straight. He's H-H-HOT, and you don't step in front of a hot streak. Regular line pays like a church raffle. The alt line pays like a cattle drive. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. BetMGM has Chicago Bears -4 +275 (26.7% implied, 25.2% no-vig). 30.1% she comes home; that's +12.9% a unit by my c-count. Campfire tally on dog (+200 to +399) plays: 4-9-0, +7.5u. Sizin' x1.47. Don't let the screen door hit ya. Streak's straight off ESPN's standings. (Alt line: +250-or-longer alternate spread.)"
+  },
+  {
+   "event_id": "401911268",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T17:00Z",
+   "matchup": "Mercyhurst Lakers @ St. Bonaventure Bonnies",
+   "market": "ML",
+   "side": "away",
+   "team": "Mercyhurst Lakers",
+   "pick": "Mercyhurst Lakers ML",
+   "line": null,
+   "open_line": null,
+   "price": 1140,
+   "open_price": 1140,
+   "implied": 0.0806,
+   "fair": 0.0783,
+   "prob": 0.0937,
+   "ev": 0.162,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.097594937626845,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.293,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911268",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
+   "read_at": "2026-12-19T05:53:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.922
+    }
+   },
+   "id": "gunnin-2026-12-19-401911268-ML-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "result": "win",
+   "pl": 11.4,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "I r-reckon it's time. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. DraftKings has Mercyhurst Lakers ML +1140 (8.1% implied, 7.8% no-vig). Records say Mercyhurst Lakers is undervalued by ~21.9%. My number: 9.4% to cash, EV +16.2% per unit. Memory: too obvious plays are 2-4-0, +10.7u (sizing x1.29). Ride or die, p-partner. Story: the favorite is 92% to win, no-vig.",
+   "final": "Mercyhurst Lakers 67, St. Bonaventure Bonnies 64",
+   "graded_at": "2026-12-19T20:02:12.589349+00:00"
   }
  ],
  "brain": {
@@ -2012,15 +2081,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.04004,
-   "rec": 0.06052,
-   "dog": 0.02144,
-   "home": -0.02345,
+   "move": 0.04048,
+   "rec": 0.10675,
+   "dog": 0.05852,
+   "home": -0.06053,
    "over": 0.0,
-   "long": 0.01137,
-   "due": 0.36375,
-   "hot": 0.29484,
-   "obvious": 0.32165,
+   "long": 0.04847,
+   "due": 0.36359,
+   "hot": 0.29486,
+   "obvious": 0.32322,
    "tennis": 0.12
   },
   "segments": {
@@ -2033,20 +2102,20 @@
     "pl": -5.0
    },
    "League: NCAAB": {
-    "n": 11,
-    "w": 2,
-    "l": 9,
+    "n": 13,
+    "w": 3,
+    "l": 10,
     "p": 0,
-    "risked": 17.5,
-    "pl": 3.7
+    "risked": 20.5,
+    "pl": 13.1
    },
    "Market: ML": {
-    "n": 16,
-    "w": 3,
-    "l": 13,
+    "n": 18,
+    "w": 4,
+    "l": 14,
     "p": 0,
-    "risked": 27.5,
-    "pl": 5.1
+    "risked": 30.5,
+    "pl": 14.5
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 4,
@@ -2057,20 +2126,20 @@
     "pl": -6.5
    },
    "Odds: dog (+200 to +399)": {
-    "n": 13,
+    "n": 14,
     "w": 4,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 27.0,
-    "pl": 7.55
+    "risked": 29.0,
+    "pl": 5.55
    },
    "Signal: too obvious": {
-    "n": 6,
-    "w": 2,
-    "l": 4,
+    "n": 8,
+    "w": 3,
+    "l": 5,
     "p": 0,
-    "risked": 10.5,
-    "pl": 10.7
+    "risked": 13.5,
+    "pl": 20.1
    },
    "League: NHL": {
     "n": 3,
@@ -2113,12 +2182,12 @@
     "pl": -2.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": 9.4
+    "risked": 5.0,
+    "pl": 20.8
    },
    "League: NBA": {
     "n": 4,
@@ -2146,6 +2215,122 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Campfire notes: Graded 2: 1-1-0, +9.40u. Trusting team records more now (weight +0.061 -> +0.107). Cold spot: Odds: longshot (+400 to +1000) (0-4, -6.5u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-3, +20.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 9.4,
+      "picks": [
+       {
+        "pick": "Chicago State Cougars ML",
+        "price": 300,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Chicago State Cougars 53, South Dakota Coyotes 71"
+       },
+       {
+        "pick": "Mercyhurst Lakers ML",
+        "price": 1140,
+        "units": 1.0,
+        "result": "win",
+        "pl": 11.4,
+        "final": "Mercyhurst Lakers 67, St. Bonaventure Bonnies 64"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0605,
+      "new": 0.1067,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0114,
+      "new": 0.0485,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0214,
+      "new": 0.0585,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0234,
+      "new": -0.0605,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 3,
+      "l": 10,
+      "p": 0,
+      "pl": 13.1,
+      "before": 1.222,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 4,
+      "l": 14,
+      "p": 0,
+      "pl": 14.5,
+      "before": 1.229,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 10,
+      "p": 0,
+      "pl": 5.55,
+      "before": 1.363,
+      "after": 1.242
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 4,
+      "pl": -6.5
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 3,
+      "pl": 20.8
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Campfire notes: Graded 4: 0-4-0, -9.00u. Trusting home teams more now (weight -0.079 -> -0.023). Cold spot: Odds: longshot (+400 to +1000) (0-4, -6.5u). Sizing it down. Hot spot: Signal: too obvious (2-4, +10.7u). Leaning in.",
@@ -2971,7 +3156,7 @@
     ]
    }
   ],
-  "graded": 21,
+  "graded": 23,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3032,20 +3217,35 @@
      "obvious": 0.32165,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-19",
+    "w": {
+     "move": 0.04048,
+     "rec": 0.10675,
+     "dog": 0.05852,
+     "home": -0.06053,
+     "over": 0.0,
+     "long": 0.04847,
+     "due": 0.36359,
+     "hot": 0.29486,
+     "obvious": 0.32322,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-19T19:03:26.507538+00:00",
+ "updated": "2026-12-19T20:02:12.589349+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 5,
-  "losses": 16,
+  "wins": 6,
+  "losses": 17,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 10.45,
-  "risked": 37.5,
-  "roi": 0.2787,
-  "win_pct": 0.2381
+  "pending": 4,
+  "units": 19.85,
+  "risked": 40.5,
+  "roi": 0.4901,
+  "win_pct": 0.2609
  }
 }

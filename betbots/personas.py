@@ -300,6 +300,15 @@ class JoeyChestnut(Persona):
                                f"Taco Tuesday. The kitchen's open and {name} is the special of the house.",
                                f"Every Tuesday somebody gets the good table. Tonight {name} sits by the window.",
                                f"Taco Tuesday special, and the family picked {name}. You don't send back the special."])
+        if r.get("alt_prop") or r.get("alt_ladder"):
+            name = r["player"].split()[-1]
+            if r.get("alt_ladder"):         # the main line an alt prop came from (tracked alongside)
+                return rnd.choice([f"{name} is one of my two favorite props today. This is the main line we climb from.",
+                                   f"Top of my prop list today: {name}. Here's where the ladder starts."])
+            return rnd.choice([f"Alt prop. {name} is one of my two favorite props today, so we climb the ladder to plus money.",
+                               f"I like {name}, so we don't take the short price. Up the ladder, two-to-one or better.",
+                               f"{name} is on my short list today. The family takes the bigger number on him.",
+                               f"Five units on {name} up the ladder. If I trust a guy, I trust him at plus money."])
         if r.get("market") == "PROP":
             name = r["player"].split()[-1]
             return rnd.choice([f"Prop of the day. Out of every player prop on the board, {name} is the one I trust most.",

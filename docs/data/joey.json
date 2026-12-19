@@ -5001,9 +5001,9 @@
    "price": 200,
    "open_price": null,
    "implied": 0.3333,
-   "fair": 0.4831,
-   "prob": 0.4811,
-   "ev": -0.0562,
+   "fair": 0.3159,
+   "prob": 0.3142,
+   "ev": -0.0574,
    "units": 5.0,
    "signal": "no strong signal",
    "bucket": "dog (+200 to +399)",
@@ -5057,7 +5057,8 @@
       "Prop odds: fav (-149 to -101)"
      ]
     },
-    "why_original": "I made some calls this morning. Prop of the day goes to Barkley. Reliable, like a good mechanic. Over at DraftKings: Saquon Barkley Over 5.5 receiving yards -104. That's 51.0% implied, 48.3% no-vig. I make it 48.1% to cash, EV -5.6% per unit. Memory: player props plays are 1-3-0, -2.4u (sizing x0.79). My door's always open. Knock first."
+    "why_original": "Grab a cannoli and listen. Top of my prop list today: Barkley. Here's where the ladder starts. Over at DraftKings: Saquon Barkley Over 5.5 receiving yards -104. That's 51.0% implied, 48.3% no-vig. I make it 48.1% to cash, EV -5.6% per unit. Memory: player props plays are 1-3-0, -2.4u (sizing x0.79). My door's always open. Knock first.",
+    "rank": 1
    },
    "player": "Saquon Barkley",
    "prop": {
@@ -5077,7 +5078,7 @@
     "Prop: NFL receiving yards",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Listen to me. Barkley. I've watched him for years. He does his job, we get paid. Over at FanDuel: Saquon Barkley Over 9.5 receiving yards +200. That's 33.3% implied, 48.3% no-vig. Bottom line: 48.1% to cash, EV -5.6% per unit. I remember every player props play: 1-3-0, -2.4u, so the size is x0.79. Go light a candle."
+   "reasoning": "Listen to me. Five units on Barkley up the ladder. If I trust a guy, I trust him at plus money. Over at FanDuel: Saquon Barkley Over 9.5 receiving yards +200. That's 33.3% implied, 31.6% no-vig. Bottom line: 31.4% to cash, EV -5.7% per unit. I remember every player props play: 1-3-0, -2.4u, so the size is x0.79. Go light a candle."
   },
   {
    "event_id": "401873125",
@@ -5095,9 +5096,9 @@
    "price": 235,
    "open_price": null,
    "implied": 0.2985,
-   "fair": 0.4979,
-   "prob": 0.4959,
-   "ev": -0.0573,
+   "fair": 0.2825,
+   "prob": 0.2809,
+   "ev": -0.059,
    "units": 5.0,
    "signal": "no strong signal",
    "bucket": "dog (+200 to +399)",
@@ -5152,7 +5153,8 @@
       "Prop odds: fav (-149 to -101)"
      ]
     },
-    "why_original": "I made some calls this morning. Prop of the day goes to Moore. Reliable, like a good mechanic. Over at DraftKings: Elijah Moore Over 11.5 receiving yards -111. That's 52.6% implied, 49.8% no-vig. I make it 49.6% to cash, EV -5.7% per unit. Memory: player props plays are 1-3-0, -2.4u (sizing x0.79). My door's always open. Knock first."
+    "why_original": "Grab a cannoli and listen. Top of my prop list today: Moore. Here's where the ladder starts. Over at DraftKings: Elijah Moore Over 11.5 receiving yards -111. That's 52.6% implied, 49.8% no-vig. I make it 49.6% to cash, EV -5.7% per unit. Memory: player props plays are 1-3-0, -2.4u (sizing x0.79). My door's always open. Knock first.",
+    "rank": 2
    },
    "player": "Elijah Moore",
    "prop": {
@@ -5172,7 +5174,7 @@
     "Prop: NFL receiving yards",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Listen to me. Moore. I've watched him for years. He does his job, we get paid. Over at DraftKings: Elijah Moore Over 24.5 receiving yards +235. That's 29.8% implied, 49.8% no-vig. Bottom line: 49.6% to cash, EV -5.7% per unit. I remember every player props play: 1-3-0, -2.4u, so the size is x0.79. Go light a candle."
+   "reasoning": "Listen to me. Five units on Moore up the ladder. If I trust a guy, I trust him at plus money. Over at DraftKings: Elijah Moore Over 24.5 receiving yards +235. That's 29.8% implied, 28.2% no-vig. Bottom line: 28.1% to cash, EV -5.9% per unit. I remember every player props play: 1-3-0, -2.4u, so the size is x0.79. Go light a candle."
   }
  ],
  "brain": {

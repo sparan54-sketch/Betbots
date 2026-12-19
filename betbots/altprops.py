@@ -83,11 +83,20 @@ ORIGINAL = ("pick", "market", "side", "line", "price", "implied", "fair", "prob"
             "source_url", "fetched_from", "read_at", "books_checked", "bucket")
 
 
-def move(row, rung, odds, why_original, segments, units):
-    """The alt prop version of a main-line prop row; the main line rides along for the shadow tracker."""
+def move(row, rung, odds, why_original, segments, units, brain=None):
+    """The alt prop version of a main-line prop row; the main line rides along for the shadow tracker.
+    The rung is rated at its own price: its implied chance with the main line's margin taken out (books post alt
+    ladders one-sided), then his model's nudge on top, so the chance and EV he quotes are for the alt line."""
+    from . import brain as B
     from .joeyprops import pick_text
     new = dict(row, forced=False, fallback=False, prop_of_day=False)
-    new[KEY] = {"original": {**{k: row.get(k) for k in ORIGINAL}, "segments": segments}, "why_original": why_original}
+    new.pop("alt_ladder", None)
+    fair = round(min(0.99, implied(rung["price"]) * row["fair"] / row["implied"]), 4) if row.get("implied") else \
+        round(implied(rung["price"]), 4)
+    prob = B.model_prob(brain, {"fair": fair, "features": row["features"]}) if brain else fair
+    new.update(fair=fair, prob=round(prob, 4), ev=round(B.ev(prob, rung["price"]), 4))
+    new[KEY] = {"original": {**{k: row.get(k) for k in ORIGINAL}, "segments": segments}, "why_original": why_original,
+                "rank": row.get("over_rank")}
     url = odds["url"]
     new.update(line=rung["point"], price=rung["price"], implied=round(implied(rung["price"]), 4), book=rung["book"],
                source_name=SOURCE, source_url=url, fetched_from=url, read_at=odds["read_at"],
@@ -145,7 +154,7 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
         k = (r["league"], odds_event(r), r["prop"]["market"])
         if k not in got:
             if spent >= budget:
-                continue
+                break                   # strictly in his order: never skip ahead to a cheaper, lower-ranked prop
             used0 = altlines.CREDITS["used"]
             try:
                 got[k] = ladder(*k)
@@ -158,11 +167,12 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
         if rung:
             chosen.append((r, rung, odds))
             players.add(r["player"])
+            r["over_rank"] = rows.index(r) + 1
     if not chosen:
         return skip("no +200 alt rung on any of his top props")
     each = round(DAILY_RISK / len(chosen), 2)
-    picks = [move(r, rung, odds, bot.reasoning(r, st["brain"], f"{bot.slug}{r['event_id']}{label}alt"),
-                  B.segment_keys(r), each) for r, rung, odds in chosen]
+    picks = [move(r, rung, odds, bot.reasoning(dict(r, alt_ladder=True), st["brain"], f"{bot.slug}{r['event_id']}{label}alt"),
+                  B.segment_keys(r), each, st["brain"]) for r, rung, odds in chosen]
     out = list(card)
     for i in sorted(game[-len(picks):], reverse=True):
         print(f"    (alt prop in place of {out[i]['pick']})")

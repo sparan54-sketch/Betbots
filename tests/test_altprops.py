@@ -61,6 +61,9 @@ class Trial(unittest.TestCase):
         self.assertEqual((cf["alt_prop"]["original"]["pick"], cf["alt_prop"]["original"]["line"]),
                          ("Coin Flip Over 20.5 points", 20.5))
         self.assertEqual(self.st["alt_prop_trial"]["started"], "2026-12-15")
+        self.assertLess(cf["prob"], 0.40)                                 # rated at +230, not at the main line
+        self.assertLess(cf["prob"], cf["alt_prop"]["original"]["prob"])
+        self.assertEqual(sorted(p["alt_prop"]["rank"] for p in alts), [1, 2])   # his two favorites, in his order
 
     def test_one_rung_gets_all_ten_units_and_none_skips_the_day(self):
         only = [r for r in LADDERS if r[1] == "Glass Man"]

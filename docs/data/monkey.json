@@ -846,15 +846,17 @@
    "id": "monkey-2026-12-19-401879203-ML-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T05:53:14.114219+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.66,
    "segments": [
     "League: EPL",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Badge on, beacon on.  Kalshi has Newcastle United ML +266 (27.3% implied, 27.2% no-vig). Opened +295; market has shifted 3.3% toward this side. Records say Newcastle United is undervalued by ~7.4%. My number: 27.9% to cash, EV +2.2% per unit. Memory: no back-to-back plays are 3-6-0, -3.7u (sizing x0.49). Ten-four."
+   "reasoning": "Badge on, beacon on.  Kalshi has Newcastle United ML +266 (27.3% implied, 27.2% no-vig). Opened +295; market has shifted 3.3% toward this side. Records say Newcastle United is undervalued by ~7.4%. My number: 27.9% to cash, EV +2.2% per unit. Memory: no back-to-back plays are 3-6-0, -3.7u (sizing x0.49). Ten-four.",
+   "final": "Newcastle United 4, Brentford 1",
+   "graded_at": "2026-12-19T19:03:26.507538+00:00"
   },
   {
    "event_id": "401910148",
@@ -1211,13 +1213,13 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.0017,
-   "rec": 0.00517,
-   "dog": -0.05879,
-   "home": -0.09515,
+   "move": 0.01609,
+   "rec": 0.02132,
+   "dog": -0.01547,
+   "home": -0.13828,
    "over": 0.0,
-   "long": -0.01211,
-   "proj": 0.14741,
+   "long": -0.0121,
+   "proj": 0.14738,
    "rest": 0.06
   },
   "segments": {
@@ -1230,28 +1232,28 @@
     "pl": -2.0
    },
    "Market: ML": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": 0.66
    },
    "Odds: dog (+200 to +399)": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": 0.66
    },
    "Rest: no back-to-back": {
-    "n": 9,
-    "w": 3,
+    "n": 10,
+    "w": 4,
     "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": -3.717
+    "risked": 12.0,
+    "pl": -1.057
    },
    "League: NFL": {
     "n": 1,
@@ -1348,9 +1350,121 @@
     "p": 0,
     "risked": 1.0,
     "pl": 0.654
+   },
+   "League: EPL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 2.66
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Incident report: Graded 1: 1-0-0, +2.66u. Trusting underdogs more now (weight -0.059 -> -0.015).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.66,
+      "picks": [
+       {
+        "pick": "Newcastle United ML",
+        "price": 266,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.66,
+        "final": "Newcastle United 4, Brentford 1"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0588,
+      "new": -0.0155,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0951,
+      "new": -0.1383,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0052,
+      "new": 0.0213,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0017,
+      "new": 0.0161,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: EPL",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.66,
+      "before": 1.0,
+      "after": 1.387
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": 0.66,
+      "before": 0.796,
+      "after": 1.073
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": 0.66,
+      "before": 0.796,
+      "after": 1.073
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -1.06,
+      "before": 0.772,
+      "after": 0.932
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Incident report: Graded 1: 1-0-0, +0.59u. Trusting home teams less now (weight -0.073 -> -0.095). Cold spot: Rest: no back-to-back (3-6, -3.7u). Sizing it down.",
@@ -1963,7 +2077,7 @@
     ]
    }
   ],
-  "graded": 10,
+  "graded": 11,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -1994,13 +2108,13 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": 0.0017,
-     "rec": 0.00517,
-     "dog": -0.05879,
-     "home": -0.09515,
+     "move": 0.01609,
+     "rec": 0.02132,
+     "dog": -0.01547,
+     "home": -0.13828,
      "over": 0.0,
-     "long": -0.01211,
-     "proj": 0.14741,
+     "long": -0.0121,
+     "proj": 0.14738,
      "rest": 0.06
     }
    }
@@ -2030,18 +2144,18 @@
    ]
   }
  },
- "updated": "2026-12-19T15:14:46.822401+00:00",
+ "updated": "2026-12-19T19:03:26.507538+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 0,
+  "wins": 1,
   "losses": 0,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "pending": 4,
+  "units": 2.66,
+  "risked": 1.0,
+  "roi": 2.66,
+  "win_pct": 1.0
  },
  "scoresheets": {
   "2026-12-17": [

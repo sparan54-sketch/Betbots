@@ -3627,15 +3627,17 @@
    "id": "kok-2026-12-19-401928018-ML-home",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.86,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Okay, hold my iced latte. Underdog energy is my whole personality. Kalshi is serving SIU Edwardsville Cougars ML at +124: 44.6% implied, 43.2% with the vig removed, sweetie. Check the standings, sweetie: SIU Edwardsville Cougars is undervalued by ~27.3%. The math says 48.2%, EV +8.1%. Numbers never lie to me, babe. Past ML looks went 11-21-0, -10.1u; we size it x0.47, darling. Screenshot this."
+   "reasoning": "Okay, hold my iced latte. Underdog energy is my whole personality. Kalshi is serving SIU Edwardsville Cougars ML at +124: 44.6% implied, 43.2% with the vig removed, sweetie. Check the standings, sweetie: SIU Edwardsville Cougars is undervalued by ~27.3%. The math says 48.2%, EV +8.1%. Numbers never lie to me, babe. Past ML looks went 11-21-0, -10.1u; we size it x0.47, darling. Screenshot this.",
+   "final": "Kent State Golden Flashes 65, SIU Edwardsville Cougars 67",
+   "graded_at": "2026-12-19T19:03:26.507538+00:00"
   },
   {
    "event_id": "401923337",
@@ -3762,12 +3764,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.45542,
-   "rec": 0.18104,
-   "dog": -0.05946,
-   "home": 0.05956,
-   "over": 0.08987,
-   "long": 0.07187
+   "move": -0.45541,
+   "rec": 0.22386,
+   "dog": -0.0282,
+   "home": 0.09049,
+   "over": 0.08986,
+   "long": 0.0719
   },
   "segments": {
    "League: NCAAB": {
@@ -3779,20 +3781,20 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 32,
-    "w": 11,
+    "n": 33,
+    "w": 12,
     "l": 21,
     "p": 0,
-    "risked": 40.5,
-    "pl": -10.08
+    "risked": 42.0,
+    "pl": -8.22
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 19,
-    "w": 7,
+    "n": 20,
+    "w": 8,
     "l": 12,
     "p": 0,
-    "risked": 21.0,
-    "pl": -0.66
+    "risked": 22.5,
+    "pl": 1.2
    },
    "Signal: fade (line moved against)": {
     "n": 11,
@@ -3819,20 +3821,20 @@
     "pl": -9.74
    },
    "Signal: record edge": {
-    "n": 32,
-    "w": 11,
+    "n": 33,
+    "w": 12,
     "l": 21,
     "p": 0,
-    "risked": 35.5,
-    "pl": -7.074
+    "risked": 37.0,
+    "pl": -5.214
    },
    "League: NCAAW": {
-    "n": 47,
-    "w": 18,
+    "n": 48,
+    "w": 19,
     "l": 29,
     "p": 0,
-    "risked": 49.0,
-    "pl": -6.346
+    "risked": 50.5,
+    "pl": -4.486
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -3932,6 +3934,107 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Dear diary: Graded 1: 1-0-0, +1.86u. Trusting team records more now (weight +0.181 -> +0.224). Cold spot: Odds: dog (+200 to +399) (2-9, -9.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.86,
+      "picks": [
+       {
+        "pick": "SIU Edwardsville Cougars ML",
+        "price": 124,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.86,
+        "final": "Kent State Golden Flashes 65, SIU Edwardsville Cougars 67"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.181,
+      "new": 0.2239,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0595,
+      "new": -0.0282,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0596,
+      "new": 0.0905,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 8,
+      "l": 12,
+      "p": 0,
+      "pl": 1.2,
+      "before": 0.969,
+      "after": 1.057
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 12,
+      "l": 21,
+      "p": 0,
+      "pl": -5.21,
+      "before": 0.788,
+      "after": 0.843
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 12,
+      "l": 21,
+      "p": 0,
+      "pl": -8.22,
+      "before": 0.736,
+      "after": 0.784
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 19,
+      "l": 29,
+      "p": 0,
+      "pl": -4.49,
+      "before": 0.847,
+      "after": 0.892
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 9,
+      "pl": -9.74
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "text": "Dear diary: Graded 2: 2-0-0, +1.82u. Trusting overs more now (weight +0.061 -> +0.090). Cold spot: Market: ML (11-21, -10.1u). Sizing it down.",
@@ -6127,7 +6230,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 56,
+  "graded": 57,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -6238,20 +6341,31 @@
      "over": 0.08987,
      "long": 0.07187
     }
+   },
+   {
+    "date": "2026-12-19",
+    "w": {
+     "move": -0.45541,
+     "rec": 0.22386,
+     "dog": -0.0282,
+     "home": 0.09049,
+     "over": 0.08986,
+     "long": 0.0719
+    }
    }
   ]
  },
- "updated": "2026-12-19T15:14:46.856916+00:00",
+ "updated": "2026-12-19T19:03:26.507538+00:00",
  "summary": {
-  "wins": 0,
+  "wins": 1,
   "losses": 0,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "pending": 4,
+  "units": 1.86,
+  "risked": 1.5,
+  "roi": 1.24,
+  "win_pct": 1.0
  },
  "preseason": [
   {

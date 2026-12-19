@@ -2738,8 +2738,8 @@
    "id": "ceo-2026-12-19-1-401928018-ML-home",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.822401+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.24,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -2858,7 +2858,9 @@
      ]
     ]
    },
-   "reasoning": "Okay, team. Let's align. From Kok's card: Kalshi has SIU Edwardsville Cougars ML +124. Every bot ranked all 21 picks on the table with its own model after the debate: Joey #2, Kok #3, Gunnin' #6, Big Boys #7, Chode #10, Monkey #16. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Joey, Kok. On board: Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Monkey (rounds 5, 6, 7, 8, 9); Gunnin' (round 9); Big Boys (round 9). Never enough to knock it off in 9 rounds. Ship it."
+   "reasoning": "Okay, team. Let's align. From Kok's card: Kalshi has SIU Edwardsville Cougars ML +124. Every bot ranked all 21 picks on the table with its own model after the debate: Joey #2, Kok #3, Gunnin' #6, Big Boys #7, Chode #10, Monkey #16. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Joey, Kok. On board: Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Monkey (rounds 5, 6, 7, 8, 9); Gunnin' (round 9); Big Boys (round 9). Never enough to knock it off in 9 rounds. Ship it.",
+   "final": "Kent State Golden Flashes 65, SIU Edwardsville Cougars 67",
+   "graded_at": "2026-12-19T19:03:26.507538+00:00"
   },
   {
    "event_id": "401919741",
@@ -3334,8 +3336,8 @@
    "id": "ceo-2026-12-19-4-401879203-ML-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T06:12:10.843387+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.66,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -3450,7 +3452,9 @@
      ]
     ]
    },
-   "reasoning": "Okay, team. Let's align. From Monkey's card: Kalshi has Newcastle United ML +266. Every bot ranked all 22 picks on the table with its own model after the debate: Monkey #6, Gunnin' #7, Chode #11, Big Boys #12, Joey #14, Kok #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 1 of 6 back it. On board: Gunnin'. Hesitant: Joey, Chode, Big Boys, Monkey. Opposed: Kok. Votes to cut it: Joey (rounds 6, 7, 8); Big Boys (rounds 7, 8); Kok (round 8). Never enough to knock it off in 8 rounds. Same time tomorrow."
+   "reasoning": "Okay, team. Let's align. From Monkey's card: Kalshi has Newcastle United ML +266. Every bot ranked all 22 picks on the table with its own model after the debate: Monkey #6, Gunnin' #7, Chode #11, Big Boys #12, Joey #14, Kok #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 1 of 6 back it. On board: Gunnin'. Hesitant: Joey, Chode, Big Boys, Monkey. Opposed: Kok. Votes to cut it: Joey (rounds 6, 7, 8); Big Boys (rounds 7, 8); Kok (round 8). Never enough to knock it off in 8 rounds. Same time tomorrow.",
+   "final": "Newcastle United 4, Brentford 1",
+   "graded_at": "2026-12-19T19:03:26.507538+00:00"
   }
  ],
  "brain": {
@@ -3463,12 +3467,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.05913,
-   "rec": 0.09801,
-   "dog": -0.0063,
-   "home": -0.10466,
+   "move": -0.04495,
+   "rec": 0.15922,
+   "dog": 0.06946,
+   "home": -0.11331,
    "over": 0.0,
-   "long": 0.03946
+   "long": 0.03936
   },
   "segments": {
    "Market: NHL player shots": {
@@ -3528,20 +3532,20 @@
     "pl": -2.113
    },
    "League: NCAAW": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": 0.24
    },
    "Market: ML": {
-    "n": 4,
-    "w": 1,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 5.0,
-    "pl": 21.8
+    "risked": 7.0,
+    "pl": 25.7
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 3,
@@ -3600,20 +3604,20 @@
     "pl": -0.115
    },
    "Odds: dog (+200 to +399)": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
-   },
-   "Signal: record edge": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
     "risked": 2.0,
-    "pl": -0.057
+    "pl": 1.66
+   },
+   "Signal: record edge": {
+    "n": 3,
+    "w": 2,
+    "l": 1,
+    "p": 0,
+    "risked": 3.0,
+    "pl": 1.183
    },
    "League: NFL": {
     "n": 1,
@@ -3640,20 +3644,20 @@
     "pl": -1.0
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
-   },
-   "Rest: no back-to-back": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
     "risked": 2.0,
-    "pl": -0.412
+    "pl": 0.24
+   },
+   "Rest: no back-to-back": {
+    "n": 3,
+    "w": 2,
+    "l": 1,
+    "p": 0,
+    "risked": 3.0,
+    "pl": 2.248
    },
    "Play: High Noon (+500 or longer)": {
     "n": 1,
@@ -3678,9 +3682,153 @@
     "p": 0,
     "risked": 1.0,
     "pl": 0.588
+   },
+   "League: EPL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 2.66
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Board minutes: Graded 2: 2-0-0, +3.90u. Trusting underdogs more now (weight -0.006 -> +0.069). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (3-3, +25.7u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 3.9,
+      "picks": [
+       {
+        "pick": "SIU Edwardsville Cougars ML",
+        "price": 124,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.24,
+        "final": "Kent State Golden Flashes 65, SIU Edwardsville Cougars 67"
+       },
+       {
+        "pick": "Newcastle United ML",
+        "price": 266,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.66,
+        "final": "Newcastle United 4, Brentford 1"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0063,
+      "new": 0.0695,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.098,
+      "new": 0.1592,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0591,
+      "new": -0.0449,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1047,
+      "new": -0.1133,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: EPL",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.66,
+      "before": 1.0,
+      "after": 1.387
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 1.66,
+      "before": 0.884,
+      "after": 1.209
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 2.25,
+      "before": 0.954,
+      "after": 1.271
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.24,
+      "before": 0.884,
+      "after": 1.028
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.24,
+      "before": 0.884,
+      "after": 1.028
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 3,
+      "pl": -2.11
+     },
+     {
+      "kind": "hot",
+      "key": "Market: ML",
+      "w": 3,
+      "l": 3,
+      "pl": 25.7
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Board minutes: Graded 1: 1-0-0, +0.59u. Trusting home teams less now (weight -0.082 -> -0.105). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (1-3, +21.8u). Leaning in.",
@@ -4628,7 +4776,7 @@
     ]
    }
   ],
-  "graded": 15,
+  "graded": 17,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -4677,12 +4825,12 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": -0.05913,
-     "rec": 0.09801,
-     "dog": -0.0063,
-     "home": -0.10466,
+     "move": -0.04495,
+     "rec": 0.15922,
+     "dog": 0.06946,
+     "home": -0.11331,
      "over": 0.0,
-     "long": 0.03946
+     "long": 0.03936
     }
    }
   ]
@@ -7492,17 +7640,17 @@
    ]
   }
  },
- "updated": "2026-12-19T15:14:46.822401+00:00",
+ "updated": "2026-12-19T19:03:26.507538+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 5,
+  "wins": 7,
   "losses": 11,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 17.52,
-  "risked": 18.0,
-  "roi": 0.9733,
-  "win_pct": 0.3125
+  "pending": 2,
+  "units": 21.42,
+  "risked": 20.0,
+  "roi": 1.071,
+  "win_pct": 0.3889
  }
 }

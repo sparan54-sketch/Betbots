@@ -3457,6 +3457,218 @@
    "reasoning": "Okay, team. Let's align. From Monkey's card: Kalshi has Newcastle United ML +266. Every bot ranked all 22 picks on the table with its own model after the debate: Monkey #6, Gunnin' #7, Chode #11, Big Boys #12, Joey #14, Kok #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 1 of 6 back it. On board: Gunnin'. Hesitant: Joey, Chode, Big Boys, Monkey. Opposed: Kok. Votes to cut it: Joey (rounds 6, 7, 8); Big Boys (rounds 7, 8); Kok (round 8). Never enough to knock it off in 8 rounds. Same time tomorrow.",
    "final": "Newcastle United 4, Brentford 1",
    "graded_at": "2026-12-19T19:03:26.507538+00:00"
+  },
+  {
+   "event_id": "401911268",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-19T17:00Z",
+   "matchup": "Mercyhurst Lakers @ St. Bonaventure Bonnies",
+   "market": "ML",
+   "side": "away",
+   "team": "Mercyhurst Lakers",
+   "pick": "Mercyhurst Lakers ML",
+   "line": null,
+   "open_line": null,
+   "price": 1140,
+   "open_price": 1140,
+   "implied": 0.0806,
+   "fair": 0.0783,
+   "prob": 0.0937,
+   "ev": 0.162,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.097594937626845,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.293,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911268",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&limit=500&groups=50",
+   "read_at": "2026-12-19T05:53:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.922
+    }
+   },
+   "id": "ceo-2026-12-19-5-401911268-ML-away",
+   "date": "2026-12-19",
+   "made_at": "2026-12-19T05:53:14.114219+00:00",
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Nobody leaves this room until the card is set. From Gunnin's card: DraftKings has Mercyhurst Lakers ML +1140. The favorite is 92% to win no-vig, and Gunnin' stood up and called it too obvious. The table priced Mercyhurst at 9.4% against 8.1% implied, +16.2% on every unit. The Chairman signed it: a moonshot with an edge is still an edge.",
+   "result": "win",
+   "pl": 11.4,
+   "ceo": {
+    "format": "debate",
+    "rounds": 9,
+    "votes": {
+     "joey": 17,
+     "kok": 7,
+     "chode": 15,
+     "gunnin": 1,
+     "bigboys": 2,
+     "monkey": 6
+    },
+    "backers": [
+     "gunnin"
+    ],
+    "pool": 21,
+    "total": 48,
+    "agree": 3,
+    "seats": 6,
+    "table_kelly": -0.0014,
+    "debate": {
+     "joey": {
+      "rank": 17,
+      "of": 21,
+      "stance": "opposed",
+      "prob": 0.203,
+      "ev": -0.1881,
+      "opening": 0.2033,
+      "backs": false,
+      "why": "20.3% to hit vs the market's 25.0%, EV -18.8%; likes the records; not his kind of bet"
+     },
+     "kok": {
+      "rank": 7,
+      "of": 21,
+      "stance": "on board",
+      "prob": 0.2731,
+      "ev": 0.0923,
+      "opening": 0.259,
+      "backs": true,
+      "why": "opened at 25.9%, came up to 27.3% after hearing the table vs the market's 25.0%, EV +9.2%; likes the records; right in his wheelhouse; his ML bets are 11-21, -10.1u"
+     },
+     "chode": {
+      "rank": 15,
+      "of": 21,
+      "stance": "opposed",
+      "prob": 0.2233,
+      "ev": -0.1067,
+      "opening": 0.1958,
+      "backs": false,
+      "why": "opened at 19.6%, came up to 22.3% after hearing the table vs the market's 25.0%, EV -10.7%; marks it down for the long price; his NCAAB bets are 3-9, -9.3u"
+     },
+     "gunnin": {
+      "rank": 1,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.2965,
+      "ev": 0.1861,
+      "opening": 0.2919,
+      "backs": true,
+      "why": "opened at 29.2%, came up to 29.6% after hearing the table vs the market's 25.0%, EV +18.6%; likes the \"too obvious\" story; right in his wheelhouse; his too obvious bets are 2-4, +10.7u; it's his own pick"
+     },
+     "bigboys": {
+      "rank": 2,
+      "of": 21,
+      "stance": "pushed for it",
+      "prob": 0.2517,
+      "ev": 0.0066,
+      "opening": 0.2305,
+      "backs": true,
+      "why": "opened at 23.1%, came up to 25.2% after hearing the table vs the market's 25.0%, EV +0.7%; marks it down for the underdog price; talked around by Gunnin'"
+     },
+     "monkey": {
+      "rank": 6,
+      "of": 21,
+      "stance": "hesitant",
+      "prob": 0.246,
+      "ev": -0.016,
+      "opening": 0.2452,
+      "backs": false,
+      "why": "opened at 24.5%, came up to 24.6% after hearing the table vs the market's 25.0%, EV -1.6%; likes home court/ice"
+     }
+    },
+    "cut_votes": {
+     "joey": 7,
+     "kok": 1,
+     "chode": 6
+    },
+    "cut_log": [
+     [
+      3,
+      "joey"
+     ],
+     [
+      4,
+      "joey"
+     ],
+     [
+      4,
+      "chode"
+     ],
+     [
+      5,
+      "joey"
+     ],
+     [
+      5,
+      "chode"
+     ],
+     [
+      6,
+      "joey"
+     ],
+     [
+      6,
+      "chode"
+     ],
+     [
+      7,
+      "joey"
+     ],
+     [
+      7,
+      "chode"
+     ],
+     [
+      8,
+      "joey"
+     ],
+     [
+      8,
+      "chode"
+     ],
+     [
+      9,
+      "joey"
+     ],
+     [
+      9,
+      "kok"
+     ],
+     [
+      9,
+      "chode"
+     ]
+    ]
+   },
+   "final": "Mercyhurst Lakers 67, St. Bonaventure Bonnies 64",
+   "graded_at": "2026-12-19T20:03:48.152894+00:00"
   }
  ],
  "brain": {
@@ -3469,12 +3681,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.04449,
-   "rec": 0.14551,
-   "dog": 0.05211,
-   "home": -0.09591,
+   "move": -0.04444,
+   "rec": 0.20477,
+   "dog": 0.1062,
+   "home": -0.14995,
    "over": 0.0,
-   "long": 0.02205
+   "long": 0.07618
   },
   "segments": {
    "Market: NHL player shots": {
@@ -3502,12 +3714,12 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 10,
-    "w": 4,
+    "n": 11,
+    "w": 5,
     "l": 6,
     "p": 0,
-    "risked": 12.0,
-    "pl": 20.563
+    "risked": 13.0,
+    "pl": 31.963
    },
    "Market: SPREAD": {
     "n": 10,
@@ -3542,28 +3754,28 @@
     "pl": 0.24
    },
    "Market: ML": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 8.0,
-    "pl": 24.7
+    "risked": 9.0,
+    "pl": 36.1
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": 22.8
+    "risked": 5.0,
+    "pl": 34.2
    },
    "Signal: too obvious": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": 22.8
+    "risked": 5.0,
+    "pl": 34.2
    },
    "Play: First basket": {
     "n": 1,
@@ -3695,6 +3907,84 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Board minutes: Graded 1: 1-0-0, +11.40u. Trusting team records more now (weight +0.146 -> +0.205). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (4-4, +36.1u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 11.4,
+      "picks": [
+       {
+        "pick": "Mercyhurst Lakers ML",
+        "price": 1140,
+        "units": 1.0,
+        "result": "win",
+        "pl": 11.4,
+        "final": "Mercyhurst Lakers 67, St. Bonaventure Bonnies 64"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1455,
+      "new": 0.2048,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0221,
+      "new": 0.0762,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0521,
+      "new": 0.1062,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0959,
+      "new": -0.1499,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 3,
+      "pl": -2.11
+     },
+     {
+      "kind": "hot",
+      "key": "Market: ML",
+      "w": 4,
+      "l": 4,
+      "pl": 36.1
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.113 -> -0.096). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (3-4, +24.7u). Leaning in.",
@@ -4866,7 +5156,7 @@
     ]
    }
   ],
-  "graded": 18,
+  "graded": 19,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -4915,12 +5205,12 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": -0.04449,
-     "rec": 0.14551,
-     "dog": 0.05211,
-     "home": -0.09591,
+     "move": -0.04444,
+     "rec": 0.20477,
+     "dog": 0.1062,
+     "home": -0.14995,
      "over": 0.0,
-     "long": 0.02205
+     "long": 0.07618
     }
    }
   ]
@@ -7730,17 +8020,17 @@
    ]
   }
  },
- "updated": "2026-12-19T20:02:12.589349+00:00",
+ "updated": "2026-12-19T20:03:48.152894+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 7,
+  "wins": 8,
   "losses": 12,
   "pushes": 0,
   "voids": 0,
   "pending": 1,
-  "units": 20.42,
-  "risked": 21.0,
-  "roi": 0.9724,
-  "win_pct": 0.3684
+  "units": 31.82,
+  "risked": 22.0,
+  "roi": 1.4464,
+  "win_pct": 0.4
  }
 }

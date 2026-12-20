@@ -480,6 +480,7 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
             card, alt_note = altprops.apply(BOTS[slug], st, card, st.pop("_prop_cands", None), now, label)
             st["_prop_note"] = " ".join(x for x in (st["_prop_note"], alt_note) if x) or None
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
+            card = altprops.spread_card(card, label)   # 10u a day across his whole card (from Dec 21, 2026)
         out[slug] = record(BOTS[slug], st, card, now, label)
         if slug == "monkey":   # his Score Sheet for the day, and every back-to-back game on the slate for the tracker
             st.setdefault("scoresheets", {})[label] = st.pop("_scores", None) or []

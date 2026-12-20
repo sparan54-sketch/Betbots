@@ -292,8 +292,10 @@ secret `ODDS_API_KEY` (without it the trial just skips each day). Rules in ODDS_
 **Joey's alt prop trial** (from Dec 19, 2026, `betbots/altprops.py`): each day his two best-ranked player prop overs
 (his own model's ranking of the main-line props he priced that day) are moved up The Odds API's alt ladder to the
 first rung at +200 or better (up to +1000), in place of his two lowest-ranked game picks, so his card size doesn't
-change. **10u a day no matter what:** 5u each, or all 10u on one when only one has a +200 rung (none: the day is
-skipped). The main prop lines are graded alongside at the same stake, never counted. Same exit rule: after 20 graded
+change (no +200 rung on any of them: the day is skipped). **From Dec 21, 2026 Joey's whole card risks 10u a day, no
+matter what:** every pick, alt props included, gets his own stake first, then the card is scaled to add up to exactly
+10u in half-unit pieces (0.5u minimum), so his sizing still shows. Through Dec 20 the two alt props split 10u between
+them (5u each) on top of his other picks. The main prop lines are graded alongside at the same stake, never counted. Same exit rule: after 20 graded
 alt props, the first time the main lines are ahead, the trial ends. Each ladder read costs 1 credit; at most 6 a day.
 
 ## Schedule (GitHub Actions)

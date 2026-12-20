@@ -2967,7 +2967,11 @@ function noticeHtml(n, b) {
 }
 function postNotice(tab) {
   const n = NOTICES[tab], below = n && document.querySelector(`#tab-${tab} .below`);
-  if (below && !below.querySelector(".notice")) below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
+  if (!below || below.querySelector(".notice")) return;
+  // on the LAN Party tab Monkey's card sits above the poster
+  const first = tab === "lan" && below.querySelector(":scope > .sumb.mk");
+  if (first) first.insertAdjacentHTML("afterend", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
+  else below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
 }
 function draw(tab) { drawTab(tab); postNotice(tab); }
 function drawTab(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }

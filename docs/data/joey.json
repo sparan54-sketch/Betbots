@@ -4,7 +4,7 @@
   "name": "Joey Chestnut Bot",
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
-  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 rung, 10u a day between them, and the main lines are tracked alongside until at least 20 have been graded.",
+  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 rung (his whole card risks 10u a day, spread by his own sizing), and the main lines are tracked alongside until at least 20 have been graded.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -8118,7 +8118,7 @@
    }
   ]
  },
- "updated": "2026-12-20T15:50:20.133037+00:00",
+ "updated": "2026-12-20T19:14:42.671694+00:00",
  "summary": {
   "wins": 4,
   "losses": 1,

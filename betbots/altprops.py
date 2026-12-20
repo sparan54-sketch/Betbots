@@ -4,8 +4,8 @@ Every day his two best-ranked player prop overs (his own model's ranking of the 
 books' alt ladders only run up, overs only) that have an alt line at +200 or better are moved up the alt ladder: the first rung from the main line that reaches +200 (the
 smallest move), same player, same stat, same side. They replace his two lowest-ranked game picks, so his card size
 doesn't change. Through Dec 20, 2026 the two alt props split DAILY_RISK units between them (5u each, or all 10u on one).
-From CARD_RISK_FROM (Dec 21, 2026) DAILY_RISK is his WHOLE card's total every day, no matter what: each pick, alt props
-included, gets his own stake first and spread_card scales the card to exactly 10u. No +200 rung on any of his props (or no key, or no credits): the day is skipped.
+From CARD_RISK_FROM (Dec 21, 2026) every alt prop is a flat ALT_UNITS (5u) and his WHOLE card risks at least DAILY_RISK
+(10u) a day, no matter what: on a day with one alt prop or none, spread_card scales his other picks up to make 10u. No +200 rung on any of his props (or no key, or no credits): the day is skipped.
 
 The main line of every alt prop rides along on the pick (`alt_prop.original`) and is graded alongside it at the same
 stake, never counted in his record. Same exit rule as the alt-line trial: after TRIAL_SIZE graded alt props, the first
@@ -25,8 +25,9 @@ MIN_PRICE = 200
 MAX_PRICE = 1000
 PICKS = 2
 DAILY_RISK = 10.0
-CARD_RISK_FROM = "2026-12-21"   # from this card on, DAILY_RISK is his whole card's total, not just the alt props'
-STEP, FLOOR = 0.5, 0.5
+CARD_RISK_FROM = "2026-12-21"   # from this card on: alt props a flat ALT_UNITS each, and his card never under DAILY_RISK
+ALT_UNITS = 5.0
+STEP = 0.5
 TRIAL_SIZE = 20
 CREDIT_BUDGET = 6
 KEY, TRIAL = "alt_prop", "alt_prop_trial"
@@ -177,10 +178,8 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
     picks = [move(r, rung, odds, bot.reasoning(dict(r, alt_ladder=True), st["brain"], f"{bot.slug}{r['event_id']}{label}alt"),
                   B.segment_keys(r), each, st["brain"]) for r, rung, odds in chosen]
     if label and label >= CARD_RISK_FROM:
-        # from then on the 10u covers his whole card (spread_card), so an alt prop starts at his own stake for it
-        graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
-        for p in picks:
-            p["units"] = bot.stake(p, p["prob"], p["ev"], p.get("seg_mult", 1.0), graded)
+        for p in picks:             # from then on every alt prop is a flat ALT_UNITS; spread_card tops the card up
+            p["units"] = ALT_UNITS
     out = list(card)
     for i in sorted(game[-len(picks):], reverse=True):
         print(f"    (alt prop in place of {out[i]['pick']})")
@@ -192,26 +191,30 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
 
 
 def spread_card(card, label, total=DAILY_RISK):
-    """From CARD_RISK_FROM on, Joey risks exactly `total` units a day across his whole card: every pick keeps his own
-    sizing relative to the others, scaled so the card adds up to `total`, in STEP-unit pieces (never under FLOOR).
-    Rounding leftovers go to the picks that lost the most to rounding, so the total is always exact."""
+    """From CARD_RISK_FROM on, Joey risks at least `total` units a day across his whole card. Alt props stay at
+    ALT_UNITS each; when the card adds up to less than `total` (one alt prop or none that day), his other picks are
+    scaled up, keeping his own sizing between them, in STEP-unit pieces, until the card is exactly `total`.
+    A card already at or over `total` (two alt props) is left as he staked it."""
     if not card or not label or label < CARD_RISK_FROM:
         return card
-    steps, floor = round(total / STEP), round(FLOOR / STEP)
-    if floor * len(card) > steps:
-        floor = 0
-    weights = [max(float(p.get("units") or 1.0), 0.01) for p in card]
-    raw = [w / sum(weights) * steps for w in weights]
-    got = [max(floor, int(r)) for r in raw]
-    order = sorted(range(len(card)), key=lambda i: raw[i] - got[i], reverse=True)
-    i = 0
+    units = [float(p.get("units") or 0) for p in card]
+    if sum(units) >= total - 1e-9:
+        return card
+    grow = [i for i, p in enumerate(card) if KEY not in p] or list(range(len(card)))
+    fixed = sum(u for i, u in enumerate(units) if i not in grow)
+    steps = round((total - fixed) / STEP)
+    w = [max(units[i], STEP) for i in grow]
+    raw = [x / sum(w) * steps for x in w]
+    got = [max(round(units[i] / STEP), int(r)) for i, r in zip(grow, raw)]   # never below his own stake
+    order = sorted(range(len(grow)), key=lambda k: raw[k] - got[k], reverse=True)
+    k = 0
     while sum(got) < steps:
-        got[order[i % len(order)]] += 1
-        i += 1
-    while sum(got) > steps:      # floors pushed it over: take back from the biggest stakes
-        j = max((k for k in range(len(got)) if got[k] > max(floor, 1)), key=lambda k: got[k] - raw[k])
-        got[j] -= 1
-    return [dict(p, units=g * STEP) for p, g in zip(card, got)]
+        got[order[k % len(order)]] += 1
+        k += 1
+    out = [dict(p) for p in card]
+    for i, g in zip(grow, got):
+        out[i]["units"] = g * STEP
+    return out
 
 
 def shadow(p):
@@ -225,7 +228,7 @@ def tracker(st, today=None):
 
 
 STYLE = (" Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 "
-         "rung (his whole card risks 10u a day, spread by his own sizing), and the main lines are tracked alongside until at least 20 have been graded.")
+         "rung at 5u each (his whole card risks at least 10u a day), and the main lines are tracked alongside until at least 20 have been graded.")
 
 
 def style(st):

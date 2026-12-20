@@ -107,18 +107,25 @@ if __name__ == "__main__":
 
 
 class SpreadCardTest(unittest.TestCase):
-    def test_whole_card_is_ten_units_from_dec_21(self):
-        from betbots.altprops import spread_card
-        card = [{"pick": c, "units": u} for c, u in zip("abcde", (2, 2, 1, 1, 1))]
-        out = spread_card(card, "2026-12-21")
+    def test_two_alt_props_stay_at_five_each(self):
+        from betbots.altprops import spread_card, KEY
+        card = [{"pick": "a", "units": 2.0}, {"pick": "b", "units": 1.0}, {"pick": "c", "units": 1.0},
+                {"pick": "x", "units": 5.0, KEY: {}}, {"pick": "y", "units": 5.0, KEY: {}}]
+        self.assertEqual(spread_card(card, "2026-12-21"), card)          # 14u: already over 10u
+
+    def test_short_card_topped_up_to_ten(self):
+        from betbots.altprops import spread_card, KEY
+        one = [{"pick": c, "units": u} for c, u in zip("abcd", (1.0, 1.0, 1.0, 1.0))] + [{"pick": "x", "units": 5.0, KEY: {}}]
+        out = spread_card(one, "2026-12-21")
         self.assertEqual(sum(p["units"] for p in out), 10.0)
-        self.assertTrue(all(p["units"] >= 0.5 and (p["units"] * 2).is_integer() for p in out))
-        self.assertGreater(out[0]["units"], out[4]["units"])      # his own sizing still shows
-        for n in (1, 3, 6, 7):
-            card = [{"pick": str(i), "units": 1 + (i % 3)} for i in range(n)]
-            self.assertEqual(sum(p["units"] for p in spread_card(card, "2026-12-25")), 10.0)
+        self.assertEqual(out[-1]["units"], 5.0)                          # the alt prop stays at 5u
+        none = [{"pick": c, "units": u} for c, u in zip("abcde", (2.0, 2.0, 1.0, 1.0, 1.0))]
+        out = spread_card(none, "2026-12-22")
+        self.assertEqual(sum(p["units"] for p in out), 10.0)
+        self.assertTrue(all((p["units"] * 2).is_integer() for p in out))
+        self.assertGreater(out[0]["units"], out[4]["units"])            # his own sizing still shows
 
     def test_earlier_cards_untouched(self):
         from betbots.altprops import spread_card
-        card = [{"pick": "a", "units": 2.0}, {"pick": "b", "units": 5.0}]
+        card = [{"pick": "a", "units": 2.0}, {"pick": "b", "units": 1.0}]
         self.assertEqual(spread_card(card, "2026-12-20"), card)

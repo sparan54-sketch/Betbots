@@ -2077,15 +2077,17 @@
    "id": "bigboys-2026-12-20-401910151-PROP-yes",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: First basket",
     "Prop: NBA first basket",
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Clear the dohyo, the big boys are here. First basket: Jordan Goodwin. Big men win the tip and big men live at the rim. 215 pounds of Goodwin. Big enough. Bovada weighs Jordan Goodwin first basket in at +1000: 9.1% implied, 7.8% after the juice cut. Weigh-in result: 7.0% to cash, -22.9% a unit. Memory: Under plays are 3-12-0, -9.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. The bigger they are, the bigger the payout. Weigh-in: Jordan Goodwin is listed at 215 lbs on the Phoenix Suns roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "Clear the dohyo, the big boys are here. First basket: Jordan Goodwin. Big men win the tip and big men live at the rim. 215 pounds of Goodwin. Big enough. Bovada weighs Jordan Goodwin first basket in at +1000: 9.1% implied, 7.8% after the juice cut. Weigh-in result: 7.0% to cash, -22.9% a unit. Memory: Under plays are 3-12-0, -9.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. The bigger they are, the bigger the payout. Weigh-in: Jordan Goodwin is listed at 215 lbs on the Phoenix Suns roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play.",
+   "final": "First basket: Cedric Coward",
+   "graded_at": "2026-12-20T23:50:47.693330+00:00"
   },
   {
    "event_id": "401873127",
@@ -2335,15 +2337,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.04577,
-   "rec": 0.04048,
-   "dog": -0.08566,
+   "move": 0.04578,
+   "rec": 0.04049,
+   "dog": -0.08977,
    "home": 0.00098,
-   "over": -0.00406,
-   "long": -0.03676,
-   "heavy": 1e-05,
-   "philly": 0.08833,
-   "russian": -0.10625
+   "over": -0.004,
+   "long": -0.04092,
+   "heavy": 0.00025,
+   "philly": 0.08834,
+   "russian": -0.106
   },
   "segments": {
    "Play: Russian hockey": {
@@ -2403,36 +2405,36 @@
     "pl": -2.0
    },
    "Play: First basket": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 5.0,
-    "pl": -5.0
+    "risked": 6.0,
+    "pl": -6.0
    },
    "Prop: NBA first basket": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 5.0,
-    "pl": -5.0
+    "risked": 6.0,
+    "pl": -6.0
    },
    "Prop side: Under": {
-    "n": 15,
+    "n": 16,
     "w": 3,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 15.5,
-    "pl": -9.779
+    "risked": 16.5,
+    "pl": -10.779
    },
    "Prop odds: longshot (+400 to +1000)": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 5.0,
-    "pl": -5.0
+    "risked": 6.0,
+    "pl": -6.0
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -2516,6 +2518,57 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting longshots less now (weight -0.037 -> -0.041). Cold spot: Prop side: Under (3-13, -10.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Jordan Goodwin first basket",
+        "price": 1000,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "First basket: Cedric Coward"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0368,
+      "new": -0.0409,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0857,
+      "new": -0.0898,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 13,
+      "pl": -10.78
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "text": "Dojo notes: Graded 3: 1-2-0, -1.07u. Trusting Russian hockey players less now (weight -0.073 -> -0.106). Cold spot: Prop side: Under (3-12, -9.8u). Sizing it down.",
@@ -3922,7 +3975,7 @@
     ]
    }
   ],
-  "graded": 29,
+  "graded": 30,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3997,15 +4050,15 @@
    {
     "date": "2026-12-20",
     "w": {
-     "move": 0.04577,
-     "rec": 0.04048,
-     "dog": -0.08566,
+     "move": 0.04578,
+     "rec": 0.04049,
+     "dog": -0.08977,
      "home": 0.00098,
-     "over": -0.00406,
-     "long": -0.03676,
-     "heavy": 1e-05,
-     "philly": 0.08833,
-     "russian": -0.10625
+     "over": -0.004,
+     "long": -0.04092,
+     "heavy": 0.00025,
+     "philly": 0.08834,
+     "russian": -0.106
     }
    }
   ]
@@ -4024,18 +4077,18 @@
    "No Philly-college grad pick today: no prop on Brandon McManus, Chris Myarick, Collin Gillespie, David Martin-Robinson and others was priced in his range."
   ]
  },
- "updated": "2026-12-20T23:20:47.822111+00:00",
+ "updated": "2026-12-20T23:50:47.693330+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 2,
-  "losses": 6,
+  "losses": 7,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": -4.17,
-  "risked": 8.0,
-  "roi": -0.5212,
-  "win_pct": 0.25
+  "pending": 1,
+  "units": -5.17,
+  "risked": 9.0,
+  "roi": -0.5744,
+  "win_pct": 0.2222
  },
  "record_start": "2026-12-19"
 }

@@ -1020,15 +1020,17 @@
    "id": "monkey-2026-12-19-401892965-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.588,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: big fav (-175 to -150)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Radio check. Copy. Here's the card. Score Sheet: St. Louis Blues 3.3, Washington Capitals 3.7, so this covers by +1.1 (68% to cover by my numbers). bet365 NJ has St. Louis Blues +1.5 -170 (63.0% implied, 60.7% no-vig). On the record: 64.2%, +1.9% per unit. File on no back-to-back plays: 3-6-0, -3.7u; sized x0.95. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.46 typical margins."
+   "reasoning": "Radio check. Copy. Here's the card. Score Sheet: St. Louis Blues 3.3, Washington Capitals 3.7, so this covers by +1.1 (68% to cover by my numbers). bet365 NJ has St. Louis Blues +1.5 -170 (63.0% implied, 60.7% no-vig). On the record: 64.2%, +1.9% per unit. File on no back-to-back plays: 3-6-0, -3.7u; sized x0.95. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.46 typical margins.",
+   "final": "St. Louis Blues 5, Washington Capitals 2",
+   "graded_at": "2026-12-20T04:35:41.690965+00:00"
   },
   {
    "event_id": "401910145",
@@ -1108,15 +1110,17 @@
    "id": "monkey-2026-12-19-401910145-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.885,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: backed rested team vs a back-to-back"
    ],
-   "reasoning": "Swept the LAN floor, filed the report, made the card. Score Sheet: Portland Trail Blazers 109.7, Charlotte Hornets 104.6, so this covers by +0.6 (52% to cover by my numbers). Back-to-back alert: Charlotte Hornets played last night. Spotted Portland Trail Blazers -4.5 -113 at bet365 NJ. 53.0% implied, 50.6% after the vig. My number: 54.3% to cash, EV +2.4% per unit. Memory: fav (-149 to -101) plays are 2-3-0, -1.3u (sizing x0.81). Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.05 typical margins. B2B tracker: second-night teams are 1-1 straight up and 0-2-0 against the spread since he started tracking."
+   "reasoning": "Swept the LAN floor, filed the report, made the card. Score Sheet: Portland Trail Blazers 109.7, Charlotte Hornets 104.6, so this covers by +0.6 (52% to cover by my numbers). Back-to-back alert: Charlotte Hornets played last night. Spotted Portland Trail Blazers -4.5 -113 at bet365 NJ. 53.0% implied, 50.6% after the vig. My number: 54.3% to cash, EV +2.4% per unit. Memory: fav (-149 to -101) plays are 2-3-0, -1.3u (sizing x0.81). Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.05 typical margins. B2B tracker: second-night teams are 1-1 straight up and 0-2-0 against the spread since he started tracking.",
+   "final": "Portland Trail Blazers 119, Charlotte Hornets 108",
+   "graded_at": "2026-12-20T04:35:41.690965+00:00"
   },
   {
    "event_id": "401892961",
@@ -1215,14 +1219,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.0201,
-   "rec": 0.02419,
-   "dog": -0.01545,
-   "home": -0.10169,
+   "move": 0.02013,
+   "rec": 0.02453,
+   "dog": -0.01541,
+   "home": -0.14995,
    "over": 0.0,
-   "long": -0.01209,
-   "proj": 0.13824,
-   "rest": 0.06
+   "long": -0.01207,
+   "proj": 0.14928,
+   "rest": 0.08731
   },
   "segments": {
    "League: NCAAW": {
@@ -1250,12 +1254,12 @@
     "pl": 0.66
    },
    "Rest: no back-to-back": {
-    "n": 11,
-    "w": 4,
+    "n": 12,
+    "w": 5,
     "l": 7,
     "p": 0,
-    "risked": 13.0,
-    "pl": -2.057
+    "risked": 14.0,
+    "pl": -1.469
    },
    "League: NFL": {
     "n": 1,
@@ -1266,20 +1270,20 @@
     "pl": 0.877
    },
    "Market: SPREAD": {
-    "n": 9,
-    "w": 4,
+    "n": 11,
+    "w": 6,
     "l": 5,
     "p": 0,
-    "risked": 11.0,
-    "pl": -2.063
+    "risked": 13.0,
+    "pl": -0.59
    },
    "Odds: fav (-149 to -101)": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 8.0,
-    "pl": -2.305
+    "risked": 9.0,
+    "pl": -1.42
    },
    "Play: The Lock": {
     "n": 2,
@@ -1290,12 +1294,12 @@
     "pl": -0.182
    },
    "League: NBA": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.182
+    "risked": 5.0,
+    "pl": 0.703
    },
    "League: NCAAB": {
     "n": 1,
@@ -1330,20 +1334,20 @@
     "pl": -1.0
    },
    "League: NHL": {
-    "n": 3,
-    "w": 2,
+    "n": 4,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.242
+    "risked": 4.0,
+    "pl": 0.83
    },
    "Odds: big fav (-175 to -150)": {
-    "n": 2,
-    "w": 2,
+    "n": 3,
+    "w": 3,
     "l": 0,
     "p": 0,
-    "risked": 2.0,
-    "pl": 1.242
+    "risked": 3.0,
+    "pl": 1.83
    },
    "Rest: back-to-back game": {
     "n": 1,
@@ -1360,9 +1364,129 @@
     "p": 0,
     "risked": 1.0,
     "pl": 2.66
+   },
+   "Rest: backed rested team vs a back-to-back": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.885
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Incident report: Graded 2: 2-0-0, +1.47u. Trusting home teams less now (weight -0.102 -> -0.150).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 1.47,
+      "picks": [
+       {
+        "pick": "St. Louis Blues +1.5",
+        "price": -170,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.59,
+        "final": "St. Louis Blues 5, Washington Capitals 2"
+       },
+       {
+        "pick": "Portland Trail Blazers -4.5",
+        "price": -113,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.89,
+        "final": "Portland Trail Blazers 119, Charlotte Hornets 108"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1017,
+      "new": -0.1499,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rest",
+      "name": "Rest edge (back-to-backs)",
+      "old": 0.06,
+      "new": 0.0873,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1382,
+      "new": 0.1493,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed rested team vs a back-to-back",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.89,
+      "before": 1.0,
+      "after": 1.115
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 6,
+      "l": 5,
+      "p": 0,
+      "pl": -0.59,
+      "before": 0.866,
+      "after": 0.963
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.7,
+      "before": 0.982,
+      "after": 1.068
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.42,
+      "before": 0.832,
+      "after": 0.897
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 3,
+      "l": 0,
+      "p": 0,
+      "pl": 1.83,
+      "before": 1.153,
+      "after": 1.216
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Incident report: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.138 -> -0.102). Cold spot: Odds: fav (-149 to -101) (2-4, -2.3u). Sizing it down.",
@@ -2190,7 +2314,7 @@
     ]
    }
   ],
-  "graded": 12,
+  "graded": 14,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -2221,14 +2345,14 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": 0.0201,
-     "rec": 0.02419,
-     "dog": -0.01545,
-     "home": -0.10169,
+     "move": 0.02013,
+     "rec": 0.02453,
+     "dog": -0.01541,
+     "home": -0.14995,
      "over": 0.0,
-     "long": -0.01209,
-     "proj": 0.13824,
-     "rest": 0.06
+     "long": -0.01207,
+     "proj": 0.14928,
+     "rest": 0.08731
     }
    }
   ]
@@ -2237,11 +2361,11 @@
   "NBA": {
    "su": [
     0,
-    0
+    3
    ],
    "ats": [
     0,
-    0,
+    3,
     0
    ]
   },
@@ -2257,18 +2381,18 @@
    ]
   }
  },
- "updated": "2026-12-19T22:55:29.815367+00:00",
+ "updated": "2026-12-20T04:35:41.690965+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 1,
+  "wins": 3,
   "losses": 1,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 1.66,
-  "risked": 2.0,
-  "roi": 0.83,
-  "win_pct": 0.5
+  "pending": 1,
+  "units": 3.13,
+  "risked": 4.0,
+  "roi": 0.7825,
+  "win_pct": 0.75
  },
  "scoresheets": {
   "2026-12-17": [
@@ -3233,7 +3357,10 @@
     "away": "Portland Trail Blazers"
    },
    "home_line": 4.5,
-   "result": null
+   "result": {
+    "home": 108,
+    "away": 119
+   }
   },
   {
    "date": "2026-12-19",
@@ -3249,7 +3376,10 @@
     "away": "Orlando Magic"
    },
    "home_line": -4.5,
-   "result": null
+   "result": {
+    "home": 99,
+    "away": 91
+   }
   },
   {
    "date": "2026-12-19",
@@ -3265,7 +3395,10 @@
     "away": "Chicago Bulls"
    },
    "home_line": -6.5,
-   "result": null
+   "result": {
+    "home": 128,
+    "away": 107
+   }
   },
   {
    "date": "2026-12-19",
@@ -3298,7 +3431,10 @@
     "away": "Montreal Canadiens"
    },
    "home_line": -1.5,
-   "result": null
+   "result": {
+    "home": 3,
+    "away": 4
+   }
   }
  ],
  "record_start": "2026-12-19"

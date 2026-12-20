@@ -3167,8 +3167,8 @@
    "id": "ceo-2026-12-19-3-401924958-ML-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.822401+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -3282,7 +3282,9 @@
      ]
     ]
    },
-   "reasoning": "Quick sync, then we ship. From Gunnin's card: bet365 NJ has LSU New Orleans Privateers ML +265. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #3, Chode #4, Big Boys #9, Monkey #10, Joey #13, Kok #16. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 2 of 6 back it. Pushed for it: Gunnin'. On board: Chode. Hesitant: Big Boys, Monkey. Opposed: Joey, Kok. Votes to cut it: Kok (rounds 6, 7, 8, 9); Joey (rounds 8, 9). Never enough to knock it off in 9 rounds. Same time tomorrow."
+   "reasoning": "Quick sync, then we ship. From Gunnin's card: bet365 NJ has LSU New Orleans Privateers ML +265. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #3, Chode #4, Big Boys #9, Monkey #10, Joey #13, Kok #16. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 2 of 6 back it. Pushed for it: Gunnin'. On board: Chode. Hesitant: Big Boys, Monkey. Opposed: Joey, Kok. Votes to cut it: Kok (rounds 6, 7, 8, 9); Joey (rounds 8, 9). Never enough to knock it off in 9 rounds. Same time tomorrow.",
+   "final": "LSU New Orleans Privateers 67, Houston Christian Huskies 91",
+   "graded_at": "2026-12-20T04:35:41.690965+00:00"
   },
   {
    "event_id": "401879203",
@@ -3681,12 +3683,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.04444,
-   "rec": 0.20477,
-   "dog": 0.1062,
-   "home": -0.14995,
+   "move": -0.04918,
+   "rec": 0.20243,
+   "dog": 0.08768,
+   "home": -0.13137,
    "over": 0.0,
-   "long": 0.07618
+   "long": 0.07609
   },
   "segments": {
    "Market: NHL player shots": {
@@ -3714,12 +3716,12 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 11,
+    "n": 12,
     "w": 5,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 13.0,
-    "pl": 31.963
+    "risked": 14.0,
+    "pl": 30.963
    },
    "Market: SPREAD": {
     "n": 10,
@@ -3754,12 +3756,12 @@
     "pl": 0.24
    },
    "Market: ML": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 9.0,
-    "pl": 36.1
+    "risked": 10.0,
+    "pl": 35.1
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 4,
@@ -3770,12 +3772,12 @@
     "pl": 34.2
    },
    "Signal: too obvious": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 5.0,
-    "pl": 34.2
+    "risked": 6.0,
+    "pl": 33.2
    },
    "Play: First basket": {
     "n": 1,
@@ -3818,12 +3820,12 @@
     "pl": -0.115
    },
    "Odds: dog (+200 to +399)": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.66
+    "risked": 4.0,
+    "pl": -0.34
    },
    "Signal: record edge": {
     "n": 3,
@@ -3907,6 +3909,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.150 -> -0.131). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (4-5, +35.1u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "LSU New Orleans Privateers ML",
+        "price": 265,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "LSU New Orleans Privateers 67, Houston Christian Huskies 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1499,
+      "new": -0.1314,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.1062,
+      "new": 0.0877,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0444,
+      "new": -0.0492,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2048,
+      "new": 0.2024,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -0.34,
+      "before": 1.073,
+      "after": 0.967
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 3,
+      "pl": -2.11
+     },
+     {
+      "kind": "hot",
+      "key": "Market: ML",
+      "w": 4,
+      "l": 5,
+      "pl": 35.1
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Board minutes: Graded 1: 1-0-0, +11.40u. Trusting team records more now (weight +0.146 -> +0.205). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (4-4, +36.1u). Leaning in.",
@@ -5156,7 +5246,7 @@
     ]
    }
   ],
-  "graded": 19,
+  "graded": 20,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5205,12 +5295,12 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": -0.04444,
-     "rec": 0.20477,
-     "dog": 0.1062,
-     "home": -0.14995,
+     "move": -0.04918,
+     "rec": 0.20243,
+     "dog": 0.08768,
+     "home": -0.13137,
      "over": 0.0,
-     "long": 0.07618
+     "long": 0.07609
     }
    }
   ]
@@ -8020,17 +8110,17 @@
    ]
   }
  },
- "updated": "2026-12-19T22:55:29.815367+00:00",
+ "updated": "2026-12-20T04:35:41.690965+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 12,
+  "losses": 13,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": 31.82,
-  "risked": 22.0,
-  "roi": 1.4464,
-  "win_pct": 0.4
+  "pending": 0,
+  "units": 30.82,
+  "risked": 23.0,
+  "roi": 1.34,
+  "win_pct": 0.381
  }
 }

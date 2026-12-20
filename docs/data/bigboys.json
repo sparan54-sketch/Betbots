@@ -1691,15 +1691,17 @@
    "id": "bigboys-2026-12-19-401910145-PROP-yes",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: First basket",
     "Prop: NBA first basket",
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Heavy news from the weigh-in. Somebody has to score first tonight. Bet on the one who takes up the most room: Diabate. 210 pounds of Diabate. Big enough. A small man can have a big game. A big man IS a big game. FanDuel has Moussa Diabate first basket +1000 (9.1% implied, 8.2% no-vig). I put it at 7.4%, which is -18.6% per unit. Record in Under plays: 3-11-0, -8.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Out of the ring, into the money. Weigh-in: Moussa Diabate is listed at 210 lbs on the Charlotte Hornets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (9 players listed, implied chances adding to 111%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "Heavy news from the weigh-in. Somebody has to score first tonight. Bet on the one who takes up the most room: Diabate. 210 pounds of Diabate. Big enough. A small man can have a big game. A big man IS a big game. FanDuel has Moussa Diabate first basket +1000 (9.1% implied, 8.2% no-vig). I put it at 7.4%, which is -18.6% per unit. Record in Under plays: 3-11-0, -8.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Out of the ring, into the money. Weigh-in: Moussa Diabate is listed at 210 lbs on the Charlotte Hornets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (9 players listed, implied chances adding to 111%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play.",
+   "final": "First basket: Ja Morant",
+   "graded_at": "2026-12-20T04:35:41.690965+00:00"
   },
   {
    "event_id": "401910148",
@@ -1838,15 +1840,17 @@
    "id": "bigboys-2026-12-19-401873126-PROP-over",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.901,
    "segments": [
     "Play: Lightest on team",
     "Prop: NFL receiving yards",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. 160 pounds? That's a snack. But he's the lightest on the Chicago Bears and the little guy gets one shot a day. You can't teach size. You can only bet on it. On DraftKings's scale: Kalif Raymond Over 28.5 receiving yards -111, 52.6% implied, 49.8% fair. Weigh-in result: 51.2% to cash, -2.6% a unit. Memory: fav (-149 to -101) plays are 4-9-0, -6.1u (sizing x0.50). Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Kalif Raymond is listed at 160 lbs on the Chicago Bears roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Chanko's on the stove and the card's on the board. 160 pounds? That's a snack. But he's the lightest on the Chicago Bears and the little guy gets one shot a day. You can't teach size. You can only bet on it. On DraftKings's scale: Kalif Raymond Over 28.5 receiving yards -111, 52.6% implied, 49.8% fair. Weigh-in result: 51.2% to cash, -2.6% a unit. Memory: fav (-149 to -101) plays are 4-9-0, -6.1u (sizing x0.50). Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Kalif Raymond is listed at 160 lbs on the Chicago Bears roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Kalif Raymond: 46 receiving yards",
+   "graded_at": "2026-12-20T04:35:41.690965+00:00"
   },
   {
    "event_id": "401892968",
@@ -1920,15 +1924,17 @@
    "id": "bigboys-2026-12-19-401892968-ML-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Big side",
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Somebody reinforce the floor. Not enough props today, so I take the big side: Lian Bichsel (237 lbs) outweighs Morgan Barron (220 lbs). Somebody said speed kills. Mass also does pretty well. Dallas Stars ML tips the scale at -142 on bet365 NJ (58.7% implied, 56.5% lean). Opened -130; market has shifted 2.1% toward this side. Records say Dallas Stars is overvalued by ~2.6%. My number: 58.6% to cash, EV -0.2% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. We like big boys. Big side: Lian Bichsel (237 lbs) vs Morgan Barron (220 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Somebody reinforce the floor. Not enough props today, so I take the big side: Lian Bichsel (237 lbs) outweighs Morgan Barron (220 lbs). Somebody said speed kills. Mass also does pretty well. Dallas Stars ML tips the scale at -142 on bet365 NJ (58.7% implied, 56.5% lean). Opened -130; market has shifted 2.1% toward this side. Records say Dallas Stars is overvalued by ~2.6%. My number: 58.6% to cash, EV -0.2% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. We like big boys. Big side: Lian Bichsel (237 lbs) vs Morgan Barron (220 lbs), heaviest on each roster (ESPN).",
+   "final": "Dallas Stars 2, Winnipeg Jets 4",
+   "graded_at": "2026-12-20T04:35:41.690965+00:00"
   }
  ],
  "brain": {
@@ -1944,15 +1950,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.05301,
-   "rec": 0.03582,
-   "dog": -0.08192,
-   "home": -0.03424,
-   "over": 0.0295,
-   "long": -0.0326,
-   "heavy": 0.05972,
-   "philly": 0.08826,
-   "russian": -0.07414
+   "move": 0.04573,
+   "rec": 0.04044,
+   "dog": -0.08606,
+   "home": 0.00098,
+   "over": 0.05925,
+   "long": -0.03692,
+   "heavy": 0.03215,
+   "philly": 0.08829,
+   "russian": -0.07351
   },
   "segments": {
    "Play: Russian hockey": {
@@ -1972,20 +1978,20 @@
     "pl": -7.872
    },
    "Prop side: Over": {
-    "n": 7,
-    "w": 1,
+    "n": 8,
+    "w": 2,
     "l": 6,
     "p": 0,
-    "risked": 7.5,
-    "pl": -5.815
+    "risked": 8.5,
+    "pl": -4.914
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 14,
-    "w": 4,
+    "n": 15,
+    "w": 5,
     "l": 10,
     "p": 0,
-    "risked": 14.5,
-    "pl": -7.094
+    "risked": 15.5,
+    "pl": -6.193
    },
    "Play: Heaviest player": {
     "n": 8,
@@ -2012,36 +2018,36 @@
     "pl": -1.0
    },
    "Play: First basket": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 5.0,
+    "pl": -5.0
    },
    "Prop: NBA first basket": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 5.0,
+    "pl": -5.0
    },
    "Prop side: Under": {
-    "n": 14,
+    "n": 15,
     "w": 3,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 14.5,
-    "pl": -8.779
+    "risked": 15.5,
+    "pl": -9.779
    },
    "Prop odds: longshot (+400 to +1000)": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 5.0,
+    "pl": -5.0
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -2068,52 +2074,52 @@
     "pl": 0.877
    },
    "Play: Big side": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 2.5,
+    "pl": -2.5
    },
    "League: NHL": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 2.5,
+    "pl": -2.5
    },
    "Market: ML": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 2.5,
+    "pl": -2.5
    },
    "Odds: fav (-149 to -101)": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 2.5,
+    "pl": -2.5
    },
    "Play: Lightest on team": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.099
+    "risked": 3.0,
+    "pl": 0.802
    },
    "Prop: NFL receiving yards": {
-    "n": 1,
-    "w": 1,
+    "n": 2,
+    "w": 2,
     "l": 0,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.901
+    "risked": 2.0,
+    "pl": 1.802
    },
    "Prop: NBA points": {
     "n": 3,
@@ -2125,6 +2131,173 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-19",
+    "text": "Dojo notes: Graded 3: 1-2-0, -1.10u. Trusting home teams more now (weight -0.034 -> +0.001). Cold spot: Prop side: Under (3-12, -9.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.1,
+      "picks": [
+       {
+        "pick": "Moussa Diabate first basket",
+        "price": 1000,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "First basket: Ja Morant"
+       },
+       {
+        "pick": "Kalif Raymond Over 28.5 receiving yards",
+        "price": -111,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.9,
+        "final": "Kalif Raymond: 46 receiving yards"
+       },
+       {
+        "pick": "Dallas Stars ML",
+        "price": -142,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Dallas Stars 2, Winnipeg Jets 4"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0342,
+      "new": 0.001,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0295,
+      "new": 0.0592,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0597,
+      "new": 0.0321,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.053,
+      "new": 0.0457,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0358,
+      "new": 0.0404,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0326,
+      "new": -0.0369,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0819,
+      "new": -0.0861,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NFL receiving yards",
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 1.8,
+      "before": 1.117,
+      "after": 1.229
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.8,
+      "before": 0.989,
+      "after": 1.089
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "before": 0.837,
+      "after": 0.759
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Big side",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "before": 0.837,
+      "after": 0.759
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "before": 0.837,
+      "after": 0.759
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 12,
+      "pl": -9.78
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting overs less now (weight +0.058 -> +0.029). Cold spot: Prop side: Under (3-11, -8.8u). Sizing it down.",
@@ -3166,7 +3339,7 @@
     ]
    }
   ],
-  "graded": 22,
+  "graded": 25,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3227,15 +3400,15 @@
    {
     "date": "2026-12-19",
     "w": {
-     "move": 0.05301,
-     "rec": 0.03582,
-     "dog": -0.08192,
-     "home": -0.03424,
-     "over": 0.0295,
-     "long": -0.0326,
-     "heavy": 0.05972,
-     "philly": 0.08826,
-     "russian": -0.07414
+     "move": 0.04573,
+     "rec": 0.04044,
+     "dog": -0.08606,
+     "home": 0.00098,
+     "over": 0.05925,
+     "long": -0.03692,
+     "heavy": 0.03215,
+     "philly": 0.08829,
+     "russian": -0.07351
     }
    }
   ]
@@ -3251,18 +3424,18 @@
    "No Philly-college grad pick today: no prop on Cam Whitmore, Christian Benford, Dion Dawkins, Sam Franklin Jr. was priced in his range."
   ]
  },
- "updated": "2026-12-19T22:55:29.815367+00:00",
+ "updated": "2026-12-20T04:35:41.690965+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 0,
-  "losses": 1,
+  "wins": 1,
+  "losses": 3,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -1.0,
-  "risked": 1.0,
-  "roi": -1.0,
-  "win_pct": 0.0
+  "pending": 1,
+  "units": -2.1,
+  "risked": 4.0,
+  "roi": -0.525,
+  "win_pct": 0.25
  },
  "record_start": "2026-12-19"
 }

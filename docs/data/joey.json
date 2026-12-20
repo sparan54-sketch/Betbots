@@ -4,7 +4,7 @@
   "name": "Joey Chestnut Bot",
   "nickname": "The Don",
   "tagline": "Former boss of the family. Follows the money, collects on favorites, never chases.",
-  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 rung (his whole card risks 10u a day, spread by his own sizing), and the main lines are tracked alongside until at least 20 have been graded.",
+  "style": "Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his favorite player prop on a Mexican or Spanish-speaking player. Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 rung, up to 5u each by his own read of how they've done (his whole card risks at least 10u a day), and the main lines are tracked alongside until at least 20 have been graded.",
   "disclaimer": "Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people and not affiliated with anyone sharing the name. Picks are for entertainment."
  },
  "picks": [
@@ -5472,8 +5472,8 @@
       "Prop: NFL rushing yards",
       "Prop odds: fav (-149 to -101)"
      ],
-     "result": "void",
-     "pl": 0.0
+     "result": "loss",
+     "pl": -5.0
     },
     "why_original": "I had my guy run this one twice. Top of my prop list today: Richardson. Here's where the ladder starts. Over at DraftKings: Anthony Richardson Over 48.5 rushing yards -110. That's 52.4% implied, 49.6% no-vig. The family's number: 49.4% to cash, -5.7% per unit in expectation. The books on player props plays: 3-4-0, -2.2u (sizing x0.85). My door's always open. Knock first.",
     "rank": 2
@@ -5489,16 +5489,16 @@
    "id": "joey-2026-12-20-401873131-PROP-over-alt-anthonyrichardson",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": "void",
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -5.0,
    "segments": [
     "Market: player props",
     "Prop: NFL rushing yards",
     "Prop odds: dog (+200 to +399)"
    ],
    "reasoning": "Pull up a chair. Not that one. Richardson is on my short list today. The family takes the bigger number on him. The number at DraftKings: Anthony Richardson Over 69.5 rushing yards +274, 26.7% implied, 25.3% fair. We got it 25.2% to hit, which works out to -5.9% on every unit. Family history on player props plays: 3-4-0, -2.2u (sizing x0.85). Respect the number.",
-   "final": "Anthony Richardson did not play (void)",
-   "graded_at": "2026-12-20T23:20:47.822111+00:00"
+   "final": "Anthony Richardson: 46 rushing yards",
+   "graded_at": "2026-12-20T23:56:56.567408+00:00"
   }
  ],
  "brain": {
@@ -5648,12 +5648,12 @@
     "pl": 0.389
    },
    "Market: player props": {
-    "n": 9,
+    "n": 10,
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 21.0,
-    "pl": 1.398
+    "risked": 26.0,
+    "pl": -3.602
    },
    "Prop: NHL shots": {
     "n": 3,
@@ -5704,23 +5704,81 @@
     "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 16.0,
-    "pl": 3.217
+    "risked": 21.0,
+    "pl": -1.783
    },
    "Prop: NFL rushing yards": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 5.0,
-    "pl": 4.587
+    "risked": 10.0,
+    "pl": -0.413
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Note to the family: Graded 1: 0-1-0, -5.00u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (8-3, +5.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -5.0,
+      "picks": [
+       {
+        "pick": "Anthony Richardson Over 69.5 rushing yards",
+        "price": 274,
+        "units": 5.0,
+        "result": "loss",
+        "pl": -5.0,
+        "final": "Anthony Richardson: 46 rushing yards"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NFL rushing yards",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.41,
+      "before": 1.419,
+      "after": 0.97
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -3.6,
+      "before": 1.07,
+      "after": 0.859
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 8,
+      "l": 3,
+      "pl": 5.51
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "text": "Note to the family: Graded 3: 2-1-0, +16.12u. Trusting team records more now (weight +0.451 -> +0.484). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (8-3, +5.5u). Leaning in.",
@@ -8283,17 +8341,17 @@
    }
   ]
  },
- "updated": "2026-12-20T23:50:47.693330+00:00",
+ "updated": "2026-12-20T23:56:56.567408+00:00",
  "summary": {
   "wins": 6,
-  "losses": 2,
+  "losses": 3,
   "pushes": 0,
-  "voids": 1,
+  "voids": 0,
   "pending": 1,
-  "units": 25.47,
-  "risked": 22.0,
-  "roi": 1.1577,
-  "win_pct": 0.75
+  "units": 20.47,
+  "risked": 27.0,
+  "roi": 0.7581,
+  "win_pct": 0.6667
  },
  "preseason": [
   {
@@ -8896,18 +8954,18 @@
   "target": 20,
   "skipped": [],
   "started": "2026-12-19",
-  "graded": 3,
+  "graded": 4,
   "alt": {
    "w": 2,
-   "l": 1,
+   "l": 2,
    "p": 0,
-   "units": 21.25
+   "units": 16.25
   },
   "original": {
    "w": 2,
-   "l": 1,
+   "l": 2,
    "p": 0,
-   "units": 4.217
+   "units": -0.783
   },
   "series": [
    {
@@ -8923,10 +8981,16 @@
     "original": -0.37
    },
    {
+    "id": "joey-2026-12-20-401873131-PROP-over-alt-anthonyrichardson",
+    "date": "2026-12-20",
+    "alt": 1.0,
+    "original": -5.37
+   },
+   {
     "id": "joey-2026-12-20-401873131-PROP-over-alt-sethmcgowan",
     "date": "2026-12-20",
-    "alt": 21.25,
-    "original": 4.217
+    "alt": 16.25,
+    "original": -0.783
    }
   ],
   "pending": 0

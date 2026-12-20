@@ -54,8 +54,22 @@ def norm_name(s):
     return " ".join("".join(ch if ch.isalnum() else " " for ch in s).split())
 
 
+SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
+
+
+def bare_name(s):
+    """norm_name without a generational suffix: ESPN writes "Anthony Richardson Sr.", the books "Anthony Richardson"."""
+    parts = norm_name(s).split()
+    while len(parts) > 2 and parts[-1] in SUFFIXES:
+        parts.pop()
+    return " ".join(parts)
+
+
 def same_player(a, b):
-    a, b = norm_name(a), norm_name(b)
+    sa, sb = norm_name(a).split()[-1:], norm_name(b).split()[-1:]
+    if sa and sb and sa[0] in SUFFIXES and sb[0] in SUFFIXES and sa != sb:
+        return False            # "Jr." and "Sr." are two different players
+    a, b = bare_name(a), bare_name(b)
     if not a or not b:
         return False
     if a == b:

@@ -129,3 +129,23 @@ class SpreadCardTest(unittest.TestCase):
         from betbots.altprops import spread_card
         card = [{"pick": "a", "units": 2.0}, {"pick": "b", "units": 1.0}]
         self.assertEqual(spread_card(card, "2026-12-20"), card)
+
+
+class AltUnitsTest(unittest.TestCase):
+    def _st(self, results, orig=0.0):
+        from betbots.altprops import KEY, TRIAL
+        picks = [{KEY: {"original": {}}, "units": 5.0, "result": r, "pl": 10.0 if r == "win" else -5.0} for r in results]
+        alt = sum(p["pl"] for p in picks)
+        return {"picks": picks, TRIAL: {"alt": {"units": alt}, "original": {"units": orig}}}
+
+    def test_holds_at_five_until_he_has_a_read(self):
+        from betbots.altprops import alt_units
+        self.assertEqual(alt_units(self._st(["loss"] * 4))[0], 5.0)
+
+    def test_learning_moves_the_stake(self):
+        from betbots.altprops import alt_units
+        self.assertEqual(alt_units(self._st(["win", "win", "loss", "loss", "loss"]))[0], 5.0)    # +20% ROI
+        self.assertEqual(alt_units(self._st(["win"] + ["loss"] * 5, orig=-99))[0], 2.0)          # -33% ROI
+        self.assertEqual(alt_units(self._st(["win"] + ["loss"] * 5))[0], 1.0)                    # and main lines ahead
+        self.assertEqual(alt_units(self._st(["loss"] * 6, orig=-99))[0], 1.0)
+        self.assertEqual(alt_units(self._st(["win", "win", "loss", "loss", "loss"], orig=99))[0], 4.0)  # main lines ahead

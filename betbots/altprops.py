@@ -4,8 +4,9 @@ Every day his two best-ranked player prop overs (his own model's ranking of the 
 books' alt ladders only run up, overs only) that have an alt line at +200 or better are moved up the alt ladder: the first rung from the main line that reaches +200 (the
 smallest move), same player, same stat, same side. They replace his two lowest-ranked game picks, so his card size
 doesn't change. Through Dec 20, 2026 the two alt props split DAILY_RISK units between them (5u each, or all 10u on one).
-From CARD_RISK_FROM (Dec 21, 2026) every alt prop is a flat ALT_UNITS (5u) and his WHOLE card risks at least DAILY_RISK
-(10u) a day, no matter what: on a day with one alt prop or none, spread_card scales his other picks up to make 10u. No +200 rung on any of his props (or no key, or no credits): the day is skipped.
+From CARD_RISK_FROM (Dec 21, 2026) Joey sizes each alt prop himself from his alt prop record (alt_units: 5u until he
+has a read, then 1-5u by how they've done), and his WHOLE card risks at least DAILY_RISK (10u) a day, no matter what:
+when the card comes up short, spread_card scales his other picks up to make 10u. No +200 rung on any of his props (or no key, or no credits): the day is skipped.
 
 The main line of every alt prop rides along on the pick (`alt_prop.original`) and is graded alongside it at the same
 stake, never counted in his record. Same exit rule as the alt-line trial: after TRIAL_SIZE graded alt props, the first
@@ -26,7 +27,8 @@ MAX_PRICE = 1000
 PICKS = 2
 DAILY_RISK = 10.0
 CARD_RISK_FROM = "2026-12-21"   # from this card on: alt props a flat ALT_UNITS each, and his card never under DAILY_RISK
-ALT_UNITS = 5.0
+ALT_UNITS = 5.0                 # the most he puts on one alt prop
+LEARN_AFTER = 5                 # graded alt props before his record moves his stake off ALT_UNITS
 STEP = 0.5
 TRIAL_SIZE = 20
 CREDIT_BUDGET = 6
@@ -178,8 +180,10 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
     picks = [move(r, rung, odds, bot.reasoning(dict(r, alt_ladder=True), st["brain"], f"{bot.slug}{r['event_id']}{label}alt"),
                   B.segment_keys(r), each, st["brain"]) for r, rung, odds in chosen]
     if label and label >= CARD_RISK_FROM:
-        for p in picks:             # from then on every alt prop is a flat ALT_UNITS; spread_card tops the card up
-            p["units"] = ALT_UNITS
+        units, why = alt_units(st)  # from then on Joey sizes alt props from his own alt prop record (up to 5u)
+        for p in picks:
+            p["units"] = units
+            p[KEY]["stake_why"] = why
     out = list(card)
     for i in sorted(game[-len(picks):], reverse=True):
         print(f"    (alt prop in place of {out[i]['pick']})")
@@ -188,6 +192,26 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
         print(f"  Alt prop: {p['pick']} {p['price']:+d} {p['units']:g}u (from {p[KEY]['original']['pick']} "
               f"{p[KEY]['original']['price']:+d})")
     return out + picks, None
+
+
+def alt_units(st):
+    """Joey's stake on each alt prop, his own call from what his alt props have done (from CARD_RISK_FROM on).
+    Until LEARN_AFTER have been graded he keeps them at ALT_UNITS (5u). After that the stake follows their ROI
+    (units won per unit risked): +10% or better 5u, break-even or better 4u, down to -25% 3u, down to -50% 2u,
+    worse 1u; and 1u less (never under 1u) while the main lines he moved off are doing better than the alts.
+    Returns (units, why)."""
+    done = [p for p in st.get("picks", []) if p.get(KEY) and p.get("result") in ("win", "loss")]
+    t = st.get(TRIAL) or {}
+    if len(done) < LEARN_AFTER:
+        return ALT_UNITS, f"{len(done)} of {LEARN_AFTER} alt props graded: holding at {ALT_UNITS:g}u until he has a read"
+    risked = sum(p["units"] for p in done)
+    roi = sum(p["pl"] for p in done) / risked if risked else 0.0
+    u = 5.0 if roi >= 0.10 else 4.0 if roi >= 0 else 3.0 if roi >= -0.25 else 2.0 if roi >= -0.5 else 1.0
+    behind = (t.get("original") or {}).get("units", 0) > (t.get("alt") or {}).get("units", 0)
+    if behind:
+        u = max(1.0, u - 1)
+    why = f"alt props {roi * 100:+.0f}% ROI over {len(done)} graded" + ("; main lines doing better" if behind else "")
+    return min(u, ALT_UNITS), f"{why}: {min(u, ALT_UNITS):g}u each"
 
 
 def spread_card(card, label, total=DAILY_RISK):
@@ -228,7 +252,7 @@ def tracker(st, today=None):
 
 
 STYLE = (" Alt prop trial: each day his two best-ranked player prop overs are moved up the alt ladder to the first +200 "
-         "rung at 5u each (his whole card risks at least 10u a day), and the main lines are tracked alongside until at least 20 have been graded.")
+         "rung, up to 5u each by his own read of how they've done (his whole card risks at least 10u a day), and the main lines are tracked alongside until at least 20 have been graded.")
 
 
 def style(st):

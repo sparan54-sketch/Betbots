@@ -937,8 +937,8 @@
    "id": "monkey-2026-12-19-401910148-SPREAD-away",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.679,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -946,7 +946,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: backed the back-to-back team"
    ],
-   "reasoning": "Ten-four, here's the play. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Los Angeles Lakers 116.5, Denver Nuggets 116, so this covers by +6 (69% to cover by my numbers). Los Angeles Lakers on the second night of a back-to-back. Tired legs, logged. I don't need a gun. I've got a spreadsheet and a scooter. Logged at bet365 NJ: Los Angeles Lakers +5.5 -112, 52.8% implied, 50.4% no-vig. Opened +2.5 -110; market has shifted 8.4% away from this side. Records say Los Angeles Lakers is undervalued by ~16.2%. Assessment: 53.1% to hit, EV +0.5% per unit. Prior incidents, fav (-149 to -101) plays: 2-3-0, -1.3u. Sizing x0.81. No loitering by the sportsbook. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.50 typical margins. B2B tracker: second-night teams are 1-1 straight up and 0-2-0 against the spread since he started tracking."
+   "reasoning": "Ten-four, here's the play. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Los Angeles Lakers 116.5, Denver Nuggets 116, so this covers by +6 (69% to cover by my numbers). Los Angeles Lakers on the second night of a back-to-back. Tired legs, logged. I don't need a gun. I've got a spreadsheet and a scooter. Logged at bet365 NJ: Los Angeles Lakers +5.5 -112, 52.8% implied, 50.4% no-vig. Opened +2.5 -110; market has shifted 8.4% away from this side. Records say Los Angeles Lakers is undervalued by ~16.2%. Assessment: 53.1% to hit, EV +0.5% per unit. Prior incidents, fav (-149 to -101) plays: 2-3-0, -1.3u. Sizing x0.81. No loitering by the sportsbook. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.50 typical margins. B2B tracker: second-night teams are 1-1 straight up and 0-2-0 against the spread since he started tracking.",
+   "final": "Los Angeles Lakers 114, Denver Nuggets 106",
+   "graded_at": "2026-12-20T15:50:19.747878+00:00"
   },
   {
    "event_id": "401892965",
@@ -1205,6 +1207,413 @@
    "reasoning": "Lights flashing, but it's just for this pick. Score Sheet: Boston Bruins 3, New Jersey Devils 3.9, so this covers by +0.6 (60% to cover by my numbers). Logged at bet365 NJ: Boston Bruins +1.5 -146, 59.4% implied, 57.0% no-vig. Assessment: 60.0% to hit, EV +1.0% per unit. Prior incidents, no back-to-back plays: 3-6-0, -3.7u. Sizing x0.74. Back on patrol. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.25 typical margins.",
    "final": "Boston Bruins 2, New Jersey Devils 5",
    "graded_at": "2026-12-19T20:02:12.589349+00:00"
+  },
+  {
+   "event_id": "401873132",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "Jacksonville Jaguars @ Houston Texans",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Jacksonville Jaguars",
+   "pick": "Jacksonville Jaguars +3.5",
+   "line": 3.5,
+   "open_line": 3.0,
+   "price": -103,
+   "open_price": -110,
+   "implied": 0.5074,
+   "fair": 0.4848,
+   "prob": 0.5425,
+   "ev": 0.0692,
+   "units": 3.0,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.15,
+    "rec": 0.6755623874151305,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -1.3,
+    "rest": 0.0,
+    "proj": 0.5926
+   },
+   "forced": false,
+   "seg_mult": 1.247,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-20T15:50:29+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "public": {
+    "tickets": 61,
+    "money": 50,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-20T15:50:29+00:00",
+    "other": {
+     "tickets": 39,
+     "money": 50
+    }
+   },
+   "projection": {
+    "home": 19.9,
+    "away": 24.4,
+    "z": 0.593,
+    "cover": 8.0,
+    "cover_prob": 0.723,
+    "lock_edge": 0.2385
+   },
+   "id": "monkey-2026-12-20-401873132-SPREAD-away",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: The Lock",
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Swept the LAN floor, filed the report, made the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Jacksonville Jaguars 24.4, Houston Texans 19.9, so this covers by +8 (72% to cover by my numbers). Somebody left a whole pizza in the Duck Derby booth. Evidence. Incident report: bet365 NJ posting Jacksonville Jaguars +3.5 at -103 (50.7% implied, 48.5% fair). Opened +3 -110; market has shifted 1.5% away from this side. Records say Jacksonville Jaguars is undervalued by ~13.5%. On the record: 54.2%, +6.9% per unit. Memory: The Lock plays are 2-1-0, +2.5u (sizing x1.25). End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.59 typical margins."
+  },
+  {
+   "event_id": "401910152",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-20T23:00Z",
+   "matchup": "Utah Jazz @ Cleveland Cavaliers",
+   "market": "ML",
+   "side": "away",
+   "team": "Utah Jazz",
+   "pick": "Utah Jazz ML",
+   "line": 0,
+   "open_line": null,
+   "price": 230,
+   "open_price": 267,
+   "implied": 0.303,
+   "fair": 0.2914,
+   "prob": 0.3279,
+   "ev": 0.082,
+   "units": 2.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.2665999205368025,
+    "rec": 0.3940218594665318,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 1.0,
+    "rest": 0.0,
+    "proj": 0.0869
+   },
+   "forced": false,
+   "seg_mult": 1.378,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-20T15:50:29+00:00",
+   "books_checked": [
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 9,
+    "money": 14,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-20T15:50:29+00:00",
+    "other": {
+     "tickets": 91,
+     "money": 86
+    }
+   },
+   "projection": {
+    "home": 119.2,
+    "away": 113.6,
+    "z": 0.087,
+    "cover": null
+   },
+   "id": "monkey-2026-12-20-401910152-ML-away",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Suspicious activity spotted: value. Score Sheet: Utah Jazz 113.6, Cleveland Cavaliers 119.2. bet365 NJ has Utah Jazz ML +230 (30.3% implied, 29.1% no-vig). Opened +267; market has shifted 2.7% toward this side. Records say Utah Jazz is undervalued by ~7.9%. My number: 32.8% to cash, EV +8.2% per unit. File on NBA plays: 3-1-0, +3.4u; sized x1.38. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.09 typical margins."
+  },
+  {
+   "event_id": "401910156",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-21T01:00Z",
+   "matchup": "Detroit Pistons @ Boston Celtics",
+   "market": "ML",
+   "side": "away",
+   "team": "Detroit Pistons",
+   "pick": "Detroit Pistons ML",
+   "line": 0,
+   "open_line": null,
+   "price": 240,
+   "open_price": 191,
+   "implied": 0.2941,
+   "fair": 0.2817,
+   "prob": 0.3182,
+   "ev": 0.0819,
+   "units": 2.0,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.5655116715336678,
+    "rec": 0.580624398311522,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.4,
+    "rest": 0.0,
+    "proj": 0.0456
+   },
+   "forced": false,
+   "seg_mult": 1.378,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-20T15:50:29+00:00",
+   "books_checked": [
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 9,
+    "money": 17,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-20T15:50:29+00:00",
+    "other": {
+     "tickets": 91,
+     "money": 83
+    }
+   },
+   "projection": {
+    "home": 110.3,
+    "away": 103.9,
+    "z": 0.046,
+    "cover": null
+   },
+   "id": "monkey-2026-12-20-401910156-ML-away",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Score Sheet: Detroit Pistons 103.9, Boston Celtics 110.3. Logged at bet365 NJ: Detroit Pistons ML +240, 29.4% implied, 28.2% no-vig. Opened +191; market has shifted 5.7% away from this side. Records say Detroit Pistons is undervalued by ~11.6%. Report says 31.8% to cash, +8.2% a unit. Prior incidents, NBA plays: 3-1-0, +3.4u. Sizing x1.38. Have a safe evening. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.05 typical margins."
+  },
+  {
+   "event_id": "401873134",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "New Orleans Saints @ Tampa Bay Buccaneers",
+   "market": "ML",
+   "side": "away",
+   "team": "New Orleans Saints",
+   "pick": "New Orleans Saints ML",
+   "line": 0,
+   "open_line": null,
+   "price": 240,
+   "open_price": 170,
+   "implied": 0.2941,
+   "fair": 0.2817,
+   "prob": 0.3213,
+   "ev": 0.0925,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.9352243895018514,
+    "rec": 0.8742305943820122,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.2,
+    "rest": 0.0,
+    "proj": 0.0923
+   },
+   "forced": false,
+   "seg_mult": 1.172,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-20T15:50:29+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 5,
+    "money": 9,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-20T15:50:29+00:00",
+    "other": {
+     "tickets": 95,
+     "money": 91
+    }
+   },
+   "projection": {
+    "home": 27.1,
+    "away": 20.5,
+    "z": 0.092,
+    "cover": null
+   },
+   "id": "monkey-2026-12-20-401873134-ML-away",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Ten-four, here's the play. Score Sheet: New Orleans Saints 20.5, Tampa Bay Buccaneers 27.1. Incident report: bet365 NJ posting New Orleans Saints ML at +240 (29.4% implied, 28.2% fair). Opened +170; market has shifted 9.3% away from this side. Records say New Orleans Saints is undervalued by ~17.5%. Assessment: 32.1% to hit, EV +9.2% per unit. Memory: no back-to-back plays are 5-7-0, -1.5u (sizing x1.17). Back on patrol. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.09 typical margins."
+  },
+  {
+   "event_id": "401873133",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "Miami Dolphins @ Green Bay Packers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Miami Dolphins",
+   "pick": "Miami Dolphins +13.5",
+   "line": 13.5,
+   "open_line": 10.5,
+   "price": -112,
+   "open_price": -110,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5545,
+   "ev": 0.0497,
+   "units": 1.5,
+   "signal": "score sheet edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.8999999999999999,
+    "rec": 0.4943638127080824,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.05,
+    "rest": 0.0,
+    "proj": 0.2519
+   },
+   "forced": false,
+   "seg_mult": 1.247,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-20T15:50:29+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 16,
+    "money": 17,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-20T15:50:29+00:00",
+    "other": {
+     "tickets": 84,
+     "money": 83
+    }
+   },
+   "projection": {
+    "home": 26.9,
+    "away": 16.8,
+    "z": 0.252,
+    "cover": 3.4,
+    "cover_prob": 0.599,
+    "lock_edge": 0.0951
+   },
+   "id": "monkey-2026-12-20-401873133-SPREAD-away",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Scooter's parked by the pretzel stand. Listen up. Score Sheet: Miami Dolphins 16.8, Green Bay Packers 26.9, so this covers by +3.4 (60% to cover by my numbers). Spotted Miami Dolphins +13.5 -112 at bet365 NJ. 52.8% implied, 50.4% after the vig. Opened +10.5 -110; market has shifted 9.0% away from this side. Records say Miami Dolphins is undervalued by ~9.9%. On the record: 55.5%, +5.0% per unit. File on SPREAD plays: 7-5-0, +2.1u; sized x1.25. Over and out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.25 typical margins."
   }
  ],
  "brain": {
@@ -1219,14 +1628,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.02013,
-   "rec": 0.02453,
-   "dog": -0.01541,
-   "home": -0.14995,
+   "move": -0.00318,
+   "rec": 0.04712,
+   "dog": -0.01539,
+   "home": -0.17755,
    "over": 0.0,
-   "long": -0.01207,
-   "proj": 0.14928,
-   "rest": 0.08731
+   "long": -0.01206,
+   "proj": 0.16314,
+   "rest": 0.05949
   },
   "segments": {
    "League: NCAAW": {
@@ -1270,36 +1679,36 @@
     "pl": 0.877
    },
    "Market: SPREAD": {
-    "n": 11,
-    "w": 6,
+    "n": 12,
+    "w": 7,
     "l": 5,
     "p": 0,
-    "risked": 13.0,
-    "pl": -0.59
+    "risked": 16.0,
+    "pl": 2.089
    },
    "Odds: fav (-149 to -101)": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 9.0,
-    "pl": -1.42
+    "risked": 12.0,
+    "pl": 1.259
    },
    "Play: The Lock": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
-    "p": 0,
-    "risked": 4.0,
-    "pl": -0.182
-   },
-   "League: NBA": {
     "n": 3,
     "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 5.0,
-    "pl": 0.703
+    "risked": 7.0,
+    "pl": 2.497
+   },
+   "League: NBA": {
+    "n": 4,
+    "w": 3,
+    "l": 1,
+    "p": 0,
+    "risked": 8.0,
+    "pl": 3.382
    },
    "League: NCAAB": {
     "n": 1,
@@ -1372,9 +1781,148 @@
     "p": 0,
     "risked": 1.0,
     "pl": 0.885
+   },
+   "Rest: backed the back-to-back team": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 3.0,
+    "pl": 2.679
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Incident report: Graded 1: 1-0-0, +2.68u. Trusting Rest edge (back-to-backs) less now (weight +0.087 -> +0.059). Hot spot: League: NBA (3-1, +3.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.68,
+      "picks": [
+       {
+        "pick": "Los Angeles Lakers +5.5",
+        "price": -112,
+        "units": 3.0,
+        "result": "win",
+        "pl": 2.68,
+        "final": "Los Angeles Lakers 114, Denver Nuggets 106"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rest",
+      "name": "Rest edge (back-to-backs)",
+      "old": 0.0873,
+      "new": 0.0595,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1499,
+      "new": -0.1776,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0201,
+      "new": -0.0032,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0245,
+      "new": 0.0471,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1493,
+      "new": 0.1631,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed the back-to-back team",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.68,
+      "before": 1.0,
+      "after": 1.331
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 2.5,
+      "before": 0.982,
+      "after": 1.234
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 3.38,
+      "before": 1.068,
+      "after": 1.311
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 4,
+      "p": 0,
+      "pl": 1.26,
+      "before": 0.897,
+      "after": 1.088
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 7,
+      "l": 5,
+      "p": 0,
+      "pl": 2.09,
+      "before": 0.963,
+      "after": 1.127
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 3,
+      "l": 1,
+      "pl": 3.38
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Incident report: Graded 2: 2-0-0, +1.47u. Trusting home teams less now (weight -0.102 -> -0.150).",
@@ -2314,7 +2862,7 @@
     ]
    }
   ],
-  "graded": 14,
+  "graded": 15,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -2354,17 +2902,30 @@
      "proj": 0.14928,
      "rest": 0.08731
     }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": -0.00318,
+     "rec": 0.04712,
+     "dog": -0.01539,
+     "home": -0.17755,
+     "over": 0.0,
+     "long": -0.01206,
+     "proj": 0.16314,
+     "rest": 0.05949
+    }
    }
   ]
  },
  "b2b_trend": {
   "NBA": {
    "su": [
-    0,
+    1,
     3
    ],
    "ats": [
-    0,
+    1,
     3,
     0
    ]
@@ -2381,18 +2942,18 @@
    ]
   }
  },
- "updated": "2026-12-20T04:35:41.690965+00:00",
+ "updated": "2026-12-20T15:50:20.133037+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 3,
+  "wins": 4,
   "losses": 1,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": 3.13,
-  "risked": 4.0,
-  "roi": 0.7825,
-  "win_pct": 0.75
+  "pending": 5,
+  "units": 5.81,
+  "risked": 7.0,
+  "roi": 0.83,
+  "win_pct": 0.8
  },
  "scoresheets": {
   "2026-12-17": [
@@ -3282,6 +3843,651 @@
      "edge": -0.064
     }
    }
+  ],
+  "2026-12-20": [
+   {
+    "event_id": "401873132",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Jacksonville Jaguars",
+    "home": "Houston Texans",
+    "proj": {
+     "home": 19.9,
+     "away": 24.4
+    },
+    "home_line": -3.5,
+    "total": 40.5,
+    "b2b": [],
+    "best": {
+     "pick": "Jacksonville Jaguars +3.5",
+     "price": -103,
+     "cover": 8.0,
+     "z": 0.593,
+     "cover_prob": 0.723,
+     "edge": 0.2385
+    }
+   },
+   {
+    "event_id": "401910150",
+    "league": "NBA",
+    "start": "2026-12-20T20:30Z",
+    "away": "Houston Rockets",
+    "home": "Toronto Raptors",
+    "proj": {
+     "home": 111.0,
+     "away": 115.0
+    },
+    "home_line": 8.5,
+    "total": 223.5,
+    "b2b": [],
+    "best": {
+     "pick": "Toronto Raptors +7.5",
+     "price": -109,
+     "cover": 3.5,
+     "z": 0.292,
+     "cover_prob": 0.615,
+     "edge": 0.1169
+    }
+   },
+   {
+    "event_id": "401892977",
+    "league": "NHL",
+    "start": "2026-12-21T01:00Z",
+    "away": "Seattle Kraken",
+    "home": "Colorado Avalanche",
+    "proj": {
+     "home": 4.1,
+     "away": 3.0
+    },
+    "home_line": -1.5,
+    "total": 6.5,
+    "b2b": [],
+    "best": {
+     "pick": "Seattle Kraken +1.5",
+     "price": 114,
+     "cover": 0.4,
+     "z": 0.167,
+     "cover_prob": 0.566,
+     "edge": 0.1169
+    }
+   },
+   {
+    "event_id": "401910158",
+    "league": "NBA",
+    "start": "2026-12-21T03:00Z",
+    "away": "Indiana Pacers",
+    "home": "LA Clippers",
+    "proj": {
+     "home": 111.3,
+     "away": 113.7
+    },
+    "home_line": 5.5,
+    "total": 224.5,
+    "b2b": [],
+    "best": {
+     "pick": "LA Clippers +5.5",
+     "price": -113,
+     "cover": 3.1,
+     "z": 0.258,
+     "cover_prob": 0.602,
+     "edge": 0.0954
+    }
+   },
+   {
+    "event_id": "401873133",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Miami Dolphins",
+    "home": "Green Bay Packers",
+    "proj": {
+     "home": 26.9,
+     "away": 16.8
+    },
+    "home_line": -13.5,
+    "total": 44.5,
+    "b2b": [],
+    "best": {
+     "pick": "Miami Dolphins +13.5",
+     "price": -112,
+     "cover": 3.4,
+     "z": 0.252,
+     "cover_prob": 0.599,
+     "edge": 0.0951
+    }
+   },
+   {
+    "event_id": "401873128",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Baltimore Ravens",
+    "home": "Pittsburgh Steelers",
+    "proj": {
+     "home": 24.4,
+     "away": 18.8
+    },
+    "home_line": -2.5,
+    "total": 39.5,
+    "b2b": [],
+    "best": {
+     "pick": "Pittsburgh Steelers -2.5",
+     "price": -115,
+     "cover": 3.1,
+     "z": 0.23,
+     "cover_prob": 0.591,
+     "edge": 0.08
+    }
+   },
+   {
+    "event_id": "401873130",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Cleveland Browns",
+    "home": "New York Giants",
+    "proj": {
+     "home": 21.0,
+     "away": 20.4
+    },
+    "home_line": -2.5,
+    "total": 41.5,
+    "b2b": [],
+    "best": {
+     "pick": "Cleveland Browns +2.5",
+     "price": 101,
+     "cover": 1.9,
+     "z": 0.141,
+     "cover_prob": 0.556,
+     "edge": 0.0799
+    }
+   },
+   {
+    "event_id": "401873131",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Indianapolis Colts",
+    "home": "Tennessee Titans",
+    "proj": {
+     "home": 23.6,
+     "away": 24.6
+    },
+    "home_line": -1.5,
+    "total": 46.5,
+    "b2b": [],
+    "best": {
+     "pick": "Indianapolis Colts +1.5",
+     "price": -113,
+     "cover": 2.5,
+     "z": 0.185,
+     "cover_prob": 0.573,
+     "edge": 0.067
+    }
+   },
+   {
+    "event_id": "401873137",
+    "league": "NFL",
+    "start": "2026-12-20T21:25Z",
+    "away": "Denver Broncos",
+    "home": "Las Vegas Raiders",
+    "proj": {
+     "home": 22.4,
+     "away": 27.4
+    },
+    "home_line": 6.5,
+    "total": 44.5,
+    "b2b": [],
+    "best": {
+     "pick": "Las Vegas Raiders +6.5",
+     "price": -105,
+     "cover": 1.5,
+     "z": 0.111,
+     "cover_prob": 0.544,
+     "edge": 0.055
+    }
+   },
+   {
+    "event_id": "401910152",
+    "league": "NBA",
+    "start": "2026-12-20T23:00Z",
+    "away": "Utah Jazz",
+    "home": "Cleveland Cavaliers",
+    "proj": {
+     "home": 119.2,
+     "away": 113.6
+    },
+    "home_line": -7.5,
+    "total": 236.5,
+    "b2b": [],
+    "best": {
+     "pick": "Utah Jazz +7.5",
+     "price": -114,
+     "cover": 1.9,
+     "z": 0.158,
+     "cover_prob": 0.563,
+     "edge": 0.0542
+    }
+   },
+   {
+    "event_id": "401910154",
+    "league": "NBA",
+    "start": "2026-12-21T00:00Z",
+    "away": "Oklahoma City Thunder",
+    "home": "Atlanta Hawks",
+    "proj": {
+     "home": 112.1,
+     "away": 111.4
+    },
+    "home_line": 1.5,
+    "total": 226.5,
+    "b2b": [
+     "Atlanta Hawks"
+    ],
+    "best": {
+     "pick": "Atlanta Hawks +1.5",
+     "price": -119,
+     "cover": 2.2,
+     "z": 0.183,
+     "cover_prob": 0.573,
+     "edge": 0.0532
+    }
+   },
+   {
+    "event_id": "401873136",
+    "league": "NFL",
+    "start": "2026-12-20T21:25Z",
+    "away": "Dallas Cowboys",
+    "home": "Los Angeles Rams",
+    "proj": {
+     "home": 28.6,
+     "away": 23.3
+    },
+    "home_line": -3.5,
+    "total": 51.5,
+    "b2b": [],
+    "best": {
+     "pick": "Los Angeles Rams -3.5",
+     "price": -113,
+     "cover": 1.8,
+     "z": 0.133,
+     "cover_prob": 0.553,
+     "edge": 0.0465
+    }
+   },
+   {
+    "event_id": "401892976",
+    "league": "NHL",
+    "start": "2026-12-21T00:00Z",
+    "away": "Anaheim Ducks",
+    "home": "Edmonton Oilers",
+    "proj": {
+     "home": 3.9,
+     "away": 3.1
+    },
+    "home_line": -1.5,
+    "total": 6.5,
+    "b2b": [
+     "Edmonton Oilers"
+    ],
+    "best": {
+     "pick": "Edmonton Oilers -1.5",
+     "price": 175,
+     "cover": -0.7,
+     "z": -0.292,
+     "cover_prob": 0.385,
+     "edge": 0.036
+    }
+   },
+   {
+    "event_id": "401873129",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Cincinnati Bengals",
+    "home": "Carolina Panthers",
+    "proj": {
+     "home": 25.4,
+     "away": 29.2
+    },
+    "home_line": 3.0,
+    "total": 56.5,
+    "b2b": [],
+    "best": {
+     "pick": "Cincinnati Bengals -3.5",
+     "price": 101,
+     "cover": 0.3,
+     "z": 0.022,
+     "cover_prob": 0.509,
+     "edge": 0.0328
+    }
+   },
+   {
+    "event_id": "401873135",
+    "league": "NFL",
+    "start": "2026-12-20T21:05Z",
+    "away": "New York Jets",
+    "home": "Arizona Cardinals",
+    "proj": {
+     "home": 21.4,
+     "away": 25.0
+    },
+    "home_line": 4.5,
+    "total": 42.5,
+    "b2b": [],
+    "best": {
+     "pick": "Arizona Cardinals +4.5",
+     "price": -108,
+     "cover": 0.9,
+     "z": 0.067,
+     "cover_prob": 0.527,
+     "edge": 0.0309
+    }
+   },
+   {
+    "event_id": "401910153",
+    "league": "NBA",
+    "start": "2026-12-20T23:00Z",
+    "away": "Sacramento Kings",
+    "home": "Miami Heat",
+    "proj": {
+     "home": 122.1,
+     "away": 109.5
+    },
+    "home_line": -13.5,
+    "total": 232.5,
+    "b2b": [],
+    "best": {
+     "pick": "Sacramento Kings +13.5",
+     "price": -110,
+     "cover": 0.9,
+     "z": 0.075,
+     "cover_prob": 0.53,
+     "edge": 0.0299
+    }
+   },
+   {
+    "event_id": "401910155",
+    "league": "NBA",
+    "start": "2026-12-21T00:00Z",
+    "away": "San Antonio Spurs",
+    "home": "New Orleans Pelicans",
+    "proj": {
+     "home": 110.4,
+     "away": 119.7
+    },
+    "home_line": 10.5,
+    "total": 225.5,
+    "b2b": [],
+    "best": {
+     "pick": "New Orleans Pelicans +10.5",
+     "price": -116,
+     "cover": 1.2,
+     "z": 0.1,
+     "cover_prob": 0.54,
+     "edge": 0.0268
+    }
+   },
+   {
+    "event_id": "401873127",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Atlanta Falcons",
+    "home": "Washington Commanders",
+    "proj": {
+     "home": 24.9,
+     "away": 19.1
+    },
+    "home_line": -5.5,
+    "total": 43.5,
+    "b2b": [],
+    "best": {
+     "pick": "Washington Commanders -5.5",
+     "price": -110,
+     "cover": 0.3,
+     "z": 0.022,
+     "cover_prob": 0.509,
+     "edge": 0.0089
+    }
+   },
+   {
+    "event_id": "401910157",
+    "league": "NBA",
+    "start": "2026-12-21T01:00Z",
+    "away": "Golden State Warriors",
+    "home": "Milwaukee Bucks",
+    "proj": {
+     "home": 112.7,
+     "away": 117.7
+    },
+    "home_line": 4.5,
+    "total": 232.5,
+    "b2b": [],
+    "best": {
+     "pick": "Golden State Warriors -4.5",
+     "price": -114,
+     "cover": 0.5,
+     "z": 0.042,
+     "cover_prob": 0.517,
+     "edge": 0.0079
+    }
+   },
+   {
+    "event_id": "401892974",
+    "league": "NHL",
+    "start": "2026-12-21T00:00Z",
+    "away": "Nashville Predators",
+    "home": "New Jersey Devils",
+    "proj": {
+     "home": 3.7,
+     "away": 2.9
+    },
+    "home_line": -1.5,
+    "total": 6.5,
+    "b2b": [
+     "New Jersey Devils"
+    ],
+    "best": {
+     "pick": "New Jersey Devils -1.5",
+     "price": 154,
+     "cover": -0.7,
+     "z": -0.292,
+     "cover_prob": 0.385,
+     "edge": 0.0073
+    }
+   },
+   {
+    "event_id": "401910149",
+    "league": "NBA",
+    "start": "2026-12-20T20:00Z",
+    "away": "Washington Wizards",
+    "home": "Brooklyn Nets",
+    "proj": {
+     "home": 114.5,
+     "away": 111.2
+    },
+    "home_line": -3.5,
+    "total": 224.5,
+    "b2b": [],
+    "best": {
+     "pick": "Brooklyn Nets -3.5",
+     "price": -104,
+     "cover": -0.2,
+     "z": -0.017,
+     "cover_prob": 0.493,
+     "edge": 0.0064
+    }
+   },
+   {
+    "event_id": "401892975",
+    "league": "NHL",
+    "start": "2026-12-21T00:00Z",
+    "away": "New York Rangers",
+    "home": "New York Islanders",
+    "proj": {
+     "home": 3.0,
+     "away": 2.6
+    },
+    "home_line": -1.5,
+    "total": 5.5,
+    "b2b": [],
+    "best": {
+     "pick": "New York Islanders -1.5",
+     "price": 200,
+     "cover": -1.1,
+     "z": -0.458,
+     "cover_prob": 0.323,
+     "edge": 0.004
+    }
+   },
+   {
+    "event_id": "401873134",
+    "league": "NFL",
+    "start": "2026-12-20T18:00Z",
+    "away": "New Orleans Saints",
+    "home": "Tampa Bay Buccaneers",
+    "proj": {
+     "home": 27.1,
+     "away": 20.5
+    },
+    "home_line": -6.5,
+    "total": 43.5,
+    "b2b": [],
+    "best": {
+     "pick": "New Orleans Saints +6.5",
+     "price": -108,
+     "cover": -0.1,
+     "z": -0.007,
+     "cover_prob": 0.497,
+     "edge": 0.0013
+    }
+   },
+   {
+    "event_id": "401892971",
+    "league": "NHL",
+    "start": "2026-12-20T22:00Z",
+    "away": "Tampa Bay Lightning",
+    "home": "Detroit Red Wings",
+    "proj": {
+     "home": 2.8,
+     "away": 3.0
+    },
+    "home_line": 1.5,
+    "total": 6.5,
+    "b2b": [
+     "Tampa Bay Lightning"
+    ],
+    "best": {
+     "pick": "Tampa Bay Lightning -1.5",
+     "price": 210,
+     "cover": -1.3,
+     "z": -0.542,
+     "cover_prob": 0.294,
+     "edge": -0.0147
+    }
+   },
+   {
+    "event_id": "401892972",
+    "league": "NHL",
+    "start": "2026-12-20T23:00Z",
+    "away": "Los Angeles Kings",
+    "home": "Buffalo Sabres",
+    "proj": {
+     "home": 3.5,
+     "away": 2.9
+    },
+    "home_line": -1.5,
+    "total": 6.5,
+    "b2b": [
+     "Los Angeles Kings"
+    ],
+    "best": {
+     "pick": "Buffalo Sabres -1.5",
+     "price": 152,
+     "cover": -0.9,
+     "z": -0.375,
+     "cover_prob": 0.354,
+     "edge": -0.027
+    }
+   },
+   {
+    "event_id": "401892973",
+    "league": "NHL",
+    "start": "2026-12-20T22:00Z",
+    "away": "Dallas Stars",
+    "home": "Winnipeg Jets",
+    "proj": {
+     "home": 2.8,
+     "away": 2.9
+    },
+    "home_line": 1.5,
+    "total": 5.5,
+    "b2b": [
+     "Winnipeg Jets",
+     "Dallas Stars"
+    ],
+    "best": {
+     "pick": "Dallas Stars -1.5",
+     "price": 210,
+     "cover": -1.4,
+     "z": -0.583,
+     "cover_prob": 0.28,
+     "edge": -0.0289
+    }
+   },
+   {
+    "event_id": "401873138",
+    "league": "NFL",
+    "start": "2026-12-21T01:20Z",
+    "away": "Detroit Lions",
+    "home": "Minnesota Vikings",
+    "proj": {
+     "home": 20.8,
+     "away": 19.7
+    },
+    "home_line": -3.5,
+    "total": 45.5,
+    "b2b": []
+   },
+   {
+    "event_id": "401910151",
+    "league": "NBA",
+    "start": "2026-12-20T21:00Z",
+    "away": "Phoenix Suns",
+    "home": "Memphis Grizzlies",
+    "proj": {
+     "home": 117.4,
+     "away": 109.6
+    },
+    "home_line": -5.5,
+    "total": 220.5,
+    "b2b": []
+   },
+   {
+    "event_id": "401910156",
+    "league": "NBA",
+    "start": "2026-12-21T01:00Z",
+    "away": "Detroit Pistons",
+    "home": "Boston Celtics",
+    "proj": {
+     "home": 110.3,
+     "away": 103.9
+    },
+    "home_line": -8.5,
+    "total": 213.5,
+    "b2b": []
+   },
+   {
+    "event_id": "401892970",
+    "league": "NHL",
+    "start": "2026-12-20T18:00Z",
+    "away": "Philadelphia Flyers",
+    "home": "Boston Bruins",
+    "proj": {
+     "home": 3.4,
+     "away": 2.8
+    },
+    "home_line": 1.5,
+    "total": 6.5,
+    "b2b": [
+     "Boston Bruins"
+    ]
+   }
   ]
  },
  "b2b": [
@@ -3414,7 +4620,10 @@
     "away": "Los Angeles Lakers"
    },
    "home_line": -4.5,
-   "result": null
+   "result": {
+    "home": 106,
+    "away": 114
+   }
   },
   {
    "date": "2026-12-19",
@@ -3435,6 +4644,119 @@
     "home": 3,
     "away": 4
    }
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NBA",
+   "event_id": "401910154",
+   "start": "2026-12-21T00:00Z",
+   "matchup": "Oklahoma City Thunder @ Atlanta Hawks",
+   "tired": [
+    "home"
+   ],
+   "teams": {
+    "home": "Atlanta Hawks",
+    "away": "Oklahoma City Thunder"
+   },
+   "home_line": 1.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NHL",
+   "event_id": "401892970",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "Philadelphia Flyers @ Boston Bruins",
+   "tired": [
+    "home"
+   ],
+   "teams": {
+    "home": "Boston Bruins",
+    "away": "Philadelphia Flyers"
+   },
+   "home_line": 1.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NHL",
+   "event_id": "401892971",
+   "start": "2026-12-20T22:00Z",
+   "matchup": "Tampa Bay Lightning @ Detroit Red Wings",
+   "tired": [
+    "away"
+   ],
+   "teams": {
+    "home": "Detroit Red Wings",
+    "away": "Tampa Bay Lightning"
+   },
+   "home_line": 1.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NHL",
+   "event_id": "401892973",
+   "start": "2026-12-20T22:00Z",
+   "matchup": "Dallas Stars @ Winnipeg Jets",
+   "tired": [
+    "home",
+    "away"
+   ],
+   "teams": {
+    "home": "Winnipeg Jets",
+    "away": "Dallas Stars"
+   },
+   "home_line": 1.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NHL",
+   "event_id": "401892972",
+   "start": "2026-12-20T23:00Z",
+   "matchup": "Los Angeles Kings @ Buffalo Sabres",
+   "tired": [
+    "away"
+   ],
+   "teams": {
+    "home": "Buffalo Sabres",
+    "away": "Los Angeles Kings"
+   },
+   "home_line": -1.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NHL",
+   "event_id": "401892974",
+   "start": "2026-12-21T00:00Z",
+   "matchup": "Nashville Predators @ New Jersey Devils",
+   "tired": [
+    "home"
+   ],
+   "teams": {
+    "home": "New Jersey Devils",
+    "away": "Nashville Predators"
+   },
+   "home_line": -1.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-20",
+   "league": "NHL",
+   "event_id": "401892976",
+   "start": "2026-12-21T00:00Z",
+   "matchup": "Anaheim Ducks @ Edmonton Oilers",
+   "tired": [
+    "home"
+   ],
+   "teams": {
+    "home": "Edmonton Oilers",
+    "away": "Anaheim Ducks"
+   },
+   "home_line": -1.5,
+   "result": null
   }
  ],
  "record_start": "2026-12-19"

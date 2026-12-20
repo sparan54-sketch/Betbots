@@ -1767,15 +1767,17 @@
    "id": "bigboys-2026-12-19-401910148-PROP-over",
    "date": "2026-12-19",
    "made_at": "2026-12-19T15:14:46.856916+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Heaviest player",
     "Prop: NBA points",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Tachiai! Here's the charge. 284 pounds of Jokic. Heaviest priced player in the building. BetMGM weighs Nikola Jokic Over 25.5 points in at -115: 53.5% implied, 50.0% after the juice cut. Scale says 52.8% to hit and -1.3% per unit. Our fav (-149 to -101) bouts: 4-9-0, -6.1u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Tachiai! Here's the charge. 284 pounds of Jokic. Heaviest priced player in the building. BetMGM weighs Nikola Jokic Over 25.5 points in at -115: 53.5% implied, 50.0% after the juice cut. Scale says 52.8% to hit and -1.3% per unit. Our fav (-149 to -101) bouts: 4-9-0, -6.1u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Nikola Jokic is listed at 284 lbs on the Denver Nuggets roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Nikola Jokic: 18 points",
+   "graded_at": "2026-12-20T15:50:19.747878+00:00"
   },
   {
    "event_id": "401873126",
@@ -1935,6 +1937,383 @@
    "reasoning": "Somebody reinforce the floor. Not enough props today, so I take the big side: Lian Bichsel (237 lbs) outweighs Morgan Barron (220 lbs). Somebody said speed kills. Mass also does pretty well. Dallas Stars ML tips the scale at -142 on bet365 NJ (58.7% implied, 56.5% lean). Opened -130; market has shifted 2.1% toward this side. Records say Dallas Stars is overvalued by ~2.6%. My number: 58.6% to cash, EV -0.2% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. We like big boys. Big side: Lian Bichsel (237 lbs) vs Morgan Barron (220 lbs), heaviest on each roster (ESPN).",
    "final": "Dallas Stars 2, Winnipeg Jets 4",
    "graded_at": "2026-12-20T04:35:41.690965+00:00"
+  },
+  {
+   "event_id": "401892970",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "Philadelphia Flyers @ Boston Bruins",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Matvei Michkov Over 1.5 shots",
+   "line": 1.5,
+   "open_line": null,
+   "price": -155,
+   "open_price": null,
+   "implied": 0.6078,
+   "fair": 0.5721,
+   "prob": 0.561,
+   "ev": -0.077,
+   "units": 1.0,
+   "signal": "Russian hockey",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/6c0212e7ea882f208cc1cd498b8cb2d4/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/6c0212e7ea882f208cc1cd498b8cb2d4/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-20T15:50:31+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "russian",
+   "player": "Matvei Michkov",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 172.0,
+   "player_team": "Philadelphia Flyers",
+   "birthplace": "Perm, Russia",
+   "heaviest": false,
+   "lightest": false,
+   "id": "bigboys-2026-12-20-401892970-PROP-over",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Russian hockey",
+    "Prop: NHL shots",
+    "Prop side: Over",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "The ring creaks when this one walks in. Matvei Michkov, born in Perm, Russia. My daily Russian, and he's built for January. 172 pounds of Michkov. Big enough. Matvei Michkov Over 1.5 shots tips the scale at -155 on Bovada (60.8% implied, 57.2% lean). I put it at 56.1%, which is -7.7% per unit. Record in NHL shots plays: 2-9-0, -7.9u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Matvei Michkov is listed at 172 lbs on the Philadelphia Flyers roster (ESPN). Russian hockey: born in Perm, Russia (ESPN roster)."
+  },
+  {
+   "event_id": "401910151",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-20T21:00Z",
+   "matchup": "Phoenix Suns @ Memphis Grizzlies",
+   "market": "PROP",
+   "side": "yes",
+   "team": null,
+   "pick": "Jordan Goodwin first basket",
+   "line": null,
+   "open_line": null,
+   "price": 1000,
+   "open_price": null,
+   "implied": 0.0909,
+   "fair": 0.0781,
+   "prob": 0.0701,
+   "ev": -0.2287,
+   "units": 1.0,
+   "signal": "first basket",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/f8ac339a665eda5683d45e0493363148/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/f8ac339a665eda5683d45e0493363148/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-20T15:50:40+00:00",
+   "books_checked": [
+    "FanDuel (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "first basket",
+   "player": "Jordan Goodwin",
+   "prop": {
+    "market": "player_first_basket",
+    "first_basket": true,
+    "label": "first basket",
+    "listed": 10,
+    "board_total": 1.164
+   },
+   "bigboy": true,
+   "weight": 215.0,
+   "player_team": "Phoenix Suns",
+   "id": "bigboys-2026-12-20-401910151-PROP-yes",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: First basket",
+    "Prop: NBA first basket",
+    "Prop side: Under",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "Clear the dohyo, the big boys are here. First basket: Jordan Goodwin. Big men win the tip and big men live at the rim. 215 pounds of Goodwin. Big enough. Bovada weighs Jordan Goodwin first basket in at +1000: 9.1% implied, 7.8% after the juice cut. Weigh-in result: 7.0% to cash, -22.9% a unit. Memory: Under plays are 3-12-0, -9.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. The bigger they are, the bigger the payout. Weigh-in: Jordan Goodwin is listed at 215 lbs on the Phoenix Suns roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+  },
+  {
+   "event_id": "401873127",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "Atlanta Falcons @ Washington Commanders",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Chig Okonkwo Over 38.5 receiving yards",
+   "line": 38.5,
+   "open_line": null,
+   "price": -109,
+   "open_price": null,
+   "implied": 0.5215,
+   "fair": 0.4937,
+   "prob": 0.5007,
+   "ev": -0.04,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.08,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/5931eee49f5f2656a5344e1388a68816/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/5931eee49f5f2656a5344e1388a68816/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-20T15:50:39+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "heaviest",
+   "player": "Chig Okonkwo",
+   "prop": {
+    "market": "player_reception_yds",
+    "group": "receiving",
+    "stat": "YDS",
+    "label": "receiving yards"
+   },
+   "bigboy": true,
+   "weight": 238.0,
+   "player_team": "Washington Commanders",
+   "heaviest": true,
+   "lightest": false,
+   "id": "bigboys-2026-12-20-401873127-PROP-over",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NFL receiving yards",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Mawashi tied, salt thrown, here we go. 238 pounds of Okonkwo. Heaviest priced player in the building. DraftKings has Chig Okonkwo Over 38.5 receiving yards -109 (52.1% implied, 49.4% no-vig). 50.1% to win the bout, EV -4.0% per unit. Our fav (-149 to -101) bouts: 5-11-0, -7.2u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Chig Okonkwo is listed at 238 lbs on the Washington Commanders roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401873131",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-20T18:00Z",
+   "matchup": "Indianapolis Colts @ Tennessee Titans",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Calvin Ridley Over 9.5 receiving yards",
+   "line": 9.5,
+   "open_line": null,
+   "price": -108,
+   "open_price": null,
+   "implied": 0.5192,
+   "fair": 0.4916,
+   "prob": 0.4986,
+   "ev": -0.0398,
+   "units": 1.0,
+   "signal": "lightest on his team",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.528,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3b696c07ff6a1ef461d023a73db17584/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3b696c07ff6a1ef461d023a73db17584/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-20T15:50:39+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetOnline.ag (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lightest",
+   "player": "Calvin Ridley",
+   "prop": {
+    "market": "player_reception_yds",
+    "group": "receiving",
+    "stat": "YDS",
+    "label": "receiving yards"
+   },
+   "bigboy": true,
+   "weight": 190.0,
+   "player_team": "Tennessee Titans",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2026-12-20-401873131-PROP-over",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Lightest on team",
+    "Prop: NFL receiving yards",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Somebody reinforce the floor. Even a dojo needs a little guy. Calvin Ridley, 190 pounds, the lightest priced man on the Tennessee Titans. I'll allow it once. Some people count calories. We count pounds of advantage. On DraftKings's scale: Calvin Ridley Over 9.5 receiving yards -108, 51.9% implied, 49.2% fair. My number: 49.9% to cash, EV -4.0% per unit. Record in fav (-149 to -101) plays: 5-11-0, -7.2u, so it's x0.53. Thin board: no true edge here; this is the daily-minimum play, kept small. Big man, big moment. Weigh-in: Calvin Ridley is listed at 190 lbs on the Tennessee Titans roster (ESPN), the lightest player on his team with a prop posted in this game."
+  },
+  {
+   "event_id": "401910152",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-20T23:00Z",
+   "matchup": "Utah Jazz @ Cleveland Cavaliers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Utah Jazz",
+   "pick": "Utah Jazz +7.5",
+   "line": 7.5,
+   "open_line": 8.5,
+   "price": -114,
+   "open_price": -107,
+   "implied": 0.5327,
+   "fair": 0.5087,
+   "prob": 0.5144,
+   "ev": -0.0343,
+   "units": 1.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": 0.23641311567991904,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 1.35,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.576,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-20T15:50:29+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 37,
+    "money": 49,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-20T15:50:29+00:00",
+    "other": {
+     "tickets": 63,
+     "money": 51
+    }
+   },
+   "bigboy": true,
+   "big_side": {
+    "player": "Jusuf Nurkic",
+    "weight": 290.0,
+    "vs": "Ernest Udeh Jr.",
+    "vs_weight": 266.0
+   },
+   "id": "bigboys-2026-12-20-401910152-SPREAD-away",
+   "date": "2026-12-20",
+   "made_at": "2026-12-20T15:50:20.133037+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "We weighed every option. Literally. Not enough props today, so I take the big side: Jusuf Nurkic (290 lbs) outweighs Ernest Udeh Jr. (266 lbs). bet365 NJ is posting Utah Jazz +7.5 -114; 53.3% implied, 50.9% without the water weight. Opened +8.5 -107; market has shifted 2.8% toward this side. Records say Utah Jazz is undervalued by ~4.7%. Scale says 51.4% to hit and -3.4% per unit. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Jusuf Nurkic (290 lbs) vs Ernest Udeh Jr. (266 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -1950,15 +2329,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.04573,
-   "rec": 0.04044,
-   "dog": -0.08606,
+   "move": 0.04574,
+   "rec": 0.04045,
+   "dog": -0.08596,
    "home": 0.00098,
-   "over": 0.05925,
-   "long": -0.03692,
-   "heavy": 0.03215,
-   "philly": 0.08829,
-   "russian": -0.07351
+   "over": 0.02792,
+   "long": -0.03688,
+   "heavy": 0.00166,
+   "philly": 0.0883,
+   "russian": -0.0733
   },
   "segments": {
    "Play: Russian hockey": {
@@ -1978,28 +2357,28 @@
     "pl": -7.872
    },
    "Prop side: Over": {
-    "n": 8,
+    "n": 9,
     "w": 2,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 8.5,
-    "pl": -4.914
+    "risked": 9.5,
+    "pl": -5.914
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 15,
+    "n": 16,
     "w": 5,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 15.5,
-    "pl": -6.193
+    "risked": 16.5,
+    "pl": -7.193
    },
    "Play: Heaviest player": {
-    "n": 8,
+    "n": 9,
     "w": 2,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 9.0,
-    "pl": -5.372
+    "risked": 10.0,
+    "pl": -6.372
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -2122,15 +2501,106 @@
     "pl": 1.802
    },
    "Prop: NBA points": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 4.5,
+    "pl": -4.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting overs less now (weight +0.059 -> +0.028). Cold spot: Prop side: Under (3-12, -9.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Nikola Jokic Over 25.5 points",
+        "price": -115,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Nikola Jokic: 18 points"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0592,
+      "new": 0.0279,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0321,
+      "new": 0.0017,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.5,
+      "before": 0.697,
+      "after": 0.646
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Over",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -5.91,
+      "before": 0.681,
+      "after": 0.644
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Heaviest player",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -6.37,
+      "before": 0.664,
+      "after": 0.629
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 5,
+      "l": 11,
+      "p": 0,
+      "pl": -7.19,
+      "before": 0.697,
+      "after": 0.668
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 12,
+      "pl": -9.78
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Dojo notes: Graded 3: 1-2-0, -1.10u. Trusting home teams more now (weight -0.034 -> +0.001). Cold spot: Prop side: Under (3-12, -9.8u). Sizing it down.",
@@ -3339,7 +3809,7 @@
     ]
    }
   ],
-  "graded": 25,
+  "graded": 26,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3410,6 +3880,20 @@
      "philly": 0.08829,
      "russian": -0.07351
     }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": 0.04574,
+     "rec": 0.04045,
+     "dog": -0.08596,
+     "home": 0.00098,
+     "over": 0.02792,
+     "long": -0.03688,
+     "heavy": 0.00166,
+     "philly": 0.0883,
+     "russian": -0.0733
+    }
    }
   ]
  },
@@ -3422,20 +3906,23 @@
   ],
   "2026-12-19": [
    "No Philly-college grad pick today: no prop on Cam Whitmore, Christian Benford, Dion Dawkins, Sam Franklin Jr. was priced in his range."
+  ],
+  "2026-12-20": [
+   "No Philly-college grad pick today: no prop on Brandon McManus, Chris Myarick, Collin Gillespie, David Martin-Robinson and others was priced in his range."
   ]
  },
- "updated": "2026-12-20T04:35:41.690965+00:00",
+ "updated": "2026-12-20T15:50:20.133037+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 1,
-  "losses": 3,
+  "losses": 4,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -2.1,
-  "risked": 4.0,
-  "roi": -0.525,
-  "win_pct": 0.25
+  "pending": 5,
+  "units": -3.1,
+  "risked": 5.0,
+  "roi": -0.62,
+  "win_pct": 0.2
  },
  "record_start": "2026-12-19"
 }

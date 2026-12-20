@@ -4336,15 +4336,17 @@
    "id": "chode-2026-12-20-401892970-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Philly Scummer",
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Didn't get up for this, but I'll type it. THE PHILLY SCUMMER. No Birds today, so the Flyers get it. Philly is Philly. Sittin' at bet365 NJ: Boston Bruins ML -107, 51.7% implied, 49.4% real. Was -118 this morning; 1.7% of steam away from us since. Standings got Boston Bruins undervalued by about 16.6%. 44.4% chance, -14.1% per unit. Good enough for me. Memory: NHL plays are 3-7-0, -7.5u (sizing x0.55). Thin board: no true edge here; this is the daily-minimum play, kept small. Back to the game. Public split: 62% of tickets, 57% of the money on this side (Action Network)."
+   "reasoning": "Didn't get up for this, but I'll type it. THE PHILLY SCUMMER. No Birds today, so the Flyers get it. Philly is Philly. Sittin' at bet365 NJ: Boston Bruins ML -107, 51.7% implied, 49.4% real. Was -118 this morning; 1.7% of steam away from us since. Standings got Boston Bruins undervalued by about 16.6%. 44.4% chance, -14.1% per unit. Good enough for me. Memory: NHL plays are 3-7-0, -7.5u (sizing x0.55). Thin board: no true edge here; this is the daily-minimum play, kept small. Back to the game. Public split: 62% of tickets, 57% of the money on this side (Action Network).",
+   "final": "Philadelphia Flyers 4, Boston Bruins 1",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401915940",
@@ -4624,15 +4626,17 @@
    "id": "chode-2026-12-20-401873131-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.21,
    "segments": [
     "League: NFL",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: sharp money"
    ],
-   "reasoning": "*wipes cheese dust on the cushion* The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ is hangin' Tennessee Titans ML -124 (55.4% on the screen, 53.0% fair). It opened +105 and the sharps pushed it 6.6% toward us. Tennessee Titans is overvalued by ~6.5% going off the records. My number: 60.2% to cash, EV +8.8% per unit. Been here before: sharp money plays went 6-7-0, -4.5u. Sizing x0.72. *falls asleep mid-sentence* Public split: 43% of tickets, 44% of the money on this side (Action Network)."
+   "reasoning": "*wipes cheese dust on the cushion* The money's on this side even though the tickets aren't. Follow the big wallets. bet365 NJ is hangin' Tennessee Titans ML -124 (55.4% on the screen, 53.0% fair). It opened +105 and the sharps pushed it 6.6% toward us. Tennessee Titans is overvalued by ~6.5% going off the records. My number: 60.2% to cash, EV +8.8% per unit. Been here before: sharp money plays went 6-7-0, -4.5u. Sizing x0.72. *falls asleep mid-sentence* Public split: 43% of tickets, 44% of the money on this side (Action Network).",
+   "final": "Indianapolis Colts 14, Tennessee Titans 20",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   }
  ],
  "brain": {
@@ -4646,13 +4650,13 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.30851,
-   "rec": 0.03644,
-   "dog": -0.07164,
-   "home": 0.17003,
-   "over": 0.2148,
-   "long": -0.23862,
-   "sharp": 0.38771
+   "move": 0.32925,
+   "rec": 0.00665,
+   "dog": -0.07146,
+   "home": 0.16689,
+   "over": 0.21428,
+   "long": -0.23852,
+   "sharp": 0.43366
   },
   "segments": {
    "Play: Kok Fade": {
@@ -4680,12 +4684,12 @@
     "pl": -13.987
    },
    "Odds: fav (-149 to -101)": {
-    "n": 30,
-    "w": 15,
-    "l": 15,
+    "n": 32,
+    "w": 16,
+    "l": 16,
     "p": 0,
-    "risked": 43.0,
-    "pl": -3.894
+    "risked": 46.0,
+    "pl": -4.184
    },
    "League: NCAAB": {
     "n": 13,
@@ -4696,12 +4700,12 @@
     "pl": -7.344
    },
    "Market: ML": {
-    "n": 27,
-    "w": 12,
-    "l": 15,
+    "n": 29,
+    "w": 13,
+    "l": 16,
     "p": 0,
-    "risked": 44.0,
-    "pl": -2.144
+    "risked": 47.0,
+    "pl": -2.434
    },
    "Odds: short dog (+100 to +199)": {
     "n": 20,
@@ -4712,12 +4716,12 @@
     "pl": -3.55
    },
    "Signal: sharp money": {
-    "n": 13,
-    "w": 6,
+    "n": 14,
+    "w": 7,
     "l": 7,
     "p": 0,
-    "risked": 23.0,
-    "pl": -4.549
+    "risked": 24.5,
+    "pl": -3.339
    },
    "Play: Public Fade": {
     "n": 10,
@@ -4752,12 +4756,12 @@
     "pl": 1.767
    },
    "League: NHL": {
-    "n": 10,
+    "n": 11,
     "w": 3,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 17.0,
-    "pl": -7.533
+    "risked": 18.5,
+    "pl": -9.033
    },
    "League: UCL": {
     "n": 1,
@@ -4776,12 +4780,12 @@
     "pl": -3.649
    },
    "Play: Philly Scummer": {
-    "n": 9,
+    "n": 10,
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 13.5,
-    "pl": -1.438
+    "risked": 15.0,
+    "pl": -2.938
    },
    "League: NBA": {
     "n": 14,
@@ -4800,12 +4804,12 @@
     "pl": -9.0
    },
    "League: NFL": {
-    "n": 6,
-    "w": 4,
+    "n": 7,
+    "w": 5,
     "l": 2,
     "p": 0,
-    "risked": 8.0,
-    "pl": 2.035
+    "risked": 9.5,
+    "pl": 3.245
    },
    "League: SERIEA": {
     "n": 1,
@@ -4841,6 +4845,132 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Chode notes: Graded 2: 1-1-0, -0.29u. Trusting sharp money (money % vs tickets %) more now (weight +0.388 -> +0.434). Cold spot: Market: SPREAD (8-16, -14.0u). Sizing it down. Hot spot: League: NBA (9-5, +7.7u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.29,
+      "picks": [
+       {
+        "pick": "Boston Bruins ML",
+        "price": -107,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Philadelphia Flyers 4, Boston Bruins 1"
+       },
+       {
+        "pick": "Tennessee Titans ML",
+        "price": -124,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.21,
+        "final": "Indianapolis Colts 14, Tennessee Titans 20"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.3877,
+      "new": 0.4337,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0364,
+      "new": 0.0066,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3085,
+      "new": 0.3292,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.17,
+      "new": 0.1669,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 5,
+      "l": 2,
+      "p": 0,
+      "pl": 3.25,
+      "before": 1.177,
+      "after": 1.273
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly Scummer",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -2.94,
+      "before": 0.914,
+      "after": 0.84
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: sharp money",
+      "w": 7,
+      "l": 7,
+      "p": 0,
+      "pl": -3.34,
+      "before": 0.812,
+      "after": 0.864
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 3,
+      "l": 8,
+      "p": 0,
+      "pl": -9.03,
+      "before": 0.66,
+      "after": 0.623
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 16,
+      "pl": -13.99
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 9,
+      "l": 5,
+      "pl": 7.67
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Chode notes: Graded 4: 2-2-0, +0.29u. Trusting line movement less now (weight +0.354 -> +0.309). Cold spot: Market: SPREAD (8-16, -14.0u). Sizing it down. Hot spot: League: NBA (9-5, +7.7u). Leaning in.",
@@ -7365,7 +7495,7 @@
     ]
    }
   ],
-  "graded": 61,
+  "graded": 63,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -7486,20 +7616,32 @@
      "long": -0.23862,
      "sharp": 0.38771
     }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": 0.32925,
+     "rec": 0.00665,
+     "dog": -0.07146,
+     "home": 0.16689,
+     "over": 0.21428,
+     "long": -0.23852,
+     "sharp": 0.43366
+    }
    }
   ]
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "summary": {
-  "wins": 2,
-  "losses": 3,
+  "wins": 3,
+  "losses": 4,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -1.21,
-  "risked": 7.5,
-  "roi": -0.1613,
-  "win_pct": 0.4
+  "pending": 3,
+  "units": -1.5,
+  "risked": 10.5,
+  "roi": -0.1429,
+  "win_pct": 0.4286
  },
  "preseason": [],
  "season_start": "2026-12-07",

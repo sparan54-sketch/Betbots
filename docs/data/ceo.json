@@ -3897,8 +3897,8 @@
    "id": "ceo-2026-12-20-2-401922860-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:40.805236+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "units": 2.0,
    "ceo": {
     "format": "debate",
@@ -3984,7 +3984,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "Quick sync, then we ship. From Kok's card: Kalshi has Kansas Jayhawks ML +240. Every bot ranked all 21 picks on the table with its own model after the debate: Big Boys #2, Joey #4, Gunnin' #5, Chode #6, Kok #7, Monkey #13. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 6 back it. Pushed for it: Big Boys. On board: Joey, Kok, Chode, Gunnin'. Hesitant: Monkey. Nobody voted to cut it in any of the 8 rounds. Action items are on the card."
+   "reasoning": "Quick sync, then we ship. From Kok's card: Kalshi has Kansas Jayhawks ML +240. Every bot ranked all 21 picks on the table with its own model after the debate: Big Boys #2, Joey #4, Gunnin' #5, Chode #6, Kok #7, Monkey #13. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 6 back it. Pushed for it: Big Boys. On board: Joey, Kok, Chode, Gunnin'. Hesitant: Monkey. Nobody voted to cut it in any of the 8 rounds. Action items are on the card.",
+   "final": "Oklahoma State Cowgirls 83, Kansas Jayhawks 64",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401920250",
@@ -4037,8 +4039,8 @@
    "id": "ceo-2026-12-20-3-401920250-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:40.805236+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.73,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -4140,7 +4142,9 @@
      ]
     ]
    },
-   "reasoning": "Okay, team. Let's align. From Kok's card: Kalshi has Cal State Fullerton Titans ML +173. Every bot ranked all 21 picks on the table with its own model after the debate: Joey #3, Gunnin' #7, Kok #8, Big Boys #8, Chode #9, Monkey #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 6 back it. Pushed for it: Joey. On board: Kok, Chode, Gunnin'. Hesitant: Big Boys, Monkey. Votes to cut it: Monkey (rounds 7, 8); Big Boys (round 8). Never enough to knock it off in 8 rounds. Great alignment today."
+   "reasoning": "Okay, team. Let's align. From Kok's card: Kalshi has Cal State Fullerton Titans ML +173. Every bot ranked all 21 picks on the table with its own model after the debate: Joey #3, Gunnin' #7, Kok #8, Big Boys #8, Chode #9, Monkey #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 6 back it. Pushed for it: Joey. On board: Kok, Chode, Gunnin'. Hesitant: Big Boys, Monkey. Votes to cut it: Monkey (rounds 7, 8); Big Boys (round 8). Never enough to knock it off in 8 rounds. Great alignment today.",
+   "final": "Air Force Falcons 51, Cal State Fullerton Titans 57",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401922026",
@@ -4220,8 +4224,8 @@
    "id": "ceo-2026-12-20-4-401922026-ML-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:40.805236+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -4327,7 +4331,9 @@
      ]
     ]
    },
-   "reasoning": "Let's circle back to what matters: the four picks. From Gunnin's card: bet365 NJ has Idaho State Bengals ML +265. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #3, Big Boys #5, Monkey #7, Joey #8, Kok #12, Chode #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Gunnin'. On board: Kok, Monkey. Hesitant: Joey, Chode, Big Boys. Votes to cut it: Kok (rounds 6, 8); Joey (rounds 7, 8). Never enough to knock it off in 8 rounds. The board has spoken."
+   "reasoning": "Let's circle back to what matters: the four picks. From Gunnin's card: bet365 NJ has Idaho State Bengals ML +265. Every bot ranked all 21 picks on the table with its own model after the debate: Gunnin' #3, Big Boys #5, Monkey #7, Joey #8, Kok #12, Chode #14. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 6 back it. Pushed for it: Gunnin'. On board: Kok, Monkey. Hesitant: Joey, Chode, Big Boys. Votes to cut it: Kok (rounds 6, 8); Joey (rounds 7, 8). Never enough to knock it off in 8 rounds. The board has spoken.",
+   "final": "Idaho State Bengals 68, North Dakota State Bison 89",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   }
  ],
  "brain": {
@@ -4340,12 +4346,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.04918,
-   "rec": 0.20243,
-   "dog": 0.08768,
-   "home": -0.13137,
+   "move": -0.04845,
+   "rec": 0.2042,
+   "dog": 0.08438,
+   "home": -0.0958,
    "over": 0.0,
-   "long": 0.07609
+   "long": 0.07582
   },
   "segments": {
    "Market: NHL player shots": {
@@ -4373,12 +4379,12 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 12,
+    "n": 13,
     "w": 5,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 14.0,
-    "pl": 30.963
+    "risked": 15.0,
+    "pl": 29.963
    },
    "Market: SPREAD": {
     "n": 10,
@@ -4405,20 +4411,20 @@
     "pl": -2.113
    },
    "League: NCAAW": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
+    "n": 4,
+    "w": 2,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": 0.24
+    "risked": 5.0,
+    "pl": -0.03
    },
    "Market: ML": {
-    "n": 9,
-    "w": 4,
-    "l": 5,
+    "n": 12,
+    "w": 5,
+    "l": 7,
     "p": 0,
-    "risked": 10.0,
-    "pl": 35.1
+    "risked": 14.0,
+    "pl": 33.83
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 4,
@@ -4429,12 +4435,12 @@
     "pl": 34.2
    },
    "Signal: too obvious": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 6.0,
-    "pl": 33.2
+    "risked": 7.0,
+    "pl": 32.2
    },
    "Play: First basket": {
     "n": 1,
@@ -4477,20 +4483,20 @@
     "pl": -0.115
    },
    "Odds: dog (+200 to +399)": {
-    "n": 4,
+    "n": 6,
     "w": 1,
-    "l": 3,
+    "l": 5,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.34
+    "risked": 7.0,
+    "pl": -3.34
    },
    "Signal: record edge": {
-    "n": 3,
-    "w": 2,
-    "l": 1,
+    "n": 5,
+    "w": 3,
+    "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": 1.183
+    "risked": 6.0,
+    "pl": 0.913
    },
    "League: NFL": {
     "n": 1,
@@ -4517,12 +4523,12 @@
     "pl": -1.0
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": 0.24
+    "risked": 3.0,
+    "pl": 1.97
    },
    "Rest: no back-to-back": {
     "n": 3,
@@ -4566,6 +4572,120 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Board minutes: Graded 3: 1-2-0, -1.27u. Trusting home teams more now (weight -0.131 -> -0.096). Cold spot: Odds: dog (+200 to +399) (1-5, -3.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.27,
+      "picks": [
+       {
+        "pick": "Kansas Jayhawks ML",
+        "price": 240,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Oklahoma State Cowgirls 83, Kansas Jayhawks 64"
+       },
+       {
+        "pick": "Cal State Fullerton Titans ML",
+        "price": 173,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.73,
+        "final": "Air Force Falcons 51, Cal State Fullerton Titans 57"
+       },
+       {
+        "pick": "Idaho State Bengals ML",
+        "price": 265,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Idaho State Bengals 68, North Dakota State Bison 89"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1314,
+      "new": -0.0958,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0877,
+      "new": 0.0844,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 5,
+      "p": 0,
+      "pl": -3.34,
+      "before": 0.967,
+      "after": 0.755
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.97,
+      "before": 1.028,
+      "after": 1.234
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 0.91,
+      "before": 1.134,
+      "after": 1.085
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.03,
+      "before": 1.028,
+      "after": 0.997
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 5,
+      "pl": -3.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.150 -> -0.131). Cold spot: Signal: steam (line moved our way) (2-3, -2.1u). Sizing it down. Hot spot: Market: ML (4-5, +35.1u). Leaning in.",
@@ -5903,7 +6023,7 @@
     ]
    }
   ],
-  "graded": 20,
+  "graded": 23,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5958,6 +6078,17 @@
      "home": -0.13137,
      "over": 0.0,
      "long": 0.07609
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": -0.04845,
+     "rec": 0.2042,
+     "dog": 0.08438,
+     "home": -0.0958,
+     "over": 0.0,
+     "long": 0.07582
     }
    }
   ]
@@ -9887,17 +10018,17 @@
    ]
   }
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 8,
-  "losses": 13,
+  "wins": 9,
+  "losses": 15,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 30.82,
-  "risked": 23.0,
-  "roi": 1.34,
-  "win_pct": 0.381
+  "pending": 1,
+  "units": 29.55,
+  "risked": 27.0,
+  "roi": 1.0944,
+  "win_pct": 0.375
  }
 }

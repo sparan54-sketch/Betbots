@@ -3937,15 +3937,17 @@
    "id": "kok-2026-12-20-401920250-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.73,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Darling, take off your sunglasses for this. Underdog energy is my whole personality. Cal State Fullerton Titans ML at +173 on Kalshi, darling: 36.6% implied and 34.8% once you take the makeup off. Records read Cal State Fullerton Titans as undervalued by ~27.6%. I'm just the messenger. I'm seeing 39.3% to cash and +7.2% per unit. Mother is pleased. Memory: ML plays are 13-23-0, -10.7u (sizing x0.45). Cancel your plans, we're celebrating."
+   "reasoning": "Darling, take off your sunglasses for this. Underdog energy is my whole personality. Cal State Fullerton Titans ML at +173 on Kalshi, darling: 36.6% implied and 34.8% once you take the makeup off. Records read Cal State Fullerton Titans as undervalued by ~27.6%. I'm just the messenger. I'm seeing 39.3% to cash and +7.2% per unit. Mother is pleased. Memory: ML plays are 13-23-0, -10.7u (sizing x0.45). Cancel your plans, we're celebrating.",
+   "final": "Air Force Falcons 51, Cal State Fullerton Titans 57",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401922860",
@@ -3993,15 +3995,17 @@
    "id": "kok-2026-12-20-401922860-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Grab your fan, it's getting hot. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi priced Kansas Jayhawks ML at +240. That's 29.4% implied and only 28.1% real. Rude of them, honestly. Check the standings, sweetie: Kansas Jayhawks is undervalued by ~32.2%. The math says 32.6%, EV +10.7%. Numbers never lie to me, babe. I never forget a ML play: 13-23-0, -10.7u. Sizing x0.35. Don't @ me."
+   "reasoning": "Grab your fan, it's getting hot. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi priced Kansas Jayhawks ML at +240. That's 29.4% implied and only 28.1% real. Rude of them, honestly. Check the standings, sweetie: Kansas Jayhawks is undervalued by ~32.2%. The math says 32.6%, EV +10.7%. Numbers never lie to me, babe. I never forget a ML play: 13-23-0, -10.7u. Sizing x0.35. Don't @ me.",
+   "final": "Oklahoma State Cowgirls 83, Kansas Jayhawks 64",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401892970",
@@ -4054,14 +4058,16 @@
    "id": "kok-2026-12-20-401892970-SHOTS-over",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.833,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Babes, sit down for this one. Volume, darling. Hagens doesn't do shy. Spotted at FanDuel: James Hagens Over 1.5 shots -120 (54.5% on paper, 51.5% without the juice). 53.6% to hit by my count; -1.7% a unit. Delicious. Past NHL player shots looks went 4-6-0, -3.3u; we size it x0.50, darling. The slate is giving nothing. Daily-minimum play, small and cute. Main character energy only."
+   "reasoning": "Babes, sit down for this one. Volume, darling. Hagens doesn't do shy. Spotted at FanDuel: James Hagens Over 1.5 shots -120 (54.5% on paper, 51.5% without the juice). 53.6% to hit by my count; -1.7% a unit. Delicious. Past NHL player shots looks went 4-6-0, -3.3u; we size it x0.50, darling. The slate is giving nothing. Daily-minimum play, small and cute. Main character energy only.",
+   "final": "James Hagens: 3 shots on goal",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   }
  ],
  "brain": {
@@ -4075,11 +4081,11 @@
   },
   "weights": {
    "move": -0.45079,
-   "rec": 0.17312,
-   "dog": -0.07541,
-   "home": 0.06294,
-   "over": 0.08983,
-   "long": 0.07199
+   "rec": 0.19159,
+   "dog": -0.0588,
+   "home": 0.07884,
+   "over": 0.08981,
+   "long": 0.07205
   },
   "segments": {
    "League: NCAAB": {
@@ -4091,20 +4097,20 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 36,
-    "w": 13,
-    "l": 23,
+    "n": 38,
+    "w": 14,
+    "l": 24,
     "p": 0,
-    "risked": 46.0,
-    "pl": -10.744
+    "risked": 48.0,
+    "pl": -10.014
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 22,
-    "w": 8,
+    "n": 23,
+    "w": 9,
     "l": 14,
     "p": 0,
-    "risked": 25.5,
-    "pl": -1.8
+    "risked": 26.5,
+    "pl": -0.07
    },
    "Signal: fade (line moved against)": {
     "n": 11,
@@ -4123,28 +4129,28 @@
     "pl": -3.525
    },
    "Odds: dog (+200 to +399)": {
-    "n": 11,
+    "n": 12,
     "w": 2,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 16.0,
-    "pl": -9.74
+    "risked": 17.0,
+    "pl": -10.74
    },
    "Signal: record edge": {
-    "n": 35,
-    "w": 12,
-    "l": 23,
+    "n": 37,
+    "w": 13,
+    "l": 24,
     "p": 0,
-    "risked": 40.0,
-    "pl": -8.214
+    "risked": 42.0,
+    "pl": -7.484
    },
    "League: NCAAW": {
-    "n": 50,
-    "w": 19,
-    "l": 31,
+    "n": 52,
+    "w": 20,
+    "l": 32,
     "p": 0,
-    "risked": 53.5,
-    "pl": -7.486
+    "risked": 55.5,
+    "pl": -6.756
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -4195,28 +4201,28 @@
     "pl": -0.12
    },
    "Market: NHL player shots": {
-    "n": 10,
-    "w": 4,
+    "n": 11,
+    "w": 5,
     "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": -3.332
+    "risked": 12.0,
+    "pl": -2.499
    },
    "NHL shots: Over": {
-    "n": 10,
-    "w": 4,
+    "n": 11,
+    "w": 5,
     "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": -3.332
+    "risked": 12.0,
+    "pl": -2.499
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 10,
-    "w": 4,
+    "n": 11,
+    "w": 5,
     "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": -3.332
+    "risked": 12.0,
+    "pl": -2.499
    },
    "Odds: heavy fav (-250 to -176)": {
     "n": 4,
@@ -4244,6 +4250,133 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Dear diary: Graded 3: 2-1-0, +1.56u. Trusting team records more now (weight +0.173 -> +0.192). Cold spot: Odds: dog (+200 to +399) (2-10, -10.7u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.56,
+      "picks": [
+       {
+        "pick": "Cal State Fullerton Titans ML",
+        "price": 173,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.73,
+        "final": "Air Force Falcons 51, Cal State Fullerton Titans 57"
+       },
+       {
+        "pick": "Kansas Jayhawks ML",
+        "price": 240,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Oklahoma State Cowgirls 83, Kansas Jayhawks 64"
+       },
+       {
+        "pick": "James Hagens Over 1.5 shots",
+        "price": -120,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.83,
+        "final": "James Hagens: 3 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1731,
+      "new": 0.1916,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0754,
+      "new": -0.0588,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0629,
+      "new": 0.0788,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 9,
+      "l": 14,
+      "p": 0,
+      "pl": -0.07,
+      "before": 0.926,
+      "after": 0.997
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 5,
+      "l": 6,
+      "p": 0,
+      "pl": -2.5,
+      "before": 0.793,
+      "after": 0.847
+     },
+     {
+      "kind": "segment",
+      "key": "Market: NHL player shots",
+      "w": 5,
+      "l": 6,
+      "p": 0,
+      "pl": -2.5,
+      "before": 0.793,
+      "after": 0.847
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots: Over",
+      "w": 5,
+      "l": 6,
+      "p": 0,
+      "pl": -2.5,
+      "before": 0.793,
+      "after": 0.847
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 13,
+      "l": 24,
+      "p": 0,
+      "pl": -7.48,
+      "before": 0.777,
+      "after": 0.801
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 10,
+      "pl": -10.74
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Dear diary: Graded 1: 0-1-0, -1.50u. Trusting team records less now (weight +0.202 -> +0.173). Cold spot: Market: ML (13-23, -10.7u). Sizing it down.",
@@ -6851,7 +6984,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 60,
+  "graded": 62,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -6973,20 +7106,31 @@
      "over": 0.08983,
      "long": 0.07199
     }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": -0.45079,
+     "rec": 0.19159,
+     "dog": -0.0588,
+     "home": 0.07884,
+     "over": 0.08981,
+     "long": 0.07205
+    }
    }
   ]
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "summary": {
-  "wins": 2,
-  "losses": 3,
+  "wins": 4,
+  "losses": 4,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -2.16,
-  "risked": 7.0,
-  "roi": -0.3086,
-  "win_pct": 0.4
+  "pending": 2,
+  "units": -0.6,
+  "risked": 10.0,
+  "roi": -0.06,
+  "win_pct": 0.5
  },
  "preseason": [
   {

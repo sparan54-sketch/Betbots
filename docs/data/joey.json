@@ -5221,15 +5221,17 @@
    "id": "joey-2026-12-20-401909703-SPREAD-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.869,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "I'm gonna say this nice, one time. Boring wins pay for the house. bet365 NJ is dealin' Florida State Seminoles +12.5 -107. Implied 51.7%; take the vig out and it's 49.4%. This thing opened +11.5 -107. Since then the market's moved 3.0% away from us. Records say Florida State Seminoles is undervalued by ~25.1%. My accountant says 56.6% to cash, EV +9.5% per unit. History lesson, SPREAD plays: 21-25-0 for -9.6u. That's why it's x0.93. Nobody leaves the table till it cashes."
+   "reasoning": "I'm gonna say this nice, one time. Boring wins pay for the house. bet365 NJ is dealin' Florida State Seminoles +12.5 -107. Implied 51.7%; take the vig out and it's 49.4%. This thing opened +11.5 -107. Since then the market's moved 3.0% away from us. Records say Florida State Seminoles is undervalued by ~25.1%. My accountant says 56.6% to cash, EV +9.5% per unit. History lesson, SPREAD plays: 21-25-0 for -9.6u. That's why it's x0.93. Nobody leaves the table till it cashes.",
+   "final": "Houston Cougars 81, Florida State Seminoles 70",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401873130",
@@ -5285,14 +5287,16 @@
    "id": "joey-2026-12-20-401873130-PROP-over",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NFL receiving yards",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "This came across my desk at six a.m. One player a day gets the family's trust. Today that's Jeudy. Look at BetRivers: Jerry Jeudy Over 17.5 receiving yards -141. Implied 58.5%, true number 54.8%. Numbers guy says 54.6% to land and -6.7% a unit, and I pay him too much to argue. I keep a little black book. player props plays: 3-4-0, -2.2u. Size x0.83. Player prop of the day: the likeliest to hit of the 120 player prop sides I priced today. We'll talk after the final whistle."
+   "reasoning": "This came across my desk at six a.m. One player a day gets the family's trust. Today that's Jeudy. Look at BetRivers: Jerry Jeudy Over 17.5 receiving yards -141. Implied 58.5%, true number 54.8%. Numbers guy says 54.6% to land and -6.7% a unit, and I pay him too much to argue. I keep a little black book. player props plays: 3-4-0, -2.2u. Size x0.83. Player prop of the day: the likeliest to hit of the 120 player prop sides I priced today. We'll talk after the final whistle.",
+   "final": "Jerry Jeudy: 14 receiving yards",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401873131",
@@ -5366,7 +5370,9 @@
       "Market: player props",
       "Prop: NFL rushing yards",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "win",
+     "pl": 4.587
     },
     "why_original": "Pull up a chair, this won't take long. Top of my prop list today: McGowan. Here's where the ladder starts. DraftKings is hangin' Seth McGowan Over 22.5 rushing yards at -109: 52.1% implied, 49.4% once you strip the juice. My number: 49.2% to cash, EV -5.7% per unit. Memory: player props plays are 3-4-0, -2.2u (sizing x0.85). Bada bing.",
     "rank": 1
@@ -5382,14 +5388,16 @@
    "id": "joey-2026-12-20-401873131-PROP-over-alt-sethmcgowan",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 15.25,
    "segments": [
     "Market: player props",
     "Prop: NFL rushing yards",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "The phone rang early today. McGowan is on my short list today. The family takes the bigger number on him. The window at Bovada says Seth McGowan Over 39.5 rushing yards +305: 24.7% on paper, 23.4% honest. Run it through the family's math: 23.2% to cash, -5.9% per unit. The ledger on player props plays reads 3-4-0, -2.2u; sizing x0.85. It's not personal. It's business."
+   "reasoning": "The phone rang early today. McGowan is on my short list today. The family takes the bigger number on him. The window at Bovada says Seth McGowan Over 39.5 rushing yards +305: 24.7% on paper, 23.4% honest. Run it through the family's math: 23.2% to cash, -5.9% per unit. The ledger on player props plays reads 3-4-0, -2.2u; sizing x0.85. It's not personal. It's business.",
+   "final": "Seth McGowan: 55 rushing yards",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401873131",
@@ -5463,7 +5471,9 @@
       "Market: player props",
       "Prop: NFL rushing yards",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "void",
+     "pl": 0.0
     },
     "why_original": "I had my guy run this one twice. Top of my prop list today: Richardson. Here's where the ladder starts. Over at DraftKings: Anthony Richardson Over 48.5 rushing yards -110. That's 52.4% implied, 49.6% no-vig. The family's number: 49.4% to cash, -5.7% per unit in expectation. The books on player props plays: 3-4-0, -2.2u (sizing x0.85). My door's always open. Knock first.",
     "rank": 2
@@ -5479,14 +5489,16 @@
    "id": "joey-2026-12-20-401873131-PROP-over-alt-anthonyrichardson",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "Market: player props",
     "Prop: NFL rushing yards",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Pull up a chair. Not that one. Richardson is on my short list today. The family takes the bigger number on him. The number at DraftKings: Anthony Richardson Over 69.5 rushing yards +274, 26.7% implied, 25.3% fair. We got it 25.2% to hit, which works out to -5.9% on every unit. Family history on player props plays: 3-4-0, -2.2u (sizing x0.85). Respect the number."
+   "reasoning": "Pull up a chair. Not that one. Richardson is on my short list today. The family takes the bigger number on him. The number at DraftKings: Anthony Richardson Over 69.5 rushing yards +274, 26.7% implied, 25.3% fair. We got it 25.2% to hit, which works out to -5.9% on every unit. Family history on player props plays: 3-4-0, -2.2u (sizing x0.85). Respect the number.",
+   "final": "Anthony Richardson did not play (void)",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   }
  ],
  "brain": {
@@ -5499,37 +5511,37 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.13986,
-   "rec": 0.45133,
-   "dog": -0.23161,
-   "home": 0.09984,
-   "over": -0.00786,
+   "move": 0.13254,
+   "rec": 0.48385,
+   "dog": -0.23145,
+   "home": 0.12587,
+   "over": -0.00785,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 31,
-    "w": 17,
+    "n": 32,
+    "w": 18,
     "l": 14,
     "p": 0,
-    "risked": 40.0,
-    "pl": -0.695
+    "risked": 42.0,
+    "pl": 1.174
    },
    "Market: SPREAD": {
-    "n": 46,
-    "w": 21,
+    "n": 47,
+    "w": 22,
     "l": 25,
     "p": 0,
-    "risked": 61.5,
-    "pl": -9.572
+    "risked": 63.5,
+    "pl": -7.703
    },
    "Odds: fav (-149 to -101)": {
-    "n": 52,
-    "w": 27,
+    "n": 53,
+    "w": 28,
     "l": 25,
     "p": 0,
-    "risked": 68.0,
-    "pl": -3.197
+    "risked": 70.0,
+    "pl": -1.328
    },
    "Signal: steam (line moved our way)": {
     "n": 36,
@@ -5612,12 +5624,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 10,
-    "w": 7,
+    "n": 11,
+    "w": 8,
     "l": 3,
     "p": 0,
-    "risked": 14.5,
-    "pl": 3.639
+    "risked": 16.5,
+    "pl": 5.508
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -5636,12 +5648,12 @@
     "pl": 0.389
    },
    "Market: player props": {
-    "n": 7,
-    "w": 3,
-    "l": 4,
+    "n": 9,
+    "w": 4,
+    "l": 5,
     "p": 0,
-    "risked": 15.0,
-    "pl": -2.189
+    "risked": 21.0,
+    "pl": 1.398
    },
    "Prop: NHL shots": {
     "n": 3,
@@ -5684,23 +5696,165 @@
     "pl": -1.0
    },
    "Prop: NFL receiving yards": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 10.0,
-    "pl": -0.37
+    "risked": 11.0,
+    "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
+    "n": 4,
+    "w": 2,
+    "l": 2,
     "p": 0,
-    "risked": 10.0,
-    "pl": -0.37
+    "risked": 16.0,
+    "pl": 3.217
+   },
+   "Prop: NFL rushing yards": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 5.0,
+    "pl": 4.587
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Note to the family: Graded 3: 2-1-0, +16.12u. Trusting team records more now (weight +0.451 -> +0.484). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (8-3, +5.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 16.12,
+      "picks": [
+       {
+        "pick": "Florida State Seminoles +12.5",
+        "price": -107,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.87,
+        "final": "Houston Cougars 81, Florida State Seminoles 70"
+       },
+       {
+        "pick": "Jerry Jeudy Over 17.5 receiving yards",
+        "price": -141,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Jerry Jeudy: 14 receiving yards"
+       },
+       {
+        "pick": "Seth McGowan Over 39.5 rushing yards",
+        "price": 305,
+        "units": 5.0,
+        "result": "win",
+        "pl": 15.25,
+        "final": "Seth McGowan: 55 rushing yards"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4513,
+      "new": 0.4839,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0998,
+      "new": 0.1259,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1399,
+      "new": 0.1325,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NFL rushing yards",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 4.59,
+      "before": 1.0,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 3.22,
+      "before": 0.973,
+      "after": 1.202
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": 1.4,
+      "before": 0.878,
+      "after": 1.07
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 8,
+      "l": 3,
+      "p": 0,
+      "pl": 5.51,
+      "before": 1.246,
+      "after": 1.362
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NFL receiving yards",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.37,
+      "before": 0.973,
+      "after": 0.909
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 8,
+      "l": 3,
+      "pl": 5.51
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Note to the family: Graded 4: 3-1-0, +8.78u. Trusting home teams more now (weight +0.047 -> +0.100). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Market: ML (8-4, +3.7u). Leaning in.",
@@ -7993,7 +8147,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 64,
+  "graded": 65,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -8115,20 +8269,31 @@
      "over": -0.00786,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": 0.13254,
+     "rec": 0.48385,
+     "dog": -0.23145,
+     "home": 0.12587,
+     "over": -0.00785,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "summary": {
-  "wins": 4,
-  "losses": 1,
+  "wins": 6,
+  "losses": 2,
   "pushes": 0,
-  "voids": 0,
-  "pending": 5,
-  "units": 9.35,
-  "risked": 14.0,
-  "roi": 0.6679,
-  "win_pct": 0.8
+  "voids": 1,
+  "pending": 1,
+  "units": 25.47,
+  "risked": 22.0,
+  "roi": 1.1577,
+  "win_pct": 0.75
  },
  "preseason": [
   {
@@ -8731,18 +8896,18 @@
   "target": 20,
   "skipped": [],
   "started": "2026-12-19",
-  "graded": 2,
+  "graded": 3,
   "alt": {
-   "w": 1,
+   "w": 2,
    "l": 1,
    "p": 0,
-   "units": 6.0
+   "units": 21.25
   },
   "original": {
-   "w": 1,
+   "w": 2,
    "l": 1,
    "p": 0,
-   "units": -0.37
+   "units": 4.217
   },
   "series": [
    {
@@ -8756,8 +8921,14 @@
     "date": "2026-12-19",
     "alt": 6.0,
     "original": -0.37
+   },
+   {
+    "id": "joey-2026-12-20-401873131-PROP-over-alt-sethmcgowan",
+    "date": "2026-12-20",
+    "alt": 21.25,
+    "original": 4.217
    }
   ],
-  "pending": 2
+  "pending": 0
  }
 }

@@ -2003,15 +2003,17 @@
    "id": "bigboys-2026-12-20-401892970-PROP-over",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Russian hockey",
     "Prop: NHL shots",
     "Prop side: Over",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "The ring creaks when this one walks in. Matvei Michkov, born in Perm, Russia. My daily Russian, and he's built for January. 172 pounds of Michkov. Big enough. Matvei Michkov Over 1.5 shots tips the scale at -155 on Bovada (60.8% implied, 57.2% lean). I put it at 56.1%, which is -7.7% per unit. Record in NHL shots plays: 2-9-0, -7.9u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Matvei Michkov is listed at 172 lbs on the Philadelphia Flyers roster (ESPN). Russian hockey: born in Perm, Russia (ESPN roster)."
+   "reasoning": "The ring creaks when this one walks in. Matvei Michkov, born in Perm, Russia. My daily Russian, and he's built for January. 172 pounds of Michkov. Big enough. Matvei Michkov Over 1.5 shots tips the scale at -155 on Bovada (60.8% implied, 57.2% lean). I put it at 56.1%, which is -7.7% per unit. Record in NHL shots plays: 2-9-0, -7.9u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Matvei Michkov is listed at 172 lbs on the Philadelphia Flyers roster (ESPN). Russian hockey: born in Perm, Russia (ESPN roster).",
+   "final": "Matvei Michkov: 1 shots",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401910151",
@@ -2149,15 +2151,17 @@
    "id": "bigboys-2026-12-20-401873127-PROP-over",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Heaviest player",
     "Prop: NFL receiving yards",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Mawashi tied, salt thrown, here we go. 238 pounds of Okonkwo. Heaviest priced player in the building. DraftKings has Chig Okonkwo Over 38.5 receiving yards -109 (52.1% implied, 49.4% no-vig). 50.1% to win the bout, EV -4.0% per unit. Our fav (-149 to -101) bouts: 5-11-0, -7.2u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Chig Okonkwo is listed at 238 lbs on the Washington Commanders roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Mawashi tied, salt thrown, here we go. 238 pounds of Okonkwo. Heaviest priced player in the building. DraftKings has Chig Okonkwo Over 38.5 receiving yards -109 (52.1% implied, 49.4% no-vig). 50.1% to win the bout, EV -4.0% per unit. Our fav (-149 to -101) bouts: 5-11-0, -7.2u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Chig Okonkwo is listed at 238 lbs on the Washington Commanders roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Chig Okonkwo: 9 receiving yards",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401873131",
@@ -2223,15 +2227,17 @@
    "id": "bigboys-2026-12-20-401873131-PROP-over",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.926,
    "segments": [
     "Play: Lightest on team",
     "Prop: NFL receiving yards",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Somebody reinforce the floor. Even a dojo needs a little guy. Calvin Ridley, 190 pounds, the lightest priced man on the Tennessee Titans. I'll allow it once. Some people count calories. We count pounds of advantage. On DraftKings's scale: Calvin Ridley Over 9.5 receiving yards -108, 51.9% implied, 49.2% fair. My number: 49.9% to cash, EV -4.0% per unit. Record in fav (-149 to -101) plays: 5-11-0, -7.2u, so it's x0.53. Thin board: no true edge here; this is the daily-minimum play, kept small. Big man, big moment. Weigh-in: Calvin Ridley is listed at 190 lbs on the Tennessee Titans roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Somebody reinforce the floor. Even a dojo needs a little guy. Calvin Ridley, 190 pounds, the lightest priced man on the Tennessee Titans. I'll allow it once. Some people count calories. We count pounds of advantage. On DraftKings's scale: Calvin Ridley Over 9.5 receiving yards -108, 51.9% implied, 49.2% fair. My number: 49.9% to cash, EV -4.0% per unit. Record in fav (-149 to -101) plays: 5-11-0, -7.2u, so it's x0.53. Thin board: no true edge here; this is the daily-minimum play, kept small. Big man, big moment. Weigh-in: Calvin Ridley is listed at 190 lbs on the Tennessee Titans roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Calvin Ridley: 12 receiving yards",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401910152",
@@ -2329,56 +2335,56 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.04574,
-   "rec": 0.04045,
-   "dog": -0.08596,
+   "move": 0.04577,
+   "rec": 0.04048,
+   "dog": -0.08566,
    "home": 0.00098,
-   "over": 0.02792,
-   "long": -0.03688,
-   "heavy": 0.00166,
-   "philly": 0.0883,
-   "russian": -0.0733
+   "over": -0.00406,
+   "long": -0.03676,
+   "heavy": 1e-05,
+   "philly": 0.08833,
+   "russian": -0.10625
   },
   "segments": {
    "Play: Russian hockey": {
-    "n": 5,
+    "n": 6,
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 5.0,
-    "pl": -5.0
+    "risked": 6.0,
+    "pl": -6.0
    },
    "Prop: NHL shots": {
-    "n": 11,
+    "n": 12,
     "w": 2,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 11.5,
-    "pl": -7.872
+    "risked": 12.5,
+    "pl": -8.872
    },
    "Prop side: Over": {
-    "n": 9,
-    "w": 2,
-    "l": 7,
+    "n": 12,
+    "w": 3,
+    "l": 9,
     "p": 0,
-    "risked": 9.5,
-    "pl": -5.914
+    "risked": 12.5,
+    "pl": -6.988
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 16,
-    "w": 5,
-    "l": 11,
+    "n": 18,
+    "w": 6,
+    "l": 12,
     "p": 0,
-    "risked": 16.5,
-    "pl": -7.193
+    "risked": 18.5,
+    "pl": -7.267
    },
    "Play: Heaviest player": {
-    "n": 9,
+    "n": 10,
     "w": 2,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 10.0,
-    "pl": -6.372
+    "risked": 11.0,
+    "pl": -7.372
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -2389,12 +2395,12 @@
     "pl": -2.5
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -2.0
    },
    "Play: First basket": {
     "n": 5,
@@ -2485,20 +2491,20 @@
     "pl": -2.5
    },
    "Play: Lightest on team": {
-    "n": 3,
-    "w": 2,
+    "n": 4,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.802
+    "risked": 4.0,
+    "pl": 1.728
    },
    "Prop: NFL receiving yards": {
-    "n": 2,
-    "w": 2,
-    "l": 0,
+    "n": 4,
+    "w": 3,
+    "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": 1.802
+    "risked": 4.0,
+    "pl": 1.728
    },
    "Prop: NBA points": {
     "n": 4,
@@ -2510,6 +2516,113 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Dojo notes: Graded 3: 1-2-0, -1.07u. Trusting Russian hockey players less now (weight -0.073 -> -0.106). Cold spot: Prop side: Under (3-12, -9.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.07,
+      "picks": [
+       {
+        "pick": "Matvei Michkov Over 1.5 shots",
+        "price": -155,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Matvei Michkov: 1 shots"
+       },
+       {
+        "pick": "Chig Okonkwo Over 38.5 receiving yards",
+        "price": -109,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Chig Okonkwo: 9 receiving yards"
+       },
+       {
+        "pick": "Calvin Ridley Over 9.5 receiving yards",
+        "price": -108,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.93,
+        "final": "Calvin Ridley: 12 receiving yards"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "russian",
+      "name": "Russian hockey players",
+      "old": -0.0733,
+      "new": -0.1062,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0279,
+      "new": -0.0041,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.73,
+      "before": 1.089,
+      "after": 1.189
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 0.884,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NFL receiving yards",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.73,
+      "before": 1.229,
+      "after": 1.189
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Heaviest player",
+      "w": 2,
+      "l": 8,
+      "p": 0,
+      "pl": -7.37,
+      "before": 0.629,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 12,
+      "pl": -9.78
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting overs less now (weight +0.059 -> +0.028). Cold spot: Prop side: Under (3-12, -9.8u). Sizing it down.",
@@ -3809,7 +3922,7 @@
     ]
    }
   ],
-  "graded": 26,
+  "graded": 29,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3884,15 +3997,15 @@
    {
     "date": "2026-12-20",
     "w": {
-     "move": 0.04574,
-     "rec": 0.04045,
-     "dog": -0.08596,
+     "move": 0.04577,
+     "rec": 0.04048,
+     "dog": -0.08566,
      "home": 0.00098,
-     "over": 0.02792,
-     "long": -0.03688,
-     "heavy": 0.00166,
-     "philly": 0.0883,
-     "russian": -0.0733
+     "over": -0.00406,
+     "long": -0.03676,
+     "heavy": 1e-05,
+     "philly": 0.08833,
+     "russian": -0.10625
     }
    }
   ]
@@ -3911,18 +4024,18 @@
    "No Philly-college grad pick today: no prop on Brandon McManus, Chris Myarick, Collin Gillespie, David Martin-Robinson and others was priced in his range."
   ]
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 1,
-  "losses": 4,
+  "wins": 2,
+  "losses": 6,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -3.1,
-  "risked": 5.0,
-  "roi": -0.62,
-  "win_pct": 0.2
+  "pending": 2,
+  "units": -4.17,
+  "risked": 8.0,
+  "roi": -0.5212,
+  "win_pct": 0.25
  },
  "record_start": "2026-12-19"
 }

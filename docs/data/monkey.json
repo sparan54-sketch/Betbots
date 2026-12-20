@@ -1282,8 +1282,8 @@
    "id": "monkey-2026-12-20-401873132-SPREAD-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.913,
    "segments": [
     "Play: The Lock",
     "League: NFL",
@@ -1291,7 +1291,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Swept the LAN floor, filed the report, made the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Jacksonville Jaguars 24.4, Houston Texans 19.9, so this covers by +8 (72% to cover by my numbers). Somebody left a whole pizza in the Duck Derby booth. Evidence. Incident report: bet365 NJ posting Jacksonville Jaguars +3.5 at -103 (50.7% implied, 48.5% fair). Opened +3 -110; market has shifted 1.5% away from this side. Records say Jacksonville Jaguars is undervalued by ~13.5%. On the record: 54.2%, +6.9% per unit. Memory: The Lock plays are 2-1-0, +2.5u (sizing x1.25). End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.59 typical margins."
+   "reasoning": "Swept the LAN floor, filed the report, made the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Jacksonville Jaguars 24.4, Houston Texans 19.9, so this covers by +8 (72% to cover by my numbers). Somebody left a whole pizza in the Duck Derby booth. Evidence. Incident report: bet365 NJ posting Jacksonville Jaguars +3.5 at -103 (50.7% implied, 48.5% fair). Opened +3 -110; market has shifted 1.5% away from this side. Records say Jacksonville Jaguars is undervalued by ~13.5%. On the record: 54.2%, +6.9% per unit. Memory: The Lock plays are 2-1-0, +2.5u (sizing x1.25). End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.59 typical margins.",
+   "final": "Jacksonville Jaguars 16, Houston Texans 10",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401910152",
@@ -1522,15 +1524,17 @@
    "id": "monkey-2026-12-20-401873134-ML-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 3.6,
    "segments": [
     "League: NFL",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Ten-four, here's the play. Score Sheet: New Orleans Saints 20.5, Tampa Bay Buccaneers 27.1. Incident report: bet365 NJ posting New Orleans Saints ML at +240 (29.4% implied, 28.2% fair). Opened +170; market has shifted 9.3% away from this side. Records say New Orleans Saints is undervalued by ~17.5%. Assessment: 32.1% to hit, EV +9.2% per unit. Memory: no back-to-back plays are 5-7-0, -1.5u (sizing x1.17). Back on patrol. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.09 typical margins."
+   "reasoning": "Ten-four, here's the play. Score Sheet: New Orleans Saints 20.5, Tampa Bay Buccaneers 27.1. Incident report: bet365 NJ posting New Orleans Saints ML at +240 (29.4% implied, 28.2% fair). Opened +170; market has shifted 9.3% away from this side. Records say New Orleans Saints is undervalued by ~17.5%. Assessment: 32.1% to hit, EV +9.2% per unit. Memory: no back-to-back plays are 5-7-0, -1.5u (sizing x1.17). Back on patrol. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.09 typical margins.",
+   "final": "New Orleans Saints 32, Tampa Bay Buccaneers 20",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401873133",
@@ -1605,15 +1609,17 @@
    "id": "monkey-2026-12-20-401873133-SPREAD-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Scooter's parked by the pretzel stand. Listen up. Score Sheet: Miami Dolphins 16.8, Green Bay Packers 26.9, so this covers by +3.4 (60% to cover by my numbers). Spotted Miami Dolphins +13.5 -112 at bet365 NJ. 52.8% implied, 50.4% after the vig. Opened +10.5 -110; market has shifted 9.0% away from this side. Records say Miami Dolphins is undervalued by ~9.9%. On the record: 55.5%, +5.0% per unit. File on SPREAD plays: 7-5-0, +2.1u; sized x1.25. Over and out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.25 typical margins."
+   "reasoning": "Scooter's parked by the pretzel stand. Listen up. Score Sheet: Miami Dolphins 16.8, Green Bay Packers 26.9, so this covers by +3.4 (60% to cover by my numbers). Spotted Miami Dolphins +13.5 -112 at bet365 NJ. 52.8% implied, 50.4% after the vig. Opened +10.5 -110; market has shifted 9.0% away from this side. Records say Miami Dolphins is undervalued by ~9.9%. On the record: 55.5%, +5.0% per unit. File on SPREAD plays: 7-5-0, +2.1u; sized x1.25. Over and out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.25 typical margins.",
+   "final": "Miami Dolphins 7, Green Bay Packers 28",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   }
  ],
  "brain": {
@@ -1628,13 +1634,13 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.00318,
-   "rec": 0.04712,
-   "dog": -0.01539,
-   "home": -0.17755,
+   "move": -0.01418,
+   "rec": 0.084,
+   "dog": 0.02499,
+   "home": -0.21054,
    "over": 0.0,
-   "long": -0.01206,
-   "proj": 0.16314,
+   "long": -0.01203,
+   "proj": 0.17435,
    "rest": 0.05949
   },
   "segments": {
@@ -1647,60 +1653,60 @@
     "pl": -2.0
    },
    "Market: ML": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.66
+    "risked": 4.5,
+    "pl": 4.26
    },
    "Odds: dog (+200 to +399)": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.66
+    "risked": 4.5,
+    "pl": 4.26
    },
    "Rest: no back-to-back": {
-    "n": 12,
-    "w": 5,
-    "l": 7,
+    "n": 15,
+    "w": 7,
+    "l": 8,
     "p": 0,
-    "risked": 14.0,
-    "pl": -1.469
+    "risked": 20.0,
+    "pl": 3.544
    },
    "League: NFL": {
-    "n": 1,
-    "w": 1,
-    "l": 0,
-    "p": 0,
-    "risked": 1.0,
-    "pl": 0.877
-   },
-   "Market: SPREAD": {
-    "n": 12,
-    "w": 7,
-    "l": 5,
-    "p": 0,
-    "risked": 16.0,
-    "pl": 2.089
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 8,
-    "w": 4,
-    "l": 4,
-    "p": 0,
-    "risked": 12.0,
-    "pl": 1.259
-   },
-   "Play: The Lock": {
-    "n": 3,
-    "w": 2,
+    "n": 4,
+    "w": 3,
     "l": 1,
     "p": 0,
     "risked": 7.0,
-    "pl": 2.497
+    "pl": 5.89
+   },
+   "Market: SPREAD": {
+    "n": 14,
+    "w": 8,
+    "l": 6,
+    "p": 0,
+    "risked": 20.5,
+    "pl": 3.502
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 10,
+    "w": 5,
+    "l": 5,
+    "p": 0,
+    "risked": 16.5,
+    "pl": 2.672
+   },
+   "Play: The Lock": {
+    "n": 4,
+    "w": 3,
+    "l": 1,
+    "p": 0,
+    "risked": 10.0,
+    "pl": 5.41
    },
    "League: NBA": {
     "n": 4,
@@ -1792,6 +1798,153 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Incident report: Graded 3: 2-1-0, +5.01u. Trusting underdogs more now (weight -0.015 -> +0.025). Hot spot: League: NFL (3-1, +5.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 5.01,
+      "picks": [
+       {
+        "pick": "Jacksonville Jaguars +3.5",
+        "price": -103,
+        "units": 3.0,
+        "result": "win",
+        "pl": 2.91,
+        "final": "Jacksonville Jaguars 16, Houston Texans 10"
+       },
+       {
+        "pick": "New Orleans Saints ML",
+        "price": 240,
+        "units": 1.5,
+        "result": "win",
+        "pl": 3.6,
+        "final": "New Orleans Saints 32, Tampa Bay Buccaneers 20"
+       },
+       {
+        "pick": "Miami Dolphins +13.5",
+        "price": -112,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Miami Dolphins 7, Green Bay Packers 28"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0154,
+      "new": 0.025,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0471,
+      "new": 0.084,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1776,
+      "new": -0.2105,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1631,
+      "new": 0.1744,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0032,
+      "new": -0.0142,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 4.26,
+      "before": 1.073,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 4.26,
+      "before": 1.073,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 5.89,
+      "before": 1.114,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 7,
+      "l": 8,
+      "p": 0,
+      "pl": 3.54,
+      "before": 0.914,
+      "after": 1.194
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 5.41,
+      "before": 1.234,
+      "after": 1.419
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 3,
+      "l": 1,
+      "pl": 5.89
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "text": "Incident report: Graded 1: 1-0-0, +2.68u. Trusting Rest edge (back-to-backs) less now (weight +0.087 -> +0.059). Hot spot: League: NBA (3-1, +3.4u). Leaning in.",
@@ -2862,7 +3015,7 @@
     ]
    }
   ],
-  "graded": 15,
+  "graded": 18,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -2906,13 +3059,13 @@
    {
     "date": "2026-12-20",
     "w": {
-     "move": -0.00318,
-     "rec": 0.04712,
-     "dog": -0.01539,
-     "home": -0.17755,
+     "move": -0.01418,
+     "rec": 0.084,
+     "dog": 0.02499,
+     "home": -0.21054,
      "over": 0.0,
-     "long": -0.01206,
-     "proj": 0.16314,
+     "long": -0.01203,
+     "proj": 0.17435,
      "rest": 0.05949
     }
    }
@@ -2933,27 +3086,27 @@
   "NHL": {
    "su": [
     1,
-    1
+    2
    ],
    "ats": [
     0,
-    2,
+    3,
     0
    ]
   }
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 4,
-  "losses": 1,
+  "wins": 6,
+  "losses": 2,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 5.81,
-  "risked": 7.0,
-  "roi": 0.83,
-  "win_pct": 0.8
+  "pending": 2,
+  "units": 10.82,
+  "risked": 13.0,
+  "roi": 0.8323,
+  "win_pct": 0.75
  },
  "scoresheets": {
   "2026-12-17": [
@@ -4675,7 +4828,10 @@
     "away": "Philadelphia Flyers"
    },
    "home_line": 1.5,
-   "result": null
+   "result": {
+    "home": 1,
+    "away": 4
+   }
   },
   {
    "date": "2026-12-20",

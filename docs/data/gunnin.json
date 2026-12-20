@@ -2148,15 +2148,17 @@
    "id": "gunnin-2026-12-20-401924848-ML-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 10.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "*spurs jinglin'* Here we go. Clear the street, it's HIGH NOON. Today's long rifle shot. 99% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Found Niagara Purple Eagles ML at +1000 on bet365 NJ; 9.1% implied, 8.7% with the vig sh-shook out. Accordin' to the records, Niagara Purple Eagles's undervalued by roughly 23.1%. Gut and pencil both say 11.0%, EV +20.5%. I recollect every moonshot (+1001 and up) play: 2-3-0, +20.8u, so it's x1.60. Back to the r-rocker. That money figure comes from Action Network."
+   "reasoning": "*spurs jinglin'* Here we go. Clear the street, it's HIGH NOON. Today's long rifle shot. 99% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Found Niagara Purple Eagles ML at +1000 on bet365 NJ; 9.1% implied, 8.7% with the vig sh-shook out. Accordin' to the records, Niagara Purple Eagles's undervalued by roughly 23.1%. Gut and pencil both say 11.0%, EV +20.5%. I recollect every moonshot (+1001 and up) play: 2-3-0, +20.8u, so it's x1.60. Back to the r-rocker. That money figure comes from Action Network.",
+   "final": "Niagara Purple Eagles 79, Duquesne Dukes 76",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401910155",
@@ -2395,15 +2397,17 @@
    "id": "gunnin-2026-12-20-401922026-ML-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "Grab a sweet tea, this'll take a minute. The herd's got 97% of the money on the other side. I ain't part of no herd. My good eye's color blind and the other one don't work at all, so I don't read jerseys. I read the s-s-story. Idaho State Bengals ML pays +265 at bet365 NJ. Implied 27.4%, true 26.3%. Records say Idaho State Bengals is undervalued by ~15.8%. I r-reckon 31.2% to cash, +13.8% a unit. My too obvious shots have gone 3-7-0 for +15.6u; sizin' her x1.10. See y'all at high noon. That money figure comes from Action Network."
+   "reasoning": "Grab a sweet tea, this'll take a minute. The herd's got 97% of the money on the other side. I ain't part of no herd. My good eye's color blind and the other one don't work at all, so I don't read jerseys. I read the s-s-story. Idaho State Bengals ML pays +265 at bet365 NJ. Implied 27.4%, true 26.3%. Records say Idaho State Bengals is undervalued by ~15.8%. I r-reckon 31.2% to cash, +13.8% a unit. My too obvious shots have gone 3-7-0 for +15.6u; sizin' her x1.10. See y'all at high noon. That money figure comes from Action Network.",
+   "final": "Idaho State Bengals 68, North Dakota State Bison 89",
+   "graded_at": "2026-12-20T23:20:47.822111+00:00"
   },
   {
    "event_id": "401892977",
@@ -2501,41 +2505,41 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.03037,
-   "rec": 0.07205,
-   "dog": -0.00608,
-   "home": 0.00407,
+   "move": 0.03452,
+   "rec": 0.11842,
+   "dog": 0.028,
+   "home": -0.03001,
    "over": 0.0,
-   "long": 0.02081,
-   "due": 0.36327,
-   "hot": 0.27691,
-   "obvious": 0.27853,
+   "long": 0.07412,
+   "due": 0.36311,
+   "hot": 0.27697,
+   "obvious": 0.31265,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 5,
-    "w": 0,
+    "n": 6,
+    "w": 1,
     "l": 5,
     "p": 0,
-    "risked": 6.5,
-    "pl": -6.5
+    "risked": 7.5,
+    "pl": 3.5
    },
    "League: NCAAB": {
-    "n": 15,
-    "w": 3,
-    "l": 12,
+    "n": 17,
+    "w": 4,
+    "l": 13,
     "p": 0,
-    "risked": 25.0,
-    "pl": 8.6
+    "risked": 28.0,
+    "pl": 16.6
    },
    "Market: ML": {
-    "n": 21,
-    "w": 4,
-    "l": 17,
+    "n": 23,
+    "w": 5,
+    "l": 18,
     "p": 0,
-    "risked": 36.5,
-    "pl": 8.5
+    "risked": 39.5,
+    "pl": 16.5
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 5,
@@ -2546,20 +2550,20 @@
     "pl": -8.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 17,
+    "n": 18,
     "w": 4,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 35.5,
-    "pl": -0.95
+    "risked": 37.5,
+    "pl": -2.95
    },
    "Signal: too obvious": {
-    "n": 10,
+    "n": 11,
     "w": 3,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 18.0,
-    "pl": 15.6
+    "risked": 20.0,
+    "pl": 13.6
    },
    "League: NHL": {
     "n": 3,
@@ -2602,12 +2606,12 @@
     "pl": -2.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 5,
-    "w": 2,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 5.0,
-    "pl": 20.8
+    "risked": 6.0,
+    "pl": 30.8
    },
    "League: NBA": {
     "n": 4,
@@ -2643,6 +2647,142 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-20",
+    "text": "Campfire notes: Graded 2: 1-1-0, +8.00u. Trusting longshots more now (weight +0.021 -> +0.074). Cold spot: Odds: longshot (+400 to +1000) (0-5, -8.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (3-3, +30.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 8.0,
+      "picks": [
+       {
+        "pick": "Niagara Purple Eagles ML",
+        "price": 1000,
+        "units": 1.0,
+        "result": "win",
+        "pl": 10.0,
+        "final": "Niagara Purple Eagles 79, Duquesne Dukes 76"
+       },
+       {
+        "pick": "Idaho State Bengals ML",
+        "price": 265,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Idaho State Bengals 68, North Dakota State Bison 89"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0208,
+      "new": 0.0741,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0721,
+      "new": 0.1184,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2785,
+      "new": 0.3126,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0061,
+      "new": 0.028,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0041,
+      "new": -0.03,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0304,
+      "new": 0.0345,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: High Noon (+500 or longer)",
+      "w": 1,
+      "l": 5,
+      "p": 0,
+      "pl": 3.5,
+      "before": 0.607,
+      "after": 1.333
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 5,
+      "l": 18,
+      "p": 0,
+      "pl": 16.5,
+      "before": 1.324,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 14,
+      "p": 0,
+      "pl": -2.95,
+      "before": 0.969,
+      "after": 0.909
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 5,
+      "pl": -8.0
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 3,
+      "l": 3,
+      "pl": 30.8
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "text": "Campfire notes: Graded 4: 0-4-0, -8.00u. Trusting underdogs less now (weight +0.059 -> -0.006). Cold spot: Odds: longshot (+400 to +1000) (0-5, -8.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-3, +20.8u). Leaning in.",
@@ -3766,7 +3906,7 @@
     ]
    }
   ],
-  "graded": 27,
+  "graded": 29,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3842,20 +3982,35 @@
      "obvious": 0.27853,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-20",
+    "w": {
+     "move": 0.03452,
+     "rec": 0.11842,
+     "dog": 0.028,
+     "home": -0.03001,
+     "over": 0.0,
+     "long": 0.07412,
+     "due": 0.36311,
+     "hot": 0.27697,
+     "obvious": 0.31265,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-20T19:14:42.671694+00:00",
+ "updated": "2026-12-20T23:20:47.822111+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 6,
-  "losses": 21,
+  "wins": 7,
+  "losses": 22,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 11.85,
-  "risked": 48.5,
-  "roi": 0.2443,
-  "win_pct": 0.2222
+  "pending": 3,
+  "units": 19.85,
+  "risked": 51.5,
+  "roi": 0.3854,
+  "win_pct": 0.2414
  }
 }

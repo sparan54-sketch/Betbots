@@ -2968,8 +2968,9 @@ function noticeHtml(n, b) {
 function postNotice(tab) {
   const n = NOTICES[tab], below = n && document.querySelector(`#tab-${tab} .below`);
   if (!below || below.querySelector(".notice")) return;
-  // on the LAN Party tab Monkey's card sits above the poster
-  const first = tab === "lan" && below.querySelector(":scope > .sumb.mk");
+  // a bot's card always sits above the poster (Joey's and Kok's are already up on the house; Monkey, Chode and
+  // Big Boys open their .below with theirs)
+  const first = below.querySelector(":scope > .sumb:first-child");
   if (first) first.insertAdjacentHTML("afterend", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
   else below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
 }

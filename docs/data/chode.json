@@ -4405,15 +4405,17 @@
    "id": "chode-2026-12-20-401915940-SPREAD-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.364,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Hold on, gotta find the remote. Okay. KOK FADE. Somebody check on Kok Bot's owner, because Duke Blue Devils ML is a cry for help. I'm taking the other side and buying a new recliner with his money. DraftKings has USC Trojans -5.5 -110 (52.4% implied, 50.0% no-vig). Line came out -2.5 -108. Moved 9.0% toward this side since. That's the money talkin'. I got it 56.7% to hit, +8.3% a unit. Been here before: SPREAD plays went 8-16-0, -14.0u. Sizing x0.35. Chode has spoken. Faded Kok's Duke Blue Devils ML +190: my number on it was 27.1%, EV -21.3%; the exact other side was out of range, so this is the in-range fade of the same game."
+   "reasoning": "Hold on, gotta find the remote. Okay. KOK FADE. Somebody check on Kok Bot's owner, because Duke Blue Devils ML is a cry for help. I'm taking the other side and buying a new recliner with his money. DraftKings has USC Trojans -5.5 -110 (52.4% implied, 50.0% no-vig). Line came out -2.5 -108. Moved 9.0% toward this side since. That's the money talkin'. I got it 56.7% to hit, +8.3% a unit. Been here before: SPREAD plays went 8-16-0, -14.0u. Sizing x0.35. Chode has spoken. Faded Kok's Duke Blue Devils ML +190: my number on it was 27.1%, EV -21.3%; the exact other side was out of range, so this is the in-range fade of the same game.",
+   "final": "Duke Blue Devils 75, USC Trojans 82",
+   "graded_at": "2026-12-21T13:31:44.837579+00:00"
   },
   {
    "event_id": "401929008",
@@ -4480,15 +4482,17 @@
    "id": "chode-2026-12-20-401929008-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Public Fade",
     "League: NCAAB",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*cracks a beer* PUBLIC FADE. 99% of the money is on the other side. When the whole sports bar agrees, the sports bar is wrong. bet365 NJ's got Hawai'i Rainbow Warriors ML at -116: 53.7% implied, 51.3% without the juice. Opened -104; market has shifted 3.4% toward this side. Looked it up between commercials: Hawai'i Rainbow Warriors, undervalued by ~5.8%. 46.6% to cash, EV -13.2%. Did that math with a beer in my hand. My NCAAB plays: 4-9-0, -7.3u, so it's x0.44. Thin board: no true edge here; this is the daily-minimum play, kept small. Lock it. Then grab me a Lager. Public split: 42% of tickets, 1% of the money on this side (Action Network)."
+   "reasoning": "*cracks a beer* PUBLIC FADE. 99% of the money is on the other side. When the whole sports bar agrees, the sports bar is wrong. bet365 NJ's got Hawai'i Rainbow Warriors ML at -116: 53.7% implied, 51.3% without the juice. Opened -104; market has shifted 3.4% toward this side. Looked it up between commercials: Hawai'i Rainbow Warriors, undervalued by ~5.8%. 46.6% to cash, EV -13.2%. Did that math with a beer in my hand. My NCAAB plays: 4-9-0, -7.3u, so it's x0.44. Thin board: no true edge here; this is the daily-minimum play, kept small. Lock it. Then grab me a Lager. Public split: 42% of tickets, 1% of the money on this side (Action Network).",
+   "final": "UC Irvine Anteaters 72, Hawai'i Rainbow Warriors 70",
+   "graded_at": "2026-12-21T13:31:44.837579+00:00"
   },
   {
    "event_id": "401910157",
@@ -4980,62 +4984,62 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.32646,
-   "rec": 0.00585,
-   "dog": -0.0975,
-   "home": 0.14056,
-   "over": 0.21402,
-   "long": -0.23847,
-   "sharp": 0.41414
+   "move": 0.34084,
+   "rec": -0.00374,
+   "dog": -0.09726,
+   "home": 0.1385,
+   "over": 0.2135,
+   "long": -0.23837,
+   "sharp": 0.45033
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 12,
-    "w": 4,
+    "n": 13,
+    "w": 5,
     "l": 8,
     "p": 0,
-    "risked": 18.5,
-    "pl": -6.406
+    "risked": 20.0,
+    "pl": -5.042
    },
    "League: NCAAW": {
-    "n": 12,
-    "w": 4,
+    "n": 13,
+    "w": 5,
     "l": 8,
     "p": 0,
-    "risked": 18.5,
-    "pl": -6.406
+    "risked": 20.0,
+    "pl": -5.042
    },
    "Market: SPREAD": {
-    "n": 24,
-    "w": 8,
+    "n": 25,
+    "w": 9,
     "l": 16,
     "p": 0,
-    "risked": 39.0,
-    "pl": -13.987
+    "risked": 40.5,
+    "pl": -12.623
    },
    "Odds: fav (-149 to -101)": {
-    "n": 32,
-    "w": 16,
-    "l": 16,
-    "p": 0,
-    "risked": 46.0,
-    "pl": -4.184
-   },
-   "League: NCAAB": {
-    "n": 13,
-    "w": 4,
-    "l": 9,
-    "p": 0,
-    "risked": 23.0,
-    "pl": -7.344
-   },
-   "Market: ML": {
-    "n": 30,
-    "w": 13,
+    "n": 34,
+    "w": 17,
     "l": 17,
     "p": 0,
-    "risked": 49.5,
-    "pl": -4.934
+    "risked": 49.0,
+    "pl": -4.32
+   },
+   "League: NCAAB": {
+    "n": 14,
+    "w": 4,
+    "l": 10,
+    "p": 0,
+    "risked": 24.5,
+    "pl": -8.844
+   },
+   "Market: ML": {
+    "n": 31,
+    "w": 13,
+    "l": 18,
+    "p": 0,
+    "risked": 51.0,
+    "pl": -6.434
    },
    "Odds: short dog (+100 to +199)": {
     "n": 21,
@@ -5054,12 +5058,12 @@
     "pl": -3.339
    },
    "Play: Public Fade": {
-    "n": 10,
+    "n": 11,
     "w": 3,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 15.0,
-    "pl": -3.81
+    "risked": 16.5,
+    "pl": -5.31
    },
    "Market: TOTAL": {
     "n": 10,
@@ -5175,6 +5179,142 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Chode notes: Graded 2: 1-1-0, -0.14u. Trusting sharp money (money % vs tickets %) more now (weight +0.414 -> +0.450). Cold spot: Market: SPREAD (9-16, -12.6u). Sizing it down. Hot spot: League: NBA (9-6, +5.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.14,
+      "picks": [
+       {
+        "pick": "USC Trojans -5.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.36,
+        "final": "Duke Blue Devils 75, USC Trojans 82"
+       },
+       {
+        "pick": "Hawai'i Rainbow Warriors ML",
+        "price": -116,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "UC Irvine Anteaters 72, Hawai'i Rainbow Warriors 70"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.4141,
+      "new": 0.4503,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3265,
+      "new": 0.3408,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0059,
+      "new": -0.0037,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1406,
+      "new": 0.1385,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 5,
+      "l": 8,
+      "p": 0,
+      "pl": -5.04,
+      "before": 0.715,
+      "after": 0.777
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Kok Fade",
+      "w": 5,
+      "l": 8,
+      "p": 0,
+      "pl": -5.04,
+      "before": 0.715,
+      "after": 0.777
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Public Fade",
+      "w": 3,
+      "l": 8,
+      "p": 0,
+      "pl": -5.31,
+      "before": 0.798,
+      "after": 0.742
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 4,
+      "l": 10,
+      "p": 0,
+      "pl": -8.84,
+      "before": 0.715,
+      "after": 0.679
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 9,
+      "l": 16,
+      "p": 0,
+      "pl": -12.62,
+      "before": 0.645,
+      "after": 0.681
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 9,
+      "l": 16,
+      "pl": -12.62
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 9,
+      "l": 6,
+      "pl": 5.17
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Chode notes: Graded 1: 0-1-0, -2.50u. Trusting home teams less now (weight +0.167 -> +0.141). Cold spot: Market: SPREAD (8-16, -14.0u). Sizing it down. Hot spot: League: NBA (9-6, +5.2u). Leaning in.",
@@ -7943,7 +8083,7 @@
     ]
    }
   ],
-  "graded": 64,
+  "graded": 66,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -8080,28 +8220,28 @@
    {
     "date": "2026-12-21",
     "w": {
-     "move": 0.32646,
-     "rec": 0.00585,
-     "dog": -0.0975,
-     "home": 0.14056,
-     "over": 0.21402,
-     "long": -0.23847,
-     "sharp": 0.41414
+     "move": 0.34084,
+     "rec": -0.00374,
+     "dog": -0.09726,
+     "home": 0.1385,
+     "over": 0.2135,
+     "long": -0.23837,
+     "sharp": 0.45033
     }
    }
   ]
  },
- "updated": "2026-12-21T05:03:13.683671+00:00",
+ "updated": "2026-12-21T13:31:44.837579+00:00",
  "summary": {
-  "wins": 3,
-  "losses": 5,
+  "wins": 4,
+  "losses": 6,
   "pushes": 0,
   "voids": 0,
-  "pending": 7,
-  "units": -4.0,
-  "risked": 13.0,
-  "roi": -0.3077,
-  "win_pct": 0.375
+  "pending": 5,
+  "units": -4.14,
+  "risked": 16.0,
+  "roi": -0.2587,
+  "win_pct": 0.4
  },
  "preseason": [],
  "season_start": "2026-12-07",

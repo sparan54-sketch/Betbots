@@ -32,6 +32,7 @@
   nav button[data-tab="joey"][aria-selected="true"] { background: linear-gradient(90deg, #ff4fa3, #19d3c5); color: #111; }
   nav button[data-tab="kok"][aria-selected="true"] { background: #8a5a2b; color: #fff3d6; }
   nav button[data-tab="lan"][aria-selected="true"] { background: #ffd21f; color: #141414; box-shadow: inset 0 -5px 0 #141414; }
+  nav button[data-tab="cartel"][aria-selected="true"] { background: linear-gradient(90deg, #006847 0 33%, #fff 33% 67%, #ce1126 67%); color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   nav button[data-tab="chode"][aria-selected="true"] { background: linear-gradient(#00606b, #004c54); color: #fff; }
   main section[hidden] { display: none; }
@@ -45,6 +46,7 @@
   @media (max-width: 760px) {
     nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
     nav button { padding: 7px 2px; font-size: 10.5px; line-height: 1.15; white-space: normal; }
+    nav button[data-tab="cartel"] { grid-column: 1 / -1; }
     .scene { height: 72vw; min-height: 300px; }
     .board-wrap { position: relative; right: auto; top: auto; width: auto; margin: -34px 12px 0; }
     .plaque { left: 12px; bottom: 44px; }
@@ -289,6 +291,12 @@
   .t-lan .scene-title b.struck { display: table; position: relative; }
   .t-lan .scene-title b.struck::after { content: ""; position: absolute; left: -4%; right: -4%; top: 48%; height: .16em; background: #e4002b; border-radius: 3px; transform: rotate(-4deg); box-shadow: 0 2px 6px #0008; }
   .t-lan .scene-title span.future { font: 400 clamp(13px, 2cqw, 20px) Bungee, sans-serif; color: #ffd34d; background: #7a0f1d; border: 2px solid #ffd34d; padding: 3px 10px; letter-spacing: 1px; }
+  .t-cartel { background: #f3e6cf; min-height: 70vh; }
+  .cartel { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; }
+  .cartel-title { font: 400 clamp(26px, 6vw, 44px)/1.1 Bungee, sans-serif; color: #006847; margin: 4px 0 16px; text-shadow: 2px 2px 0 #ce1126; }
+  .cartel figure { margin: 0; border: 6px solid #fff; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,.35); background: #fff; }
+  .cartel img { display: block; width: 100%; height: auto; }
+  .cartel-soon { margin: 18px auto 0; max-width: 520px; padding: 12px 16px; border-radius: 10px; background: #fff; color: #3b2a1a; font: 500 15px/1.4 Inter, system-ui, sans-serif; border: 2px dashed #ce1126; }
   nav button[data-tab="lan"] s { text-decoration: line-through #e4002b 3px; }
   /* management notice: a taped-up paper poster at the top of each bot's tab (not the Gunnin' Ranch) */
   .below .notice { display: grid; grid-template-columns: 190px 1fr; gap: 20px; align-items: center; max-width: 880px; margin: 4px auto 30px;
@@ -605,6 +613,7 @@
     <button role="tab" data-tab="bigboys" aria-selected="false">The Big Boys Dojo</button>
     <button role="tab" data-tab="ceo" aria-selected="false">The Round Table</button>
     <button role="tab" data-tab="hood" aria-selected="false">The Neighborhood</button>
+    <button role="tab" data-tab="cartel" aria-selected="false">Cervesa de Mesa Cartele</button>
   </nav>
 </div></div>
 <main>
@@ -616,6 +625,7 @@
   <section id="tab-bigboys" class="t-bigboys" hidden></section>
   <section id="tab-ceo" class="t-ceo" hidden></section>
   <section id="tab-hood" class="t-hood" hidden></section>
+  <section id="tab-cartel" class="t-cartel" hidden></section>
 </main>
 <footer id="footer"></footer>
 
@@ -1562,6 +1572,13 @@ function renderLog(k) {
 }
 
 // ---------------------------------------------------------------- neighborhood
+function renderCartel() {
+  // the user's own picture, shown exactly as sent; the bot behind this tab is still being built
+  document.getElementById("tab-cartel").innerHTML = `<div class="cartel">
+    <h2 class="cartel-title">Cervesa de Mesa Cartele</h2>
+    <figure><img src="img/cartele.jpg" width="864" height="1152" alt="Three men on a dirt street in a small town: one sits on an adobe wall in a green and red Knicks jersey, an older man in a green jersey flexes beside a walker, and a small man in an orange New York jersey runs barefoot, kicking up dust."></figure>
+    <div class="cartel-soon"><b>Bot coming soon.</b> This tab's bot is still in the making: no picks or record yet.</div></div>`;
+}
 function renderHood() {
   const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
@@ -2975,10 +2992,10 @@ function postNotice(tab) {
   else below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
 }
 function draw(tab) { drawTab(tab); postNotice(tab); }
-function drawTab(tab) { if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+function drawTab(tab) { if (tab === "cartel") renderCartel(); else if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -3006,7 +3023,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
   const h = location.hash.slice(1) === "mall" ? "lan" : location.hash.slice(1);
-  show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood"].includes(h) ? h : "joey");
+  show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

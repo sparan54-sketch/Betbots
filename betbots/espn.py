@@ -31,7 +31,7 @@ LEAGUES = {
     "LIGUE1": ("Ligue 1", "soccer/fra.1", "soccer", {}),
     "UCL": ("Champions League", "soccer/uefa.champions", "soccer", {}),
     "MLS": ("MLS", "soccer/usa.1", "soccer", {}),
-    "LIGAMX": ("Liga MX", "soccer/mex.1", "soccer", {}),   # Cartele Bot's only (see cartel.ONLY_HIS)
+    "LIGAMX": ("Liga MX", "soccer/mex.1", "soccer", {}),   # El Chapo de Whíte Gauncho Bot's only (see cartel.ONLY_HIS)
 }
 
 # Rough win-probability value of one point of line movement, per family (spread, total).

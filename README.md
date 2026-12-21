@@ -83,7 +83,7 @@ posted: no special that Tuesday, and his post says why.
 - Chode's Kok Fade skips props (it fades game lines, the Devils pick included); Marty's Joey-vs-Kok call reads
   Kok's card as posted.
 
-### Cartele Bot, "El Patrón de la Mesa" (tab: Cervesa de Mesa Cartele, from Dec 21, 2026)
+### El Chapo de Whíte Gauncho Bot, "El Patrón de la Mesa" (tab: Cervesa de Mesa Cartele, from Dec 21, 2026)
 
 He only speaks and writes Spanish: his write-ups, his posts, his lessons and his whole tab. Five picks a day and
 **exactly 10u a day** across them (his own 1u-3u stake on each, scaled to 10u in half-unit pieces), priced **-150 to

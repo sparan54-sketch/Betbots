@@ -369,7 +369,7 @@ def choose(bot, st, games, extra=None):
     `extra` is a list of already-verified candidates (Marty's CS2 board) and their drop reasons."""
     taken = {p["event_id"] for p in st["picks"]}
     lo, hi = bot.odds_range
-    if bot.slug != "cartel":    # leagues added for Cartele Bot alone never reach the other bots
+    if bot.slug != "cartel":    # leagues added for El Chapo de Whíte Gauncho Bot alone never reach the other bots
         games = [g for g in games if g["league"] not in cartel.ONLY_HIS]
     cands, drops = verified_candidates(games, taken, lo, hi)
     st.pop("_props_note", None)
@@ -379,7 +379,7 @@ def choose(bot, st, games, extra=None):
         pc, note = joeyprops.candidates(nba, taken, lo, hi, budget=cartel.PROP_BUDGET) if nba else ([], None)
         cands += pc
         if note:
-            print(f"  Cartele Bot props: {note}")
+            print(f"  El Chapo de Whíte Gauncho Bot props: {note}")
     if bot.plan:
         # Kok: women's college basketball + NHL shots props every night, plus the Devils when they play. The rest of
         # the board stays in reach only to fill a thin night up to 7 (see KokGobler.select).
@@ -580,7 +580,7 @@ def card_notes(mix, card, equalized):
 
 
 def announcement_es(bot, picks, st):
-    """Cartele Bot's post: all in Spanish."""
+    """El Chapo de Whíte Gauncho Bot's post: all in Spanish."""
     s = summarize(record_picks(bot.slug, st["picks"]))
     days = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
     lines = [f"**{bot.name}** ({bot.nickname}) | temporada {s['wins']}-{s['losses']}-{s['pushes']}, "

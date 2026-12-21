@@ -36,7 +36,7 @@ from . import brain as B
 from . import cartel
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot, Israeli CEO Bot and Cartele Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot, Israeli CEO Bot and El Chapo de Whíte Gauncho Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -1504,9 +1504,9 @@ class IsraeliCEO(Persona):
 
 
 class CarteleBot(Persona):
-    """Cartele Bot: the bot of the Cervesa de Mesa Cartele tab. Speaks and writes only Spanish (see cartel.py)."""
+    """El Chapo de Whíte Gauncho Bot: the bot of the Cervesa de Mesa Cartele tab. Speaks and writes only Spanish (see cartel.py)."""
     slug = "cartel"
-    name = "Cartele Bot"
+    name = "El Chapo de Whíte Gauncho Bot"
     nickname = "El Patrón de la Mesa"
     spanish = True
     table = False           # not a seat at the CEO's round table

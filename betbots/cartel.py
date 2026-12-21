@@ -1,4 +1,4 @@
-"""Cartele Bot, the bot of the Cervesa de Mesa Cartele tab (from Dec 21, 2026). He only speaks Spanish.
+"""El Chapo de Whíte Gauncho Bot, the bot of the Cervesa de Mesa Cartele tab (from Dec 21, 2026). He only speaks Spanish.
 
 His board:
   - Soccer first, and only the top league of six countries: Liga MX (Mexico), MLS (USA), Premier League (England),

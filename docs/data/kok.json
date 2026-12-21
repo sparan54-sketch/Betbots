@@ -3824,15 +3824,17 @@
    "id": "kok-2026-12-20-401892974-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: big fav (-175 to -150)",
     "Signal: record edge"
    ],
-   "reasoning": "I woke up and chose underdogs. House rule: Kok Bot rides with the Devils. No spreadsheet, no notes, just loyalty. bet365 NJ is serving New Jersey Devils ML at -163: 62.0% implied, 59.6% with the vig removed, sweetie. Check the standings, sweetie: New Jersey Devils is undervalued by ~9.8%. My read: 61.9% to land, -0.1% on every unit. My diary on ML plays: 13-23-0, -10.7u, so it's sized x0.46. Kisses."
+   "reasoning": "I woke up and chose underdogs. House rule: Kok Bot rides with the Devils. No spreadsheet, no notes, just loyalty. bet365 NJ is serving New Jersey Devils ML at -163: 62.0% implied, 59.6% with the vig removed, sweetie. Check the standings, sweetie: New Jersey Devils is undervalued by ~9.8%. My read: 61.9% to land, -0.1% on every unit. My diary on ML plays: 13-23-0, -10.7u, so it's sized x0.46. Kisses.",
+   "final": "Nashville Predators 3, New Jersey Devils 2",
+   "graded_at": "2026-12-21T05:03:11.541363+00:00"
   },
   {
    "event_id": "401915940",
@@ -4068,6 +4070,287 @@
    "reasoning": "Babes, sit down for this one. Volume, darling. Hagens doesn't do shy. Spotted at FanDuel: James Hagens Over 1.5 shots -120 (54.5% on paper, 51.5% without the juice). 53.6% to hit by my count; -1.7% a unit. Delicious. Past NHL player shots looks went 4-6-0, -3.3u; we size it x0.50, darling. The slate is giving nothing. Daily-minimum play, small and cute. Main character energy only.",
    "final": "James Hagens: 3 shots on goal",
    "graded_at": "2026-12-20T23:20:47.822111+00:00"
+  },
+  {
+   "event_id": "401917767",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-21T21:00Z",
+   "matchup": "Montana State Bobcats @ Santa Clara Broncos",
+   "market": "ML",
+   "side": "home",
+   "team": "Santa Clara Broncos",
+   "pick": "Santa Clara Broncos ML",
+   "line": null,
+   "open_line": null,
+   "price": 181,
+   "open_price": null,
+   "implied": 0.3559,
+   "fair": 0.3451,
+   "prob": 0.3809,
+   "ev": 0.0704,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.0885125336161598,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.497,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-21T05:03:19+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-21-401917767-ML-home",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Fluff the pillows, we're doing a deep dive. Underdog energy is my whole personality. Kalshi is serving Santa Clara Broncos ML at +181: 35.6% implied, 34.5% with the vig removed, sweetie. Check the standings, sweetie: Santa Clara Broncos is undervalued by ~21.8%. The math says 38.1%, EV +7.0%. Numbers never lie to me, babe. Past ML looks went 14-25-0, -11.0u; we size it x0.50, darling. We love an underdog era."
+  },
+  {
+   "event_id": "401918591",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-21T19:00Z",
+   "matchup": "Longwood Lancers @ Bethune-Cookman Wildcats",
+   "market": "ML",
+   "side": "home",
+   "team": "Bethune-Cookman Wildcats",
+   "pick": "Bethune-Cookman Wildcats ML",
+   "line": null,
+   "open_line": null,
+   "price": 134,
+   "open_price": null,
+   "implied": 0.4274,
+   "fair": 0.4093,
+   "prob": 0.4397,
+   "ev": 0.0289,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.8627091825371571,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.497,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-21T05:03:19+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-21-401918591-ML-home",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Okay, hold my iced latte. Underdog energy is my whole personality. Spotted at Kalshi: Bethune-Cookman Wildcats ML +134 (42.7% on paper, 40.9% without the juice). The records say Bethune-Cookman Wildcats is undervalued by about 17.2%. The receipts don't lie. My read: 44.0% to land, +2.9% on every unit. My diary on ML plays: 14-25-0, -11.0u, so it's sized x0.50. Don't @ me."
+  },
+  {
+   "event_id": "401929106",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-22T00:00Z",
+   "matchup": "Bowling Green Falcons @ Purdue Fort Wayne Mastodons",
+   "market": "ML",
+   "side": "home",
+   "team": "Purdue Fort Wayne Mastodons",
+   "pick": "Purdue Fort Wayne Mastodons ML",
+   "line": null,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4954,
+   "prob": 0.5288,
+   "ev": 0.0422,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.5902922617483017,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.435,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-21T05:03:19+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-21-401929106-ML-home",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Grab your fan, it's getting hot. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. The look at Kalshi: Purdue Fort Wayne Mastodons ML -103. 50.7% implied, 49.5% fair. Gorgeous. Purdue Fort Wayne Mastodons is undervalued by roughly 11.8% by the win-loss tea. I have it at 52.9%, darling, so +4.2% per unit. I never forget a ML play: 14-25-0, -11.0u. Sizing x0.43. Toodles."
+  },
+  {
+   "event_id": "401927092",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-21T16:30Z",
+   "matchup": "Towson Tigers @ Stetson Hatters",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Stetson Hatters",
+   "pick": "Stetson Hatters +10.5",
+   "line": 10.5,
+   "open_line": null,
+   "price": -168,
+   "open_price": null,
+   "implied": 0.6269,
+   "fair": 0.5841,
+   "prob": 0.6239,
+   "ev": -0.0047,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.843055783217588,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.354,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-21T05:03:19+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-21-401927092-SPREAD-home",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: big fav (-175 to -150)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Gather your pearls, everyone. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Stetson Hatters +10.5 at -168 on Kalshi, darling: 62.7% implied and 58.4% once you take the makeup off. Records read Stetson Hatters as undervalued by ~16.9%. I'm just the messenger. 62.4% to hit by my count; -0.5% a unit. Delicious. Past record edge looks went 13-25-0, -8.5u; we size it x0.35, darling. The slate is giving nothing. Daily-minimum play, small and cute. Screenshot this."
+  },
+  {
+   "event_id": "401892979",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-22T00:00Z",
+   "matchup": "St. Louis Blues @ Florida Panthers",
+   "market": "SHOTS",
+   "side": "over",
+   "team": null,
+   "pick": "Matthew Tkachuk Over 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": -102,
+   "open_price": null,
+   "implied": 0.505,
+   "fair": 0.4735,
+   "prob": 0.4953,
+   "ev": -0.0192,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.607,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/5de6d12180d75fba9029f84a5651b836/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/5de6d12180d75fba9029f84a5651b836/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-21T05:03:27+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Matthew Tkachuk",
+   "id": "kok-2026-12-21-401892979-SHOTS-over",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: NHL player shots",
+    "NHL shots: Over",
+    "NHL shots odds: fav (-149 to -101)"
+   ],
+   "reasoning": "I woke up and chose underdogs. Tkachuk shoots like he's got a reservation to make. I'm counting every puck. FanDuel has Matthew Tkachuk Over 2.5 shots -102 (50.5% implied, 47.3% no-vig). My number: 49.5% to cash, EV -1.9% per unit. My diary on NHL player shots plays: 5-6-0, -2.5u, so it's sized x0.61. Thin board today, babe: no true edge, so it's the minimum play, kept tiny. Iconic behavior, honestly."
   }
  ],
  "brain": {
@@ -4080,12 +4363,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.45079,
-   "rec": 0.19159,
-   "dog": -0.0588,
-   "home": 0.07884,
-   "over": 0.08981,
-   "long": 0.07205
+   "move": -0.45468,
+   "rec": 0.17362,
+   "dog": -0.05859,
+   "home": 0.04124,
+   "over": 0.0898,
+   "long": 0.07208
   },
   "segments": {
    "League: NCAAB": {
@@ -4097,12 +4380,12 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 38,
+    "n": 39,
     "w": 14,
-    "l": 24,
+    "l": 25,
     "p": 0,
-    "risked": 48.0,
-    "pl": -10.014
+    "risked": 49.0,
+    "pl": -11.014
    },
    "Odds: short dog (+100 to +199)": {
     "n": 23,
@@ -4137,12 +4420,12 @@
     "pl": -10.74
    },
    "Signal: record edge": {
-    "n": 37,
+    "n": 38,
     "w": 13,
-    "l": 24,
+    "l": 25,
     "p": 0,
-    "risked": 42.0,
-    "pl": -7.484
+    "risked": 43.0,
+    "pl": -8.484
    },
    "League: NCAAW": {
     "n": 52,
@@ -4185,12 +4468,12 @@
     "pl": -3.997
    },
    "Odds: big fav (-175 to -150)": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": -3.0
    },
    "Market: TOTAL": {
     "n": 4,
@@ -4233,12 +4516,12 @@
     "pl": 0.696
    },
    "League: NHL": {
-    "n": 3,
+    "n": 4,
     "w": 2,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -0.089
+    "risked": 4.0,
+    "pl": -1.089
    },
    "Signal: steam (line moved our way)": {
     "n": 1,
@@ -4250,6 +4533,87 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight +0.079 -> +0.041). Cold spot: Market: ML (14-25, -11.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "New Jersey Devils ML",
+        "price": -163,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Nashville Predators 3, New Jersey Devils 2"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0788,
+      "new": 0.0412,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1916,
+      "new": 0.1736,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.4508,
+      "new": -0.4547,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -1.09,
+      "before": 0.991,
+      "after": 0.897
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "before": 0.796,
+      "after": 0.726
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 14,
+      "l": 25,
+      "pl": -11.01
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "text": "Dear diary: Graded 3: 2-1-0, +1.56u. Trusting team records more now (weight +0.173 -> +0.192). Cold spot: Odds: dog (+200 to +399) (2-10, -10.7u). Sizing it down.",
@@ -6984,7 +7348,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 62,
+  "graded": 63,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -7117,20 +7481,31 @@
      "over": 0.08981,
      "long": 0.07205
     }
+   },
+   {
+    "date": "2026-12-21",
+    "w": {
+     "move": -0.45468,
+     "rec": 0.17362,
+     "dog": -0.05859,
+     "home": 0.04124,
+     "over": 0.0898,
+     "long": 0.07208
+    }
    }
   ]
  },
- "updated": "2026-12-20T23:56:56.567408+00:00",
+ "updated": "2026-12-21T05:03:13.683671+00:00",
  "summary": {
   "wins": 4,
-  "losses": 4,
+  "losses": 5,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": -0.6,
-  "risked": 10.0,
-  "roi": -0.06,
-  "win_pct": 0.5
+  "pending": 6,
+  "units": -1.6,
+  "risked": 11.0,
+  "roi": -0.1455,
+  "win_pct": 0.4444
  },
  "preseason": [
   {
@@ -7583,7 +7958,8 @@
   "2026-12-17": [],
   "2026-12-18": [],
   "2026-12-19": [],
-  "2026-12-20": []
+  "2026-12-20": [],
+  "2026-12-21": []
  },
  "record_start": "2026-12-19"
 }

@@ -2231,15 +2231,17 @@
    "id": "gunnin-2026-12-20-401910155-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "*spits* L-listen here, sugar. New Orleans Pelicans's lost 3 straight, thrown from the horse every time. Time they climb back on. 90% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. bet365 NJ's hangin' New Orleans Pelicans ML at +335, partner: 23.0% on the board, 22.1% honest. 27.0% she comes home; that's +17.3% a unit by my c-count. Campfire tally on too obvious plays: 3-7-0, +15.6u. Sizin' x1.26. Keep your powder dry. Streak per ESPN standings. Action Network keeps the money tally."
+   "reasoning": "*spits* L-listen here, sugar. New Orleans Pelicans's lost 3 straight, thrown from the horse every time. Time they climb back on. 90% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. bet365 NJ's hangin' New Orleans Pelicans ML at +335, partner: 23.0% on the board, 22.1% honest. 27.0% she comes home; that's +17.3% a unit by my c-count. Campfire tally on too obvious plays: 3-7-0, +15.6u. Sizin' x1.26. Keep your powder dry. Streak per ESPN standings. Action Network keeps the money tally.",
+   "final": "San Antonio Spurs 109, New Orleans Pelicans 96",
+   "graded_at": "2026-12-21T05:03:11.541363+00:00"
   },
   {
    "event_id": "401911236",
@@ -2314,15 +2316,17 @@
    "id": "gunnin-2026-12-20-401911236-ML-home",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "Hitch your wagon, friend. 99% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ done priced Loyola Chicago Ramblers ML at +265 (27.4% implied, 26.3% fair). Line opened +248. Wind's blown it 1.7% away from our side. Loyola Chicago Ramblers is undervalued by ~29.0%, standings say. My number: 31.5% to cash, EV +15.1% per unit. Memory: too obvious plays are 3-7-0, +15.6u (sizing x1.10). Happy trails. (Action Network's money split.)"
+   "reasoning": "Hitch your wagon, friend. 99% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ done priced Loyola Chicago Ramblers ML at +265 (27.4% implied, 26.3% fair). Line opened +248. Wind's blown it 1.7% away from our side. Loyola Chicago Ramblers is undervalued by ~29.0%, standings say. My number: 31.5% to cash, EV +15.1% per unit. Memory: too obvious plays are 3-7-0, +15.6u (sizing x1.10). Happy trails. (Action Network's money split.)",
+   "final": "Nevada Wolf Pack 89, Loyola Chicago Ramblers 86",
+   "graded_at": "2026-12-21T05:03:11.541363+00:00"
   },
   {
    "event_id": "401922026",
@@ -2480,15 +2484,360 @@
    "id": "gunnin-2026-12-20-401892977-ML-away",
    "date": "2026-12-20",
    "made_at": "2026-12-20T15:50:20.133037+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "Tip your hat, here's the p-play. 92% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. Over yonder at bet365 NJ: Seattle Kraken ML +275. That's 26.7% implied, 25.5% once ya drain the juice. The ledger's got Seattle Kraken undervalued by about 7.8%, s-sugar. Ol' Gunnin' makes it 30.1% to cash and +12.7% per unit. Campfire tally on too obvious plays: 3-7-0, +15.6u. Sizin' x1.10. Lord willin' and the creek don't rise. Action Network keeps the money tally."
+   "reasoning": "Tip your hat, here's the p-play. 92% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. Over yonder at bet365 NJ: Seattle Kraken ML +275. That's 26.7% implied, 25.5% once ya drain the juice. The ledger's got Seattle Kraken undervalued by about 7.8%, s-sugar. Ol' Gunnin' makes it 30.1% to cash and +12.7% per unit. Campfire tally on too obvious plays: 3-7-0, +15.6u. Sizin' x1.10. Lord willin' and the creek don't rise. Action Network keeps the money tally.",
+   "final": "Seattle Kraken 4, Colorado Avalanche 5",
+   "graded_at": "2026-12-21T05:03:11.541363+00:00"
+  },
+  {
+   "event_id": "401909805",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-22T01:00Z",
+   "matchup": "Lindenwood Lions @ Kansas State Wildcats",
+   "market": "ML",
+   "side": "away",
+   "team": "Lindenwood Lions",
+   "pick": "Lindenwood Lions ML",
+   "line": null,
+   "open_line": null,
+   "price": 1280,
+   "open_price": 1380,
+   "implied": 0.0725,
+   "fair": 0.0704,
+   "prob": 0.0867,
+   "ev": 0.1961,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.04667669351193962,
+    "rec": 1.4489956246740021,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909805",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261221&limit=500&groups=50",
+   "read_at": "2026-12-21T05:03:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "high noon",
+   "story": {
+    "obvious": {
+     "favorite": 0.93
+    }
+   },
+   "id": "gunnin-2026-12-21-401909805-ML-away",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: High Noon (+500 or longer)",
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "I r-reckon it's time. Clear the street, it's HIGH NOON. Today's long rifle shot. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Polished a stranger's boots by the escalator today and told him about this pick. He didn't ask. Shiny boots, though. DraftKings done priced Lindenwood Lions ML at +1280 (7.2% implied, 7.0% fair). Lindenwood Lions is undervalued by ~29.0%, standings say. Ol' Gunnin' makes it 8.7% to cash and +19.6% per unit. Memory: moonshot (+1001 and up) plays are 3-3-0, +30.8u (sizing x1.60). See y'all at high noon. The favorite's 93% to win, no-vig."
+  },
+  {
+   "event_id": "401892980",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-22T00:00Z",
+   "matchup": "Columbus Blue Jackets @ Philadelphia Flyers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Philadelphia Flyers",
+   "pick": "Philadelphia Flyers -2.5",
+   "line": -2.5,
+   "open_line": null,
+   "price": 375,
+   "open_price": null,
+   "implied": 0.2105,
+   "fair": 0.1972,
+   "prob": 0.2327,
+   "ev": 0.1054,
+   "units": 2.0,
+   "signal": "he's hot",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 0.0,
+    "hot": 1.0,
+    "obvious": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.354,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/6c5e8b60a463205d64e3a5db96319c13/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/6c5e8b60a463205d64e3a5db96319c13/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-21T05:03:25+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "hot": 5
+   },
+   "alt_line": true,
+   "id": "gunnin-2026-12-21-401892980-SPREAD-home",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NHL",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: he's hot"
+   ],
+   "reasoning": "Hitch your wagon, friend. Philadelphia Flyers's won 5 straight, a real tear. You don't climb off a horse at full gallop. Stretched the line out for a bigger payday. That's how we d-do it. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. Philadelphia Flyers -2.5 pays +375 at Bovada. Implied 21.1%, true 19.7%. 23.3% she comes home; that's +10.5% a unit by my c-count. I recollect every NHL play: 2-2-0, +9.9u, so it's x1.35. Happy trails. Streak per ESPN standings. (Alt line: +250-or-longer alternate spread.)"
+  },
+  {
+   "event_id": "401919038",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-22T00:00Z",
+   "matchup": "Jacksonville State Gamecocks @ Wichita State Shockers",
+   "market": "ML",
+   "side": "away",
+   "team": "Jacksonville State Gamecocks",
+   "pick": "Jacksonville State Gamecocks ML",
+   "line": null,
+   "open_line": null,
+   "price": 1160,
+   "open_price": 1360,
+   "implied": 0.0794,
+   "fair": 0.0771,
+   "prob": 0.093,
+   "ev": 0.1713,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.10505370986445092,
+    "rec": 0.9040480702017482,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919038",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261221&limit=500&groups=50",
+   "read_at": "2026-12-21T05:03:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.923
+    }
+   },
+   "id": "gunnin-2026-12-21-401919038-ML-away",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "W-w-well, howdy, partner. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Over yonder at DraftKings: Jacksonville State Gamecocks ML +1160. That's 7.9% implied, 7.7% once ya drain the juice. Records say Jacksonville State Gamecocks is undervalued by ~18.1%. Figure it 9.3% to hit, partner, and +17.1% on every unit. Campfire tally on moonshot (+1001 and up) plays: 3-3-0, +30.8u. Sizin' x1.60. Giddy-up. Takin' the juice out, the favorite's 92% to win."
+  },
+  {
+   "event_id": "401920347",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-21T23:00Z",
+   "matchup": "California Baptist Lancers @ Purdue Boilermakers",
+   "market": "ML",
+   "side": "away",
+   "team": "California Baptist Lancers",
+   "pick": "California Baptist Lancers ML",
+   "line": null,
+   "open_line": null,
+   "price": 2400,
+   "open_price": 2700,
+   "implied": 0.04,
+   "fair": 0.039,
+   "prob": 0.0491,
+   "ev": 0.2286,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.04133249361058758,
+    "rec": 1.9423339576118106,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920347",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261221&limit=500&groups=50",
+   "read_at": "2026-12-21T05:03:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.961
+    }
+   },
+   "id": "gunnin-2026-12-21-401920347-ML-away",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Well, bless your heart, sit a sp-spell. The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. DraftKings's hangin' California Baptist Lancers ML at +2400, partner: 4.0% on the board, 3.9% honest. The ledger's got California Baptist Lancers undervalued by about 38.9%, s-sugar. I r-reckon 4.9% to cash, +22.9% a unit. My moonshot (+1001 and up) shots have gone 3-3-0 for +30.8u; sizin' her x1.60. That's all she wrote, darlin'. No-vig, the favorite's 96% to win."
+  },
+  {
+   "event_id": "401874408",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-21T19:30Z",
+   "matchup": "Western Michigan Broncos @ Texas State Bobcats",
+   "market": "ML",
+   "side": "away",
+   "team": "Western Michigan Broncos",
+   "pick": "Western Michigan Broncos ML",
+   "line": 0,
+   "open_line": null,
+   "price": 390,
+   "open_price": 245,
+   "implied": 0.2041,
+   "fair": 0.1955,
+   "prob": 0.2347,
+   "ev": 0.1498,
+   "units": 1.5,
+   "signal": "too obvious",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": -0.8607784081986153,
+    "rec": 1.500654928993119,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 1.3,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.533,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.669,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-21T05:03:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 3,
+    "money": 29,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-21T05:03:26+00:00",
+    "other": {
+     "tickets": 97,
+     "money": 71
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 71
+    }
+   },
+   "id": "gunnin-2026-12-21-401874408-ML-away",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T05:03:13.683671+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: ML",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*spits* L-listen here, sugar. The herd's got 71% of the money on the other side. I ain't part of no herd. Rocked so hard on the porch thinkin' about this one I near flipped the chair. Found Western Michigan Broncos ML at +390 on bet365 NJ; 20.4% implied, 19.6% with the vig sh-shook out. Started out at +245, and she's drifted 8.6% away from us since. Accordin' to the records, Western Michigan Broncos's undervalued by roughly 30.0%. My number: 23.5% to cash, EV +15.0% per unit. I recollect every ML play: 5-21-0, +10.0u, so it's x0.67. Now if y'all'll excuse me, there's b-boots at the mall need shinin'. That money figure comes from Action Network."
   }
  ],
  "brain": {
@@ -2505,15 +2854,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.03452,
-   "rec": 0.11842,
-   "dog": 0.028,
-   "home": -0.03001,
+   "move": 0.03895,
+   "rec": 0.08449,
+   "dog": -0.02586,
+   "home": -0.04677,
    "over": 0.0,
-   "long": 0.07412,
-   "due": 0.36311,
-   "hot": 0.27697,
-   "obvious": 0.31265,
+   "long": 0.05754,
+   "due": 0.35745,
+   "hot": 0.27706,
+   "obvious": 0.25883,
    "tennis": 0.12
   },
   "segments": {
@@ -2526,20 +2875,20 @@
     "pl": 3.5
    },
    "League: NCAAB": {
-    "n": 17,
+    "n": 18,
     "w": 4,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 28.0,
-    "pl": 16.6
+    "risked": 30.0,
+    "pl": 14.6
    },
    "Market: ML": {
-    "n": 23,
+    "n": 26,
     "w": 5,
-    "l": 18,
+    "l": 21,
     "p": 0,
-    "risked": 39.5,
-    "pl": 16.5
+    "risked": 46.0,
+    "pl": 10.0
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 5,
@@ -2550,28 +2899,28 @@
     "pl": -8.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 18,
+    "n": 21,
     "w": 4,
-    "l": 14,
+    "l": 17,
     "p": 0,
-    "risked": 37.5,
-    "pl": -2.95
+    "risked": 44.0,
+    "pl": -9.45
    },
    "Signal: too obvious": {
-    "n": 11,
+    "n": 14,
     "w": 3,
-    "l": 8,
+    "l": 11,
     "p": 0,
-    "risked": 20.0,
-    "pl": 13.6
+    "risked": 26.5,
+    "pl": 7.1
    },
    "League: NHL": {
-    "n": 3,
+    "n": 4,
     "w": 2,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 6.5,
-    "pl": 11.95
+    "risked": 8.5,
+    "pl": 9.95
    },
    "Market: SPREAD": {
     "n": 6,
@@ -2614,12 +2963,12 @@
     "pl": 30.8
    },
    "League: NBA": {
-    "n": 4,
+    "n": 5,
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 8.5,
-    "pl": -0.2
+    "risked": 11.0,
+    "pl": -2.7
    },
    "Signal: record edge": {
     "n": 4,
@@ -2647,6 +2996,170 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Campfire notes: Graded 3: 0-3-0, -6.50u. Trusting underdogs less now (weight +0.028 -> -0.026). Cold spot: Odds: dog (+200 to +399) (4-17, -9.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (3-3, +30.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -6.5,
+      "picks": [
+       {
+        "pick": "New Orleans Pelicans ML",
+        "price": 335,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "San Antonio Spurs 109, New Orleans Pelicans 96"
+       },
+       {
+        "pick": "Loyola Chicago Ramblers ML",
+        "price": 265,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Nevada Wolf Pack 89, Loyola Chicago Ramblers 86"
+       },
+       {
+        "pick": "Seattle Kraken ML",
+        "price": 275,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Seattle Kraken 4, Colorado Avalanche 5"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.028,
+      "new": -0.0259,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.3126,
+      "new": 0.2588,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1184,
+      "new": 0.0845,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.03,
+      "new": -0.0468,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0741,
+      "new": 0.0575,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "due",
+      "name": "they're due (losing streak)",
+      "old": 0.3631,
+      "new": 0.3574,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0345,
+      "new": 0.0389,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -2.7,
+      "before": 0.985,
+      "after": 0.829
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 17,
+      "p": 0,
+      "pl": -9.45,
+      "before": 0.909,
+      "after": 0.763
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 5,
+      "l": 21,
+      "p": 0,
+      "pl": 10.0,
+      "before": 1.419,
+      "after": 1.318
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: too obvious",
+      "w": 3,
+      "l": 11,
+      "p": 0,
+      "pl": 7.1,
+      "before": 1.419,
+      "after": 1.343
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 17,
+      "pl": -9.45
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 3,
+      "l": 3,
+      "pl": 30.8
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "text": "Campfire notes: Graded 2: 1-1-0, +8.00u. Trusting longshots more now (weight +0.021 -> +0.074). Cold spot: Odds: longshot (+400 to +1000) (0-5, -8.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (3-3, +30.8u). Leaning in.",
@@ -3906,7 +4419,7 @@
     ]
    }
   ],
-  "graded": 29,
+  "graded": 32,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -3997,20 +4510,35 @@
      "obvious": 0.31265,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-21",
+    "w": {
+     "move": 0.03895,
+     "rec": 0.08449,
+     "dog": -0.02586,
+     "home": -0.04677,
+     "over": 0.0,
+     "long": 0.05754,
+     "due": 0.35745,
+     "hot": 0.27706,
+     "obvious": 0.25883,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-20T23:50:47.693330+00:00",
+ "updated": "2026-12-21T05:03:13.683671+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 7,
-  "losses": 22,
+  "losses": 25,
   "pushes": 0,
   "voids": 1,
-  "pending": 3,
-  "units": 19.85,
-  "risked": 51.5,
-  "roi": 0.3854,
-  "win_pct": 0.2414
+  "pending": 5,
+  "units": 13.35,
+  "risked": 58.0,
+  "roi": 0.2302,
+  "win_pct": 0.2188
  }
 }

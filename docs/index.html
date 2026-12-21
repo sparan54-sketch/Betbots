@@ -1506,7 +1506,7 @@ function renderHouse(k) {
         <div class="card tile"><div class="label">ROI</div><div class="value ${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</div><div class="note">profit / risked</div></div>
         <div class="card tile"><div class="label">Open bets</div><div class="value">${open.length}</div><div class="note">${s.voids} voided</div></div>
       </div>
-      ${k === "joey" ? altTrialCard(b.alt_prop_trial, ALT_PROP_TRIAL) + altTrialCard(b.alt_trial, ALT_LINE_TRIAL) : ""}
+      ${k === "joey" ? altTrialCard(b.alt_prop_trial, ALT_PROP_TRIAL) + ((b.alt_trial || {}).status === "ended" ? "" : altTrialCard(b.alt_trial, ALT_LINE_TRIAL)) : ""}
       <div class="card" style="margin-top:14px"><h2>${room.card}</h2><p class="muted" style="margin-top:-4px">${esc(b.bot.style)}</p>${((b.card_notes || {})[card.date] || []).map(n => `<p class="cardnote">${esc(n)}</p>`).join("")}${card.picks.length ? card.picks.map(p => pickCard(p, k)).join("") : '<div class="empty">No card yet.</div>'}</div>
       <div class="grid two" style="margin-top:14px">
         <div class="card"><h2>${room.res}</h2>${br.lessons[0] && lastResults.length ? `<div class="learned"><b>What ${k === "joey" ? "Joey" : "Kok Bot"} took from it:</b> ${esc(dayTakeaway(br))}</div>` : ""}
@@ -1523,16 +1523,17 @@ function renderHouse(k) {
           <select data-f="result" aria-label="Result"><option value="">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="push">Pushes</option><option value="pending">Pending</option></select>
           <span class="muted" id="${k}-count" style="font-size:13px"></span></div>
         <div class="scroll" id="${k}-log"></div></div>
+      ${k === "joey" && (b.alt_trial || {}).status === "ended" ? altTrialCard(b.alt_trial, ALT_LINE_TRIAL) : ""}
       ${preseason(b)}
     </div>`;
   lineChart(document.getElementById(k + "-chart"), dailySeries(b.picks), k === "joey" ? "#1b6fd1" : "#c2185b");
   el.querySelectorAll("select[data-f]").forEach(sel => { sel.value = state.filters[k][sel.dataset.f] || ""; sel.onchange = () => { state.filters[k][sel.dataset.f] = sel.value; renderLog(k); }; });
   renderLog(k);
 }
-const ALT_LINE_TRIAL = { title: "Alt-Line Trial", what: "alt picks", alt: "Alt lines",
+const ALT_LINE_TRIAL = { title: "Old Alt-Line Trial: game lines (ended Dec 17)", what: "alt picks", alt: "Alt lines",
   how: t => `Each day Joey moves his three best-ranked picks that have an alt line at +200 or better to that line, same stake. The original lines are graded alongside. After ${t} graded alt picks, the first time the original lines are ahead, the trial ends.` };
 const ALT_PROP_TRIAL = { title: "Alt Prop Trial", what: "alt props", alt: "Alt props",
-  how: t => `Each day Joey takes his two best-ranked player prop overs and moves them up the alt ladder to the first rung at +200 or better, in place of his two lowest-ranked game picks. 10u a day no matter what: 5u each, or all 10u on one when only one has a +200 rung. The main prop lines are graded alongside at the same stake. After ${t} graded alt props, the first time the main lines are ahead, the trial ends.` };
+  how: t => `Each day Joey takes his two best-ranked player prop overs and moves them up the alt ladder to the first rung at +200 or better, in place of his two lowest-ranked game picks. Through Dec 20 they were 5u each. From Dec 21 Joey sizes them himself from how they've done: 5u each until 5 are graded, then 1u to 5u by their ROI (5u is his max), and his whole card risks at least 10u a day. The main prop lines are graded alongside at the same stake. After ${t} graded alt props, the first time the main lines are ahead, the trial ends.` };
 function altTrialCard(t, cfg) {
   if (!t) return "";
   const a = t.alt || { w: 0, l: 0, p: 0, units: 0 }, o = t.original || { w: 0, l: 0, p: 0, units: 0 }, n = t.graded || 0, target = t.target || 20;

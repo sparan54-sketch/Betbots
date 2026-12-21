@@ -159,6 +159,8 @@
   @keyframes glint { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
   @keyframes wave { from { transform: translateX(-4px); } to { transform: translateX(4px); } }
   @keyframes typing { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+  @keyframes kick { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+  @keyframes toast { 0%,70%,100% { transform: rotate(0deg); } 80%,90% { transform: rotate(-14deg); } }
   @keyframes rage { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
   @keyframes shake { 0%,100% { transform: translate(0,0); } 25% { transform: translate(-1.5px,1px); } 75% { transform: translate(1.5px,-1px); } }
   @keyframes flame { 0%,100% { transform: scaleY(1) skewX(0deg); } 50% { transform: scaleY(1.18) skewX(5deg); } }
@@ -296,6 +298,20 @@
   .cartel-title { font: 400 clamp(26px, 6vw, 44px)/1.1 Bungee, sans-serif; color: #006847; margin: 4px 0 16px; text-shadow: 2px 2px 0 #ce1126; }
   .cartel figure { margin: 0; border: 6px solid #fff; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,.35); background: #fff; }
   .cartel img { display: block; width: 100%; height: auto; }
+  /* the cardboard sign he holds up on the wall in his photo: sized off the photo's width so it reads the same on any screen */
+  .cartel .c-photo { position: relative; container-type: inline-size; }
+  .c-post { position: absolute; left: 31%; top: 28.6%; width: 41.5%; transform: rotate(-1.6deg); transform-origin: 50% 0;
+    background: #d9b27a linear-gradient(160deg, #e2bf8a, #cfa46a); color: #23160b; border: 1px solid #8a6436; border-radius: 3px;
+    box-shadow: 0 1.2cqw 2.4cqw rgba(0,0,0,.45); padding: 1.5cqw 1.4cqw .9cqw; font: 700 2.05cqw/1.15 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: left; }
+  .c-post::before, .c-post::after { content: ""; position: absolute; top: -.9cqw; width: 4cqw; height: 1.6cqw; background: #f3ead2cc; border: 1px solid #c8b58a; }
+  .c-post::before { left: 1cqw; transform: rotate(-8deg); } .c-post::after { right: 1cqw; transform: rotate(7deg); }
+  .c-post h4 { margin: 0 0 .4cqw; font: 400 2.5cqw/1.05 Bungee, sans-serif; color: #7a1018; display: flex; justify-content: space-between; align-items: baseline; gap: 1cqw; }
+  .c-post h4 small { font: 800 1.75cqw/1 system-ui, sans-serif; color: #1d5a33; text-transform: uppercase; letter-spacing: .02em; }
+  .c-post ol { list-style: none; margin: 0; padding: 0; }
+  .c-post li { display: grid; grid-template-columns: 1.8cqw 1fr auto; gap: .6cqw; align-items: start; padding: .35cqw 0; border-top: 1px dashed #8a643688; }
+  .c-post li .m { font-weight: 900; } .c-post li .m.win { color: #14612f; } .c-post li .m.loss { color: #9b1420; } .c-post li .m.open { color: #6b4a22; }
+  .c-post li .o { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .c-post .f { margin-top: .5cqw; padding-top: .5cqw; border-top: 2px solid #23160b; display: flex; justify-content: space-between; font-size: 1.85cqw; }
   .c-card { margin: 18px 0 0; background: #fffaf0; border: 2px solid #006847; border-radius: 12px; padding: 14px 16px; text-align: left; color: #2a1d10; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
   .c-card h3 { font: 400 22px/1.1 Bungee, sans-serif; color: #ce1126; margin: 0 0 4px; text-align: center; }
   .c-date { text-align: center; font: 700 12px Inter, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #006847; margin-bottom: 8px; }
@@ -476,7 +492,7 @@
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
   /* Season race: cumulative units / record for all five bots (palette validated for this dark surface, adjacent order) */
   .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
-    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-monkey: #c25b6b; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a; --s-ceo: #78a832;
+    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-monkey: #c25b6b; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a; --s-ceo: #78a832; --s-cartel: #a52ad0;
     background: var(--surface); color: var(--ink); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 22px #0007; margin-bottom: 18px; }
   .race .cloth { height: 14px; background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/14px 14px; }
   .race .in { padding: 14px 16px 12px; }
@@ -591,6 +607,8 @@
   .t-ceo .fl q { quotes: "\201C" "\201D"; } .t-ceo .fl .k { display: inline-block; font: 700 10px Inter, sans-serif; text-transform: uppercase; letter-spacing: .4px; padding: 1px 5px; border-radius: 6px; margin-right: 5px; background: #2b3446; color: #c9d2e3; }
   .t-ceo .fl .k.hot { background: #5a1f1f; color: #ffb4a8; } .t-ceo .fl .k.won { background: #1f4a2c; color: #a8f0b8; } .t-ceo .fl .k.chair { background: #4a3d12; color: #f3d77a; }
   .t-ceo details.fd > summary { cursor: pointer; font: 400 14px Bungee, sans-serif; color: #e9c46a; margin: 16px 0 8px; }
+  .p-cartel { background: #fbf6ea; color: #23170d; } .p-cartel .cloth { height: 18px; background: linear-gradient(90deg, #17703a 0 33.3%, #fff 33.3% 66.6%, #c8202f 66.6%); }
+  .p-cartel .stat { background: #fff; border: 2px solid #17703a; } .p-cartel .today h4, .p-cartel .nm { color: #17703a; } .p-cartel .tr { border-bottom: 1px dashed #c9b994; } .p-cartel .deco { opacity: .16; }
   .p-ceo { background: #1f2a44; color: #f4ead5; } .p-ceo .cloth { height: 18px; background: repeating-linear-gradient(90deg, #e9c46a 0 10px, #1f2a44 10px 20px); }
   .p-ceo .stat { background: #283553; } .p-ceo .today h4, .p-ceo .nm { color: #e9c46a; } .p-ceo .tr { border-bottom: 1px dashed #3a4870; } .p-ceo .deco { opacity: .3; }
   .t-bigboys .scene-title b { display: block; font: 400 clamp(22px, 4.6cqw, 48px) Bungee, sans-serif; color: #fde9a8; text-shadow: 0 3px 0 #5b3a8c, 0 6px 14px #000a; letter-spacing: 1px; }
@@ -651,7 +669,7 @@
 const PARAMS = new URLSearchParams(location.search);
 const DATA_DIR = PARAMS.get("data") || "data";
 const FORCE_MOOD = PARAMS.get("mood");
-const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c", monkey: "#1f3a68", ceo: "#1f2a44" };
+const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c", monkey: "#1f3a68", ceo: "#1f2a44", cartel: "#1f7a3e" };
 const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {}, bigboys: {}, monkey: {}, ceo: {} }, tab: "joey" };
 
 const fmtOdds = a => (a > 0 ? "+" : "") + a;
@@ -1040,6 +1058,46 @@ function martyBot(x, y, s) {
     <path d="M-5 -139 Q1 -137 6 -141" stroke="#6b3a2a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
     </g></g>`;
 }
+// El Chapo de Whíte Gauncho Bot at the cookout: sitting up on the fence with a cold one, like on his own tab.
+// An original cartoon. (0,0) is where he sits on the fence top.
+function cartelBot(x, y, s) {
+  const sk = "#c98f63", sh = "#a8714a", hair = "#1a1210", den = "#4f78b5", denD = "#3c5f94";
+  return `<g transform="translate(${x} ${y}) scale(${s})" role="img" aria-label="El Chapo de Whíte Gauncho Bot sitting on the fence at the cookout with a beer">
+    <!-- legs hanging over the front of the fence -->
+    <path d="M-25 -4 Q-26 10 -14 12 H14 Q26 10 25 -4Z" fill="${den}" stroke="${denD}" stroke-width="2"/>
+    <rect x="-21" y="6" width="15" height="52" rx="6" fill="${den}" stroke="${denD}" stroke-width="2"/>
+    <rect x="6" y="6" width="15" height="52" rx="6" fill="${den}" stroke="${denD}" stroke-width="2"/>
+    <g style="animation:kick 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0"><ellipse cx="-14" cy="62" rx="12" ry="7" fill="#f4f4f4" stroke="#8a8a8a" stroke-width="1.5"/><path d="M-22 63 h15" stroke="#9aa3ad" stroke-width="2"/></g>
+    <g style="animation:kick 1.6s ease-in-out .8s infinite;transform-box:fill-box;transform-origin:50% 0"><ellipse cx="14" cy="62" rx="12" ry="7" fill="#f4f4f4" stroke="#8a8a8a" stroke-width="1.5"/><path d="M7 63 h15" stroke="#9aa3ad" stroke-width="2"/></g>
+    <!-- jersey: green with a red sleeve, white trim -->
+    <path d="M-27 -2 L-25 -52 Q-24 -62 -12 -64 H12 Q24 -62 25 -52 L27 -2Z" fill="#17703a" stroke="#0e4a26" stroke-width="2"/>
+    <path d="M12 -64 Q24 -62 25 -52 L27 -2 H14 Z" fill="#c8202f" opacity=".95"/>
+    <path d="M-25 -52 L-38 -36 L-28 -28 L-24 -40Z" fill="#17703a" stroke="#0e4a26" stroke-width="2"/>
+    <path d="M-10 -64 Q0 -56 10 -64" stroke="#fff" stroke-width="3" fill="none"/>
+    <rect x="-23" y="-28" width="46" height="3" fill="#fff" opacity=".85"/>
+    <text x="0" y="-36" text-anchor="middle" font-family="Bungee, sans-serif" font-size="12" fill="#fff" stroke="#0e4a26" stroke-width=".6">MESA</text>
+    <g transform="translate(-17 -56)"><rect width="9" height="6" fill="#17703a"/><rect x="3" width="3" height="6" fill="#fff"/><rect x="6" width="3" height="6" fill="#c8202f"/></g>
+    <!-- left arm down on his knee -->
+    <path d="M-33 -33 Q-36 -14 -24 0" stroke="${sh}" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M-33 -33 Q-36 -14 -24 0" stroke="${sk}" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <!-- right arm up with a cold one -->
+    <g style="animation:toast 2.4s ease-in-out infinite;transform-box:view-box;transform-origin:26px -52px">
+      <path d="M24 -56 L38 -44 L30 -30Z" fill="#c8202f" stroke="#8f1520" stroke-width="2"/>
+      <path d="M34 -38 Q46 -48 42 -70" stroke="${sh}" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M34 -38 Q46 -48 42 -70" stroke="${sk}" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <g transform="translate(42 -78) rotate(12)"><rect x="-5" y="-22" width="10" height="26" rx="3" fill="#b8741a" stroke="#6e430c" stroke-width="1.2"/>
+        <rect x="-2.5" y="-31" width="5" height="10" rx="1.5" fill="#b8741a" stroke="#6e430c" stroke-width="1.2"/><rect x="-5" y="-14" width="10" height="9" fill="#f2d27a"/><rect x="-3" y="-33" width="6" height="3" rx="1" fill="#d9a520"/></g>
+      <ellipse cx="42" cy="-72" rx="6" ry="5" fill="${sk}" stroke="${sh}" stroke-width="1.5"/></g>
+    <!-- head -->
+    <rect x="-6" y="-72" width="12" height="10" fill="${sk}"/>
+    <ellipse cx="-17" cy="-86" rx="4" ry="6" fill="${sk}" stroke="${sh}" stroke-width="1.5"/><ellipse cx="17" cy="-86" rx="4" ry="6" fill="${sk}" stroke="${sh}" stroke-width="1.5"/>
+    <ellipse cx="0" cy="-87" rx="16" ry="18" fill="${sk}" stroke="${sh}" stroke-width="2"/>
+    <path d="M-16 -90 Q-18 -108 0 -107 Q18 -108 16 -90 Q12 -100 4 -99 Q-2 -103 -8 -98 Q-13 -98 -16 -90Z" fill="${hair}"/>
+    <path d="M-10 -93 l6 1 M10 -93 l-6 1" stroke="${hair}" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="-6" cy="-88" r="2" fill="#111"/><circle cx="6" cy="-88" r="2" fill="#111"/>
+    <path d="M-8 -78 Q0 -71 8 -78" stroke="#6b2f22" stroke-width="2.2" fill="#fff" stroke-linecap="round"/>
+  </g>`;
+}
 // Chode City Bot at the cookout: big shirtless guy, ground point at (0,0)
 function chodeBot(x, y, s) {
   const sk = "#e2ad86", sh = "#c38a63", hair = "#1d1511", fur = "#6b4a35";
@@ -1260,6 +1318,7 @@ function hoodScene() {
   ${kokBot(574, 536, 1.04)}
   ${gunninBot(752, 554, .8, { flip: true, tx: 70, ty: -10 })}
   ${bigBoyBot(884, 550, .72, false)}
+  ${cartelBot(828, 246, .95)}
   </svg>`;
 }
 
@@ -1600,9 +1659,9 @@ function esHora(t) { return new Date(t).toLocaleString("es-MX", { timeZone: "Ame
 function renderCartel() {
   // the user's own picture, shown exactly as sent
   const b = state.bots.cartel, el = document.getElementById("tab-cartel");
-  const pic = `<figure><img src="img/cartele.jpg" width="864" height="1152" alt="Tres hombres en una calle de tierra de un pueblo: uno sentado en una barda de adobe con jersey verde y rojo de los Knicks, un señor mayor con jersey verde levanta el brazo junto a su andadera, y un hombre bajito con jersey naranja de New York corre descalzo levantando polvo."></figure>`;
+  const pic = (post = "") => `<figure class="c-photo"><img src="img/cartele.jpg" width="864" height="1152" alt="Tres hombres en una calle de tierra de un pueblo: uno sentado en una barda de adobe con jersey verde y rojo de los Knicks, un señor mayor con jersey verde levanta el brazo junto a su andadera, y un hombre bajito con jersey naranja de New York corre descalzo levantando polvo.">${post}</figure>`;
   if (!b || !b.picks.length) {
-    el.innerHTML = `<div class="cartel"><h2 class="cartel-title">Cervesa de Mesa Cartele</h2>${pic}
+    el.innerHTML = `<div class="cartel"><h2 class="cartel-title">Cervesa de Mesa Cartele</h2>${pic()}
       <div class="cartel-soon"><b>Muy pronto.</b> El bot de esta mesa todavía se está armando: aún no hay apuestas ni récord.</div></div>`;
     return;
   }
@@ -1615,7 +1674,14 @@ function renderCartel() {
       <p class="c-why">${esc(p.reasoning)}</p>
       <div class="c-src">${esc(p.book)} · línea leída ${esc(new Date(p.read_at).toLocaleString("es-MX", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }))} · <a href="${esc(p.source_url)}" target="_blank" rel="noopener">fuente</a></div></div>`;
   const lessons = ((b.brain || {}).lessons || []).slice(-6).reverse();
-  el.innerHTML = `<div class="cartel"><h2 class="cartel-title">Cervesa de Mesa Cartele</h2>${pic}
+  // the sign in his hands on the photo: today's card, short and legible
+  const mark = p => !p.result ? ["open", "·"] : p.result === "win" ? ["win", "✓"] : p.result === "loss" ? ["loss", "✗"] : ["open", p.result === "push" ? "=" : "–"];
+  const fecha = new Date(card.date + "T12:00:00Z").toLocaleDateString("es-MX", { timeZone: "UTC", weekday: "short", day: "numeric", month: "short" }).replace(/\./g, "");
+  const post = card.picks.length ? `<div class="c-post" role="note" aria-label="Letrero con la quiniela de hoy">
+      <h4>Mi quiniela <small>${esc(fecha)}</small></h4>
+      <ol>${card.picks.map(p => `<li><span class="m ${mark(p)[0]}">${mark(p)[1]}</span><span>${esc(p.pick)}</span><span class="o">${p.price > 0 ? "+" : ""}${p.price} · ${p.units}u</span></li>`).join("")}</ol>
+      <div class="f"><span>${total.toFixed(total % 1 ? 1 : 0)}u en total</span><span>${card.picks.some(p => p.result) ? "Hoy " + fmtU(hoy) : "¡A cobrar!"}</span></div></div>` : "";
+  el.innerHTML = `<div class="cartel"><h2 class="cartel-title">Cervesa de Mesa Cartele</h2>${pic(post)}
     <section class="c-card"><h3>La quiniela de ${esc(b.bot.name)}</h3><div class="c-date">${esc(esFecha(card.date))}</div>
       ${card.picks.map(row).join("")}
       <div class="c-tot">Riesgo <b>${total.toFixed(1)}u</b> · Hoy <b class="${cls(hoy)}">${fmtU(hoy)}</b> · Calificadas <b>${card.picks.filter(p => p.result).length}/${card.picks.length}</b></div></section>
@@ -1629,16 +1695,16 @@ function renderCartel() {
     <section class="c-card"><h3>Cómo juega</h3><p class="c-sub">${esc(b.bot.tagline)}</p><p class="c-sub">${esc(b.bot.style)}</p></section></div>`;
 }
 function renderHood() {
-  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo"].map(k => state.bots[k]).filter(Boolean);
+  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo", "cartel"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"], cartel: ["EC", "from the Cervesa de Mesa Cartele"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝", cartel: "⚽" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
@@ -1679,8 +1745,8 @@ function dayRecap(el, bots) {
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
   chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (jailed)", shape: "diamond" }, monkey: { nm: "Monkey", shape: "x" }, gunnin: { nm: "Gunnin'", shape: "star" },
-  bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" } };
-const RACE_ORDER = ["joey", "kok", "chode", "marty", "monkey", "gunnin", "bigboys", "ceo"];  // fixed order = the validated palette order
+  bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" }, cartel: { nm: "El Chapo", shape: "pentagon" } };
+const RACE_ORDER = ["joey", "kok", "chode", "marty", "monkey", "gunnin", "bigboys", "ceo", "cartel"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
   const st = ring ? ` stroke="${ring}" stroke-width="2"` : "";
   if (shape === "circle") return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${st}/>`;
@@ -1689,6 +1755,7 @@ function raceMark(shape, cx, cy, r, fill, ring) {
   if (shape === "plus") { const a = r * 1.25, t = r * .45; return `<path d="M${cx - t} ${cy - a} H${cx + t} V${cy - t} H${cx + a} V${cy + t} H${cx + t} V${cy + a} H${cx - t} V${cy + t} H${cx - a} V${cy - t} H${cx - t}Z" fill="${fill}"${st} stroke-linejoin="round"/>`; }
   if (shape === "x") { const a = r * 1.15, t = r * .42; return `<path d="M${cx - a} ${cy - a + t} L${cx - a + t} ${cy - a} L${cx} ${cy - t} L${cx + a - t} ${cy - a} L${cx + a} ${cy - a + t} L${cx + t} ${cy} L${cx + a} ${cy + a - t} L${cx + a - t} ${cy + a} L${cx} ${cy + t} L${cx - a + t} ${cy + a} L${cx - a} ${cy + a - t} L${cx - t} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`; }
   if (shape === "hexagon") return `<path d="${Array.from({ length: 6 }, (_, i) => { const a = i * Math.PI / 3, rr = r * 1.1; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
+  if (shape === "pentagon") return `<path d="${Array.from({ length: 5 }, (_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / 5, rr = r * 1.15; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   if (shape === "triangle") return `<path d="M${cx} ${cy - r * 1.15} L${cx + r * 1.1} ${cy + r * .8} L${cx - r * 1.1} ${cy + r * .8}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
   return `<path d="M${cx} ${cy - r * 1.2} L${cx + r * 1.2} ${cy} L${cx} ${cy + r * 1.2} L${cx - r * 1.2} ${cy}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
 }
@@ -1705,6 +1772,10 @@ function raceData(bots) {
       w += today.filter(p => p.result === "win").length; l += today.filter(p => p.result === "loss").length; ps += today.filter(p => p.result === "push").length;
       pts.push({ d, u, w, l, p: ps, risk, day: dayPl });
     }
+    // a bot that joined late (El Chapo, Dec 21) starts at 0 on the last graded day before his first card, not at the season start
+    const first = by[k].picks.map(p => p.date).sort()[0] || "";
+    const from = Math.max(0, pts.findLastIndex(pt => pt.d === null || pt.d < first));
+    pts.forEach((pt, i) => { if (i < from) pt.pre = true; });
     return [k, pts];
   }));
   return { keys, days: [null, ...days], series };
@@ -1740,14 +1811,14 @@ function seasonRace(el, bots) {
     svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${z ? "#ffffff66" : "var(--grid)"}" ${z ? "" : 'stroke-dasharray="2 4"'}/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${metric === "units" ? (v > 0 ? "+" : "") + +v.toFixed(1) : (v > 0 ? "+" : "") + Math.round(v)}</text>`;
   }
   const every = Math.max(1, Math.ceil(n / (narrow ? 4 : 7)));
-  days.forEach((d, i) => { if (i % every === 0 || i === n - 1) svg += `<text x="${x(i)}" y="${H - 7}" text-anchor="${i === 0 ? "start" : i === n - 1 ? "end" : "middle"}">${d ? esc(dayLabel(d).replace(/^\w+, /, "")) : "Start"}</text>`; });
+  days.forEach((d, i) => { if ((i % every === 0 && (i === n - 1 || x(n - 1) - x(i) > 48)) || i === n - 1) svg += `<text x="${x(i)}" y="${H - 7}" text-anchor="${i === 0 ? "start" : i === n - 1 ? "end" : "middle"}">${d ? esc(dayLabel(d).replace(/^\w+, /, "")) : "Start"}</text>`; });
   // W − L is a whole number, so bots tie a lot: nudge each line a few pixels apart so a tie never hides one.
   const dy = k => metric === "record" ? (keys.indexOf(k) - (keys.length - 1) / 2) * 3 : 0;
   const marks = n <= 21;  // markers on every day while the season is short; ends only after that
   for (const k of keys) {
-    const pts = series[k].map((pt, i) => [x(i), y(val(pt)) + dy(k)]);
+    const pts = series[k].map((pt, i) => [x(i), y(val(pt)) + dy(k), pt.pre]).filter(q => !q[2]).map(q => q.slice(0, 2));
     svg += `<polyline fill="none" stroke="${color(k)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${pts.map(q => q.join(",")).join(" ")}"/>`;
-    pts.forEach((q, i) => { if (marks || i === n - 1) svg += raceMark(RACE[k].shape, q[0], q[1], 4, color(k), "#191919"); });
+    pts.forEach((q, i) => { if (marks || i === pts.length - 1) svg += raceMark(RACE[k].shape, q[0], q[1], 4, color(k), "#191919"); });
   }
   // end labels: name + value, nudged apart so they never overlap
   const ends = keys.map(k => ({ k, v: val(series[k].at(-1)), y: y(val(series[k].at(-1))) })).sort((a, b) => a.y - b.y);
@@ -1759,8 +1830,8 @@ function seasonRace(el, bots) {
   const wrap = plot.querySelector(".chart-wrap"), sv = wrap.querySelector("svg"), tip = wrap.querySelector(".tip"), xh = sv.querySelector(".xh"), hl = sv.querySelector(".hl");
   const show = i => {
     xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible");
-    hl.innerHTML = keys.map(k => raceMark(RACE[k].shape, x(i), y(val(series[k][i])) + dy(k), 6, color(k), "#191919")).join("");
-    const rows = keys.map(k => [k, series[k][i]]).sort((a, b) => val(b[1]) - val(a[1]));
+    hl.innerHTML = keys.filter(k => !series[k][i].pre).map(k => raceMark(RACE[k].shape, x(i), y(val(series[k][i])) + dy(k), 6, color(k), "#191919")).join("");
+    const rows = keys.filter(k => !series[k][i].pre).map(k => [k, series[k][i]]).sort((a, b) => val(b[1]) - val(a[1]));
     tip.innerHTML = `<b>${days[i] ? esc(dayLabel(days[i])) : "Season start"}</b>` + rows.map(([k, pt]) => `<div class="r"><svg viewBox="-7 -7 14 14" width="12" height="12">${raceMark(RACE[k].shape, 0, 0, 5, color(k))}</svg><b>${RACE[k].nm}</b><span>${pt.w}-${pt.l}-${pt.p}</span><span class="${cls(pt.u)}">${fmtU(pt.u)}</span></div>`).join("")
       + (days[i] && !narrow ? `<div class="muted" style="margin-top:4px">Record W-L-P · units to date</div>` : "");
     tip.classList.toggle("mini", narrow); tip.style.display = "block";
@@ -2795,11 +2866,13 @@ function renderBigBoys() {
   renderLog("bigboys");
 }
 // ---------------------------------------------------------------- the round table (Israeli CEO Bot)
-const SEATS = [["joey", "JOEY", 210], ["kok", "KOK", 270], ["monkey", "MONKEY", 330], ["chode", "CHODE", 30], ["gunnin", "GUNNIN'", 90], ["bigboys", "BIG BOYS", 150]];
+const SEATS = [["joey", "JOEY", 210], ["kok", "KOK", 270], ["monkey", "MONKEY", 330], ["chode", "CHODE", 37.4], ["cartel", "EL CHAPO", 74.6], ["gunnin", "GUNNIN'", 105.4], ["bigboys", "BIG BOYS", 142.6]];
 function seat(k, name, ang, signed) {
   const a = ang * Math.PI / 180, back = Math.sin(a) < 0, x = 600 + 340 * Math.cos(a), y = back ? 410 + 150 * Math.sin(a) : 452 + 70 * Math.sin(a);
   const col = COLORS[k], w = 124, h = 116, top = back ? y - h : y - 30;
-  return `<g><rect x="${x - w / 2}" y="${top}" width="${w}" height="${h}" rx="22" fill="${col}" stroke="#0b0f17" stroke-width="4"/>
+  // El Chapo's chair wears the green, white and red of his tab
+  const fill = k === "cartel" ? `url(#seat-cartel)` : col;
+  return `<g><rect x="${x - w / 2}" y="${top}" width="${w}" height="${h}" rx="22" fill="${fill}" stroke="#0b0f17" stroke-width="4"/>
     <rect x="${x - w / 2 + 10}" y="${top + 10}" width="${w - 20}" height="${h - 20}" rx="16" fill="#0b0f1733"/>
     <rect x="${x - 54}" y="${top + 22}" width="108" height="30" rx="6" fill="#f4ead5" stroke="#0b0f17" stroke-width="2"/>
     <text x="${x}" y="${top + 43}" text-anchor="middle" font-family="Bungee, sans-serif" font-size="${name.length > 6 ? 14 : 17}" fill="#121722">${name}</text>
@@ -2807,13 +2880,17 @@ function seat(k, name, ang, signed) {
 }
 function tableScene(card) {
   const n = card.picks.length, met = n > 0, vo = met && (card.picks[0].ceo || {}).format === "voteoff";
+  // a seat gets its check mark only if that bot sat in on this meeting (El Chapo's first meeting is Dec 22)
+  const votes = met ? (card.picks[0].ceo || {}).votes || {} : {}, sat = k => met && (!Object.keys(votes).length || k in votes);
+  const seats = Object.keys(votes).length || SEATS.length;
   const back = SEATS.filter(s => Math.sin(s[2] * Math.PI / 180) < 0), front = SEATS.filter(s => Math.sin(s[2] * Math.PI / 180) >= 0);
   const cups = SEATS.map(([k, , ang]) => { const a = ang * Math.PI / 180, x = 600 + 232 * Math.cos(a), y = 410 + 76 * Math.sin(a);
     return `<g transform="translate(${x} ${y})"><ellipse cx="0" cy="6" rx="15" ry="5" fill="#e9e2cf"/><path d="M-9 -12 h18 l-2 16 h-14z" fill="#f4ead5"/><ellipse cx="0" cy="-12" rx="9" ry="3" fill="#4a2c18"/></g>`; }).join("");
   const papers = Array.from({ length: Math.max(n, 4) }, (_, i) => { const x = 528 + i * 48, done = i < n;
     return `<g transform="translate(${x} 404) rotate(${(i - 1.5) * 4})"><rect x="-18" y="-24" width="36" height="46" rx="3" fill="${done ? "#fffaf0" : "#c9c2ae"}" stroke="#0b0f17" stroke-width="1.5"/>
       ${[-14, -8, -2].map(yy => `<path d="M-11 ${yy} h22" stroke="#9aa1b5" stroke-width="2"/>`).join("")}${done ? `<path d="M-8 9 l5 6 l11 -12" stroke="#78a832" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ""}</g>`; }).join("");
-  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Round Table: a round boardroom table with six seats labelled Joey, Kok, Marty, Chode, Gunnin' and Big Boys${met ? `, and ${n} signed picks on the table` : ""}">
+  return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Round Table: a round boardroom table with ${SEATS.length} seats labelled ${SEATS.map(s => s[1].toLowerCase().replace(/\b\w/g, c => c.toUpperCase())).join(", ")}${met ? `, and ${n} signed picks on the table` : ""}">
+    <defs><linearGradient id="seat-cartel" x1="0" x2="1"><stop offset=".333" stop-color="#1f7a3e"/><stop offset=".333" stop-color="#f4ead5"/><stop offset=".667" stop-color="#f4ead5"/><stop offset=".667" stop-color="#c8202f"/></linearGradient></defs>
     <rect width="1200" height="560" fill="#121722"/>
     <rect width="1200" height="300" fill="#1d2534"/>${Array.from({ length: 31 }, (_, i) => `<path d="M${i * 40} 0 V300" stroke="#18202d" stroke-width="3"/>`).join("")}
     <rect y="292" width="1200" height="10" fill="#0e131c"/>
@@ -2824,7 +2901,7 @@ function tableScene(card) {
     <!-- pendant lamp -->
     <path d="M600 0 V86" stroke="#0b0f17" stroke-width="3"/><path d="M552 112 q48 -40 96 0z" fill="#e9c46a"/><ellipse cx="600" cy="112" rx="48" ry="7" fill="#fff3c4"/>
     <path d="M556 116 L420 380 H780 L644 116Z" fill="#fff3c4" opacity=".06"/>
-    ${back.map(s => seat(s[0], s[1], s[2], met)).join("")}
+    ${back.map(s => seat(s[0], s[1], s[2], sat(s[0]))).join("")}
     <!-- the table -->
     <ellipse cx="600" cy="428" rx="300" ry="110" fill="#3b2617"/>
     <ellipse cx="600" cy="410" rx="300" ry="110" fill="#6b4a2e"/>
@@ -2832,11 +2909,11 @@ function tableScene(card) {
     <ellipse cx="600" cy="410" rx="300" ry="110" fill="none" stroke="#2a1a10" stroke-width="3"/>
     ${cups}${papers}
     <g transform="translate(600 456)"><rect x="-86" y="-14" width="172" height="28" rx="6" fill="#121722" stroke="#e9c46a" stroke-width="2"/>
-      <text x="0" y="6" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#e9c46a">${!met ? "AGENDA: 4 PICKS" : vo ? `LAST ${n} STANDING` : `${n} PICKS · 6 OF 6 SIGNED`}</text></g>
-    ${front.map(s => seat(s[0], s[1], s[2], met)).join("")}
+      <text x="0" y="6" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#e9c46a">${!met ? "AGENDA: 4 PICKS" : vo ? `LAST ${n} STANDING` : `${n} PICKS · ${seats} OF ${seats} SIGNED`}</text></g>
+    ${front.map(s => seat(s[0], s[1], s[2], sat(s[0]))).join("")}
   </svg>`;
 }
-const CEO_NAMES = { ceo: "Chairman", joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey" };
+const CEO_NAMES = { ceo: "Chairman", joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey", cartel: "El Chapo" };
 const STANCE = { "pushed for it": ["pushed", "Pushed for it"], "on board": ["board", "On board"], hesitant: ["hesitant", "Hesitant"], opposed: ["opposed", "Opposed"] };
 const stBadge = st => `<span class="stb ${(STANCE[st] || ["board"])[0]}">${esc((STANCE[st] || [0, st])[1])}</span>`;
 const whoChip = k => `<span class="who" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)}</span>`;
@@ -2898,7 +2975,7 @@ function renderCeo() {
   const el = document.getElementById("tab-ceo"), b = state.bots.ceo;
   const card = b && b.picks.length ? latestCard(b) : { date: "", picks: [] };
   const head = `<div class="scene">${tableScene(card)}<div class="scene-title"><b>The Round Table</b><span>Israeli CEO Bot's boardroom</span></div></div>`;
-  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks). Opening statements: each bot sells its favorite and gives its chance on every pick. The debate is a real room: proud bots barely budge (and dig in hardest on their own picks), the convincing ones pull hardest (Joey the old boss and loud Kok most, and anyone on a hot week), and rivals don't listen to each other at all: Chode fades Kok, Joey feuds with Kok and Gunnin', the mall cop keeps writing up the boot-shiner. A rival pushing a pick drives a bot the other way. The Chairman's longshot rule: a +400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose pick got cut holds a grudge against the bots that cut it. Stakes: 3u when all six back a survivor, 2u when five do, otherwise 1u.";
+  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks). Opening statements: each bot sells its favorite and gives its chance on every pick. The debate is a real room: proud bots barely budge (and dig in hardest on their own picks), the convincing ones pull hardest (Joey the old boss and loud Kok most, and anyone on a hot week), and rivals don't listen to each other at all: Chode fades Kok, Joey feuds with Kok and Gunnin', the mall cop keeps writing up the boot-shiner, and El Chapo (who argues only in Spanish) and Joey are two bosses at one table. A rival pushing a pick drives a bot the other way. The Chairman's longshot rule: a +400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose pick got cut holds a grudge against the bots that cut it. Stakes: 3u when every seat backs a survivor, 2u when all but one do, otherwise 1u. El Chapo de Whíte Gauncho Bot takes his seat from the Dec 22 meeting.";
   if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Israeli CEO Bot</h2><p class="muted">${esc(how)}</p><div class="empty">The table hasn't met yet.</div></div></div>`; return; }
   const s = b.summary, last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result), m = (b.meetings || {})[card.date];
   const minutes = m && (m.format === "voteoff" || m.format === "debate") ? [`${m.pool} real picks on the table from ${m.voters.length} bots${m.benched ? ` (${m.benched} fallback pick${m.benched === 1 ? "" : "s"} kept off)` : ""}.`,

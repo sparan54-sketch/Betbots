@@ -20,6 +20,7 @@ TEMPER = {
     "bigboys": {"pride": 0.40, "clout": 0.90},   # easygoing, gets pushed around the ring
     "monkey":  {"pride": 0.55, "clout": 1.05},   # the badge buys some respect
     "marty":   {"pride": 0.50, "clout": 1.00},
+    "cartel":  {"pride": 0.70, "clout": 1.10},   # El Patrón de la Mesa: proud, and the room listens when he talks
 }
 DEFAULT = {"pride": 0.50, "clout": 1.00}
 
@@ -28,6 +29,7 @@ RIVALS = {
     frozenset(("joey", "kok")): 0.25,       # the Joey-vs-Kok feud
     frozenset(("joey", "gunnin")): 0.20,    # chalk collector vs the long-shot cowboy
     frozenset(("monkey", "gunnin")): 0.15,  # the mall cop keeps writing up the boot-shiner
+    frozenset(("cartel", "joey")): 0.20,    # two bosses, one table
 }
 
 
@@ -166,6 +168,30 @@ LINES = {
         "sulk": ["{who} towed my {pick}. I'm writing you up.", "{who}, that's going in the report. My {pick}."],
         "grudge": ["{who} is on my incident report. {pick}, you're escorted out.",
                    "{pick} belongs to {who}. Banned from the premises."],
+    },
+    "cartel": {     # El Chapo de Whíte Gauncho Bot speaks only Spanish, at the table too
+        "pitch": ["Escúchenme bien. {pick}, {price}. Yo la tengo en {pct}. Sírvanse una cerveza y firmen.",
+                  "{pick} en {price}. {pct} de probabilidad. En esta mesa eso se llama dinero.",
+                  "Mi gente: {pick}. {pct}. El chamaco ya fue corriendo a apostarla.",
+                  "Pongan atención. {pick}, {price}, {pct} por mis cuentas. Esa no se discute."],
+        "clash": ["{who}, con todo respeto, tu {pick} no vale ni la tapa de una cerveza.",
+                  "No, {who}, no. {pick} es puro cuento.",
+                  "{who}, ¿{pick}? Ni mi abuelo con andadera apuesta eso."],
+        "retort": ["{who}, aquí el patrón soy yo.", "Cálmate, {who}. Siéntate y tómate algo.",
+                   "{who}, eso díselo a alguien que no sepa contar."],
+        "convinced": ["Está bueno, {who}. Me convenciste con {pick}. Salud.",
+                      "Órale, {who}, tienes razón con {pick}. Entro."],
+        "dropped": ["{who} tiene razón, {pick} está flojita. Me salgo.",
+                    "Ya lo pensé, {who}. {pick} no. Paso."],
+        "spite_in": ["¿{who} no quiere {pick}? Entonces yo sí. Por puro orgullo.",
+                     "Si {who} la odia tanto, {pick} se queda en mi mesa."],
+        "spite_out": ["Si {who} la quiere tanto, algo huele mal. Fuera {pick}.",
+                      "{who} empujando {pick}... No me gusta. Paso."],
+        "dig": ["{pick} va en mi quiniela y de ahí no se mueve.", "Pueden gritar lo que quieran. {pick} se queda."],
+        "sulk": ["¿Me tumbaste {pick}, {who}? Eso no se olvida en esta mesa.",
+                 "{who}, mi {pick}... Luego platicamos tú y yo."],
+        "grudge": ["{who} me cortó una, así que {pick} de {who} también se va. Así es la mesa.",
+                   "{pick} es de {who}. Fuera. Nada personal, compadre."],
     },
 }
 GENERIC = {

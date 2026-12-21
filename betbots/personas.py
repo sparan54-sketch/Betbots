@@ -22,7 +22,7 @@ GUNNIN' AND GUNNIN' - "The Gunslinger". Rocking-chair cowboy with a stutter and 
   obvious. Learns from his results like every bot. Shines strangers' boots at the mall; color blind in one eye,
   blind in the other.
 
-ISRAELI CEO - "The Chairman". Makes no picks of his own. Once every bot has posted, he sits all six at a round table
+ISRAELI CEO - "The Chairman". Makes no picks of his own. Once every bot has posted, he sits all seven at a round table
   and they vote the real picks off their cards (no fallbacks), two at a time, until four are left (see ceo.py).
 
 WE LIKE BIG BOYS - "The Yokozuna". Sumo-loving props man: one prop on the heaviest player and one on the lightest player on a team,
@@ -1459,15 +1459,15 @@ class IsraeliCEO(Persona):
     slug = "ceo"
     name = "Israeli CEO Bot"
     nickname = "The Chairman"
-    tagline = "Runs the table. Six proud bots argue, clash and hold grudges, then vote picks off two at a time until four are left."
-    style = ("Makes no picks from the board himself. Once every bot has posted its card he sits all six at the round "
+    tagline = "Runs the table. Seven proud bots argue, clash and hold grudges, then vote picks off two at a time until four are left."
+    style = ("Makes no picks from the board himself. Once every bot has posted its card he sits all seven at the round "
              "table and puts every real pick from every card in the middle: no fallbacks. Opening statements: each bot "
              "sells its favorite. Then a real argument before every vote: proud bots barely budge and dig in on their "
              "own picks, convincing ones (the old boss, the loud one, anyone on a hot week) pull hardest, and rivals "
              "don't listen to each other at all and get pushed the other way. The Chairman's longshot rule: a "
              "+400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. "
              "Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose "
-             "pick got cut holds a grudge. Stakes 1u-3u: 3u when all six back it, 2u when five do, else 1u.")
+             "pick got cut holds a grudge. Stakes 1u-3u: 3u when every seat backs it, 2u when all but one do, else 1u.")
     meta = True
     prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
     min_picks = max_picks = 4
@@ -1476,7 +1476,8 @@ class IsraeliCEO(Persona):
               "Doors are locked. Coffee's on the way.", "One agenda item: the four best picks.", "Let's not waste the room."]
     outros = ["Meeting adjourned.", "Last four standing.", "The board has spoken.", "Ship it.",
               "Same time tomorrow.", "Good meeting, everyone."]
-    NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey"}
+    NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey",
+             "cartel": "El Chapo"}
 
     def reasoning(self, r, brain, seed):
         rnd = random.Random(seed)
@@ -1509,7 +1510,6 @@ class CarteleBot(Persona):
     name = "El Chapo de Whíte Gauncho Bot"
     nickname = "El Patrón de la Mesa"
     spanish = True
-    table = False           # not a seat at the CEO's round table
     tagline = ("Habla puro español. Futbol de las ligas grandes primero, la NBA después, y la cerveza siempre en la "
                "mesa.")
     style = ("Cinco apuestas al día y 10 unidades exactas repartidas entre ellas, de -150 a +400. Futbol solo de la "

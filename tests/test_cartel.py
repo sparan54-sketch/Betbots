@@ -1,4 +1,5 @@
 import re
+from datetime import datetime, timezone
 import unittest
 
 from betbots import brain as B
@@ -77,4 +78,14 @@ class CarteleTest(unittest.TestCase):
 
     def test_other_bots_never_see_liga_mx(self):
         self.assertIn("LIGAMX", cartel.ONLY_HIS)
-        self.assertFalse(getattr(BOT, "table", True))
+        self.assertTrue(getattr(BOT, "table", True))     # a seat at the CEO's round table
+
+    def test_round_table_in_spanish_card_in_english(self):
+        from betbots import ceo, roundtable as RT
+        self.assertIn("cartel", RT.LINES)
+        p = dict(cand(0, "NBA"), pick="Knicks a ganar", pick_en="Knicks ML", backers=None, result=None,
+                 start="2099-01-01T00:00Z", fallback=False)
+        pool = ceo.table_pool({"cartel": [p]}, datetime(2026, 12, 21, tzinfo=timezone.utc))
+        self.assertEqual(pool[0]["pick"], "Knicks ML")
+        line = RT.say("cartel", "pitch", "s", pick="Knicks a ganar", price="+100", pct="55%", who="Joey")
+        self.assertFalse(re.search(r"\b(the|and|with|bet|pick)\b", line), line)

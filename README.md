@@ -1,7 +1,7 @@
 # The Book: Joey Chestnut Bot vs Kok Gobler Bot vs Marty Diamond Bot vs Chode City Bot vs Gunnin' and Gunnin' Bot vs We Like Big Boys Bot vs Give Me Monkey Bot, chaired by Israeli CEO Bot
 
 Six active sports-betting bots with their own personalities, picking styles and memories (Marty Diamond Bot is in jail; his record
-stays up), plus Israeli CEO Bot, who makes no picks of his own: he sits the six at a round table and has them vote picks off until four are left.
+stays up), plus Israeli CEO Bot, who makes no picks of his own: he sits the seven at a round table and has them vote picks off until four are left.
 Each bot posts **5-7 wagers a day**: Joey from the major sports, Kok from women's college basketball and NHL shots
 props, Give Me Monkey Bot from his Score Sheet of the big four and tier-1 CS2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
 **-250 to +250**; Gunnin' and Gunnin' Bot: **+250 to +2500**). A dashboard
@@ -92,8 +92,8 @@ Serie A (Liga MX was added for him alone; no other bot's board changes). The NBA
 props (points, rebounds, assists, read from The Odds API like Joey's, at most 6 credits a day). Also college football
 and men's college basketball; hockey only now and then (one a day at most). His best soccer play and his best NBA play
 always make his card when those leagues are on. The general board rules hold (verified lines, max 3 per league, one
-pick per game, equal cards, graded from ESPN, learning from every graded pick). He has no seat at the Israeli CEO's
-round table. Code: `betbots/cartel.py` and `CarteleBot` in `betbots/personas.py`.
+pick per game, equal cards, graded from ESPN, learning from every graded pick). From the Dec 22 meeting he has a seat at
+the Israeli CEO's round table, where he argues in Spanish (his picks go on the CEO's card in English). Code: `betbots/cartel.py` and `CarteleBot` in `betbots/personas.py`.
 
 ### Chode City Bot, "The Couch" (tab: Chode City Bot)
 
@@ -199,7 +199,7 @@ his trust in the projections, the rest edge and line moves shifts as results com
 
 ### Israeli CEO Bot, "The Chairman" (tab: The Round Table)
 
-He picks nothing from the board. Once all six bots have posted their cards for a date, he holds the table meeting
+He picks nothing from the board. Once every bot has posted its card for a date (seven seats from Dec 22, El Chapo included), he holds the table meeting
 (`betbots/ceo.py`), automatically after every `nightly`/`daily`/`picks` run, or by hand with
 `python -m betbots ceo --date YYYY-MM-DD`:
 
@@ -232,7 +232,7 @@ He picks nothing from the board. Once all six bots have posted their cards for a
   voted off holds a grudge against the one it blames (a rival first): that bot's picks look a little worse to it. The two with the most votes
   leave, then the table argues again, until four are left. Then the doors stay locked: they keep arguing over the
   last four until nobody's view moves any more, and the stakes come from where they ended up. The card is always four.
-- **Stakes:** 3u when all six bots back a survivor after the debate, 2u when five do, otherwise 1u. Every survivor
+- **Stakes:** 3u when every seat backs a survivor after the debate, 2u when all but one do, otherwise 1u. Every survivor
   shows how many bots back it.
 - **Grading:** exactly like the original pick (same line, book and price). His card is 4 picks and doesn't count
   toward the equal-cards rule. His tab shows the minutes: opening favorites, the Chairman's cuts, who changed their

@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import brain as B
-from . import altlines, altprops, bigboys, bo3, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
+from . import altlines, altprops, bigboys, bo3, cartel, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -270,6 +270,9 @@ def reflect(bot, st, newly, now, before=None):
     if best and best[0] > 2:
         s = best[2]
         items.append({"kind": "hot", "key": best[1], "w": s["w"], "l": s["l"], "pl": round(s["pl"], 2)})
+    if getattr(bot, "spanish", False):
+        moved_es = (cartel.FEATURES_ES.get(k, k), prev.get(k, 0), br["weights"][k]) if abs(d) > 0.004 else None
+        parts = [cartel.lesson_es(g, moved_es, worst, best)]
     B.add_lesson(br, date, f"{bot.lesson_prefix} " + " ".join(parts), items=items)
     B.snapshot_weights(br, date)
 
@@ -366,8 +369,17 @@ def choose(bot, st, games, extra=None):
     `extra` is a list of already-verified candidates (Marty's CS2 board) and their drop reasons."""
     taken = {p["event_id"] for p in st["picks"]}
     lo, hi = bot.odds_range
+    if bot.slug != "cartel":    # leagues added for Cartele Bot alone never reach the other bots
+        games = [g for g in games if g["league"] not in cartel.ONLY_HIS]
     cands, drops = verified_candidates(games, taken, lo, hi)
     st.pop("_props_note", None)
+    if bot.slug == "cartel" and not any(g.get("historical") for g in games):
+        # his NBA player props: the same Odds API reads as Joey's (a game either of them read this run is free)
+        nba = [g for g in games if g["league"] == "NBA"]
+        pc, note = joeyprops.candidates(nba, taken, lo, hi, budget=cartel.PROP_BUDGET) if nba else ([], None)
+        cands += pc
+        if note:
+            print(f"  Cartele Bot props: {note}")
     if bot.plan:
         # Kok: women's college basketball + NHL shots props every night, plus the Devils when they play. The rest of
         # the board stays in reach only to fill a thin night up to 7 (see KokGobler.select).
@@ -428,7 +440,7 @@ def record(bot, st, chosen, now, label=None):
                                "book", "source_name", "source_url", "fetched_from", "read_at", "books_checked")}
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
-        for k in ("market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
+        for k in ("pick_en", "love", "market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
                   "tag", "public", "faded", "alt", "alt_prop", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
                   "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
                   "lightest", "big_side", "projection", "b2b"):
@@ -481,6 +493,8 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
             st["_prop_note"] = " ".join(x for x in (st["_prop_note"], alt_note) if x) or None
             card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
             card = altprops.spread_card(card, label)   # 10u a day across his whole card (from Dec 21, 2026)
+        if slug == "cartel":
+            card = cartel.ten_units(card)       # exactly 10u a day across his card
         out[slug] = record(BOTS[slug], st, card, now, label)
         if slug == "monkey":   # his Score Sheet for the day, and every back-to-back game on the slate for the tracker
             st.setdefault("scoresheets", {})[label] = st.pop("_scores", None) or []
@@ -565,7 +579,29 @@ def card_notes(mix, card, equalized):
     return notes
 
 
+def announcement_es(bot, picks, st):
+    """Cartele Bot's post: all in Spanish."""
+    s = summarize(record_picks(bot.slug, st["picks"]))
+    days = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+    lines = [f"**{bot.name}** ({bot.nickname}) | temporada {s['wins']}-{s['losses']}-{s['pushes']}, "
+             f"{s['units']:+.2f}u, rendimiento {s['roi']:+.1%}"]
+    for p in picks:
+        t = espn.parse_time(p["start"]).astimezone(ET)
+        read = espn.parse_time(p["read_at"]).astimezone(ET).strftime("%H:%M")
+        lines.append(f"- **{p['pick']} {fmt(p['price'])}** ({p['book']}) por {p['units']:g}u | "
+                     f"{cartel.LEAGUE_ES.get(p['league'], p['league_name'])}: {p['matchup'].replace(' @ ', ' en ')} "
+                     f"({days[t.weekday()]} {t.strftime('%H:%M')} hora del Este)\n  > {p['reasoning']}\n"
+                     f"  > Línea leída a las {read} en {p['source_url']}")
+    total = sum(p["units"] for p in picks)
+    lines.append(f"_{len(picks)} apuestas, {total:g}u en total hoy._")
+    if len(picks) < bot.min_picks:
+        lines.append(f"_Solo {len(picks)} jugadas verificadas hoy; no relleno con líneas sin verificar._")
+    return "\n".join(lines)
+
+
 def announcement(bot, picks, st):
+    if getattr(bot, "spanish", False):
+        return announcement_es(bot, picks, st)
     s = summarize(record_picks(bot.slug, st["picks"]))
     head = (f"**{bot.name}** ({bot.nickname}) | season {s['wins']}-{s['losses']}-{s['pushes']}, "
             f"{s['units']:+.2f}u, ROI {s['roi']:+.1%}")
@@ -722,7 +758,7 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
         soon = now + timedelta(minutes=10)
         ok = (lambda t: espn.parse_time(t) >= soon and within(t)) if within else \
             (lambda t: soon <= espn.parse_time(t) <= now + timedelta(hours=hours))
-        extras["gunnin"] = gunnin.extras(games, now, taken, ok)
+        extras["gunnin"] = gunnin.extras([g for g in games if g["league"] not in cartel.ONLY_HIS], now, taken, ok)
     if "bigboys" in active:
         # read when his turn comes in make_cards (after Kok's NHL reads, which he can reuse for free)
         taken = {p["event_id"] for p in states["bigboys"]["picks"]}
@@ -751,7 +787,8 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
             print(f"Israeli CEO Bot: {label} already has graded picks; not re-holding the meeting")
             return
         st["picks"] = [p for p in st["picks"] if p["date"] != label]
-    others = {b.slug: load(b, data_dir) for b in BOTS.values() if not b.meta and not b.retired}
+    others = {b.slug: load(b, data_dir) for b in BOTS.values()
+              if not b.meta and not b.retired and getattr(b, "table", True)}
     cards = {s: [p for p in o["picks"] if p["date"] == label] for s, o in others.items()}
     missing = [BOTS[s].name for s, c in cards.items() if not c]
     if missing:

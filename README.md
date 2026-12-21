@@ -83,6 +83,18 @@ posted: no special that Tuesday, and his post says why.
 - Chode's Kok Fade skips props (it fades game lines, the Devils pick included); Marty's Joey-vs-Kok call reads
   Kok's card as posted.
 
+### Cartele Bot, "El Patrón de la Mesa" (tab: Cervesa de Mesa Cartele, from Dec 21, 2026)
+
+He only speaks and writes Spanish: his write-ups, his posts, his lessons and his whole tab. Five picks a day and
+**exactly 10u a day** across them (his own 1u-3u stake on each, scaled to 10u in half-unit pieces), priced **-150 to
++400**. Soccer first, and only the top league of six countries: Liga MX, MLS, Premier League, Ligue 1, Bundesliga and
+Serie A (Liga MX was added for him alone; no other bot's board changes). The NBA next: spreads, moneylines and player
+props (points, rebounds, assists, read from The Odds API like Joey's, at most 6 credits a day). Also college football
+and men's college basketball; hockey only now and then (one a day at most). His best soccer play and his best NBA play
+always make his card when those leagues are on. The general board rules hold (verified lines, max 3 per league, one
+pick per game, equal cards, graded from ESPN, learning from every graded pick). He has no seat at the Israeli CEO's
+round table. Code: `betbots/cartel.py` and `CarteleBot` in `betbots/personas.py`.
+
 ### Chode City Bot, "The Couch" (tab: Chode City Bot)
 
 Shirtless basement degenerate who hates Philly sports. Same shared rules (5-7 picks, 1u-3u, -175 to +1000,

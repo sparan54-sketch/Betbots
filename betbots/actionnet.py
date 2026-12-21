@@ -15,7 +15,7 @@ PAGES = {
     "NFL": "nfl", "NCAAF": "ncaaf", "NBA": "nba", "WNBA": "wnba", "NCAAB": "ncaab", "NCAAW": "ncaaw",
     "NHL": "nhl", "MLB": "mlb",
     "EPL": "soccer", "LALIGA": "soccer", "SERIEA": "soccer", "BUNDESLIGA": "soccer",
-    "LIGUE1": "soccer", "UCL": "soccer", "MLS": "soccer",
+    "LIGUE1": "soccer", "UCL": "soccer", "MLS": "soccer", "LIGAMX": "soccer",
 }
 # Skipped here: consensus/opening lines (not a book), and exchange prices shown without their fee or size.
 # Kalshi is read directly from Kalshi instead (fee included, size checked; see kalshi.py).

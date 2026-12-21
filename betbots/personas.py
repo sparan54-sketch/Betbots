@@ -33,9 +33,10 @@ import math
 import random
 
 from . import brain as B
+from . import cartel
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot and Israeli CEO Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot, Israeli CEO Bot and Cartele Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -1502,8 +1503,164 @@ class IsraeliCEO(Persona):
                 f"{when}{debate} {self.fresh("outro", self.outros, rnd)}")
 
 
+class CarteleBot(Persona):
+    """Cartele Bot: the bot of the Cervesa de Mesa Cartele tab. Speaks and writes only Spanish (see cartel.py)."""
+    slug = "cartel"
+    name = "Cartele Bot"
+    nickname = "El Patrón de la Mesa"
+    spanish = True
+    table = False           # not a seat at the CEO's round table
+    tagline = ("Habla puro español. Futbol de las ligas grandes primero, la NBA después, y la cerveza siempre en la "
+               "mesa.")
+    style = ("Cinco apuestas al día y 10 unidades exactas repartidas entre ellas, de -150 a +400. Futbol solo de la "
+             "primera división de México, Estados Unidos, Inglaterra, Francia, Alemania e Italia (Liga MX, MLS, Premier "
+             "League, Ligue 1, Bundesliga y Serie A). Después la NBA: hándicaps, a ganar y props de jugador. También "
+             "futbol americano y básquet universitario, y hockey muy de vez en cuando (uno al día como máximo). Aprende "
+             "de cada apuesta calificada.")
+    prior = {"move": 0.40, "rec": 0.30, "dog": 0.05, "home": 0.05, "over": 0.0, "long": -0.10}
+    odds_range = (-150, 400)
+    min_picks = max_picks = 5
+    max_per_league = 3
+    lesson_prefix = "Apuntes de la mesa:"
+    intros = ["¡Órale, raza! Aquí va la quiniela.", "Sírvanse otra fría, que ya traigo el boleto.",
+              "Silencio en la mesa, que el patrón está hablando.", "A ver, compadres, pongan atención.",
+              "Ya revisé todo el pizarrón, y esto es lo que hay.", "Destapen las chelas, que hoy se cobra.",
+              "Les cuento lo que vi en las líneas de hoy.", "Ni se levanten, que esto va rápido.",
+              "Arrímense a la mesa, que aquí se reparte la sabiduría.", "Mi abuelo ya dio su bendición a esta.",
+              "Bájenle a la música, que esto es serio.", "Échenle ojo a esta jugada, mi gente.",
+              "Con la cerveza en una mano y los números en la otra.", "Ya saben cómo es la cosa en esta mesa.",
+              "Hoy amanecí con buena vibra, y los números también.", "Pásenme el limón y escuchen."]
+    outros = ["¡A cobrar se ha dicho!", "Salud, y que caiga.", "Nos vemos en la ventanilla.", "Ahí se las dejo.",
+              "Que Dios reparta suerte.", "La mesa ha hablado.", "Échenle ganas.", "Al final se cuentan los billetes.",
+              "Esto es puro análisis, compadre.", "Hasta la próxima ronda.", "Que se enfríe la cerveza, no la racha.",
+              "Ya está escrito.", "Con fe y con números.", "Ni modo, así se juega.", "Brindo por esa.",
+              "Y que conste en actas."]
+    QUIPS = ["El abuelo dice que esto ya lo vio en el 86.", "El chamaco ya salió corriendo a apostar.",
+             "Desde la barda se ve todo el partido, y esto se ve bien.", "La andadera del abuelo es más rápida que esa defensa.",
+             "Ni con tres cervezas encima me equivoco con esta.", "En esta mesa no se apuesta con el corazón, se apuesta con la cabeza.",
+             "Le pregunté a la abuela y ella también le va.", "Puro polvo levantó el chamaco, como esta línea.",
+             "El que no arriesga no gana, pero el que no calcula pierde."]
+    LOVE = {
+        "soccer": ["El futbol es lo primero en esta mesa.", "Primera división, como debe ser.",
+                   "Futbol de verdad, de liga grande.", "Nada me gusta más que un buen partido de liga.",
+                   "Aquí se respeta el futbol de primera."],
+        "NBA": ["La NBA es mi segundo amor.", "Basquetbol de la NBA, mi otra pasión.",
+                "Después del futbol, la NBA manda.", "Noche de NBA, noche de cobrar."],
+        "college": ["El deporte universitario también deja.", "Los muchachos de la universidad también juegan duro.",
+                    "Le entro a lo universitario cuando el número lo pide."],
+        "NHL": ["Hockey, de vez en cuando, nomás cuando el número grita.", "No soy de hockey, pero este número no se deja pasar."],
+    }
+    PH = {
+        "book": ["{book} tiene {pick} en {price} ({imp} implícito, {fair} sin la comisión).",
+                 "En {book} pagan {pick} a {price}: {imp} implícito, {fair} ya sin el jugo.",
+                 "La línea en {book}: {pick} {price}, que es {imp} implícito y {fair} justo.",
+                 "{book} ofrece {pick} {price}. Implícito {imp}; sin la comisión queda en {fair}."],
+        "move": ["Abrió en {was} y el mercado se movió {mv} {dir} este lado.",
+                 "Arrancó en {was}; desde entonces se ha movido {mv} {dir} nosotros.",
+                 "La línea de apertura fue {was}, y el dinero la empujó {mv} {dir} este lado."],
+        "rec": ["Los récords dicen que {team} está {uo} por un {x}.",
+                "Según la tabla, a {team} lo tienen {uo} por un {x}.",
+                "Viendo los récords, {team} está {uo} por cerca de {x}."],
+        "number": ["Mi número: {p} de que pegue, valor esperado de {ev} por unidad.",
+                   "Yo lo tengo en {p} de que se cobre, {ev} por unidad.",
+                   "Mis cuentas: {p} de probabilidad, {ev} de valor por unidad."],
+        "memory": ["Mi memoria en {k}: {rec}, {pl} (tamaño x{m}).",
+                   "Así me ha ido en {k}: {rec}, {pl}, por eso el tamaño va x{m}.",
+                   "Llevo {rec} en {k}, {pl} (tamaño x{m})."],
+        "thin": ["Pizarrón flaco: no hay ventaja clara, es la jugada para completar las cinco, chiquita.",
+                 "Hoy no hay mucho de dónde escoger; esta completa la tarjeta y va con poco."],
+        "units": ["Va con {u}u de las 10 del día.", "Le pongo {u}u de mis 10 unidades de hoy.",
+                  "{u}u de las 10 que juego hoy."],
+    }
+
+    def fit(self, c):
+        lg = c.get("league")
+        if lg in cartel.SOCCER:
+            return 1.35
+        if lg == "NBA":
+            return 0.9 if c.get("market") == "TOTAL" else 1.25
+        if lg in ("NCAAF", "NCAAB"):
+            return 1.0
+        if lg == "NHL":
+            return 0.4
+        return 0.0
+
+    def stake(self, c, prob, ev, mult, recent):
+        if c.get("forced"):
+            return 1.0
+        u = (1 + max(0.0, ev) * 8) * mult ** 0.5
+        return max(1.0, min(3.0, round(u * 2) / 2))
+
+    def evaluate(self, cands, brain):
+        """His love for a league lifts its plays either way: the base score multiplies by fit, which would push a
+        loved league's negative-EV plays further down, so for those the fit divides instead."""
+        rows = super().evaluate(cands, brain)
+        for r in rows:
+            f = self.fit(r)
+            if r["score"] < 0 and f > 0:
+                r["score"] /= f * f
+        rows.sort(key=lambda r: r["score"], reverse=True)
+        return rows
+
+    def select(self, cands, brain, recent):
+        """His best soccer play and his best NBA play always make the card when those leagues are on (his two
+        loves, in that order); the rest are his best-ranked plays. Hockey: one at most."""
+        rows = self.evaluate([c for c in cands if cartel.allowed(c)], brain)
+        hockey = [r for r in rows if r["league"] == "NHL"][:cartel.MAX_NHL]
+        rows = [r for r in rows if r["league"] != "NHL" or r in hockey]
+        loves = []
+        for group in (cartel.SOCCER, ("NBA",)):
+            best = next((r for r in rows if r["league"] in group), None)
+            if best:
+                best["forced"] = best["score"] <= 0
+                best["units"] = self.stake(best, best["prob"], best["ev"], best["seg_mult"], recent)
+                best["love"] = "soccer" if group == cartel.SOCCER else "NBA"
+                loves.append(best)
+        chosen = loves + self._fill([r for r in rows if r not in loves], recent, loves, target=self.max_picks)
+        for r in chosen:
+            r["fallback"] = False
+            r["pick_en"] = r["pick"]
+            r["pick"] = cartel.pick_es(r)
+        return chosen
+
+    def reasoning(self, r, brain, seed):
+        rnd = random.Random(seed)
+        say = lambda key, **kw: self.fresh("es_" + key, self.PH[key], rnd).format(**kw)
+        lg = r.get("league")
+        love = "soccer" if lg in cartel.SOCCER else "NBA" if lg == "NBA" else "NHL" if lg == "NHL" else "college"
+        facts = [self.fresh("love_" + love, self.LOVE[love], rnd)]
+        if r.get("love") == "soccer":
+            facts.append(self.fresh("es_lovepick", ["Mi jugada de futbol del día.", "Mi partido favorito de hoy.",
+                                                   "La de futbol nunca falta en mi tarjeta."], rnd))
+        elif r.get("love") == "NBA":
+            facts.append(self.fresh("es_lovenba", ["Mi jugada de la NBA del día.", "La de la NBA no puede faltar.",
+                                                  "Mi favorita de la NBA para hoy."], rnd))
+        facts.append(say("book", book=r.get("book", "la casa"), pick=r["pick"], price=fmt(r["price"]),
+                         imp=f"{r['implied']:.1%}", fair=f"{r['fair']:.1%}"))
+        if r.get("open_price") is not None and abs(r.get("raw_move") or 0) >= 0.012:
+            was = f"{r['open_line']:+g} {fmt(r['open_price'])}" if r["market"] == "SPREAD" else (
+                f"{r['open_line']:g} {fmt(r['open_price'])}" if r["market"] == "TOTAL" else fmt(r["open_price"]))
+            facts.append(say("move", was=was, mv=f"{abs(r['raw_move']):.1%}",
+                             dir="hacia" if r["raw_move"] > 0 else "en contra de"))
+        if abs(r.get("raw_rec") or 0) >= 0.02 and r.get("team"):
+            facts.append(say("rec", team=r["team"], uo="subestimado" if r["raw_rec"] > 0 else "sobrevalorado",
+                             x=f"{abs(r['raw_rec']):.1%}"))
+        facts.append(say("number", p=f"{r['prob']:.1%}", ev=f"{r['ev']:+.1%}"))
+        mem = [k for k in B.segment_keys(r) if B.seg_stats(brain, k)["n"] >= 3]
+        if mem:
+            k = max(mem, key=lambda k: abs(B.seg_stats(brain, k)["pl"]))
+            s = B.seg_stats(brain, k)
+            facts.append(say("memory", k=cartel.segment_es(k), rec=f"{s['w']}-{s['l']}-{s['p']}", pl=f"{s['pl']:+.1f}u",
+                             m=f"{r['seg_mult']:.2f}"))
+        if r.get("forced"):
+            facts.append(self.fresh("es_thin", self.PH["thin"], rnd))
+        if rnd.random() < 0.4:
+            facts.append(self.fresh("quip", self.QUIPS, rnd))
+        return f"{self.fresh('intro', self.intros, rnd)} " + " ".join(facts) + f" {self.fresh('outro', self.outros, rnd)}"
+
+
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),
-                                         WeLikeBigBoys(), GiveMeMonkey(), IsraeliCEO())}
+                                         WeLikeBigBoys(), GiveMeMonkey(), IsraeliCEO(), CarteleBot())}
 
 from . import voices as _voices      # each bot's bigger vocabulary (voices.py)
 _voices.apply(BOTS)

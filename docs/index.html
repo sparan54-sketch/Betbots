@@ -296,6 +296,24 @@
   .cartel-title { font: 400 clamp(26px, 6vw, 44px)/1.1 Bungee, sans-serif; color: #006847; margin: 4px 0 16px; text-shadow: 2px 2px 0 #ce1126; }
   .cartel figure { margin: 0; border: 6px solid #fff; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,.35); background: #fff; }
   .cartel img { display: block; width: 100%; height: auto; }
+  .c-card { margin: 18px 0 0; background: #fffaf0; border: 2px solid #006847; border-radius: 12px; padding: 14px 16px; text-align: left; color: #2a1d10; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+  .c-card h3 { font: 400 22px/1.1 Bungee, sans-serif; color: #ce1126; margin: 0 0 4px; text-align: center; }
+  .c-date { text-align: center; font: 700 12px Inter, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #006847; margin-bottom: 8px; }
+  .c-row { border-top: 1px dashed #c9b48f; padding: 10px 0; }
+  .c-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .c-lg { font: 800 10px Inter, sans-serif; background: #006847; color: #fff; padding: 3px 6px; border-radius: 4px; }
+  .c-pick { font: 800 16px/1.2 Inter, sans-serif; flex: 1 1 160px; }
+  .c-odds, .c-u { font: 700 15px Inter, sans-serif; }
+  .c-res { font: 700 11px Inter, sans-serif; padding: 3px 7px; border-radius: 10px; background: #eee3cc; text-transform: uppercase; }
+  .c-res.win { background: #d7f2df; color: #0b6b2f; } .c-res.loss { background: #fadada; color: #a11a1a; }
+  .c-sub { font: 500 13px/1.45 Inter, sans-serif; color: #5a4a35; margin: 4px 0; }
+  .c-why { font: 500 14px/1.5 Inter, sans-serif; margin: 6px 0 4px; }
+  .c-src { font: 600 11px Inter, sans-serif; color: #7a6a52; } .c-src a { color: #006847; }
+  .c-tot { border-top: 2px solid #006847; padding-top: 8px; margin-top: 4px; text-align: center; font: 500 13px Inter, sans-serif; }
+  .c-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
+  .c-stats b { display: block; font: 800 20px Inter, sans-serif; } .c-stats small { font: 600 10px Inter, sans-serif; color: #7a6a52; text-transform: uppercase; }
+  .c-last { display: flex; justify-content: space-between; gap: 10px; border-top: 1px dashed #c9b48f; padding: 6px 0; font: 500 13px Inter, sans-serif; }
+  .c-card .pos { color: #0b6b2f; } .c-card .neg { color: #a11a1a; }
   .cartel-soon { margin: 18px auto 0; max-width: 520px; padding: 12px 16px; border-radius: 10px; background: #fff; color: #3b2a1a; font: 500 15px/1.4 Inter, system-ui, sans-serif; border: 2px dashed #ce1126; }
   nav button[data-tab="lan"] s { text-decoration: line-through #e4002b 3px; }
   /* management notice: a taped-up paper poster at the top of each bot's tab (not the Gunnin' Ranch) */
@@ -1572,12 +1590,42 @@ function renderLog(k) {
 }
 
 // ---------------------------------------------------------------- neighborhood
+// Cartele Bot: everything on his tab is in Spanish
+const ES_LIGA = { LIGAMX: "Liga MX", MLS: "MLS", EPL: "Premier", LIGUE1: "Ligue 1", BUNDESLIGA: "Bundesliga", SERIEA: "Serie A",
+  NBA: "NBA", NCAAF: "NCAAF", NCAAB: "NCAAB", NHL: "NHL" };
+const ES_RES = { win: "ganada", loss: "perdida", push: "empate", void: "anulada" };
+function esFecha(d) { return d ? new Date(d + "T12:00:00").toLocaleDateString("es-MX", { weekday: "long", day: "numeric", month: "long" }) : ""; }
+function esHora(t) { return new Date(t).toLocaleString("es-MX", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" }) + " (hora del Este)"; }
 function renderCartel() {
-  // the user's own picture, shown exactly as sent; the bot behind this tab is still being built
-  document.getElementById("tab-cartel").innerHTML = `<div class="cartel">
-    <h2 class="cartel-title">Cervesa de Mesa Cartele</h2>
-    <figure><img src="img/cartele.jpg" width="864" height="1152" alt="Three men on a dirt street in a small town: one sits on an adobe wall in a green and red Knicks jersey, an older man in a green jersey flexes beside a walker, and a small man in an orange New York jersey runs barefoot, kicking up dust."></figure>
-    <div class="cartel-soon"><b>Bot coming soon.</b> This tab's bot is still in the making: no picks or record yet.</div></div>`;
+  // the user's own picture, shown exactly as sent
+  const b = state.bots.cartel, el = document.getElementById("tab-cartel");
+  const pic = `<figure><img src="img/cartele.jpg" width="864" height="1152" alt="Tres hombres en una calle de tierra de un pueblo: uno sentado en una barda de adobe con jersey verde y rojo de los Knicks, un señor mayor con jersey verde levanta el brazo junto a su andadera, y un hombre bajito con jersey naranja de New York corre descalzo levantando polvo."></figure>`;
+  if (!b || !b.picks.length) {
+    el.innerHTML = `<div class="cartel"><h2 class="cartel-title">Cervesa de Mesa Cartele</h2>${pic}
+      <div class="cartel-soon"><b>Muy pronto.</b> El bot de esta mesa todavía se está armando: aún no hay apuestas ni récord.</div></div>`;
+    return;
+  }
+  const s = b.summary, card = latestCard(b), g = graded(b.picks), last = g.slice(-10).reverse();
+  const total = card.picks.reduce((t, p) => t + p.units, 0), hoy = card.picks.filter(p => p.result).reduce((t, p) => t + p.pl, 0);
+  const row = p => `<div class="c-row"><div class="c-top"><span class="c-lg">${esc(ES_LIGA[p.league] || p.league)}</span>
+      <b class="c-pick">${esc(p.pick)}</b><span class="c-odds">${p.price > 0 ? "+" : ""}${p.price}</span><span class="c-u">${p.units}u</span>
+      <span class="c-res ${p.result || "open"}">${p.result ? esc(ES_RES[p.result]) + (p.result !== "void" ? " " + fmtU(p.pl) : "") : "pendiente"}</span></div>
+      <div class="c-sub">${esc(p.matchup.replace(" @ ", " en "))} · ${esc(esHora(p.start))}${p.final ? " · Final: " + esc(p.final) : ""}</div>
+      <p class="c-why">${esc(p.reasoning)}</p>
+      <div class="c-src">${esc(p.book)} · línea leída ${esc(new Date(p.read_at).toLocaleString("es-MX", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }))} · <a href="${esc(p.source_url)}" target="_blank" rel="noopener">fuente</a></div></div>`;
+  const lessons = ((b.brain || {}).lessons || []).slice(-6).reverse();
+  el.innerHTML = `<div class="cartel"><h2 class="cartel-title">Cervesa de Mesa Cartele</h2>${pic}
+    <section class="c-card"><h3>La quiniela de ${esc(b.bot.name)}</h3><div class="c-date">${esc(esFecha(card.date))}</div>
+      ${card.picks.map(row).join("")}
+      <div class="c-tot">Riesgo <b>${total.toFixed(1)}u</b> · Hoy <b class="${cls(hoy)}">${fmtU(hoy)}</b> · Calificadas <b>${card.picks.filter(p => p.result).length}/${card.picks.length}</b></div></section>
+    <section class="c-card"><h3>Récord</h3>
+      <div class="c-stats"><div><b>${s.wins}-${s.losses}-${s.pushes}</b><small>G-P-E</small></div>
+        <div><b class="${cls(s.units)}">${fmtU(s.units)}</b><small>unidades</small></div>
+        <div><b class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</b><small>rendimiento</small></div>
+        <div><b>${s.pending}</b><small>pendientes</small></div></div></section>
+    <section class="c-card"><h3>Últimos resultados</h3>${last.length ? last.map(p => `<div class="c-last"><span>${esc(esFecha(p.date))}: ${esc(p.pick)} ${p.price > 0 ? "+" : ""}${p.price}</span><b class="${cls(p.pl)}">${esc(ES_RES[p.result])} ${fmtU(p.pl)}</b></div>`).join("") : `<p class="c-sub">Todavía no hay apuestas calificadas.</p>`}</section>
+    <section class="c-card"><h3>Apuntes de la mesa</h3>${lessons.length ? lessons.map(l => `<p class="c-sub"><b>${esc(esFecha(l.date))}:</b> ${esc(l.text)}</p>`).join("") : `<p class="c-sub">Aquí van sus apuntes en cuanto se califique su primera tarjeta.</p>`}</section>
+    <section class="c-card"><h3>Cómo juega</h3><p class="c-sub">${esc(b.bot.tagline)}</p><p class="c-sub">${esc(b.bot.style)}</p></section></div>`;
 }
 function renderHood() {
   const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo"].map(k => state.bots[k]).filter(Boolean);
@@ -3010,7 +3058,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     const RAW = location.hostname.endsWith("github.io") && DATA_DIR === "data"
       ? "https://raw.githubusercontent.com/sparan54-sketch/Betbots/main/docs/data" : null;
     const get = async url => { try { const r = await fetch(`${url}?ts=${Date.now()}`, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "monkey", "ceo"].map(async k => {
+    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "monkey", "ceo", "cartel"].map(async k => {
       const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
       const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
       if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); resetRecord(d); state.bots[k] = d; }

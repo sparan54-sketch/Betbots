@@ -228,6 +228,8 @@ def reflect(bot, st, newly, now, before=None):
     prev = br["weight_history"][-1]["w"] if br["weight_history"] else br["prior"]
     k = max(br["weights"], key=lambda k: abs(br["weights"][k] - prev.get(k, 0)))
     d = br["weights"][k] - prev.get(k, 0)
+    # El Chapo's Spanish lesson: taken here, before the loops below reuse the name k
+    moved_es = (cartel.FEATURES_ES.get(k, k), prev.get(k, 0), br["weights"][k]) if abs(d) > 0.004 else None
     names = {"move": "line movement", "rec": "team records", "dog": "underdogs", "home": "home teams",
              "over": "overs", "long": "longshots"}
     names.update(getattr(bot, "feature_names", {}))
@@ -271,7 +273,6 @@ def reflect(bot, st, newly, now, before=None):
         s = best[2]
         items.append({"kind": "hot", "key": best[1], "w": s["w"], "l": s["l"], "pl": round(s["pl"], 2)})
     if getattr(bot, "spanish", False):
-        moved_es = (cartel.FEATURES_ES.get(k, k), prev.get(k, 0), br["weights"][k]) if abs(d) > 0.004 else None
         parts = [cartel.lesson_es(g, moved_es, worst, best)]
     B.add_lesson(br, date, f"{bot.lesson_prefix} " + " ".join(parts), items=items)
     B.snapshot_weights(br, date)

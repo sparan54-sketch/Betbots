@@ -1688,8 +1688,8 @@
    "id": "monkey-2026-12-21-401910160-SPREAD-away",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -3.0,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -1697,7 +1697,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: backed rested team vs a back-to-back"
    ],
-   "reasoning": "Scooter's parked by the pretzel stand. Listen up. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: New York Knicks 113.2, Cleveland Cavaliers 110, so this covers by +5.7 (68% to cover by my numbers). Back-to-back alert: Cleveland Cavaliers played last night. Spotted New York Knicks +2.5 -114 at DraftKings. 53.3% implied, 50.9% after the vig. Opened +2.5 -104; market has shifted 2.2% toward this side. Records say New York Knicks is undervalued by ~4.2%. Report says 56.8% to cash, +6.6% a unit. Prior incidents, The Lock plays: 3-1-0, +5.4u. Sizing x1.48. Ten-four. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.47 typical margins. B2B tracker: second-night teams are 3-9 straight up and 1-11-0 against the spread since he started tracking."
+   "reasoning": "Scooter's parked by the pretzel stand. Listen up. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: New York Knicks 113.2, Cleveland Cavaliers 110, so this covers by +5.7 (68% to cover by my numbers). Back-to-back alert: Cleveland Cavaliers played last night. Spotted New York Knicks +2.5 -114 at DraftKings. 53.3% implied, 50.9% after the vig. Opened +2.5 -104; market has shifted 2.2% toward this side. Records say New York Knicks is undervalued by ~4.2%. Report says 56.8% to cash, +6.6% a unit. Prior incidents, The Lock plays: 3-1-0, +5.4u. Sizing x1.48. Ten-four. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.47 typical margins. B2B tracker: second-night teams are 3-9 straight up and 1-11-0 against the spread since he started tracking.",
+   "final": "New York Knicks 100, Cleveland Cavaliers 107",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   },
   {
    "event_id": "401910163",
@@ -1986,15 +1988,17 @@
    "id": "monkey-2026-12-21-401892980-ML-away",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.304,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Rest: backed rested team vs a back-to-back"
    ],
-   "reasoning": "Walked the whole perimeter twice for this one. Score Sheet: Columbus Blue Jackets 2.8, Philadelphia Flyers 2.9. Back-to-back alert: Philadelphia Flyers played last night. Logged at DraftKings: Columbus Blue Jackets ML -115, 53.5% implied, 51.1% no-vig. On the record: 55.6%, +4.0% per unit. Memory: fav (-149 to -101) plays are 5-5-0, +2.7u (sizing x1.44). Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge -0.08 typical margins. B2B tracker: second-night teams are 3-9 straight up and 1-11-0 against the spread since he started tracking."
+   "reasoning": "Walked the whole perimeter twice for this one. Score Sheet: Columbus Blue Jackets 2.8, Philadelphia Flyers 2.9. Back-to-back alert: Philadelphia Flyers played last night. Logged at DraftKings: Columbus Blue Jackets ML -115, 53.5% implied, 51.1% no-vig. On the record: 55.6%, +4.0% per unit. Memory: fav (-149 to -101) plays are 5-5-0, +2.7u (sizing x1.44). Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge -0.08 typical margins. B2B tracker: second-night teams are 3-9 straight up and 1-11-0 against the spread since he started tracking.",
+   "final": "Columbus Blue Jackets 4, Philadelphia Flyers 3",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   }
  ],
  "brain": {
@@ -2009,14 +2013,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.0084,
-   "rec": 0.06455,
-   "dog": -0.01491,
-   "home": -0.17019,
+   "move": -0.01565,
+   "rec": 0.05644,
+   "dog": -0.01487,
+   "home": -0.16309,
    "over": 0.0,
-   "long": -0.01201,
-   "proj": 0.17157,
-   "rest": 0.05949
+   "long": -0.01199,
+   "proj": 0.15304,
+   "rest": 0.05279
   },
   "segments": {
    "League: NCAAW": {
@@ -2028,12 +2032,12 @@
     "pl": -2.0
    },
    "Market: ML": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 8.5,
-    "pl": 0.26
+    "risked": 10.0,
+    "pl": 1.564
    },
    "Odds: dog (+200 to +399)": {
     "n": 6,
@@ -2060,36 +2064,36 @@
     "pl": 5.89
    },
    "Market: SPREAD": {
-    "n": 14,
+    "n": 15,
     "w": 8,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 20.5,
-    "pl": 3.502
+    "risked": 23.5,
+    "pl": 0.502
    },
    "Odds: fav (-149 to -101)": {
-    "n": 10,
-    "w": 5,
-    "l": 5,
+    "n": 12,
+    "w": 6,
+    "l": 6,
     "p": 0,
-    "risked": 16.5,
-    "pl": 2.672
+    "risked": 21.0,
+    "pl": 0.976
    },
    "Play: The Lock": {
-    "n": 4,
+    "n": 5,
     "w": 3,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 10.0,
-    "pl": 5.41
+    "risked": 13.0,
+    "pl": 2.41
    },
    "League: NBA": {
-    "n": 6,
+    "n": 7,
     "w": 3,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 12.0,
-    "pl": -0.618
+    "risked": 15.0,
+    "pl": -3.618
    },
    "League: NCAAB": {
     "n": 1,
@@ -2124,12 +2128,12 @@
     "pl": -1.0
    },
    "League: NHL": {
-    "n": 4,
-    "w": 3,
+    "n": 5,
+    "w": 4,
     "l": 1,
     "p": 0,
-    "risked": 4.0,
-    "pl": 0.83
+    "risked": 5.5,
+    "pl": 2.134
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -2156,12 +2160,12 @@
     "pl": 2.66
    },
    "Rest: backed rested team vs a back-to-back": {
-    "n": 1,
-    "w": 1,
-    "l": 0,
+    "n": 3,
+    "w": 2,
+    "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.885
+    "risked": 5.5,
+    "pl": -0.811
    },
    "Rest: backed the back-to-back team": {
     "n": 1,
@@ -2173,6 +2177,152 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Incident report: Graded 2: 1-1-0, -1.70u. Trusting Score Sheet edge less now (weight +0.172 -> +0.153). Cold spot: League: NBA (3-4, -3.6u). Sizing it down. Hot spot: League: NFL (3-1, +5.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -1.7,
+      "picks": [
+       {
+        "pick": "New York Knicks +2.5",
+        "price": -114,
+        "units": 3.0,
+        "result": "loss",
+        "pl": -3.0,
+        "final": "New York Knicks 100, Cleveland Cavaliers 107"
+       },
+       {
+        "pick": "Columbus Blue Jackets ML",
+        "price": -115,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.3,
+        "final": "Columbus Blue Jackets 4, Philadelphia Flyers 3"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1716,
+      "new": 0.153,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0645,
+      "new": 0.0564,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0084,
+      "new": -0.0157,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1702,
+      "new": -0.1631,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rest",
+      "name": "Rest edge (back-to-backs)",
+      "old": 0.0595,
+      "new": 0.0528,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 2.41,
+      "before": 1.419,
+      "after": 1.167
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed rested team vs a back-to-back",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": -0.81,
+      "before": 1.115,
+      "after": 0.929
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 7,
+      "p": 0,
+      "pl": 0.5,
+      "before": 1.188,
+      "after": 1.023
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -3.62,
+      "before": 0.96,
+      "after": 0.807
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 4,
+      "l": 1,
+      "p": 0,
+      "pl": 2.13,
+      "before": 1.087,
+      "after": 1.215
+     },
+     {
+      "kind": "cold",
+      "key": "League: NBA",
+      "w": 3,
+      "l": 4,
+      "pl": -3.62
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 3,
+      "l": 1,
+      "pl": 5.89
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Incident report: Graded 2: 0-2-0, -4.00u. Trusting home teams more now (weight -0.211 -> -0.170). Hot spot: League: NFL (3-1, +5.9u). Leaning in.",
@@ -3519,7 +3669,7 @@
     ]
    }
   ],
-  "graded": 20,
+  "graded": 22,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -3576,14 +3726,14 @@
    {
     "date": "2026-12-21",
     "w": {
-     "move": -0.0084,
-     "rec": 0.06455,
-     "dog": -0.01491,
-     "home": -0.17019,
+     "move": -0.01565,
+     "rec": 0.05644,
+     "dog": -0.01487,
+     "home": -0.16309,
      "over": 0.0,
-     "long": -0.01201,
-     "proj": 0.17157,
-     "rest": 0.05949
+     "long": -0.01199,
+     "proj": 0.15304,
+     "rest": 0.05279
     }
    }
   ]
@@ -3591,39 +3741,39 @@
  "b2b_trend": {
   "NBA": {
    "su": [
-    1,
-    4
+    2,
+    5
    ],
    "ats": [
-    1,
-    4,
+    2,
+    5,
     0
    ]
   },
   "NHL": {
    "su": [
     2,
-    5
+    6
    ],
    "ats": [
-    0,
+    1,
     7,
     0
    ]
   }
  },
- "updated": "2026-12-21T13:31:44.837579+00:00",
+ "updated": "2026-12-22T03:00:20.949644+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 6,
-  "losses": 4,
+  "wins": 7,
+  "losses": 5,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 6.83,
-  "risked": 17.0,
-  "roi": 0.4018,
-  "win_pct": 0.6
+  "pending": 3,
+  "units": 5.13,
+  "risked": 21.5,
+  "roi": 0.2386,
+  "win_pct": 0.5833
  },
  "scoresheets": {
   "2026-12-17": [
@@ -5814,7 +5964,10 @@
     "away": "New York Knicks"
    },
    "home_line": -2.5,
-   "result": null
+   "result": {
+    "home": 107,
+    "away": 100
+   }
   },
   {
    "date": "2026-12-21",
@@ -5830,7 +5983,10 @@
     "away": "Sacramento Kings"
    },
    "home_line": -10.5,
-   "result": null
+   "result": {
+    "home": 136,
+    "away": 103
+   }
   },
   {
    "date": "2026-12-21",
@@ -5943,7 +6099,10 @@
     "away": "Columbus Blue Jackets"
    },
    "home_line": 1.5,
-   "result": null
+   "result": {
+    "home": 3,
+    "away": 4
+   }
   }
  ],
  "record_start": "2026-12-19"

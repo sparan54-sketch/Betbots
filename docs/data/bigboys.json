@@ -2388,15 +2388,17 @@
    "id": "bigboys-2026-12-21-401910160-PROP-under",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Philly grad",
     "Prop: NBA rebounds",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Second helping of chanko, then the pick. Villanova produced Bridges, and I produce the daily Philly pick. Everybody wins. Bridges weighs in at 209 pounds. Mikal Bridges Under 3.5 rebounds tips the scale at -102 on FanDuel (50.5% implied, 47.2% lean). Weigh-in result: 49.4% to cash, -2.1% a unit. Record in Under plays: 3-13-0, -10.8u, so it's x0.46. Thin board: no true edge here; this is the daily-minimum play, kept small. Bow, stomp, cash. Weigh-in: Mikal Bridges is listed at 209 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster)."
+   "reasoning": "Second helping of chanko, then the pick. Villanova produced Bridges, and I produce the daily Philly pick. Everybody wins. Bridges weighs in at 209 pounds. Mikal Bridges Under 3.5 rebounds tips the scale at -102 on FanDuel (50.5% implied, 47.2% lean). Weigh-in result: 49.4% to cash, -2.1% a unit. Record in Under plays: 3-13-0, -10.8u, so it's x0.46. Thin board: no true edge here; this is the daily-minimum play, kept small. Bow, stomp, cash. Weigh-in: Mikal Bridges is listed at 209 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster).",
+   "final": "Mikal Bridges: 6 rebounds",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   },
   {
    "event_id": "401892982",
@@ -2533,15 +2535,17 @@
    "id": "bigboys-2026-12-21-401910160-PROP-yes",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: First basket",
     "Prop: NBA first basket",
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Weigh-in's done. Here's who tipped the scale. First basket: Josh Hart. Big men win the tip and big men live at the rim. 215 pounds of Hart. Big enough. FanDuel weighs Josh Hart first basket in at +1000: 9.1% implied, 7.8% after the juice cut. My number: 7.5% to cash, EV -17.0% per unit. Memory: Under plays are 3-13-0, -10.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Josh Hart is listed at 215 lbs on the New York Knicks roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. First basket: Josh Hart. Big men win the tip and big men live at the rim. 215 pounds of Hart. Big enough. FanDuel weighs Josh Hart first basket in at +1000: 9.1% implied, 7.8% after the juice cut. My number: 7.5% to cash, EV -17.0% per unit. Memory: Under plays are 3-13-0, -10.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Josh Hart is listed at 215 lbs on the New York Knicks roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 116%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play.",
+   "final": "First basket: Evan Mobley",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   },
   {
    "event_id": "401910164",
@@ -2676,15 +2680,17 @@
    "id": "bigboys-2026-12-21-401892978-PROP-under",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Lightest on team",
     "Prop: NHL shots",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Tachiai! Here's the charge. My one small boy of the day: Hutson at 180 pounds. Somebody has to carry the chanko. FanDuel has Cole Hutson Under 2.5 shots -140 (58.3% implied, 54.8% no-vig). Scale says 54.9% to hit and -5.9% per unit. Our Under bouts: 3-13-0, -10.8u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Gravity's on our side. Weigh-in: Cole Hutson is listed at 180 lbs on the Washington Capitals roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Tachiai! Here's the charge. My one small boy of the day: Hutson at 180 pounds. Somebody has to carry the chanko. FanDuel has Cole Hutson Under 2.5 shots -140 (58.3% implied, 54.8% no-vig). Scale says 54.9% to hit and -5.9% per unit. Our Under bouts: 3-13-0, -10.8u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Gravity's on our side. Weigh-in: Cole Hutson is listed at 180 lbs on the Washington Capitals roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Cole Hutson: 5 shots",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   }
  ],
  "brain": {
@@ -2702,13 +2708,13 @@
   "weights": {
    "move": 0.05395,
    "rec": 0.04739,
-   "dog": -0.08966,
-   "home": -0.02817,
-   "over": -0.00394,
-   "long": -0.04087,
-   "heavy": 0.02964,
-   "philly": 0.08835,
-   "russian": -0.10575
+   "dog": -0.09374,
+   "home": -0.02808,
+   "over": 0.05828,
+   "long": -0.04513,
+   "heavy": 0.03024,
+   "philly": 0.05483,
+   "russian": -0.105
   },
   "segments": {
    "Play: Russian hockey": {
@@ -2720,12 +2726,12 @@
     "pl": -6.0
    },
    "Prop: NHL shots": {
-    "n": 12,
+    "n": 13,
     "w": 2,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 12.5,
-    "pl": -8.872
+    "risked": 13.5,
+    "pl": -9.872
    },
    "Prop side: Over": {
     "n": 12,
@@ -2736,12 +2742,12 @@
     "pl": -6.988
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 18,
+    "n": 20,
     "w": 6,
-    "l": 12,
+    "l": 14,
     "p": 0,
-    "risked": 18.5,
-    "pl": -7.267
+    "risked": 20.5,
+    "pl": -9.267
    },
    "Play: Heaviest player": {
     "n": 10,
@@ -2768,36 +2774,36 @@
     "pl": -2.0
    },
    "Play: First basket": {
-    "n": 6,
+    "n": 7,
     "w": 0,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 6.0,
-    "pl": -6.0
+    "risked": 7.0,
+    "pl": -7.0
    },
    "Prop: NBA first basket": {
-    "n": 6,
+    "n": 7,
     "w": 0,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 6.0,
-    "pl": -6.0
+    "risked": 7.0,
+    "pl": -7.0
    },
    "Prop side: Under": {
-    "n": 16,
+    "n": 19,
     "w": 3,
-    "l": 13,
+    "l": 16,
     "p": 0,
-    "risked": 16.5,
-    "pl": -10.779
+    "risked": 19.5,
+    "pl": -13.779
    },
    "Prop odds: longshot (+400 to +1000)": {
-    "n": 6,
+    "n": 7,
     "w": 0,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 6.0,
-    "pl": -6.0
+    "risked": 7.0,
+    "pl": -7.0
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -2808,20 +2814,20 @@
     "pl": -1.0
    },
    "Play: Philly grad": {
+    "n": 3,
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "risked": 3.0,
+    "pl": -1.123
+   },
+   "Prop: NBA rebounds": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
     "risked": 2.0,
     "pl": -0.123
-   },
-   "Prop: NBA rebounds": {
-    "n": 1,
-    "w": 1,
-    "l": 0,
-    "p": 0,
-    "risked": 1.0,
-    "pl": 0.877
    },
    "Play: Big side": {
     "n": 3,
@@ -2856,12 +2862,12 @@
     "pl": -1.623
    },
    "Play: Lightest on team": {
-    "n": 4,
+    "n": 5,
     "w": 3,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": 1.728
+    "risked": 5.0,
+    "pl": 0.728
    },
    "Prop: NFL receiving yards": {
     "n": 4,
@@ -2897,6 +2903,133 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Dojo notes: Graded 3: 0-3-0, -3.00u. Trusting overs more now (weight -0.004 -> +0.058). Cold spot: Prop side: Under (3-16, -13.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Mikal Bridges Under 3.5 rebounds",
+        "price": -102,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Mikal Bridges: 6 rebounds"
+       },
+       {
+        "pick": "Josh Hart first basket",
+        "price": 1000,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "First basket: Evan Mobley"
+       },
+       {
+        "pick": "Cole Hutson Under 2.5 shots",
+        "price": -140,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Cole Hutson: 5 shots"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": -0.0039,
+      "new": 0.0583,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "philly",
+      "name": "Philly-college grads",
+      "old": 0.0883,
+      "new": 0.0548,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0409,
+      "new": -0.0451,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0897,
+      "new": -0.0937,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.12,
+      "before": 1.114,
+      "after": 0.986
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 0.73,
+      "before": 1.189,
+      "after": 1.071
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly grad",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.12,
+      "before": 0.986,
+      "after": 0.887
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 6,
+      "l": 14,
+      "p": 0,
+      "pl": -9.27,
+      "before": 0.683,
+      "after": 0.634
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 16,
+      "pl": -13.78
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Dojo notes: Graded 1: 1-0-0, +0.88u. Trusting the bigger the better more now (weight +0.000 -> +0.030). Cold spot: Prop side: Under (3-13, -10.8u). Sizing it down.",
@@ -4465,7 +4598,7 @@
     ]
    }
   ],
-  "graded": 31,
+  "graded": 34,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -4556,13 +4689,13 @@
     "w": {
      "move": 0.05395,
      "rec": 0.04739,
-     "dog": -0.08966,
-     "home": -0.02817,
-     "over": -0.00394,
-     "long": -0.04087,
-     "heavy": 0.02964,
-     "philly": 0.08835,
-     "russian": -0.10575
+     "dog": -0.09374,
+     "home": -0.02808,
+     "over": 0.05828,
+     "long": -0.04513,
+     "heavy": 0.03024,
+     "philly": 0.05483,
+     "russian": -0.105
     }
    }
   ]
@@ -4581,18 +4714,18 @@
    "No Philly-college grad pick today: no prop on Brandon McManus, Chris Myarick, Collin Gillespie, David Martin-Robinson and others was priced in his range."
   ]
  },
- "updated": "2026-12-21T13:31:44.837579+00:00",
+ "updated": "2026-12-22T03:00:20.949644+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 3,
-  "losses": 7,
+  "losses": 10,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -4.3,
-  "risked": 10.0,
-  "roi": -0.43,
-  "win_pct": 0.3
+  "pending": 2,
+  "units": -7.3,
+  "risked": 13.0,
+  "roi": -0.5615,
+  "win_pct": 0.2308
  },
  "record_start": "2026-12-19"
 }

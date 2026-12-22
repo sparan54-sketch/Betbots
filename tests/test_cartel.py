@@ -89,3 +89,22 @@ class CarteleTest(unittest.TestCase):
         self.assertEqual(pool[0]["pick"], "Knicks ML")
         line = RT.say("cartel", "pitch", "s", pick="Knicks a ganar", price="+100", pct="55%", who="Joey")
         self.assertFalse(re.search(r"\b(the|and|with|bet|pick)\b", line), line)
+
+
+class SpanishLessonTest(unittest.TestCase):
+    def test_lesson_after_grading_with_segments(self):
+        """Regression: the Spanish lesson used a loop variable that later held a segment key (KeyError on Dec 21)."""
+        import copy
+        import json
+        from pathlib import Path
+        st = json.loads(Path(__file__).resolve().parent.parent.joinpath("docs/data/cartel.json").read_text())
+        st = copy.deepcopy(st)
+        ps = [p for p in st["picks"] if p.get("segments")][:3]
+        self.assertTrue(ps)
+        before = {"w": dict(st["brain"]["weights"]), "segs": {k: dict(v) for k, v in st["brain"]["segments"].items()}}
+        for i, p in enumerate(ps):
+            p.update(result="win" if i % 2 else "loss", pl=1.0 if i % 2 else -p["units"])
+            B.learn(st["brain"], p)
+        engine.reflect(BOT, st, ps, datetime(2026, 12, 22, 3, tzinfo=timezone.utc), before)
+        text = st["brain"]["lessons"][-1]["text"]
+        self.assertTrue(text.startswith(BOT.lesson_prefix), text)

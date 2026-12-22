@@ -5548,15 +5548,17 @@
    "id": "joey-2026-12-21-401911216-SPREAD-home",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Listen to me. Boring wins pay for the house. George Washington Revolutionaries +9.5 sits at -113 over at DraftKings (53.0% implied, 50.6% once the house cut's gone). Started life at +8.5 -115; 3.0% of movement away from this side since. Check the ledger: George Washington Revolutionaries is undervalued by ~23.6%. Run it through the family's math: 57.8% to cash, +9.0% per unit. Family history on SPREAD plays: 22-25-0, -7.7u (sizing x1.12). You heard it from the top floor."
+   "reasoning": "Listen to me. Boring wins pay for the house. George Washington Revolutionaries +9.5 sits at -113 over at DraftKings (53.0% implied, 50.6% once the house cut's gone). Started life at +8.5 -115; 3.0% of movement away from this side since. Check the ledger: George Washington Revolutionaries is undervalued by ~23.6%. Run it through the family's math: 57.8% to cash, +9.0% per unit. Family history on SPREAD plays: 22-25-0, -7.7u (sizing x1.12). You heard it from the top floor.",
+   "final": "Utah State Aggies 78, George Washington Revolutionaries 66",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   },
   {
    "event_id": "401874407",
@@ -5621,15 +5623,17 @@
    "id": "joey-2026-12-21-401874407-SPREAD-home",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "I had my guy run this one twice. Takin' the points. A cushion's a beautiful thing. bet365 NJ is hangin' Middle Tennessee Blue Raiders +7.5 at -125: 55.6% implied, 53.2% once you strip the juice. Came out at +4 -110, and it's walked 9.0% away from this side since. Win-loss books have Middle Tennessee Blue Raiders undervalued by roughly 13.8%. My number: 58.9% to cash, EV +5.9% per unit. We been down this road: SPREAD plays are 22-25-0, -7.7u, so we size it x1.13. That's business."
+   "reasoning": "I had my guy run this one twice. Takin' the points. A cushion's a beautiful thing. bet365 NJ is hangin' Middle Tennessee Blue Raiders +7.5 at -125: 55.6% implied, 53.2% once you strip the juice. Came out at +4 -110, and it's walked 9.0% away from this side since. Win-loss books have Middle Tennessee Blue Raiders undervalued by roughly 13.8%. My number: 58.9% to cash, EV +5.9% per unit. We been down this road: SPREAD plays are 22-25-0, -7.7u, so we size it x1.13. That's business.",
+   "final": "App State Mountaineers 45, Middle Tennessee Blue Raiders 10",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   },
   {
    "event_id": "401910163",
@@ -5857,7 +5861,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -5.0
     },
     "why_original": "Grab a cannoli and listen. White is one of my two favorite props today. This is the main line we climb from. FanDuel is pricin' Coby White Over 3.5 rebounds at -106; that's 51.5% implied, 48.1% with the juice squeezed out. We got it 47.9% to hit, which works out to -6.9% on every unit. The ledger on player props plays reads 4-6-0, -3.6u; sizing x0.85. Tell your mother I said hello.",
     "rank": 2,
@@ -5874,14 +5880,16 @@
    "id": "joey-2026-12-21-401910159-PROP-over-alt-cobywhite",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -5.0,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "Lean in. Walls got ears. I like White, so we don't take the short price. Up the ladder, two-to-one or better. FanDuel put up Coby White Over 5.5 rebounds +430 (18.9% implied, 17.6% without the vig). Numbers guy says 17.5% to land and -7.2% a unit, and I pay him too much to argue. History lesson, player props plays: 4-6-0 for -3.6u. That's why it's x0.85. Now get outta here."
+   "reasoning": "Lean in. Walls got ears. I like White, so we don't take the short price. Up the ladder, two-to-one or better. FanDuel put up Coby White Over 5.5 rebounds +430 (18.9% implied, 17.6% without the vig). Numbers guy says 17.5% to land and -7.2% a unit, and I pay him too much to argue. History lesson, player props plays: 4-6-0 for -3.6u. That's why it's x0.85. Now get outta here.",
+   "final": "Coby White: 0 rebounds",
+   "graded_at": "2026-12-22T02:59:55.274559+00:00"
   }
  ],
  "brain": {
@@ -5894,37 +5902,37 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.12604,
-   "rec": 0.46366,
-   "dog": -0.23129,
-   "home": 0.09205,
-   "over": -0.00784,
+   "move": 0.16918,
+   "rec": 0.39804,
+   "dog": -0.23097,
+   "home": 0.02216,
+   "over": -0.00782,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 32,
+    "n": 33,
     "w": 18,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 42.0,
-    "pl": 1.174
+    "risked": 44.0,
+    "pl": -0.826
    },
    "Market: SPREAD": {
-    "n": 47,
+    "n": 49,
     "w": 22,
-    "l": 25,
+    "l": 27,
     "p": 0,
-    "risked": 63.5,
-    "pl": -7.703
+    "risked": 67.5,
+    "pl": -11.703
    },
    "Odds: fav (-149 to -101)": {
-    "n": 54,
+    "n": 56,
     "w": 28,
-    "l": 26,
+    "l": 28,
     "p": 0,
-    "risked": 72.0,
-    "pl": -3.328
+    "risked": 76.0,
+    "pl": -7.328
    },
    "Signal: steam (line moved our way)": {
     "n": 36,
@@ -6007,12 +6015,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 11,
+    "n": 13,
     "w": 8,
-    "l": 3,
+    "l": 5,
     "p": 0,
-    "risked": 16.5,
-    "pl": 5.508
+    "risked": 20.5,
+    "pl": 1.508
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -6023,20 +6031,20 @@
     "pl": -1.628
    },
    "League: NCAAF": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.5,
-    "pl": 0.389
+    "risked": 4.5,
+    "pl": -1.611
    },
    "Market: player props": {
-    "n": 10,
+    "n": 11,
     "w": 4,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 26.0,
-    "pl": -3.602
+    "risked": 31.0,
+    "pl": -8.602
    },
    "Prop: NHL shots": {
     "n": 3,
@@ -6063,12 +6071,12 @@
     "pl": -1.0
    },
    "Prop: NBA rebounds": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.61
+    "risked": 6.0,
+    "pl": -4.39
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -6087,12 +6095,12 @@
     "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 21.0,
-    "pl": -1.783
+    "risked": 26.0,
+    "pl": -6.783
    },
    "Prop: NFL rushing yards": {
     "n": 2,
@@ -6104,6 +6112,133 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Note to the family: Graded 3: 0-3-0, -9.00u. Trusting home teams less now (weight +0.092 -> +0.022). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -9.0,
+      "picks": [
+       {
+        "pick": "George Washington Revolutionaries +9.5",
+        "price": -113,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Utah State Aggies 78, George Washington Revolutionaries 66"
+       },
+       {
+        "pick": "Middle Tennessee Blue Raiders +7.5",
+        "price": -125,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "App State Mountaineers 45, Middle Tennessee Blue Raiders 10"
+       },
+       {
+        "pick": "Coby White Over 5.5 rebounds",
+        "price": 430,
+        "units": 5.0,
+        "result": "loss",
+        "pl": -5.0,
+        "final": "Coby White: 0 rebounds"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0921,
+      "new": 0.0222,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4637,
+      "new": 0.398,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.126,
+      "new": 0.1692,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -4.39,
+      "before": 1.078,
+      "after": 0.677
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 8,
+      "l": 5,
+      "p": 0,
+      "pl": 1.51,
+      "before": 1.362,
+      "after": 1.077
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.61,
+      "before": 1.044,
+      "after": 0.855
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 4,
+      "l": 7,
+      "p": 0,
+      "pl": -8.6,
+      "before": 0.859,
+      "after": 0.726
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 28,
+      "l": 28,
+      "p": 0,
+      "pl": -7.33,
+      "before": 0.939,
+      "after": 0.875
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Note to the family: Graded 1: 0-1-0, -2.00u. Trusting home teams less now (weight +0.126 -> +0.092). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (8-3, +5.5u). Leaning in.",
@@ -8696,7 +8831,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 66,
+  "graded": 68,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -8833,27 +8968,27 @@
    {
     "date": "2026-12-21",
     "w": {
-     "move": 0.12604,
-     "rec": 0.46366,
-     "dog": -0.23129,
-     "home": 0.09205,
-     "over": -0.00784,
+     "move": 0.16918,
+     "rec": 0.39804,
+     "dog": -0.23097,
+     "home": 0.02216,
+     "over": -0.00782,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-21T13:31:44.837579+00:00",
+ "updated": "2026-12-22T03:00:20.949644+00:00",
  "summary": {
   "wins": 6,
-  "losses": 4,
+  "losses": 7,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 18.47,
-  "risked": 29.0,
-  "roi": 0.6369,
-  "win_pct": 0.6
+  "pending": 2,
+  "units": 9.47,
+  "risked": 38.0,
+  "roi": 0.2492,
+  "win_pct": 0.4615
  },
  "preseason": [
   {
@@ -9456,18 +9591,18 @@
   "target": 20,
   "skipped": [],
   "started": "2026-12-19",
-  "graded": 4,
+  "graded": 5,
   "alt": {
    "w": 2,
-   "l": 2,
+   "l": 3,
    "p": 0,
-   "units": 16.25
+   "units": 11.25
   },
   "original": {
    "w": 2,
-   "l": 2,
+   "l": 3,
    "p": 0,
-   "units": -0.783
+   "units": -5.783
   },
   "series": [
    {
@@ -9493,8 +9628,14 @@
     "date": "2026-12-20",
     "alt": 16.25,
     "original": -0.783
+   },
+   {
+    "id": "joey-2026-12-21-401910159-PROP-over-alt-cobywhite",
+    "date": "2026-12-21",
+    "alt": 11.25,
+    "original": -5.783
    }
   ],
-  "pending": 2
+  "pending": 1
  }
 }

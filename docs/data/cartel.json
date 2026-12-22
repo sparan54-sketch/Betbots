@@ -73,15 +73,17 @@
    "id": "cartel-2026-12-21-401879202-TOTAL-under",
    "date": "2026-12-21",
    "made_at": "2026-12-21T18:04:50.902858+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.74,
    "segments": [
     "League: EPL",
     "Market: TOTAL",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Futbol de verdad, de liga grande. Mi jugada de futbol del d\u00eda. bet365 NJ tiene Menos de 2.5 goles en +137 (42.2% impl\u00edcito, 39.9% sin la comisi\u00f3n). Abri\u00f3 en 3.5 -180 y el mercado se movi\u00f3 10.0% hacia este lado. Mis cuentas: 46.5% de probabilidad, +10.3% de valor por unidad. El chamaco ya sali\u00f3 corriendo a apostar. \u00a1A cobrar se ha dicho!"
+   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Futbol de verdad, de liga grande. Mi jugada de futbol del d\u00eda. bet365 NJ tiene Menos de 2.5 goles en +137 (42.2% impl\u00edcito, 39.9% sin la comisi\u00f3n). Abri\u00f3 en 3.5 -180 y el mercado se movi\u00f3 10.0% hacia este lado. Mis cuentas: 46.5% de probabilidad, +10.3% de valor por unidad. El chamaco ya sali\u00f3 corriendo a apostar. \u00a1A cobrar se ha dicho!",
+   "final": "Aston Villa 2, Chelsea 0",
+   "graded_at": "2026-12-22T03:00:20.949644+00:00"
   },
   {
    "event_id": "401910160",
@@ -146,15 +148,17 @@
    "id": "cartel-2026-12-21-401910160-ML-away",
    "date": "2026-12-21",
    "made_at": "2026-12-21T18:04:50.902858+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. En bet365 NJ pagan New York Knicks a ganar a +100: 50.0% impl\u00edcito, 47.8% ya sin el jugo. Arranc\u00f3 en +120; desde entonces se ha movido 3.9% hacia nosotros. Los r\u00e9cords dicen que New York Knicks est\u00e1 subestimado por un 5.3%. Yo lo tengo en 52.7% de que se cobre, +5.5% por unidad. El que no arriesga no gana, pero el que no calcula pierde. Salud, y que caiga."
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. En bet365 NJ pagan New York Knicks a ganar a +100: 50.0% impl\u00edcito, 47.8% ya sin el jugo. Arranc\u00f3 en +120; desde entonces se ha movido 3.9% hacia nosotros. Los r\u00e9cords dicen que New York Knicks est\u00e1 subestimado por un 5.3%. Yo lo tengo en 52.7% de que se cobre, +5.5% por unidad. El que no arriesga no gana, pero el que no calcula pierde. Salud, y que caiga.",
+   "final": "New York Knicks 100, Cleveland Cavaliers 107",
+   "graded_at": "2026-12-22T03:00:20.949644+00:00"
   },
   {
    "event_id": "401917910",
@@ -219,15 +223,17 @@
    "id": "cartel-2026-12-21-401917910-ML-home",
    "date": "2026-12-21",
    "made_at": "2026-12-21T18:04:50.902858+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 5.425,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Con la cerveza en una mano y los n\u00fameros en la otra. El deporte universitario tambi\u00e9n deja. La l\u00ednea en DraftKings: West Georgia Wolves a ganar +217, que es 31.6% impl\u00edcito y 30.2% justo. La l\u00ednea de apertura fue +231, y el dinero la empuj\u00f3 1.3% hacia este lado. Viendo los r\u00e9cords, West Georgia Wolves est\u00e1 subestimado por cerca de 26.2%. Mi n\u00famero: 36.5% de que pegue, valor esperado de +15.8% por unidad. Y que conste en actas."
+   "reasoning": "Con la cerveza en una mano y los n\u00fameros en la otra. El deporte universitario tambi\u00e9n deja. La l\u00ednea en DraftKings: West Georgia Wolves a ganar +217, que es 31.6% impl\u00edcito y 30.2% justo. La l\u00ednea de apertura fue +231, y el dinero la empuj\u00f3 1.3% hacia este lado. Viendo los r\u00e9cords, West Georgia Wolves est\u00e1 subestimado por cerca de 26.2%. Mi n\u00famero: 36.5% de que pegue, valor esperado de +15.8% por unidad. Y que conste en actas.",
+   "final": "Queens University Royals 92, West Georgia Wolves 98",
+   "graded_at": "2026-12-22T03:00:20.949644+00:00"
   },
   {
    "event_id": "401911216",
@@ -276,15 +282,17 @@
    "id": "cartel-2026-12-21-401911216-ML-home",
    "date": "2026-12-21",
    "made_at": "2026-12-21T18:04:50.902858+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Destapen las chelas, que hoy se cobra. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings ofrece George Washington Revolutionaries a ganar +357. Impl\u00edcito 21.9%; sin la comisi\u00f3n queda en 21.1%. Abri\u00f3 en +312 y el mercado se movi\u00f3 2.3% en contra de este lado. Seg\u00fan la tabla, a George Washington Revolutionaries lo tienen subestimado por un 40.1%. Mis cuentas: 26.1% de probabilidad, +19.2% de valor por unidad. Le pregunt\u00e9 a la abuela y ella tambi\u00e9n le va. Nos vemos en la ventanilla."
+   "reasoning": "Destapen las chelas, que hoy se cobra. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings ofrece George Washington Revolutionaries a ganar +357. Impl\u00edcito 21.9%; sin la comisi\u00f3n queda en 21.1%. Abri\u00f3 en +312 y el mercado se movi\u00f3 2.3% en contra de este lado. Seg\u00fan la tabla, a George Washington Revolutionaries lo tienen subestimado por un 40.1%. Mis cuentas: 26.1% de probabilidad, +19.2% de valor por unidad. Le pregunt\u00e9 a la abuela y ella tambi\u00e9n le va. Nos vemos en la ventanilla.",
+   "final": "Utah State Aggies 78, George Washington Revolutionaries 66",
+   "graded_at": "2026-12-22T03:00:20.949644+00:00"
   },
   {
    "event_id": "401923310",
@@ -350,15 +358,17 @@
    "id": "cartel-2026-12-21-401923310-ML-home",
    "date": "2026-12-21",
    "made_at": "2026-12-21T18:04:50.902858+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Le entro a lo universitario cuando el n\u00famero lo pide. bet365 NJ tiene Maine Black Bears a ganar en +230 (30.3% impl\u00edcito, 29.1% sin la comisi\u00f3n). Los r\u00e9cords dicen que Maine Black Bears est\u00e1 subestimado por un 21.6%. Yo lo tengo en 34.9% de que se cobre, +15.3% por unidad. Hasta la pr\u00f3xima ronda."
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Le entro a lo universitario cuando el n\u00famero lo pide. bet365 NJ tiene Maine Black Bears a ganar en +230 (30.3% impl\u00edcito, 29.1% sin la comisi\u00f3n). Los r\u00e9cords dicen que Maine Black Bears est\u00e1 subestimado por un 21.6%. Yo lo tengo en 34.9% de que se cobre, +15.3% por unidad. Hasta la pr\u00f3xima ronda.",
+   "final": "Merrimack Warriors 72, Maine Black Bears 56",
+   "graded_at": "2026-12-22T03:00:20.949644+00:00"
   }
  ],
  "brain": {
@@ -371,30 +381,282 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.4,
-   "rec": 0.3,
-   "dog": 0.05,
-   "home": 0.05,
-   "over": 0.0,
-   "long": -0.1
+   "move": 0.42795,
+   "rec": 0.28831,
+   "dog": 0.05213,
+   "home": 0.08383,
+   "over": -0.03203,
+   "long": -0.1155
   },
-  "segments": {},
-  "lessons": [],
-  "graded": 0,
-  "weight_history": []
+  "segments": {
+   "League: NCAAB": {
+    "n": 3,
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "risked": 6.5,
+    "pl": 1.425
+   },
+   "Market: ML": {
+    "n": 4,
+    "w": 1,
+    "l": 3,
+    "p": 0,
+    "risked": 8.0,
+    "pl": -0.075
+   },
+   "Odds: dog (+200 to +399)": {
+    "n": 3,
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "risked": 6.5,
+    "pl": 1.425
+   },
+   "Signal: record edge": {
+    "n": 3,
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "risked": 6.5,
+    "pl": 1.425
+   },
+   "League: EPL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 2.74
+   },
+   "Market: TOTAL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 2.74
+   },
+   "Odds: short dog (+100 to +199)": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 3.5,
+    "pl": 1.24
+   },
+   "Signal: steam (line moved our way)": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 3.5,
+    "pl": 1.24
+   },
+   "League: NBA": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.5,
+    "pl": -1.5
+   }
+  },
+  "lessons": [
+   {
+    "date": "2026-12-21",
+    "text": "Apuntes de la mesa: Calificadas 5: 2-3-0, +2.67u. Ahora conf\u00edo m\u00e1s en los locales (peso +0.050 -> +0.084).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": 2.67,
+      "picks": [
+       {
+        "pick": "Menos de 2.5 goles",
+        "price": 137,
+        "units": 2.0,
+        "result": "win",
+        "pl": 2.74,
+        "final": "Aston Villa 2, Chelsea 0"
+       },
+       {
+        "pick": "New York Knicks a ganar",
+        "price": 100,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "New York Knicks 100, Cleveland Cavaliers 107"
+       },
+       {
+        "pick": "West Georgia Wolves a ganar",
+        "price": 217,
+        "units": 2.5,
+        "result": "win",
+        "pl": 5.42,
+        "final": "Queens University Royals 92, West Georgia Wolves 98"
+       },
+       {
+        "pick": "George Washington Revolutionaries a ganar",
+        "price": 357,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Utah State Aggies 78, George Washington Revolutionaries 66"
+       },
+       {
+        "pick": "Maine Black Bears a ganar",
+        "price": 230,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Merrimack Warriors 72, Maine Black Bears 56"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.05,
+      "new": 0.0838,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0,
+      "new": -0.032,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4,
+      "new": 0.4279,
+      "n": 4,
+      "w": 2,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.1,
+      "new": -0.1155,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3,
+      "new": 0.2883,
+      "n": 4,
+      "w": 1,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.05,
+      "new": 0.0521,
+      "n": 5,
+      "w": 2,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "League: EPL",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.74,
+      "before": 1.0,
+      "after": 1.368
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 2.74,
+      "before": 1.0,
+      "after": 1.368
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "before": 1.0,
+      "after": 0.837
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 1.24,
+      "before": 1.0,
+      "after": 1.137
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 1.24,
+      "before": 1.0,
+      "after": 1.137
+     }
+    ]
+   }
+  ],
+  "graded": 5,
+  "weight_history": [
+   {
+    "date": "2026-12-21",
+    "w": {
+     "move": 0.42795,
+     "rec": 0.28831,
+     "dog": 0.05213,
+     "home": 0.08383,
+     "over": -0.03203,
+     "long": -0.1155
+    }
+   }
+  ]
  },
- "updated": "2026-12-21T18:04:50.902858+00:00",
+ "updated": "2026-12-22T03:00:20.949644+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 0,
-  "losses": 0,
+  "wins": 2,
+  "losses": 3,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
-  "win_pct": 0.0
+  "pending": 0,
+  "units": 2.67,
+  "risked": 10.0,
+  "roi": 0.267,
+  "win_pct": 0.4
  }
 }

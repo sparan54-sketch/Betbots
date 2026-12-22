@@ -5690,14 +5690,16 @@
    "id": "joey-2026-12-21-401910163-PROP-under",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.575,
    "segments": [
     "Market: player props",
     "Prop: NBA assists",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "I been around long enough to know a sure thing. Adebayo. I've watched him for years. He does his job, we get paid. The window at FanDuel says Bam Adebayo Under 3.5 assists -174: 63.5% on paper, 59.4% honest. The family's number: 59.6% to cash, -6.2% per unit in expectation. Memory: player props plays are 4-6-0, -3.6u (sizing x0.64). Player prop of the day: the likeliest to hit of the 236 player prop sides I priced today. This conversation never happened."
+   "reasoning": "I been around long enough to know a sure thing. Adebayo. I've watched him for years. He does his job, we get paid. The window at FanDuel says Bam Adebayo Under 3.5 assists -174: 63.5% on paper, 59.4% honest. The family's number: 59.6% to cash, -6.2% per unit in expectation. Memory: player props plays are 4-6-0, -3.6u (sizing x0.64). Player prop of the day: the likeliest to hit of the 236 player prop sides I priced today. This conversation never happened.",
+   "final": "Bam Adebayo: 0 assists",
+   "graded_at": "2026-12-22T06:19:59.928939+00:00"
   },
   {
    "event_id": "401910163",
@@ -5767,7 +5769,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "win",
+     "pl": 4.63
     },
     "why_original": "Forty years in this business and I still love a number like this. Giddey is one of my two favorite props today. This is the main line we climb from. FanDuel is dealin' Josh Giddey Over 6.5 rebounds -108. Implied 51.9%; take the vig out and it's 48.6%. 48.4% it comes through; the expected take is -6.8% per unit. History lesson, player props plays: 4-6-0 for -3.6u. That's why it's x0.85. Lock it and leave it.",
     "rank": 1,
@@ -5784,14 +5788,16 @@
    "id": "joey-2026-12-21-401910163-PROP-over-alt-joshgiddey",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 17.5,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Turn the radio down. I'm talkin'. Five units on Giddey up the ladder. If I trust a guy, I trust him at plus money. FanDuel has Josh Giddey Over 9.5 rebounds +350 (22.2% implied, 20.8% no-vig). Way I figure it: 20.7% to cash, EV -7.0% a unit. The books on player props plays: 4-6-0, -3.6u (sizing x0.85). Ciao."
+   "reasoning": "Turn the radio down. I'm talkin'. Five units on Giddey up the ladder. If I trust a guy, I trust him at plus money. FanDuel has Josh Giddey Over 9.5 rebounds +350 (22.2% implied, 20.8% no-vig). Way I figure it: 20.7% to cash, EV -7.0% a unit. The books on player props plays: 4-6-0, -3.6u (sizing x0.85). Ciao.",
+   "final": "Josh Giddey: 10 rebounds",
+   "graded_at": "2026-12-22T06:19:59.928939+00:00"
   },
   {
    "event_id": "401910159",
@@ -5890,6 +5896,379 @@
    "reasoning": "Lean in. Walls got ears. I like White, so we don't take the short price. Up the ladder, two-to-one or better. FanDuel put up Coby White Over 5.5 rebounds +430 (18.9% implied, 17.6% without the vig). Numbers guy says 17.5% to land and -7.2% a unit, and I pay him too much to argue. History lesson, player props plays: 4-6-0 for -3.6u. That's why it's x0.85. Now get outta here.",
    "final": "Coby White: 0 rebounds",
    "graded_at": "2026-12-22T02:59:55.274559+00:00"
+  },
+  {
+   "event_id": "401919013",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-22T17:00Z",
+   "matchup": "Western Kentucky Hilltoppers @ Tulane Green Wave",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Tulane Green Wave",
+   "pick": "Tulane Green Wave +9.5",
+   "line": 9.5,
+   "open_line": 9.5,
+   "price": -105,
+   "open_price": -105,
+   "implied": 0.5122,
+   "fair": 0.4892,
+   "prob": 0.5586,
+   "ev": 0.0907,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.1918669065383394,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.606,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919013",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261222&limit=500&groups=50",
+   "read_at": "2026-12-22T06:20:02+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-22-401919013-SPREAD-home",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Here's how it's gonna go. Points are insurance, and the family's always insured. DraftKings is pricin' Tulane Green Wave +9.5 at -105; that's 51.2% implied, 48.9% with the juice squeezed out. The standings tell me Tulane Green Wave is undervalued by about 23.8%. Numbers guy says 55.9% to land and +9.1% a unit, and I pay him too much to argue. The ledger on SPREAD plays reads 22-27-0, -11.7u; sizing x0.61. Arrivederci."
+  },
+  {
+   "event_id": "401892988",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-23T00:00Z",
+   "matchup": "Toronto Maple Leafs @ Detroit Red Wings",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Moritz Seider Over 1.5 shots",
+   "line": 1.5,
+   "open_line": null,
+   "price": -175,
+   "open_price": null,
+   "implied": 0.6364,
+   "fair": 0.5993,
+   "prob": 0.5974,
+   "ev": -0.0612,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.688,
+   "book": "BetOnline.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/0c2638b54e1604842923cc6c8940997a/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/0c2638b54e1604842923cc6c8940997a/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:18+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Moritz Seider",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "prop_of_day": true,
+   "prop_pool": 223,
+   "id": "joey-2026-12-22-401892988-PROP-over",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NHL shots",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "I had my guy run this one twice. Prop of the day. Out of every player prop on the board, Seider is the one I trust most. BetOnline.ag put up Moritz Seider Over 1.5 shots -175 (63.6% implied, 59.9% without the vig). Way I figure it: 59.7% to cash, EV -6.1% a unit. History lesson, player props plays: 6-7-0 for -3.4u. That's why it's x0.69. Prop of the day: I priced 223 player prop sides and this one's the surest. We never had this conversation."
+  },
+  {
+   "event_id": "401910171",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-23T03:30Z",
+   "matchup": "Dallas Mavericks @ Golden State Warriors",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Santi Aldama Over 1.5 assists",
+   "line": 1.5,
+   "open_line": null,
+   "price": -165,
+   "open_price": null,
+   "implied": 0.6226,
+   "fair": 0.5835,
+   "prob": 0.5816,
+   "ev": -0.0659,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.801,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/579feb8412bfc62b1689f8f81b86796d/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/579feb8412bfc62b1689f8f81b86796d/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:19+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Santi Aldama",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "taco": true,
+   "taco_origin": "born in Las Palmas De Gas, Spain",
+   "taco_pool": 11,
+   "id": "joey-2026-12-22-401910171-PROP-over",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Play: Taco Tuesday",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "The consigliere ran the numbers twice. TACO TUESDAY SPECIAL. Every Tuesday the family saves a seat for one player, and tonight it's Santi Aldama. DraftKings is hangin' Santi Aldama Over 1.5 assists at -165: 62.3% implied, 58.4% once you strip the juice. The family's number: 58.2% to cash, -6.6% per unit in expectation. The books on player props plays: 6-7-0, -3.4u (sizing x0.80). Taco Tuesday special: my favorite prop today on a Mexican or Spanish-speaking player (Santi Aldama, born in Las Palmas De Gas, Spain), out of 11 I priced. Go have a cannoli."
+  },
+  {
+   "event_id": "401910170",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-23T01:00Z",
+   "matchup": "Detroit Pistons @ Oklahoma City Thunder",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Bennett Stirtz Over 14.5 points",
+   "line": 14.5,
+   "open_line": null,
+   "price": 330,
+   "open_price": null,
+   "implied": 0.2326,
+   "fair": 0.2194,
+   "prob": 0.2181,
+   "ev": -0.0623,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.826,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/e7cb4b3b5396a6dc9d3a7a3507fde0c9/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/e7cb4b3b5396a6dc9d3a7a3507fde0c9/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:19+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Bennett Stirtz Over 10.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 10.5,
+     "price": -101,
+     "implied": 0.5025,
+     "fair": 0.474,
+     "prob": 0.4721,
+     "ev": -0.0606,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/e7cb4b3b5396a6dc9d3a7a3507fde0c9/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/e7cb4b3b5396a6dc9d3a7a3507fde0c9/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-22T06:20:19+00:00",
+     "books_checked": [
+      "BetRivers (The Odds API)",
+      "DraftKings (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "I got a guy who knows a guy. Stirtz is one of my two favorite props today. This is the main line we climb from. The number at DraftKings: Bennett Stirtz Over 10.5 points -101, 50.2% implied, 47.4% fair. My number: 47.2% to cash, EV -6.1% per unit. Family history on player props plays: 6-7-0, -3.4u (sizing x0.83). The envelope's already sealed.",
+    "rank": 1,
+    "stake_why": "alt props +96% ROI over 6 graded: 5u each"
+   },
+   "player": "Bennett Stirtz",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-22-401910170-PROP-over-alt-bennettstirtz",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Pour yourself an espresso and pay attention. I like Stirtz, so we don't take the short price. Up the ladder, two-to-one or better. Bennett Stirtz Over 14.5 points sits at +330 over at FanDuel (23.3% implied, 21.9% once the house cut's gone). My accountant says 21.8% to cash, EV -6.2% per unit. Memory: player props plays are 6-7-0, -3.4u (sizing x0.83). It's not personal. It's business."
+  },
+  {
+   "event_id": "401910169",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-23T00:00Z",
+   "matchup": "Toronto Raptors @ Washington Wizards",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "AJ Dybantsa Over 21.5 points",
+   "line": 21.5,
+   "open_line": null,
+   "price": 220,
+   "open_price": null,
+   "implied": 0.3125,
+   "fair": 0.295,
+   "prob": 0.2934,
+   "ev": -0.0612,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.826,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/d21907eacb8c50d2d52ce084bc76c9e6/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/d21907eacb8c50d2d52ce084bc76c9e6/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:20+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "AJ Dybantsa Over 17.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 17.5,
+     "price": -104,
+     "implied": 0.5098,
+     "fair": 0.4812,
+     "prob": 0.4792,
+     "ev": -0.0599,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/d21907eacb8c50d2d52ce084bc76c9e6/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/d21907eacb8c50d2d52ce084bc76c9e6/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-22T06:20:19+00:00",
+     "books_checked": [
+      "BetRivers (The Odds API)",
+      "DraftKings (The Odds API)",
+      "FanDuel (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Somebody owes somebody on this one, and it ain't us. Dybantsa is one of my two favorite props today. This is the main line we climb from. DraftKings is dealin' AJ Dybantsa Over 17.5 points -104. Implied 51.0%; take the vig out and it's 48.1%. 47.9% it comes through; the expected take is -6.0% per unit. We been down this road: player props plays are 6-7-0, -3.4u, so we size it x0.83. Business is business.",
+    "rank": 2,
+    "stake_why": "alt props +96% ROI over 6 graded: 5u each"
+   },
+   "player": "AJ Dybantsa",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-22-401910169-PROP-over-alt-ajdybantsa",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Grab a cannoli and listen. Dybantsa is on my short list today. The family takes the bigger number on him. Look at BetRivers: AJ Dybantsa Over 21.5 points +220. Implied 31.2%, true number 29.5%. We got it 29.3% to hit, which works out to -6.1% on every unit. Family history on player props plays: 6-7-0, -3.4u (sizing x0.83). Make it happen."
   }
  ],
  "brain": {
@@ -6039,12 +6418,12 @@
     "pl": -1.611
    },
    "Market: player props": {
-    "n": 11,
-    "w": 4,
+    "n": 13,
+    "w": 6,
     "l": 7,
     "p": 0,
-    "risked": 31.0,
-    "pl": -8.602
+    "risked": 37.0,
+    "pl": -3.397
    },
    "Prop: NHL shots": {
     "n": 3,
@@ -6055,12 +6434,12 @@
     "pl": -1.429
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 5,
-    "w": 2,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 5.0,
-    "pl": -1.819
+    "risked": 6.0,
+    "pl": -1.244
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -6071,20 +6450,20 @@
     "pl": -1.0
    },
    "Prop: NBA rebounds": {
+    "n": 3,
+    "w": 2,
+    "l": 1,
+    "p": 0,
+    "risked": 11.0,
+    "pl": 0.24
+   },
+   "Prop: NBA assists": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 6.0,
-    "pl": -4.39
-   },
-   "Prop: NBA assists": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
-    "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.425
    },
    "Prop: NFL receiving yards": {
     "n": 3,
@@ -6095,12 +6474,12 @@
     "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 26.0,
-    "pl": -6.783
+    "risked": 31.0,
+    "pl": -2.153
    },
    "Prop: NFL rushing yards": {
     "n": 2,
@@ -6112,6 +6491,85 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Note to the family: Graded 2: 2-0-0, +18.07u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 18.07,
+      "picks": [
+       {
+        "pick": "Bam Adebayo Under 3.5 assists",
+        "price": -174,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.57,
+        "final": "Bam Adebayo: 0 assists"
+       },
+       {
+        "pick": "Josh Giddey Over 9.5 rebounds",
+        "price": 350,
+        "units": 5.0,
+        "result": "win",
+        "pl": 17.5,
+        "final": "Josh Giddey: 10 rebounds"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.24,
+      "before": 0.677,
+      "after": 1.017
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -3.4,
+      "before": 0.726,
+      "after": 0.895
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA assists",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.42,
+      "before": 0.884,
+      "after": 0.953
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -1.24,
+      "before": 0.843,
+      "after": 0.895
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Note to the family: Graded 3: 0-3-0, -9.00u. Trusting home teams less now (weight +0.092 -> +0.022). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down.",
@@ -8975,20 +9433,31 @@
      "over": -0.00782,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-22",
+    "w": {
+     "move": 0.16918,
+     "rec": 0.39804,
+     "dog": -0.23097,
+     "home": 0.02216,
+     "over": -0.00782,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-22T03:00:20.949644+00:00",
+ "updated": "2026-12-22T06:20:01.638970+00:00",
  "summary": {
-  "wins": 6,
+  "wins": 8,
   "losses": 7,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": 9.47,
-  "risked": 38.0,
-  "roi": 0.2492,
-  "win_pct": 0.4615
+  "pending": 5,
+  "units": 27.55,
+  "risked": 44.0,
+  "roi": 0.6261,
+  "win_pct": 0.5333
  },
  "preseason": [
   {
@@ -9591,18 +10060,18 @@
   "target": 20,
   "skipped": [],
   "started": "2026-12-19",
-  "graded": 5,
+  "graded": 6,
   "alt": {
-   "w": 2,
+   "w": 3,
    "l": 3,
    "p": 0,
-   "units": 11.25
+   "units": 28.75
   },
   "original": {
-   "w": 2,
+   "w": 3,
    "l": 3,
    "p": 0,
-   "units": -5.783
+   "units": -1.153
   },
   "series": [
    {
@@ -9634,8 +10103,14 @@
     "date": "2026-12-21",
     "alt": 11.25,
     "original": -5.783
+   },
+   {
+    "id": "joey-2026-12-21-401910163-PROP-over-alt-joshgiddey",
+    "date": "2026-12-21",
+    "alt": 28.75,
+    "original": -1.153
    }
   ],
-  "pending": 1
+  "pending": 2
  }
 }

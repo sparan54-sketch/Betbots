@@ -2463,15 +2463,17 @@
    "id": "bigboys-2026-12-21-401892982-PROP-under",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Russian hockey",
     "Prop: NHL shots",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "The ring creaks when this one walks in. Andrei Svechnikov, born in Barnaul, Russia. My daily Russian, and he's built for January. 200 pounds of Svechnikov. Big enough. The bigger they are, the more they eat. The more they eat, the more they cash. That's the cycle. FanDuel is posting Andrei Svechnikov Under 2.5 shots -144; 59.0% implied, 55.3% without the water weight. I put it at 52.9%, which is -10.3% per unit. Our Under bouts: 3-13-0, -10.8u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Andrei Svechnikov is listed at 200 lbs on the Carolina Hurricanes roster (ESPN). Russian hockey: born in Barnaul, Russia (ESPN roster)."
+   "reasoning": "The ring creaks when this one walks in. Andrei Svechnikov, born in Barnaul, Russia. My daily Russian, and he's built for January. 200 pounds of Svechnikov. Big enough. The bigger they are, the more they eat. The more they eat, the more they cash. That's the cycle. FanDuel is posting Andrei Svechnikov Under 2.5 shots -144; 59.0% implied, 55.3% without the water weight. I put it at 52.9%, which is -10.3% per unit. Our Under bouts: 3-13-0, -10.8u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Andrei Svechnikov is listed at 200 lbs on the Carolina Hurricanes roster (ESPN). Russian hockey: born in Barnaul, Russia (ESPN roster).",
+   "final": "Andrei Svechnikov: 11 shots",
+   "graded_at": "2026-12-22T06:19:59.928939+00:00"
   },
   {
    "event_id": "401910160",
@@ -2608,15 +2610,17 @@
    "id": "bigboys-2026-12-21-401910164-PROP-under",
    "date": "2026-12-21",
    "made_at": "2026-12-21T05:03:13.683671+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Heaviest player",
     "Prop: NBA points",
     "Prop side: Under",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. 258 pounds of Gobert. Heaviest priced player in the building. On DraftKings's scale: Rudy Gobert Under 10.5 points -109, 52.1% implied, 49.2% fair. 49.6% to win the bout, EV -4.9% per unit. Record in Under plays: 3-13-0, -10.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Rudy Gobert is listed at 258 lbs on the Minnesota Timberwolves roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Chanko's on the stove and the card's on the board. 258 pounds of Gobert. Heaviest priced player in the building. On DraftKings's scale: Rudy Gobert Under 10.5 points -109, 52.1% implied, 49.2% fair. 49.6% to win the bout, EV -4.9% per unit. Record in Under plays: 3-13-0, -10.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Size wins. Weigh-in: Rudy Gobert is listed at 258 lbs on the Minnesota Timberwolves roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Rudy Gobert: 13 points",
+   "graded_at": "2026-12-22T06:19:59.928939+00:00"
   },
   {
    "event_id": "401892978",
@@ -2691,6 +2695,361 @@
    "reasoning": "Tachiai! Here's the charge. My one small boy of the day: Hutson at 180 pounds. Somebody has to carry the chanko. FanDuel has Cole Hutson Under 2.5 shots -140 (58.3% implied, 54.8% no-vig). Scale says 54.9% to hit and -5.9% per unit. Our Under bouts: 3-13-0, -10.8u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Gravity's on our side. Weigh-in: Cole Hutson is listed at 180 lbs on the Washington Capitals roster (ESPN), the lightest player on his team with a prop posted in this game.",
    "final": "Cole Hutson: 5 shots",
    "graded_at": "2026-12-22T02:59:55.274559+00:00"
+  },
+  {
+   "event_id": "401892983",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-23T00:00Z",
+   "matchup": "St. Louis Blues @ Tampa Bay Lightning",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Nikita Kucherov Over 3.5 shots",
+   "line": 3.5,
+   "open_line": null,
+   "price": -104,
+   "open_price": null,
+   "implied": 0.5098,
+   "fair": 0.4785,
+   "prob": 0.4742,
+   "ev": -0.0699,
+   "units": 1.0,
+   "signal": "Russian hockey",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 1.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/a535413087830f38978dedf89f43dde3/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/a535413087830f38978dedf89f43dde3/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:14+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "russian",
+   "player": "Nikita Kucherov",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 172.0,
+   "player_team": "Tampa Bay Lightning",
+   "birthplace": "Maikop, Russia",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2026-12-22-401892983-PROP-over",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Russian hockey",
+    "Prop: NHL shots",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Stomp the ring, throw the salt. From Maikop, Russia to my card. Russian hockey players don't get pushed off the puck, they get pushed onto my card. Kucherov weighs in at 172 pounds. FanDuel weighs Nikita Kucherov Over 3.5 shots in at -104: 51.0% implied, 47.9% after the juice cut. My number: 47.4% to cash, EV -7.0% per unit. Our fav (-149 to -101) bouts: 6-16-0, -11.3u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Nikita Kucherov is listed at 172 lbs on the Tampa Bay Lightning roster (ESPN). Russian hockey: born in Maikop, Russia (ESPN roster)."
+  },
+  {
+   "event_id": "401910169",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-23T00:00Z",
+   "matchup": "Toronto Raptors @ Washington Wizards",
+   "market": "PROP",
+   "side": "yes",
+   "team": null,
+   "pick": "Jamal Shead first basket",
+   "line": null,
+   "open_line": null,
+   "price": 1000,
+   "open_price": null,
+   "implied": 0.0909,
+   "fair": 0.0791,
+   "prob": 0.0702,
+   "ev": -0.2282,
+   "units": 1.0,
+   "signal": "first basket",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/d21907eacb8c50d2d52ce084bc76c9e6/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/d21907eacb8c50d2d52ce084bc76c9e6/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:18+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)",
+    "BetMGM (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "first basket",
+   "player": "Jamal Shead",
+   "prop": {
+    "market": "player_first_basket",
+    "first_basket": true,
+    "label": "first basket",
+    "listed": 10,
+    "board_total": 1.149
+   },
+   "bigboy": true,
+   "weight": 200.0,
+   "player_team": "Toronto Raptors",
+   "id": "bigboys-2026-12-22-401910169-PROP-yes",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: First basket",
+    "Prop: NBA first basket",
+    "Prop side: Under",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "The scale just groaned. Good sign. Somebody has to score first tonight. Bet on the one who takes up the most room: Shead. 200 pounds of Shead. Big enough. Mass times momentum. Look it up. Jamal Shead first basket tips the scale at +1000 on FanDuel (9.1% implied, 7.9% lean). Scale says 7.0% to hit and -22.8% per unit. Record in Under plays: 3-18-0, -15.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Jamal Shead is listed at 200 lbs on the Toronto Raptors roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 115%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+  },
+  {
+   "event_id": "401892992",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-23T02:40Z",
+   "matchup": "San Jose Sharks @ Seattle Kraken",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Tyler Toffoli Over 1.5 shots",
+   "line": 1.5,
+   "open_line": null,
+   "price": -140,
+   "open_price": null,
+   "implied": 0.5833,
+   "fair": 0.5482,
+   "prob": 0.5758,
+   "ev": -0.013,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/98ab16981c6f18cf5ff529680ce03413/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/98ab16981c6f18cf5ff529680ce03413/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:18+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "heaviest",
+   "player": "Tyler Toffoli",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 205.0,
+   "player_team": "San Jose Sharks",
+   "heaviest": true,
+   "lightest": false,
+   "id": "bigboys-2026-12-22-401892992-PROP-over",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NHL shots",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Tachiai! Here's the charge. 205 pounds of Toffoli. Heaviest priced player in the building. My scale goes to 400 and I've never once worried about it. FanDuel is posting Tyler Toffoli Over 1.5 shots -140; 58.3% implied, 54.8% without the water weight. Weigh-in result: 57.6% to cash, -1.3% a unit. Memory: fav (-149 to -101) plays are 6-16-0, -11.3u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Out of the ring, into the money. Weigh-in: Tyler Toffoli is listed at 205 lbs on the San Jose Sharks roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401892991",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-23T01:00Z",
+   "matchup": "Los Angeles Kings @ Minnesota Wild",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Quinn Hughes Over 2.5 shots",
+   "line": 2.5,
+   "open_line": null,
+   "price": -102,
+   "open_price": null,
+   "implied": 0.505,
+   "fair": 0.4735,
+   "prob": 0.5015,
+   "ev": -0.0069,
+   "units": 1.0,
+   "signal": "lightest on his team",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/9fb25b074fb99a8d35adca47db348e82/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/9fb25b074fb99a8d35adca47db348e82/odds?regions=us&markets=player_shots_on_goal&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-22T06:20:18+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lightest",
+   "player": "Quinn Hughes",
+   "prop": {
+    "market": "player_shots_on_goal",
+    "group": null,
+    "stat": "S",
+    "label": "shots"
+   },
+   "bigboy": true,
+   "weight": 180.0,
+   "player_team": "Minnesota Wild",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2026-12-22-401892991-PROP-over",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Lightest on team",
+    "Prop: NHL shots",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Heavy news from the weigh-in. My one small boy of the day: Hughes at 180 pounds. Somebody has to carry the chanko. FanDuel has Quinn Hughes Over 2.5 shots -102 (50.5% implied, 47.3% no-vig). 50.1% to win the bout, EV -0.7% per unit. Our fav (-149 to -101) bouts: 6-16-0, -11.3u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Quinn Hughes is listed at 180 lbs on the Minnesota Wild roster (ESPN), the lightest player on his team with a prop posted in this game."
+  },
+  {
+   "event_id": "401910170",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-23T01:00Z",
+   "matchup": "Detroit Pistons @ Oklahoma City Thunder",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Oklahoma City Thunder",
+   "pick": "Oklahoma City Thunder -2.5",
+   "line": -2.5,
+   "open_line": 2.5,
+   "price": -109,
+   "open_price": -108,
+   "implied": 0.5215,
+   "fair": 0.4978,
+   "prob": 0.511,
+   "ev": -0.0203,
+   "units": 1.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.4000000000000001,
+    "rec": -0.07840937887571342,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 0.54,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.888,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910170",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222&limit=500",
+   "read_at": "2026-12-22T06:20:02+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Aday Mara",
+    "weight": 262.0,
+    "vs": "Jalen Duren",
+    "vs_weight": 250.0
+   },
+   "id": "bigboys-2026-12-22-401910170-SPREAD-home",
+   "date": "2026-12-22",
+   "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Aday Mara (262 lbs) outweighs Jalen Duren (250 lbs). A small man can have a big game. A big man IS a big game. DraftKings weighs Oklahoma City Thunder -2.5 in at -109: 52.1% implied, 49.8% after the juice cut. Opened +2.5 -108; market has shifted 14.0% toward this side. My number: 51.1% to cash, EV -2.0% per unit. Record in Big side plays: 1-2-0, -1.6u, so it's x0.89. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Aday Mara (262 lbs) vs Jalen Duren (250 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -2708,30 +3067,30 @@
   "weights": {
    "move": 0.05395,
    "rec": 0.04739,
-   "dog": -0.09374,
-   "home": -0.02808,
-   "over": 0.05828,
-   "long": -0.04513,
-   "heavy": 0.03024,
-   "philly": 0.05483,
-   "russian": -0.105
+   "dog": -0.09352,
+   "home": -0.02802,
+   "over": 0.11774,
+   "long": -0.04503,
+   "heavy": 0.0174,
+   "philly": 0.05493,
+   "russian": -0.13518
   },
   "segments": {
    "Play: Russian hockey": {
-    "n": 6,
+    "n": 7,
     "w": 0,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 6.0,
-    "pl": -6.0
+    "risked": 7.0,
+    "pl": -7.0
    },
    "Prop: NHL shots": {
-    "n": 13,
+    "n": 14,
     "w": 2,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 13.5,
-    "pl": -9.872
+    "risked": 14.5,
+    "pl": -10.872
    },
    "Prop side: Over": {
     "n": 12,
@@ -2742,20 +3101,20 @@
     "pl": -6.988
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 20,
+    "n": 22,
     "w": 6,
-    "l": 14,
+    "l": 16,
     "p": 0,
-    "risked": 20.5,
-    "pl": -9.267
+    "risked": 22.5,
+    "pl": -11.267
    },
    "Play: Heaviest player": {
-    "n": 10,
+    "n": 11,
     "w": 2,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 11.0,
-    "pl": -7.372
+    "risked": 12.0,
+    "pl": -8.372
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -2790,12 +3149,12 @@
     "pl": -7.0
    },
    "Prop side: Under": {
-    "n": 19,
+    "n": 21,
     "w": 3,
-    "l": 16,
+    "l": 18,
     "p": 0,
-    "risked": 19.5,
-    "pl": -13.779
+    "risked": 21.5,
+    "pl": -15.779
    },
    "Prop odds: longshot (+400 to +1000)": {
     "n": 7,
@@ -2878,12 +3237,12 @@
     "pl": 1.728
    },
    "Prop: NBA points": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 4.5,
-    "pl": -4.5
+    "risked": 5.5,
+    "pl": -5.5
    },
    "League: NBA": {
     "n": 1,
@@ -2903,6 +3262,95 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Dojo notes: Graded 2: 0-2-0, -2.00u. Trusting overs more now (weight +0.058 -> +0.118). Cold spot: Prop side: Under (3-18, -15.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "Andrei Svechnikov Under 2.5 shots",
+        "price": -144,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Andrei Svechnikov: 11 shots"
+       },
+       {
+        "pick": "Rudy Gobert Under 10.5 points",
+        "price": -109,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Rudy Gobert: 13 points"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0583,
+      "new": 0.1177,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "russian",
+      "name": "Russian hockey players",
+      "old": -0.105,
+      "new": -0.1352,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0302,
+      "new": 0.0174,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -5.5,
+      "before": 0.646,
+      "after": 0.607
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 6,
+      "l": 16,
+      "p": 0,
+      "pl": -11.27,
+      "before": 0.634,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 18,
+      "pl": -15.78
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Dojo notes: Graded 3: 0-3-0, -3.00u. Trusting overs more now (weight -0.004 -> +0.058). Cold spot: Prop side: Under (3-16, -13.8u). Sizing it down.",
@@ -4598,7 +5046,7 @@
     ]
    }
   ],
-  "graded": 34,
+  "graded": 36,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -4697,6 +5145,20 @@
      "philly": 0.05483,
      "russian": -0.105
     }
+   },
+   {
+    "date": "2026-12-22",
+    "w": {
+     "move": 0.05395,
+     "rec": 0.04739,
+     "dog": -0.09352,
+     "home": -0.02802,
+     "over": 0.11774,
+     "long": -0.04503,
+     "heavy": 0.0174,
+     "philly": 0.05493,
+     "russian": -0.13518
+    }
    }
   ]
  },
@@ -4712,20 +5174,23 @@
   ],
   "2026-12-20": [
    "No Philly-college grad pick today: no prop on Brandon McManus, Chris Myarick, Collin Gillespie, David Martin-Robinson and others was priced in his range."
+  ],
+  "2026-12-22": [
+   "No Philly-college grad pick today: none plays in today's NBA or NFL games."
   ]
  },
- "updated": "2026-12-22T03:00:20.949644+00:00",
+ "updated": "2026-12-22T06:20:01.638970+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 3,
-  "losses": 10,
+  "losses": 12,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": -7.3,
-  "risked": 13.0,
-  "roi": -0.5615,
-  "win_pct": 0.2308
+  "pending": 5,
+  "units": -9.3,
+  "risked": 15.0,
+  "roi": -0.62,
+  "win_pct": 0.2
  },
  "record_start": "2026-12-19"
 }

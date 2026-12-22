@@ -2278,15 +2278,17 @@
    "id": "monkey-2026-12-22-401906114-ML-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Walked the whole perimeter twice for this one. Scooter battery's at 40%, confidence is at 100%. Spotted Furman Paladins ML +280 at Kalshi. 26.3% implied, 25.4% after the vig. Records say Furman Paladins is undervalued by ~23.9%. On the record: 29.6%, +12.3% per unit. File on ML plays: 3-4-0, +1.6u; sized x0.94. Over and out."
+   "reasoning": "Walked the whole perimeter twice for this one. Scooter battery's at 40%, confidence is at 100%. Spotted Furman Paladins ML +280 at Kalshi. 26.3% implied, 25.4% after the vig. Records say Furman Paladins is undervalued by ~23.9%. On the record: 29.6%, +12.3% per unit. File on ML plays: 3-4-0, +1.6u; sized x0.94. Over and out.",
+   "final": "Furman Paladins 57, Wake Forest Demon Deacons 75",
+   "graded_at": "2026-12-22T20:46:56.888045+00:00"
   },
   {
    "event_id": "401909769",
@@ -2359,47 +2361,47 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.06275,
-   "rec": 0.07418,
-   "dog": -0.01481,
-   "home": -0.18429,
+   "move": -0.06263,
+   "rec": 0.05294,
+   "dog": -0.03253,
+   "home": -0.16633,
    "over": 0.0,
-   "long": -0.01196,
-   "proj": 0.16575,
-   "rest": 0.04778
+   "long": -0.01195,
+   "proj": 0.1657,
+   "rest": 0.04779
   },
   "segments": {
    "League: NCAAW": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.5,
+    "pl": -3.5
    },
    "Market: ML": {
-    "n": 7,
+    "n": 8,
     "w": 3,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 10.0,
-    "pl": 1.564
+    "risked": 11.5,
+    "pl": 0.064
    },
    "Odds: dog (+200 to +399)": {
-    "n": 6,
+    "n": 7,
     "w": 2,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 8.5,
-    "pl": 0.26
+    "risked": 10.0,
+    "pl": -1.24
    },
    "Rest: no back-to-back": {
-    "n": 18,
+    "n": 19,
     "w": 8,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 25.5,
-    "pl": 0.895
+    "risked": 27.0,
+    "pl": -0.605
    },
    "League: NFL": {
     "n": 5,
@@ -2523,6 +2525,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Incident report: Graded 1: 0-1-0, -1.50u. Trusting team records less now (weight +0.074 -> +0.053). Cold spot: League: NBA (4-5, -3.7u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Furman Paladins ML",
+        "price": 280,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Furman Paladins 57, Wake Forest Demon Deacons 75"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0742,
+      "new": 0.0529,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1843,
+      "new": -0.1663,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0148,
+      "new": -0.0325,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "pl": 0.06,
+      "before": 1.12,
+      "after": 1.004
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -1.24,
+      "before": 1.02,
+      "after": 0.914
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.5,
+      "before": 0.796,
+      "after": 0.697
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 8,
+      "l": 11,
+      "p": 0,
+      "pl": -0.6,
+      "before": 1.039,
+      "after": 0.975
+     },
+     {
+      "kind": "cold",
+      "key": "League: NBA",
+      "w": 4,
+      "l": 5,
+      "pl": -3.69
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 4,
+      "l": 1,
+      "pl": 7.24
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Incident report: Graded 3: 2-1-0, +1.28u. Trusting line movement less now (weight -0.016 -> -0.063). Cold spot: League: NBA (4-5, -3.7u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
@@ -4149,7 +4259,7 @@
     ]
    }
   ],
-  "graded": 25,
+  "graded": 26,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -4219,14 +4329,14 @@
    {
     "date": "2026-12-22",
     "w": {
-     "move": -0.06275,
-     "rec": 0.07418,
-     "dog": -0.01481,
-     "home": -0.18429,
+     "move": -0.06263,
+     "rec": 0.05294,
+     "dog": -0.03253,
+     "home": -0.16633,
      "over": 0.0,
-     "long": -0.01196,
-     "proj": 0.16575,
-     "rest": 0.04778
+     "long": -0.01195,
+     "proj": 0.1657,
+     "rest": 0.04779
     }
    }
   ]
@@ -4235,11 +4345,11 @@
   "NBA": {
    "su": [
     5,
-    6
+    7
    ],
    "ats": [
     5,
-    6,
+    7,
     0
    ]
   },
@@ -4255,18 +4365,18 @@
    ]
   }
  },
- "updated": "2026-12-22T06:20:01.638970+00:00",
+ "updated": "2026-12-22T20:46:56.888045+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 9,
-  "losses": 6,
+  "losses": 7,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 6.41,
-  "risked": 26.0,
-  "roi": 0.2465,
-  "win_pct": 0.6
+  "pending": 4,
+  "units": 4.91,
+  "risked": 27.5,
+  "roi": 0.1785,
+  "win_pct": 0.5625
  },
  "scoresheets": {
   "2026-12-17": [
@@ -6909,7 +7019,10 @@
     "away": "Denver Nuggets"
    },
    "home_line": 8.5,
-   "result": null
+   "result": {
+    "home": 88,
+    "away": 126
+   }
   },
   {
    "date": "2026-12-21",

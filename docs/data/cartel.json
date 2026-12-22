@@ -532,15 +532,17 @@
    "id": "cartel-2026-12-22-401919013-ML-home",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "P\u00e1senme el lim\u00f3n y escuchen. Le entro a lo universitario cuando el n\u00famero lo pide. DraftKings ofrece Tulane Green Wave a ganar +378. Impl\u00edcito 20.9%; sin la comisi\u00f3n queda en 20.1%. Arranc\u00f3 en +350; desde entonces se ha movido 1.2% en contra de nosotros. Viendo los r\u00e9cords, Tulane Green Wave est\u00e1 subestimado por cerca de 39.7%. Mi n\u00famero: 25.1% de que pegue, valor esperado de +19.9% por unidad. Mi memoria en apuestas de B\u00e1squet universitario: 1-2-0, +1.4u (tama\u00f1o x1.44). Al final se cuentan los billetes."
+   "reasoning": "P\u00e1senme el lim\u00f3n y escuchen. Le entro a lo universitario cuando el n\u00famero lo pide. DraftKings ofrece Tulane Green Wave a ganar +378. Impl\u00edcito 20.9%; sin la comisi\u00f3n queda en 20.1%. Arranc\u00f3 en +350; desde entonces se ha movido 1.2% en contra de nosotros. Viendo los r\u00e9cords, Tulane Green Wave est\u00e1 subestimado por cerca de 39.7%. Mi n\u00famero: 25.1% de que pegue, valor esperado de +19.9% por unidad. Mi memoria en apuestas de B\u00e1squet universitario: 1-2-0, +1.4u (tama\u00f1o x1.44). Al final se cuentan los billetes.",
+   "final": "Western Kentucky Hilltoppers 93, Tulane Green Wave 88",
+   "graded_at": "2026-12-22T20:46:56.888045+00:00"
   },
   {
    "event_id": "401928355",
@@ -684,45 +686,45 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.42795,
-   "rec": 0.28831,
-   "dog": 0.05213,
-   "home": 0.08383,
-   "over": -0.03203,
-   "long": -0.1155
+   "move": 0.42978,
+   "rec": 0.25843,
+   "dog": 0.03708,
+   "home": 0.06874,
+   "over": -0.03199,
+   "long": -0.13053
   },
   "segments": {
    "League: NCAAB": {
-    "n": 3,
-    "w": 1,
-    "l": 2,
-    "p": 0,
-    "risked": 6.5,
-    "pl": 1.425
-   },
-   "Market: ML": {
     "n": 4,
     "w": 1,
     "l": 3,
     "p": 0,
-    "risked": 8.0,
-    "pl": -0.075
+    "risked": 9.0,
+    "pl": -1.075
+   },
+   "Market: ML": {
+    "n": 5,
+    "w": 1,
+    "l": 4,
+    "p": 0,
+    "risked": 10.5,
+    "pl": -2.575
    },
    "Odds: dog (+200 to +399)": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": 1.425
+    "risked": 9.0,
+    "pl": -1.075
    },
    "Signal: record edge": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": 1.425
+    "risked": 9.0,
+    "pl": -1.075
    },
    "League: EPL": {
     "n": 1,
@@ -766,6 +768,117 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -2.50u. Ahora conf\u00edo menos en los r\u00e9cords de los equipos (peso +0.288 -> +0.258). Zona fr\u00eda: apuestas de a ganar (1-4, -2.6u). Le bajo al tama\u00f1o.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.5,
+      "picks": [
+       {
+        "pick": "Tulane Green Wave a ganar",
+        "price": 378,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "Western Kentucky Hilltoppers 93, Tulane Green Wave 88"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2883,
+      "new": 0.2584,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0838,
+      "new": 0.0687,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0521,
+      "new": 0.0371,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.1155,
+      "new": -0.1305,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -1.07,
+      "before": 1.131,
+      "after": 0.921
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -1.07,
+      "before": 1.131,
+      "after": 0.921
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -1.07,
+      "before": 1.131,
+      "after": 0.921
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -2.58,
+      "before": 0.994,
+      "after": 0.833
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 1,
+      "l": 4,
+      "pl": -2.58
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Apuntes de la mesa: Calificadas 5: 2-3-0, +2.67u. Ahora conf\u00edo m\u00e1s en los locales (peso +0.050 -> +0.084).",
@@ -933,7 +1046,7 @@
     ]
    }
   ],
-  "graded": 5,
+  "graded": 6,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -945,21 +1058,32 @@
      "over": -0.03203,
      "long": -0.1155
     }
+   },
+   {
+    "date": "2026-12-22",
+    "w": {
+     "move": 0.42978,
+     "rec": 0.25843,
+     "dog": 0.03708,
+     "home": 0.06874,
+     "over": -0.03199,
+     "long": -0.13053
+    }
    }
   ]
  },
- "updated": "2026-12-22T06:20:01.638970+00:00",
+ "updated": "2026-12-22T20:46:56.888045+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 2,
-  "losses": 3,
+  "losses": 4,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 2.67,
-  "risked": 10.0,
-  "roi": 0.267,
-  "win_pct": 0.4
+  "pending": 4,
+  "units": 0.17,
+  "risked": 12.5,
+  "roi": 0.0136,
+  "win_pct": 0.3333
  }
 }

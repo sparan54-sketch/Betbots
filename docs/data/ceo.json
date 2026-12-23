@@ -5090,8 +5090,8 @@
    "id": "ceo-2026-12-22-1-401909769-SPREAD-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:20.124695+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "units": 2.0,
    "ceo": {
     "format": "debate",
@@ -5220,7 +5220,9 @@
      ]
     ]
    },
-   "reasoning": "One agenda item: the four best picks. From Monkey's card: DraftKings has North Dakota Fighting Hawks +19.5 -104. Every bot ranked all 24 picks on the table with its own model after the debate: Big Boys #1, Monkey #1, Joey #2, Gunnin' #5, Kok #7, El Chapo #8, Chode #22. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 7 back it. Pushed for it: Joey, Big Boys, Monkey. On board: Kok, Gunnin', El Chapo. Hesitant: Chode. Votes to cut it: Chode (rounds 4, 5, 6, 7, 8); Kok (rounds 7, 8). Never enough to knock it off in 8 rounds. Minutes are filed."
+   "reasoning": "One agenda item: the four best picks. From Monkey's card: DraftKings has North Dakota Fighting Hawks +19.5 -104. Every bot ranked all 24 picks on the table with its own model after the debate: Big Boys #1, Monkey #1, Joey #2, Gunnin' #5, Kok #7, El Chapo #8, Chode #22. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 7 back it. Pushed for it: Joey, Big Boys, Monkey. On board: Kok, Gunnin', El Chapo. Hesitant: Chode. Votes to cut it: Chode (rounds 4, 5, 6, 7, 8); Kok (rounds 7, 8). Never enough to knock it off in 8 rounds. Minutes are filed.",
+   "final": "North Dakota Fighting Hawks 58, Colorado Buffaloes 106",
+   "graded_at": "2026-12-23T02:05:31.684429+00:00"
   },
   {
    "event_id": "401922359",
@@ -5764,12 +5766,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.07086,
-   "rec": 0.12778,
-   "dog": 0.01041,
-   "home": -0.10101,
-   "over": 0.02851,
-   "long": 0.06062
+   "move": -0.07077,
+   "rec": 0.09201,
+   "dog": 0.0104,
+   "home": -0.06867,
+   "over": 0.02848,
+   "long": 0.06055
   },
   "segments": {
    "Market: NHL player shots": {
@@ -5797,28 +5799,28 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 15,
+    "n": 16,
     "w": 6,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 18.0,
-    "pl": 28.915
+    "risked": 20.0,
+    "pl": 26.915
    },
    "Market: SPREAD": {
-    "n": 11,
+    "n": 12,
     "w": 6,
-    "l": 5,
-    "p": 0,
-    "risked": 12.0,
-    "pl": -0.745
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 11,
-    "w": 5,
     "l": 6,
     "p": 0,
-    "risked": 12.0,
-    "pl": -2.333
+    "risked": 14.0,
+    "pl": -2.745
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 12,
+    "w": 5,
+    "l": 7,
+    "p": 0,
+    "risked": 14.0,
+    "pl": -4.333
    },
    "Signal: steam (line moved our way)": {
     "n": 5,
@@ -5949,12 +5951,12 @@
     "pl": 0.97
    },
    "Rest: no back-to-back": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 5.0,
-    "pl": 0.248
+    "risked": 7.0,
+    "pl": -1.752
    },
    "Play: High Noon (+500 or longer)": {
     "n": 1,
@@ -6022,6 +6024,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Board minutes: Graded 1: 0-1-0, -2.00u. Trusting team records less now (weight +0.128 -> +0.092). Cold spot: Odds: dog (+200 to +399) (1-7, -7.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "North Dakota Fighting Hawks +19.5",
+        "price": -104,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "North Dakota Fighting Hawks 58, Colorado Buffaloes 106"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1278,
+      "new": 0.092,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.101,
+      "new": -0.0687,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.75,
+      "before": 1.024,
+      "after": 0.863
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 6,
+      "l": 6,
+      "p": 0,
+      "pl": -2.75,
+      "before": 0.952,
+      "after": 0.845
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 5,
+      "l": 7,
+      "p": 0,
+      "pl": -4.33,
+      "before": 0.856,
+      "after": 0.766
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 7,
+      "pl": -7.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Board minutes: Graded 2: 1-1-0, -1.05u. Trusting home teams more now (weight -0.150 -> -0.101). Cold spot: Odds: dog (+200 to +399) (1-7, -7.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -7939,7 +8029,7 @@
     ]
    }
   ],
-  "graded": 30,
+  "graded": 31,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8021,12 +8111,12 @@
    {
     "date": "2026-12-22",
     "w": {
-     "move": -0.07086,
-     "rec": 0.12778,
-     "dog": 0.01041,
-     "home": -0.10101,
-     "over": 0.02851,
-     "long": 0.06062
+     "move": -0.07077,
+     "rec": 0.09201,
+     "dog": 0.0104,
+     "home": -0.06867,
+     "over": 0.02848,
+     "long": 0.06055
     }
    }
   ]
@@ -14524,17 +14614,17 @@
    ]
   }
  },
- "updated": "2026-12-22T20:46:56.888045+00:00",
+ "updated": "2026-12-23T02:05:31.684429+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 21,
+  "losses": 22,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": 22.5,
-  "risked": 36.0,
-  "roi": 0.625,
-  "win_pct": 0.3226
+  "pending": 1,
+  "units": 20.5,
+  "risked": 38.0,
+  "roi": 0.5395,
+  "win_pct": 0.3125
  }
 }

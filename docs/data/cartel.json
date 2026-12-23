@@ -591,15 +591,17 @@
    "id": "cartel-2026-12-22-401928355-ML-home",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 4.94,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings tiene Fresno State Bulldogs a ganar en +247 (28.8% impl\u00edcito, 27.6% sin la comisi\u00f3n). Los r\u00e9cords dicen que Fresno State Bulldogs est\u00e1 subestimado por un 22.6%. Mis cuentas: 33.4% de probabilidad, +16.0% de valor por unidad. As\u00ed me ha ido en apuestas de B\u00e1squet universitario: 1-2-0, +1.4u, por eso el tama\u00f1o va x1.44. Brindo por esa."
+   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings tiene Fresno State Bulldogs a ganar en +247 (28.8% impl\u00edcito, 27.6% sin la comisi\u00f3n). Los r\u00e9cords dicen que Fresno State Bulldogs est\u00e1 subestimado por un 22.6%. Mis cuentas: 33.4% de probabilidad, +16.0% de valor por unidad. As\u00ed me ha ido en apuestas de B\u00e1squet universitario: 1-2-0, +1.4u, por eso el tama\u00f1o va x1.44. Brindo por esa.",
+   "final": "UC Santa Barbara Gauchos 56, Fresno State Bulldogs 68",
+   "graded_at": "2026-12-23T02:05:31.684429+00:00"
   },
   {
    "event_id": "401874411",
@@ -686,45 +688,45 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.42978,
-   "rec": 0.25843,
-   "dog": 0.03708,
-   "home": 0.06874,
-   "over": -0.03199,
-   "long": -0.13053
+   "move": 0.42974,
+   "rec": 0.30376,
+   "dog": 0.07721,
+   "home": 0.10884,
+   "over": -0.03195,
+   "long": -0.13049
   },
   "segments": {
    "League: NCAAB": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 9.0,
-    "pl": -1.075
+    "risked": 11.0,
+    "pl": 3.865
    },
    "Market: ML": {
-    "n": 5,
-    "w": 1,
+    "n": 6,
+    "w": 2,
     "l": 4,
     "p": 0,
-    "risked": 10.5,
-    "pl": -2.575
+    "risked": 12.5,
+    "pl": 2.365
    },
    "Odds: dog (+200 to +399)": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 9.0,
-    "pl": -1.075
+    "risked": 11.0,
+    "pl": 3.865
    },
    "Signal: record edge": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 9.0,
-    "pl": -1.075
+    "risked": 11.0,
+    "pl": 3.865
    },
    "League: EPL": {
     "n": 1,
@@ -768,6 +770,107 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Apuntes de la mesa: Calificadas 1: 1-0-0, +4.94u. Ahora conf\u00edo m\u00e1s en los r\u00e9cords de los equipos (peso +0.258 -> +0.304). Zona caliente: ventaja por r\u00e9cord (2-3, +3.9u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 4.94,
+      "picks": [
+       {
+        "pick": "Fresno State Bulldogs a ganar",
+        "price": 247,
+        "units": 2.0,
+        "result": "win",
+        "pl": 4.94,
+        "final": "UC Santa Barbara Gauchos 56, Fresno State Bulldogs 68"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2584,
+      "new": 0.3038,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0371,
+      "new": 0.0772,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0687,
+      "new": 0.1088,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": 3.87,
+      "before": 0.921,
+      "after": 1.308
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": 3.87,
+      "before": 0.921,
+      "after": 1.308
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": 3.87,
+      "before": 0.921,
+      "after": 1.308
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": 2.37,
+      "before": 0.833,
+      "after": 1.167
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 3,
+      "pl": 3.87
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -2.50u. Ahora conf\u00edo menos en los r\u00e9cords de los equipos (peso +0.288 -> +0.258). Zona fr\u00eda: apuestas de a ganar (1-4, -2.6u). Le bajo al tama\u00f1o.",
@@ -1046,7 +1149,7 @@
     ]
    }
   ],
-  "graded": 6,
+  "graded": 7,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -1062,28 +1165,28 @@
    {
     "date": "2026-12-22",
     "w": {
-     "move": 0.42978,
-     "rec": 0.25843,
-     "dog": 0.03708,
-     "home": 0.06874,
-     "over": -0.03199,
-     "long": -0.13053
+     "move": 0.42974,
+     "rec": 0.30376,
+     "dog": 0.07721,
+     "home": 0.10884,
+     "over": -0.03195,
+     "long": -0.13049
     }
    }
   ]
  },
- "updated": "2026-12-22T20:46:56.888045+00:00",
+ "updated": "2026-12-23T02:05:31.684429+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 2,
+  "wins": 3,
   "losses": 4,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 0.17,
-  "risked": 12.5,
-  "roi": 0.0136,
-  "win_pct": 0.3333
+  "pending": 3,
+  "units": 5.11,
+  "risked": 14.5,
+  "roi": 0.3524,
+  "win_pct": 0.4286
  }
 }

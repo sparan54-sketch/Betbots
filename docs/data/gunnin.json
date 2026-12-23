@@ -2905,15 +2905,17 @@
    "id": "gunnin-2026-12-22-401921164-ML-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "W-w-well, howdy, partner. HIGH NOON, y'all. One sh-sh-shot a day at +500 or longer, and this here's the one. The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. Mall cop gave me the stink eye again. Paid him no mind. Paid this p-pick plenty. DraftKings done priced North Carolina A&T Aggies ML at +1120 (8.2% implied, 8.0% fair). North Carolina A&T Aggies is undervalued by ~23.8%, standings say. Figure it 10.0% to hit, partner, and +22.5% on every unit. Campfire tally on moonshot (+1001 and up) plays: 4-5-0, +40.4u. Sizin' x1.60. Long odds, short m-memory. The favorite's 92% to win, no-vig."
+   "reasoning": "W-w-well, howdy, partner. HIGH NOON, y'all. One sh-sh-shot a day at +500 or longer, and this here's the one. The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. Mall cop gave me the stink eye again. Paid him no mind. Paid this p-pick plenty. DraftKings done priced North Carolina A&T Aggies ML at +1120 (8.2% implied, 8.0% fair). North Carolina A&T Aggies is undervalued by ~23.8%, standings say. Figure it 10.0% to hit, partner, and +22.5% on every unit. Campfire tally on moonshot (+1001 and up) plays: 4-5-0, +40.4u. Sizin' x1.60. Long odds, short m-memory. The favorite's 92% to win, no-vig.",
+   "final": "North Carolina A&T Aggies 70, Charlotte 49ers 89",
+   "graded_at": "2026-12-23T02:05:31.684429+00:00"
   },
   {
    "event_id": "401892986",
@@ -3100,15 +3102,17 @@
    "id": "gunnin-2026-12-22-401918063-ML-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)",
     "Signal: too obvious"
    ],
-   "reasoning": "Well, bless your heart, sit a sp-spell. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Found Northeastern Huskies ML at +1040 on DraftKings; 8.8% implied, 8.5% with the vig sh-shook out. Records say Northeastern Huskies is undervalued by ~17.5%. I r-reckon 10.6% to cash, +20.9% a unit. Campfire tally on moonshot (+1001 and up) plays: 4-5-0, +40.4u. Sizin' x1.60. Y-yeehaw. No-vig, the favorite's 92% to win."
+   "reasoning": "Well, bless your heart, sit a sp-spell. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Found Northeastern Huskies ML at +1040 on DraftKings; 8.8% implied, 8.5% with the vig sh-shook out. Records say Northeastern Huskies is undervalued by ~17.5%. I r-reckon 10.6% to cash, +20.9% a unit. Campfire tally on moonshot (+1001 and up) plays: 4-5-0, +40.4u. Sizin' x1.60. Y-yeehaw. No-vig, the favorite's 92% to win.",
+   "final": "Northeastern Huskies 57, California Golden Bears 73",
+   "graded_at": "2026-12-23T02:05:31.684429+00:00"
   },
   {
    "event_id": "401892988",
@@ -3189,41 +3193,41 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.05645,
-   "rec": 0.09932,
-   "dog": -0.00715,
-   "home": -0.09272,
+   "move": 0.05637,
+   "rec": 0.08652,
+   "dog": -0.01947,
+   "home": -0.08017,
    "over": 0.0,
-   "long": 0.07575,
-   "due": 0.3571,
-   "hot": 0.26336,
-   "obvious": 0.26785,
+   "long": 0.06324,
+   "due": 0.35696,
+   "hot": 0.26344,
+   "obvious": 0.26361,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 7,
+    "n": 8,
     "w": 1,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 8.5,
-    "pl": 2.5
+    "risked": 9.5,
+    "pl": 1.5
    },
    "League: NCAAB": {
-    "n": 21,
+    "n": 23,
     "w": 5,
-    "l": 16,
+    "l": 18,
     "p": 0,
-    "risked": 33.0,
-    "pl": 24.2
+    "risked": 35.0,
+    "pl": 22.2
    },
    "Market: ML": {
-    "n": 30,
+    "n": 32,
     "w": 6,
-    "l": 24,
+    "l": 26,
     "p": 0,
-    "risked": 50.5,
-    "pl": 18.1
+    "risked": 52.5,
+    "pl": 16.1
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 6,
@@ -3242,12 +3246,12 @@
     "pl": -11.45
    },
    "Signal: too obvious": {
-    "n": 17,
+    "n": 18,
     "w": 4,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 30.0,
-    "pl": 16.2
+    "risked": 31.0,
+    "pl": 15.2
    },
    "League: NHL": {
     "n": 5,
@@ -3290,12 +3294,12 @@
     "pl": -2.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 9,
+    "n": 11,
     "w": 4,
-    "l": 5,
+    "l": 7,
     "p": 0,
-    "risked": 9.0,
-    "pl": 40.4
+    "risked": 11.0,
+    "pl": 38.4
    },
    "League: NBA": {
     "n": 5,
@@ -3331,6 +3335,112 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Campfire notes: Graded 2: 0-2-0, -2.00u. Trusting team records less now (weight +0.099 -> +0.087). Cold spot: Odds: dog (+200 to +399) (4-18, -11.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-7, +38.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "North Carolina A&T Aggies ML",
+        "price": 1120,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "North Carolina A&T Aggies 70, Charlotte 49ers 89"
+       },
+       {
+        "pick": "Northeastern Huskies ML",
+        "price": 1040,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Northeastern Huskies 57, California Golden Bears 73"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0993,
+      "new": 0.0865,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0927,
+      "new": -0.0802,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0757,
+      "new": 0.0632,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0072,
+      "new": -0.0195,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2678,
+      "new": 0.2636,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Play: High Noon (+500 or longer)",
+      "w": 1,
+      "l": 7,
+      "p": 0,
+      "pl": 1.5,
+      "before": 1.215,
+      "after": 1.118
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 18,
+      "pl": -11.45
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 7,
+      "pl": 38.4
+     }
+    ]
+   },
    {
     "date": "2026-12-21",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.107 -> +0.099). Cold spot: Odds: dog (+200 to +399) (4-18, -11.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-5, +40.4u). Leaning in.",
@@ -5024,7 +5134,7 @@
     ]
    }
   ],
-  "graded": 37,
+  "graded": 39,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5130,20 +5240,35 @@
      "obvious": 0.26785,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-22",
+    "w": {
+     "move": 0.05637,
+     "rec": 0.08652,
+     "dog": -0.01947,
+     "home": -0.08017,
+     "over": 0.0,
+     "long": 0.06324,
+     "due": 0.35696,
+     "hot": 0.26344,
+     "obvious": 0.26361,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-22T20:46:56.888045+00:00",
+ "updated": "2026-12-23T02:05:31.684429+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 29,
+  "losses": 31,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 19.45,
-  "risked": 64.5,
-  "roi": 0.3016,
-  "win_pct": 0.2162
+  "pending": 3,
+  "units": 17.45,
+  "risked": 66.5,
+  "roi": 0.2624,
+  "win_pct": 0.2051
  }
 }

@@ -159,6 +159,8 @@
   @keyframes glint { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
   @keyframes wave { from { transform: translateX(-4px); } to { transform: translateX(4px); } }
   @keyframes typing { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+  @keyframes groove { 0%,100% { transform: rotate(-2deg) scaleY(1); } 22% { transform: translateY(-4px) rotate(-.4deg) scaleY(1.008); }
+    50% { transform: rotate(2deg) scaleY(.99); } 72% { transform: translateY(-4px) rotate(.4deg) scaleY(1.008); } }
   @keyframes kick { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
   @keyframes toast { 0%,70%,100% { transform: rotate(0deg); } 80%,90% { transform: rotate(-14deg); } }
   @keyframes rage { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
@@ -1173,8 +1175,9 @@ function kokBot(x, y, s) {
 // standing right behind Joey Chestnut Bot at his shoulder. (x, ground) is where her feet meet the lawn; h is her height.
 function mrsKok(x, ground, h) {
   const w = h * 300 / 900;
+  // she grooves to the music on Joey's beat: a sway from the feet with a little bounce, same 2.6s as his bob
   return `<image href="img/mrs-kok.png" x="${x - w / 2}" y="${ground - h}" width="${w}" height="${h}" preserveAspectRatio="xMidYMax meet"
-    role="img" aria-label="Mrs. Kok Bot: red curly hair, green eyes, a white Mrs. Kok Bot jersey, green shorts and shamrock socks, standing behind Joey Chestnut Bot"/>`;
+    style="animation:groove 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%" role="img" aria-label="Mrs. Kok Bot: red curly hair, green eyes, a white Mrs. Kok Bot jersey, green shorts and shamrock socks, standing behind Joey Chestnut Bot"/>`;
 }
 
 function joeyBot(x, y, s, aria = "Joey Chestnut Bot eating a whole roast hog") {

@@ -1,4 +1,4 @@
-"""Joey Chestnut Bot's alt spreads (from Dec 24, 2026).
+"""Joey Chestnut Bot's alt spreads (from Dec 23, 2026).
 
 His card is five picks: his two alt props (betbots/altprops.py, unchanged: +200 or better) and three alt spreads.
 The three alt spreads come from his own ranking of the day's game plays (moneylines and spreads, best first): each is
@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 from . import altlines
 from .odds import implied, in_range, odds_bucket
 
-FROM = "2026-12-24"
+FROM = "2026-12-23"
 KEY = "alt_spread"
 SLOTS = 3
 MIN_PRICE = 105
@@ -166,7 +166,7 @@ def shadow(p):
     return {**p, **{k: v for k, v in o.items() if k in ("market", "side", "line", "price", "pick")}}
 
 
-STYLE = (" From Dec 24, 2026 his card is five picks: his two alt props at +200 or better, and three alt spreads, each "
+STYLE = (" From Dec 23, 2026 his card is five picks: his two alt props at +200 or better, and three alt spreads, each "
          "the safest alternate spread on one of his top-ranked plays that still pays +105 or better.")
 
 

@@ -67,9 +67,9 @@ class Apply(unittest.TestCase):
         self.assertEqual(len(out), 5)
         self.assertIn("Only 1 alt spread", note)
 
-    def test_not_before_dec_24(self):
+    def test_not_before_dec_23(self):
         card = [r(1), self.prop]
-        self.assertEqual(altspreads.apply(JOEY, self.st, card, card, NOW, "2026-12-23", lookup=lambda x: odds(HEAT)),
+        self.assertEqual(altspreads.apply(JOEY, self.st, card, card, NOW, "2026-12-22", lookup=lambda x: odds(HEAT)),
                          (card, None))
 
     def test_original_line_graded_alongside(self):

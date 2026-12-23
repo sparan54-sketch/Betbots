@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 
 from . import brain as B
 from . import altlines, altprops, bigboys, bo3, cartel, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
+from . import altspreads
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -52,7 +53,7 @@ def save(bot, st, data_dir, now):
         altlines.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
         altprops.tracker(st, now.astimezone(ET).strftime("%Y-%m-%d"))
     st["bot"] = {"slug": bot.slug, "name": bot.name, "nickname": bot.nickname, "tagline": bot.tagline,
-                 "style": bot.style + (altlines.style(st) + altprops.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
+                 "style": bot.style + (altlines.style(st) + altprops.style(st) + altspreads.style(st) if bot.slug == "joey" else ""), "disclaimer": DISCLAIMER}
     # a bot's PROMPT stays private: it drives the bot's picks but is never written to the public data
     if bot.slug == "monkey":
         st["b2b_trend"] = {lg: monkey.b2b_trend(st, lg) for lg in monkey.B2B_LEAGUES}
@@ -192,9 +193,13 @@ def grade(bot, st, now, results=None, others=None):
                 sh = altlines.shadow(p)
                 grade_pick(sh, r["home"], r["away"])
                 p["alt"]["original"].update(result=sh["result"], pl=sh["pl"])
+            if p.get("alt_spread"):     # Joey's alt spreads: the line he moved off, same stake (tracked only)
+                sh = altspreads.shadow(p)
+                grade_pick(sh, r["home"], r["away"])
+                p["alt_spread"]["original"].update(result=sh["result"], pl=sh["pl"])
         elif r["status"] == "void" or now > start + timedelta(days=6 if house else 4):
             p.update(result="void", pl=0.0, final=r.get("detail", "no result"))
-            for k in ("alt", "alt_prop"):
+            for k in ("alt", "alt_prop", "alt_spread"):
                 if p.get(k):
                     p[k]["original"].update(result="void", pl=0.0)
         else:
@@ -205,8 +210,9 @@ def grade(bot, st, now, results=None, others=None):
               "segs": {k: dict(v) for k, v in st["brain"]["segments"].items()}}
     for p in sorted(newly, key=lambda x: x["start"]):
         # an alt pick teaches the brain from its original line: that's the line Joey's model actually rated
-        k = "alt" if p.get("alt") else "alt_prop" if p.get("alt_prop") else None
-        sh = altlines.shadow(p) if k == "alt" else altprops.shadow(p) if k else None
+        k = "alt" if p.get("alt") else "alt_prop" if p.get("alt_prop") else "alt_spread" if p.get("alt_spread") else None
+        sh = altlines.shadow(p) if k == "alt" else altprops.shadow(p) if k == "alt_prop" else \
+            altspreads.shadow(p) if k else None
         B.learn(st["brain"], {**sh, "result": p[k]["original"].get("result"), "pl": p[k]["original"].get("pl") or 0.0,
                               "segments": p[k]["original"]["segments"]} if k else p)
     if newly:
@@ -442,7 +448,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("pick_en", "love", "market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "alt_prop", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
+                  "tag", "public", "faded", "alt", "alt_prop", "alt_spread", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
                   "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
                   "lightest", "big_side", "projection", "b2b"):
             if r.get(k) is not None:
@@ -486,13 +492,20 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
         st["_equalized"] = len(chosen[slug]) > n
         card = BOTS[slug].cut(chosen[slug], n)
         if slug == "joey" and card and not any(g.get("historical") for g in games):
-            # one pick a day is his player prop (the one he thinks is likeliest to hit), on Tuesdays another is the
-            # Taco Tuesday special, then the alt-line trial
-            card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
-            # the alt prop trial: his two best-ranked props moved up to a +200 rung, 10u a day between them
-            card, alt_note = altprops.apply(BOTS[slug], st, card, st.pop("_prop_cands", None), now, label)
-            st["_prop_note"] = " ".join(x for x in (st["_prop_note"], alt_note) if x) or None
-            card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
+            # through Dec 23, 2026: his player prop of the day, the Taco Tuesday special, then the alt props
+            if label >= altspreads.FROM:
+                # from Dec 24, 2026: two alt props (+200 or better) and three alt spreads (+105 or better)
+                lo, hi = BOTS[slug].odds_range
+                cands, pnote = joeyprops.candidates(games, {p["event_id"] for p in st["picks"]}, lo, hi, now)
+                card, alt_note = altprops.apply(BOTS[slug], st, card, cands, now, label)
+                st["_prop_note"] = alt_note or (f"No alt props today: {pnote}." if pnote and not cands else None)
+                card, st["_alt_note"] = altspreads.apply(BOTS[slug], st, card, chosen[slug], now, label)
+            else:
+                card, st["_prop_note"] = joeyprops.apply(BOTS[slug], st, card, games, now, label=label)
+                # the alt prop trial: his two best-ranked props moved up to a +200 rung, 10u a day between them
+                card, alt_note = altprops.apply(BOTS[slug], st, card, st.pop("_prop_cands", None), now, label)
+                st["_prop_note"] = " ".join(x for x in (st["_prop_note"], alt_note) if x) or None
+                card, st["_alt_note"] = altlines.apply(BOTS[slug], st, card, now, label)
             card = altprops.spread_card(card, label)   # 10u a day across his whole card (from Dec 21, 2026)
         if slug == "cartel":
             card = cartel.ten_units(card)       # exactly 10u a day across his card
@@ -615,6 +628,8 @@ def announcement(bot, picks, st):
             (f" [alt +200, from {p['alt']['original']['pick']} {fmt(p['alt']['original']['price'])}]" if p.get("alt") else
              f" [alt prop +200, from {p['alt_prop']['original']['pick']} {fmt(p['alt_prop']['original']['price'])}]"
              if p.get("alt_prop") else
+             f" [alt spread +105, from {p['alt_spread']['original']['pick']} {fmt(p['alt_spread']['original']['price'])}]"
+             if p.get("alt_spread") else
              " [alt line]" if p.get("alt_line") else "")
         lines.append(f"- **{p['pick']} {fmt(p['price'])}**{tag} ({p['book']}) for {p['units']:g}u | {p['league_name']}: "
                      f"{p['matchup']} ({t})\n  > {p['reasoning']}\n  > Line read {read} from {p['source_url']}")

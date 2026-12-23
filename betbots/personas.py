@@ -159,6 +159,12 @@ class Persona:
         return line
 
     def reasoning(self, r, brain, seed):
+        if r.get("alt_spread"):  # Joey's alt spreads: his read on the play, then the move to plus money
+            o = r["alt_spread"]["original"]
+            return r["alt_spread"]["why_original"] + " " + self.say(
+                "alt_spread", random.Random(seed + "altspread"),
+                "Alt spread: off {orig} to {pick} {price} at {book}, the safest alt line that still pays plus money.",
+                orig=f"{o['pick']} {fmt(o['price'])}", pick=r["pick"], price=fmt(r["price"]), book=r["book"])
         if r.get("alt"):         # Joey's alt-line trial: his read on the original line, then the swap
             o = r["alt"]["original"]
             return r["alt"]["why_original"] + " " + self.say(
@@ -217,10 +223,7 @@ class JoeyChestnut(Persona):
     # always 7 picks when the board has them (see select); equal cards can still cut him
     style = ("Market follower. Free to bet anything from -175 to +1000, but his taste keeps him mostly on "
              "favorites and short prices (about -175 to +150). Backs the side the sharp money moved toward, "
-             "stakes by fractional Kelly, and cuts his sizing hard during a drawdown. One pick a day is a player prop: "
-             "the one he thinks is most likely to hit (NBA points, rebounds or assists; NFL passing, rushing or "
-             "receiving yards; NHL shots on goal). Every Tuesday another pick is the Taco Tuesday special: his "
-             "favorite player prop on a Mexican or Spanish-speaking player.")
+             "stakes by fractional Kelly, and cuts his sizing hard during a drawdown.")
     prior = {"move": 0.55, "rec": 0.25, "dog": -0.10, "home": 0.08, "over": 0.0, "long": -0.30}
     min_picks, max_picks, max_per_league = 5, 7, 3
     exclude_leagues = ("NCAAW",)  # Joey's board is unchanged by Kok's women's-hoops specialty
@@ -277,6 +280,11 @@ class JoeyChestnut(Persona):
                  "Prop of the day: I priced {n} player prop sides and this one's the surest.",
                  "Out of {n} player prop sides I looked at, this is the likeliest to hit.",
                  "I went through {n} player prop sides today. This one's the safest bet in the building."],
+        "alt_spread": ["Alt spread: off {orig} to {pick} {price} at {book}, the safest alt line that still pays plus money.",
+                       "We don't lay juice in this family. {orig} becomes {pick} {price} at {book}.",
+                       "Same team, better number: {pick} {price} at {book} in place of {orig}.",
+                       "I like the side, I don't like the price. So it's {pick} {price} at {book}, not {orig}.",
+                       "Moved off {orig} to {pick} {price} ({book}). The closest alt spread at plus money."],
         "alt": ["Alt-line trial: moved off {orig} ({obook}) to {pick} {price} at {book}, the first alt line at +200 or "
                 "better. Same {units}u stake; the original line is tracked alongside.",
                 "Then we sweeten it: off {orig} ({obook}), onto {pick} {price} at {book}, the first alt at +200 or "

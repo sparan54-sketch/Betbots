@@ -79,7 +79,7 @@ def table_fair(p):
     """The no-vig chance the table rates a pick on. Joey's alt-line picks carry the ORIGINAL line's fair chance (his
     trial grades both lines), which would rate a harder line like the easier one. The alt line's own other side isn't
     on the pick, so its fair chance is its own implied chance with the original line's margin taken out."""
-    o = (p.get("alt") or p.get("alt_prop") or {}).get("original")
+    o = (p.get("alt") or p.get("alt_prop") or p.get("alt_spread") or {}).get("original")
     if not o or not o.get("implied") or not o.get("fair"):
         return p["fair"]
     return round(min(0.99, p["implied"] * o["fair"] / o["implied"]), 4)

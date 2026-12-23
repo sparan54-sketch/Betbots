@@ -41,6 +41,16 @@ with a tab for each bot logs every pick, grades it, and keeps a running record a
 **Equal cards:** all six bots always post the same number of picks. Marty's count includes his
 call; when the cards are cut to match, his fallback plays give way first, then his weakest CS2 plays.
 
+**Joey's card from Dec 24, 2026** (`betbots/altspreads.py`): five picks, **two alt props and three alt spreads.**
+The two alt props are unchanged (below: +200 or better, sized from his learning). The other three are alt spreads:
+his top-ranked moneyline and spread plays of the day, each moved to the **safest alternate spread for the same team
+that still pays +105 or better** (the line with the most points, or the fewest given, priced +105 to +150; never the
+play's own line). Totals aren't spreads, so they're passed over for his next-ranked play, as is a play with no
+qualifying alt spread. Prices from The Odds API (`alternate_spreads`, 1 credit a game, at most 6 a day, no reads under
+10 credits left). Fewer than three qualify: his regular picks fill the slots and his post says so. The line he moved
+off is graded alongside at the same stake (tracked, never counted), and his brain learns from that line. His card still
+risks at least 10u a day. The player prop of the day and the Taco Tuesday special ran through Dec 23, 2026.
+
 **Joey's player prop of the day** (from Dec 15, 2026): one of Joey's picks each day is a player prop, the one he
 thinks is most likely to hit. After his card is cut to the equal-cards size, his lowest-ranked pick is replaced by
 the prop with the highest model chance to cash, inside his -175..+1000 range, from a game not already on his card.

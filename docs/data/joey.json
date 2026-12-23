@@ -6077,14 +6077,16 @@
    "id": "joey-2026-12-22-401910171-PROP-over",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.606,
    "segments": [
     "Market: player props",
     "Play: Taco Tuesday",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "The consigliere ran the numbers twice. TACO TUESDAY SPECIAL. Every Tuesday the family saves a seat for one player, and tonight it's Santi Aldama. DraftKings is hangin' Santi Aldama Over 1.5 assists at -165: 62.3% implied, 58.4% once you strip the juice. The family's number: 58.2% to cash, -6.6% per unit in expectation. The books on player props plays: 6-7-0, -3.4u (sizing x0.80). Taco Tuesday special: my favorite prop today on a Mexican or Spanish-speaking player (Santi Aldama, born in Las Palmas De Gas, Spain), out of 11 I priced. Go have a cannoli."
+   "reasoning": "The consigliere ran the numbers twice. TACO TUESDAY SPECIAL. Every Tuesday the family saves a seat for one player, and tonight it's Santi Aldama. DraftKings is hangin' Santi Aldama Over 1.5 assists at -165: 62.3% implied, 58.4% once you strip the juice. The family's number: 58.2% to cash, -6.6% per unit in expectation. The books on player props plays: 6-7-0, -3.4u (sizing x0.80). Taco Tuesday special: my favorite prop today on a Mexican or Spanish-speaking player (Santi Aldama, born in Las Palmas De Gas, Spain), out of 11 I priced. Go have a cannoli.",
+   "final": "Santi Aldama: 3 assists",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401910170",
@@ -6154,7 +6156,9 @@
       "Market: player props",
       "Prop: NBA points",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -5.0
     },
     "why_original": "I got a guy who knows a guy. Stirtz is one of my two favorite props today. This is the main line we climb from. The number at DraftKings: Bennett Stirtz Over 10.5 points -101, 50.2% implied, 47.4% fair. My number: 47.2% to cash, EV -6.1% per unit. Family history on player props plays: 6-7-0, -3.4u (sizing x0.83). The envelope's already sealed.",
     "rank": 1,
@@ -6171,14 +6175,16 @@
    "id": "joey-2026-12-22-401910170-PROP-over-alt-bennettstirtz",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -5.0,
    "segments": [
     "Market: player props",
     "Prop: NBA points",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Pour yourself an espresso and pay attention. I like Stirtz, so we don't take the short price. Up the ladder, two-to-one or better. Bennett Stirtz Over 14.5 points sits at +330 over at FanDuel (23.3% implied, 21.9% once the house cut's gone). My accountant says 21.8% to cash, EV -6.2% per unit. Memory: player props plays are 6-7-0, -3.4u (sizing x0.83). It's not personal. It's business."
+   "reasoning": "Pour yourself an espresso and pay attention. I like Stirtz, so we don't take the short price. Up the ladder, two-to-one or better. Bennett Stirtz Over 14.5 points sits at +330 over at FanDuel (23.3% implied, 21.9% once the house cut's gone). My accountant says 21.8% to cash, EV -6.2% per unit. Memory: player props plays are 6-7-0, -3.4u (sizing x0.83). It's not personal. It's business.",
+   "final": "Bennett Stirtz: 5 points",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401910169",
@@ -6277,6 +6283,371 @@
    "reasoning": "Grab a cannoli and listen. Dybantsa is on my short list today. The family takes the bigger number on him. Look at BetRivers: AJ Dybantsa Over 21.5 points +220. Implied 31.2%, true number 29.5%. We got it 29.3% to hit, which works out to -6.1% on every unit. Family history on player props plays: 6-7-0, -3.4u (sizing x0.83). Make it happen.",
    "final": "AJ Dybantsa: 23 points",
    "graded_at": "2026-12-23T02:52:12.114696+00:00"
+  },
+  {
+   "event_id": "401917589",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-23T23:00Z",
+   "matchup": "Santa Clara Broncos @ Oregon State Beavers",
+   "market": "ML",
+   "side": "home",
+   "team": "Oregon State Beavers",
+   "pick": "Oregon State Beavers ML",
+   "line": null,
+   "open_line": null,
+   "price": -139,
+   "open_price": -144,
+   "implied": 0.5816,
+   "fair": 0.5556,
+   "prob": 0.6163,
+   "ev": 0.0598,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.08148996268514619,
+    "rec": 0.762053331464686,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.964,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917589",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-23-401917589-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Got a call from the old neighborhood about this one. Favorites pay the rent. Longshots pay for regret. DraftKings is hangin' Oregon State Beavers ML at -139: 58.2% implied, 55.6% once you strip the juice. Win-loss books have Oregon State Beavers undervalued by roughly 15.2%. Way I figure it: 61.6% to cash, EV +6.0% a unit. The books on fav (-149 to -101) plays: 29-28-0, -5.9u (sizing x0.96). Nobody leaves the table till it cashes."
+  },
+  {
+   "event_id": "401920576",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-23T23:00Z",
+   "matchup": "Marquette Golden Eagles @ Butler Bulldogs",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Butler Bulldogs",
+   "pick": "Butler Bulldogs +8.5",
+   "line": 8.5,
+   "open_line": 7.5,
+   "price": -118,
+   "open_price": -106,
+   "implied": 0.5413,
+   "fair": 0.5174,
+   "prob": 0.5834,
+   "ev": 0.0779,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.0010912405891597,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.805,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920576",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-23-401920576-SPREAD-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Lean in. The walls got ears. We don't need 'em to win. We need 'em to stay close. Different business. Butler Bulldogs +8.5 sits at -118 over at DraftKings (54.1% implied, 51.7% once the house cut's gone). Came out at +7.5 -106, and it's walked 3.0% away from this side since. The record don't lie: Butler Bulldogs is undervalued by ~20.0%. Bottom line: 58.3% to cash, EV +7.8% per unit. History lesson, SPREAD plays: 23-27-0 for -10.3u. That's why it's x0.81. That's business."
+  },
+  {
+   "event_id": "401910173",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "Charlotte Hornets @ Orlando Magic",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Grayson Allen Over 2.5 assists",
+   "line": 2.5,
+   "open_line": null,
+   "price": -174,
+   "open_price": null,
+   "implied": 0.635,
+   "fair": 0.5936,
+   "prob": 0.5917,
+   "ev": -0.0682,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.753,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:35+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Grayson Allen",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "prop_of_day": true,
+   "prop_pool": 280,
+   "id": "joey-2026-12-23-401910173-PROP-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA assists",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "Listen to me. I don't bet on fireworks. I bet on Allen doing what Allen does. Look at FanDuel: Grayson Allen Over 2.5 assists -174. Implied 63.5%, true number 59.4%. My accountant says 59.2% to cash, EV -6.8% per unit. I keep a little black book. player props plays: 8-9-0, -4.0u. Size x0.75. Out of 280 player prop sides I looked at, this is the likeliest to hit. Keep your mouth shut and your ticket safe."
+  },
+  {
+   "event_id": "401910175",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:30Z",
+   "matchup": "Portland Trail Blazers @ Boston Celtics",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Jrue Holiday Over 19.5 points",
+   "line": 19.5,
+   "open_line": null,
+   "price": 305,
+   "open_price": null,
+   "implied": 0.2469,
+   "fair": 0.2331,
+   "prob": 0.2317,
+   "ev": -0.0616,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.828,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/69f628aec5d6e8c8d01f3ed078188c6e/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/69f628aec5d6e8c8d01f3ed078188c6e/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:36+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Jrue Holiday Over 14.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 14.5,
+     "price": -103,
+     "implied": 0.5074,
+     "fair": 0.4791,
+     "prob": 0.4772,
+     "ev": -0.0596,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/69f628aec5d6e8c8d01f3ed078188c6e/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/69f628aec5d6e8c8d01f3ed078188c6e/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-23T06:28:36+00:00",
+     "books_checked": [
+      "BetRivers (The Odds API)",
+      "DraftKings (The Odds API)",
+      "FanDuel (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Forty years in this business. Listen. Holiday is one of my two favorite props today. This is the main line we climb from. The window at DraftKings says Jrue Holiday Over 14.5 points -103: 50.7% on paper, 47.9% honest. I make it 47.7% to cash, EV -6.0% per unit. Memory: player props plays are 8-9-0, -4.0u (sizing x0.83). Make it happen.",
+    "rank": 1,
+    "stake_why": "alt props +87% ROI over 8 graded: 5u each"
+   },
+   "player": "Jrue Holiday",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-23-401910175-PROP-over-alt-jrueholiday",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "The phone rang early today. Alt prop. Holiday is one of my two favorite props today, so we climb the ladder to plus money. The number at DraftKings: Jrue Holiday Over 19.5 points +305, 24.7% implied, 23.3% fair. The family's number: 23.2% to cash, -6.2% per unit in expectation. The ledger on player props plays reads 8-9-0, -4.0u; sizing x0.83. Go have a cannoli."
+  },
+  {
+   "event_id": "401910173",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "Charlotte Hornets @ Orlando Magic",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Jalen Suggs Over 22.5 points",
+   "line": 22.5,
+   "open_line": null,
+   "price": 260,
+   "open_price": null,
+   "implied": 0.2778,
+   "fair": 0.2622,
+   "prob": 0.2607,
+   "ev": -0.0615,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.828,
+   "book": "MyBookie.ag",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_points_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:36+00:00",
+   "books_checked": [
+    "MyBookie.ag (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Jalen Suggs Over 16.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 16.5,
+     "price": -104,
+     "implied": 0.5098,
+     "fair": 0.4812,
+     "prob": 0.4793,
+     "ev": -0.0599,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-23T06:28:35+00:00",
+     "books_checked": [
+      "DraftKings (The Odds API)",
+      "FanDuel (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Close the blinds. Top of my prop list today: Suggs. Here's where the ladder starts. DraftKings has Jalen Suggs Over 16.5 points -104 (51.0% implied, 48.1% no-vig). We got it 47.9% to hit, which works out to -6.0% on every unit. We been down this road: player props plays are 8-9-0, -4.0u, so we size it x0.83. Arrivederci.",
+    "rank": 2,
+    "stake_why": "alt props +87% ROI over 8 graded: 5u each"
+   },
+   "player": "Jalen Suggs",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-23-401910173-PROP-over-alt-jalensuggs",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Sit down, I'm only sayin' this once. Suggs is on my short list today. The family takes the bigger number on him. MyBookie.ag is dealin' Jalen Suggs Over 22.5 points +260. Implied 27.8%; take the vig out and it's 26.2%. 26.1% it comes through; the expected take is -6.2% per unit. Family history on player props plays: 8-9-0, -4.0u (sizing x0.83). End of discussion."
   }
  ],
  "brain": {
@@ -6426,12 +6797,12 @@
     "pl": -1.611
    },
    "Market: player props": {
-    "n": 15,
-    "w": 7,
-    "l": 8,
+    "n": 17,
+    "w": 8,
+    "l": 9,
     "p": 0,
-    "risked": 43.0,
-    "pl": 0.411
+    "risked": 49.0,
+    "pl": -3.983
    },
    "Prop: NHL shots": {
     "n": 4,
@@ -6442,12 +6813,12 @@
     "pl": -2.429
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 7.0,
-    "pl": -2.244
+    "risked": 8.0,
+    "pl": -1.638
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -6482,12 +6853,12 @@
     "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 36.0,
-    "pl": 2.655
+    "risked": 41.0,
+    "pl": -2.345
    },
    "Prop: NFL rushing yards": {
     "n": 2,
@@ -6498,15 +6869,102 @@
     "pl": -0.413
    },
    "Prop: NBA points": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 10.0,
+    "pl": -0.192
+   },
+   "Play: Taco Tuesday": {
     "n": 1,
     "w": 1,
     "l": 0,
     "p": 0,
-    "risked": 5.0,
-    "pl": 4.808
+    "risked": 1.0,
+    "pl": 0.606
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Note to the family: Graded 2: 1-1-0, -4.39u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -4.39,
+      "picks": [
+       {
+        "pick": "Santi Aldama Over 1.5 assists",
+        "price": -165,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.61,
+        "final": "Santi Aldama: 3 assists"
+       },
+       {
+        "pick": "Bennett Stirtz Over 14.5 points",
+        "price": 330,
+        "units": 5.0,
+        "result": "loss",
+        "pl": -5.0,
+        "final": "Bennett Stirtz: 5 points"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.19,
+      "before": 1.419,
+      "after": 0.986
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 8,
+      "l": 9,
+      "p": 0,
+      "pl": -3.98,
+      "before": 1.012,
+      "after": 0.901
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Taco Tuesday",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.61,
+      "before": 1.0,
+      "after": 1.077
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 4,
+      "l": 4,
+      "p": 0,
+      "pl": -1.64,
+      "before": 0.828,
+      "after": 0.877
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Note to the family: Graded 2: 1-1-0, +10.00u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Prop odds: fav (-149 to -101) (4-4, +2.7u). Leaning in.",
@@ -9637,20 +10095,31 @@
      "over": -0.00781,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-23",
+    "w": {
+     "move": 0.16964,
+     "rec": 0.42942,
+     "dog": -0.23081,
+     "home": 0.04871,
+     "over": -0.00781,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-23T02:52:12.114696+00:00",
+ "updated": "2026-12-23T06:28:19.144347+00:00",
  "summary": {
-  "wins": 10,
-  "losses": 8,
+  "wins": 11,
+  "losses": 9,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": 38.98,
-  "risked": 51.5,
-  "roi": 0.7569,
-  "win_pct": 0.5556
+  "pending": 5,
+  "units": 34.58,
+  "risked": 57.5,
+  "roi": 0.6014,
+  "win_pct": 0.55
  },
  "preseason": [
   {
@@ -10253,18 +10722,18 @@
   "target": 20,
   "skipped": [],
   "started": "2026-12-19",
-  "graded": 7,
+  "graded": 8,
   "alt": {
    "w": 4,
-   "l": 3,
+   "l": 4,
    "p": 0,
-   "units": 39.75
+   "units": 34.75
   },
   "original": {
    "w": 4,
-   "l": 3,
+   "l": 4,
    "p": 0,
-   "units": 3.655
+   "units": -1.345
   },
   "series": [
    {
@@ -10308,8 +10777,14 @@
     "date": "2026-12-22",
     "alt": 39.75,
     "original": 3.655
+   },
+   {
+    "id": "joey-2026-12-22-401910170-PROP-over-alt-bennettstirtz",
+    "date": "2026-12-22",
+    "alt": 34.75,
+    "original": -1.345
    }
   ],
-  "pending": 1
+  "pending": 2
  }
 }

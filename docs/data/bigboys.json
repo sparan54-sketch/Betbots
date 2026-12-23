@@ -2759,15 +2759,17 @@
    "id": "bigboys-2026-12-22-401892983-PROP-over",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Russian hockey",
     "Prop: NHL shots",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Stomp the ring, throw the salt. From Maikop, Russia to my card. Russian hockey players don't get pushed off the puck, they get pushed onto my card. Kucherov weighs in at 172 pounds. FanDuel weighs Nikita Kucherov Over 3.5 shots in at -104: 51.0% implied, 47.9% after the juice cut. My number: 47.4% to cash, EV -7.0% per unit. Our fav (-149 to -101) bouts: 6-16-0, -11.3u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Nikita Kucherov is listed at 172 lbs on the Tampa Bay Lightning roster (ESPN). Russian hockey: born in Maikop, Russia (ESPN roster)."
+   "reasoning": "Stomp the ring, throw the salt. From Maikop, Russia to my card. Russian hockey players don't get pushed off the puck, they get pushed onto my card. Kucherov weighs in at 172 pounds. FanDuel weighs Nikita Kucherov Over 3.5 shots in at -104: 51.0% implied, 47.9% after the juice cut. My number: 47.4% to cash, EV -7.0% per unit. Our fav (-149 to -101) bouts: 6-16-0, -11.3u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. We like big boys. Weigh-in: Nikita Kucherov is listed at 172 lbs on the Tampa Bay Lightning roster (ESPN). Russian hockey: born in Maikop, Russia (ESPN roster).",
+   "final": "Nikita Kucherov: 3 shots",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401910169",
@@ -2905,15 +2907,17 @@
    "id": "bigboys-2026-12-22-401892992-PROP-over",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.714,
    "segments": [
     "Play: Heaviest player",
     "Prop: NHL shots",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Tachiai! Here's the charge. 205 pounds of Toffoli. Heaviest priced player in the building. My scale goes to 400 and I've never once worried about it. FanDuel is posting Tyler Toffoli Over 1.5 shots -140; 58.3% implied, 54.8% without the water weight. Weigh-in result: 57.6% to cash, -1.3% a unit. Memory: fav (-149 to -101) plays are 6-16-0, -11.3u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Out of the ring, into the money. Weigh-in: Tyler Toffoli is listed at 205 lbs on the San Jose Sharks roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Tachiai! Here's the charge. 205 pounds of Toffoli. Heaviest priced player in the building. My scale goes to 400 and I've never once worried about it. FanDuel is posting Tyler Toffoli Over 1.5 shots -140; 58.3% implied, 54.8% without the water weight. Weigh-in result: 57.6% to cash, -1.3% a unit. Memory: fav (-149 to -101) plays are 6-16-0, -11.3u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Out of the ring, into the money. Weigh-in: Tyler Toffoli is listed at 205 lbs on the San Jose Sharks roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Tyler Toffoli: 2 shots",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401892991",
@@ -2977,15 +2981,17 @@
    "id": "bigboys-2026-12-22-401892991-PROP-over",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.98,
    "segments": [
     "Play: Lightest on team",
     "Prop: NHL shots",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Heavy news from the weigh-in. My one small boy of the day: Hughes at 180 pounds. Somebody has to carry the chanko. FanDuel has Quinn Hughes Over 2.5 shots -102 (50.5% implied, 47.3% no-vig). 50.1% to win the bout, EV -0.7% per unit. Our fav (-149 to -101) bouts: 6-16-0, -11.3u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Quinn Hughes is listed at 180 lbs on the Minnesota Wild roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Heavy news from the weigh-in. My one small boy of the day: Hughes at 180 pounds. Somebody has to carry the chanko. FanDuel has Quinn Hughes Over 2.5 shots -102 (50.5% implied, 47.3% no-vig). 50.1% to win the bout, EV -0.7% per unit. Our fav (-149 to -101) bouts: 6-16-0, -11.3u. Sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Throw the salt for luck. Weigh-in: Quinn Hughes is listed at 180 lbs on the Minnesota Wild roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Quinn Hughes: 3 shots",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401910170",
@@ -3043,6 +3049,366 @@
    "id": "bigboys-2026-12-22-401910170-SPREAD-home",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": "loss",
+   "pl": -1.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Aday Mara (262 lbs) outweighs Jalen Duren (250 lbs). A small man can have a big game. A big man IS a big game. DraftKings weighs Oklahoma City Thunder -2.5 in at -109: 52.1% implied, 49.8% after the juice cut. Opened +2.5 -108; market has shifted 14.0% toward this side. My number: 51.1% to cash, EV -2.0% per unit. Record in Big side plays: 1-2-0, -1.6u, so it's x0.89. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Aday Mara (262 lbs) vs Jalen Duren (250 lbs), heaviest on each roster (ESPN).",
+   "final": "Detroit Pistons 127, Oklahoma City Thunder 117",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
+  },
+  {
+   "event_id": "401910178",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:30Z",
+   "matchup": "Utah Jazz @ New York Knicks",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Josh Hart Over 9.5 points",
+   "line": 9.5,
+   "open_line": null,
+   "price": -110,
+   "open_price": null,
+   "implied": 0.5238,
+   "fair": 0.4938,
+   "prob": 0.5374,
+   "ev": 0.026,
+   "units": 1.0,
+   "signal": "Philly grad",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 1.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/f1da6293477b9faa2c3a31ffa5fbf3f4/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/f1da6293477b9faa2c3a31ffa5fbf3f4/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:34+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "philly grad",
+   "player": "Josh Hart",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "bigboy": true,
+   "weight": 215.0,
+   "player_team": "New York Knicks",
+   "school": "Villanova",
+   "heaviest": false,
+   "lightest": false,
+   "id": "bigboys-2026-12-23-401910178-PROP-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Philly grad",
+    "Prop: NBA points",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Big bodies, big bets. Let's eat. Philly-made big man: Josh Hart went to Villanova. City of Brotherly Love, city of brotherly props. 215 pounds of Hart. Big enough. You can't teach size. You can only bet on it. DraftKings has Josh Hart Over 9.5 points -110 (52.4% implied, 49.4% no-vig). Scale says 53.7% to hit and +2.6% per unit. Our fav (-149 to -101) bouts: 8-17-0, -10.6u. Sizing x0.35. The bigger they are, the bigger the payout. Weigh-in: Josh Hart is listed at 215 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster)."
+  },
+  {
+   "event_id": "401910173",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "Charlotte Hornets @ Orlando Magic",
+   "market": "PROP",
+   "side": "yes",
+   "team": null,
+   "pick": "Grayson Allen first basket",
+   "line": null,
+   "open_line": null,
+   "price": 1000,
+   "open_price": null,
+   "implied": 0.0909,
+   "fair": 0.079,
+   "prob": 0.0697,
+   "ev": -0.2335,
+   "units": 1.0,
+   "signal": "first basket",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/338167cb668384462a7a143b13009b8f/odds?regions=us&markets=player_first_basket&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:35+00:00",
+   "books_checked": [
+    "FanDuel (The Odds API)",
+    "DraftKings (The Odds API)",
+    "BetMGM (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "first basket",
+   "player": "Grayson Allen",
+   "prop": {
+    "market": "player_first_basket",
+    "first_basket": true,
+    "label": "first basket",
+    "listed": 10,
+    "board_total": 1.15
+   },
+   "bigboy": true,
+   "weight": 198.0,
+   "player_team": "Charlotte Hornets",
+   "id": "bigboys-2026-12-23-401910173-PROP-yes",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: First basket",
+    "Prop: NBA first basket",
+    "Prop side: Under",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "The ring creaks when this one walks in. Somebody has to score first tonight. Bet on the one who takes up the most room: Allen. Allen weighs in at 198 pounds. Some people count calories. We count pounds of advantage. Grayson Allen first basket tips the scale at +1000 on FanDuel (9.1% implied, 7.9% lean). 7.0% to win the bout, EV -23.4% per unit. Memory: Under plays are 3-19-0, -16.8u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Push. Shove. Cash. Weigh-in: Grayson Allen is listed at 198 lbs on the Charlotte Hornets roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 115%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+  },
+  {
+   "event_id": "401910182",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T01:00Z",
+   "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Zion Williamson Over 21.5 points",
+   "line": 21.5,
+   "open_line": null,
+   "price": -121,
+   "open_price": null,
+   "implied": 0.5475,
+   "fair": 0.5089,
+   "prob": 0.5428,
+   "ev": -0.0086,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.98,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/2e586aeb4e336bdecc29a43d15e1d1e4/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/2e586aeb4e336bdecc29a43d15e1d1e4/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:34+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "heaviest",
+   "player": "Zion Williamson",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "bigboy": true,
+   "weight": 284.0,
+   "player_team": "New Orleans Pelicans",
+   "heaviest": true,
+   "lightest": false,
+   "id": "bigboys-2026-12-23-401910182-PROP-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NBA points",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Heavy news from the weigh-in. 284 pounds of Williamson. Heaviest priced player in the building. The bigger they are, the more they eat. The more they eat, the more they cash. That's the cycle. BetRivers weighs Zion Williamson Over 21.5 points in at -121: 54.8% implied, 50.9% after the juice cut. Weigh-in result: 54.3% to cash, -0.9% a unit. Record in fav (-149 to -101) plays: 8-17-0, -10.6u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. See you at the weigh-in. Weigh-in: Zion Williamson is listed at 284 lbs on the New Orleans Pelicans roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401910178",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:30Z",
+   "matchup": "Utah Jazz @ New York Knicks",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Jalen Brunson Over 26.5 points",
+   "line": 26.5,
+   "open_line": null,
+   "price": -119,
+   "open_price": null,
+   "implied": 0.5434,
+   "fair": 0.5125,
+   "prob": 0.5559,
+   "ev": 0.0231,
+   "units": 1.0,
+   "signal": "lightest on his team",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 1.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/f1da6293477b9faa2c3a31ffa5fbf3f4/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/f1da6293477b9faa2c3a31ffa5fbf3f4/odds?regions=us&markets=player_points%2Cplayer_rebounds%2Cplayer_assists&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-23T06:28:34+00:00",
+   "books_checked": [
+    "BetRivers (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lightest",
+   "player": "Jalen Brunson",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "bigboy": true,
+   "weight": 190.0,
+   "player_team": "New York Knicks",
+   "school": "Villanova",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2026-12-23-401910178-PROP-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Lightest on team",
+    "Prop: NBA points",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "The scale just groaned. Good sign. My one small boy of the day: Brunson at 190 pounds. Somebody has to carry the chanko. My scale goes to 400 and I've never once worried about it. On DraftKings's scale: Jalen Brunson Over 26.5 points -119, 54.3% implied, 51.2% fair. I put it at 55.6%, which is +2.3% per unit. Our fav (-149 to -101) bouts: 8-17-0, -10.6u. Sizing x0.35. Throw the salt for luck. Weigh-in: Jalen Brunson is listed at 190 lbs on the New York Knicks roster (ESPN), the lightest player on his team with a prop posted in this game."
+  },
+  {
+   "event_id": "401910175",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:30Z",
+   "matchup": "Portland Trail Blazers @ Boston Celtics",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Portland Trail Blazers",
+   "pick": "Portland Trail Blazers +9.5",
+   "line": 9.5,
+   "open_line": 9.5,
+   "price": -106,
+   "open_price": -105,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5112,
+   "ev": -0.0066,
+   "units": 1.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.02170226482658022,
+    "rec": 0.419618411312912,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 0.9,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.585,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910175",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500",
+   "read_at": "2026-12-23T06:28:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Donovan Clingan",
+    "weight": 280.0,
+    "vs": "Amari Williams",
+    "vs_weight": 262.0
+   },
+   "id": "bigboys-2026-12-23-401910175-SPREAD-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -3051,7 +3417,7 @@
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Aday Mara (262 lbs) outweighs Jalen Duren (250 lbs). A small man can have a big game. A big man IS a big game. DraftKings weighs Oklahoma City Thunder -2.5 in at -109: 52.1% implied, 49.8% after the juice cut. Opened +2.5 -108; market has shifted 14.0% toward this side. My number: 51.1% to cash, EV -2.0% per unit. Record in Big side plays: 1-2-0, -1.6u, so it's x0.89. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Aday Mara (262 lbs) vs Jalen Duren (250 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Tachiai! Here's the charge. Not enough props today, so I take the big side: Donovan Clingan (280 lbs) outweighs Amari Williams (262 lbs). DraftKings is posting Portland Trail Blazers +9.5 -106; 51.5% implied, 49.1% without the water weight. Records say Portland Trail Blazers is undervalued by ~8.4%. Scale says 51.1% to hit and -0.7% per unit. Memory: Big side plays are 1-3-0, -2.6u (sizing x0.58). Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Donovan Clingan (280 lbs) vs Amari Williams (262 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -3067,56 +3433,56 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.05395,
-   "rec": 0.04739,
-   "dog": -0.09762,
-   "home": -0.02799,
-   "over": 0.11766,
-   "long": -0.04919,
-   "heavy": 0.01762,
-   "philly": 0.05498,
-   "russian": -0.1349
+   "move": 0.01107,
+   "rec": 0.0498,
+   "dog": -0.09714,
+   "home": -0.05849,
+   "over": 0.14465,
+   "long": -0.04895,
+   "heavy": 0.00196,
+   "philly": 0.05518,
+   "russian": -0.16212
   },
   "segments": {
    "Play: Russian hockey": {
-    "n": 7,
+    "n": 8,
     "w": 0,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 7.0,
-    "pl": -7.0
+    "risked": 8.0,
+    "pl": -8.0
    },
    "Prop: NHL shots": {
-    "n": 14,
-    "w": 2,
-    "l": 12,
+    "n": 17,
+    "w": 4,
+    "l": 13,
     "p": 0,
-    "risked": 14.5,
-    "pl": -10.872
+    "risked": 17.5,
+    "pl": -10.178
    },
    "Prop side: Over": {
+    "n": 15,
+    "w": 5,
+    "l": 10,
+    "p": 0,
+    "risked": 15.5,
+    "pl": -6.294
+   },
+   "Prop odds: fav (-149 to -101)": {
+    "n": 25,
+    "w": 8,
+    "l": 17,
+    "p": 0,
+    "risked": 25.5,
+    "pl": -10.573
+   },
+   "Play: Heaviest player": {
     "n": 12,
     "w": 3,
     "l": 9,
     "p": 0,
-    "risked": 12.5,
-    "pl": -6.988
-   },
-   "Prop odds: fav (-149 to -101)": {
-    "n": 22,
-    "w": 6,
-    "l": 16,
-    "p": 0,
-    "risked": 22.5,
-    "pl": -11.267
-   },
-   "Play: Heaviest player": {
-    "n": 11,
-    "w": 2,
-    "l": 9,
-    "p": 0,
-    "risked": 12.0,
-    "pl": -8.372
+    "risked": 13.0,
+    "pl": -7.658
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -3191,12 +3557,12 @@
     "pl": -0.123
    },
    "Play: Big side": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.623
+    "risked": 4.5,
+    "pl": -2.623
    },
    "League: NHL": {
     "n": 2,
@@ -3215,20 +3581,20 @@
     "pl": -2.5
    },
    "Odds: fav (-149 to -101)": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.623
+    "risked": 4.5,
+    "pl": -2.623
    },
    "Play: Lightest on team": {
-    "n": 5,
-    "w": 3,
+    "n": 6,
+    "w": 4,
     "l": 2,
     "p": 0,
-    "risked": 5.0,
-    "pl": 0.728
+    "risked": 6.0,
+    "pl": 1.708
    },
    "Prop: NFL receiving yards": {
     "n": 4,
@@ -3247,23 +3613,188 @@
     "pl": -5.5
    },
    "League: NBA": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.877
+    "risked": 2.0,
+    "pl": -0.123
    },
    "Market: SPREAD": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.877
+    "risked": 2.0,
+    "pl": -0.123
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Dojo notes: Graded 4: 2-2-0, -0.31u. Trusting line movement less now (weight +0.054 -> +0.011). Cold spot: Prop side: Under (3-19, -16.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.31,
+      "picks": [
+       {
+        "pick": "Nikita Kucherov Over 3.5 shots",
+        "price": -104,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Nikita Kucherov: 3 shots"
+       },
+       {
+        "pick": "Tyler Toffoli Over 1.5 shots",
+        "price": -140,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.71,
+        "final": "Tyler Toffoli: 2 shots"
+       },
+       {
+        "pick": "Quinn Hughes Over 2.5 shots",
+        "price": -102,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.98,
+        "final": "Quinn Hughes: 3 shots"
+       },
+       {
+        "pick": "Oklahoma City Thunder -2.5",
+        "price": -109,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Detroit Pistons 127, Oklahoma City Thunder 117"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0539,
+      "new": 0.0111,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.028,
+      "new": -0.0585,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "russian",
+      "name": "Russian hockey players",
+      "old": -0.1349,
+      "new": -0.1621,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1177,
+      "new": 0.1447,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0176,
+      "new": 0.002,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0474,
+      "new": 0.0498,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.12,
+      "before": 1.114,
+      "after": 0.986
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.12,
+      "before": 1.114,
+      "after": 0.986
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 4,
+      "l": 2,
+      "p": 0,
+      "pl": 1.71,
+      "before": 1.071,
+      "after": 1.164
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.62,
+      "before": 0.846,
+      "after": 0.775
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Big side",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.62,
+      "before": 0.846,
+      "after": 0.775
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 19,
+      "pl": -16.78
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting longshots less now (weight -0.045 -> -0.049). Cold spot: Prop side: Under (3-19, -16.8u). Sizing it down.",
@@ -5099,7 +5630,7 @@
     ]
    }
   ],
-  "graded": 37,
+  "graded": 41,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5212,6 +5743,20 @@
      "philly": 0.05498,
      "russian": -0.1349
     }
+   },
+   {
+    "date": "2026-12-23",
+    "w": {
+     "move": 0.01107,
+     "rec": 0.0498,
+     "dog": -0.09714,
+     "home": -0.05849,
+     "over": 0.14465,
+     "long": -0.04895,
+     "heavy": 0.00196,
+     "philly": 0.05518,
+     "russian": -0.16212
+    }
    }
   ]
  },
@@ -5230,20 +5775,23 @@
   ],
   "2026-12-22": [
    "No Philly-college grad pick today: none plays in today's NBA or NFL games."
+  ],
+  "2026-12-23": [
+   "No Russian hockey player pick today: none plays in today's NHL games."
   ]
  },
- "updated": "2026-12-23T02:52:12.114696+00:00",
+ "updated": "2026-12-23T06:28:19.144347+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 3,
-  "losses": 13,
+  "wins": 5,
+  "losses": 15,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -10.3,
-  "risked": 16.0,
-  "roi": -0.6438,
-  "win_pct": 0.1875
+  "pending": 5,
+  "units": -10.6,
+  "risked": 20.0,
+  "roi": -0.53,
+  "win_pct": 0.25
  },
  "record_start": "2026-12-19"
 }

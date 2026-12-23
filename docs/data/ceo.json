@@ -5756,6 +5756,731 @@
    "reasoning": "Sit down. Phones on the table. From Monkey's card: Kalshi has Furman Paladins ML +280. Every bot ranked all 24 picks on the table with its own model after the debate: Big Boys #2, Monkey #3, Joey #6, Gunnin' #6, El Chapo #9, Kok #10, Chode #15. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 7 back it. Pushed for it: Big Boys, Monkey. On board: Joey, Kok, Gunnin', El Chapo. Hesitant: Chode. Votes to cut it: Kok (rounds 7, 8); El Chapo (round 8). Never enough to knock it off in 8 rounds. Back to work.",
    "final": "Furman Paladins 57, Wake Forest Demon Deacons 75",
    "graded_at": "2026-12-22T20:46:56.888045+00:00"
+  },
+  {
+   "event_id": "401920577",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-24T01:00Z",
+   "matchup": "St. John's Red Storm @ Seton Hall Pirates",
+   "market": "ML",
+   "side": "home",
+   "team": "Seton Hall Pirates",
+   "pick": "Seton Hall Pirates ML",
+   "line": null,
+   "open_line": null,
+   "price": 271,
+   "open_price": 231,
+   "implied": 0.2695,
+   "fair": 0.2587,
+   "prob": 0.3151,
+   "ev": 0.1692,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.30907197051755875,
+    "rec": 1.8984547569111367,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.507,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920577",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "id": "ceo-2026-12-23-1-401920577-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:36.320191+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 9,
+    "votes": {
+     "joey": 5,
+     "kok": 3,
+     "chode": 17,
+     "gunnin": 6,
+     "bigboys": 6,
+     "monkey": 12,
+     "cartel": 3
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 25,
+    "total": 52,
+    "agree": 4,
+    "seats": 7,
+    "table_kelly": 0.0173,
+    "debate": {
+     "joey": {
+      "rank": 5,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.2988,
+      "ev": 0.1086,
+      "opening": 0.3176,
+      "backs": true,
+      "why": "opened at 31.8%, came down to 29.9% after hearing the table vs the market's 27.0%, EV +10.9%; likes the records; not his kind of bet; his ML bets are 8-5, +1.7u"
+     },
+     "kok": {
+      "rank": 3,
+      "of": 25,
+      "stance": "pushed for it",
+      "prob": 0.316,
+      "ev": 0.1723,
+      "opening": 0.3154,
+      "backs": true,
+      "why": "opened at 31.5%, came up to 31.6% after hearing the table vs the market's 27.0%, EV +17.2%; likes the records; right in his wheelhouse; his ML bets are 16-30, -13.8u"
+     },
+     "chode": {
+      "rank": 17,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2539,
+      "ev": -0.0578,
+      "opening": 0.2417,
+      "backs": false,
+      "why": "opened at 24.2%, came up to 25.4% after hearing the table vs the market's 27.0%, EV -5.8%; likes home court/ice; his NCAAB bets are 4-10, -8.8u"
+     },
+     "gunnin": {
+      "rank": 6,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.2735,
+      "ev": 0.0147,
+      "opening": 0.2653,
+      "backs": true,
+      "why": "opened at 26.5%, came up to 27.4% after hearing the table vs the market's 27.0%, EV +1.5%; likes the records; his NCAAB bets are 5-19, +21.2u; talked around by Kok"
+     },
+     "bigboys": {
+      "rank": 6,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2694,
+      "ev": -0.0006,
+      "opening": 0.2467,
+      "backs": false,
+      "why": "opened at 24.7%, came up to 26.9% after hearing the table vs the market's 27.0%, EV -0.1%; marks it down for the underdog price"
+     },
+     "monkey": {
+      "rank": 12,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2511,
+      "ev": -0.0685,
+      "opening": 0.2263,
+      "backs": false,
+      "why": "opened at 22.6%, came up to 25.1% after hearing the table vs the market's 27.0%, EV -6.9%; marks it down for home court/ice; his dog (+200 to +399) bets are 2-7, -5.2u"
+     },
+     "cartel": {
+      "rank": 3,
+      "of": 25,
+      "stance": "pushed for it",
+      "prob": 0.3128,
+      "ev": 0.1605,
+      "opening": 0.3151,
+      "backs": true,
+      "why": "opened at 31.5%, came down to 31.3% after hearing the table vs the market's 27.0%, EV +16.1%; likes the records; his dog (+200 to +399) bets are 2-3, +3.9u; it's his own pick"
+     }
+    },
+    "cut_votes": {
+     "chode": 4
+    },
+    "cut_log": [
+     [
+      6,
+      "chode"
+     ],
+     [
+      7,
+      "chode"
+     ],
+     [
+      8,
+      "chode"
+     ],
+     [
+      9,
+      "chode"
+     ]
+    ]
+   },
+   "reasoning": "Okay, team. Let's align. From El Chapo's card: DraftKings has Seton Hall Pirates ML +271. Every bot ranked all 25 picks on the table with its own model after the debate: Kok #3, El Chapo #3, Joey #5, Gunnin' #6, Big Boys #6, Monkey #12, Chode #17. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Kok, El Chapo. On board: Joey, Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Chode (rounds 6, 7, 8, 9). Never enough to knock it off in 9 rounds. Let's execute."
+  },
+  {
+   "event_id": "401910174",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "Cleveland Cavaliers @ Washington Wizards",
+   "market": "ML",
+   "side": "home",
+   "team": "Washington Wizards",
+   "pick": "Washington Wizards ML",
+   "line": null,
+   "open_line": null,
+   "price": 258,
+   "open_price": 258,
+   "implied": 0.2793,
+   "fair": 0.2684,
+   "prob": 0.3251,
+   "ev": 0.1639,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.2898298408169306,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.094,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910174",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500",
+   "read_at": "2026-12-23T06:28:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "love": "NBA",
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "id": "ceo-2026-12-23-2-401910174-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:36.320191+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 9,
+    "votes": {
+     "joey": 6,
+     "kok": 7,
+     "chode": 8,
+     "gunnin": 9,
+     "bigboys": 10,
+     "monkey": 14,
+     "cartel": 2
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 25,
+    "total": 56,
+    "agree": 4,
+    "seats": 7,
+    "table_kelly": 0.0158,
+    "debate": {
+     "joey": {
+      "rank": 6,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.3063,
+      "ev": 0.0965,
+      "opening": 0.321,
+      "backs": true,
+      "why": "opened at 32.1%, came down to 30.6% after hearing the table vs the market's 27.9%, EV +9.7%; likes the records; not his kind of bet"
+     },
+     "kok": {
+      "rank": 7,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.3108,
+      "ev": 0.1126,
+      "opening": 0.3103,
+      "backs": true,
+      "why": "opened at 31.0%, came up to 31.1% after hearing the table vs the market's 27.9%, EV +11.3%; likes the records; right in his wheelhouse; his ML bets are 16-30, -13.8u"
+     },
+     "chode": {
+      "rank": 8,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.2815,
+      "ev": 0.0076,
+      "opening": 0.274,
+      "backs": true,
+      "why": "opened at 27.4%, came up to 28.1% after hearing the table vs the market's 27.9%, EV +0.8%; likes home court/ice; talked around by El Chapo"
+     },
+     "gunnin": {
+      "rank": 9,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2781,
+      "ev": -0.0043,
+      "opening": 0.2691,
+      "backs": false,
+      "why": "opened at 26.9%, came up to 27.8% after hearing the table vs the market's 27.9%, EV -0.4%; likes the records; his dog (+200 to +399) bets are 4-19, -13.4u"
+     },
+     "bigboys": {
+      "rank": 10,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2763,
+      "ev": -0.0109,
+      "opening": 0.2513,
+      "backs": false,
+      "why": "opened at 25.1%, came up to 27.6% after hearing the table vs the market's 27.9%, EV -1.1%; marks it down for the underdog price"
+     },
+     "monkey": {
+      "rank": 14,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2597,
+      "ev": -0.0702,
+      "opening": 0.2348,
+      "backs": false,
+      "why": "opened at 23.5%, came up to 26.0% after hearing the table vs the market's 27.9%, EV -7.0%; marks it down for home court/ice; his dog (+200 to +399) bets are 2-7, -5.2u"
+     },
+     "cartel": {
+      "rank": 2,
+      "of": 25,
+      "stance": "pushed for it",
+      "prob": 0.3224,
+      "ev": 0.1541,
+      "opening": 0.3251,
+      "backs": true,
+      "why": "opened at 32.5%, came down to 32.2% after hearing the table vs the market's 27.9%, EV +15.4%; likes the records; right in his wheelhouse; it's his own pick"
+     }
+    },
+    "cut_votes": {
+     "joey": 1,
+     "kok": 2,
+     "monkey": 1
+    },
+    "cut_log": [
+     [
+      8,
+      "kok"
+     ],
+     [
+      9,
+      "joey"
+     ],
+     [
+      9,
+      "kok"
+     ],
+     [
+      9,
+      "monkey"
+     ]
+    ]
+   },
+   "reasoning": "Nobody leaves this room until four are left. From El Chapo's card: DraftKings has Washington Wizards ML +258. Every bot ranked all 25 picks on the table with its own model after the debate: El Chapo #2, Joey #6, Kok #7, Chode #8, Gunnin' #9, Big Boys #10, Monkey #14. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: El Chapo. On board: Joey, Kok, Chode. Hesitant: Gunnin', Big Boys, Monkey. Votes to cut it: Kok (rounds 8, 9); Joey (round 9); Monkey (round 9). Never enough to knock it off in 9 rounds. Minutes are filed."
+  },
+  {
+   "event_id": "401920576",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-23T23:00Z",
+   "matchup": "Marquette Golden Eagles @ Butler Bulldogs",
+   "market": "ML",
+   "side": "home",
+   "team": "Butler Bulldogs",
+   "pick": "Butler Bulldogs ML",
+   "line": null,
+   "open_line": null,
+   "price": 268,
+   "open_price": 213,
+   "implied": 0.2717,
+   "fair": 0.2608,
+   "prob": 0.3118,
+   "ev": 0.1476,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.45422389258731266,
+    "rec": 1.6684854009819328,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.507,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920576",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "id": "ceo-2026-12-23-3-401920576-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:36.320191+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 9,
+    "votes": {
+     "joey": 7,
+     "kok": 2,
+     "chode": 20,
+     "gunnin": 8,
+     "bigboys": 9,
+     "monkey": 13,
+     "cartel": 4
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 25,
+    "total": 63,
+    "agree": 3,
+    "seats": 7,
+    "table_kelly": 0.0134,
+    "debate": {
+     "joey": {
+      "rank": 7,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.298,
+      "ev": 0.0966,
+      "opening": 0.3167,
+      "backs": true,
+      "why": "opened at 31.7%, came down to 29.8% after hearing the table vs the market's 27.2%, EV +9.7%; likes the records; not his kind of bet; his ML bets are 8-5, +1.7u"
+     },
+     "kok": {
+      "rank": 2,
+      "of": 25,
+      "stance": "pushed for it",
+      "prob": 0.3193,
+      "ev": 0.1751,
+      "opening": 0.3185,
+      "backs": true,
+      "why": "opened at 31.9%, came up to 31.9% after hearing the table vs the market's 27.2%, EV +17.5%; likes the records; right in his wheelhouse; his ML bets are 16-30, -13.8u"
+     },
+     "chode": {
+      "rank": 20,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2499,
+      "ev": -0.0804,
+      "opening": 0.2366,
+      "backs": false,
+      "why": "opened at 23.7%, came up to 25.0% after hearing the table vs the market's 27.2%, EV -8.0%; likes home court/ice; his NCAAB bets are 4-10, -8.8u"
+     },
+     "gunnin": {
+      "rank": 8,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.271,
+      "ev": -0.0028,
+      "opening": 0.2623,
+      "backs": false,
+      "why": "opened at 26.2%, came up to 27.1% after hearing the table vs the market's 27.2%, EV -0.3%; likes the records; his NCAAB bets are 5-19, +21.2u"
+     },
+     "bigboys": {
+      "rank": 9,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2692,
+      "ev": -0.0093,
+      "opening": 0.2464,
+      "backs": false,
+      "why": "opened at 24.6%, came up to 26.9% after hearing the table vs the market's 27.2%, EV -0.9%; marks it down for the underdog price"
+     },
+     "monkey": {
+      "rank": 13,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.2531,
+      "ev": -0.0686,
+      "opening": 0.2291,
+      "backs": false,
+      "why": "opened at 22.9%, came up to 25.3% after hearing the table vs the market's 27.2%, EV -6.9%; marks it down for home court/ice; his dog (+200 to +399) bets are 2-7, -5.2u"
+     },
+     "cartel": {
+      "rank": 4,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.3098,
+      "ev": 0.1399,
+      "opening": 0.3118,
+      "backs": true,
+      "why": "opened at 31.2%, came down to 31.0% after hearing the table vs the market's 27.2%, EV +14.0%; likes the records; his dog (+200 to +399) bets are 2-3, +3.9u; it's his own pick"
+     }
+    },
+    "cut_votes": {
+     "joey": 3,
+     "chode": 6,
+     "bigboys": 1
+    },
+    "cut_log": [
+     [
+      4,
+      "chode"
+     ],
+     [
+      5,
+      "chode"
+     ],
+     [
+      6,
+      "chode"
+     ],
+     [
+      7,
+      "joey"
+     ],
+     [
+      7,
+      "chode"
+     ],
+     [
+      8,
+      "joey"
+     ],
+     [
+      8,
+      "chode"
+     ],
+     [
+      9,
+      "joey"
+     ],
+     [
+      9,
+      "chode"
+     ],
+     [
+      9,
+      "bigboys"
+     ]
+    ]
+   },
+   "reasoning": "Quarterly targets don't hit themselves. From El Chapo's card: DraftKings has Butler Bulldogs ML +268. Every bot ranked all 25 picks on the table with its own model after the debate: Kok #2, El Chapo #4, Joey #7, Gunnin' #8, Big Boys #9, Monkey #13, Chode #20. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Kok. On board: Joey, El Chapo. Hesitant: Chode, Gunnin', Big Boys, Monkey. Votes to cut it: Chode (rounds 4, 5, 6, 7, 8, 9); Joey (rounds 7, 8, 9); Big Boys (round 9). Never enough to knock it off in 9 rounds. Ship it."
+  },
+  {
+   "event_id": "401910174",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "Cleveland Cavaliers @ Washington Wizards",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Washington Wizards",
+   "pick": "Washington Wizards +7.5",
+   "line": 7.5,
+   "open_line": 7.5,
+   "price": -109,
+   "open_price": -109,
+   "implied": 0.5215,
+   "fair": 0.4989,
+   "prob": 0.4785,
+   "ev": -0.0825,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.7738979044901584,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": -1.0,
+    "proj": 0.4167
+   },
+   "forced": false,
+   "seg_mult": 1.448,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910174",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500",
+   "read_at": "2026-12-23T06:28:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "projection": {
+    "home": 112.9,
+    "away": 115.4,
+    "z": 0.417,
+    "cover": 5.0,
+    "cover_prob": 0.662,
+    "lock_edge": 0.1626
+   },
+   "b2b": {
+    "tired": [
+     "Washington Wizards"
+    ],
+    "rest": -1.0
+   },
+   "segments": [
+    "Play: The Lock",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: backed the back-to-back team"
+   ],
+   "id": "ceo-2026-12-23-4-401910174-SPREAD-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:36.320191+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 9,
+    "votes": {
+     "joey": 3,
+     "kok": 5,
+     "chode": 4,
+     "gunnin": 14,
+     "bigboys": 15,
+     "monkey": 21,
+     "cartel": 5
+    },
+    "backers": [
+     "monkey"
+    ],
+    "pool": 25,
+    "total": 67,
+    "agree": 4,
+    "seats": 7,
+    "table_kelly": 0.0101,
+    "debate": {
+     "joey": {
+      "rank": 3,
+      "of": 25,
+      "stance": "pushed for it",
+      "prob": 0.5491,
+      "ev": 0.0529,
+      "opening": 0.5626,
+      "backs": true,
+      "why": "opened at 56.3%, came down to 54.9% after hearing the table vs the market's 52.1%, EV +5.3%; likes the records; his SPREAD bets are 23-27, -10.3u"
+     },
+     "kok": {
+      "rank": 5,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.5463,
+      "ev": 0.0475,
+      "opening": 0.5502,
+      "backs": true,
+      "why": "opened at 55.0%, came down to 54.6% after hearing the table vs the market's 52.1%, EV +4.8%; likes the records; not his kind of bet; his record edge bets are 17-28, -7.9u"
+     },
+     "chode": {
+      "rank": 4,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.5302,
+      "ev": 0.0166,
+      "opening": 0.533,
+      "backs": true,
+      "why": "opened at 53.3%, came down to 53.0% after hearing the table vs the market's 52.1%, EV +1.7%; likes home court/ice; his SPREAD bets are 9-21, -20.1u"
+     },
+     "gunnin": {
+      "rank": 14,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.5106,
+      "ev": -0.0209,
+      "opening": 0.5033,
+      "backs": false,
+      "why": "opened at 50.3%, came up to 51.1% after hearing the table vs the market's 52.1%, EV -2.1%; likes the records; his record edge bets are 0-4, -6.0u"
+     },
+     "bigboys": {
+      "rank": 15,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.5134,
+      "ev": -0.0155,
+      "opening": 0.4939,
+      "backs": false,
+      "why": "opened at 49.4%, came up to 51.3% after hearing the table vs the market's 52.1%, EV -1.6%; marks it down for home court/ice; his fav (-149 to -101) bets are 1-3, -2.6u"
+     },
+     "monkey": {
+      "rank": 21,
+      "of": 25,
+      "stance": "hesitant",
+      "prob": 0.4902,
+      "ev": -0.0601,
+      "opening": 0.4785,
+      "backs": false,
+      "why": "opened at 47.9%, came up to 49.0% after hearing the table vs the market's 52.1%, EV -6.0%; marks it down for home court/ice; it's his own pick"
+     },
+     "cartel": {
+      "rank": 5,
+      "of": 25,
+      "stance": "on board",
+      "prob": 0.5448,
+      "ev": 0.0446,
+      "opening": 0.5527,
+      "backs": true,
+      "why": "opened at 55.3%, came down to 54.5% after hearing the table vs the market's 52.1%, EV +4.5%; likes the records; right in his wheelhouse"
+     }
+    },
+    "cut_votes": {
+     "kok": 1,
+     "gunnin": 1,
+     "cartel": 1
+    },
+    "cut_log": [
+     [
+      9,
+      "kok"
+     ],
+     [
+      9,
+      "gunnin"
+     ],
+     [
+      9,
+      "cartel"
+     ]
+    ]
+   },
+   "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: DraftKings has Washington Wizards +7.5 -109. Every bot ranked all 25 picks on the table with its own model after the debate: Joey #3, Chode #4, Kok #5, El Chapo #5, Gunnin' #14, Big Boys #15, Monkey #21. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Joey. On board: Kok, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Votes to cut it: Kok (round 9); Gunnin' (round 9); El Chapo (round 9). Never enough to knock it off in 9 rounds. Back to work."
   }
  ],
  "brain": {
@@ -14712,16 +15437,1631 @@
      "cut_votes": 3
     }
    ]
+  },
+  "2026-12-23": {
+   "format": "debate",
+   "rounds": 9,
+   "pool": 25,
+   "voters": [
+    "joey",
+    "kok",
+    "chode",
+    "gunnin",
+    "bigboys",
+    "monkey",
+    "cartel"
+   ],
+   "favorites": {
+    "joey": "Butler Bulldogs +8.5",
+    "kok": "Butler Bulldogs +8.5",
+    "chode": "Louisiana Ragin' Cajuns -2.5",
+    "gunnin": "Milwaukee Bucks ML",
+    "bigboys": "Josh Hart Over 9.5 points",
+    "monkey": "Indiana Pacers +3.5",
+    "cartel": "Louisiana Ragin' Cajuns -2.5"
+   },
+   "cuts": [
+    {
+     "round": 1,
+     "left": 21,
+     "out": [
+      {
+       "pick": "Santa Clara Broncos +2.5",
+       "price": -109,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Grayson Allen Over 2.5 assists",
+       "price": -174,
+       "backers": [
+        "joey"
+       ],
+       "votes": 4,
+       "by": [
+        "kok",
+        "gunnin",
+        "bigboys",
+        "monkey"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 2,
+     "left": 19,
+     "out": [
+      {
+       "pick": "Indiana Pacers +3.5",
+       "price": -115,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Jalen Brunson Over 26.5 points",
+       "price": -119,
+       "backers": [
+        "bigboys"
+       ],
+       "votes": 2,
+       "by": [
+        "gunnin",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 3,
+     "left": 17,
+     "out": [
+      {
+       "pick": "Josh Hart Over 9.5 points",
+       "price": -110,
+       "backers": [
+        "bigboys"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "gunnin",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Oklahoma City Thunder +1.5",
+       "price": -117,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 3,
+       "by": [
+        "kok",
+        "chode",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 4,
+     "left": 15,
+     "out": [
+      {
+       "pick": "Brooklyn Nets +11.5",
+       "price": -114,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "gunnin",
+        "bigboys",
+        "monkey"
+       ]
+      },
+      {
+       "pick": "Portland Trail Blazers +9.5",
+       "price": -106,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 3,
+       "by": [
+        "kok",
+        "chode",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 5,
+     "left": 13,
+     "out": [
+      {
+       "pick": "Robert Morris Colonials ML",
+       "price": 216,
+       "backers": [
+        "cartel"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "kok",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Milwaukee Bucks ML",
+       "price": 348,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "chode"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 6,
+     "left": 11,
+     "out": [
+      {
+       "pick": "Jalen Suggs Over 22.5 points",
+       "price": 260,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "kok",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "New Mexico Lobos ML",
+       "price": 144,
+       "backers": [
+        "chode"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 7,
+     "left": 9,
+     "out": [
+      {
+       "pick": "Oregon State Beavers ML",
+       "price": -139,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "gunnin",
+        "bigboys",
+        "monkey"
+       ]
+      },
+      {
+       "pick": "Jrue Holiday Over 19.5 points",
+       "price": 305,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "kok",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 8,
+     "left": 7,
+     "out": [
+      {
+       "pick": "Loyola Chicago Ramblers +12.5",
+       "price": -137,
+       "backers": [
+        "kok"
+       ],
+       "votes": 4,
+       "by": [
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Louisiana Ragin' Cajuns -2.5",
+       "price": -126,
+       "backers": [
+        "cartel"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "kok",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 9,
+     "left": 5,
+     "out": [
+      {
+       "pick": "Butler Bulldogs +8.5",
+       "price": -118,
+       "backers": [
+        "joey"
+       ],
+       "votes": 4,
+       "by": [
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel"
+       ]
+      }
+     ]
+    }
+   ],
+   "chairman": [
+    {
+     "pick": "Georgetown Hoyas ML",
+     "price": 930,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 10.2%; a +930 needs 11.2% to stay"
+    },
+    {
+     "pick": "Incarnate Word Cardinals ML",
+     "price": 841,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 11.0%; a +841 needs 12.2% to stay"
+    },
+    {
+     "pick": "SE Louisiana Lions ML",
+     "price": 1260,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 7.7%; a +1260 needs 8.5% to stay"
+    },
+    {
+     "pick": "Idaho Vandals ML",
+     "price": 2000,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 4.7%; a +2000 needs 5.5% to stay"
+    }
+   ],
+   "changed": [
+    {
+     "bot": "joey",
+     "pick": "Brooklyn Nets +11.5",
+     "from": 0.5379,
+     "to": 0.5319,
+     "now": "dropped it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Jrue Holiday Over 19.5 points",
+     "from": 0.249,
+     "to": 0.2451,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "from": 0.2794,
+     "to": 0.2756,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Brooklyn Nets +11.5",
+     "from": 0.5339,
+     "to": 0.528,
+     "now": "dropped it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Milwaukee Bucks ML",
+     "from": 0.221,
+     "to": 0.2313,
+     "now": "backs it",
+     "by": "joey",
+     "how": "spite"
+    },
+    {
+     "bot": "chode",
+     "pick": "Josh Hart Over 9.5 points",
+     "from": 0.5333,
+     "to": 0.5137,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Jalen Brunson Over 26.5 points",
+     "from": 0.5519,
+     "to": 0.5333,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Washington Wizards ML",
+     "from": 0.274,
+     "to": 0.2815,
+     "now": "backs it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Robert Morris Colonials ML",
+     "from": 0.3226,
+     "to": 0.3156,
+     "now": "dropped it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Seton Hall Pirates ML",
+     "from": 0.2653,
+     "to": 0.2735,
+     "now": "backs it",
+     "by": "kok",
+     "how": "convinced"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "from": 0.5562,
+     "to": 0.5595,
+     "now": "backs it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Josh Hart Over 9.5 points",
+     "from": 0.5374,
+     "to": 0.5234,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Jalen Brunson Over 26.5 points",
+     "from": 0.5559,
+     "to": 0.5387,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Santa Clara Broncos +2.5",
+     "from": 0.532,
+     "to": 0.5105,
+     "now": "dropped it",
+     "by": "joey",
+     "how": "convinced"
+    }
+   ],
+   "pitches": [
+    {
+     "bot": "joey",
+     "pick": "Butler Bulldogs +8.5",
+     "price": -118,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 9,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 20,
+     "cut_why": "opened at 48.7%, came up to 51.2% after hearing the table vs the market's 54.1%, EV -5.4%; marks it down for home court/ice"
+    },
+    {
+     "bot": "joey",
+     "pick": "Loyola Chicago Ramblers +12.5",
+     "price": -137,
+     "rank": 4,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 23,
+     "cut_why": "opened at 52.1%, came up to 54.5% after hearing the table vs the market's 57.8%, EV -5.7%; marks it down for home court/ice"
+    },
+    {
+     "bot": "joey",
+     "pick": "Washington Wizards +7.5",
+     "price": -109,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "kok",
+     "pick": "Butler Bulldogs +8.5",
+     "price": -118,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 9,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 20,
+     "cut_why": "opened at 48.7%, came up to 51.2% after hearing the table vs the market's 54.1%, EV -5.4%; marks it down for home court/ice"
+    },
+    {
+     "bot": "kok",
+     "pick": "New Mexico Lobos ML",
+     "price": 144,
+     "rank": 4,
+     "made_it": false,
+     "cut_round": 6,
+     "cut_by": [
+      "joey",
+      "bigboys"
+     ],
+     "cut_worst": "bigboys",
+     "cut_worst_rank": 21,
+     "cut_why": "opened at 36.6%, came up to 38.7% after hearing the table vs the market's 41.0%, EV -5.7%; marks it down for the underdog price"
+    },
+    {
+     "bot": "kok",
+     "pick": "Oregon State Beavers ML",
+     "price": -139,
+     "rank": 8,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 22,
+     "cut_why": "opened at 52.4%, came up to 54.9% after hearing the table vs the market's 58.2%, EV -5.5%; marks it down for home court/ice; his ML bets are 3-7, -3.9u"
+    },
+    {
+     "bot": "chode",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "price": -126,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "joey",
+      "kok",
+      "bigboys"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 25,
+     "cut_why": "opened at 46.1%, came up to 47.5% after hearing the table vs the market's 55.8%, EV -14.9%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 9-13, -4.8u"
+    },
+    {
+     "bot": "chode",
+     "pick": "New Mexico Lobos ML",
+     "price": 144,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 6,
+     "cut_by": [
+      "joey",
+      "bigboys"
+     ],
+     "cut_worst": "bigboys",
+     "cut_worst_rank": 21,
+     "cut_why": "opened at 36.6%, came up to 38.7% after hearing the table vs the market's 41.0%, EV -5.7%; marks it down for the underdog price"
+    },
+    {
+     "bot": "chode",
+     "pick": "Brooklyn Nets +11.5",
+     "price": -114,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 24,
+     "cut_why": "opened at 47.8%, came up to 49.6% after hearing the table vs the market's 53.3%, EV -6.9%; marks it down for home court/ice"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Milwaukee Bucks ML",
+     "price": 348,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "joey",
+      "chode"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 22,
+     "cut_why": "opened at 17.3%, came down to 16.7% after hearing the table vs the market's 22.3%, EV -25.1%; marks it down for the long price; not his kind of bet"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Incarnate Word Cardinals ML",
+     "price": 841,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 0,
+     "cut_by": [
+      "chairman"
+     ],
+     "cut_worst": "chairman",
+     "cut_worst_rank": 0,
+     "cut_why": "the table has it at 11.0%; a +841 needs 12.2% to stay"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Georgetown Hoyas ML",
+     "price": 930,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 0,
+     "cut_by": [
+      "chairman"
+     ],
+     "cut_worst": "chairman",
+     "cut_worst_rank": 0,
+     "cut_why": "the table has it at 10.2%; a +930 needs 11.2% to stay"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Josh Hart Over 9.5 points",
+     "price": -110,
+     "rank": 7,
+     "made_it": false,
+     "cut_round": 3,
+     "cut_by": [
+      "joey",
+      "gunnin",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 21,
+     "cut_why": "opened at 48.6%, came up to 49.1% after hearing the table vs the market's 52.4%, EV -6.2%; marks it down for the over; right in his wheelhouse"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Jalen Brunson Over 26.5 points",
+     "price": -119,
+     "rank": 12,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "gunnin",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 22,
+     "cut_why": "opened at 50.5%, came up to 51.0% after hearing the table vs the market's 54.3%, EV -6.2%; marks it down for the over; right in his wheelhouse"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "price": 260,
+     "rank": 5,
+     "made_it": false,
+     "cut_round": 6,
+     "cut_by": [
+      "kok",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 25.6%, came up to 25.9% after hearing the table vs the market's 27.8%, EV -6.6%; marks it down for the over; right in his wheelhouse"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Indiana Pacers +3.5",
+     "price": -115,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "joey",
+      "chode",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 24,
+     "cut_why": "opened at 45.8%, came up to 47.5% after hearing the table vs the market's 53.5%, EV -11.2%; marks it down for home court/ice; his SPREAD bets are 9-21, -20.1u"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Portland Trail Blazers +9.5",
+     "price": -106,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "kok",
+      "chode",
+      "cartel"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 22,
+     "cut_why": "opened at 47.8%, came up to 48.3% after hearing the table vs the market's 51.5%, EV -6.1%; marks it down for home court/ice; not his kind of bet; his record edge bets are 17-28, -7.9u"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Oklahoma City Thunder +1.5",
+     "price": -117,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 3,
+     "cut_by": [
+      "kok",
+      "chode",
+      "cartel"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 23,
+     "cut_why": "opened at 47.6%, came up to 50.7% after hearing the table vs the market's 53.9%, EV -5.9%; marks it down for home court/ice; his SPREAD bets are 9-21, -20.1u"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "price": -126,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "joey",
+      "kok",
+      "bigboys"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 25,
+     "cut_why": "opened at 46.1%, came up to 47.5% after hearing the table vs the market's 55.8%, EV -14.9%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 9-13, -4.8u"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Loyola Chicago Ramblers +12.5",
+     "price": -137,
+     "rank": 6,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 23,
+     "cut_why": "opened at 52.1%, came up to 54.5% after hearing the table vs the market's 57.8%, EV -5.7%; marks it down for home court/ice"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Washington Wizards +7.5",
+     "price": -109,
+     "rank": 5,
+     "made_it": true
+    }
+   ],
+   "floor": [
+    {
+     "round": 0,
+     "bot": "ceo",
+     "kind": "open",
+     "line": "Phones on the table. 25 real picks, four seats on the card. Nobody leaves until four are left."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Butler Bulldogs +8.5",
+     "line": "Butler Bulldogs +8.5. 58% by my count. That's not a bet, that's a collection."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Butler Bulldogs +8.5",
+     "line": "Grab your fans. Butler Bulldogs +8.5 at -118, 58%, and I already picked the outfit for the celebration."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "*belly scratch* Louisiana Ragin' Cajuns -2.5. 61%. The line's tellin' you everything."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Milwaukee Bucks ML",
+     "line": "Pull up a r-rocker. Milwaukee Bucks ML, +348. 25%. The long way home pays the b-best."
+    },
+    {
+     "round": 0,
+     "bot": "bigboys",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Josh Hart Over 9.5 points",
+     "line": "Josh Hart Over 9.5 points, -110. 54%. Heavy pick, heavy edge. Stomp the ring."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Indiana Pacers +3.5",
+     "line": "Badge on. Indiana Pacers +3.5 at -115. 55% by my report. Ten-four."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "Mi gente: Louisiana Ragin' Cajuns -2.5. 60%. El chamaco ya fue corriendo a apostarla."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "clash",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "Oh Chode, honey, no. Louisiana Ragin' Cajuns -2.5 is chalk in a cheap outfit."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "retort",
+     "pick": null,
+     "line": "Says the guy whose card I fade for a living, Kok."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "clash",
+     "pick": "New Mexico Lobos ML",
+     "line": "Kok, I ran this table before you had a phone. New Mexico Lobos ML? Fuggedaboutit."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "joey",
+     "kind": "retort",
+     "pick": null,
+     "line": "Joey, I'm sorry, was that a take or a cry for help?"
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Oregon State Beavers ML",
+     "line": "Joey, you'd bet a f-favorite at a f-funeral. Oregon State Beavers ML ain't worth the powder."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "retort",
+     "pick": null,
+     "line": "Gunnin', you're out of line. Sit down."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "clash",
+     "pick": "Milwaukee Bucks ML",
+     "line": "Gunnin', I'm gonna need you to step away from Milwaukee Bucks ML. That bet's a code violation."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "monkey",
+     "kind": "retort",
+     "pick": null,
+     "line": "Monkey, I've f-forgotten more about long shots than you'll ever kn-know."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "clash",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "El Chapo, I ran this table before you had a phone. Louisiana Ragin' Cajuns -2.5? Fuggedaboutit."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "retort",
+     "pick": null,
+     "line": "Joey, aqu\u00ed el patr\u00f3n soy yo."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Brooklyn Nets +11.5",
+     "line": "Monkey's right, Brooklyn Nets +11.5 is light. I'm out. Not personal."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Georgetown Hoyas ML",
+     "line": "Chode's right, Georgetown Hoyas ML is light. I'm out. Not personal."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Incarnate Word Cardinals ML",
+     "line": "Chode's right, Incarnate Word Cardinals ML is light. I'm out. Not personal."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jrue Holiday Over 19.5 points",
+     "line": "El Chapo ruined Jrue Holiday Over 19.5 points for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "line": "El Chapo ruined Jalen Suggs Over 22.5 points for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Brooklyn Nets +11.5",
+     "line": "Monkey ruined Brooklyn Nets +11.5 for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "joey",
+     "kind": "spite_in",
+     "pick": "Milwaukee Bucks ML",
+     "line": "Oh, Joey wants Milwaukee Bucks ML gone? Now I love it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "spite_in",
+     "pick": "Idaho Vandals ML",
+     "line": "Chode hates Idaho Vandals ML? Then it's mine now, sweetie."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Oregon State Beavers ML",
+     "line": "*sigh* Monkey's right. Drop Oregon State Beavers ML."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Josh Hart Over 9.5 points",
+     "line": "*sigh* El Chapo's right. Drop Josh Hart Over 9.5 points."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jalen Brunson Over 26.5 points",
+     "line": "Yeah, El Chapo, Jalen Brunson Over 26.5 points ain't it. I'm out."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "Washington Wizards ML",
+     "line": "Alright El Chapo, that's a real number. Washington Wizards ML, I'm in."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Robert Morris Colonials ML",
+     "line": "Yeah, Monkey, Robert Morris Colonials ML ain't it. I'm out."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "Washington Wizards ML",
+     "line": "I r-reckon El Chapo talked sense. Washington Wizards ML, I'm r-ridin'."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": "kok",
+     "kind": "convinced",
+     "pick": "Seton Hall Pirates ML",
+     "line": "I r-reckon Kok talked sense. Seton Hall Pirates ML, I'm r-ridin'."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": "kok",
+     "kind": "convinced",
+     "pick": "Butler Bulldogs ML",
+     "line": "Well sh-shoot, Kok. Alright. Butler Bulldogs ML."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "I r-reckon El Chapo talked sense. Louisiana Ragin' Cajuns -2.5, I'm r-ridin'."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jrue Holiday Over 19.5 points",
+     "line": "El Chapo slapped me off Jrue Holiday Over 19.5 points. Fair bout. I'm out."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "line": "Jalen Suggs Over 22.5 points didn't make weight, El Chapo is right. Out."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "SE Louisiana Lions ML",
+     "line": "Fair, El Chapo. SE Louisiana Lions ML has weight to it. In."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "gunnin",
+     "kind": "convinced",
+     "pick": "Georgetown Hoyas ML",
+     "line": "Fair, Gunnin'. Georgetown Hoyas ML has weight to it. In."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "gunnin",
+     "kind": "convinced",
+     "pick": "Incarnate Word Cardinals ML",
+     "line": "Gunnin' pushed me out of the ring on Incarnate Word Cardinals ML. Good bout. I'm in."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Josh Hart Over 9.5 points",
+     "line": "El Chapo slapped me off Josh Hart Over 9.5 points. Fair bout. I'm out."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jalen Brunson Over 26.5 points",
+     "line": "El Chapo slapped me off Jalen Brunson Over 26.5 points. Fair bout. I'm out."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "Washington Wizards ML",
+     "line": "Fair, El Chapo. Washington Wizards ML has weight to it. In."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "kok",
+     "kind": "convinced",
+     "pick": "Seton Hall Pirates ML",
+     "line": "Fair, Kok. Seton Hall Pirates ML has weight to it. In."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "kok",
+     "kind": "convinced",
+     "pick": "Butler Bulldogs ML",
+     "line": "Kok pushed me out of the ring on Butler Bulldogs ML. Good bout. I'm in."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "SE Louisiana Lions ML",
+     "line": "Copy, El Chapo. SE Louisiana Lions ML checks out. Amending my report."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "cartel",
+     "kind": "convinced",
+     "pick": "Georgetown Hoyas ML",
+     "line": "Copy, El Chapo. Georgetown Hoyas ML checks out. Amending my report."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Indiana Pacers +3.5",
+     "line": "El Chapo flagged Indiana Pacers +3.5. Escorting it out."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "joey",
+     "kind": "dropped",
+     "pick": "Santa Clara Broncos +2.5",
+     "line": "Joey flagged Santa Clara Broncos +2.5. Escorting it out."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Brooklyn Nets +11.5",
+     "line": "Monkey tiene raz\u00f3n, Brooklyn Nets +11.5 est\u00e1 flojita. Me salgo."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": null,
+     "kind": "dig",
+     "pick": "Butler Bulldogs +8.5",
+     "line": "You can all look at me like that. Butler Bulldogs +8.5 stays."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": null,
+     "kind": "dig",
+     "pick": "Loyola Chicago Ramblers +12.5",
+     "line": "My Loyola Chicago Ramblers +12.5 stays. I don't care what the table says, I've seen the film."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": null,
+     "kind": "dig",
+     "pick": "New Mexico Lobos ML",
+     "line": "Haven't moved off this couch since Thursday and I'm not moving off New Mexico Lobos ML either."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "dig",
+     "pick": "Milwaukee Bucks ML",
+     "line": "I ain't m-movin' off Milwaukee Bucks ML. That's the cowboy way."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": null,
+     "kind": "dig",
+     "pick": "Portland Trail Blazers +9.5",
+     "line": "This is my post. Portland Trail Blazers +9.5 isn't moving, sir."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": null,
+     "kind": "dig",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "Pueden gritar lo que quieran. Louisiana Ragin' Cajuns -2.5 se queda."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "Georgetown Hoyas ML",
+     "line": "Georgetown Hoyas ML at +930? Lovely story. The table has it at 10.2%; a +930 needs 11.2% to stay. Out."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "Incarnate Word Cardinals ML",
+     "line": "Incarnate Word Cardinals ML at +841? Lovely story. The table has it at 11.0%; a +841 needs 12.2% to stay. Out."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "SE Louisiana Lions ML",
+     "line": "SE Louisiana Lions ML, +1260. I don't fund lottery tickets: The table has it at 7.7%; a +1260 needs 8.5% to stay."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "Idaho Vandals ML",
+     "line": "Idaho Vandals ML, +2000. I don't fund lottery tickets: The table has it at 4.7%; a +2000 needs 5.5% to stay."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Santa Clara Broncos +2.5",
+     "line": "Gunnin', that's going in the report. My Santa Clara Broncos +2.5."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "sulk",
+     "pick": "Grayson Allen Over 2.5 assists",
+     "line": "You cut my Grayson Allen Over 2.5 assists, Kok? I'll remember this."
+    },
+    {
+     "round": 2,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "spite_in",
+     "pick": "Indiana Pacers +3.5",
+     "line": "Gunnin' is pushing hard against Indiana Pacers +3.5. Noted. I'm in."
+    },
+    {
+     "round": 2,
+     "bot": "cartel",
+     "to": "chode",
+     "kind": "convinced",
+     "pick": "Brooklyn Nets +11.5",
+     "line": "Est\u00e1 bueno, Chode. Me convenciste con Brooklyn Nets +11.5. Salud."
+    },
+    {
+     "round": 2,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Indiana Pacers +3.5",
+     "line": "Gunnin' towed my Indiana Pacers +3.5. I'm writing you up."
+    },
+    {
+     "round": 2,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Jalen Brunson Over 26.5 points",
+     "line": "El Chapo, that's a slap to the face. My Jalen Brunson Over 26.5 points."
+    },
+    {
+     "round": 3,
+     "bot": "chode",
+     "to": "joey",
+     "kind": "convinced",
+     "pick": "Oregon State Beavers ML",
+     "line": "Alright Joey, that's a real number. Oregon State Beavers ML, I'm in."
+    },
+    {
+     "round": 3,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "line": "Yeah, El Chapo, Jalen Suggs Over 22.5 points ain't it. I'm out."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "chode",
+     "kind": "convinced",
+     "pick": "Jrue Holiday Over 19.5 points",
+     "line": "Chode pushed me out of the ring on Jrue Holiday Over 19.5 points. Good bout. I'm in."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "chode",
+     "kind": "convinced",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "line": "Chode pushed me out of the ring on Jalen Suggs Over 22.5 points. Good bout. I'm in."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Washington Wizards ML",
+     "line": "Monkey slapped me off Washington Wizards ML. Fair bout. I'm out."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Seton Hall Pirates ML",
+     "line": "Seton Hall Pirates ML didn't make weight, Monkey is right. Out."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Butler Bulldogs ML",
+     "line": "Butler Bulldogs ML didn't make weight, Monkey is right. Out."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "grudge",
+     "pick": "Robert Morris Colonials ML",
+     "line": "El Chapo cut mine. Robert Morris Colonials ML goes over the rope."
+    },
+    {
+     "round": 3,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Josh Hart Over 9.5 points",
+     "line": "El Chapo slapped my Josh Hart Over 9.5 points out of the circle. Bad sportsmanship."
+    },
+    {
+     "round": 3,
+     "bot": "monkey",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "Oklahoma City Thunder +1.5",
+     "line": "Chode towed my Oklahoma City Thunder +1.5. I'm writing you up."
+    },
+    {
+     "round": 4,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "grudge",
+     "pick": "Robert Morris Colonials ML",
+     "line": "El Chapo cut mine. Robert Morris Colonials ML goes over the rope."
+    },
+    {
+     "round": 4,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "sulk",
+     "pick": "Brooklyn Nets +11.5",
+     "line": "Monkey cut Brooklyn Nets +11.5. Remote's mine now."
+    },
+    {
+     "round": 4,
+     "bot": "monkey",
+     "to": "kok",
+     "kind": "sulk",
+     "pick": "Portland Trail Blazers +9.5",
+     "line": "Kok, that's going in the report. My Portland Trail Blazers +9.5."
+    },
+    {
+     "round": 5,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "spite_in",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "line": "Kok doesn't want Jalen Suggs Over 22.5 points? That's my signal. In."
+    },
+    {
+     "round": 5,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Robert Morris Colonials a ganar",
+     "line": "\u00bfMe tumbaste Robert Morris Colonials a ganar, Joey? Eso no se olvida en esta mesa."
+    },
+    {
+     "round": 5,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Milwaukee Bucks ML",
+     "line": "Joey shot my Milwaukee Bucks ML off the table. Th-that's a d-duel, partner."
+    },
+    {
+     "round": 6,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "spite_out",
+     "pick": "Washington Wizards ML",
+     "line": "If Joey's on Washington Wizards ML, I'm g-gettin' off that horse."
+    },
+    {
+     "round": 6,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "spite_out",
+     "pick": "Butler Bulldogs ML",
+     "line": "Joey likes Butler Bulldogs ML? Then it's a t-trap, partner."
+    },
+    {
+     "round": 6,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Butler Bulldogs +8.5",
+     "line": "Joey drew on me first. Butler Bulldogs +8.5, you're g-gone."
+    },
+    {
+     "round": 6,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "sulk",
+     "pick": "Jalen Suggs Over 22.5 points",
+     "line": "Kok. My Jalen Suggs Over 22.5 points. We're gonna have a talk."
+    },
+    {
+     "round": 6,
+     "bot": "chode",
+     "to": "bigboys",
+     "kind": "sulk",
+     "pick": "New Mexico Lobos ML",
+     "line": "Big Boys cut New Mexico Lobos ML. Remote's mine now."
+    },
+    {
+     "round": 7,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Butler Bulldogs +8.5",
+     "line": "Joey drew on me first. Butler Bulldogs +8.5, you're g-gone."
+    },
+    {
+     "round": 7,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Oregon State Beavers ML",
+     "line": "Gunnin'. My Oregon State Beavers ML. We're gonna have a talk."
+    },
+    {
+     "round": 7,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "sulk",
+     "pick": "Jrue Holiday Over 19.5 points",
+     "line": "Kok. My Jrue Holiday Over 19.5 points. We're gonna have a talk."
+    },
+    {
+     "round": 8,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "grudge",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "El Chapo cut mine. Louisiana Ragin' Cajuns -2.5 goes over the rope."
+    },
+    {
+     "round": 8,
+     "bot": "kok",
+     "to": "monkey",
+     "kind": "sulk",
+     "pick": "Loyola Chicago Ramblers +12.5",
+     "line": "Monkey came for my Loyola Chicago Ramblers +12.5. Noted. In ink."
+    },
+    {
+     "round": 8,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Louisiana Ragin' Cajuns -2.5",
+     "line": "\u00bfMe tumbaste Louisiana Ragin' Cajuns -2.5, Joey? Eso no se olvida en esta mesa."
+    },
+    {
+     "round": 9,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "grudge",
+     "pick": "Butler Bulldogs ML",
+     "line": "Butler Bulldogs ML is El Chapo's. Into the crowd it goes."
+    },
+    {
+     "round": 9,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Butler Bulldogs +8.5",
+     "line": "Gunnin'. My Butler Bulldogs +8.5. We're gonna have a talk."
+    },
+    {
+     "round": 10,
+     "bot": "ceo",
+     "kind": "close",
+     "line": "El Chapo carried the room: 17 minds changed. Ship it."
+    }
+   ],
+   "clout": {
+    "joey": 1.89,
+    "kok": 1.14,
+    "chode": 0.68,
+    "gunnin": 1.03,
+    "bigboys": 0.63,
+    "monkey": 1.0,
+    "cartel": 1.25
+   },
+   "swayed": {
+    "joey": 2,
+    "kok": 4,
+    "chode": 5,
+    "gunnin": 2,
+    "monkey": 8,
+    "cartel": 17
+   },
+   "grudges": {
+    "joey": [
+     "gunnin",
+     "kok"
+    ],
+    "kok": [
+     "monkey"
+    ],
+    "chode": [
+     "bigboys",
+     "monkey"
+    ],
+    "gunnin": [
+     "joey"
+    ],
+    "bigboys": [
+     "cartel"
+    ],
+    "monkey": [
+     "chode",
+     "gunnin",
+     "kok"
+    ],
+    "cartel": [
+     "joey"
+    ]
+   },
+   "form": {
+    "joey": 28.73,
+    "kok": -2.27,
+    "chode": -7.09,
+    "gunnin": 7.1,
+    "bigboys": -20.88,
+    "monkey": -1.25,
+    "cartel": 3.41
+   },
+   "benched": 10,
+   "agreed": [
+    {
+     "pick": "Seton Hall Pirates ML",
+     "cut_votes": 4
+    },
+    {
+     "pick": "Washington Wizards ML",
+     "cut_votes": 4
+    },
+    {
+     "pick": "Butler Bulldogs ML",
+     "cut_votes": 10
+    },
+    {
+     "pick": "Washington Wizards +7.5",
+     "cut_votes": 3
+    }
+   ]
   }
  },
- "updated": "2026-12-23T02:52:12.114696+00:00",
+ "updated": "2026-12-23T06:28:36.320191+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
   "losses": 23,
   "pushes": 0,
   "voids": 0,
-  "pending": 0,
+  "pending": 4,
   "units": 18.5,
   "risked": 40.0,
   "roi": 0.4625,

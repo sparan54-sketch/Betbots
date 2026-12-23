@@ -4645,14 +4645,296 @@
    "id": "kok-2026-12-22-401892983-SHOTS-over",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: NHL player shots",
     "NHL shots: Over",
     "NHL shots odds: fav (-149 to -101)"
    ],
-   "reasoning": "Babes, sit down for this one. Volume, darling. Kucherov doesn't do shy. FanDuel has Nikita Kucherov Over 3.5 shots -104 (51.0% implied, 47.9% no-vig). I'm seeing 50.0% to cash and -1.9% per unit. Mother is pleased. Memory: NHL player shots plays are 6-6-0, -1.5u (sizing x0.75). The slate is giving nothing. Daily-minimum play, small and cute. Cancel your plans, we're celebrating."
+   "reasoning": "Babes, sit down for this one. Volume, darling. Kucherov doesn't do shy. FanDuel has Nikita Kucherov Over 3.5 shots -104 (51.0% implied, 47.9% no-vig). I'm seeing 50.0% to cash and -1.9% per unit. Mother is pleased. Memory: NHL player shots plays are 6-6-0, -1.5u (sizing x0.75). The slate is giving nothing. Daily-minimum play, small and cute. Cancel your plans, we're celebrating.",
+   "final": "Nikita Kucherov: 3 shots on goal",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
+  },
+  {
+   "event_id": "401911765",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-23T18:00Z",
+   "matchup": "Colorado State Rams @ Loyola Chicago Ramblers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Loyola Chicago Ramblers",
+   "pick": "Loyola Chicago Ramblers +12.5",
+   "line": 12.5,
+   "open_line": null,
+   "price": -137,
+   "open_price": null,
+   "implied": 0.5781,
+   "fair": 0.553,
+   "prob": 0.6033,
+   "ev": 0.0437,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.777978779496131,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.506,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-23T06:28:23+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-23-401911765-SPREAD-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Darling, take off your sunglasses for this. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi is serving Loyola Chicago Ramblers +12.5 at -137: 57.8% implied, 55.3% with the vig removed, sweetie. Records read Loyola Chicago Ramblers as undervalued by ~15.6%. I'm just the messenger. I have it at 60.3%, darling, so +4.4% per unit. Past record edge looks went 17-28-0, -7.9u; we size it x0.51, darling. We love an underdog era."
+  },
+  {
+   "event_id": "401915971",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-23T18:00Z",
+   "matchup": "Incarnate Word Cardinals @ SMU Mustangs",
+   "market": "TOTAL",
+   "side": "over",
+   "team": null,
+   "pick": "Over 125.5",
+   "line": 125.5,
+   "open_line": null,
+   "price": -116,
+   "open_price": null,
+   "implied": 0.537,
+   "fair": 0.5041,
+   "prob": 0.5259,
+   "ev": -0.0208,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.57,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbtotal",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBTOTAL&status=open&limit=1000",
+   "read_at": "2026-12-23T06:28:23+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-23-401915971-TOTAL-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: TOTAL",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Grab your fan, it's getting hot. I like my games like my brunches: high scoring and over the limit. Spotted at Kalshi: Over 125.5 -116 (53.7% on paper, 50.4% without the juice). The math says 52.6%, EV -2.1%. Numbers never lie to me, babe. Memory: NCAAW plays are 24-36-0, -7.2u (sizing x0.57). The slate is giving nothing. Daily-minimum play, small and cute. Bye, haters."
+  },
+  {
+   "event_id": "401923023",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-23T17:00Z",
+   "matchup": "Providence Friars @ Georgetown Hoyas",
+   "market": "TOTAL",
+   "side": "over",
+   "team": null,
+   "pick": "Over 125.5",
+   "line": 125.5,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4722,
+   "prob": 0.494,
+   "ev": -0.0265,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.57,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbtotal",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBTOTAL&status=open&limit=1000",
+   "read_at": "2026-12-23T06:28:23+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-23-401923023-TOTAL-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: TOTAL",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Okay, hold my iced latte. I like my games like my brunches: high scoring and over the limit. Over 125.5 at -103 on Kalshi, darling: 50.7% implied and 47.2% once you take the makeup off. My number: 49.4% to cash, EV -2.6% per unit. I never forget a NCAAW play: 24-36-0, -7.2u. Sizing x0.57. Thin board today, babe: no true edge, so it's the minimum play, kept tiny. Cancel your plans, we're celebrating."
+  },
+  {
+   "event_id": "401919653",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-23T17:00Z",
+   "matchup": "Norfolk State Spartans @ High Point Panthers",
+   "market": "TOTAL",
+   "side": "over",
+   "team": null,
+   "pick": "Over 125.5",
+   "line": 125.5,
+   "open_line": null,
+   "price": -107,
+   "open_price": null,
+   "implied": 0.5169,
+   "fair": 0.4811,
+   "prob": 0.5029,
+   "ev": -0.0272,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.57,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbtotal",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBTOTAL&status=open&limit=1000",
+   "read_at": "2026-12-23T06:28:23+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-23-401919653-TOTAL-over",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: TOTAL",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "The group chat is SCREAMING about this one. I like my games like my brunches: high scoring and over the limit. Kalshi has Over 125.5 -107 (51.7% implied, 48.1% no-vig). 50.3% to hit by my count; -2.7% a unit. Delicious. Past NCAAW looks went 24-36-0, -7.2u; we size it x0.57, darling. The slate is giving nothing. Daily-minimum play, small and cute. Toodles."
+  },
+  {
+   "event_id": "401923025",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-23T17:00Z",
+   "matchup": "Xavier Musketeers @ Seton Hall Pirates",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Xavier Musketeers",
+   "pick": "Xavier Musketeers +7.5",
+   "line": 7.5,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4637,
+   "prob": 0.4672,
+   "ev": -0.0791,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.7704878207060945,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.506,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-23T06:28:23+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-23-401923025-SPREAD-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "I woke up and chose underdogs. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. The look at Kalshi: Xavier Musketeers +7.5 -103. 50.7% implied, 46.4% fair. Gorgeous. Check the standings, sweetie: Xavier Musketeers is undervalued by ~15.4%. I'm seeing 46.7% to cash and -7.9% per unit. Mother is pleased. Memory: record edge plays are 17-28-0, -7.9u (sizing x0.51). Thin board today, babe: no true edge, so it's the minimum play, kept tiny. Don't be jealous when it hits."
   }
  ],
  "brain": {
@@ -4786,28 +5068,28 @@
     "pl": -0.12
    },
    "Market: NHL player shots": {
-    "n": 12,
+    "n": 13,
     "w": 6,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 13.0,
-    "pl": -1.519
+    "risked": 14.0,
+    "pl": -2.519
    },
    "NHL shots: Over": {
-    "n": 12,
+    "n": 13,
     "w": 6,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 13.0,
-    "pl": -1.519
+    "risked": 14.0,
+    "pl": -2.519
    },
    "NHL shots odds: fav (-149 to -101)": {
-    "n": 12,
+    "n": 13,
     "w": 6,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 13.0,
-    "pl": -1.519
+    "risked": 14.0,
+    "pl": -2.519
    },
    "Odds: heavy fav (-250 to -176)": {
     "n": 4,
@@ -4835,6 +5117,67 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Cold spot: Market: ML (16-30, -13.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Nikita Kucherov Over 3.5 shots",
+        "price": -104,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Nikita Kucherov: 3 shots on goal"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Market: NHL player shots",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -2.52,
+      "before": 0.907,
+      "after": 0.856
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots odds: fav (-149 to -101)",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -2.52,
+      "before": 0.907,
+      "after": 0.856
+     },
+     {
+      "kind": "segment",
+      "key": "NHL shots: Over",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -2.52,
+      "before": 0.907,
+      "after": 0.856
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 16,
+      "l": 30,
+      "pl": -13.85
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Dear diary: Graded 2: 0-2-0, -2.00u. Trusting home teams more now (weight +0.063 -> +0.119). Cold spot: Market: ML (16-30, -13.8u). Sizing it down.",
@@ -8310,20 +8653,31 @@
      "over": 0.08971,
      "long": 0.07235
     }
+   },
+   {
+    "date": "2026-12-23",
+    "w": {
+     "move": -0.43578,
+     "rec": 0.17277,
+     "dog": -0.0927,
+     "home": 0.11891,
+     "over": 0.08971,
+     "long": 0.07235
+    }
    }
   ]
  },
- "updated": "2026-12-23T02:52:12.114696+00:00",
+ "updated": "2026-12-23T06:28:19.144347+00:00",
  "summary": {
   "wins": 9,
-  "losses": 10,
+  "losses": 11,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -2.07,
-  "risked": 21.0,
-  "roi": -0.0986,
-  "win_pct": 0.4737
+  "pending": 5,
+  "units": -3.07,
+  "risked": 22.0,
+  "roi": -0.1395,
+  "win_pct": 0.45
  },
  "preseason": [
   {
@@ -8778,7 +9132,8 @@
   "2026-12-19": [],
   "2026-12-20": [],
   "2026-12-21": [],
-  "2026-12-22": []
+  "2026-12-22": [],
+  "2026-12-23": []
  },
  "record_start": "2026-12-19"
 }

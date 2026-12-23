@@ -3039,15 +3039,17 @@
    "id": "gunnin-2026-12-22-401921762-ML-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)",
     "Signal: too obvious"
    ],
-   "reasoning": "I r-reckon it's time. Everybody's leanin' one way. I lean the o-other and let the wind decide. My horse don't bet, but if he did, he'd bet this. DraftKings has Southern Utah Thunderbirds ML +1040 (8.8% implied, 8.5% no-vig). Opened +880; market's moseyed 1.4% away from this side. The ledger's got Southern Utah Thunderbirds undervalued by about 22.3%, s-sugar. 10.7% she comes home; that's +21.6% a unit by my c-count. I recollect every moonshot (+1001 and up) play: 4-5-0, +40.4u, so it's x1.60. Back to the r-rocker. Takin' the juice out, the favorite's 92% to win."
+   "reasoning": "I r-reckon it's time. Everybody's leanin' one way. I lean the o-other and let the wind decide. My horse don't bet, but if he did, he'd bet this. DraftKings has Southern Utah Thunderbirds ML +1040 (8.8% implied, 8.5% no-vig). Opened +880; market's moseyed 1.4% away from this side. The ledger's got Southern Utah Thunderbirds undervalued by about 22.3%, s-sugar. 10.7% she comes home; that's +21.6% a unit by my c-count. I recollect every moonshot (+1001 and up) play: 4-5-0, +40.4u, so it's x1.60. Back to the r-rocker. Takin' the juice out, the favorite's 92% to win.",
+   "final": "Southern Utah Thunderbirds 58, Utah Utes 68",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401918063",
@@ -3181,6 +3183,330 @@
    "reasoning": "*spits* L-listen here, sugar. Toronto Maple Leafs's lost 5 straight, thrown from the horse every time. Time they climb back on. Regular line pays like a church raffle. The alt line pays like a cattle drive. Toronto Maple Leafs -2.5 pays +400 at DraftKings. Implied 20.0%, true 18.8%. Ol' Gunnin' makes it 23.4% to cash and +17.1% per unit. My they're due shots have gone 2-1-0 for +10.9u; sizin' her x0.94. Keep your powder dry. Streak per ESPN standings. Alt line: an alternate point spread priced +250 or longer.",
    "final": "Toronto Maple Leafs 3, Detroit Red Wings 6",
    "graded_at": "2026-12-23T02:52:12.114696+00:00"
+  },
+  {
+   "event_id": "401911194",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "SE Louisiana Lions @ Dayton Flyers",
+   "market": "ML",
+   "side": "away",
+   "team": "SE Louisiana Lions",
+   "pick": "SE Louisiana Lions ML",
+   "line": null,
+   "open_line": null,
+   "price": 1260,
+   "open_price": 1140,
+   "implied": 0.0735,
+   "fair": 0.0715,
+   "prob": 0.0857,
+   "ev": 0.1661,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": -0.06764167475768579,
+    "rec": 1.6641375031774321,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911194",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "high noon",
+   "story": {
+    "obvious": {
+     "favorite": 0.928
+    }
+   },
+   "id": "gunnin-2026-12-23-401911194-ML-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: High Noon (+500 or longer)",
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "I r-reckon it's time. Tumbleweeds are rollin'. High Noon pick, +500 or longer, d-draw! Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. SE Louisiana Lions ML pays +1260 at DraftKings. Implied 7.3%, true 7.1%. Records say SE Louisiana Lions is undervalued by ~33.3%. My number: 8.6% to cash, EV +16.6% per unit. Memory: moonshot (+1001 and up) plays are 4-8-0, +37.4u (sizing x1.60). Back to the r-rocker. No-vig, the favorite's 93% to win."
+  },
+  {
+   "event_id": "401910181",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T01:00Z",
+   "matchup": "Minnesota Timberwolves @ Milwaukee Bucks",
+   "market": "ML",
+   "side": "home",
+   "team": "Milwaukee Bucks",
+   "pick": "Milwaukee Bucks ML",
+   "line": null,
+   "open_line": null,
+   "price": 348,
+   "open_price": 384,
+   "implied": 0.2232,
+   "fair": 0.2144,
+   "prob": 0.2541,
+   "ev": 0.1383,
+   "units": 1.5,
+   "signal": "they're due",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.15892361646165504,
+    "rec": 0.05633362734854763,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 1.0,
+    "hot": 0.0,
+    "obvious": 0.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.822,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910181",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500",
+   "read_at": "2026-12-23T06:28:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "due": 8
+   },
+   "id": "gunnin-2026-12-23-401910181-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: they're due"
+   ],
+   "reasoning": "Sun's settin' and the odds are r-risin'. Milwaukee Bucks's lost 8 straight, thrown from the horse every time. Time they climb back on. Mall cop gave me the stink eye again. Paid him no mind. Paid this p-pick plenty. DraftKings's hangin' Milwaukee Bucks ML at +348, partner: 22.3% on the board, 21.4% honest. Started out at +384, and she's drifted 1.6% toward us since. 25.4% she comes home; that's +13.8% a unit by my c-count. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.82. Happy trails. Checked ESPN's standings on that streak."
+  },
+  {
+   "event_id": "401921738",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-24T01:00Z",
+   "matchup": "Idaho Vandals @ Arizona State Sun Devils",
+   "market": "ML",
+   "side": "away",
+   "team": "Idaho Vandals",
+   "pick": "Idaho Vandals ML",
+   "line": null,
+   "open_line": null,
+   "price": 2000,
+   "open_price": 2200,
+   "implied": 0.0476,
+   "fair": 0.0464,
+   "prob": 0.0545,
+   "ev": 0.1442,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.039838126808207364,
+    "rec": 1.0252856149875622,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921738",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.954
+    }
+   },
+   "id": "gunnin-2026-12-23-401921738-ML-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*tips the Stetson* Everybody's leanin' one way. I lean the o-other and let the wind decide. Found Idaho Vandals ML at +2000 on DraftKings; 4.8% implied, 4.6% with the vig sh-shook out. Idaho Vandals is undervalued by ~20.5%, standings say. Gut and pencil both say 5.5%, EV +14.4%. I recollect every moonshot (+1001 and up) play: 4-8-0, +37.4u, so it's x1.60. Giddy-up. The favorite's 95% to win, no-vig."
+  },
+  {
+   "event_id": "401920578",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-23T20:00Z",
+   "matchup": "Georgetown Hoyas @ UConn Huskies",
+   "market": "ML",
+   "side": "away",
+   "team": "Georgetown Hoyas",
+   "pick": "Georgetown Hoyas ML",
+   "line": null,
+   "open_line": null,
+   "price": 930,
+   "open_price": 980,
+   "implied": 0.0971,
+   "fair": 0.0941,
+   "prob": 0.1125,
+   "ev": 0.1584,
+   "units": 1.5,
+   "signal": "too obvious",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.04253323256742894,
+    "rec": 1.6220703382285995,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.741,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920578",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.906
+    }
+   },
+   "id": "gunnin-2026-12-23-401920578-ML-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Saddle up, d-darlin'. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. DraftKings has Georgetown Hoyas ML +930 (9.7% implied, 9.4% no-vig). The ledger's got Georgetown Hoyas undervalued by about 32.4%, s-sugar. Figure it 11.2% to hit, partner, and +15.8% on every unit. My NCAAB shots have gone 5-19-0 for +21.2u; sizin' her x0.74. Ride 'em, cowpoke. Takin' the juice out, the favorite's 91% to win."
+  },
+  {
+   "event_id": "401915971",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-23T18:00Z",
+   "matchup": "Incarnate Word Cardinals @ SMU Mustangs",
+   "market": "ML",
+   "side": "away",
+   "team": "Incarnate Word Cardinals",
+   "pick": "Incarnate Word Cardinals ML",
+   "line": null,
+   "open_line": null,
+   "price": 841,
+   "open_price": null,
+   "implied": 0.1063,
+   "fair": 0.104,
+   "prob": 0.123,
+   "ev": 0.1578,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.4541571384614804,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.396,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-23T06:28:23+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.896
+    }
+   },
+   "id": "gunnin-2026-12-23-401915971-ML-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*creaks back in the rocker* The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. Over yonder at Kalshi: Incarnate Word Cardinals ML +841. That's 10.6% implied, 10.4% once ya drain the juice. Accordin' to the records, Incarnate Word Cardinals's undervalued by roughly 29.1%. I r-reckon 12.3% to cash, +15.8% a unit. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.40. That's all she wrote, darlin'. No-vig, the favorite's 90% to win."
   }
  ],
  "brain": {
@@ -3197,15 +3523,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.05635,
-   "rec": 0.08644,
-   "dog": -0.04924,
-   "home": -0.05016,
+   "move": 0.05717,
+   "rec": 0.07968,
+   "dog": -0.05522,
+   "home": -0.04406,
    "over": 0.0,
-   "long": 0.03327,
-   "due": 0.34291,
-   "hot": 0.24762,
-   "obvious": 0.26369,
+   "long": 0.02719,
+   "due": 0.34286,
+   "hot": 0.24768,
+   "obvious": 0.26162,
    "tennis": 0.12
   },
   "segments": {
@@ -3218,20 +3544,20 @@
     "pl": 1.5
    },
    "League: NCAAB": {
-    "n": 23,
+    "n": 24,
     "w": 5,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 35.0,
-    "pl": 22.2
+    "risked": 36.0,
+    "pl": 21.2
    },
    "Market: ML": {
-    "n": 32,
+    "n": 33,
     "w": 6,
-    "l": 26,
+    "l": 27,
     "p": 0,
-    "risked": 52.5,
-    "pl": 16.1
+    "risked": 53.5,
+    "pl": 15.1
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 7,
@@ -3250,12 +3576,12 @@
     "pl": -13.45
    },
    "Signal: too obvious": {
-    "n": 18,
+    "n": 19,
     "w": 4,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 31.0,
-    "pl": 15.2
+    "risked": 32.0,
+    "pl": 14.2
    },
    "League: NHL": {
     "n": 7,
@@ -3298,12 +3624,12 @@
     "pl": -2.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 11,
+    "n": 12,
     "w": 4,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 11.0,
-    "pl": 38.4
+    "risked": 12.0,
+    "pl": 37.4
    },
    "League: NBA": {
     "n": 5,
@@ -3339,6 +3665,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.086 -> +0.080). Cold spot: Odds: dog (+200 to +399) (4-19, -13.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-8, +37.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Southern Utah Thunderbirds ML",
+        "price": 1040,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Southern Utah Thunderbirds 58, Utah Utes 68"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0864,
+      "new": 0.0797,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0502,
+      "new": -0.0441,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0333,
+      "new": 0.0272,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0492,
+      "new": -0.0552,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2637,
+      "new": 0.2616,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 19,
+      "pl": -13.45
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 8,
+      "pl": 37.4
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Campfire notes: Graded 2: 0-2-0, -4.00u. Trusting home teams more now (weight -0.080 -> -0.050). Cold spot: Odds: dog (+200 to +399) (4-19, -13.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-7, +38.4u). Leaning in.",
@@ -5274,7 +5688,7 @@
     ]
    }
   ],
-  "graded": 41,
+  "graded": 42,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5395,20 +5809,35 @@
      "obvious": 0.26369,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-23",
+    "w": {
+     "move": 0.05717,
+     "rec": 0.07968,
+     "dog": -0.05522,
+     "home": -0.04406,
+     "over": 0.0,
+     "long": 0.02719,
+     "due": 0.34286,
+     "hot": 0.24768,
+     "obvious": 0.26162,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-23T02:52:12.114696+00:00",
+ "updated": "2026-12-23T06:28:19.144347+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 33,
+  "losses": 34,
   "pushes": 0,
   "voids": 1,
-  "pending": 1,
-  "units": 13.45,
-  "risked": 70.5,
-  "roi": 0.1908,
-  "win_pct": 0.1951
+  "pending": 5,
+  "units": 12.45,
+  "risked": 71.5,
+  "roi": 0.1741,
+  "win_pct": 0.1905
  }
 }

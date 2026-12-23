@@ -418,15 +418,17 @@
    "id": "cartel-2026-12-22-401910170-SPREAD-home",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Les cuento lo que vi en las l\u00edneas de hoy. Noche de NBA, noche de cobrar. Mi favorita de la NBA para hoy. En DraftKings pagan Oklahoma City Thunder -2.5 a -109: 52.1% impl\u00edcito, 49.8% ya sin el jugo. La l\u00ednea de apertura fue +2.5 -108, y el dinero la empuj\u00f3 14.0% hacia este lado. Mis cuentas: 57.0% de probabilidad, +9.4% de valor por unidad. Le pregunt\u00e9 a la abuela y ella tambi\u00e9n le va. Nos vemos en la ventanilla."
+   "reasoning": "Les cuento lo que vi en las l\u00edneas de hoy. Noche de NBA, noche de cobrar. Mi favorita de la NBA para hoy. En DraftKings pagan Oklahoma City Thunder -2.5 a -109: 52.1% impl\u00edcito, 49.8% ya sin el jugo. La l\u00ednea de apertura fue +2.5 -108, y el dinero la empuj\u00f3 14.0% hacia este lado. Mis cuentas: 57.0% de probabilidad, +9.4% de valor por unidad. Le pregunt\u00e9 a la abuela y ella tambi\u00e9n le va. Nos vemos en la ventanilla.",
+   "final": "Detroit Pistons 127, Oklahoma City Thunder 117",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401920725",
@@ -475,15 +477,17 @@
    "id": "cartel-2026-12-22-401920725-ML-home",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Ni se levanten, que esto va r\u00e1pido. El deporte universitario tambi\u00e9n deja. La l\u00ednea en DraftKings: Eastern Washington Eagles a ganar +167, que es 37.5% impl\u00edcito y 35.8% justo. Seg\u00fan la tabla, a Eastern Washington Eagles lo tienen subestimado por un 29.6%. Yo lo tengo en 42.6% de que se cobre, +13.8% por unidad. Llevo 1-2-0 en apuestas de B\u00e1squet universitario, +1.4u (tama\u00f1o x1.45). El que no arriesga no gana, pero el que no calcula pierde. Ah\u00ed se las dejo."
+   "reasoning": "Ni se levanten, que esto va r\u00e1pido. El deporte universitario tambi\u00e9n deja. La l\u00ednea en DraftKings: Eastern Washington Eagles a ganar +167, que es 37.5% impl\u00edcito y 35.8% justo. Seg\u00fan la tabla, a Eastern Washington Eagles lo tienen subestimado por un 29.6%. Yo lo tengo en 42.6% de que se cobre, +13.8% por unidad. Llevo 1-2-0 en apuestas de B\u00e1squet universitario, +1.4u (tama\u00f1o x1.45). El que no arriesga no gana, pero el que no calcula pierde. Ah\u00ed se las dejo.",
+   "final": "Washington State Cougars 65, Eastern Washington Eagles 59",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
   },
   {
    "event_id": "401919013",
@@ -667,6 +671,254 @@
    "id": "cartel-2026-12-22-401874411-SPREAD-home",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
+   "result": "win",
+   "pl": 1.802,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Mi abuelo ya dio su bendici\u00f3n a esta. El deporte universitario tambi\u00e9n deja. La l\u00ednea en bet365 NJ: Washington Huskies -9.5 -111, que es 52.6% impl\u00edcito y 50.2% justo. Abri\u00f3 en -4.5 -110 y el mercado se movi\u00f3 15.0% hacia este lado. Seg\u00fan la tabla, a Washington Huskies lo tienen sobrevalorado por un 10.5%. Yo lo tengo en 57.4% de que se cobre, +9.0% por unidad. Que Dios reparta suerte.",
+   "final": "Arizona State Sun Devils 23, Washington Huskies 41",
+   "graded_at": "2026-12-23T06:28:17.355446+00:00"
+  },
+  {
+   "event_id": "401910174",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-24T00:00Z",
+   "matchup": "Cleveland Cavaliers @ Washington Wizards",
+   "market": "ML",
+   "side": "home",
+   "team": "Washington Wizards",
+   "pick": "Washington Wizards a ganar",
+   "line": null,
+   "open_line": null,
+   "price": 258,
+   "open_price": 258,
+   "implied": 0.2793,
+   "fair": 0.2684,
+   "prob": 0.3251,
+   "ev": 0.1639,
+   "units": 2.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.2898298408169306,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.094,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910174",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=500",
+   "read_at": "2026-12-23T06:28:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Washington Wizards ML",
+   "love": "NBA",
+   "id": "cartel-2026-12-23-401910174-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Ni se levanten, que esto va r\u00e1pido. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. En DraftKings pagan Washington Wizards a ganar a +258: 27.9% impl\u00edcito, 26.8% ya sin el jugo. Los r\u00e9cords dicen que Washington Wizards est\u00e1 subestimado por un 25.8%. Yo lo tengo en 32.5% de que se cobre, +16.4% por unidad. Llevo 2-3-0 en perros, +3.9u (tama\u00f1o x1.09). Que Dios reparta suerte."
+  },
+  {
+   "event_id": "401920577",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-24T01:00Z",
+   "matchup": "St. John's Red Storm @ Seton Hall Pirates",
+   "market": "ML",
+   "side": "home",
+   "team": "Seton Hall Pirates",
+   "pick": "Seton Hall Pirates a ganar",
+   "line": null,
+   "open_line": null,
+   "price": 271,
+   "open_price": 231,
+   "implied": 0.2695,
+   "fair": 0.2587,
+   "prob": 0.3151,
+   "ev": 0.1692,
+   "units": 2.5,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.30907197051755875,
+    "rec": 1.8984547569111367,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.507,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920577",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Seton Hall Pirates ML",
+   "id": "cartel-2026-12-23-401920577-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Le entro a lo universitario cuando el n\u00famero lo pide. DraftKings tiene Seton Hall Pirates a ganar en +271 (27.0% impl\u00edcito, 25.9% sin la comisi\u00f3n). La l\u00ednea de apertura fue +231, y el dinero la empuj\u00f3 3.1% en contra de este lado. Seg\u00fan la tabla, a Seton Hall Pirates lo tienen subestimado por un 38.0%. Mis cuentas: 31.5% de probabilidad, +16.9% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.51). El que no arriesga no gana, pero el que no calcula pierde. Esto es puro an\u00e1lisis, compadre."
+  },
+  {
+   "event_id": "401920576",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-23T23:00Z",
+   "matchup": "Marquette Golden Eagles @ Butler Bulldogs",
+   "market": "ML",
+   "side": "home",
+   "team": "Butler Bulldogs",
+   "pick": "Butler Bulldogs a ganar",
+   "line": null,
+   "open_line": null,
+   "price": 268,
+   "open_price": 213,
+   "implied": 0.2717,
+   "fair": 0.2608,
+   "prob": 0.3118,
+   "ev": 0.1476,
+   "units": 2.0,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -0.45422389258731266,
+    "rec": 1.6684854009819328,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.507,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920576",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Butler Bulldogs ML",
+   "id": "cartel-2026-12-23-401920576-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Silencio en la mesa, que el patr\u00f3n est\u00e1 hablando. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings ofrece Butler Bulldogs a ganar +268. Impl\u00edcito 27.2%; sin la comisi\u00f3n queda en 26.1%. Abri\u00f3 en +213 y el mercado se movi\u00f3 4.5% en contra de este lado. Viendo los r\u00e9cords, Butler Bulldogs est\u00e1 subestimado por cerca de 33.4%. Mi n\u00famero: 31.2% de que pegue, valor esperado de +14.8% por unidad. As\u00ed me ha ido en perros: 2-3-0, +3.9u, por eso el tama\u00f1o va x1.51. El chamaco ya sali\u00f3 corriendo a apostar. \u00c9chenle ganas."
+  },
+  {
+   "event_id": "401874412",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-23T19:00Z",
+   "matchup": "Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Louisiana Ragin' Cajuns",
+   "pick": "Louisiana Ragin' Cajuns -2.5",
+   "line": -2.5,
+   "open_line": 1.5,
+   "price": -126,
+   "open_price": -112,
+   "implied": 0.5575,
+   "fair": 0.5346,
+   "prob": 0.5981,
+   "ev": 0.0728,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.35,
+    "rec": -0.3962451947201729,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.95
+   },
+   "forced": false,
+   "seg_mult": 1.489,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-23T06:28:30+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Louisiana Ragin' Cajuns -2.5",
+   "public": {
+    "tickets": 52,
+    "money": 71,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-23T06:28:30+00:00",
+    "other": {
+     "tickets": 48,
+     "money": 29
+    }
+   },
+   "id": "cartel-2026-12-23-401874412-SPREAD-away",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -675,7 +927,64 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Mi abuelo ya dio su bendici\u00f3n a esta. El deporte universitario tambi\u00e9n deja. La l\u00ednea en bet365 NJ: Washington Huskies -9.5 -111, que es 52.6% impl\u00edcito y 50.2% justo. Abri\u00f3 en -4.5 -110 y el mercado se movi\u00f3 15.0% hacia este lado. Seg\u00fan la tabla, a Washington Huskies lo tienen sobrevalorado por un 10.5%. Yo lo tengo en 57.4% de que se cobre, +9.0% por unidad. Que Dios reparta suerte."
+   "reasoning": "B\u00e1jenle a la m\u00fasica, que esto es serio. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Louisiana Ragin' Cajuns -2.5 a -126: 55.8% impl\u00edcito, 53.5% ya sin el jugo. Arranc\u00f3 en +1.5 -112; desde entonces se ha movido 13.5% hacia nosotros. Los r\u00e9cords dicen que Louisiana Ragin' Cajuns est\u00e1 sobrevalorado por un 7.9%. Yo lo tengo en 59.8% de que se cobre, +7.3% por unidad. Llevo 2-2-0 en l\u00edneas que se movieron a favor, +1.5u (tama\u00f1o x1.49). Salud, y que caiga."
+  },
+  {
+   "event_id": "401928827",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-23T19:00Z",
+   "matchup": "Ohio Bobcats @ Robert Morris Colonials",
+   "market": "ML",
+   "side": "home",
+   "team": "Robert Morris Colonials",
+   "pick": "Robert Morris Colonials a ganar",
+   "line": null,
+   "open_line": null,
+   "price": 216,
+   "open_price": 229,
+   "implied": 0.3165,
+   "fair": 0.3033,
+   "prob": 0.3496,
+   "ev": 0.1048,
+   "units": 2.0,
+   "signal": "record edge",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.11880850786405772,
+    "rec": 0.3376286742867099,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928827",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261223&limit=500&groups=50",
+   "read_at": "2026-12-23T06:28:20+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Robert Morris Colonials ML",
+   "id": "cartel-2026-12-23-401928827-ML-home",
+   "date": "2026-12-23",
+   "made_at": "2026-12-23T06:28:19.144347+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Robert Morris Colonials a ganar +216, que es 31.6% impl\u00edcito y 30.3% justo. Seg\u00fan la tabla, a Robert Morris Colonials lo tienen subestimado por un 6.8%. Mis cuentas: 35.0% de probabilidad, +10.5% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.60). La mesa ha hablado."
   }
  ],
  "brain": {
@@ -688,29 +997,29 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.42974,
-   "rec": 0.30376,
-   "dog": 0.07721,
-   "home": 0.10884,
-   "over": -0.03195,
-   "long": -0.13049
+   "move": 0.42036,
+   "rec": 0.25504,
+   "dog": 0.05148,
+   "home": 0.07454,
+   "over": -0.03183,
+   "long": -0.13037
   },
   "segments": {
    "League: NCAAB": {
-    "n": 5,
-    "w": 2,
-    "l": 3,
-    "p": 0,
-    "risked": 11.0,
-    "pl": 3.865
-   },
-   "Market: ML": {
     "n": 6,
     "w": 2,
     "l": 4,
     "p": 0,
-    "risked": 12.5,
-    "pl": 2.365
+    "risked": 13.0,
+    "pl": 1.865
+   },
+   "Market: ML": {
+    "n": 7,
+    "w": 2,
+    "l": 5,
+    "p": 0,
+    "risked": 14.5,
+    "pl": 0.365
    },
    "Odds: dog (+200 to +399)": {
     "n": 5,
@@ -721,12 +1030,12 @@
     "pl": 3.865
    },
    "Signal: record edge": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 11.0,
-    "pl": 3.865
+    "risked": 13.0,
+    "pl": 1.865
    },
    "League: EPL": {
     "n": 1,
@@ -745,31 +1054,192 @@
     "pl": 2.74
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 3.5,
-    "pl": 1.24
+    "risked": 5.5,
+    "pl": -0.76
    },
    "Signal: steam (line moved our way)": {
+    "n": 4,
+    "w": 2,
+    "l": 2,
+    "p": 0,
+    "risked": 7.0,
+    "pl": 1.542
+   },
+   "League: NBA": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 3.0,
+    "pl": -3.0
+   },
+   "Market: SPREAD": {
     "n": 2,
     "w": 1,
     "l": 1,
     "p": 0,
     "risked": 3.5,
-    "pl": 1.24
+    "pl": 0.302
    },
-   "League: NBA": {
-    "n": 1,
-    "w": 0,
+   "Odds: fav (-149 to -101)": {
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.5,
-    "pl": -1.5
+    "risked": 3.5,
+    "pl": 0.302
+   },
+   "League: NCAAF": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 1.802
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Apuntes de la mesa: Calificadas 3: 1-2-0, -1.70u. Ahora conf\u00edo menos en los r\u00e9cords de los equipos (peso +0.304 -> +0.255). Zona caliente: perros (2-3, +3.9u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.7,
+      "picks": [
+       {
+        "pick": "Oklahoma City Thunder -2.5",
+        "price": -109,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Detroit Pistons 127, Oklahoma City Thunder 117"
+       },
+       {
+        "pick": "Eastern Washington Eagles a ganar",
+        "price": 167,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Washington State Cougars 65, Eastern Washington Eagles 59"
+       },
+       {
+        "pick": "Washington Huskies -9.5",
+        "price": -111,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.8,
+        "final": "Arizona State Sun Devils 23, Washington Huskies 41"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3038,
+      "new": 0.255,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1088,
+      "new": 0.0745,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0772,
+      "new": 0.0515,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4297,
+      "new": 0.4204,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.8,
+      "before": 1.0,
+      "after": 1.229
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -0.76,
+      "before": 1.137,
+      "after": 0.933
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": 1.86,
+      "before": 1.308,
+      "after": 1.127
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": 1.86,
+      "before": 1.308,
+      "after": 1.127
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": 0.36,
+      "before": 1.167,
+      "after": 1.022
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 3,
+      "pl": 3.87
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Apuntes de la mesa: Calificadas 1: 1-0-0, +4.94u. Ahora conf\u00edo m\u00e1s en los r\u00e9cords de los equipos (peso +0.258 -> +0.304). Zona caliente: ventaja por r\u00e9cord (2-3, +3.9u). Le subo.",
@@ -1149,7 +1619,7 @@
     ]
    }
   ],
-  "graded": 7,
+  "graded": 10,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -1172,21 +1642,32 @@
      "over": -0.03195,
      "long": -0.13049
     }
+   },
+   {
+    "date": "2026-12-23",
+    "w": {
+     "move": 0.42036,
+     "rec": 0.25504,
+     "dog": 0.05148,
+     "home": 0.07454,
+     "over": -0.03183,
+     "long": -0.13037
+    }
    }
   ]
  },
- "updated": "2026-12-23T02:52:12.114696+00:00",
+ "updated": "2026-12-23T06:28:19.144347+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 3,
-  "losses": 4,
+  "wins": 4,
+  "losses": 6,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 5.11,
-  "risked": 14.5,
-  "roi": 0.3524,
-  "win_pct": 0.4286
+  "pending": 5,
+  "units": 3.41,
+  "risked": 20.0,
+  "roi": 0.1705,
+  "win_pct": 0.4
  }
 }

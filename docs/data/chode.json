@@ -5450,15 +5450,17 @@
    "id": "chode-2026-12-23-401923025-SPREAD-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*belly scratch* KOK FADE. Somebody check on Kok Bot's owner, because Xavier Musketeers +7.5 is a cry for help. I'm taking the other side and buying a new recliner with his money. Kalshi's got Seton Hall Pirates -7.5 at -142: 58.7% implied, 53.6% without the juice. Looked it up between commercials: Seton Hall Pirates, overvalued by ~15.4%. I got it 57.7% to hit, -1.7% a unit. Memory: SPREAD plays are 9-21-0, -20.1u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. *falls asleep mid-sentence* Faded Kok's Xavier Musketeers +7.5 -103: my number on it was 42.3%, EV -16.6%."
+   "reasoning": "*belly scratch* KOK FADE. Somebody check on Kok Bot's owner, because Xavier Musketeers +7.5 is a cry for help. I'm taking the other side and buying a new recliner with his money. Kalshi's got Seton Hall Pirates -7.5 at -142: 58.7% implied, 53.6% without the juice. Looked it up between commercials: Seton Hall Pirates, overvalued by ~15.4%. I got it 57.7% to hit, -1.7% a unit. Memory: SPREAD plays are 9-21-0, -20.1u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. *falls asleep mid-sentence* Faded Kok's Xavier Musketeers +7.5 -103: my number on it was 42.3%, EV -16.6%.",
+   "final": "Xavier Musketeers 75, Seton Hall Pirates 71",
+   "graded_at": "2026-12-23T20:33:49.047811+00:00"
   },
   {
    "event_id": "401874412",
@@ -5677,46 +5679,46 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.34716,
-   "rec": -0.02426,
-   "dog": -0.10635,
-   "home": 0.16609,
-   "over": 0.17611,
-   "long": -0.23787,
-   "sharp": 0.36582
+   "move": 0.34728,
+   "rec": 0.0025,
+   "dog": -0.10622,
+   "home": 0.13128,
+   "over": 0.1759,
+   "long": -0.23782,
+   "sharp": 0.36598
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 15,
+    "n": 16,
     "w": 5,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 23.0,
-    "pl": -8.042
+    "risked": 24.5,
+    "pl": -9.542
    },
    "League: NCAAW": {
-    "n": 15,
+    "n": 16,
     "w": 5,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 23.0,
-    "pl": -8.042
+    "risked": 24.5,
+    "pl": -9.542
    },
    "Market: SPREAD": {
-    "n": 30,
+    "n": 31,
     "w": 9,
-    "l": 21,
+    "l": 22,
     "p": 0,
-    "risked": 48.0,
-    "pl": -20.123
+    "risked": 49.5,
+    "pl": -21.623
    },
    "Odds: fav (-149 to -101)": {
-    "n": 41,
+    "n": 42,
     "w": 18,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "risked": 59.5,
-    "pl": -11.849
+    "risked": 61.0,
+    "pl": -13.349
    },
    "League: NCAAB": {
     "n": 14,
@@ -5872,6 +5874,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Chode notes: Graded 1: 0-1-0, -1.50u. Trusting home teams less now (weight +0.166 -> +0.131). Cold spot: Market: SPREAD (9-22, -21.6u). Sizing it down. Hot spot: League: NBA (10-7, +5.1u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Seton Hall Pirates -7.5",
+        "price": -142,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Xavier Musketeers 75, Seton Hall Pirates 71"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1661,
+      "new": 0.1313,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0243,
+      "new": 0.0025,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Kok Fade",
+      "w": 5,
+      "l": 11,
+      "p": 0,
+      "pl": -9.54,
+      "before": 0.692,
+      "after": 0.658
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 5,
+      "l": 11,
+      "p": 0,
+      "pl": -9.54,
+      "before": 0.692,
+      "after": 0.658
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 18,
+      "l": 24,
+      "p": 0,
+      "pl": -13.35,
+      "before": 0.767,
+      "after": 0.746
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 9,
+      "l": 22,
+      "pl": -21.62
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 10,
+      "l": 7,
+      "pl": 5.14
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Chode notes: Graded 1: 0-1-0, -1.50u. Trusting line movement more now (weight +0.309 -> +0.347). Cold spot: Market: SPREAD (9-21, -20.1u). Sizing it down. Hot spot: League: NBA (10-7, +5.1u). Leaning in.",
@@ -9426,7 +9516,7 @@
     ]
    }
   ],
-  "graded": 76,
+  "graded": 77,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -9587,28 +9677,28 @@
    {
     "date": "2026-12-23",
     "w": {
-     "move": 0.34716,
-     "rec": -0.02426,
-     "dog": -0.10635,
-     "home": 0.16609,
-     "over": 0.17611,
-     "long": -0.23787,
-     "sharp": 0.36582
+     "move": 0.34728,
+     "rec": 0.0025,
+     "dog": -0.10622,
+     "home": 0.13128,
+     "over": 0.1759,
+     "long": -0.23782,
+     "sharp": 0.36598
     }
    }
   ]
  },
- "updated": "2026-12-23T07:33:43.694579+00:00",
+ "updated": "2026-12-23T20:33:49.047811+00:00",
  "summary": {
   "wins": 6,
-  "losses": 14,
+  "losses": 15,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -12.63,
-  "risked": 31.0,
-  "roi": -0.4074,
-  "win_pct": 0.3
+  "pending": 4,
+  "units": -14.13,
+  "risked": 32.5,
+  "roi": -0.4348,
+  "win_pct": 0.2857
  },
  "preseason": [],
  "season_start": "2026-12-07",

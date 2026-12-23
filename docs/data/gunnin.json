@@ -3498,15 +3498,17 @@
    "id": "gunnin-2026-12-23-401915971-ML-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: longshot (+400 to +1000)",
     "Signal: too obvious"
    ],
-   "reasoning": "*creaks back in the rocker* The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. Over yonder at Kalshi: Incarnate Word Cardinals ML +841. That's 10.6% implied, 10.4% once ya drain the juice. Accordin' to the records, Incarnate Word Cardinals's undervalued by roughly 29.1%. I r-reckon 12.3% to cash, +15.8% a unit. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.40. That's all she wrote, darlin'. No-vig, the favorite's 90% to win."
+   "reasoning": "*creaks back in the rocker* The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. Over yonder at Kalshi: Incarnate Word Cardinals ML +841. That's 10.6% implied, 10.4% once ya drain the juice. Accordin' to the records, Incarnate Word Cardinals's undervalued by roughly 29.1%. I r-reckon 12.3% to cash, +15.8% a unit. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.40. That's all she wrote, darlin'. No-vig, the favorite's 90% to win.",
+   "final": "Incarnate Word Cardinals 69, SMU Mustangs 79",
+   "graded_at": "2026-12-23T20:33:49.047811+00:00"
   }
  ],
  "brain": {
@@ -3523,15 +3525,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.05717,
-   "rec": 0.07968,
-   "dog": -0.05522,
-   "home": -0.04406,
+   "move": 0.05716,
+   "rec": 0.06891,
+   "dog": -0.06254,
+   "home": -0.03662,
    "over": 0.0,
-   "long": 0.02719,
-   "due": 0.34286,
-   "hot": 0.24768,
-   "obvious": 0.26162,
+   "long": 0.01977,
+   "due": 0.34281,
+   "hot": 0.24774,
+   "obvious": 0.25908,
    "tennis": 0.12
   },
   "segments": {
@@ -3552,20 +3554,20 @@
     "pl": 21.2
    },
    "Market: ML": {
-    "n": 33,
+    "n": 34,
     "w": 6,
-    "l": 27,
+    "l": 28,
     "p": 0,
-    "risked": 53.5,
-    "pl": 15.1
+    "risked": 54.5,
+    "pl": 14.1
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 7,
+    "n": 8,
     "w": 0,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 11.5,
-    "pl": -11.5
+    "risked": 12.5,
+    "pl": -12.5
    },
    "Odds: dog (+200 to +399)": {
     "n": 23,
@@ -3576,12 +3578,12 @@
     "pl": -13.45
    },
    "Signal: too obvious": {
-    "n": 19,
+    "n": 20,
     "w": 4,
-    "l": 15,
+    "l": 16,
     "p": 0,
-    "risked": 32.0,
-    "pl": 14.2
+    "risked": 33.0,
+    "pl": 13.2
    },
    "League: NHL": {
     "n": 7,
@@ -3616,12 +3618,12 @@
     "pl": 8.95
    },
    "League: NCAAW": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 2.5,
-    "pl": -2.5
+    "risked": 3.5,
+    "pl": -3.5
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 12,
@@ -3665,6 +3667,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.080 -> +0.069). Cold spot: Odds: dog (+200 to +399) (4-19, -13.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-8, +37.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Incarnate Word Cardinals ML",
+        "price": 841,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Incarnate Word Cardinals 69, SMU Mustangs 79"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0797,
+      "new": 0.0689,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0441,
+      "new": -0.0366,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0272,
+      "new": 0.0198,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0552,
+      "new": -0.0625,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2616,
+      "new": 0.2591,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.5,
+      "before": 0.759,
+      "after": 0.697
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 19,
+      "pl": -13.45
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 8,
+      "pl": 37.4
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.086 -> +0.080). Cold spot: Odds: dog (+200 to +399) (4-19, -13.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-8, +37.4u). Leaning in.",
@@ -5688,7 +5788,7 @@
     ]
    }
   ],
-  "graded": 42,
+  "graded": 43,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5813,31 +5913,31 @@
    {
     "date": "2026-12-23",
     "w": {
-     "move": 0.05717,
-     "rec": 0.07968,
-     "dog": -0.05522,
-     "home": -0.04406,
+     "move": 0.05716,
+     "rec": 0.06891,
+     "dog": -0.06254,
+     "home": -0.03662,
      "over": 0.0,
-     "long": 0.02719,
-     "due": 0.34286,
-     "hot": 0.24768,
-     "obvious": 0.26162,
+     "long": 0.01977,
+     "due": 0.34281,
+     "hot": 0.24774,
+     "obvious": 0.25908,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-23T07:33:43.694579+00:00",
+ "updated": "2026-12-23T20:33:49.047811+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 34,
+  "losses": 35,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 12.45,
-  "risked": 71.5,
-  "roi": 0.1741,
-  "win_pct": 0.1905
+  "pending": 4,
+  "units": 11.45,
+  "risked": 72.5,
+  "roi": 0.1579,
+  "win_pct": 0.186
  }
 }

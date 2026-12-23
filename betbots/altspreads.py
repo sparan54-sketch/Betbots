@@ -5,7 +5,8 @@ The three alt spreads come from his own ranking of the day's game plays (moneyli
 moved to the SAFEST alternate spread for the same team that still pays +105 or better (the line with the most points,
 or fewest points given, priced from +105 to +150). Totals aren't spreads, so they're passed over for the next play.
 
-Prices come from The Odds API, event by event (only "alternate_spreads", 1 credit a game), US books, the best price
+Prices come from ParlayAPI first (betbots/parlay.py, the free backup source), then The Odds API, event by event
+(only "alternate_spreads", 1 credit a game on either), US books, the best price
 at the chosen line (bet365 or Stake first when either has it). At most CREDIT_BUDGET reads a day. A play with no
 qualifying alt spread is passed over for his next-ranked one; when fewer than three qualify, his regular best-ranked
 picks fill the slots and his post says so. The play's own line rides along on the pick and is graded alongside at
@@ -15,7 +16,7 @@ import urllib.error
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import altlines
+from . import altlines, parlay
 from .odds import implied, in_range, odds_bucket
 
 FROM = "2026-12-23"
@@ -40,7 +41,24 @@ def event_odds(league, event_id):
     return altlines._cache[url]
 
 
+def _odds_api_ok():
+    left = altlines.CREDITS["left"]
+    return bool(altlines.api_key()) and (left is None or left >= CREDIT_FLOOR)
+
+
 def _lookup(r):
+    """ParlayAPI first (the free backup source, saving The Odds API's credits for props), then The Odds API."""
+    if parlay.key():
+        try:
+            ev = altlines.match_event(parlay.events(r["league"]), r)
+            if ev:
+                got = parlay.event_odds(r["league"], ev["id"])
+                if got["bookmakers"]:
+                    return got
+        except (urllib.error.URLError, OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+            print(f"  ParlayAPI read failed for {r['pick']} ({type(e).__name__}); trying The Odds API")
+    if not _odds_api_ok():
+        return None
     ev = altlines.match_event(altlines.events(r["league"]), r)
     return event_odds(r["league"], ev["id"]) if ev else None
 
@@ -82,10 +100,10 @@ def swap(row, alt, odds, why_original, segments):
     new = dict(row)
     new[KEY] = {"original": {**{k: row.get(k) for k in altlines.ORIGINAL}, "segments": segments},
                 "why_original": why_original}
-    url = odds["url"]
+    url, src = odds["url"], odds.get("source") or altlines.SOURCE
     new.update(market="SPREAD", line=alt["point"], price=alt["price"], implied=round(implied(alt["price"]), 4),
-               book=alt["book"], source_name=altlines.SOURCE, source_url=url, fetched_from=url,
-               read_at=odds["read_at"], books_checked=[f"{b} ({altlines.SOURCE})" for b in alt["books_checked"]],
+               book=alt["book"], source_name=src, source_url=url, fetched_from=url,
+               read_at=odds["read_at"], books_checked=[f"{b} ({src})" for b in alt["books_checked"]],
                open_line=None, open_price=None, bucket=odds_bucket(alt["price"]),
                pick=altlines.pick_text(row["team"], "SPREAD", row["side"], alt["point"]))
     return new
@@ -112,11 +130,10 @@ def apply(bot, st, card, pool, now, label, lookup=None, budget=CREDIT_BUDGET):
         return card, f"No alt spreads today: {why}."
 
     if lookup is None:
-        if not altlines.api_key():
-            return short("no ODDS_API_KEY set")
-        left = altlines.CREDITS["left"]
-        if left is not None and left < CREDIT_FLOOR:
-            return short(f"only {left} Odds API credits left")
+        if not parlay.key() and not altlines.api_key():
+            return short("no PARLAY_API_KEY or ODDS_API_KEY set")
+        if not parlay.key() and not _odds_api_ok():
+            return short(f"only {altlines.CREDITS['left']} Odds API credits left")
         lookup = _lookup
     used = {r["event_id"] for r in keep}
     seen, ranked = set(), []

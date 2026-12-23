@@ -26,6 +26,9 @@ def main():
     a = ap.parse_args()
     tomorrow = (datetime.now(timezone.utc).astimezone(engine.ET) + timedelta(days=1)).date()
     given = datetime.strptime(a.date, "%Y-%m-%d").date() if a.date else None
+    if a.command in ("grade", "daily", "nightly", "picks"):
+        from . import parlay
+        parlay.status()          # one free call: is the backup line source's key working?
     if a.command in ("grade", "daily", "nightly"):
         engine.cmd_grade(a.data_dir)
     only = set(a.bots.split(",")) if a.bots else None

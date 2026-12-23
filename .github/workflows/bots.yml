@@ -50,6 +50,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}  # optional: posts announcements
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}  # Joey's alt-line trial (The Odds API); without it the trial skips
+          PARLAY_API_KEY: ${{ secrets.PARLAY_API_KEY }}  # ParlayAPI, the free backup line source (Joey's alt spreads)
         run: python -m betbots ${{ steps.cmd.outputs.c }}
       - name: Commit ledgers
         if: steps.cmd.outputs.c != 'skip'

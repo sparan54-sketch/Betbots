@@ -46,8 +46,10 @@ The two alt props are unchanged (below: +200 or better, sized from his learning)
 his top-ranked moneyline and spread plays of the day, each moved to the **safest alternate spread for the same team
 that still pays +105 or better** (the line with the most points, or the fewest given, priced +105 to +150; never the
 play's own line). Totals aren't spreads, so they're passed over for his next-ranked play, as is a play with no
-qualifying alt spread. Prices from The Odds API (`alternate_spreads`, 1 credit a game, at most 6 a day, no reads under
-10 credits left). Fewer than three qualify: his regular picks fill the slots and his post says so. The line he moved
+qualifying alt spread. Prices from **ParlayAPI** first (`betbots/parlay.py`, the free backup line source: 1,000 credits a month, key in
+the GitHub secret `PARLAY_API_KEY`), then The Odds API when ParlayAPI fails or has no game (`alternate_spreads`, 1
+credit a game on either, at most 6 a day, no Odds API reads under 10 credits left). Every run's log starts with one
+free ParlayAPI check that says whether the key works. Fewer than three qualify: his regular picks fill the slots and his post says so. The line he moved
 off is graded alongside at the same stake (tracked, never counted), and his brain learns from that line. His card still
 risks at least 10u a day. The player prop of the day and the Taco Tuesday special ran through Dec 23, 2026.
 

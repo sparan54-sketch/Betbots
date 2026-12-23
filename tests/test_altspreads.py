@@ -81,5 +81,51 @@ class Apply(unittest.TestCase):
         self.assertEqual((p["result"], sh["result"], sh["pick"]), ("loss", "win", "Miami Heat -3.5"))
 
 
+
+class Sources(unittest.TestCase):
+    """ParlayAPI first; any failure falls back to The Odds API."""
+    def setUp(self):
+        from unittest import mock
+        from betbots import parlay, altlines
+        self.mock, self.parlay, self.altlines = mock, parlay, altlines
+        ev = [{"id": "p1", "home_team": "Miami Heat", "away_team": "Indiana Pacers", "commence_time": "2026-12-08T00:00:00Z"}]
+        self.patches = [mock.patch.dict("os.environ", {"PARLAY_API_KEY": "k", "ODDS_API_KEY": "k"}),
+                        mock.patch.object(parlay, "events", return_value=ev),
+                        mock.patch.object(altlines, "events", return_value=[dict(ev[0], id="o1")])]
+        for p in self.patches:
+            p.start()
+        self.addCleanup(lambda: [p.stop() for p in self.patches])
+
+    def test_parlay_first(self):
+        got = dict(odds(HEAT), source="ParlayAPI")
+        with self.mock.patch.object(self.parlay, "event_odds", return_value=got) as pe, \
+                self.mock.patch.object(altspreads, "event_odds") as oe:
+            self.assertIs(altspreads._lookup(r(1)), got)
+            pe.assert_called_once_with("NBA", "p1")
+            oe.assert_not_called()
+        out, _ = altspreads.apply(JOEY, {"picks": [], "brain": B.new_brain(JOEY.prior)}, [r(1)], [r(1)], NOW,
+                                  "2026-12-24", lookup=lambda x: got)
+        self.assertEqual(out[0]["source_name"], "ParlayAPI")
+
+    def test_falls_back_to_the_odds_api(self):
+        import urllib.error
+        bad = urllib.error.HTTPError("u", 403, "OUT_OF_USAGE_CREDITS", {}, None)
+        with self.mock.patch.object(self.parlay, "event_odds", side_effect=bad), \
+                self.mock.patch.object(altspreads, "event_odds", return_value=odds(HEAT)) as oe:
+            self.assertEqual(altspreads._lookup(r(1))["bookmakers"], odds(HEAT)["bookmakers"])
+            oe.assert_called_once_with("NBA", "o1")
+
+    def test_parlay_answer_shapes(self):
+        from unittest import mock
+        self.patches[1].stop()
+        self.patches.pop(1)
+        self.parlay._cache.clear()
+        with mock.patch.object(self.parlay, "_get", return_value={"data": [{"id": "x", "home": "A", "away": "B",
+                                                                             "start_time": "2026-12-08T00:00:00Z"}]}):
+            self.assertEqual(self.parlay.events("NBA")[0]["home_team"], "A")
+        with mock.patch.object(self.parlay, "_get", return_value=[{"bookmakers": [{"title": "Bk"}]}]):
+            self.assertEqual(self.parlay.event_odds("NBA", "x")["bookmakers"], [{"title": "Bk"}])
+
+
 if __name__ == "__main__":
     unittest.main()

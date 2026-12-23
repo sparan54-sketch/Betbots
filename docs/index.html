@@ -159,6 +159,7 @@
   @keyframes glint { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
   @keyframes wave { from { transform: translateX(-4px); } to { transform: translateX(4px); } }
   @keyframes typing { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+  @keyframes knead { 0%,100% { transform: translateY(0); } 50% { transform: translateY(2.5px); } }
   @keyframes kick { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
   @keyframes toast { 0%,70%,100% { transform: rotate(0deg); } 80%,90% { transform: rotate(-14deg); } }
   @keyframes rage { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
@@ -763,7 +764,9 @@ function joeyScene(m) {
   <!-- gate -->
   <g fill="#d4af37"><rect x="232" y="420" width="16" height="70"/><rect x="384" y="420" width="16" height="70"/>${Array.from({ length: 11 }, (_, i) => `<rect x="${252 + i * 12}" y="${432 + Math.abs(5 - i) * 2}" width="4" height="${56 - Math.abs(5 - i) * 2}"/>`).join("")}<rect x="248" y="444" width="136" height="4"/></g>
   ${palm(110, 400, 170, 1.05, 0)}${palm(585, 390, 150, .95, 1.1)}${palm(630, 398, 110, .7, .6)}${palm(40, 560, 260, 1.4, 2)}${palm(600, 560, 230, 1.25, 1.6)}
-  ${joeyBot(486, 552, 1.18)}
+  ${mrsKok(486, 552, 1.18).back}
+  ${joeyBot(486, 552, 1.18, "Joey Chestnut Bot eating a whole roast hog while Mrs. Kok Bot rubs his shoulders")}
+  ${mrsKok(486, 552, 1.18).front}
   ${m === "hot" ? fireworks() : ""}${m === "cold" ? storm() : ""}
   </svg>`;
 }
@@ -1168,6 +1171,45 @@ function kokBot(x, y, s) {
 }
 // Joey Chestnut Bot: big man in a green Miami #74 jersey (team name and colours only, no logo),
 // green headband, short locs, taped wrists, pulling pork off a whole roast hog. Ground point at (0,0)
+// Mrs. Kok Bot at Joey's place: blonde, in a "MRS. KOK" jersey, standing behind Joey Chestnut Bot and rubbing his
+// shoulders. Same frame as joeyBot (x, y, s): .back goes under him, .front (her hands on his shoulders) over him.
+function mrsKok(x, y, s) {
+  const sk = "#f1c6a4", sh = "#d9a27e", hair = "#f3d36b", hair2 = "#d9b44a", J = "#e76624", J2 = "#b94c14";
+  const wrap = inner => `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:bob 2.6s ease-in-out infinite">${inner}</g></g>`;
+  const back = wrap(`<g role="img" aria-label="Mrs. Kok Bot, blonde, in a MRS. KOK jersey, giving Joey Chestnut Bot a shoulder massage">
+    <ellipse cx="-74" cy="0" rx="30" ry="5" fill="#000" opacity=".18"/>
+    <!-- legs and sneakers -->
+    <rect x="-88" y="-92" width="11" height="86" rx="5" fill="${sk}" stroke="${sh}" stroke-width="1.2"/><rect x="-70" y="-92" width="11" height="86" rx="5" fill="${sk}" stroke="${sh}" stroke-width="1.2"/>
+    <ellipse cx="-84" cy="-5" rx="10" ry="5" fill="#fff" stroke="#aaa" stroke-width="1"/><ellipse cx="-63" cy="-5" rx="10" ry="5" fill="#fff" stroke="#aaa" stroke-width="1"/>
+    <!-- hair down her back -->
+    <path d="M-88 -244 Q-94 -206 -90 -186 Q-76 -192 -66 -190 Q-56 -192 -42 -186 Q-38 -206 -44 -244Z" fill="${hair2}"/>
+    <!-- jersey, worn long like a dress -->
+    <path d="M-96 -210 Q-104 -160 -98 -92 H-50 Q-44 -160 -38 -210 Q-52 -222 -67 -222 Q-82 -222 -96 -210Z" fill="${J}" stroke="${J2}" stroke-width="2"/>
+    <path d="M-98 -100 H-50" stroke="#fff" stroke-width="3"/>
+    <path d="M-76 -221 L-67 -210 L-58 -221" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M-73 -221 L-67 -213 L-61 -221Z" fill="${sk}"/>
+    <text x="-68" y="-196" text-anchor="middle" font-family="Bungee, sans-serif" font-size="9" fill="#fff">MRS.</text>
+    <text x="-68" y="-180" text-anchor="middle" font-family="Bungee, sans-serif" font-size="14" fill="#fff" stroke="${J2}" stroke-width=".8" paint-order="stroke">KOK</text>
+    ${["#e40303", "#ff8c00", "#ffed00", "#008026", "#004dff", "#750787"].map((c, i) => `<rect x="-99" y="${-206 + i * 2.4}" width="10" height="2.4" fill="${c}"/>`).join("")}
+    <!-- her far arm reaches behind his head to his right shoulder -->
+    <path d="M-46 -206 Q-4 -186 32 -164" stroke="${sh}" stroke-width="10" stroke-linecap="round" fill="none"/><path d="M-46 -206 Q-4 -186 32 -164" stroke="${sk}" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <!-- head -->
+    <rect x="-72" y="-230" width="10" height="10" fill="${sk}"/>
+    <circle cx="-67" cy="-242" r="17" fill="${sk}" stroke="${sh}" stroke-width="1.5"/>
+    <path d="M-86 -238 Q-90 -266 -67 -264 Q-44 -266 -48 -238 Q-52 -254 -64 -254 Q-76 -256 -86 -238Z" fill="${hair}"/>
+    <path d="M-86 -240 Q-90 -224 -84 -212 M-48 -240 Q-44 -224 -50 -212" stroke="${hair}" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M-76 -246 q3 -2 6 0 M-64 -246 q3 -2 6 0" stroke="#3a2a20" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <circle cx="-73" cy="-243" r="1.8" fill="#2a1d14"/><circle cx="-61" cy="-243" r="1.8" fill="#2a1d14"/>
+    <circle cx="-78" cy="-237" r="2.6" fill="#ff8fa3" opacity=".55"/><circle cx="-56" cy="-237" r="2.6" fill="#ff8fa3" opacity=".55"/>
+    <path d="M-72 -234 Q-67 -230 -62 -234" stroke="#d6336c" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- her near arm down to his left shoulder -->
+    <path d="M-92 -210 Q-100 -176 -58 -156" stroke="${sh}" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M-92 -210 Q-100 -176 -58 -156" stroke="${sk}" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M-96 -208 Q-99 -202 -98 -197" stroke="${J}" stroke-width="11" stroke-linecap="round" fill="none"/></g>`);
+  // the hands, kneading his shoulders
+  const front = wrap(`<g style="animation:knead 1.1s ease-in-out infinite"><ellipse cx="-50" cy="-154" rx="9" ry="6.5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/><path d="M-55 -151 v4 M-50 -150 v5 M-45 -151 v4" stroke="${sh}" stroke-width="1.1"/></g>
+    <g style="animation:knead 1.1s ease-in-out .55s infinite"><ellipse cx="36" cy="-158" rx="9" ry="6.5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/><path d="M31 -155 v4 M36 -154 v5 M41 -155 v4" stroke="${sh}" stroke-width="1.1"/></g>`);
+  return { back, front };
+}
+
 function joeyBot(x, y, s, aria = "Joey Chestnut Bot eating a whole roast hog") {
   const sk = "#6e4128", sh = "#4f2c19", G = "#005a37", O = "#f47321", hair = "#1b120d", pork = "#d99a66", pork2 = "#b4683a";
   const sleeve = side => {

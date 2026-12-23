@@ -1171,42 +1171,61 @@ function kokBot(x, y, s) {
 }
 // Joey Chestnut Bot: big man in a green Miami #74 jersey (team name and colours only, no logo),
 // green headband, short locs, taped wrists, pulling pork off a whole roast hog. Ground point at (0,0)
-// Mrs. Kok Bot at Joey's place: blonde, in a "MRS. KOK" jersey, standing behind Joey Chestnut Bot and rubbing his
-// shoulders. Same frame as joeyBot (x, y, s): .back goes under him, .front (her hands on his shoulders) over him.
+// Mrs. Kok Bot at Joey's place: blonde, in a fitted "MRS. KOK" jersey and denim shorts, standing behind Joey Chestnut
+// Bot and rubbing his shoulders. Same frame as joeyBot (x, y, s): .back goes under him, .front (her hands) over him.
 function mrsKok(x, y, s) {
-  const sk = "#f1c6a4", sh = "#d9a27e", hair = "#f3d36b", hair2 = "#d9b44a", J = "#e76624", J2 = "#b94c14";
+  const sk = "#f4cbaa", sh = "#d9a07f", lip = "#d0386b", eye = "#3a86d6",
+    H = "#f2cf6b", Hd = "#d7a83c", Hl = "#fbe9a8", J = "#e76624", J2 = "#b84a12", den = "#7196cf", denD = "#4f74ad";
   const wrap = inner => `<g transform="translate(${x} ${y}) scale(${s})"><g style="animation:bob 2.6s ease-in-out infinite">${inner}</g></g>`;
-  const back = wrap(`<g role="img" aria-label="Mrs. Kok Bot, blonde, in a MRS. KOK jersey, giving Joey Chestnut Bot a shoulder massage">
-    <ellipse cx="-74" cy="0" rx="30" ry="5" fill="#000" opacity=".18"/>
-    <!-- legs and sneakers -->
-    <rect x="-88" y="-92" width="11" height="86" rx="5" fill="${sk}" stroke="${sh}" stroke-width="1.2"/><rect x="-70" y="-92" width="11" height="86" rx="5" fill="${sk}" stroke="${sh}" stroke-width="1.2"/>
-    <ellipse cx="-84" cy="-5" rx="10" ry="5" fill="#fff" stroke="#aaa" stroke-width="1"/><ellipse cx="-63" cy="-5" rx="10" ry="5" fill="#fff" stroke="#aaa" stroke-width="1"/>
-    <!-- hair down her back -->
-    <path d="M-88 -244 Q-94 -206 -90 -186 Q-76 -192 -66 -190 Q-56 -192 -42 -186 Q-38 -206 -44 -244Z" fill="${hair2}"/>
-    <!-- jersey, worn long like a dress -->
-    <path d="M-96 -210 Q-104 -160 -98 -92 H-50 Q-44 -160 -38 -210 Q-52 -222 -67 -222 Q-82 -222 -96 -210Z" fill="${J}" stroke="${J2}" stroke-width="2"/>
-    <path d="M-98 -100 H-50" stroke="#fff" stroke-width="3"/>
-    <path d="M-76 -221 L-67 -210 L-58 -221" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round"/><path d="M-73 -221 L-67 -213 L-61 -221Z" fill="${sk}"/>
-    <text x="-68" y="-196" text-anchor="middle" font-family="Bungee, sans-serif" font-size="9" fill="#fff">MRS.</text>
-    <text x="-68" y="-180" text-anchor="middle" font-family="Bungee, sans-serif" font-size="14" fill="#fff" stroke="${J2}" stroke-width=".8" paint-order="stroke">KOK</text>
-    ${["#e40303", "#ff8c00", "#ffed00", "#008026", "#004dff", "#750787"].map((c, i) => `<rect x="-99" y="${-206 + i * 2.4}" width="10" height="2.4" fill="${c}"/>`).join("")}
+  const limb = (d, w) => `<path d="${d}" stroke="${sh}" stroke-width="${w + 2}" stroke-linecap="round" fill="none"/><path d="${d}" stroke="${sk}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
+  const eyeAt = (cx, outer) => `<path d="M${cx - 5} -243 Q${cx} -248.2 ${cx + 5} -243 Q${cx} -239.4 ${cx - 5} -243Z" fill="#fff"/>
+      <circle cx="${cx}" cy="-243.3" r="2.05" fill="${eye}"/><circle cx="${cx}" cy="-243.3" r="1" fill="#14202e"/><circle cx="${cx + .7}" cy="-244" r=".55" fill="#fff"/>
+      <path d="M${cx - 5.2} -243 Q${cx} -248 ${cx + 5.2} -243.1" stroke="#24170f" stroke-width="1.15" fill="none" stroke-linecap="round"/>
+      <path d="M${cx + outer * 5.2} -243.6 l${outer * 1.9} -1.9 M${cx + outer * 4} -245.6 l${outer * 1.4} -2" stroke="#24170f" stroke-width=".8" stroke-linecap="round"/>
+      <path d="M${cx - outer * 4.6} -250.6 Q${cx + outer * .5} -254 ${cx + outer * 5.8} -251" stroke="#8a6a35" stroke-width="1.2" fill="none" stroke-linecap="round"/>`;
+  const back = wrap(`<g role="img" aria-label="Mrs. Kok Bot, blonde, in a fitted MRS. KOK jersey and denim shorts, giving Joey Chestnut Bot a shoulder massage">
+    <ellipse cx="-68" cy="-1" rx="28" ry="4.5" fill="#000" opacity=".18"/>
+    <!-- legs and white sneakers -->
+    <path d="M-88 -101 Q-90 -62 -84 -32 Q-83 -18 -82 -9 H-74.5 Q-75 -20 -74.5 -32 Q-72 -64 -69 -101Z" fill="${sk}" stroke="${sh}" stroke-width="1.1"/>
+    <path d="M-67 -101 Q-65 -64 -62 -32 Q-61 -20 -61 -9 H-53.5 Q-53 -20 -54 -32 Q-52 -64 -47 -101Z" fill="${sk}" stroke="${sh}" stroke-width="1.1"/>
+    <path d="M-86 -9 Q-86 -14 -79 -14 Q-72 -14 -71 -9 L-70 -4 H-88Z" fill="#fff" stroke="#b9b9b9" stroke-width="1"/><path d="M-65 -9 Q-65 -14 -58 -14 Q-51 -14 -50 -9 L-49 -4 H-67Z" fill="#fff" stroke="#b9b9b9" stroke-width="1"/>
+    <path d="M-88 -5 h18 M-67 -5 h18" stroke="${J}" stroke-width="1.6"/>
+    <!-- hair, back layer: long waves -->
+    <path d="M-67 -269 C-93 -269 -99 -247 -96 -225 C-94 -207 -99 -195 -91 -183 C-85 -178 -80 -186 -81 -197 L-53 -197 C-54 -186 -49 -178 -43 -183 C-35 -195 -40 -207 -38 -225 C-35 -247 -41 -269 -67 -269Z" fill="${Hd}"/>
+    <!-- denim shorts -->
+    <path d="M-91 -121 H-45 L-44 -100 Q-55 -96 -65 -100 L-67.5 -104 L-70 -100 Q-80 -96 -92 -100Z" fill="${den}" stroke="${denD}" stroke-width="1.3"/>
+    <path d="M-67.5 -121 V-104 M-88 -114 q6 3 10 0" stroke="${denD}" stroke-width="1" fill="none"/>
+    <!-- fitted jersey -->
+    <path d="M-90 -211 Q-81 -216 -73.5 -217.5 L-67 -207 L-60.5 -217.5 Q-53 -216 -44 -211 Q-40 -192 -45 -172 Q-49 -155 -48 -140 Q-46.5 -129 -46 -119 H-90 Q-89.5 -129 -88 -140 Q-87 -155 -90 -172 Q-95 -192 -90 -211Z" fill="${J}" stroke="${J2}" stroke-width="1.6"/>
+    <path d="M-89 -172 Q-86 -150 -89 -124 M-45 -172 Q-48 -150 -45.5 -124" stroke="#fff" stroke-width="1.6" fill="none" opacity=".9"/>
+    <path d="M-73.5 -217.5 L-67 -207 L-60.5 -217.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linejoin="round"/><path d="M-71.5 -217.5 L-67 -210.5 L-62.5 -217.5Z" fill="${sk}"/>
+    <text x="-67" y="-191" text-anchor="middle" font-family="Bungee, sans-serif" font-size="7.5" fill="#fff" letter-spacing=".5">MRS.</text>
+    <text x="-67" y="-177" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#fff" stroke="${J2}" stroke-width=".8" paint-order="stroke">KOK</text>
+    <path d="M-90 -128 H-46" stroke="#fff" stroke-width="2"/>
     <!-- her far arm reaches behind his head to his right shoulder -->
-    <path d="M-46 -206 Q-4 -186 32 -164" stroke="${sh}" stroke-width="10" stroke-linecap="round" fill="none"/><path d="M-46 -206 Q-4 -186 32 -164" stroke="${sk}" stroke-width="7" stroke-linecap="round" fill="none"/>
-    <!-- head -->
-    <rect x="-72" y="-230" width="10" height="10" fill="${sk}"/>
-    <circle cx="-67" cy="-242" r="17" fill="${sk}" stroke="${sh}" stroke-width="1.5"/>
-    <path d="M-86 -238 Q-90 -266 -67 -264 Q-44 -266 -48 -238 Q-52 -254 -64 -254 Q-76 -256 -86 -238Z" fill="${hair}"/>
-    <path d="M-86 -240 Q-90 -224 -84 -212 M-48 -240 Q-44 -224 -50 -212" stroke="${hair}" stroke-width="6" stroke-linecap="round" fill="none"/>
-    <path d="M-76 -246 q3 -2 6 0 M-64 -246 q3 -2 6 0" stroke="#3a2a20" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-    <circle cx="-73" cy="-243" r="1.8" fill="#2a1d14"/><circle cx="-61" cy="-243" r="1.8" fill="#2a1d14"/>
-    <circle cx="-78" cy="-237" r="2.6" fill="#ff8fa3" opacity=".55"/><circle cx="-56" cy="-237" r="2.6" fill="#ff8fa3" opacity=".55"/>
-    <path d="M-72 -234 Q-67 -230 -62 -234" stroke="#d6336c" stroke-width="2" fill="none" stroke-linecap="round"/>
+    ${limb("M-47 -207 Q-6 -188 31 -164", 6.5)}
+    <!-- neck and face -->
+    <path d="M-71.5 -226 L-71 -215 Q-67 -212 -63 -215 L-62.5 -226Z" fill="${sk}"/><path d="M-71 -219 Q-67 -216.5 -63 -219" stroke="${sh}" stroke-width="1" fill="none"/>
+    <path d="M-82 -248 Q-82 -232 -67 -224 Q-52 -232 -52 -248 Q-53 -262 -67 -262 Q-81 -262 -82 -248Z" fill="${sk}" stroke="${sh}" stroke-width="1.2"/>
+    <circle cx="-81.5" cy="-237" r="2.6" fill="none" stroke="#e2b23c" stroke-width="1.2"/><circle cx="-52.5" cy="-237" r="2.6" fill="none" stroke="#e2b23c" stroke-width="1.2"/>
+    ${eyeAt(-74, -1)}${eyeAt(-60, 1)}
+    <path d="M-66.4 -239 q1.3 2.8 -.7 3.7" stroke="${sh}" stroke-width="1" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-76" cy="-235.5" rx="3" ry="1.8" fill="#ff8ea8" opacity=".45"/><ellipse cx="-58" cy="-235.5" rx="3" ry="1.8" fill="#ff8ea8" opacity=".45"/>
+    <path d="M-71.5 -231.5 Q-69.5 -233.5 -67 -232.4 Q-64.5 -233.5 -62.5 -231.5 Q-67 -230.4 -71.5 -231.5Z" fill="${lip}"/>
+    <path d="M-71 -231.2 Q-67 -227 -63 -231.2 Q-67 -229.6 -71 -231.2Z" fill="#e3527f"/><path d="M-68.6 -229.2 q1.6 .5 3.2 0" stroke="#fff" stroke-width=".6" opacity=".55"/>
+    <path d="M-71.6 -231.4 Q-67 -229.2 -62.4 -231.4 M-71.6 -231.4 l-1 -1.2 M-62.4 -231.4 l1 -1.2" stroke="#8c2246" stroke-width=".9" fill="none" stroke-linecap="round"/>
+    <!-- hair, front: side-swept bangs and waves over her shoulders -->
+    <path d="M-83 -246 C-86 -264 -73 -271 -61 -269 C-48 -267 -45 -255 -50 -243 C-53 -253 -58 -257 -66 -256 C-71 -251 -79 -254 -83 -246Z" fill="${H}"/>
+    <path d="M-84 -248 C-92 -228 -88 -210 -95 -192 C-98 -186 -92 -184 -89 -190 C-84 -200 -87 -214 -84.5 -228 C-83 -238 -82 -243 -84 -248Z" fill="${H}"/>
+    <path d="M-50 -247 C-42 -228 -46 -210 -39 -193 C-36 -187 -42 -185 -45 -191 C-50 -201 -47 -215 -49.5 -228 C-51 -238 -52 -243 -50 -247Z" fill="${H}"/>
+    <path d="M-74 -264 C-66 -266 -58 -262 -54 -254 M-88 -232 C-89 -220 -88 -210 -91 -199 M-46 -232 C-45 -220 -45 -210 -42 -199" stroke="${Hl}" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85"/>
     <!-- her near arm down to his left shoulder -->
-    <path d="M-92 -210 Q-100 -176 -58 -156" stroke="${sh}" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M-92 -210 Q-100 -176 -58 -156" stroke="${sk}" stroke-width="8" stroke-linecap="round" fill="none"/>
-    <path d="M-96 -208 Q-99 -202 -98 -197" stroke="${J}" stroke-width="11" stroke-linecap="round" fill="none"/></g>`);
-  // the hands, kneading his shoulders
-  const front = wrap(`<g style="animation:knead 1.1s ease-in-out infinite"><ellipse cx="-50" cy="-154" rx="9" ry="6.5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/><path d="M-55 -151 v4 M-50 -150 v5 M-45 -151 v4" stroke="${sh}" stroke-width="1.1"/></g>
-    <g style="animation:knead 1.1s ease-in-out .55s infinite"><ellipse cx="36" cy="-158" rx="9" ry="6.5" fill="${sk}" stroke="${sh}" stroke-width="1.4"/><path d="M31 -155 v4 M36 -154 v5 M41 -155 v4" stroke="${sh}" stroke-width="1.1"/></g>`);
+    ${limb("M-89 -207 Q-100 -190 -97 -177", 6.5)}${limb("M-97 -177 Q-83 -160 -57 -156", 6)}
+    <path d="M-94 -213 Q-99 -207 -98 -198 Q-92 -197 -88 -203Z" fill="${J}" stroke="${J2}" stroke-width="1.2"/></g>`);
+  // her hands, kneading his shoulders: slim fingers, pink nails
+  const hand = (cx, cy, d) => `<g style="animation:knead 1.1s ease-in-out ${d}s infinite"><ellipse cx="${cx}" cy="${cy}" rx="7" ry="5.2" fill="${sk}" stroke="${sh}" stroke-width="1.1"/>
+      ${[-4.5, -1.5, 1.5, 4.5].map(o => `<ellipse cx="${cx + o}" cy="${cy + 5}" rx="1.4" ry="3" fill="${sk}" stroke="${sh}" stroke-width=".8"/><ellipse cx="${cx + o}" cy="${cy + 7.2}" rx=".9" ry="1" fill="#ff5d8f"/>`).join("")}</g>`;
+  const front = wrap(hand(-51, -157, 0) + hand(35, -161, .55));
   return { back, front };
 }
 

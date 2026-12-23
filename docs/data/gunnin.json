@@ -2972,15 +2972,17 @@
    "id": "gunnin-2026-12-22-401892986-SPREAD-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: he's hot"
    ],
-   "reasoning": "*spurs jinglin'* Here we go. Buffalo Sabres has won 5 in a row. Hitch your wagon to the h-hot horse. Moved her out to the alt line, where the money's b-bigger. Over yonder at Bovada: Buffalo Sabres -2.5 +330. That's 23.3% implied, 21.8% once ya drain the juice. Gut and pencil both say 26.7%, EV +14.8%. My dog (+200 to +399) shots have gone 4-18-0 for -11.4u; sizin' her x1.12. Now if y'all'll excuse me, there's b-boots at the mall need shinin'. (ESPN standings, if you're the checkin' type.) (Alt line: +250-or-longer alternate spread.)"
+   "reasoning": "*spurs jinglin'* Here we go. Buffalo Sabres has won 5 in a row. Hitch your wagon to the h-hot horse. Moved her out to the alt line, where the money's b-bigger. Over yonder at Bovada: Buffalo Sabres -2.5 +330. That's 23.3% implied, 21.8% once ya drain the juice. Gut and pencil both say 26.7%, EV +14.8%. My dog (+200 to +399) shots have gone 4-18-0 for -11.4u; sizin' her x1.12. Now if y'all'll excuse me, there's b-boots at the mall need shinin'. (ESPN standings, if you're the checkin' type.) (Alt line: +250-or-longer alternate spread.)",
+   "final": "Buffalo Sabres 4, Pittsburgh Penguins 3",
+   "graded_at": "2026-12-23T02:52:12.114696+00:00"
   },
   {
    "event_id": "401921762",
@@ -3168,15 +3170,17 @@
    "id": "gunnin-2026-12-22-401892988-SPREAD-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: longshot (+400 to +1000)",
     "Signal: they're due"
    ],
-   "reasoning": "*spits* L-listen here, sugar. Toronto Maple Leafs's lost 5 straight, thrown from the horse every time. Time they climb back on. Regular line pays like a church raffle. The alt line pays like a cattle drive. Toronto Maple Leafs -2.5 pays +400 at DraftKings. Implied 20.0%, true 18.8%. Ol' Gunnin' makes it 23.4% to cash and +17.1% per unit. My they're due shots have gone 2-1-0 for +10.9u; sizin' her x0.94. Keep your powder dry. Streak per ESPN standings. Alt line: an alternate point spread priced +250 or longer."
+   "reasoning": "*spits* L-listen here, sugar. Toronto Maple Leafs's lost 5 straight, thrown from the horse every time. Time they climb back on. Regular line pays like a church raffle. The alt line pays like a cattle drive. Toronto Maple Leafs -2.5 pays +400 at DraftKings. Implied 20.0%, true 18.8%. Ol' Gunnin' makes it 23.4% to cash and +17.1% per unit. My they're due shots have gone 2-1-0 for +10.9u; sizin' her x0.94. Keep your powder dry. Streak per ESPN standings. Alt line: an alternate point spread priced +250 or longer.",
+   "final": "Toronto Maple Leafs 3, Detroit Red Wings 6",
+   "graded_at": "2026-12-23T02:52:12.114696+00:00"
   }
  ],
  "brain": {
@@ -3193,15 +3197,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.05637,
-   "rec": 0.08652,
-   "dog": -0.01947,
-   "home": -0.08017,
+   "move": 0.05635,
+   "rec": 0.08644,
+   "dog": -0.04924,
+   "home": -0.05016,
    "over": 0.0,
-   "long": 0.06324,
-   "due": 0.35696,
-   "hot": 0.26344,
-   "obvious": 0.26361,
+   "long": 0.03327,
+   "due": 0.34291,
+   "hot": 0.24762,
+   "obvious": 0.26369,
    "tennis": 0.12
   },
   "segments": {
@@ -3230,20 +3234,20 @@
     "pl": 16.1
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 6,
+    "n": 7,
     "w": 0,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 9.5,
-    "pl": -9.5
+    "risked": 11.5,
+    "pl": -11.5
    },
    "Odds: dog (+200 to +399)": {
-    "n": 22,
+    "n": 23,
     "w": 4,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 46.0,
-    "pl": -11.45
+    "risked": 48.0,
+    "pl": -13.45
    },
    "Signal: too obvious": {
     "n": 18,
@@ -3254,36 +3258,36 @@
     "pl": 15.2
    },
    "League: NHL": {
-    "n": 5,
-    "w": 2,
-    "l": 3,
-    "p": 0,
-    "risked": 10.5,
-    "pl": 7.95
-   },
-   "Market: SPREAD": {
     "n": 7,
     "w": 2,
     "l": 5,
     "p": 0,
-    "risked": 14.0,
-    "pl": 1.35
+    "risked": 14.5,
+    "pl": 3.95
+   },
+   "Market: SPREAD": {
+    "n": 9,
+    "w": 2,
+    "l": 7,
+    "p": 0,
+    "risked": 18.0,
+    "pl": -2.65
    },
    "Signal: he's hot": {
-    "n": 6,
+    "n": 7,
     "w": 1,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 12.5,
-    "pl": -4.2
+    "risked": 14.5,
+    "pl": -6.2
    },
    "Signal: they're due": {
-    "n": 3,
+    "n": 4,
     "w": 2,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 7.5,
-    "pl": 10.95
+    "risked": 9.5,
+    "pl": 8.95
    },
    "League: NCAAW": {
     "n": 2,
@@ -3335,6 +3339,142 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Campfire notes: Graded 2: 0-2-0, -4.00u. Trusting home teams more now (weight -0.080 -> -0.050). Cold spot: Odds: dog (+200 to +399) (4-19, -13.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-7, +38.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -4.0,
+      "picks": [
+       {
+        "pick": "Buffalo Sabres -2.5",
+        "price": 330,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Buffalo Sabres 4, Pittsburgh Penguins 3"
+       },
+       {
+        "pick": "Toronto Maple Leafs -2.5",
+        "price": 400,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Toronto Maple Leafs 3, Detroit Red Wings 6"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0802,
+      "new": -0.0502,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0632,
+      "new": 0.0333,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0195,
+      "new": -0.0492,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "hot",
+      "name": "he's hot (winning streak)",
+      "old": 0.2634,
+      "new": 0.2476,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "due",
+      "name": "they're due (losing streak)",
+      "old": 0.357,
+      "new": 0.3429,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -2.65,
+      "before": 1.087,
+      "after": 0.868
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": 3.95,
+      "before": 1.419,
+      "after": 1.269
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: he's hot",
+      "w": 1,
+      "l": 6,
+      "p": 0,
+      "pl": -6.2,
+      "before": 0.76,
+      "after": 0.688
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 19,
+      "p": 0,
+      "pl": -13.45,
+      "before": 0.729,
+      "after": 0.699
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 19,
+      "pl": -13.45
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 7,
+      "pl": 38.4
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Campfire notes: Graded 2: 0-2-0, -2.00u. Trusting team records less now (weight +0.099 -> +0.087). Cold spot: Odds: dog (+200 to +399) (4-18, -11.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-7, +38.4u). Leaning in.",
@@ -5134,7 +5274,7 @@
     ]
    }
   ],
-  "graded": 39,
+  "graded": 41,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5244,31 +5384,31 @@
    {
     "date": "2026-12-22",
     "w": {
-     "move": 0.05637,
-     "rec": 0.08652,
-     "dog": -0.01947,
-     "home": -0.08017,
+     "move": 0.05635,
+     "rec": 0.08644,
+     "dog": -0.04924,
+     "home": -0.05016,
      "over": 0.0,
-     "long": 0.06324,
-     "due": 0.35696,
-     "hot": 0.26344,
-     "obvious": 0.26361,
+     "long": 0.03327,
+     "due": 0.34291,
+     "hot": 0.24762,
+     "obvious": 0.26369,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-23T02:05:31.684429+00:00",
+ "updated": "2026-12-23T02:52:12.114696+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 31,
+  "losses": 33,
   "pushes": 0,
   "voids": 1,
-  "pending": 3,
-  "units": 17.45,
-  "risked": 66.5,
-  "roi": 0.2624,
-  "win_pct": 0.2051
+  "pending": 1,
+  "units": 13.45,
+  "risked": 70.5,
+  "roi": 0.1908,
+  "win_pct": 0.1951
  }
 }

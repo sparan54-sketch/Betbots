@@ -2831,15 +2831,17 @@
    "id": "bigboys-2026-12-22-401910169-PROP-yes",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: First basket",
     "Prop: NBA first basket",
     "Prop side: Under",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "The scale just groaned. Good sign. Somebody has to score first tonight. Bet on the one who takes up the most room: Shead. 200 pounds of Shead. Big enough. Mass times momentum. Look it up. Jamal Shead first basket tips the scale at +1000 on FanDuel (9.1% implied, 7.9% lean). Scale says 7.0% to hit and -22.8% per unit. Record in Under plays: 3-18-0, -15.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Jamal Shead is listed at 200 lbs on the Toronto Raptors roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 115%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play."
+   "reasoning": "The scale just groaned. Good sign. Somebody has to score first tonight. Bet on the one who takes up the most room: Shead. 200 pounds of Shead. Big enough. Mass times momentum. Look it up. Jamal Shead first basket tips the scale at +1000 on FanDuel (9.1% implied, 7.9% lean). Scale says 7.0% to hit and -22.8% per unit. Record in Under plays: 3-18-0, -15.8u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Mass equals cash. Weigh-in: Jamal Shead is listed at 200 lbs on the Toronto Raptors roster (ESPN). First basket: \"Yes\"-only market, so the fair chance is this price's implied chance over the whole board (10 players listed, implied chances adding to 115%), the book's margin taken out in proportion. Graded on the first made field goal (free throws don't count); void if he doesn't play.",
+   "final": "First basket: Kyshawn George",
+   "graded_at": "2026-12-23T02:52:12.114696+00:00"
   },
   {
    "event_id": "401892992",
@@ -3067,13 +3069,13 @@
   "weights": {
    "move": 0.05395,
    "rec": 0.04739,
-   "dog": -0.09352,
-   "home": -0.02802,
-   "over": 0.11774,
-   "long": -0.04503,
-   "heavy": 0.0174,
-   "philly": 0.05493,
-   "russian": -0.13518
+   "dog": -0.09762,
+   "home": -0.02799,
+   "over": 0.11766,
+   "long": -0.04919,
+   "heavy": 0.01762,
+   "philly": 0.05498,
+   "russian": -0.1349
   },
   "segments": {
    "Play: Russian hockey": {
@@ -3133,36 +3135,36 @@
     "pl": -2.0
    },
    "Play: First basket": {
-    "n": 7,
+    "n": 8,
     "w": 0,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 7.0,
-    "pl": -7.0
+    "risked": 8.0,
+    "pl": -8.0
    },
    "Prop: NBA first basket": {
-    "n": 7,
+    "n": 8,
     "w": 0,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 7.0,
-    "pl": -7.0
+    "risked": 8.0,
+    "pl": -8.0
    },
    "Prop side: Under": {
-    "n": 21,
+    "n": 22,
     "w": 3,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 21.5,
-    "pl": -15.779
+    "risked": 22.5,
+    "pl": -16.779
    },
    "Prop odds: longshot (+400 to +1000)": {
-    "n": 7,
+    "n": 8,
     "w": 0,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 7.0,
-    "pl": -7.0
+    "risked": 8.0,
+    "pl": -8.0
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -3262,6 +3264,57 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.00u. Trusting longshots less now (weight -0.045 -> -0.049). Cold spot: Prop side: Under (3-19, -16.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Jamal Shead first basket",
+        "price": 1000,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "First basket: Kyshawn George"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.045,
+      "new": -0.0492,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0935,
+      "new": -0.0976,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 19,
+      "pl": -16.78
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Dojo notes: Graded 2: 0-2-0, -2.00u. Trusting overs more now (weight +0.058 -> +0.118). Cold spot: Prop side: Under (3-18, -15.8u). Sizing it down.",
@@ -5046,7 +5099,7 @@
     ]
    }
   ],
-  "graded": 36,
+  "graded": 37,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5151,13 +5204,13 @@
     "w": {
      "move": 0.05395,
      "rec": 0.04739,
-     "dog": -0.09352,
-     "home": -0.02802,
-     "over": 0.11774,
-     "long": -0.04503,
-     "heavy": 0.0174,
-     "philly": 0.05493,
-     "russian": -0.13518
+     "dog": -0.09762,
+     "home": -0.02799,
+     "over": 0.11766,
+     "long": -0.04919,
+     "heavy": 0.01762,
+     "philly": 0.05498,
+     "russian": -0.1349
     }
    }
   ]
@@ -5179,18 +5232,18 @@
    "No Philly-college grad pick today: none plays in today's NBA or NFL games."
   ]
  },
- "updated": "2026-12-23T02:05:31.684429+00:00",
+ "updated": "2026-12-23T02:52:12.114696+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 3,
-  "losses": 12,
+  "losses": 13,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -9.3,
-  "risked": 15.0,
-  "roi": -0.62,
-  "win_pct": 0.2
+  "pending": 4,
+  "units": -10.3,
+  "risked": 16.0,
+  "roi": -0.6438,
+  "win_pct": 0.1875
  },
  "record_start": "2026-12-19"
 }

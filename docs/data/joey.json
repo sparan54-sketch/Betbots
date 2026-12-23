@@ -6010,14 +6010,16 @@
    "id": "joey-2026-12-22-401892988-PROP-over",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL shots",
     "Prop odds: big fav (-175 to -150)"
    ],
-   "reasoning": "I had my guy run this one twice. Prop of the day. Out of every player prop on the board, Seider is the one I trust most. BetOnline.ag put up Moritz Seider Over 1.5 shots -175 (63.6% implied, 59.9% without the vig). Way I figure it: 59.7% to cash, EV -6.1% a unit. History lesson, player props plays: 6-7-0 for -3.4u. That's why it's x0.69. Prop of the day: I priced 223 player prop sides and this one's the surest. We never had this conversation."
+   "reasoning": "I had my guy run this one twice. Prop of the day. Out of every player prop on the board, Seider is the one I trust most. BetOnline.ag put up Moritz Seider Over 1.5 shots -175 (63.6% implied, 59.9% without the vig). Way I figure it: 59.7% to cash, EV -6.1% a unit. History lesson, player props plays: 6-7-0 for -3.4u. That's why it's x0.69. Prop of the day: I priced 223 player prop sides and this one's the surest. We never had this conversation.",
+   "final": "Moritz Seider: 1 shots",
+   "graded_at": "2026-12-23T02:52:12.114696+00:00"
   },
   {
    "event_id": "401910171",
@@ -6246,7 +6248,9 @@
       "Market: player props",
       "Prop: NBA points",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "win",
+     "pl": 4.808
     },
     "why_original": "Somebody owes somebody on this one, and it ain't us. Dybantsa is one of my two favorite props today. This is the main line we climb from. DraftKings is dealin' AJ Dybantsa Over 17.5 points -104. Implied 51.0%; take the vig out and it's 48.1%. 47.9% it comes through; the expected take is -6.0% per unit. We been down this road: player props plays are 6-7-0, -3.4u, so we size it x0.83. Business is business.",
     "rank": 2,
@@ -6263,14 +6267,16 @@
    "id": "joey-2026-12-22-401910169-PROP-over-alt-ajdybantsa",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:01.638970+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 11.0,
    "segments": [
     "Market: player props",
     "Prop: NBA points",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Grab a cannoli and listen. Dybantsa is on my short list today. The family takes the bigger number on him. Look at BetRivers: AJ Dybantsa Over 21.5 points +220. Implied 31.2%, true number 29.5%. We got it 29.3% to hit, which works out to -6.1% on every unit. Family history on player props plays: 6-7-0, -3.4u (sizing x0.83). Make it happen."
+   "reasoning": "Grab a cannoli and listen. Dybantsa is on my short list today. The family takes the bigger number on him. Look at BetRivers: AJ Dybantsa Over 21.5 points +220. Implied 31.2%, true number 29.5%. We got it 29.3% to hit, which works out to -6.1% on every unit. Family history on player props plays: 6-7-0, -3.4u (sizing x0.83). Make it happen.",
+   "final": "AJ Dybantsa: 23 points",
+   "graded_at": "2026-12-23T02:52:12.114696+00:00"
   }
  ],
  "brain": {
@@ -6420,28 +6426,28 @@
     "pl": -1.611
    },
    "Market: player props": {
-    "n": 13,
-    "w": 6,
-    "l": 7,
+    "n": 15,
+    "w": 7,
+    "l": 8,
     "p": 0,
-    "risked": 37.0,
-    "pl": -3.397
+    "risked": 43.0,
+    "pl": 0.411
    },
    "Prop: NHL shots": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
-    "p": 0,
-    "risked": 3.0,
-    "pl": -1.429
-   },
-   "Prop odds: big fav (-175 to -150)": {
-    "n": 6,
-    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 6.0,
-    "pl": -1.244
+    "risked": 4.0,
+    "pl": -2.429
+   },
+   "Prop odds: big fav (-175 to -150)": {
+    "n": 7,
+    "w": 3,
+    "l": 4,
+    "p": 0,
+    "risked": 7.0,
+    "pl": -2.244
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -6476,12 +6482,12 @@
     "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 7,
-    "w": 3,
+    "n": 8,
+    "w": 4,
     "l": 4,
     "p": 0,
-    "risked": 31.0,
-    "pl": -2.153
+    "risked": 36.0,
+    "pl": 2.655
    },
    "Prop: NFL rushing yards": {
     "n": 2,
@@ -6490,9 +6496,103 @@
     "p": 0,
     "risked": 10.0,
     "pl": -0.413
+   },
+   "Prop: NBA points": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 5.0,
+    "pl": 4.808
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Note to the family: Graded 2: 1-1-0, +10.00u. Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Prop odds: fav (-149 to -101) (4-4, +2.7u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 10.0,
+      "picks": [
+       {
+        "pick": "Moritz Seider Over 1.5 shots",
+        "price": -175,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Moritz Seider: 1 shots"
+       },
+       {
+        "pick": "AJ Dybantsa Over 21.5 points",
+        "price": 220,
+        "units": 5.0,
+        "result": "win",
+        "pl": 11.0,
+        "final": "AJ Dybantsa: 23 points"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 4.81,
+      "before": 1.0,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 7,
+      "l": 8,
+      "p": 0,
+      "pl": 0.41,
+      "before": 0.895,
+      "after": 1.012
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL shots",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.43,
+      "before": 0.859,
+      "after": 0.784
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: big fav (-175 to -150)",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -2.24,
+      "before": 0.895,
+      "after": 0.828
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 22,
+      "pl": -15.07
+     },
+     {
+      "kind": "hot",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 4,
+      "pl": 2.65
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Note to the family: Graded 1: 1-0-0, +1.43u. Trusting team records more now (weight +0.398 -> +0.429). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down.",
@@ -9540,17 +9640,17 @@
    }
   ]
  },
- "updated": "2026-12-23T02:05:31.684429+00:00",
+ "updated": "2026-12-23T02:52:12.114696+00:00",
  "summary": {
-  "wins": 9,
-  "losses": 7,
+  "wins": 10,
+  "losses": 8,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 28.98,
-  "risked": 45.5,
-  "roi": 0.6369,
-  "win_pct": 0.5625
+  "pending": 2,
+  "units": 38.98,
+  "risked": 51.5,
+  "roi": 0.7569,
+  "win_pct": 0.5556
  },
  "preseason": [
   {
@@ -10153,18 +10253,18 @@
   "target": 20,
   "skipped": [],
   "started": "2026-12-19",
-  "graded": 6,
+  "graded": 7,
   "alt": {
-   "w": 3,
+   "w": 4,
    "l": 3,
    "p": 0,
-   "units": 28.75
+   "units": 39.75
   },
   "original": {
-   "w": 3,
+   "w": 4,
    "l": 3,
    "p": 0,
-   "units": -1.153
+   "units": 3.655
   },
   "series": [
    {
@@ -10202,8 +10302,14 @@
     "date": "2026-12-21",
     "alt": 28.75,
     "original": -1.153
+   },
+   {
+    "id": "joey-2026-12-22-401910169-PROP-over-alt-ajdybantsa",
+    "date": "2026-12-22",
+    "alt": 39.75,
+    "original": 3.655
    }
   ],
-  "pending": 2
+  "pending": 1
  }
 }

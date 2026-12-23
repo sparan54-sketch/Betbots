@@ -5275,8 +5275,8 @@
    "id": "ceo-2026-12-22-2-401922359-ML-away",
    "date": "2026-12-22",
    "made_at": "2026-12-22T06:20:20.124695+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "units": 2.0,
    "ceo": {
     "format": "debate",
@@ -5401,7 +5401,9 @@
      ]
     ]
    },
-   "reasoning": "Let's circle back to what matters: the four picks. From Kok's card: Kalshi has Southern Illinois Salukis ML +181. Every bot ranked all 24 picks on the table with its own model after the debate: Monkey #2, Gunnin' #3, Big Boys #3, Joey #4, El Chapo #6, Kok #8, Chode #21. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 7 back it. Pushed for it: Gunnin', Big Boys, Monkey. On board: Joey, Kok, El Chapo. Hesitant: Chode. Votes to cut it: Chode (rounds 5, 6, 7, 8); El Chapo (rounds 7, 8). Never enough to knock it off in 8 rounds. Good meeting, everyone."
+   "reasoning": "Let's circle back to what matters: the four picks. From Kok's card: Kalshi has Southern Illinois Salukis ML +181. Every bot ranked all 24 picks on the table with its own model after the debate: Monkey #2, Gunnin' #3, Big Boys #3, Joey #4, El Chapo #6, Kok #8, Chode #21. Then 8 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 7 back it. Pushed for it: Gunnin', Big Boys, Monkey. On board: Joey, Kok, El Chapo. Hesitant: Chode. Votes to cut it: Chode (rounds 5, 6, 7, 8); El Chapo (rounds 7, 8). Never enough to knock it off in 8 rounds. Good meeting, everyone.",
+   "final": "Southern Illinois Salukis 64, Northern Iowa Panthers 71",
+   "graded_at": "2026-12-23T02:52:12.114696+00:00"
   },
   {
    "event_id": "401919013",
@@ -5766,12 +5768,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.07077,
-   "rec": 0.09201,
-   "dog": 0.0104,
-   "home": -0.06867,
-   "over": 0.02848,
-   "long": 0.06055
+   "move": -0.07069,
+   "rec": 0.05796,
+   "dog": -0.01248,
+   "home": -0.04572,
+   "over": 0.02845,
+   "long": 0.06048
   },
   "segments": {
    "Market: NHL player shots": {
@@ -5831,20 +5833,20 @@
     "pl": -2.113
    },
    "League: NCAAW": {
-    "n": 7,
+    "n": 8,
     "w": 2,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 9.0,
-    "pl": -4.03
+    "risked": 11.0,
+    "pl": -6.03
    },
    "Market: ML": {
-    "n": 17,
+    "n": 18,
     "w": 5,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 21.0,
-    "pl": 26.83
+    "risked": 23.0,
+    "pl": 24.83
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 4,
@@ -5911,12 +5913,12 @@
     "pl": -7.34
    },
    "Signal: record edge": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 9.0,
-    "pl": -0.135
+    "risked": 11.0,
+    "pl": -2.135
    },
    "League: NFL": {
     "n": 2,
@@ -5943,12 +5945,12 @@
     "pl": -1.0
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": 0.97
+    "risked": 6.0,
+    "pl": -1.03
    },
    "Rest: no back-to-back": {
     "n": 5,
@@ -6024,6 +6026,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-22",
+    "text": "Board minutes: Graded 1: 0-1-0, -2.00u. Trusting team records less now (weight +0.092 -> +0.058). Cold spot: Odds: dog (+200 to +399) (1-7, -7.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "Southern Illinois Salukis ML",
+        "price": 181,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Southern Illinois Salukis 64, Northern Iowa Panthers 71"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.092,
+      "new": 0.058,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0687,
+      "new": -0.0457,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0104,
+      "new": -0.0125,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.03,
+      "before": 1.102,
+      "after": 0.913
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -2.13,
+      "before": 0.99,
+      "after": 0.862
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -6.03,
+      "before": 0.736,
+      "after": 0.657
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 7,
+      "pl": -7.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Board minutes: Graded 1: 0-1-0, -2.00u. Trusting team records less now (weight +0.128 -> +0.092). Cold spot: Odds: dog (+200 to +399) (1-7, -7.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -8029,7 +8129,7 @@
     ]
    }
   ],
-  "graded": 31,
+  "graded": 32,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8111,12 +8211,12 @@
    {
     "date": "2026-12-22",
     "w": {
-     "move": -0.07077,
-     "rec": 0.09201,
-     "dog": 0.0104,
-     "home": -0.06867,
-     "over": 0.02848,
-     "long": 0.06055
+     "move": -0.07069,
+     "rec": 0.05796,
+     "dog": -0.01248,
+     "home": -0.04572,
+     "over": 0.02845,
+     "long": 0.06048
     }
    }
   ]
@@ -14614,17 +14714,17 @@
    ]
   }
  },
- "updated": "2026-12-23T02:05:31.684429+00:00",
+ "updated": "2026-12-23T02:52:12.114696+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 22,
+  "losses": 23,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": 20.5,
-  "risked": 38.0,
-  "roi": 0.5395,
-  "win_pct": 0.3125
+  "pending": 0,
+  "units": 18.5,
+  "risked": 40.0,
+  "roi": 0.4625,
+  "win_pct": 0.303
  }
 }

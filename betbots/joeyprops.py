@@ -36,7 +36,7 @@ MARKETS = {
 }
 CREDIT_BUDGET = 6   # most credits Joey's prop reads spend in a day
 MAX_READS = 8       # most games read in a day (reads with nothing posted cost no credits)
-MIN_CREDITS = props.MIN_CREDITS
+MIN_CREDITS = 25   # Joey's alt props are part of his card rule: his prop reads run down to 25 credits (the others pause at 50)
 
 
 def event_odds(league, event_id):

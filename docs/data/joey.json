@@ -7083,72 +7083,96 @@
    "league_name": "NFL",
    "start": "2026-12-25T01:15Z",
    "matchup": "Houston Texans @ Philadelphia Eagles",
-   "market": "TOTAL",
-   "side": "under",
+   "market": "PROP",
+   "side": "over",
    "team": null,
-   "pick": "Under 35.5",
-   "line": 35.5,
-   "open_line": 41.5,
-   "price": -108,
-   "open_price": -110,
-   "implied": 0.5192,
-   "fair": 0.4957,
-   "prob": 0.5312,
-   "ev": 0.0231,
-   "units": 1.0,
-   "signal": "steam (line moved our way)",
-   "bucket": "fav (-149 to -101)",
+   "pick": "Tanner McKee Over 14.5 rushing yards",
+   "line": 14.5,
+   "open_line": null,
+   "price": 230,
+   "open_price": null,
+   "implied": 0.303,
+   "fair": 0.2872,
+   "prob": 0.2856,
+   "ev": -0.0575,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
    "features": {
-    "move": 0.8999999999999999,
+    "move": 0.0,
     "rec": 0.0,
     "dog": 0.0,
     "home": 0.0,
-    "over": -1.0,
-    "long": 0.0,
-    "sharp": 1.6
+    "over": 1.0,
+    "long": 0.0
    },
    "forced": false,
-   "seg_mult": 0.366,
-   "book": "bet365 NJ",
-   "source_name": "Action Network",
-   "source_url": "https://www.actionnetwork.com/nfl/odds",
-   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
-   "read_at": "2026-12-24T19:19:00+00:00",
+   "seg_mult": 0.518,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_rush_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_rush_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-24T19:33:38+00:00",
    "books_checked": [
-    "BetMGM NJ (Action Network)",
-    "BetRivers NJ (Action Network)",
-    "DK NJ (Action Network)",
-    "DraftKings (ESPN)",
-    "FanDuel NJ (Action Network)",
-    "Fanatics NJ (Action Network)",
-    "HardRock NJ (Action Network)",
-    "bet365 NJ (Action Network)"
+    "BetOnline.ag (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
    ],
    "fallback": false,
    "wildcard": false,
-   "public": {
-    "tickets": 25,
-    "money": 42,
-    "source_url": "https://www.actionnetwork.com/nfl/odds",
-    "read_at": "2026-12-24T19:19:00+00:00",
-    "other": {
-     "tickets": 75,
-     "money": 58
-    }
+   "alt_prop": {
+    "original": {
+     "pick": "Tanner McKee Over 8.5 rushing yards",
+     "market": "PROP",
+     "side": "over",
+     "line": 8.5,
+     "price": -104,
+     "implied": 0.5098,
+     "fair": 0.4831,
+     "prob": 0.4812,
+     "ev": -0.0562,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-24T19:33:38+00:00",
+     "books_checked": [
+      "BetOnline.ag (The Odds API)",
+      "BetRivers (The Odds API)",
+      "Bovada (The Odds API)",
+      "DraftKings (The Odds API)",
+      "FanDuel (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NFL rushing yards",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Lean in. Walls got ears. McKee is one of my two favorite props today. This is the main line we climb from. Over at DraftKings: Tanner McKee Over 8.5 rushing yards -104. That's 51.0% implied, 48.3% no-vig. Way I figure it: 48.1% to cash, EV -5.6% a unit. Memory: player props plays are 8-11-0, -14.0u (sizing x0.52). The envelope comes Monday.",
+    "rank": 1,
+    "stake_why": "alt props +50% ROI over 10 graded: 5u each"
    },
-   "top_up": true,
-   "id": "joey-2026-12-24-401873140-TOTAL-under",
+   "player": "Tanner McKee",
+   "prop": {
+    "market": "player_rush_yds",
+    "group": "rushing",
+    "stat": "YDS",
+    "label": "rushing yards"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-24-401873140-PROP-over-alt-tannermckee",
    "date": "2026-12-24",
-   "made_at": "2026-12-24T19:18:56.092444+00:00",
+   "made_at": "2026-12-24T19:33:38.014623+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
-    "League: NFL",
-    "Market: TOTAL",
-    "Odds: fav (-149 to -101)",
-    "Signal: steam (line moved our way)"
+    "Market: player props",
+    "Prop: NFL rushing yards",
+    "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "The espresso's hot and so is this number. The sharps got here first. No shame in followin' the right people. bet365 NJ is hangin' Under 35.5 at -108: 51.9% implied, 49.6% once you strip the juice. Came out at 41.5 -110, and it's walked 9.0% toward this side since. We got it 53.1% to hit, which works out to +2.3% on every unit. I keep a little black book. steam (line moved our way) plays: 14-22-0, -15.1u. Size x0.37. Bada bing."
+   "reasoning": "I'm gonna say this nice, one time. Five units on McKee up the ladder. If I trust a guy, I trust him at plus money. DraftKings has Tanner McKee Over 14.5 rushing yards +230 (30.3% implied, 28.7% no-vig). We got it 28.6% to hit, which works out to -5.8% on every unit. I keep a little black book. player props plays: 8-11-0, -14.0u. Size x0.52. Lock it and leave it."
   },
   {
    "event_id": "401873140",
@@ -7157,72 +7181,95 @@
    "league_name": "NFL",
    "start": "2026-12-25T01:15Z",
    "matchup": "Houston Texans @ Philadelphia Eagles",
-   "market": "ML",
-   "side": "home",
-   "team": "Philadelphia Eagles",
-   "pick": "Philadelphia Eagles ML",
-   "line": 0,
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "C.J. Stroud Over 239.5 passing yards",
+   "line": 239.5,
    "open_line": null,
-   "price": 250,
-   "open_price": -135,
-   "implied": 0.2857,
-   "fair": 0.2742,
-   "prob": 0.2656,
-   "ev": -0.0705,
-   "units": 1.0,
-   "signal": "fade (line moved against)",
+   "price": 205,
+   "open_price": null,
+   "implied": 0.3279,
+   "fair": 0.3103,
+   "prob": 0.3086,
+   "ev": -0.0587,
+   "units": 5.0,
+   "signal": "no strong signal",
    "bucket": "dog (+200 to +399)",
    "features": {
-    "move": -2,
-    "rec": 0.987043079989435,
-    "dog": 1.0,
-    "home": 1.0,
-    "over": 0.0,
-    "long": 0.0,
-    "sharp": -0.1
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
    },
-   "forced": true,
-   "seg_mult": 1.094,
-   "book": "bet365 NJ",
-   "source_name": "Action Network",
-   "source_url": "https://www.actionnetwork.com/nfl/odds",
-   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
-   "read_at": "2026-12-24T19:19:00+00:00",
+   "forced": false,
+   "seg_mult": 0.533,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_pass_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_pass_yds_alternate&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-24T19:33:38+00:00",
    "books_checked": [
-    "BetMGM NJ (Action Network)",
-    "BetRivers NJ (Action Network)",
-    "DK NJ (Action Network)",
-    "DraftKings (ESPN)",
-    "FanDuel NJ (Action Network)",
-    "Fanatics NJ (Action Network)",
-    "HardRock NJ (Action Network)",
-    "bet365 NJ (Action Network)"
+    "BetOnline.ag (The Odds API)",
+    "BetRivers (The Odds API)",
+    "DraftKings (The Odds API)"
    ],
    "fallback": false,
    "wildcard": false,
-   "public": {
-    "tickets": 24,
-    "money": 22,
-    "source_url": "https://www.actionnetwork.com/nfl/odds",
-    "read_at": "2026-12-24T19:19:00+00:00",
-    "other": {
-     "tickets": 76,
-     "money": 78
-    }
+   "alt_prop": {
+    "original": {
+     "pick": "C.J. Stroud Over 216.5 passing yards",
+     "market": "PROP",
+     "side": "over",
+     "line": 216.5,
+     "price": -112,
+     "implied": 0.5283,
+     "fair": 0.5,
+     "prob": 0.4981,
+     "ev": -0.0573,
+     "book": "DraftKings",
+     "source_name": "The Odds API",
+     "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_pass_yds%2Cplayer_rush_yds%2Cplayer_reception_yds&oddsFormat=american&dateFormat=iso",
+     "read_at": "2026-12-24T19:33:38+00:00",
+     "books_checked": [
+      "BetMGM (The Odds API)",
+      "BetOnline.ag (The Odds API)",
+      "Bovada (The Odds API)",
+      "DraftKings (The Odds API)"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NFL passing yards",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Forty years in this business and I still love a number like this. Stroud is one of my two favorite props today. This is the main line we climb from. DraftKings put up C.J. Stroud Over 216.5 passing yards -112 (52.8% implied, 50.0% without the vig). My accountant says 49.8% to cash, EV -5.7% per unit. The books on player props plays: 8-11-0, -14.0u (sizing x0.53). Now get outta here.",
+    "rank": 3,
+    "stake_why": "alt props +50% ROI over 10 graded: 5u each"
    },
-   "top_up": true,
-   "id": "joey-2026-12-24-401873140-ML-home",
+   "player": "C.J. Stroud",
+   "prop": {
+    "market": "player_pass_yds",
+    "group": "passing",
+    "stat": "YDS",
+    "label": "passing yards"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-24-401873140-PROP-over-alt-cjstroud",
    "date": "2026-12-24",
-   "made_at": "2026-12-24T19:18:56.092444+00:00",
+   "made_at": "2026-12-24T19:33:38.014623+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
-    "League: NFL",
-    "Market: ML",
-    "Odds: dog (+200 to +399)",
-    "Signal: fade (line moved against)"
+    "Market: player props",
+    "Prop: NFL passing yards",
+    "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "I'm gonna say this nice, one time. Look at the record, then look at the price. One of 'em is lyin'. The window at bet365 NJ says Philadelphia Eagles ML +250: 28.6% on paper, 27.4% honest. Opened -135; market has shifted 27.2% away from this side. Win-loss books have Philadelphia Eagles undervalued by roughly 19.7%. My accountant says 26.6% to cash, EV -7.0% per unit. History lesson, fade (line moved against) plays: 9-5-0 for +2.8u. That's why it's x1.09. Quiet night. No real edge, so we keep it small and keep it moving. That's the family's word."
+   "reasoning": "Got a call from the old neighborhood about this one. Stroud is on my short list today. The family takes the bigger number on him. The window at BetRivers says C.J. Stroud Over 239.5 passing yards +205: 32.8% on paper, 31.0% honest. 30.9% it comes through; the expected take is -5.9% per unit. I remember every player props play: 8-11-0, -14.0u, so the size is x0.53. Ciao."
   }
  ],
  "brain": {
@@ -10935,7 +10982,7 @@
    }
   ]
  },
- "updated": "2026-12-24T19:18:56.092444+00:00",
+ "updated": "2026-12-24T19:33:38.014623+00:00",
  "summary": {
   "wins": 13,
   "losses": 12,
@@ -11628,6 +11675,6 @@
     "original": -11.345
    }
   ],
-  "pending": 0
+  "pending": 2
  }
 }

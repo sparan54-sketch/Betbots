@@ -19,7 +19,7 @@ import re
 import urllib.parse
 from datetime import datetime, timezone
 
-from . import altlines, espnprops, props
+from . import altlines, espnprops, joeyprops, props
 from .odds import implied, in_range, odds_bucket
 
 MIN_PRICE = 200
@@ -143,7 +143,7 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
         return skip("no game picks on his card to swap out")
     if ladder is None:
         left = altlines.CREDITS["left"]
-        odds_ok = bool(altlines.api_key()) and (left is None or left >= props.MIN_CREDITS)
+        odds_ok = bool(altlines.api_key()) and (left is None or left >= joeyprops.MIN_CREDITS)
         if not odds_ok:          # ESPN's ladders are free: only props read from ESPN can still climb
             cands = [c for c in cands or [] if (c.get("source_name") or "").startswith("ESPN")]
             if not cands:

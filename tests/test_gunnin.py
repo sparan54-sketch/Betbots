@@ -267,7 +267,7 @@ class EqualCards(unittest.TestCase):
                 mock.patch.object(gunnin, "streaks", return_value={}):
             cards = engine.make_cards({"gunnin": st}, [], NOW, existing=posted)
         card = cards["gunnin"]
-        self.assertEqual(len(card), 4)
+        self.assertEqual(len(card), 5)          # 5 each (from Dec 24, 2026): no longer held to a shorter posted card
         self.assertEqual(card[0]["tag"], "high noon")
         self.assertTrue(all(p["price"] >= 250 for p in card))
         self.assertTrue(card[0]["segments"][0].startswith("Play: High Noon"))

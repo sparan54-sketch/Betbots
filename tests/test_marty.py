@@ -200,8 +200,8 @@ class Matchup(unittest.TestCase):
             return engine.make_cards(states, [], NOW), states
 
     def test_three_way_equal_cards_count_includes_the_call(self):
-        cards, st = self.make((7, 6, 3))   # Marty: 3 regular + the call = 4, the smallest
-        self.assertEqual([len(cards[s]) for s in ("joey", "kok", "marty")], [4, 4, 4])
+        cards, st = self.make((7, 6, 3))   # 5 each; Marty has only 3 + the call and no slate to top up from
+        self.assertEqual([len(cards[s]) for s in ("joey", "kok", "marty")], [5, 5, 4])
         self.assertTrue(st["joey"]["_equalized"] and st["kok"]["_equalized"])
         cards, _ = self.make((5, 6, 6))    # Joey has 5, so Marty posts 4 regular + the call
         self.assertEqual([len(cards[s]) for s in ("joey", "kok", "marty")], [5, 5, 5])

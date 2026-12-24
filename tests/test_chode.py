@@ -147,7 +147,7 @@ class Card(unittest.TestCase):
                 mock.patch.object(CHODE, "kok_fade", return_value=None), \
                 mock.patch.object(type(CHODE), "reasoning", return_value="r"):
             cards = engine.make_cards(states, [], NOW, existing=posted)
-        self.assertEqual(len(cards["chode"]), 4)
+        self.assertEqual(len(cards["chode"]), 5)   # 5 each, whatever the others posted
 
     def test_other_bots_ignore_the_sharp_signal(self):
         c = cand(1, sharp=2.0)

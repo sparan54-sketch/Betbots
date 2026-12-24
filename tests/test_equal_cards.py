@@ -16,17 +16,32 @@ def row(i):
 
 
 class EqualCards(unittest.TestCase):
-    def test_both_bots_cut_to_smaller_count_keeping_best(self):
+    def test_every_card_is_five_best_first(self):
+        """RULE (Dec 24, 2026): exactly 5 each. A long list is cut to its best 5; a short one is topped up from the
+        slate (here there's no slate, so Kok stays at the 4 he has)."""
         ranked = {"joey": [row(i) for i in range(7)], "kok": [row(100 + i) for i in range(4)]}
         states = {s: {"picks": [], "brain": {}} for s in ("joey", "kok")}
         with mock.patch.object(engine, "choose", side_effect=lambda bot, st, g, *a: ranked[bot.slug]), \
                 mock.patch.object(engine.BOTS["joey"], "reasoning", return_value="r"), \
                 mock.patch.object(engine.BOTS["kok"], "reasoning", return_value="r"):
             cards = engine.make_cards(states, [], datetime.now(timezone.utc))
-        self.assertEqual(len(cards["joey"]), 4)
+        self.assertEqual(len(cards["joey"]), 5)
         self.assertEqual(len(cards["kok"]), 4)
-        self.assertEqual([p["event_id"] for p in cards["joey"]], ["0", "1", "2", "3"])
+        self.assertEqual([p["event_id"] for p in cards["joey"]], ["0", "1", "2", "3", "4"])
         self.assertTrue(states["joey"]["_equalized"])
+
+    def test_clash_rules(self):
+        a = dict(row(1), market="SPREAD", team="A", side="home")
+        self.assertTrue(engine.clash(a, dict(a, team="B", side="away")))           # both teams of one game
+        self.assertFalse(engine.clash(a, dict(a, market="ML")))                    # same team, another market
+        self.assertTrue(engine.clash(a, dict(a, market="ML", team="B")))           # the other team's moneyline
+        self.assertFalse(engine.clash(a, dict(a, market="TOTAL", team=None)))      # a side and its total
+        t = dict(a, market="TOTAL", team=None, side="over")
+        self.assertTrue(engine.clash(t, dict(t, side="under")))                    # both sides of a total
+        p = dict(a, market="PROP", player="X")
+        self.assertTrue(engine.clash(p, dict(p, side="under")))
+        self.assertFalse(engine.clash(p, dict(p, player="Y")))
+        self.assertFalse(engine.clash(a, dict(a, event_id="other", team="B")))
 
 
 if __name__ == "__main__":

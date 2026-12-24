@@ -64,7 +64,7 @@ def save(bot, st, data_dir, now):
     st.pop("_early", None)
     st.pop("_scores", None)
     st.pop("_tired", None)
-    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note", "_gun_note", "_prop_cands"):
+    for k in ("_withdrawn", "_no_call", "_card_total", "_alt_note", "_props_note", "_prop_note", "_gun_note", "_prop_cands", "_pool"):
         st.pop(k, None)
     st["updated"] = now.isoformat()
     st["season_start"] = SEASON_START
@@ -400,6 +400,7 @@ def choose(bot, st, games, extra=None):
             print(f"  {note}")
         st["_drops"] = drops
         graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
+        st["_pool"] = cands
         card = bot.select(cands, st["brain"], graded, house=house, paused=props.paused(note))
         st["_mix"] = dict(bot.last_mix, house_note=house_note, props_note=note)
         return card
@@ -431,6 +432,7 @@ def choose(bot, st, games, extra=None):
         bot.trend = monkey.b2b_trend(st)
     st["_drops"] = drops
     graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
+    st["_pool"] = cands
     card = bot.select(cands, st["brain"], graded)
     if getattr(bot, "last_note", None):
         st["_gun_note"] = " ".join(x for x in (st.get("_gun_note"), bot.last_note) if x)
@@ -448,7 +450,7 @@ def record(bot, st, chosen, now, label=None):
         p["fallback"] = bool(r.get("fallback"))
         p["wildcard"] = bool(r.get("wildcard"))
         for k in ("pick_en", "love", "market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
-                  "tag", "public", "faded", "alt", "alt_prop", "alt_spread", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
+                  "tag", "public", "faded", "alt", "alt_prop", "alt_spread", "top_up", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
                   "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
                   "lightest", "big_side", "projection", "b2b"):
             if r.get(k) is not None:
@@ -461,6 +463,53 @@ def record(bot, st, chosen, now, label=None):
         picks.append(p)
     st["picks"].extend(picks)
     return picks
+
+
+CARD_SIZE = 5   # RULE (from Dec 24, 2026): every bot posts exactly 5 picks a day, no exceptions
+SIDES = ("ML", "SPREAD")
+
+
+def clash(a, b):
+    """Two picks that can't both be on one card: the same bet, both sides of one bet, the two teams of one game,
+    or two bets on one player. Different bets on one game (a side and its total, two players' props) are fine."""
+    if a["event_id"] != b["event_id"]:
+        return False
+    if a.get("player") or b.get("player"):
+        return bool(a.get("player")) and a.get("player") == b.get("player")
+    if a["market"] in SIDES and b["market"] in SIDES:
+        return a["market"] == b["market"] or a.get("team") != b.get("team")
+    return a["market"] == b["market"]
+
+
+def top_up(bot, st, games, have, k, now):
+    """Up to k more picks for a thin card, best-ranked first: the bot's next plays, now allowing another bet on a
+    game already on the card (never one that clashes), from its own board, then any verified price on the slate."""
+    if k <= 0:
+        return []
+    soon = now + timedelta(minutes=10)
+    live = [g for g in games if not g.get("historical") and espn.parse_time(g["start"]) > soon
+            and (bot.slug == "cartel" or g["league"] not in cartel.ONLY_HIS)]
+    graded = sorted([p for p in st["picks"] if p["result"] in ("win", "loss", "push")], key=lambda p: p["start"])
+    lo, hi = bot.odds_range
+    got = []
+    stages = [lambda: list(st.get("_pool") or []) + verified_candidates(live, set(), lo, hi)[0],
+              lambda: verified_candidates(live, set())[0]]          # last: the house range
+    for stage in stages:
+        if len(got) >= k:
+            break
+        pool = [c for c in stage() if espn.parse_time(c["start"]) > soon]
+        for r in bot.evaluate(pool, st["brain"]):
+            if len(got) >= k:
+                break
+            if r["league"] in getattr(bot, "exclude_leagues", ()) or any(clash(r, x) for x in list(have) + got):
+                continue
+            r["forced"] = r["score"] <= 0
+            r["units"] = bot.stake(r, r["prob"], r["ev"], r["seg_mult"], graded)
+            r["top_up"] = True
+            got.append(r)
+    if len(got) < k:
+        print(f"  ! {bot.name}: only {len(have) + len(got)} picks possible on this slate")
+    return got
 
 
 def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=None, extras=None):
@@ -481,10 +530,13 @@ def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=N
               for slug, st in states.items()}
     h2h = "marty" in states and "joey" in states and "kok" in states
     kok_coming = "kok" in states or bool(existing.get("kok"))
-    sizes = [len(c) + (1 if (h2h and slug == "marty") or (slug == "chode" and kok_coming) else 0)
-             for slug, c in chosen.items()]
-    sizes += [len([p for p in c if not p.get("withdrawn")]) for c in existing.values() if c]
-    n = min(sizes) if sizes else 0
+    for slug, st in states.items():       # exactly CARD_SIZE each: a thin board is topped up, never cut short
+        if slug == "marty" and posted:
+            continue
+        need = CARD_SIZE - (1 if (h2h and slug == "marty") or (slug == "chode" and kok_coming) else 0)
+        if len(chosen[slug]) < need:
+            chosen[slug] = list(chosen[slug]) + top_up(BOTS[slug], st, games, chosen[slug], need - len(chosen[slug]), now)
+    n = CARD_SIZE
     out = {}
     for slug, st in states.items():
         if (slug == "marty" and h2h) or slug == "chode":
@@ -742,6 +794,12 @@ def cmd_picks(data_dir, hours=24, now=None, dry=False, force=False, day=None, on
     needs_call = bool(early) and not any(p["market"] == "H2H" for p in early)
     if force:
         done, needs_call, early = set(), False, []
+    short = {s for s in done if s != "marty" and (not only or s in only)
+             and 0 < len([p for p in states[s]["picks"] if p["date"] == today and not p.get("withdrawn")]) < CARD_SIZE}
+    if short:                # RULE: 5 picks each. A card already posted short is topped up from what's left today
+        print(f"Topping up to {CARD_SIZE}: {', '.join(sorted(short))}")
+        fill = {s: states[s] for s in short}
+        _publish(fill, fill_cards(fill, games, now, today), data_dir, now, dry)
     active = {s: st for s, st in states.items() if s not in done or (s == "marty" and needs_call and
                                                                     not {"joey", "kok"} & done)}
     if only:   # card just these bots; everyone else is left as is (their posted cards still set the equal-cards count)
@@ -860,6 +918,30 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
         save(bot, st, data_dir, now)
         write_announcements(data_dir, now, {"ceo": post})
         post_discord(post)
+
+
+def fill_cards(states, games, now, label):
+    """Bring every card already posted for `label` up to CARD_SIZE picks (the posted picks stand as they are)."""
+    out = {}
+    for slug, st in states.items():
+        bot = BOTS[slug]
+        today = [p for p in st["picks"] if p["date"] == label and not p.get("withdrawn")]
+        k = CARD_SIZE - len(today)
+        if not today or k <= 0:
+            continue
+        ranked = [r for r in choose(bot, st, games) if not any(clash(r, x) for x in today)]
+        card = []
+        for r in ranked:
+            if len(card) < k and not any(clash(r, x) for x in card):
+                card.append(r)
+        card += top_up(bot, st, games, today + card, k - len(card), now)
+        if slug == "joey":
+            card, st["_alt_note"] = altspreads.apply(bot, st, card, ranked, now, label,
+                                                     slots=altspreads.SLOTS - sum(1 for p in today if p.get("alt_spread")))
+            card += top_up(bot, st, games, today + card, k - len(card), now)
+        print(f"  {bot.name}: +{len(card)} to reach {len(today) + len(card)}")
+        out[slug] = record(bot, st, card, now, label)
+    return out
 
 
 def _publish(active, cards, data_dir, now, dry):

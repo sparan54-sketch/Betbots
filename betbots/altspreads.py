@@ -114,16 +114,17 @@ def _game(r):
         and not r.get("prop_of_day")
 
 
-def apply(bot, st, card, pool, now, label, lookup=None, budget=CREDIT_BUDGET):
+def apply(bot, st, card, pool, now, label, lookup=None, budget=CREDIT_BUDGET, slots=SLOTS):
     """Turn the game-pick slots of Joey's card (three, beside his two alt props) into alt spreads at +105 or better,
     taken from `pool` (his ranked plays for the day, best first). Returns (card, note)."""
-    if not card or not label or label < FROM:
+    slots_max = slots
+    if not card or not label or label < FROM or slots_max <= 0:
         return card, None
     slots = [i for i, r in enumerate(card) if _game(r)]
     if not slots:
         return card, None
     keep = [r for i, r in enumerate(card) if i not in slots]
-    want = min(SLOTS, len(slots))
+    want = min(slots_max, len(slots))
 
     def short(why):
         print(f"  Alt spreads: {why}")
@@ -171,7 +172,8 @@ def apply(bot, st, card, pool, now, label, lookup=None, budget=CREDIT_BUDGET):
             print(f"  Alt spread: {got[-1]['pick']} {alt['price']:+d} at {alt['book']} (from {r['pick']} {r['price']:+d})")
     if not got:
         return short("; ".join(errors) if errors else "no alt spread at +105 or better on his top plays")
-    fill = [card[i] for i in slots if card[i]["event_id"] not in used][:want - len(got)]
+    # every game slot stays filled: the ones that didn't become alt spreads keep his regular picks
+    fill = [card[i] for i in slots if card[i]["event_id"] not in used][:len(slots) - len(got)]
     note = None if len(got) >= want else (f"Only {len(got)} alt spread{'s' if len(got) != 1 else ''} at +105 or "
                                           f"better today; the rest of his card is his regular picks.")
     return got + fill + keep, note

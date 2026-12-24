@@ -2,7 +2,10 @@
 
 Six active sports-betting bots with their own personalities, picking styles and memories (Marty Diamond Bot is in jail; his record
 stays up), plus Israeli CEO Bot, who makes no picks of his own: he sits the seven at a round table and has them vote picks off until four are left.
-Each bot posts **5-7 wagers a day**: Joey from the major sports, Kok from women's college basketball and NHL shots
+Each bot posts **exactly 5 wagers a day, no exceptions (from Dec 24, 2026)**. On a thin slate a bot's card is topped up
+with its next-best plays, a second bet on a game already on its card allowed (another market or another player's prop,
+never both sides of one bet or both teams of one game), widening to the house odds range last if it must. A card
+already posted short is topped up from the games still to come (`engine.fill_cards`). Before that, each bot posted 5-7: Joey from the major sports, Kok from women's college basketball and NHL shots
 props, Give Me Monkey Bot from his Score Sheet of the big four and tier-1 CS2. Every bet is staked at **1u to 3u** and priced between **-175 and +1000** (Kok Gobler Bot:
 **-250 to +250**; Gunnin' and Gunnin' Bot: **+250 to +2500**). A dashboard
 with a tab for each bot logs every pick, grades it, and keeps a running record and unit total.

@@ -56,6 +56,11 @@ free ParlayAPI check that says whether the key works. Fewer than three qualify: 
 off is graded alongside at the same stake (tracked, never counted), and his brain learns from that line. His card still
 risks at least 10u a day. The player prop of the day and the Taco Tuesday special ran through Dec 23, 2026.
 
+**NBA props from ESPN** (from Dec 24, 2026, `betbots/espnprops.py`): NBA player props and the alt prop ladders are read
+first from ESPN's public odds API, which posts DraftKings' lines (points, rebounds, assists, threes, and the
+"Milestones" ladders: 15+ points is an Over 14.5), free and with no key. Only games ESPN has nothing for, and the other
+leagues, still spend Odds API credits; and when The Odds API is paused, the ESPN props still run.
+
 **Joey's player prop of the day** (from Dec 15, 2026): one of Joey's picks each day is a player prop, the one he
 thinks is most likely to hit. After his card is cut to the equal-cards size, his lowest-ranked pick is replaced by
 the prop with the highest model chance to cash, inside his -175..+1000 range, from a game not already on his card.

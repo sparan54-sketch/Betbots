@@ -19,7 +19,7 @@ import re
 import urllib.parse
 from datetime import datetime, timezone
 
-from . import altlines, props
+from . import altlines, espnprops, props
 from .odds import implied, in_range, odds_bucket
 
 MIN_PRICE = 200
@@ -41,7 +41,10 @@ def alt_market(market):
 
 
 def ladder_odds(league, event_id, market):
-    """One player prop's alt ladder for one event. Costs 1 credit (nothing when cached this run)."""
+    """One player prop's alt ladder for one event. Costs 1 credit (nothing when cached this run). An "espn:" id reads
+    ESPN's DraftKings milestones instead: free."""
+    if str(event_id).startswith("espn:"):
+        return espnprops.event_odds(league, str(event_id)[5:])
     q = urllib.parse.urlencode({"regions": altlines.REGIONS, "markets": alt_market(market), "oddsFormat": "american",
                                 "dateFormat": "iso"})
     url = f"{altlines.API}/sports/{altlines.SPORTS[league]}/events/{event_id}/odds?{q}"
@@ -54,6 +57,8 @@ def ladder_odds(league, event_id, market):
 
 def odds_event(row):
     """The Odds API's own event id for a prop row: it's in the URL its main line was read from (ESPN's id isn't)."""
+    if (row.get("source_name") or "").startswith("ESPN"):
+        return "espn:" + str(row["event_id"])
     m = re.search(r"/events/([^/?]+)/odds", row.get("source_url") or "")
     if m:
         return m.group(1)
@@ -105,8 +110,8 @@ def move(row, rung, odds, why_original, segments, units, brain=None):
                 "rank": row.get("over_rank")}
     url = odds["url"]
     new.update(line=rung["point"], price=rung["price"], implied=round(implied(rung["price"]), 4), book=rung["book"],
-               source_name=SOURCE, source_url=url, fetched_from=url, read_at=odds["read_at"],
-               books_checked=[f"{b} ({SOURCE})" for b in rung["books_checked"]], bucket=odds_bucket(rung["price"]),
+               source_name=odds.get("source") or SOURCE, source_url=url, fetched_from=url, read_at=odds["read_at"],
+               books_checked=[f"{b} ({odds.get('source') or SOURCE})" for b in rung["books_checked"]], bucket=odds_bucket(rung["price"]),
                pick=pick_text(row["player"], row["side"], rung["point"], row["prop"]["label"]), units=units)
     return new
 
@@ -137,11 +142,12 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
     if not game:
         return skip("no game picks on his card to swap out")
     if ladder is None:
-        if not altlines.api_key():
-            return skip("no ODDS_API_KEY set")
         left = altlines.CREDITS["left"]
-        if left is not None and left < props.MIN_CREDITS:
-            return skip(f"{props.PAUSED} ({left} left)")
+        odds_ok = bool(altlines.api_key()) and (left is None or left >= props.MIN_CREDITS)
+        if not odds_ok:          # ESPN's ladders are free: only props read from ESPN can still climb
+            cands = [c for c in cands or [] if (c.get("source_name") or "").startswith("ESPN")]
+            if not cands:
+                return skip("no ODDS_API_KEY set" if not altlines.api_key() else f"{props.PAUSED} ({left} left)")
         ladder = ladder_odds
     on_card = {r.get("player") for r in card if r.get("player")}
     cands = [c for c in cands or [] if c["player"] not in on_card and c["league"] in altlines.SPORTS]

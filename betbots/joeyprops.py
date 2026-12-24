@@ -21,7 +21,7 @@ that stat group (a quarterback with no carries) counts as 0.
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import altlines, espn, props
+from . import altlines, espn, espnprops, props
 from .odds import fmt, implied, odds_bucket
 
 SOURCE = "The Odds API"
@@ -67,6 +67,33 @@ def pick_text(player, side, line, label):
     return f"{player} {'Over' if side == 'over' else 'Under'} {line:g} {label}"
 
 
+def _rows(g, odds, lo, hi, source):
+    """Every priced main-line prop side of one game's odds, as candidate rows."""
+    lg, out = g["league"], []
+    matchup = f"{g['away']['name']} @ {g['home']['name']}"
+    for market, stat, label in MARKETS[lg]:
+        for player, books in props.quotes(odds, market).items():
+            priced, _ = props.price_player(player, books, lo, hi)
+            for q in priced:
+                over = q["side"] == "over"
+                out.append({
+                    "event_id": g["event_id"], "source": g["source"], "league": lg,
+                    "league_name": g["league_name"], "start": g["start"], "matchup": matchup,
+                    "market": "PROP", "side": q["side"], "team": None, "player": player,
+                    "prop": {"market": market, "group": stat[0], "stat": stat[1], "label": label},
+                    "pick": pick_text(player, q["side"], q["line"], label),
+                    "line": q["line"], "open_line": None, "price": q["price"], "open_price": None,
+                    "implied": round(implied(q["price"]), 4), "fair": q["fair"],
+                    "raw_move": 0.0, "raw_rec": 0.0, "bucket": odds_bucket(q["price"]),
+                    "features": {"move": 0.0, "rec": 0.0, "dog": 1.0 if q["price"] > 0 else 0.0, "home": 0.0,
+                                 "over": 1.0 if over else -1.0, "long": 1.0 if q["price"] >= 300 else 0.0},
+                    "book": q["book"], "source_name": source, "source_url": odds["url"],
+                    "fetched_from": odds["url"], "read_at": odds["read_at"],
+                    "books_checked": [b.replace(f"({props.SOURCE})", f"({source})") for b in q["books_checked"]],
+                })
+    return out
+
+
 def candidates(games, taken=(), lo=-175, hi=1000, now=None, fetch=None, list_events=None, budget=CREDIT_BUDGET):
     """Every main-line player prop side priced today in Joey's range. Returns (candidates, problem note or None).
     Never raises."""
@@ -75,16 +102,31 @@ def candidates(games, taken=(), lo=-175, hi=1000, now=None, fetch=None, list_eve
                    and espn.parse_time(g["start"]) > now + timedelta(minutes=10)], key=lambda g: g["start"])
     if not pool:
         return [], "no NBA, NFL or NHL games left to price player props on"
+    live = fetch is None or fetch is event_odds
     fetch = fetch or event_odds
+    out, spent, evs, read = [], 0, {}, 0
+    if live:
+        # NBA from ESPN first: DraftKings' props, free and keyless, read by the game's own ESPN id
+        rest = []
+        for g in pool:
+            got = espnprops.event_odds(g["league"], g["event_id"]) if g["league"] in espnprops.LEAGUES else None
+            if got:
+                out += _rows(g, got, lo, hi, espnprops.SOURCE)
+            else:
+                rest.append(g)
+        pool = rest
+    why = None
     if list_events is None:
         if not altlines.api_key():
-            return [], "no ODDS_API_KEY, so there's no verified prop price"
+            why = "no ODDS_API_KEY, so there's no verified prop price"
         list_events = altlines.events
     left = altlines.CREDITS["left"]
     if left is not None and left < MIN_CREDITS:
-        return [], f"{props.PAUSED} ({left} left, {MIN_CREDITS} needed)"
-    out, spent, evs, read = [], 0, {}, 0
-    live = fetch is event_odds
+        why = f"{props.PAUSED} ({left} left, {MIN_CREDITS} needed)"
+    if why:
+        if not out:
+            return [], why
+        pool = []
     for g in pool:
         lg = g["league"]
         c = cost(lg, g["event_id"]) if live else len(MARKETS[lg])
@@ -104,25 +146,7 @@ def candidates(games, taken=(), lo=-175, hi=1000, now=None, fetch=None, list_eve
             continue
         spent += (altlines.CREDITS["used"] - used0) if live else c   # an empty read (nothing posted) is free
         read += 1
-        for market, stat, label in MARKETS[lg]:
-            for player, books in props.quotes(odds, market).items():
-                priced, _ = props.price_player(player, books, lo, hi)
-                for q in priced:
-                    over = q["side"] == "over"
-                    out.append({
-                        "event_id": g["event_id"], "source": g["source"], "league": lg,
-                        "league_name": g["league_name"], "start": g["start"], "matchup": matchup,
-                        "market": "PROP", "side": q["side"], "team": None, "player": player,
-                        "prop": {"market": market, "group": stat[0], "stat": stat[1], "label": label},
-                        "pick": pick_text(player, q["side"], q["line"], label),
-                        "line": q["line"], "open_line": None, "price": q["price"], "open_price": None,
-                        "implied": round(implied(q["price"]), 4), "fair": q["fair"],
-                        "raw_move": 0.0, "raw_rec": 0.0, "bucket": odds_bucket(q["price"]),
-                        "features": {"move": 0.0, "rec": 0.0, "dog": 1.0 if q["price"] > 0 else 0.0, "home": 0.0,
-                                     "over": 1.0 if over else -1.0, "long": 1.0 if q["price"] >= 300 else 0.0},
-                        "book": q["book"], "source_name": SOURCE, "source_url": odds["url"],
-                        "fetched_from": odds["url"], "read_at": odds["read_at"], "books_checked": q["books_checked"],
-                    })
+        out += _rows(g, odds, lo, hi, SOURCE)
     left = altlines.CREDITS["left"]
     print(f"  Joey player props: read {read} game(s), about {spent} credit(s), {len(out)} prop side(s) in range"
           + (f"; {left} credits left" if left is not None else ""))

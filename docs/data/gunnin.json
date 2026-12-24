@@ -3240,15 +3240,17 @@
    "id": "gunnin-2026-12-23-401911194-ML-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "I r-reckon it's time. Tumbleweeds are rollin'. High Noon pick, +500 or longer, d-draw! Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. SE Louisiana Lions ML pays +1260 at DraftKings. Implied 7.3%, true 7.1%. Records say SE Louisiana Lions is undervalued by ~33.3%. My number: 8.6% to cash, EV +16.6% per unit. Memory: moonshot (+1001 and up) plays are 4-8-0, +37.4u (sizing x1.60). Back to the r-rocker. No-vig, the favorite's 93% to win."
+   "reasoning": "I r-reckon it's time. Tumbleweeds are rollin'. High Noon pick, +500 or longer, d-draw! Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. SE Louisiana Lions ML pays +1260 at DraftKings. Implied 7.3%, true 7.1%. Records say SE Louisiana Lions is undervalued by ~33.3%. My number: 8.6% to cash, EV +16.6% per unit. Memory: moonshot (+1001 and up) plays are 4-8-0, +37.4u (sizing x1.60). Back to the r-rocker. No-vig, the favorite's 93% to win.",
+   "final": "SE Louisiana Lions 54, Dayton Flyers 71",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   },
   {
    "event_id": "401910181",
@@ -3433,15 +3435,17 @@
    "id": "gunnin-2026-12-23-401920578-ML-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: longshot (+400 to +1000)",
     "Signal: too obvious"
    ],
-   "reasoning": "Saddle up, d-darlin'. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. DraftKings has Georgetown Hoyas ML +930 (9.7% implied, 9.4% no-vig). The ledger's got Georgetown Hoyas undervalued by about 32.4%, s-sugar. Figure it 11.2% to hit, partner, and +15.8% on every unit. My NCAAB shots have gone 5-19-0 for +21.2u; sizin' her x0.74. Ride 'em, cowpoke. Takin' the juice out, the favorite's 91% to win."
+   "reasoning": "Saddle up, d-darlin'. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. DraftKings has Georgetown Hoyas ML +930 (9.7% implied, 9.4% no-vig). The ledger's got Georgetown Hoyas undervalued by about 32.4%, s-sugar. Figure it 11.2% to hit, partner, and +15.8% on every unit. My NCAAB shots have gone 5-19-0 for +21.2u; sizin' her x0.74. Ride 'em, cowpoke. Takin' the juice out, the favorite's 91% to win.",
+   "final": "Georgetown Hoyas 63, UConn Huskies 87",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   },
   {
    "event_id": "401915971",
@@ -3525,49 +3529,49 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.05716,
-   "rec": 0.06891,
-   "dog": -0.06254,
-   "home": -0.03662,
+   "move": 0.05719,
+   "rec": 0.05002,
+   "dog": -0.07389,
+   "home": -0.02504,
    "over": 0.0,
-   "long": 0.01977,
-   "due": 0.34281,
-   "hot": 0.24774,
-   "obvious": 0.25908,
+   "long": 0.00823,
+   "due": 0.34271,
+   "hot": 0.24786,
+   "obvious": 0.25516,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 8,
+    "n": 9,
     "w": 1,
-    "l": 7,
-    "p": 0,
-    "risked": 9.5,
-    "pl": 1.5
-   },
-   "League: NCAAB": {
-    "n": 24,
-    "w": 5,
-    "l": 19,
-    "p": 0,
-    "risked": 36.0,
-    "pl": 21.2
-   },
-   "Market: ML": {
-    "n": 34,
-    "w": 6,
-    "l": 28,
-    "p": 0,
-    "risked": 54.5,
-    "pl": 14.1
-   },
-   "Odds: longshot (+400 to +1000)": {
-    "n": 8,
-    "w": 0,
     "l": 8,
     "p": 0,
-    "risked": 12.5,
-    "pl": -12.5
+    "risked": 10.5,
+    "pl": 0.5
+   },
+   "League: NCAAB": {
+    "n": 26,
+    "w": 5,
+    "l": 21,
+    "p": 0,
+    "risked": 38.5,
+    "pl": 18.7
+   },
+   "Market: ML": {
+    "n": 36,
+    "w": 6,
+    "l": 30,
+    "p": 0,
+    "risked": 57.0,
+    "pl": 11.6
+   },
+   "Odds: longshot (+400 to +1000)": {
+    "n": 9,
+    "w": 0,
+    "l": 9,
+    "p": 0,
+    "risked": 14.0,
+    "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
     "n": 23,
@@ -3578,12 +3582,12 @@
     "pl": -13.45
    },
    "Signal: too obvious": {
-    "n": 20,
+    "n": 21,
     "w": 4,
-    "l": 16,
+    "l": 17,
     "p": 0,
-    "risked": 33.0,
-    "pl": 13.2
+    "risked": 34.5,
+    "pl": 11.7
    },
    "League: NHL": {
     "n": 7,
@@ -3626,12 +3630,12 @@
     "pl": -3.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 12,
+    "n": 13,
     "w": 4,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 12.0,
-    "pl": 37.4
+    "risked": 13.0,
+    "pl": 36.4
    },
    "League: NBA": {
     "n": 5,
@@ -3667,6 +3671,122 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Campfire notes: Graded 2: 0-2-0, -2.50u. Trusting team records less now (weight +0.069 -> +0.050). Cold spot: Odds: longshot (+400 to +1000) (0-9, -14.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-9, +36.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "picks": [
+       {
+        "pick": "SE Louisiana Lions ML",
+        "price": 1260,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "SE Louisiana Lions 54, Dayton Flyers 71"
+       },
+       {
+        "pick": "Georgetown Hoyas ML",
+        "price": 930,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Georgetown Hoyas 63, UConn Huskies 87"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0689,
+      "new": 0.05,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0366,
+      "new": -0.025,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0198,
+      "new": 0.0082,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0625,
+      "new": -0.0739,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2591,
+      "new": 0.2552,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 6,
+      "l": 30,
+      "p": 0,
+      "pl": 11.6,
+      "before": 1.404,
+      "after": 1.309
+     },
+     {
+      "kind": "segment",
+      "key": "Play: High Noon (+500 or longer)",
+      "w": 1,
+      "l": 8,
+      "p": 0,
+      "pl": 0.5,
+      "before": 1.118,
+      "after": 1.036
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 9,
+      "pl": -14.0
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 9,
+      "pl": 36.4
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.080 -> +0.069). Cold spot: Odds: dog (+200 to +399) (4-19, -13.4u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-8, +37.4u). Leaning in.",
@@ -5788,7 +5908,7 @@
     ]
    }
   ],
-  "graded": 43,
+  "graded": 45,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -5913,31 +6033,31 @@
    {
     "date": "2026-12-23",
     "w": {
-     "move": 0.05716,
-     "rec": 0.06891,
-     "dog": -0.06254,
-     "home": -0.03662,
+     "move": 0.05719,
+     "rec": 0.05002,
+     "dog": -0.07389,
+     "home": -0.02504,
      "over": 0.0,
-     "long": 0.01977,
-     "due": 0.34281,
-     "hot": 0.24774,
-     "obvious": 0.25908,
+     "long": 0.00823,
+     "due": 0.34271,
+     "hot": 0.24786,
+     "obvious": 0.25516,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-23T20:33:49.047811+00:00",
+ "updated": "2026-12-24T02:22:59.871798+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 35,
+  "losses": 37,
   "pushes": 0,
   "voids": 1,
-  "pending": 4,
-  "units": 11.45,
-  "risked": 72.5,
-  "roi": 0.1579,
-  "win_pct": 0.186
+  "pending": 2,
+  "units": 8.95,
+  "risked": 75.0,
+  "roi": 0.1193,
+  "win_pct": 0.1778
  }
 }

@@ -6151,8 +6151,8 @@
    "id": "ceo-2026-12-23-3-401920576-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:36.320191+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -6294,7 +6294,9 @@
      ]
     ]
    },
-   "reasoning": "Quarterly targets don't hit themselves. From El Chapo's card: DraftKings has Butler Bulldogs ML +268. Every bot ranked all 25 picks on the table with its own model after the debate: Kok #2, El Chapo #4, Joey #7, Gunnin' #8, Big Boys #9, Monkey #13, Chode #20. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Kok. On board: Joey, El Chapo. Hesitant: Chode, Gunnin', Big Boys, Monkey. Votes to cut it: Chode (rounds 4, 5, 6, 7, 8, 9); Joey (rounds 7, 8, 9); Big Boys (round 9). Never enough to knock it off in 9 rounds. Ship it."
+   "reasoning": "Quarterly targets don't hit themselves. From El Chapo's card: DraftKings has Butler Bulldogs ML +268. Every bot ranked all 25 picks on the table with its own model after the debate: Kok #2, El Chapo #4, Joey #7, Gunnin' #8, Big Boys #9, Monkey #13, Chode #20. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Kok. On board: Joey, El Chapo. Hesitant: Chode, Gunnin', Big Boys, Monkey. Votes to cut it: Chode (rounds 4, 5, 6, 7, 8, 9); Joey (rounds 7, 8, 9); Big Boys (round 9). Never enough to knock it off in 9 rounds. Ship it.",
+   "final": "Marquette Golden Eagles 80, Butler Bulldogs 77",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   },
   {
    "event_id": "401910174",
@@ -6493,12 +6495,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.07069,
-   "rec": 0.05796,
-   "dog": -0.01248,
-   "home": -0.04572,
-   "over": 0.02845,
-   "long": 0.06048
+   "move": -0.06313,
+   "rec": 0.03042,
+   "dog": -0.02893,
+   "home": -0.06213,
+   "over": 0.02842,
+   "long": 0.06041
   },
   "segments": {
    "Market: NHL player shots": {
@@ -6526,12 +6528,12 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 16,
+    "n": 17,
     "w": 6,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 20.0,
-    "pl": 26.915
+    "risked": 21.0,
+    "pl": 25.915
    },
    "Market: SPREAD": {
     "n": 12,
@@ -6566,12 +6568,12 @@
     "pl": -6.03
    },
    "Market: ML": {
-    "n": 18,
+    "n": 19,
     "w": 5,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 23.0,
-    "pl": 24.83
+    "risked": 24.0,
+    "pl": 23.83
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 4,
@@ -6622,20 +6624,20 @@
     "pl": -1.0
    },
    "Signal: fade (line moved against)": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.115
+    "risked": 3.0,
+    "pl": -1.115
    },
    "Odds: dog (+200 to +399)": {
-    "n": 8,
+    "n": 9,
     "w": 1,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 11.0,
-    "pl": -7.34
+    "risked": 12.0,
+    "pl": -8.34
    },
    "Signal: record edge": {
     "n": 9,
@@ -6751,6 +6753,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.058 -> +0.030). Cold spot: Odds: dog (+200 to +399) (1-8, -8.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Butler Bulldogs ML",
+        "price": 268,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Marquette Golden Eagles 80, Butler Bulldogs 77"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.058,
+      "new": 0.0304,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0125,
+      "new": -0.0289,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0457,
+      "new": -0.0621,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0707,
+      "new": -0.0631,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.11,
+      "before": 0.987,
+      "after": 0.888
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 8,
+      "pl": -8.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "text": "Board minutes: Graded 1: 0-1-0, -2.00u. Trusting team records less now (weight +0.092 -> +0.058). Cold spot: Odds: dog (+200 to +399) (1-7, -7.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -8854,7 +8944,7 @@
     ]
    }
   ],
-  "graded": 32,
+  "graded": 33,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8942,6 +9032,17 @@
      "home": -0.04572,
      "over": 0.02845,
      "long": 0.06048
+    }
+   },
+   {
+    "date": "2026-12-23",
+    "w": {
+     "move": -0.06313,
+     "rec": 0.03042,
+     "dog": -0.02893,
+     "home": -0.06213,
+     "over": 0.02842,
+     "long": 0.06041
     }
    }
   ]
@@ -17054,17 +17155,17 @@
    ]
   }
  },
- "updated": "2026-12-23T20:33:49.047811+00:00",
+ "updated": "2026-12-24T02:22:59.871798+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 23,
+  "losses": 24,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 18.5,
-  "risked": 40.0,
-  "roi": 0.4625,
-  "win_pct": 0.303
+  "pending": 3,
+  "units": 17.5,
+  "risked": 41.0,
+  "roi": 0.4268,
+  "win_pct": 0.2941
  }
 }

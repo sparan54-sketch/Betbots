@@ -2682,15 +2682,17 @@
    "id": "monkey-2026-12-23-401917589-SPREAD-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.917,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Badge on, beacon on. The tape says do not enter. The line says enter. Logged at DraftKings: Santa Clara Broncos +2.5 -109, 52.1% implied, 49.9% no-vig. Opened +1.5 -105; market has shifted 3.0% away from this side. Records say Santa Clara Broncos is overvalued by ~9.1%. On the record: 53.2%, +2.0% per unit. File on no back-to-back plays: 8-14-0, -6.1u; sized x0.76. Keep it moving, folks."
+   "reasoning": "Badge on, beacon on. The tape says do not enter. The line says enter. Logged at DraftKings: Santa Clara Broncos +2.5 -109, 52.1% implied, 49.9% no-vig. Opened +1.5 -105; market has shifted 3.0% away from this side. Records say Santa Clara Broncos is overvalued by ~9.1%. On the record: 53.2%, +2.0% per unit. File on no back-to-back plays: 8-14-0, -6.1u; sized x0.76. Keep it moving, folks.",
+   "final": "Santa Clara Broncos 100, Oregon State Beavers 85",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   }
  ],
  "brain": {
@@ -2705,14 +2707,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.03228,
-   "rec": -0.01075,
-   "dog": -0.06437,
-   "home": -0.12759,
+   "move": -0.04062,
+   "rec": -0.02353,
+   "dog": -0.06429,
+   "home": -0.15552,
    "over": 0.0,
-   "long": -0.02683,
-   "proj": 0.17741,
-   "rest": 0.02183
+   "long": -0.0268,
+   "proj": 0.17734,
+   "rest": 0.02188
   },
   "segments": {
    "League: NCAAW": {
@@ -2740,12 +2742,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 22,
-    "w": 8,
+    "n": 23,
+    "w": 9,
     "l": 14,
     "p": 0,
-    "risked": 32.5,
-    "pl": -6.105
+    "risked": 33.5,
+    "pl": -5.188
    },
    "League: NFL": {
     "n": 5,
@@ -2756,20 +2758,20 @@
     "pl": 7.241
    },
    "Market: SPREAD": {
-    "n": 20,
-    "w": 11,
+    "n": 21,
+    "w": 12,
     "l": 9,
     "p": 0,
-    "risked": 32.5,
-    "pl": 2.682
+    "risked": 33.5,
+    "pl": 3.599
    },
    "Odds: fav (-149 to -101)": {
-    "n": 17,
-    "w": 9,
+    "n": 18,
+    "w": 10,
     "l": 8,
     "p": 0,
-    "risked": 30.0,
-    "pl": 3.156
+    "risked": 31.0,
+    "pl": 4.073
    },
    "Play: The Lock": {
     "n": 6,
@@ -2788,12 +2790,12 @@
     "pl": -3.689
    },
    "League: NCAAB": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.5,
-    "pl": -2.5
+    "risked": 3.5,
+    "pl": -1.583
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -2869,6 +2871,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Incident report: Graded 1: 1-0-0, +0.92u. Trusting home teams less now (weight -0.128 -> -0.156). Cold spot: Odds: dog (+200 to +399) (2-7, -5.2u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.92,
+      "picks": [
+       {
+        "pick": "Santa Clara Broncos +2.5",
+        "price": -109,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.92,
+        "final": "Santa Clara Broncos 100, Oregon State Beavers 85"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1276,
+      "new": -0.1555,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0107,
+      "new": -0.0235,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0323,
+      "new": -0.0406,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.58,
+      "before": 0.759,
+      "after": 0.849
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 10,
+      "l": 8,
+      "p": 0,
+      "pl": 4.07,
+      "before": 1.128,
+      "after": 1.164
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 9,
+      "p": 0,
+      "pl": 3.6,
+      "before": 1.101,
+      "after": 1.135
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 9,
+      "l": 14,
+      "p": 0,
+      "pl": -5.19,
+      "before": 0.803,
+      "after": 0.833
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 7,
+      "pl": -5.24
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 4,
+      "l": 1,
+      "pl": 7.24
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Incident report: Graded 2: 1-1-0, +0.40u. Trusting Rest edge (back-to-backs) less now (weight +0.048 -> +0.022). Cold spot: Rest: no back-to-back (8-14, -6.1u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
@@ -4905,7 +5015,7 @@
     ]
    }
   ],
-  "graded": 30,
+  "graded": 31,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -4988,14 +5098,14 @@
    {
     "date": "2026-12-23",
     "w": {
-     "move": -0.03228,
-     "rec": -0.01075,
-     "dog": -0.06437,
-     "home": -0.12759,
+     "move": -0.04062,
+     "rec": -0.02353,
+     "dog": -0.06429,
+     "home": -0.15552,
      "over": 0.0,
-     "long": -0.02683,
-     "proj": 0.17741,
-     "rest": 0.02183
+     "long": -0.0268,
+     "proj": 0.17734,
+     "rest": 0.02188
     }
    }
   ]
@@ -5024,18 +5134,18 @@
    ]
   }
  },
- "updated": "2026-12-23T20:33:49.047811+00:00",
+ "updated": "2026-12-24T02:22:59.871798+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 10,
+  "wins": 11,
   "losses": 10,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 1.81,
-  "risked": 36.0,
-  "roi": 0.0503,
-  "win_pct": 0.5
+  "pending": 4,
+  "units": 2.73,
+  "risked": 37.0,
+  "roi": 0.0738,
+  "win_pct": 0.5238
  },
  "scoresheets": {
   "2026-12-17": [

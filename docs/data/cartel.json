@@ -845,15 +845,17 @@
    "id": "cartel-2026-12-23-401920576-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Silencio en la mesa, que el patr\u00f3n est\u00e1 hablando. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings ofrece Butler Bulldogs a ganar +268. Impl\u00edcito 27.2%; sin la comisi\u00f3n queda en 26.1%. Abri\u00f3 en +213 y el mercado se movi\u00f3 4.5% en contra de este lado. Viendo los r\u00e9cords, Butler Bulldogs est\u00e1 subestimado por cerca de 33.4%. Mi n\u00famero: 31.2% de que pegue, valor esperado de +14.8% por unidad. As\u00ed me ha ido en perros: 2-3-0, +3.9u, por eso el tama\u00f1o va x1.51. El chamaco ya sali\u00f3 corriendo a apostar. \u00c9chenle ganas."
+   "reasoning": "Silencio en la mesa, que el patr\u00f3n est\u00e1 hablando. Los muchachos de la universidad tambi\u00e9n juegan duro. DraftKings ofrece Butler Bulldogs a ganar +268. Impl\u00edcito 27.2%; sin la comisi\u00f3n queda en 26.1%. Abri\u00f3 en +213 y el mercado se movi\u00f3 4.5% en contra de este lado. Viendo los r\u00e9cords, Butler Bulldogs est\u00e1 subestimado por cerca de 33.4%. Mi n\u00famero: 31.2% de que pegue, valor esperado de +14.8% por unidad. As\u00ed me ha ido en perros: 2-3-0, +3.9u, por eso el tama\u00f1o va x1.51. El chamaco ya sali\u00f3 corriendo a apostar. \u00c9chenle ganas.",
+   "final": "Marquette Golden Eagles 80, Butler Bulldogs 77",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   },
   {
    "event_id": "401874412",
@@ -919,15 +921,17 @@
    "id": "cartel-2026-12-23-401874412-SPREAD-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.19,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "B\u00e1jenle a la m\u00fasica, que esto es serio. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Louisiana Ragin' Cajuns -2.5 a -126: 55.8% impl\u00edcito, 53.5% ya sin el jugo. Arranc\u00f3 en +1.5 -112; desde entonces se ha movido 13.5% hacia nosotros. Los r\u00e9cords dicen que Louisiana Ragin' Cajuns est\u00e1 sobrevalorado por un 7.9%. Yo lo tengo en 59.8% de que se cobre, +7.3% por unidad. Llevo 2-2-0 en l\u00edneas que se movieron a favor, +1.5u (tama\u00f1o x1.49). Salud, y que caiga."
+   "reasoning": "B\u00e1jenle a la m\u00fasica, que esto es serio. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Louisiana Ragin' Cajuns -2.5 a -126: 55.8% impl\u00edcito, 53.5% ya sin el jugo. Arranc\u00f3 en +1.5 -112; desde entonces se ha movido 13.5% hacia nosotros. Los r\u00e9cords dicen que Louisiana Ragin' Cajuns est\u00e1 sobrevalorado por un 7.9%. Yo lo tengo en 59.8% de que se cobre, +7.3% por unidad. Llevo 2-2-0 en l\u00edneas que se movieron a favor, +1.5u (tama\u00f1o x1.49). Salud, y que caiga.",
+   "final": "Louisiana Ragin' Cajuns 31, Jacksonville State Gamecocks 25",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   },
   {
    "event_id": "401928827",
@@ -976,15 +980,17 @@
    "id": "cartel-2026-12-23-401928827-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Robert Morris Colonials a ganar +216, que es 31.6% impl\u00edcito y 30.3% justo. Seg\u00fan la tabla, a Robert Morris Colonials lo tienen subestimado por un 6.8%. Mis cuentas: 35.0% de probabilidad, +10.5% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.60). La mesa ha hablado."
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Robert Morris Colonials a ganar +216, que es 31.6% impl\u00edcito y 30.3% justo. Seg\u00fan la tabla, a Robert Morris Colonials lo tienen subestimado por un 6.8%. Mis cuentas: 35.0% de probabilidad, +10.5% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.60). La mesa ha hablado.",
+   "final": "Ohio Bobcats 92, Robert Morris Colonials 74",
+   "graded_at": "2026-12-24T02:22:59.871798+00:00"
   }
  ],
  "brain": {
@@ -997,45 +1003,45 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.42036,
-   "rec": 0.25504,
-   "dog": 0.05148,
-   "home": 0.07454,
-   "over": -0.03183,
-   "long": -0.13037
+   "move": 0.45854,
+   "rec": 0.20836,
+   "dog": 0.01254,
+   "home": 0.01146,
+   "over": -0.03171,
+   "long": -0.13025
   },
   "segments": {
    "League: NCAAB": {
-    "n": 6,
+    "n": 8,
     "w": 2,
-    "l": 4,
+    "l": 6,
     "p": 0,
-    "risked": 13.0,
-    "pl": 1.865
+    "risked": 17.0,
+    "pl": -2.135
    },
    "Market: ML": {
+    "n": 9,
+    "w": 2,
+    "l": 7,
+    "p": 0,
+    "risked": 18.5,
+    "pl": -3.635
+   },
+   "Odds: dog (+200 to +399)": {
     "n": 7,
     "w": 2,
     "l": 5,
     "p": 0,
-    "risked": 14.5,
-    "pl": 0.365
-   },
-   "Odds: dog (+200 to +399)": {
-    "n": 5,
-    "w": 2,
-    "l": 3,
-    "p": 0,
-    "risked": 11.0,
-    "pl": 3.865
+    "risked": 15.0,
+    "pl": -0.135
    },
    "Signal: record edge": {
-    "n": 6,
+    "n": 7,
     "w": 2,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 13.0,
-    "pl": 1.865
+    "risked": 15.0,
+    "pl": -0.135
    },
    "League: EPL": {
     "n": 1,
@@ -1062,12 +1068,12 @@
     "pl": -0.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 4,
-    "w": 2,
+    "n": 5,
+    "w": 3,
     "l": 2,
     "p": 0,
-    "risked": 7.0,
-    "pl": 1.542
+    "risked": 8.5,
+    "pl": 2.732
    },
    "League: NBA": {
     "n": 2,
@@ -1078,31 +1084,183 @@
     "pl": -3.0
    },
    "Market: SPREAD": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 3.5,
-    "pl": 0.302
+    "risked": 5.0,
+    "pl": 1.492
    },
    "Odds: fav (-149 to -101)": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 3.5,
-    "pl": 0.302
+    "risked": 5.0,
+    "pl": 1.492
    },
    "League: NCAAF": {
-    "n": 1,
-    "w": 1,
+    "n": 2,
+    "w": 2,
     "l": 0,
     "p": 0,
+    "risked": 3.5,
+    "pl": 2.992
+   },
+   "Signal: fade (line moved against)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
     "risked": 2.0,
-    "pl": 1.802
+    "pl": -2.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-23",
+    "text": "Apuntes de la mesa: Calificadas 3: 1-2-0, -2.81u. Ahora conf\u00edo menos en los locales (peso +0.075 -> +0.011). Zona fr\u00eda: apuestas de a ganar (2-7, -3.6u). Le bajo al tama\u00f1o. Zona caliente: l\u00edneas que se movieron a favor (3-2, +2.7u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -2.81,
+      "picks": [
+       {
+        "pick": "Butler Bulldogs a ganar",
+        "price": 268,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Marquette Golden Eagles 80, Butler Bulldogs 77"
+       },
+       {
+        "pick": "Louisiana Ragin' Cajuns -2.5",
+        "price": -126,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.19,
+        "final": "Louisiana Ragin' Cajuns 31, Jacksonville State Gamecocks 25"
+       },
+       {
+        "pick": "Robert Morris Colonials a ganar",
+        "price": 216,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Ohio Bobcats 92, Robert Morris Colonials 74"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0745,
+      "new": 0.0115,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.255,
+      "new": 0.2084,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0515,
+      "new": 0.0125,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4204,
+      "new": 0.4585,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -0.14,
+      "before": 1.308,
+      "after": 0.992
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -2.13,
+      "before": 1.127,
+      "after": 0.889
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "before": 1.0,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -3.63,
+      "before": 1.022,
+      "after": 0.826
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -0.14,
+      "before": 1.127,
+      "after": 0.992
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 7,
+      "pl": -3.63
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: steam (line moved our way)",
+      "w": 3,
+      "l": 2,
+      "pl": 2.73
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Apuntes de la mesa: Calificadas 3: 1-2-0, -1.70u. Ahora conf\u00edo menos en los r\u00e9cords de los equipos (peso +0.304 -> +0.255). Zona caliente: perros (2-3, +3.9u). Le subo.",
@@ -1619,7 +1777,7 @@
     ]
    }
   ],
-  "graded": 10,
+  "graded": 13,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -1646,28 +1804,28 @@
    {
     "date": "2026-12-23",
     "w": {
-     "move": 0.42036,
-     "rec": 0.25504,
-     "dog": 0.05148,
-     "home": 0.07454,
-     "over": -0.03183,
-     "long": -0.13037
+     "move": 0.45854,
+     "rec": 0.20836,
+     "dog": 0.01254,
+     "home": 0.01146,
+     "over": -0.03171,
+     "long": -0.13025
     }
    }
   ]
  },
- "updated": "2026-12-23T20:33:49.047811+00:00",
+ "updated": "2026-12-24T02:22:59.871798+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 4,
-  "losses": 6,
+  "wins": 5,
+  "losses": 8,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 3.41,
-  "risked": 20.0,
-  "roi": 0.1705,
-  "win_pct": 0.4
+  "pending": 2,
+  "units": 0.6,
+  "risked": 25.5,
+  "roi": 0.0235,
+  "win_pct": 0.3846
  }
 }

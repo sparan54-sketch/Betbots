@@ -1,4 +1,4 @@
-"""CLI: python -m betbots {nightly|daily|picks|grade|early|backtest|ceo}
+"""CLI: python -m betbots {nightly|daily|picks|grade|early|backtest|ceo|check}
 
 nightly = grade everything, then post the cards for --date (default tomorrow, ET): Joey and Kok first, then Chode,
 then Marty and his call, then Israeli CEO Bot's table meeting once every bot has carded. The 11am ET scheduled run
@@ -11,7 +11,7 @@ from . import engine
 
 def main():
     ap = argparse.ArgumentParser(prog="betbots")
-    ap.add_argument("command", choices=["nightly", "daily", "picks", "grade", "backtest", "early", "ceo"])
+    ap.add_argument("command", choices=["nightly", "daily", "picks", "grade", "backtest", "early", "ceo", "check"])
     ap.add_argument("--data-dir", default=engine.DEFAULT_DATA)
     ap.add_argument("--hours", type=int, default=24, help="look-ahead window for picks")
     ap.add_argument("--dry-run", action="store_true", help="print picks without saving")
@@ -42,6 +42,11 @@ def main():
     if a.command == "ceo":
         today = datetime.now(timezone.utc).astimezone(engine.ET).date()
         engine.cmd_ceo(a.data_dir, (given or today).strftime("%Y-%m-%d"), dry=a.dry_run, force=a.force)
+    if label and not a.dry_run:     # every card against its rules, out loud
+        engine.cmd_check(a.data_dir, label)
+    if a.command == "check":
+        today = datetime.now(timezone.utc).astimezone(engine.ET).date()
+        raise SystemExit(1 if engine.cmd_check(a.data_dir, (given or today).strftime("%Y-%m-%d")) else 0)
     if a.command == "early":
         engine.cmd_early(a.data_dir, given or tomorrow, dry=a.dry_run)
     if a.command == "backtest":

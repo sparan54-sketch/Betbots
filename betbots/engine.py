@@ -944,6 +944,45 @@ def fill_cards(states, games, now, label):
     return out
 
 
+def card_breaks(slug, picks, label):
+    """Every way a bot's posted card for `label` breaks its card rules: the count (5 each from Dec 24, 2026; the CEO
+    holds 4), Joey's 2 alt props + 3 alt spreads, El Chapo's 10u. Empty = the card is legal. Printed after every
+    publish and by `python -m betbots check`, so a card that quietly lost a rule never goes out as if it were fine."""
+    bot, out = BOTS[slug], []
+    if bot.retired or slug == "marty" or not picks:
+        return out
+    want = 4 if slug == "ceo" else CARD_SIZE
+    if label >= "2026-12-24" and len(picks) != want:
+        out.append(f"{len(picks)} picks, the rule is {want}")
+    if slug == "joey" and label >= altspreads.FROM:
+        n_prop = sum(1 for p in picks if p.get(altprops.KEY))
+        n_spread = sum(1 for p in picks if p.get(altspreads.KEY))
+        if n_prop != 2:
+            out.append(f"{n_prop} alt props, the rule is 2 (+200 or longer)")
+        if n_spread != altspreads.SLOTS:
+            out.append(f"{n_spread} alt spreads, the rule is {altspreads.SLOTS}")
+    if slug == "cartel":
+        u = round(sum(p.get("units") or 0 for p in picks), 2)
+        if u != 10:
+            out.append(f"{u}u staked, the rule is 10u")
+    return out
+
+
+def cmd_check(data_dir, label):
+    """Check every bot's card for `label` against its rules. Returns the breaks as {bot name: [why, ...]}."""
+    bad = {}
+    for slug, bot in BOTS.items():
+        picks = [p for p in load(bot, data_dir)["picks"] if p["date"] == label]
+        why = card_breaks(slug, picks, label)
+        if why:
+            bad[bot.name] = why
+    for name, why in bad.items():
+        print(f"  !! CARD RULE BREAK, {name} ({label}): " + "; ".join(why))
+    if not bad:
+        print(f"Card rules check {label}: every card is legal")
+    return bad
+
+
 def _publish(active, cards, data_dir, now, dry):
     posts = {}
     for slug, st in active.items():
@@ -952,6 +991,10 @@ def _publish(active, cards, data_dir, now, dry):
             print(f"  ! {bot.name} only {len(picks)} verified plays; drops: {st.get('_drops')}")
         posts[slug] = announcement(bot, picks, st)
         print("\n" + posts[slug] + "\n")
+        label = picks[0]["date"] if picks else None
+        mine = [p for p in st["picks"] if p["date"] == label] if label else []
+        for why in card_breaks(slug, mine, label) if label else []:
+            print(f"  !! CARD RULE BREAK, {bot.name} ({label}): {why}")
         if not dry:
             save(bot, st, data_dir, now)
     if not dry and posts:

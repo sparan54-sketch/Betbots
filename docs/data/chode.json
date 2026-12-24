@@ -5384,15 +5384,17 @@
    "id": "chode-2026-12-23-401910179-SPREAD-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.402,
    "segments": [
     "Play: Philly Scummer",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*cracks a beer* THE PHILLY SCUMMER. No Birds today, so the Sixers get it. Philly is Philly. DraftKings has Houston Rockets -6.5 -107 (51.7% implied, 49.4% no-vig). It opened -4.5 -108 and the sharps pushed it 5.6% toward us. Standings got Houston Rockets overvalued by about 12.6%. 50.4% chance, -2.4% per unit. Good enough for me. Couch records on SPREAD plays: 9-21-0, -20.1u; sizing x0.42. Thin board: no true edge here; this is the daily-minimum play, kept small. Couch don't lie."
+   "reasoning": "*cracks a beer* THE PHILLY SCUMMER. No Birds today, so the Sixers get it. Philly is Philly. DraftKings has Houston Rockets -6.5 -107 (51.7% implied, 49.4% no-vig). It opened -4.5 -108 and the sharps pushed it 5.6% toward us. Standings got Houston Rockets overvalued by about 12.6%. 50.4% chance, -2.4% per unit. Good enough for me. Couch records on SPREAD plays: 9-21-0, -20.1u; sizing x0.42. Thin board: no true edge here; this is the daily-minimum play, kept small. Couch don't lie.",
+   "final": "Houston Rockets 124, Philadelphia 76ers 97",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401923025",
@@ -5585,15 +5587,17 @@
    "id": "chode-2026-12-23-401910176-SPREAD-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.316,
    "segments": [
     "Play: Home Dog",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Hold on, gotta find the remote. Okay. Home underdog. Their fans are louder than the books think. Brooklyn Nets +11.5 -114 at DraftKings. 53.3% implied, 50.9% if you take out the house cut. Brooklyn Nets is undervalued by ~2.8% going off the records. 55.1% to cash, EV +3.4%. Did that math with a beer in my hand. Couch records on SPREAD plays: 9-21-0, -20.1u; sizing x0.57. Remote's mine till this cashes."
+   "reasoning": "Hold on, gotta find the remote. Okay. Home underdog. Their fans are louder than the books think. Brooklyn Nets +11.5 -114 at DraftKings. 53.3% implied, 50.9% if you take out the house cut. Brooklyn Nets is undervalued by ~2.8% going off the records. 55.1% to cash, EV +3.4%. Did that math with a beer in my hand. Couch records on SPREAD plays: 9-21-0, -20.1u; sizing x0.57. Remote's mine till this cashes.",
+   "final": "San Antonio Spurs 94, Brooklyn Nets 90",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401874414",
@@ -5659,15 +5663,91 @@
    "id": "chode-2026-12-23-401874414-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.16,
    "segments": [
     "League: NCAAF",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: sharp money"
    ],
-   "reasoning": "*grabs another from the mini fridge* The money's on this side even though the tickets aren't. Follow the big wallets. Sittin' at bet365 NJ: New Mexico Lobos ML +144, 41.0% implied, 39.5% real. Was +114 this morning; 5.2% of steam away from us since. Standings got New Mexico Lobos undervalued by about 13.4%. Call it 46.5% to land and +13.4% per unit. Memory: NCAAF plays are 1-7-0, -8.6u (sizing x0.46). Clicker down, ticket in. Public split: 19% of tickets, 57% of the money on this side (Action Network)."
+   "reasoning": "*grabs another from the mini fridge* The money's on this side even though the tickets aren't. Follow the big wallets. Sittin' at bet365 NJ: New Mexico Lobos ML +144, 41.0% implied, 39.5% real. Was +114 this morning; 5.2% of steam away from us since. Standings got New Mexico Lobos undervalued by about 13.4%. Call it 46.5% to land and +13.4% per unit. Memory: NCAAF plays are 1-7-0, -8.6u (sizing x0.46). Clicker down, ticket in. Public split: 19% of tickets, 57% of the money on this side (Action Network).",
+   "final": "Liberty Flames 20, New Mexico Lobos 34",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
+  },
+  {
+   "event_id": "401873140",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T01:15Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Houston Texans",
+   "pick": "Houston Texans -6.5",
+   "line": -6.5,
+   "open_line": 2.5,
+   "price": -112,
+   "open_price": -110,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5767,
+   "ev": 0.0916,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.5967200793928327,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.1
+   },
+   "forced": false,
+   "seg_mult": 0.412,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-24T17:14:08+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "philly scummer",
+   "public": {
+    "tickets": 59,
+    "money": 61,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-24T17:14:08+00:00",
+    "other": {
+     "tickets": 41,
+     "money": 39
+    }
+   },
+   "id": "chode-2026-12-24-401873140-SPREAD-away",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:01.995207+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Philly Scummer",
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Listen up, nerds. THE PHILLY SCUMMER. The Birds are frauds and I'll die on this couch saying it. Houston Texans -6.5 -112 at bet365 NJ. 52.8% implied, 50.4% if you take out the house cut. Line came out +2.5 -110. Moved 27.0% toward this side since. That's the money talkin'. Houston Texans is overvalued by ~11.9% going off the records. 57.7% chance, +9.2% per unit. Good enough for me. Couch records on SPREAD plays: 11-22-0, -18.9u; sizing x0.41. Rent's due, so this better hit. Public split: 59% of tickets, 61% of the money on this side (Action Network)."
   }
  ],
  "brain": {
@@ -5681,13 +5761,13 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.36878,
-   "rec": -0.01099,
-   "dog": -0.12661,
-   "home": 0.11061,
-   "over": 0.17569,
-   "long": -0.23777,
-   "sharp": 0.37537
+   "move": 0.37075,
+   "rec": -0.00348,
+   "dog": -0.0939,
+   "home": 0.14149,
+   "over": 0.17506,
+   "long": -0.23762,
+   "sharp": 0.43712
   },
   "segments": {
    "Play: Kok Fade": {
@@ -5707,20 +5787,20 @@
     "pl": -9.542
    },
    "Market: SPREAD": {
-    "n": 31,
-    "w": 9,
+    "n": 33,
+    "w": 11,
     "l": 22,
     "p": 0,
-    "risked": 49.5,
-    "pl": -21.623
+    "risked": 52.5,
+    "pl": -18.905
    },
    "Odds: fav (-149 to -101)": {
-    "n": 42,
-    "w": 18,
+    "n": 44,
+    "w": 20,
     "l": 24,
     "p": 0,
-    "risked": 61.0,
-    "pl": -13.349
+    "risked": 64.0,
+    "pl": -10.631
    },
    "League: NCAAB": {
     "n": 14,
@@ -5731,28 +5811,28 @@
     "pl": -8.844
    },
    "Market: ML": {
-    "n": 34,
-    "w": 15,
+    "n": 35,
+    "w": 16,
     "l": 19,
     "p": 0,
-    "risked": 55.5,
-    "pl": -4.423
+    "risked": 57.0,
+    "pl": -2.263
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 25,
-    "w": 9,
+    "n": 26,
+    "w": 10,
     "l": 16,
     "p": 0,
-    "risked": 43.0,
-    "pl": -8.51
+    "risked": 44.5,
+    "pl": -6.35
    },
    "Signal: sharp money": {
-    "n": 17,
-    "w": 7,
+    "n": 18,
+    "w": 8,
     "l": 10,
     "p": 0,
-    "risked": 29.0,
-    "pl": -7.839
+    "risked": 30.5,
+    "pl": -5.679
    },
    "Play: Public Fade": {
     "n": 14,
@@ -5779,12 +5859,12 @@
     "pl": -1.2
    },
    "Play: Home Dog": {
-    "n": 14,
-    "w": 7,
+    "n": 15,
+    "w": 8,
     "l": 7,
     "p": 0,
-    "risked": 22.5,
-    "pl": -0.193
+    "risked": 24.0,
+    "pl": 1.123
    },
    "League: NHL": {
     "n": 12,
@@ -5811,20 +5891,20 @@
     "pl": -3.649
    },
    "Play: Philly Scummer": {
-    "n": 11,
-    "w": 5,
+    "n": 12,
+    "w": 6,
     "l": 6,
     "p": 0,
-    "risked": 16.5,
-    "pl": -1.467
+    "risked": 18.0,
+    "pl": -0.065
    },
    "League: NBA": {
-    "n": 17,
-    "w": 10,
+    "n": 19,
+    "w": 12,
     "l": 7,
     "p": 0,
-    "risked": 26.0,
-    "pl": 5.142
+    "risked": 29.0,
+    "pl": 7.86
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 6,
@@ -5851,12 +5931,12 @@
     "pl": -1.5
    },
    "League: NCAAF": {
-    "n": 9,
-    "w": 1,
+    "n": 10,
+    "w": 2,
     "l": 8,
     "p": 0,
-    "risked": 12.0,
-    "pl": -10.099
+    "risked": 13.5,
+    "pl": -7.939
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -5876,6 +5956,150 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Chode notes: Graded 3: 3-0-0, +4.88u. Trusting sharp money (money % vs tickets %) more now (weight +0.375 -> +0.437). Cold spot: Market: SPREAD (11-22, -18.9u). Sizing it down. Hot spot: League: NBA (12-7, +7.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 3,
+      "l": 0,
+      "p": 0,
+      "pl": 4.88,
+      "picks": [
+       {
+        "pick": "Houston Rockets -6.5",
+        "price": -107,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.4,
+        "final": "Houston Rockets 124, Philadelphia 76ers 97"
+       },
+       {
+        "pick": "Brooklyn Nets +11.5",
+        "price": -114,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.32,
+        "final": "San Antonio Spurs 94, Brooklyn Nets 90"
+       },
+       {
+        "pick": "New Mexico Lobos ML",
+        "price": 144,
+        "units": 1.5,
+        "result": "win",
+        "pl": 2.16,
+        "final": "Liberty Flames 20, New Mexico Lobos 34"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.3754,
+      "new": 0.4371,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1266,
+      "new": -0.0939,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1106,
+      "new": 0.1415,
+      "n": 3,
+      "w": 3,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.011,
+      "new": -0.0035,
+      "n": 3,
+      "w": 3,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 12,
+      "l": 7,
+      "p": 0,
+      "pl": 7.86,
+      "before": 1.242,
+      "after": 1.359
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly Scummer",
+      "w": 6,
+      "l": 6,
+      "p": 0,
+      "pl": -0.07,
+      "before": 0.921,
+      "after": 0.997
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: sharp money",
+      "w": 8,
+      "l": 10,
+      "p": 0,
+      "pl": -5.68,
+      "before": 0.736,
+      "after": 0.808
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Home Dog",
+      "w": 8,
+      "l": 7,
+      "p": 0,
+      "pl": 1.12,
+      "before": 0.991,
+      "after": 1.051
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 10,
+      "l": 16,
+      "p": 0,
+      "pl": -6.35,
+      "before": 0.781,
+      "after": 0.835
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 11,
+      "l": 22,
+      "pl": -18.91
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 12,
+      "l": 7,
+      "pl": 7.86
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Chode notes: Graded 1: 0-1-0, -1.50u. Trusting line movement more now (weight +0.347 -> +0.369). Cold spot: Market: SPREAD (9-22, -21.6u). Sizing it down. Hot spot: League: NBA (10-7, +5.1u). Leaning in.",
@@ -9636,7 +9860,7 @@
     ]
    }
   ],
-  "graded": 78,
+  "graded": 81,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -9805,20 +10029,32 @@
      "long": -0.23777,
      "sharp": 0.37537
     }
+   },
+   {
+    "date": "2026-12-24",
+    "w": {
+     "move": 0.37075,
+     "rec": -0.00348,
+     "dog": -0.0939,
+     "home": 0.14149,
+     "over": 0.17506,
+     "long": -0.23762,
+     "sharp": 0.43712
+    }
    }
   ]
  },
- "updated": "2026-12-24T02:22:59.871798+00:00",
+ "updated": "2026-12-24T17:14:01.995207+00:00",
  "summary": {
-  "wins": 6,
+  "wins": 9,
   "losses": 16,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -15.63,
-  "risked": 34.0,
-  "roi": -0.4597,
-  "win_pct": 0.2727
+  "pending": 1,
+  "units": -10.75,
+  "risked": 38.5,
+  "roi": -0.2792,
+  "win_pct": 0.36
  },
  "preseason": [],
  "season_start": "2026-12-07",

@@ -3305,15 +3305,17 @@
    "id": "gunnin-2026-12-23-401910181-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: they're due"
    ],
-   "reasoning": "Sun's settin' and the odds are r-risin'. Milwaukee Bucks's lost 8 straight, thrown from the horse every time. Time they climb back on. Mall cop gave me the stink eye again. Paid him no mind. Paid this p-pick plenty. DraftKings's hangin' Milwaukee Bucks ML at +348, partner: 22.3% on the board, 21.4% honest. Started out at +384, and she's drifted 1.6% toward us since. 25.4% she comes home; that's +13.8% a unit by my c-count. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.82. Happy trails. Checked ESPN's standings on that streak."
+   "reasoning": "Sun's settin' and the odds are r-risin'. Milwaukee Bucks's lost 8 straight, thrown from the horse every time. Time they climb back on. Mall cop gave me the stink eye again. Paid him no mind. Paid this p-pick plenty. DraftKings's hangin' Milwaukee Bucks ML at +348, partner: 22.3% on the board, 21.4% honest. Started out at +384, and she's drifted 1.6% toward us since. 25.4% she comes home; that's +13.8% a unit by my c-count. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.82. Happy trails. Checked ESPN's standings on that streak.",
+   "final": "Minnesota Timberwolves 104, Milwaukee Bucks 96",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401921738",
@@ -3370,15 +3372,17 @@
    "id": "gunnin-2026-12-23-401921738-ML-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)",
     "Signal: too obvious"
    ],
-   "reasoning": "*tips the Stetson* Everybody's leanin' one way. I lean the o-other and let the wind decide. Found Idaho Vandals ML at +2000 on DraftKings; 4.8% implied, 4.6% with the vig sh-shook out. Idaho Vandals is undervalued by ~20.5%, standings say. Gut and pencil both say 5.5%, EV +14.4%. I recollect every moonshot (+1001 and up) play: 4-8-0, +37.4u, so it's x1.60. Giddy-up. The favorite's 95% to win, no-vig."
+   "reasoning": "*tips the Stetson* Everybody's leanin' one way. I lean the o-other and let the wind decide. Found Idaho Vandals ML at +2000 on DraftKings; 4.8% implied, 4.6% with the vig sh-shook out. Idaho Vandals is undervalued by ~20.5%, standings say. Gut and pencil both say 5.5%, EV +14.4%. I recollect every moonshot (+1001 and up) play: 4-8-0, +37.4u, so it's x1.60. Giddy-up. The favorite's 95% to win, no-vig.",
+   "final": "Idaho Vandals 60, Arizona State Sun Devils 72",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401920578",
@@ -3513,6 +3517,82 @@
    "reasoning": "*creaks back in the rocker* The whole saloon says it's a sure thing. Sure things are how c-cowboys go broke. Over yonder at Kalshi: Incarnate Word Cardinals ML +841. That's 10.6% implied, 10.4% once ya drain the juice. Accordin' to the records, Incarnate Word Cardinals's undervalued by roughly 29.1%. I r-reckon 12.3% to cash, +15.8% a unit. Campfire tally on ML plays: 6-27-0, +15.1u. Sizin' x0.40. That's all she wrote, darlin'. No-vig, the favorite's 90% to win.",
    "final": "Incarnate Word Cardinals 69, SMU Mustangs 79",
    "graded_at": "2026-12-23T20:33:49.047811+00:00"
+  },
+  {
+   "event_id": "401873140",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T01:15Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Emari Demercado anytime touchdown",
+   "line": 0.5,
+   "open_line": null,
+   "price": 2500,
+   "open_price": null,
+   "implied": 0.0385,
+   "fair": 0.0385,
+   "prob": 0.035,
+   "ev": -0.0892,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.0
+   },
+   "forced": true,
+   "seg_mult": 1.0,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_anytime_td&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/3f226ec5402c6ec4d84a59be80c2fa67/odds?regions=us&markets=player_anytime_td&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-24T17:14:08+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetOnline.ag (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "high noon",
+   "player": "Emari Demercado",
+   "prop": {
+    "market": "player_anytime_td",
+    "group": null,
+    "stat": "TD",
+    "label": "anytime touchdown",
+    "anytime": true,
+    "fair_from": "one-way"
+   },
+   "story": {},
+   "id": "gunnin-2026-12-24-401873140-PROP-over",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:01.995207+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: High Noon (+500 or longer)",
+    "League: NFL",
+    "Market: PROP",
+    "Odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "*spurs jinglin'* Here we go. It's HIGH NOON, p-p-partner. Every day I fire one big one, and this is it. Demercado anytime touchdown. I got a f-f-feelin' in my spurs. Sold a pair of boots, bought a lottery ticket, lost it. This here's better odds. BetRivers done priced Emari Demercado anytime touchdown at +2500 (3.9% implied, 3.9% fair). Ol' Gunnin' makes it 3.5% to cash and -8.9% per unit. Campfire tally on moonshot (+1001 and up) plays: 4-10-0, +35.4u. Sizin' x1.00. Dry spell on the prairie. Daily-minimum play, small b-bet. Somebody fetch my spittoon. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own)."
   }
  ],
  "brain": {
@@ -3529,15 +3609,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.05719,
-   "rec": 0.05002,
-   "dog": -0.07389,
-   "home": -0.02504,
+   "move": 0.05465,
+   "rec": 0.04608,
+   "dog": -0.09185,
+   "home": -0.03708,
    "over": 0.0,
-   "long": 0.00823,
-   "due": 0.34271,
-   "hot": 0.24786,
-   "obvious": 0.25516,
+   "long": -0.00992,
+   "due": 0.32749,
+   "hot": 0.24798,
+   "obvious": 0.25421,
    "tennis": 0.12
   },
   "segments": {
@@ -3550,20 +3630,20 @@
     "pl": 0.5
    },
    "League: NCAAB": {
-    "n": 26,
+    "n": 27,
     "w": 5,
-    "l": 21,
+    "l": 22,
     "p": 0,
-    "risked": 38.5,
-    "pl": 18.7
+    "risked": 39.5,
+    "pl": 17.7
    },
    "Market: ML": {
-    "n": 36,
+    "n": 38,
     "w": 6,
-    "l": 30,
+    "l": 32,
     "p": 0,
-    "risked": 57.0,
-    "pl": 11.6
+    "risked": 59.5,
+    "pl": 9.1
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 9,
@@ -3574,20 +3654,20 @@
     "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 23,
+    "n": 24,
     "w": 4,
-    "l": 19,
+    "l": 20,
     "p": 0,
-    "risked": 48.0,
-    "pl": -13.45
+    "risked": 49.5,
+    "pl": -14.95
    },
    "Signal: too obvious": {
-    "n": 21,
+    "n": 22,
     "w": 4,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "risked": 34.5,
-    "pl": 11.7
+    "risked": 35.5,
+    "pl": 10.7
    },
    "League: NHL": {
     "n": 7,
@@ -3614,12 +3694,12 @@
     "pl": -6.2
    },
    "Signal: they're due": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 9.5,
-    "pl": 8.95
+    "risked": 11.0,
+    "pl": 7.45
    },
    "League: NCAAW": {
     "n": 3,
@@ -3630,20 +3710,20 @@
     "pl": -3.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 13,
+    "n": 14,
     "w": 4,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 13.0,
-    "pl": 36.4
+    "risked": 14.0,
+    "pl": 35.4
    },
    "League: NBA": {
-    "n": 5,
+    "n": 6,
     "w": 1,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 11.0,
-    "pl": -2.7
+    "risked": 12.5,
+    "pl": -4.2
    },
    "Signal: record edge": {
     "n": 4,
@@ -3671,6 +3751,142 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Campfire notes: Graded 2: 0-2-0, -2.50u. Trusting longshots less now (weight +0.008 -> -0.010). Cold spot: Odds: dog (+200 to +399) (4-20, -14.9u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-10, +35.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "picks": [
+       {
+        "pick": "Milwaukee Bucks ML",
+        "price": 348,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Minnesota Timberwolves 104, Milwaukee Bucks 96"
+       },
+       {
+        "pick": "Idaho Vandals ML",
+        "price": 2000,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Idaho Vandals 60, Arizona State Sun Devils 72"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0082,
+      "new": -0.0099,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0739,
+      "new": -0.0919,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "due",
+      "name": "they're due (losing streak)",
+      "old": 0.3427,
+      "new": 0.3275,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.025,
+      "new": -0.0371,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.05,
+      "new": 0.0461,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0572,
+      "new": 0.0546,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 6,
+      "l": 32,
+      "p": 0,
+      "pl": 9.1,
+      "before": 1.309,
+      "after": 1.226
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 5,
+      "p": 0,
+      "pl": -4.2,
+      "before": 0.829,
+      "after": 0.76
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 20,
+      "p": 0,
+      "pl": -14.95,
+      "before": 0.699,
+      "after": 0.678
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 20,
+      "pl": -14.95
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 10,
+      "pl": 35.4
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Campfire notes: Graded 2: 0-2-0, -2.50u. Trusting team records less now (weight +0.069 -> +0.050). Cold spot: Odds: longshot (+400 to +1000) (0-9, -14.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-9, +36.4u). Leaning in.",
@@ -5908,7 +6124,7 @@
     ]
    }
   ],
-  "graded": 45,
+  "graded": 47,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -6044,20 +6260,35 @@
      "obvious": 0.25516,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-24",
+    "w": {
+     "move": 0.05465,
+     "rec": 0.04608,
+     "dog": -0.09185,
+     "home": -0.03708,
+     "over": 0.0,
+     "long": -0.00992,
+     "due": 0.32749,
+     "hot": 0.24798,
+     "obvious": 0.25421,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-24T02:22:59.871798+00:00",
+ "updated": "2026-12-24T17:14:01.995207+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 8,
-  "losses": 37,
+  "losses": 39,
   "pushes": 0,
   "voids": 1,
-  "pending": 2,
-  "units": 8.95,
-  "risked": 75.0,
-  "roi": 0.1193,
-  "win_pct": 0.1778
+  "pending": 1,
+  "units": 6.45,
+  "risked": 77.5,
+  "roi": 0.0832,
+  "win_pct": 0.1702
  }
 }

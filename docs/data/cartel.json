@@ -731,15 +731,17 @@
    "id": "cartel-2026-12-23-401910174-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Ni se levanten, que esto va r\u00e1pido. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. En DraftKings pagan Washington Wizards a ganar a +258: 27.9% impl\u00edcito, 26.8% ya sin el jugo. Los r\u00e9cords dicen que Washington Wizards est\u00e1 subestimado por un 25.8%. Yo lo tengo en 32.5% de que se cobre, +16.4% por unidad. Llevo 2-3-0 en perros, +3.9u (tama\u00f1o x1.09). Que Dios reparta suerte."
+   "reasoning": "Ni se levanten, que esto va r\u00e1pido. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. En DraftKings pagan Washington Wizards a ganar a +258: 27.9% impl\u00edcito, 26.8% ya sin el jugo. Los r\u00e9cords dicen que Washington Wizards est\u00e1 subestimado por un 25.8%. Yo lo tengo en 32.5% de que se cobre, +16.4% por unidad. Llevo 2-3-0 en perros, +3.9u (tama\u00f1o x1.09). Que Dios reparta suerte.",
+   "final": "Cleveland Cavaliers 125, Washington Wizards 112",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401920577",
@@ -788,15 +790,17 @@
    "id": "cartel-2026-12-23-401920577-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Le entro a lo universitario cuando el n\u00famero lo pide. DraftKings tiene Seton Hall Pirates a ganar en +271 (27.0% impl\u00edcito, 25.9% sin la comisi\u00f3n). La l\u00ednea de apertura fue +231, y el dinero la empuj\u00f3 3.1% en contra de este lado. Seg\u00fan la tabla, a Seton Hall Pirates lo tienen subestimado por un 38.0%. Mis cuentas: 31.5% de probabilidad, +16.9% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.51). El que no arriesga no gana, pero el que no calcula pierde. Esto es puro an\u00e1lisis, compadre."
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Le entro a lo universitario cuando el n\u00famero lo pide. DraftKings tiene Seton Hall Pirates a ganar en +271 (27.0% impl\u00edcito, 25.9% sin la comisi\u00f3n). La l\u00ednea de apertura fue +231, y el dinero la empuj\u00f3 3.1% en contra de este lado. Seg\u00fan la tabla, a Seton Hall Pirates lo tienen subestimado por un 38.0%. Mis cuentas: 31.5% de probabilidad, +16.9% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.51). El que no arriesga no gana, pero el que no calcula pierde. Esto es puro an\u00e1lisis, compadre.",
+   "final": "St. John's Red Storm 75, Seton Hall Pirates 68",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401920576",
@@ -991,6 +995,80 @@
    "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Robert Morris Colonials a ganar +216, que es 31.6% impl\u00edcito y 30.3% justo. Seg\u00fan la tabla, a Robert Morris Colonials lo tienen subestimado por un 6.8%. Mis cuentas: 35.0% de probabilidad, +10.5% de valor por unidad. Mi memoria en perros: 2-3-0, +3.9u (tama\u00f1o x1.60). La mesa ha hablado.",
    "final": "Ohio Bobcats 92, Robert Morris Colonials 74",
    "graded_at": "2026-12-24T02:22:59.871798+00:00"
+  },
+  {
+   "event_id": "401874415",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-24T19:30Z",
+   "matchup": "Wyoming Cowboys @ Tulane Green Wave",
+   "market": "ML",
+   "side": "home",
+   "team": "Tulane Green Wave",
+   "pick": "Tulane Green Wave a ganar",
+   "line": 0,
+   "open_line": null,
+   "price": -107,
+   "open_price": 124,
+   "implied": 0.5169,
+   "fair": 0.4935,
+   "prob": 0.5503,
+   "ev": 0.0646,
+   "units": 10.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.6772988149049508,
+    "rec": 0.06220034951420983,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 2.0
+   },
+   "forced": false,
+   "seg_mult": 1.337,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-24T17:14:09+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Tulane Green Wave ML",
+   "public": {
+    "tickets": 33,
+    "money": 60,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-24T17:14:09+00:00",
+    "other": {
+     "tickets": 67,
+     "money": 40
+    }
+   },
+   "id": "cartel-2026-12-24-401874415-ML-home",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:01.995207+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Hoy amanec\u00ed con buena vibra, y los n\u00fameros tambi\u00e9n. El deporte universitario tambi\u00e9n deja. bet365 NJ tiene Tulane Green Wave a ganar en -107 (51.7% impl\u00edcito, 49.4% sin la comisi\u00f3n). Arranc\u00f3 en +124; desde entonces se ha movido 6.8% hacia nosotros. Yo lo tengo en 55.0% de que se cobre, +6.5% por unidad. Llevo 2-9-0 en apuestas de a ganar, -8.1u (tama\u00f1o x1.34). Que se enfr\u00ede la cerveza, no la racha."
   }
  ],
  "brain": {
@@ -1003,45 +1081,45 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.45854,
-   "rec": 0.20836,
-   "dog": 0.01254,
-   "home": 0.01146,
-   "over": -0.03171,
-   "long": -0.13025
+   "move": 0.46383,
+   "rec": 0.15089,
+   "dog": -0.02381,
+   "home": -0.02489,
+   "over": -0.03163,
+   "long": -0.13017
   },
   "segments": {
    "League: NCAAB": {
+    "n": 9,
+    "w": 2,
+    "l": 7,
+    "p": 0,
+    "risked": 19.5,
+    "pl": -4.635
+   },
+   "Market: ML": {
+    "n": 11,
+    "w": 2,
+    "l": 9,
+    "p": 0,
+    "risked": 23.0,
+    "pl": -8.135
+   },
+   "Odds: dog (+200 to +399)": {
+    "n": 9,
+    "w": 2,
+    "l": 7,
+    "p": 0,
+    "risked": 19.5,
+    "pl": -4.635
+   },
+   "Signal: record edge": {
     "n": 8,
     "w": 2,
     "l": 6,
     "p": 0,
     "risked": 17.0,
     "pl": -2.135
-   },
-   "Market: ML": {
-    "n": 9,
-    "w": 2,
-    "l": 7,
-    "p": 0,
-    "risked": 18.5,
-    "pl": -3.635
-   },
-   "Odds: dog (+200 to +399)": {
-    "n": 7,
-    "w": 2,
-    "l": 5,
-    "p": 0,
-    "risked": 15.0,
-    "pl": -0.135
-   },
-   "Signal: record edge": {
-    "n": 7,
-    "w": 2,
-    "l": 5,
-    "p": 0,
-    "risked": 15.0,
-    "pl": -0.135
    },
    "League: EPL": {
     "n": 1,
@@ -1076,12 +1154,12 @@
     "pl": 2.732
    },
    "League: NBA": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
+    "risked": 5.0,
+    "pl": -5.0
    },
    "Market: SPREAD": {
     "n": 3,
@@ -1108,15 +1186,151 @@
     "pl": 2.992
    },
    "Signal: fade (line moved against)": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 4.5,
+    "pl": -4.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Apuntes de la mesa: Calificadas 2: 0-2-0, -4.50u. Ahora conf\u00edo menos en los r\u00e9cords de los equipos (peso +0.208 -> +0.151). Zona fr\u00eda: apuestas de a ganar (2-9, -8.1u). Le bajo al tama\u00f1o. Zona caliente: l\u00edneas que se movieron a favor (3-2, +2.7u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -4.5,
+      "picks": [
+       {
+        "pick": "Washington Wizards a ganar",
+        "price": 258,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Cleveland Cavaliers 125, Washington Wizards 112"
+       },
+       {
+        "pick": "Seton Hall Pirates a ganar",
+        "price": 271,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "St. John's Red Storm 75, Seton Hall Pirates 68"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2084,
+      "new": 0.1509,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0125,
+      "new": -0.0238,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0115,
+      "new": -0.0249,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4585,
+      "new": 0.4638,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -4.63,
+      "before": 0.992,
+      "after": 0.79
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -4.5,
+      "before": 0.796,
+      "after": 0.646
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 9,
+      "p": 0,
+      "pl": -8.13,
+      "before": 0.826,
+      "after": 0.689
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -2.13,
+      "before": 0.992,
+      "after": 0.889
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -5.0,
+      "before": 0.726,
+      "after": 0.625
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 9,
+      "pl": -8.13
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: steam (line moved our way)",
+      "w": 3,
+      "l": 2,
+      "pl": 2.73
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Apuntes de la mesa: Calificadas 3: 1-2-0, -2.81u. Ahora conf\u00edo menos en los locales (peso +0.075 -> +0.011). Zona fr\u00eda: apuestas de a ganar (2-7, -3.6u). Le bajo al tama\u00f1o. Zona caliente: l\u00edneas que se movieron a favor (3-2, +2.7u). Le subo.",
@@ -1777,7 +1991,7 @@
     ]
    }
   ],
-  "graded": 13,
+  "graded": 15,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -1811,21 +2025,32 @@
      "over": -0.03171,
      "long": -0.13025
     }
+   },
+   {
+    "date": "2026-12-24",
+    "w": {
+     "move": 0.46383,
+     "rec": 0.15089,
+     "dog": -0.02381,
+     "home": -0.02489,
+     "over": -0.03163,
+     "long": -0.13017
+    }
    }
   ]
  },
- "updated": "2026-12-24T02:22:59.871798+00:00",
+ "updated": "2026-12-24T17:14:01.995207+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 5,
-  "losses": 8,
+  "losses": 10,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": 0.6,
-  "risked": 25.5,
-  "roi": 0.0235,
-  "win_pct": 0.3846
+  "pending": 1,
+  "units": -3.9,
+  "risked": 30.0,
+  "roi": -0.13,
+  "win_pct": 0.3333
  }
 }

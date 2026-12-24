@@ -2419,8 +2419,8 @@
    "id": "monkey-2026-12-23-401910174-SPREAD-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -2428,7 +2428,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: backed the back-to-back team"
    ],
-   "reasoning": "Swept the LAN floor, filed the report, made the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Cleveland Cavaliers 115.4, Washington Wizards 112.9, so this covers by +5 (66% to cover by my numbers). Back-to-back alert: Washington Wizards played last night. Wrote up a kid for skateboarding by the fountain. Still had time for this. Incident report: DraftKings posting Washington Wizards +7.5 at -109 (52.1% implied, 49.9% fair). Records say Washington Wizards is undervalued by ~15.5%. Report says 47.9% to cash, -8.2% a unit. Memory: The Lock plays are 4-2-0, +4.8u (sizing x1.45). Have a safe evening. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.42 typical margins. B2B tracker: second-night teams are 9-15 straight up and 8-16-0 against the spread since he started tracking."
+   "reasoning": "Swept the LAN floor, filed the report, made the card. Lock of the day. I ran every big-four score and nobody covers by more. Score Sheet: Cleveland Cavaliers 115.4, Washington Wizards 112.9, so this covers by +5 (66% to cover by my numbers). Back-to-back alert: Washington Wizards played last night. Wrote up a kid for skateboarding by the fountain. Still had time for this. Incident report: DraftKings posting Washington Wizards +7.5 at -109 (52.1% implied, 49.9% fair). Records say Washington Wizards is undervalued by ~15.5%. Report says 47.9% to cash, -8.2% a unit. Memory: The Lock plays are 4-2-0, +4.8u (sizing x1.45). Have a safe evening. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.42 typical margins. B2B tracker: second-night teams are 9-15 straight up and 8-16-0 against the spread since he started tracking.",
+   "final": "Cleveland Cavaliers 125, Washington Wizards 112",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401910182",
@@ -2492,15 +2494,17 @@
    "id": "monkey-2026-12-23-401910182-SPREAD-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.282,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: backed the back-to-back team"
    ],
-   "reasoning": "Lights flashing, but it's just for this pick. Score Sheet: Oklahoma City Thunder 115.6, New Orleans Pelicans 113.5, so this covers by +3.6 (62% to cover by my numbers). Oklahoma City Thunder on the second night of a back-to-back. Tired legs, logged. The pretzel guy says hi. He's not in on this one. Logged at DraftKings: Oklahoma City Thunder +1.5 -117, 53.9% implied, 51.5% no-vig. Records say Oklahoma City Thunder is undervalued by ~8.5%. On the record: 55.1%, +2.1% per unit. File on NBA plays: 4-5-0, -3.7u; sized x1.45. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.30 typical margins. B2B tracker: second-night teams are 9-15 straight up and 8-16-0 against the spread since he started tracking."
+   "reasoning": "Lights flashing, but it's just for this pick. Score Sheet: Oklahoma City Thunder 115.6, New Orleans Pelicans 113.5, so this covers by +3.6 (62% to cover by my numbers). Oklahoma City Thunder on the second night of a back-to-back. Tired legs, logged. The pretzel guy says hi. He's not in on this one. Logged at DraftKings: Oklahoma City Thunder +1.5 -117, 53.9% implied, 51.5% no-vig. Records say Oklahoma City Thunder is undervalued by ~8.5%. On the record: 55.1%, +2.1% per unit. File on NBA plays: 4-5-0, -3.7u; sized x1.45. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.30 typical margins. B2B tracker: second-night teams are 9-15 straight up and 8-16-0 against the spread since he started tracking.",
+   "final": "Oklahoma City Thunder 108, New Orleans Pelicans 98",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401910183",
@@ -2558,15 +2562,17 @@
    "id": "monkey-2026-12-23-401910183-SPREAD-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.87,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Shift starts now. Scooter's charged. Score Sheet: Indiana Pacers 113.1, Phoenix Suns 115, so this covers by +1.6 (55% to cover by my numbers). Scooter battery's at 40%, confidence is at 100%. DraftKings has Indiana Pacers +3.5 -115 (53.5% implied, 51.1% no-vig). Opened +2.5 -106; market has shifted 2.8% away from this side. My number: 54.7% to cash, EV +2.3% per unit. Prior incidents, no back-to-back plays: 8-14-0, -6.1u. Sizing x0.82. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.13 typical margins."
+   "reasoning": "Shift starts now. Scooter's charged. Score Sheet: Indiana Pacers 113.1, Phoenix Suns 115, so this covers by +1.6 (55% to cover by my numbers). Scooter battery's at 40%, confidence is at 100%. DraftKings has Indiana Pacers +3.5 -115 (53.5% implied, 51.1% no-vig). Opened +2.5 -106; market has shifted 2.8% away from this side. My number: 54.7% to cash, EV +2.3% per unit. Prior incidents, no back-to-back plays: 8-14-0, -6.1u. Sizing x0.82. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.13 typical margins.",
+   "final": "Indiana Pacers 111, Phoenix Suns 82",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401910175",
@@ -2624,15 +2630,17 @@
    "id": "monkey-2026-12-23-401910175-SPREAD-away",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:19.144347+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.943,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Patrol log, entry one. Score Sheet: Portland Trail Blazers 105.8, Boston Celtics 113.1, so this covers by +2.2 (57% to cover by my numbers). Spotted Portland Trail Blazers +9.5 -106 at DraftKings. 51.5% implied, 49.1% after the vig. Records say Portland Trail Blazers is undervalued by ~8.4%. Assessment: 52.7% to hit, EV +2.4% per unit. Memory: no back-to-back plays are 8-14-0, -6.1u (sizing x0.82). Ten-four. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.18 typical margins."
+   "reasoning": "Patrol log, entry one. Score Sheet: Portland Trail Blazers 105.8, Boston Celtics 113.1, so this covers by +2.2 (57% to cover by my numbers). Spotted Portland Trail Blazers +9.5 -106 at DraftKings. 51.5% implied, 49.1% after the vig. Records say Portland Trail Blazers is undervalued by ~8.4%. Assessment: 52.7% to hit, EV +2.4% per unit. Memory: no back-to-back plays are 8-14-0, -6.1u (sizing x0.82). Ten-four. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.18 typical margins.",
+   "final": "Portland Trail Blazers 104, Boston Celtics 107",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401917589",
@@ -2693,6 +2701,91 @@
    "reasoning": "Badge on, beacon on. The tape says do not enter. The line says enter. Logged at DraftKings: Santa Clara Broncos +2.5 -109, 52.1% implied, 49.9% no-vig. Opened +1.5 -105; market has shifted 3.0% away from this side. Records say Santa Clara Broncos is overvalued by ~9.1%. On the record: 53.2%, +2.0% per unit. File on no back-to-back plays: 8-14-0, -6.1u; sized x0.76. Keep it moving, folks.",
    "final": "Santa Clara Broncos 100, Oregon State Beavers 85",
    "graded_at": "2026-12-24T02:22:59.871798+00:00"
+  },
+  {
+   "event_id": "401873140",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T01:15Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Philadelphia Eagles",
+   "pick": "Philadelphia Eagles +6.5",
+   "line": 6.5,
+   "open_line": -2.5,
+   "price": -108,
+   "open_price": -110,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.4571,
+   "ev": -0.1196,
+   "units": 2.0,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -2,
+    "rec": 0.5967200793928324,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.1,
+    "rest": 0.0,
+    "proj": 0.0667
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-24T17:14:08+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "public": {
+    "tickets": 41,
+    "money": 39,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-24T17:14:08+00:00",
+    "other": {
+     "tickets": 59,
+     "money": 61
+    }
+   },
+   "projection": {
+    "home": 19.1,
+    "away": 24.7,
+    "z": 0.067,
+    "cover": 0.9,
+    "cover_prob": 0.527,
+    "lock_edge": 0.0309
+   },
+   "id": "monkey-2026-12-24-401873140-SPREAD-home",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:01.995207+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: The Lock",
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Badge on, beacon on. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Houston Texans 24.7, Philadelphia Eagles 19.1, so this covers by +0.9 (53% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted Philadelphia Eagles +6.5 -108 at bet365 NJ. 51.9% implied, 49.6% after the vig. Opened -2.5 -110; market has shifted 27.0% away from this side. Records say Philadelphia Eagles is undervalued by ~11.9%. Report says 45.7% to cash, -12.0% a unit. File on NFL plays: 4-1-0, +7.2u; sized x1.60. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.07 typical margins."
   }
  ],
  "brain": {
@@ -2707,14 +2800,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.04062,
-   "rec": -0.02353,
-   "dog": -0.06429,
-   "home": -0.15552,
+   "move": -0.04694,
+   "rec": -0.02311,
+   "dog": -0.06397,
+   "home": -0.26337,
    "over": 0.0,
-   "long": -0.0268,
-   "proj": 0.17734,
-   "rest": 0.02188
+   "long": -0.02668,
+   "proj": 0.18189,
+   "rest": 0.02369
   },
   "segments": {
    "League: NCAAW": {
@@ -2742,12 +2835,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 23,
-    "w": 9,
+    "n": 25,
+    "w": 11,
     "l": 14,
     "p": 0,
-    "risked": 33.5,
-    "pl": -5.188
+    "risked": 35.5,
+    "pl": -3.375
    },
    "League: NFL": {
     "n": 5,
@@ -2758,36 +2851,36 @@
     "pl": 7.241
    },
    "Market: SPREAD": {
-    "n": 21,
-    "w": 12,
-    "l": 9,
+    "n": 25,
+    "w": 15,
+    "l": 10,
     "p": 0,
-    "risked": 33.5,
-    "pl": 3.599
+    "risked": 39.0,
+    "pl": 4.694
    },
    "Odds: fav (-149 to -101)": {
-    "n": 18,
-    "w": 10,
-    "l": 8,
+    "n": 22,
+    "w": 13,
+    "l": 9,
     "p": 0,
-    "risked": 31.0,
-    "pl": 4.073
+    "risked": 36.5,
+    "pl": 5.168
    },
    "Play: The Lock": {
-    "n": 6,
+    "n": 7,
     "w": 4,
-    "l": 2,
-    "p": 0,
-    "risked": 16.0,
-    "pl": 4.81
-   },
-   "League: NBA": {
-    "n": 9,
-    "w": 4,
-    "l": 5,
+    "l": 3,
     "p": 0,
     "risked": 18.0,
-    "pl": -3.689
+    "pl": 2.81
+   },
+   "League: NBA": {
+    "n": 13,
+    "w": 7,
+    "l": 6,
+    "p": 0,
+    "risked": 23.5,
+    "pl": -2.594
    },
    "League: NCAAB": {
     "n": 3,
@@ -2862,15 +2955,157 @@
     "pl": -0.882
    },
    "Rest: backed the back-to-back team": {
-    "n": 2,
-    "w": 2,
-    "l": 0,
+    "n": 4,
+    "w": 3,
+    "l": 1,
     "p": 0,
-    "risked": 6.0,
-    "pl": 5.079
+    "risked": 9.5,
+    "pl": 4.361
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Incident report: Graded 4: 3-1-0, +1.09u. Trusting home teams less now (weight -0.156 -> -0.263). Cold spot: Odds: dog (+200 to +399) (2-7, -5.2u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.09,
+      "picks": [
+       {
+        "pick": "Washington Wizards +7.5",
+        "price": -109,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Cleveland Cavaliers 125, Washington Wizards 112"
+       },
+       {
+        "pick": "Oklahoma City Thunder +1.5",
+        "price": -117,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.28,
+        "final": "Oklahoma City Thunder 108, New Orleans Pelicans 98"
+       },
+       {
+        "pick": "Indiana Pacers +3.5",
+        "price": -115,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.87,
+        "final": "Indiana Pacers 111, Phoenix Suns 82"
+       },
+       {
+        "pick": "Portland Trail Blazers +9.5",
+        "price": -106,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Portland Trail Blazers 104, Boston Celtics 107"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1555,
+      "new": -0.2634,
+      "n": 4,
+      "w": 3,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0406,
+      "new": -0.0469,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1773,
+      "new": 0.1819,
+      "n": 4,
+      "w": 3,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": 2.81,
+      "before": 1.316,
+      "after": 1.162
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 7,
+      "l": 6,
+      "p": 0,
+      "pl": -2.59,
+      "before": 0.821,
+      "after": 0.89
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 11,
+      "l": 14,
+      "p": 0,
+      "pl": -3.38,
+      "before": 0.833,
+      "after": 0.893
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed the back-to-back team",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 4.36,
+      "before": 1.419,
+      "after": 1.383
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 15,
+      "l": 10,
+      "p": 0,
+      "pl": 4.69,
+      "before": 1.135,
+      "after": 1.159
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 2,
+      "l": 7,
+      "pl": -5.24
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 4,
+      "l": 1,
+      "pl": 7.24
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Incident report: Graded 1: 1-0-0, +0.92u. Trusting home teams less now (weight -0.128 -> -0.156). Cold spot: Odds: dog (+200 to +399) (2-7, -5.2u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
@@ -5015,7 +5250,7 @@
     ]
    }
   ],
-  "graded": 31,
+  "graded": 35,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -5107,18 +5342,31 @@
      "proj": 0.17734,
      "rest": 0.02188
     }
+   },
+   {
+    "date": "2026-12-24",
+    "w": {
+     "move": -0.04694,
+     "rec": -0.02311,
+     "dog": -0.06397,
+     "home": -0.26337,
+     "over": 0.0,
+     "long": -0.02668,
+     "proj": 0.18189,
+     "rest": 0.02369
+    }
    }
   ]
  },
  "b2b_trend": {
   "NBA": {
    "su": [
-    5,
-    7
+    7,
+    11
    ],
    "ats": [
-    5,
     7,
+    11,
     0
    ]
   },
@@ -5134,18 +5382,18 @@
    ]
   }
  },
- "updated": "2026-12-24T02:22:59.871798+00:00",
+ "updated": "2026-12-24T17:14:01.995207+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 11,
-  "losses": 10,
+  "wins": 14,
+  "losses": 11,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 2.73,
-  "risked": 37.0,
-  "roi": 0.0738,
-  "win_pct": 0.5238
+  "pending": 1,
+  "units": 3.82,
+  "risked": 42.5,
+  "roi": 0.0899,
+  "win_pct": 0.56
  },
  "scoresheets": {
   "2026-12-17": [
@@ -7693,6 +7941,30 @@
      "edge": 0.0242
     }
    }
+  ],
+  "2026-12-24": [
+   {
+    "event_id": "401873140",
+    "league": "NFL",
+    "start": "2026-12-25T01:15Z",
+    "away": "Houston Texans",
+    "home": "Philadelphia Eagles",
+    "proj": {
+     "home": 19.1,
+     "away": 24.7
+    },
+    "home_line": 6.5,
+    "total": 35.5,
+    "b2b": [],
+    "best": {
+     "pick": "Philadelphia Eagles +6.5",
+     "price": -108,
+     "cover": 0.9,
+     "z": 0.067,
+     "cover_prob": 0.527,
+     "edge": 0.0309
+    }
+   }
   ]
  },
  "b2b": [
@@ -8246,7 +8518,10 @@
     "away": "Detroit Pistons"
    },
    "home_line": -1.5,
-   "result": null
+   "result": {
+    "home": 129,
+    "away": 102
+   }
   },
   {
    "date": "2026-12-23",
@@ -8262,7 +8537,10 @@
     "away": "Cleveland Cavaliers"
    },
    "home_line": 7.5,
-   "result": null
+   "result": {
+    "home": 112,
+    "away": 125
+   }
   },
   {
    "date": "2026-12-23",
@@ -8278,7 +8556,10 @@
     "away": "Toronto Raptors"
    },
    "home_line": -7.5,
-   "result": null
+   "result": {
+    "home": 141,
+    "away": 104
+   }
   },
   {
    "date": "2026-12-23",
@@ -8294,7 +8575,10 @@
     "away": "Oklahoma City Thunder"
    },
    "home_line": -1.5,
-   "result": null
+   "result": {
+    "home": 98,
+    "away": 108
+   }
   },
   {
    "date": "2026-12-23",
@@ -8310,7 +8594,10 @@
     "away": "Dallas Mavericks"
    },
    "home_line": 5.5,
-   "result": null
+   "result": {
+    "home": 111,
+    "away": 117
+   }
   },
   {
    "date": "2026-12-23",
@@ -8326,7 +8613,10 @@
     "away": "Golden State Warriors"
    },
    "home_line": 4.5,
-   "result": null
+   "result": {
+    "home": 114,
+    "away": 109
+   }
   }
  ],
  "record_start": "2026-12-19"

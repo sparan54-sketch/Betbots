@@ -4945,6 +4945,79 @@
    "reasoning": "I woke up and chose underdogs. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. The look at Kalshi: Xavier Musketeers +7.5 -103. 50.7% implied, 46.4% fair. Gorgeous. Check the standings, sweetie: Xavier Musketeers is undervalued by ~15.4%. I'm seeing 46.7% to cash and -7.9% per unit. Mother is pleased. Memory: record edge plays are 17-28-0, -7.9u (sizing x0.51). Thin board today, babe: no true edge, so it's the minimum play, kept tiny. Don't be jealous when it hits.",
    "final": "Xavier Musketeers 75, Seton Hall Pirates 71",
    "graded_at": "2026-12-23T20:33:49.047811+00:00"
+  },
+  {
+   "event_id": "401873140",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T01:15Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "market": "ML",
+   "side": "home",
+   "team": "Philadelphia Eagles",
+   "pick": "Philadelphia Eagles ML",
+   "line": 0,
+   "open_line": null,
+   "price": 250,
+   "open_price": -135,
+   "implied": 0.2857,
+   "fair": 0.2742,
+   "prob": 0.3376,
+   "ev": 0.1818,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": -2,
+    "rec": 0.9945334656547209,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.25
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-24T17:14:08+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 25,
+    "money": 20,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-24T17:14:08+00:00",
+    "other": {
+     "tickets": 75,
+     "money": 80
+    }
+   },
+   "id": "kok-2026-12-24-401873140-ML-home",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:01.995207+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "The group chat is SCREAMING about this one. Everyone piled on the other side. Cute. I'll take the discount. Philadelphia Eagles ML at +250 on bet365 NJ, darling: 28.6% implied and 27.4% once you take the makeup off. It debuted at -135, babe, and it's drifted 27.4% away from this side. Philadelphia Eagles is undervalued by roughly 19.9% by the win-loss tea. My read: 33.8% to land, +18.2% on every unit. Memory: ML plays are 16-30-0, -13.8u (sizing x0.35). Bye, haters."
   }
  ],
  "brain": {
@@ -8820,13 +8893,13 @@
    }
   ]
  },
- "updated": "2026-12-24T02:22:59.871798+00:00",
+ "updated": "2026-12-24T17:14:01.995207+00:00",
  "summary": {
   "wins": 13,
   "losses": 12,
   "pushes": 0,
   "voids": 0,
-  "pending": 0,
+  "pending": 1,
   "units": -0.53,
   "risked": 27.0,
   "roi": -0.0196,
@@ -9286,7 +9359,8 @@
   "2026-12-20": [],
   "2026-12-21": [],
   "2026-12-22": [],
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": []
  },
  "record_start": "2026-12-19"
 }

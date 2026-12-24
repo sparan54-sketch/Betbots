@@ -5808,8 +5808,8 @@
    "id": "ceo-2026-12-23-1-401920577-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:36.320191+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -5925,7 +5925,9 @@
      ]
     ]
    },
-   "reasoning": "Okay, team. Let's align. From El Chapo's card: DraftKings has Seton Hall Pirates ML +271. Every bot ranked all 25 picks on the table with its own model after the debate: Kok #3, El Chapo #3, Joey #5, Gunnin' #6, Big Boys #6, Monkey #12, Chode #17. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Kok, El Chapo. On board: Joey, Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Chode (rounds 6, 7, 8, 9). Never enough to knock it off in 9 rounds. Let's execute."
+   "reasoning": "Okay, team. Let's align. From El Chapo's card: DraftKings has Seton Hall Pirates ML +271. Every bot ranked all 25 picks on the table with its own model after the debate: Kok #3, El Chapo #3, Joey #5, Gunnin' #6, Big Boys #6, Monkey #12, Chode #17. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Kok, El Chapo. On board: Joey, Gunnin'. Hesitant: Chode, Big Boys, Monkey. Votes to cut it: Chode (rounds 6, 7, 8, 9). Never enough to knock it off in 9 rounds. Let's execute.",
+   "final": "St. John's Red Storm 75, Seton Hall Pirates 68",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401910174",
@@ -5979,8 +5981,8 @@
    "id": "ceo-2026-12-23-2-401910174-ML-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:36.320191+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -6098,7 +6100,9 @@
      ]
     ]
    },
-   "reasoning": "Nobody leaves this room until four are left. From El Chapo's card: DraftKings has Washington Wizards ML +258. Every bot ranked all 25 picks on the table with its own model after the debate: El Chapo #2, Joey #6, Kok #7, Chode #8, Gunnin' #9, Big Boys #10, Monkey #14. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: El Chapo. On board: Joey, Kok, Chode. Hesitant: Gunnin', Big Boys, Monkey. Votes to cut it: Kok (rounds 8, 9); Joey (round 9); Monkey (round 9). Never enough to knock it off in 9 rounds. Minutes are filed."
+   "reasoning": "Nobody leaves this room until four are left. From El Chapo's card: DraftKings has Washington Wizards ML +258. Every bot ranked all 25 picks on the table with its own model after the debate: El Chapo #2, Joey #6, Kok #7, Chode #8, Gunnin' #9, Big Boys #10, Monkey #14. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: El Chapo. On board: Joey, Kok, Chode. Hesitant: Gunnin', Big Boys, Monkey. Votes to cut it: Kok (rounds 8, 9); Joey (round 9); Monkey (round 9). Never enough to knock it off in 9 rounds. Minutes are filed.",
+   "final": "Cleveland Cavaliers 125, Washington Wizards 112",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
   },
   {
    "event_id": "401920576",
@@ -6367,8 +6371,8 @@
    "id": "ceo-2026-12-23-4-401910174-SPREAD-home",
    "date": "2026-12-23",
    "made_at": "2026-12-23T06:28:36.320191+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -6482,7 +6486,729 @@
      ]
     ]
    },
-   "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: DraftKings has Washington Wizards +7.5 -109. Every bot ranked all 25 picks on the table with its own model after the debate: Joey #3, Chode #4, Kok #5, El Chapo #5, Gunnin' #14, Big Boys #15, Monkey #21. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Joey. On board: Kok, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Votes to cut it: Kok (round 9); Gunnin' (round 9); El Chapo (round 9). Never enough to knock it off in 9 rounds. Back to work."
+   "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: DraftKings has Washington Wizards +7.5 -109. Every bot ranked all 25 picks on the table with its own model after the debate: Joey #3, Chode #4, Kok #5, El Chapo #5, Gunnin' #14, Big Boys #15, Monkey #21. Then 9 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Joey. On board: Kok, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Votes to cut it: Kok (round 9); Gunnin' (round 9); El Chapo (round 9). Never enough to knock it off in 9 rounds. Back to work.",
+   "final": "Cleveland Cavaliers 125, Washington Wizards 112",
+   "graded_at": "2026-12-24T17:13:59.531575+00:00"
+  },
+  {
+   "event_id": "401873140",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T01:15Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Houston Texans",
+   "pick": "Houston Texans -6.5",
+   "line": -6.5,
+   "open_line": 2.5,
+   "price": -112,
+   "open_price": -110,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5767,
+   "ev": 0.0916,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.5967200793928327,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.1
+   },
+   "forced": false,
+   "seg_mult": 0.412,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-24T17:14:08+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "philly scummer",
+   "public": {
+    "tickets": 59,
+    "money": 61,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-24T17:14:08+00:00",
+    "other": {
+     "tickets": 41,
+     "money": 39
+    }
+   },
+   "segments": [
+    "Play: Philly Scummer",
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "id": "ceo-2026-12-24-1-401873140-SPREAD-away",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:10.768091+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 0,
+    "votes": {
+     "joey": 3,
+     "kok": 4,
+     "chode": 1,
+     "gunnin": 1,
+     "bigboys": 1,
+     "monkey": 1,
+     "cartel": 1
+    },
+    "backers": [
+     "chode"
+    ],
+    "pool": 4,
+    "total": 12,
+    "agree": 4,
+    "seats": 7,
+    "table_kelly": -0.0022,
+    "debate": {
+     "joey": {
+      "rank": 3,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.5202,
+      "ev": -0.0153,
+      "opening": 0.5022,
+      "backs": false,
+      "why": "opened at 50.2%, came up to 52.0% after hearing the table vs the market's 52.8%, EV -1.5%; likes the line movement; his SPREAD bets are 25-27, -7.6u"
+     },
+     "kok": {
+      "rank": 4,
+      "of": 4,
+      "stance": "opposed",
+      "prob": 0.443,
+      "ev": -0.1615,
+      "opening": 0.4299,
+      "backs": false,
+      "why": "opened at 43.0%, came up to 44.3% after hearing the table vs the market's 52.8%, EV -16.2%; marks it down for the line movement; not his kind of bet; his NFL bets are 1-3, -3.5u"
+     },
+     "chode": {
+      "rank": 1,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5719,
+      "ev": 0.0826,
+      "opening": 0.5767,
+      "backs": true,
+      "why": "opened at 57.7%, came down to 57.2% after hearing the table vs the market's 52.8%, EV +8.3%; likes the line movement; his SPREAD bets are 11-22, -18.9u; it's his own pick"
+     },
+     "gunnin": {
+      "rank": 1,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5322,
+      "ev": 0.0074,
+      "opening": 0.5325,
+      "backs": true,
+      "why": "53.2% to hit vs the market's 52.8%, EV +0.7%; likes the line movement; his SPREAD bets are 2-7, -2.6u"
+     },
+     "bigboys": {
+      "rank": 1,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.5231,
+      "ev": -0.0098,
+      "opening": 0.5225,
+      "backs": false,
+      "why": "opened at 52.2%, came up to 52.3% after hearing the table vs the market's 52.8%, EV -1.0%; likes home court/ice"
+     },
+     "monkey": {
+      "rank": 1,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.533,
+      "ev": 0.0088,
+      "opening": 0.545,
+      "backs": true,
+      "why": "opened at 54.5%, came down to 53.3% after hearing the table vs the market's 52.8%, EV +0.9%; likes home court/ice; his NFL bets are 4-1, +7.2u"
+     },
+     "cartel": {
+      "rank": 1,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5675,
+      "ev": 0.0743,
+      "opening": 0.5782,
+      "backs": true,
+      "why": "opened at 57.8%, came down to 56.8% after hearing the table vs the market's 52.8%, EV +7.4%; likes the line movement; not his kind of bet; his SPREAD bets are 2-1, +1.5u"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "Okay, team. Let's align. From Chode's card: bet365 NJ has Houston Texans -6.5 -112. Every bot ranked all 4 picks on the table with its own model after the debate: Chode #1, Gunnin' #1, Big Boys #1, Monkey #1, El Chapo #1, Joey #3, Kok #4. Only a handful of real picks on the table, so no vote was needed. After the debate 4 of 7 back it. Pushed for it: Chode, Gunnin', Monkey, El Chapo. Hesitant: Joey, Big Boys. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. Same time tomorrow."
+  },
+  {
+   "event_id": "401874415",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-24T19:30Z",
+   "matchup": "Wyoming Cowboys @ Tulane Green Wave",
+   "market": "ML",
+   "side": "home",
+   "team": "Tulane Green Wave",
+   "pick": "Tulane Green Wave ML",
+   "line": 0,
+   "open_line": null,
+   "price": -107,
+   "open_price": 124,
+   "implied": 0.5169,
+   "fair": 0.4935,
+   "prob": 0.5503,
+   "ev": 0.0646,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.6772988149049508,
+    "rec": 0.06220034951420983,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 2.0
+   },
+   "forced": false,
+   "seg_mult": 1.337,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+   "read_at": "2026-12-24T17:14:09+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 33,
+    "money": 60,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-24T17:14:09+00:00",
+    "other": {
+     "tickets": 67,
+     "money": 40
+    }
+   },
+   "segments": [
+    "League: NCAAF",
+    "Market: ML",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-24-2-401874415-ML-home",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:10.768091+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 0,
+    "votes": {
+     "joey": 1,
+     "kok": 3,
+     "chode": 2,
+     "gunnin": 2,
+     "bigboys": 2,
+     "monkey": 2,
+     "cartel": 2
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 4,
+    "total": 14,
+    "agree": 3,
+    "seats": 7,
+    "table_kelly": -0.0246,
+    "debate": {
+     "joey": {
+      "rank": 1,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.526,
+      "ev": 0.0177,
+      "opening": 0.5374,
+      "backs": true,
+      "why": "opened at 53.7%, came down to 52.6% after hearing the table vs the market's 51.7%, EV +1.8%; likes the line movement; his steam (line moved our way) bets are 14-22, -15.1u"
+     },
+     "kok": {
+      "rank": 3,
+      "of": 4,
+      "stance": "opposed",
+      "prob": 0.4465,
+      "ev": -0.1362,
+      "opening": 0.4548,
+      "backs": false,
+      "why": "opened at 45.5%, came down to 44.6% after hearing the table vs the market's 51.7%, EV -13.6%; marks it down for the line movement; not his kind of bet; his ML bets are 16-30, -13.8u"
+     },
+     "chode": {
+      "rank": 2,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5458,
+      "ev": 0.0558,
+      "opening": 0.568,
+      "backs": true,
+      "why": "opened at 56.8%, came down to 54.6% after hearing the table vs the market's 51.7%, EV +5.6%; likes the sharp money; his fav (-149 to -101) bets are 20-24, -10.6u"
+     },
+     "gunnin": {
+      "rank": 2,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.5032,
+      "ev": -0.0266,
+      "opening": 0.4942,
+      "backs": false,
+      "why": "opened at 49.4%, came up to 50.3% after hearing the table vs the market's 51.7%, EV -2.7%; marks it down for home court/ice"
+     },
+     "bigboys": {
+      "rank": 2,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4976,
+      "ev": -0.0374,
+      "opening": 0.475,
+      "backs": false,
+      "why": "opened at 47.5%, came up to 49.8% after hearing the table vs the market's 51.7%, EV -3.7%; marks it down for home court/ice; his fav (-149 to -101) bets are 2-3, -1.7u"
+     },
+     "monkey": {
+      "rank": 2,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4748,
+      "ev": -0.0814,
+      "opening": 0.4371,
+      "backs": false,
+      "why": "opened at 43.7%, came up to 47.5% after hearing the table vs the market's 51.7%, EV -8.1%; marks it down for home court/ice; his NCAAF bets are 0-3, -5.0u"
+     },
+     "cartel": {
+      "rank": 2,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5412,
+      "ev": 0.0469,
+      "opening": 0.5503,
+      "backs": true,
+      "why": "opened at 55.0%, came down to 54.1% after hearing the table vs the market's 51.7%, EV +4.7%; likes the line movement; his steam (line moved our way) bets are 3-2, +2.7u; it's his own pick"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Tulane Green Wave ML -107. Every bot ranked all 4 picks on the table with its own model after the debate: Joey #1, Chode #2, Gunnin' #2, Big Boys #2, Monkey #2, El Chapo #2, Kok #3. Only a handful of real picks on the table, so no vote was needed. After the debate 3 of 7 back it. Pushed for it: Joey, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. Let's execute."
+  },
+  {
+   "event_id": "401874416",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-25T00:00Z",
+   "matchup": "San Diego State Aztecs @ UNLV Rebels",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "UNLV Rebels",
+   "pick": "UNLV Rebels -5.5",
+   "line": -5.5,
+   "open_line": null,
+   "price": 105,
+   "open_price": null,
+   "implied": 0.4878,
+   "fair": 0.4658,
+   "prob": 0.5363,
+   "ev": 0.0067,
+   "signal": "steam (line moved our way)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.6,
+    "rec": -0.09828921643694866,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.6
+   },
+   "forced": false,
+   "seg_mult": 0.467,
+   "book": "BetMGM",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/6fd97de30fbff4a569670f4fd117c34f/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/6fd97de30fbff4a569670f4fd117c34f/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-24T17:14:10+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 70,
+    "money": 82,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-24T17:14:09+00:00",
+    "other": {
+     "tickets": 30,
+     "money": 18
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "UNLV Rebels -3.5",
+     "market": "SPREAD",
+     "side": "home",
+     "line": -3.5,
+     "price": -114,
+     "implied": 0.5327,
+     "fair": 0.5087,
+     "prob": 0.5363,
+     "ev": 0.0067,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+     "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+     "read_at": "2026-12-24T17:14:09+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)",
+      "theScore Bet NJ (Action Network)"
+     ],
+     "open_line": -1.5,
+     "open_price": -118,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAF",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: steam (line moved our way)"
+     ]
+    },
+    "why_original": "Lean in. The walls got ears. Somebody important moved this number. I respect that. The window at bet365 NJ says UNLV Rebels -3.5 -114: 53.3% on paper, 50.9% honest. Started life at -1.5 -118; 6.0% of movement toward this side since. We got it 53.6% to hit, which works out to +0.7% on every unit. History lesson, steam (line moved our way) plays: 14-22-0 for -15.1u. That's why it's x0.47. Tell the bookie to get the cash ready."
+   },
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-24-3-401874416-SPREAD-home",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:10.768091+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 0,
+    "votes": {
+     "joey": 2,
+     "kok": 2,
+     "chode": 3,
+     "gunnin": 3,
+     "bigboys": 3,
+     "monkey": 3,
+     "cartel": 3
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 4,
+    "total": 19,
+    "agree": 3,
+    "seats": 7,
+    "table_kelly": -0.0339,
+    "debate": {
+     "joey": {
+      "rank": 2,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.4906,
+      "ev": 0.0058,
+      "opening": 0.4934,
+      "backs": true,
+      "why": "opened at 49.3%, came down to 49.1% after hearing the table vs the market's 48.8%, EV +0.6%; likes the line movement; his steam (line moved our way) bets are 14-22, -15.1u; it's his own pick"
+     },
+     "kok": {
+      "rank": 2,
+      "of": 4,
+      "stance": "opposed",
+      "prob": 0.4196,
+      "ev": -0.1398,
+      "opening": 0.4273,
+      "backs": false,
+      "why": "opened at 42.7%, came down to 42.0% after hearing the table vs the market's 48.8%, EV -14.0%; marks it down for the line movement; his SPREAD bets are 11-13, -3.1u"
+     },
+     "chode": {
+      "rank": 3,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5128,
+      "ev": 0.0511,
+      "opening": 0.5384,
+      "backs": true,
+      "why": "opened at 53.8%, came down to 51.3% after hearing the table vs the market's 48.8%, EV +5.1%; likes the sharp money; his SPREAD bets are 11-22, -18.9u"
+     },
+     "gunnin": {
+      "rank": 3,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4694,
+      "ev": -0.0377,
+      "opening": 0.4636,
+      "backs": false,
+      "why": "opened at 46.4%, came up to 46.9% after hearing the table vs the market's 48.8%, EV -3.8%; marks it down for home court/ice; his SPREAD bets are 2-7, -2.6u"
+     },
+     "bigboys": {
+      "rank": 3,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4621,
+      "ev": -0.0527,
+      "opening": 0.4449,
+      "backs": false,
+      "why": "opened at 44.5%, came up to 46.2% after hearing the table vs the market's 48.8%, EV -5.3%; marks it down for home court/ice"
+     },
+     "monkey": {
+      "rank": 3,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4412,
+      "ev": -0.0955,
+      "opening": 0.4108,
+      "backs": false,
+      "why": "opened at 41.1%, came up to 44.1% after hearing the table vs the market's 48.8%, EV -9.6%; marks it down for home court/ice; his NCAAF bets are 0-3, -5.0u"
+     },
+     "cartel": {
+      "rank": 3,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.4975,
+      "ev": 0.0199,
+      "opening": 0.5153,
+      "backs": true,
+      "why": "opened at 51.5%, came down to 49.8% after hearing the table vs the market's 48.8%, EV +2.0%; likes the line movement; his steam (line moved our way) bets are 3-2, +2.7u"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "One agenda item: the four best picks. From Joey's card: BetMGM has UNLV Rebels -5.5 +105. Every bot ranked all 4 picks on the table with its own model after the debate: Joey #2, Kok #2, Chode #3, Gunnin' #3, Big Boys #3, Monkey #3, El Chapo #3. Only a handful of real picks on the table, so no vote was needed. After the debate 3 of 7 back it. Pushed for it: Joey, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. The board has spoken."
+  },
+  {
+   "event_id": "401873140",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T01:15Z",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Philadelphia Eagles",
+   "pick": "Philadelphia Eagles +6.5",
+   "line": 6.5,
+   "open_line": -2.5,
+   "price": -108,
+   "open_price": -110,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.4571,
+   "ev": -0.1196,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -2,
+    "rec": 0.5967200793928324,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.1,
+    "rest": 0.0,
+    "proj": 0.0667
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-24T17:14:08+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "public": {
+    "tickets": 41,
+    "money": 39,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-24T17:14:08+00:00",
+    "other": {
+     "tickets": 59,
+     "money": 61
+    }
+   },
+   "projection": {
+    "home": 19.1,
+    "away": 24.7,
+    "z": 0.067,
+    "cover": 0.9,
+    "cover_prob": 0.527,
+    "lock_edge": 0.0309
+   },
+   "segments": [
+    "Play: The Lock",
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "id": "ceo-2026-12-24-4-401873140-SPREAD-home",
+   "date": "2026-12-24",
+   "made_at": "2026-12-24T17:14:10.768091+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 0,
+    "votes": {
+     "joey": 4,
+     "kok": 1,
+     "chode": 4,
+     "gunnin": 4,
+     "bigboys": 4,
+     "monkey": 4,
+     "cartel": 4
+    },
+    "backers": [
+     "monkey"
+    ],
+    "pool": 4,
+    "total": 25,
+    "agree": 1,
+    "seats": 7,
+    "table_kelly": -0.0949,
+    "debate": {
+     "joey": {
+      "rank": 4,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4801,
+      "ev": -0.0753,
+      "opening": 0.4978,
+      "backs": false,
+      "why": "opened at 49.8%, came down to 48.0% after hearing the table vs the market's 51.9%, EV -7.5%; marks it down for the line movement"
+     },
+     "kok": {
+      "rank": 1,
+      "of": 4,
+      "stance": "pushed for it",
+      "prob": 0.5573,
+      "ev": 0.0733,
+      "opening": 0.5701,
+      "backs": true,
+      "why": "opened at 57.0%, came down to 55.7% after hearing the table vs the market's 51.9%, EV +7.3%; likes the line movement; not his kind of bet; his fade (line moved against) bets are 5-7, -4.9u"
+     },
+     "chode": {
+      "rank": 4,
+      "of": 4,
+      "stance": "opposed",
+      "prob": 0.4359,
+      "ev": -0.1605,
+      "opening": 0.4233,
+      "backs": false,
+      "why": "opened at 42.3%, came up to 43.6% after hearing the table vs the market's 51.9%, EV -16.1%; marks it down for the line movement; his SPREAD bets are 11-22, -18.9u"
+     },
+     "gunnin": {
+      "rank": 4,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4677,
+      "ev": -0.0993,
+      "opening": 0.4675,
+      "backs": false,
+      "why": "46.8% to hit vs the market's 51.9%, EV -9.9%; marks it down for the line movement; his SPREAD bets are 2-7, -2.6u"
+     },
+     "bigboys": {
+      "rank": 4,
+      "of": 4,
+      "stance": "hesitant",
+      "prob": 0.4771,
+      "ev": -0.0811,
+      "opening": 0.4775,
+      "backs": false,
+      "why": "47.7% to hit vs the market's 51.9%, EV -8.1%; marks it down for home court/ice"
+     },
+     "monkey": {
+      "rank": 4,
+      "of": 4,
+      "stance": "opposed",
+      "prob": 0.4644,
+      "ev": -0.1056,
+      "opening": 0.4571,
+      "backs": false,
+      "why": "opened at 45.7%, came up to 46.4% after hearing the table vs the market's 51.9%, EV -10.6%; marks it down for home court/ice; his NFL bets are 4-1, +7.2u; it's his own pick"
+     },
+     "cartel": {
+      "rank": 4,
+      "of": 4,
+      "stance": "opposed",
+      "prob": 0.4327,
+      "ev": -0.1667,
+      "opening": 0.4218,
+      "backs": false,
+      "why": "opened at 42.2%, came up to 43.3% after hearing the table vs the market's 51.9%, EV -16.7%; marks it down for the line movement; not his kind of bet"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: bet365 NJ has Philadelphia Eagles +6.5 -108. Every bot ranked all 4 picks on the table with its own model after the debate: Kok #1, Joey #4, Chode #4, Gunnin' #4, Big Boys #4, Monkey #4, El Chapo #4. Only a handful of real picks on the table, so no vote was needed. After the debate 1 of 7 back it. Pushed for it: Kok. Hesitant: Joey, Gunnin', Big Boys. Opposed: Chode, Monkey, El Chapo. Not enough real picks on the table for a vote: it went straight on the card. Action items are on the card."
   }
  ],
  "brain": {
@@ -6495,12 +7221,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.06313,
-   "rec": 0.03042,
-   "dog": -0.02893,
-   "home": -0.06213,
-   "over": 0.02842,
-   "long": 0.06041
+   "move": -0.05858,
+   "rec": -0.03847,
+   "dog": -0.05824,
+   "home": -0.1202,
+   "over": 0.02833,
+   "long": 0.0602
   },
   "segments": {
    "Market: NHL player shots": {
@@ -6528,28 +7254,28 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 17,
+    "n": 18,
     "w": 6,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 21.0,
-    "pl": 25.915
+    "risked": 22.0,
+    "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 12,
+    "n": 13,
     "w": 6,
-    "l": 6,
-    "p": 0,
-    "risked": 14.0,
-    "pl": -2.745
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 12,
-    "w": 5,
     "l": 7,
     "p": 0,
-    "risked": 14.0,
-    "pl": -4.333
+    "risked": 15.0,
+    "pl": -3.745
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 13,
+    "w": 5,
+    "l": 8,
+    "p": 0,
+    "risked": 15.0,
+    "pl": -5.333
    },
    "Signal: steam (line moved our way)": {
     "n": 5,
@@ -6568,12 +7294,12 @@
     "pl": -6.03
    },
    "Market: ML": {
-    "n": 19,
+    "n": 21,
     "w": 5,
-    "l": 14,
+    "l": 16,
     "p": 0,
-    "risked": 24.0,
-    "pl": 23.83
+    "risked": 26.0,
+    "pl": 21.83
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 4,
@@ -6624,28 +7350,28 @@
     "pl": -1.0
    },
    "Signal: fade (line moved against)": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.115
+    "risked": 4.0,
+    "pl": -2.115
    },
    "Odds: dog (+200 to +399)": {
-    "n": 9,
+    "n": 11,
     "w": 1,
-    "l": 8,
+    "l": 10,
     "p": 0,
-    "risked": 12.0,
-    "pl": -8.34
+    "risked": 14.0,
+    "pl": -10.34
    },
    "Signal: record edge": {
-    "n": 9,
+    "n": 10,
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": -2.135
+    "risked": 12.0,
+    "pl": -3.135
    },
    "League: NFL": {
     "n": 2,
@@ -6656,12 +7382,12 @@
     "pl": -2.0
    },
    "League: NBA": {
-    "n": 1,
+    "n": 3,
     "w": 1,
-    "l": 0,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": 0.952
+    "risked": 3.0,
+    "pl": -1.048
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -6750,9 +7476,169 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "Play: The Lock": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Rest: backed the back-to-back team": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Board minutes: Graded 3: 0-3-0, -3.00u. Trusting team records less now (weight +0.030 -> -0.038). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Seton Hall Pirates ML",
+        "price": 271,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "St. John's Red Storm 75, Seton Hall Pirates 68"
+       },
+       {
+        "pick": "Washington Wizards ML",
+        "price": 258,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Cleveland Cavaliers 125, Washington Wizards 112"
+       },
+       {
+        "pick": "Washington Wizards +7.5",
+        "price": -109,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Cleveland Cavaliers 125, Washington Wizards 112"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0304,
+      "new": -0.0385,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0621,
+      "new": -0.1202,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0289,
+      "new": -0.0582,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0631,
+      "new": -0.0586,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.05,
+      "before": 1.124,
+      "after": 0.894
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed the back-to-back team",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.12,
+      "before": 0.888,
+      "after": 0.809
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -3.13,
+      "before": 0.862,
+      "after": 0.811
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting team records less now (weight +0.058 -> +0.030). Cold spot: Odds: dog (+200 to +399) (1-8, -8.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -8944,7 +9830,7 @@
     ]
    }
   ],
-  "graded": 33,
+  "graded": 36,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -9043,6 +9929,17 @@
      "home": -0.06213,
      "over": 0.02842,
      "long": 0.06041
+    }
+   },
+   {
+    "date": "2026-12-24",
+    "w": {
+     "move": -0.05858,
+     "rec": -0.03847,
+     "dog": -0.05824,
+     "home": -0.1202,
+     "over": 0.02833,
+     "long": 0.0602
     }
    }
   ]
@@ -17153,19 +18050,391 @@
      "cut_votes": 3
     }
    ]
+  },
+  "2026-12-24": {
+   "format": "debate",
+   "rounds": 0,
+   "pool": 4,
+   "voters": [
+    "joey",
+    "kok",
+    "chode",
+    "gunnin",
+    "bigboys",
+    "monkey",
+    "cartel"
+   ],
+   "favorites": {
+    "joey": "Tulane Green Wave ML",
+    "kok": "Philadelphia Eagles +6.5",
+    "chode": "Tulane Green Wave ML",
+    "gunnin": "Houston Texans -6.5",
+    "bigboys": "Houston Texans -6.5",
+    "monkey": "Houston Texans -6.5",
+    "cartel": "Houston Texans -6.5"
+   },
+   "cuts": [],
+   "chairman": [],
+   "changed": [],
+   "pitches": [
+    {
+     "bot": "joey",
+     "pick": "Tulane Green Wave ML",
+     "price": -107,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "joey",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "joey",
+     "pick": "Philadelphia Eagles +6.5",
+     "price": -108,
+     "rank": 4,
+     "made_it": true
+    },
+    {
+     "bot": "kok",
+     "pick": "Philadelphia Eagles +6.5",
+     "price": -108,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "kok",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "kok",
+     "pick": "Tulane Green Wave ML",
+     "price": -107,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "chode",
+     "pick": "Tulane Green Wave ML",
+     "price": -107,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "chode",
+     "pick": "Houston Texans -6.5",
+     "price": -112,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "chode",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Houston Texans -6.5",
+     "price": -112,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Tulane Green Wave ML",
+     "price": -107,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "gunnin",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Houston Texans -6.5",
+     "price": -112,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Tulane Green Wave ML",
+     "price": -107,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "monkey",
+     "pick": "Houston Texans -6.5",
+     "price": -112,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "monkey",
+     "pick": "Philadelphia Eagles +6.5",
+     "price": -108,
+     "rank": 4,
+     "made_it": true
+    },
+    {
+     "bot": "monkey",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "cartel",
+     "pick": "Houston Texans -6.5",
+     "price": -112,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "cartel",
+     "pick": "Tulane Green Wave ML",
+     "price": -107,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "cartel",
+     "pick": "UNLV Rebels -5.5",
+     "price": 105,
+     "rank": 3,
+     "made_it": true
+    }
+   ],
+   "floor": [
+    {
+     "round": 0,
+     "bot": "ceo",
+     "kind": "open",
+     "line": "Phones on the table. 4 real picks, four seats on the card. Nobody leaves until four are left."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Tulane Green Wave ML",
+     "line": "Close the door. Tulane Green Wave ML at -107. 54%. Kiss the ring and sign it."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Philadelphia Eagles +6.5",
+     "line": "Grab your fans. Philadelphia Eagles +6.5 at -108, 57%, and I already picked the outfit for the celebration."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Tulane Green Wave ML",
+     "line": "*cracks a beer* Tulane Green Wave ML, -107. Sharps are on it. 57%. Done."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Houston Texans -6.5",
+     "line": "Pull up a r-rocker. Houston Texans -6.5, -112. 53%. The long way home pays the b-best."
+    },
+    {
+     "round": 0,
+     "bot": "bigboys",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Houston Texans -6.5",
+     "line": "Houston Texans -6.5. 52%. Big bodies, big bets."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Houston Texans -6.5",
+     "line": "Badge on. Houston Texans -6.5 at -112. 55% by my report. Ten-four."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Houston Texans -6.5",
+     "line": "Pongan atenci\u00f3n. Houston Texans -6.5, -112, 58% por mis cuentas. Esa no se discute."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "clash",
+     "pick": "Houston Texans -6.5",
+     "line": "Chode, babe, Houston Texans -6.5? That's the most basic thing I've ever heard."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "retort",
+     "pick": null,
+     "line": "Kok, shut up, I'm watchin' the game."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Tulane Green Wave ML",
+     "line": "Joey, babe, Tulane Green Wave ML? That's the most basic thing I've ever heard."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "retort",
+     "pick": null,
+     "line": "Talk to me when you've collected somethin', Kok."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Tulane Green Wave ML",
+     "line": "Joey, you'd bet a f-favorite at a f-funeral. Tulane Green Wave ML ain't worth the powder."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "retort",
+     "pick": null,
+     "line": "Gunnin', you're out of line. Sit down."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "clash",
+     "pick": "Houston Texans -6.5",
+     "line": "El Chapo, I ran this table before you had a phone. Houston Texans -6.5? Fuggedaboutit."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "retort",
+     "pick": null,
+     "line": "Joey, aqu\u00ed el patr\u00f3n soy yo."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": null,
+     "kind": "dig",
+     "pick": "UNLV Rebels -5.5",
+     "line": "I put UNLV Rebels -5.5 on my card and it stays on my card. Nobody tells me what to do."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": null,
+     "kind": "dig",
+     "pick": "Houston Texans -6.5",
+     "line": "Houston Texans -6.5 stays. Wake me when you've all come around."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": null,
+     "kind": "dig",
+     "pick": "Tulane Green Wave a ganar",
+     "line": "Tulane Green Wave a ganar va en mi quiniela y de ah\u00ed no se mueve."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "close",
+     "line": "Nobody moved anybody today. Stubborn table. Meeting adjourned."
+    }
+   ],
+   "clout": {
+    "joey": 1.89,
+    "kok": 1.21,
+    "chode": 0.82,
+    "gunnin": 0.56,
+    "bigboys": 0.63,
+    "monkey": 1.08,
+    "cartel": 0.93
+   },
+   "swayed": {},
+   "grudges": {},
+   "form": {
+    "joey": 24.51,
+    "kok": -0.72,
+    "chode": -3.39,
+    "gunnin": -12.6,
+    "bigboys": -18.01,
+    "monkey": 0.76,
+    "cartel": -3.9
+   },
+   "benched": 3,
+   "agreed": [
+    {
+     "pick": "Houston Texans -6.5",
+     "cut_votes": 0
+    },
+    {
+     "pick": "Tulane Green Wave ML",
+     "cut_votes": 0
+    },
+    {
+     "pick": "UNLV Rebels -5.5",
+     "cut_votes": 0
+    },
+    {
+     "pick": "Philadelphia Eagles +6.5",
+     "cut_votes": 0
+    }
+   ]
   }
  },
- "updated": "2026-12-24T02:22:59.871798+00:00",
+ "updated": "2026-12-24T17:14:10.768091+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 24,
+  "losses": 27,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 17.5,
-  "risked": 41.0,
-  "roi": 0.4268,
-  "win_pct": 0.2941
+  "pending": 4,
+  "units": 14.5,
+  "risked": 44.0,
+  "roi": 0.3295,
+  "win_pct": 0.2703
  }
 }

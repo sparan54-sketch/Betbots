@@ -185,6 +185,13 @@
   .xmas-ribbon { position: absolute; right: 3%; top: 24%; padding: 5px 14px; background: #c8102e; color: #fff; border: 2px solid #ffd34d; border-radius: 6px; transform: rotate(4deg); font: 700 clamp(13px, 2cqw, 20px) Georgia, serif; box-shadow: 0 4px 12px #0007; }
   @keyframes snowfall { from { transform: translate(0, -40px); } to { transform: translate(-30px, 620px); } }
   @media (prefers-reduced-motion: reduce) { .xmas * { animation: none !important; } }
+  /* cookout: Lil Angry's laps. He faces left in the photo, so he rides left, flips, rides back */
+  .trike-lap { animation: trikelap 16s linear infinite; }
+  .trike-bob { animation: trikebob .35s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+  @keyframes trikelap { 0% { transform: translate(860px, 244px) scaleX(1); } 48% { transform: translate(250px, 244px) scaleX(1); }
+    50% { transform: translate(346px, 244px) scaleX(-1); } 98% { transform: translate(956px, 244px) scaleX(-1); } 100% { transform: translate(860px, 244px) scaleX(1); } }
+  @keyframes trikebob { from { transform: translateY(0) rotate(-1.5deg); } to { transform: translateY(-3px) rotate(1.5deg); } }
+  @media (prefers-reduced-motion: reduce) { .trike-lap { animation: none; transform: translate(560px, 244px); } .trike-bob { animation: none; } }
   @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
   @keyframes flicker { 0%,100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: .2; } 44% { opacity: 1; } 71% { opacity: .3; } 72% { opacity: 1; } }
   @keyframes rise { 0% { transform: translate(0,0) scale(.6); opacity: .7; } 100% { transform: translate(14px,-90px) scale(1.6); opacity: 0; } }
@@ -1376,6 +1383,9 @@ function hoodScene() {
   <g>${Array.from({ length: 50 }, (_, i) => `<rect x="${i * 24}" y="250" width="22" height="104" fill="${i % 2 ? "#c58a55" : "#b97c48"}"/><path d="M${i * 24} 250 l11 -12 11 12z" fill="${i % 2 ? "#c58a55" : "#b97c48"}"/>`).join("")}<rect y="276" width="1200" height="6" fill="#9a6538"/><rect y="324" width="1200" height="6" fill="#9a6538"/></g>
   <rect y="350" width="1200" height="210" fill="#5cb544"/>${Array.from({ length: 6 }, (_, i) => `<rect y="${360 + i * 34}" width="1200" height="16" fill="#69c24f" opacity=".6"/>`).join("")}
   <path d="M20 92 ${Array.from({ length: 30 }, (_, i) => { const t = (i + 1) / 30; return `L${20 + t * 1160} ${92 + Math.sin(t * Math.PI * 3) ** 2 * 26}`; }).join(" ")}" stroke="#333" stroke-width="2" fill="none"/>${lights}
+  <!-- The Little Angry Bot on his trike, cut out of the user's own photo, riding laps along the fence behind the party -->
+  <g class="trike-lap" role="img" aria-label="The Little Angry Bot riding his tiny trike back and forth behind the cookout"><g class="trike-bob">
+    <ellipse cx="57" cy="132" rx="48" ry="6" fill="#000" opacity=".18"/><image href="img/angry-rider.png" x="0" y="0" width="114" height="130"/></g></g>
   <!-- grill -->
   <g transform="translate(200 360)"><g fill="#bbb" opacity=".8">${[0, .7, 1.4].map(d => `<circle cx="0" cy="-30" r="12" style="animation:rise 2.1s ${d}s ease-out infinite;transform-box:fill-box;transform-origin:center"/>`).join("")}</g>
     <path d="M-50 -10 a50 40 0 0 0 100 0z" fill="#1c1c1c"/><rect x="-54" y="-14" width="108" height="6" rx="3" fill="#444"/>

@@ -189,8 +189,9 @@
   .trike-lap { animation: trikelap 16s linear infinite; }
   .trike-bob { animation: trikebob .35s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
   @keyframes trikelap { 0% { transform: translate(860px, 244px) scaleX(1); } 48% { transform: translate(250px, 244px) scaleX(1); }
-    50% { transform: translate(346px, 244px) scaleX(-1); } 98% { transform: translate(956px, 244px) scaleX(-1); } 100% { transform: translate(860px, 244px) scaleX(1); } }
-  @keyframes trikebob { from { transform: translateY(0) rotate(-1.5deg); } to { transform: translateY(-3px) rotate(1.5deg); } }
+    50% { transform: translate(364px, 244px) scaleX(-1); } 98% { transform: translate(974px, 244px) scaleX(-1); } 100% { transform: translate(860px, 244px) scaleX(1); } }
+  /* the ride's bounce is a squash anchored at the wheels (origin 50% 100%): the wheels never leave the grass */
+  @keyframes trikebob { from { transform: scaleY(1); } to { transform: scaleY(.975); } }
   @media (prefers-reduced-motion: reduce) { .trike-lap { animation: none; transform: translate(560px, 244px); } .trike-bob { animation: none; } }
   @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
   @keyframes flicker { 0%,100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: .2; } 44% { opacity: 1; } 71% { opacity: .3; } 72% { opacity: 1; } }
@@ -1384,7 +1385,7 @@ function hoodScene() {
   <rect y="350" width="1200" height="210" fill="#5cb544"/>${Array.from({ length: 6 }, (_, i) => `<rect y="${360 + i * 34}" width="1200" height="16" fill="#69c24f" opacity=".6"/>`).join("")}
   <path d="M20 92 ${Array.from({ length: 30 }, (_, i) => { const t = (i + 1) / 30; return `L${20 + t * 1160} ${92 + Math.sin(t * Math.PI * 3) ** 2 * 26}`; }).join(" ")}" stroke="#333" stroke-width="2" fill="none"/>${lights}
   <!-- The Little Angry Bot on his trike, cut out of the user's own photo, riding laps along the fence behind the party -->
-  <g class="trike-lap" role="img" aria-label="The Little Angry Bot riding his tiny trike back and forth behind the cookout"><g class="trike-bob">
+  <g class="trike-lap" data-ground="374" role="img" aria-label="The Little Angry Bot riding his tiny trike back and forth behind the cookout"><g class="trike-bob">
     <ellipse cx="57" cy="132" rx="48" ry="6" fill="#000" opacity=".18"/><image href="img/angry-rider.png" x="0" y="0" width="114" height="130"/></g></g>
   <!-- grill -->
   <g transform="translate(200 360)"><g fill="#bbb" opacity=".8">${[0, .7, 1.4].map(d => `<circle cx="0" cy="-30" r="12" style="animation:rise 2.1s ${d}s ease-out infinite;transform-box:fill-box;transform-origin:center"/>`).join("")}</g>

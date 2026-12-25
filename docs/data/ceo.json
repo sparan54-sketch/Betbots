@@ -6559,8 +6559,8 @@
    "id": "ceo-2026-12-24-1-401873140-SPREAD-away",
    "date": "2026-12-24",
    "made_at": "2026-12-24T17:14:10.768091+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -6657,7 +6657,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "Okay, team. Let's align. From Chode's card: bet365 NJ has Houston Texans -6.5 -112. Every bot ranked all 4 picks on the table with its own model after the debate: Chode #1, Gunnin' #1, Big Boys #1, Monkey #1, El Chapo #1, Joey #3, Kok #4. Only a handful of real picks on the table, so no vote was needed. After the debate 4 of 7 back it. Pushed for it: Chode, Gunnin', Monkey, El Chapo. Hesitant: Joey, Big Boys. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. Same time tomorrow."
+   "reasoning": "Okay, team. Let's align. From Chode's card: bet365 NJ has Houston Texans -6.5 -112. Every bot ranked all 4 picks on the table with its own model after the debate: Chode #1, Gunnin' #1, Big Boys #1, Monkey #1, El Chapo #1, Joey #3, Kok #4. Only a handful of real picks on the table, so no vote was needed. After the debate 4 of 7 back it. Pushed for it: Chode, Gunnin', Monkey, El Chapo. Hesitant: Joey, Big Boys. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. Same time tomorrow.",
+   "final": "Houston Texans 17, Philadelphia Eagles 13",
+   "graded_at": "2026-12-25T04:17:35.963898+00:00"
   },
   {
    "event_id": "401874415",
@@ -7116,8 +7118,8 @@
    "id": "ceo-2026-12-24-4-401873140-SPREAD-home",
    "date": "2026-12-24",
    "made_at": "2026-12-24T17:14:10.768091+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.926,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -7214,7 +7216,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: bet365 NJ has Philadelphia Eagles +6.5 -108. Every bot ranked all 4 picks on the table with its own model after the debate: Kok #1, Joey #4, Chode #4, Gunnin' #4, Big Boys #4, Monkey #4, El Chapo #4. Only a handful of real picks on the table, so no vote was needed. After the debate 1 of 7 back it. Pushed for it: Kok. Hesitant: Joey, Gunnin', Big Boys. Opposed: Chode, Monkey, El Chapo. Not enough real picks on the table for a vote: it went straight on the card. Action items are on the card."
+   "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: bet365 NJ has Philadelphia Eagles +6.5 -108. Every bot ranked all 4 picks on the table with its own model after the debate: Kok #1, Joey #4, Chode #4, Gunnin' #4, Big Boys #4, Monkey #4, El Chapo #4. Only a handful of real picks on the table, so no vote was needed. After the debate 1 of 7 back it. Pushed for it: Kok. Hesitant: Joey, Gunnin', Big Boys. Opposed: Chode, Monkey, El Chapo. Not enough real picks on the table for a vote: it went straight on the card. Action items are on the card.",
+   "final": "Houston Texans 17, Philadelphia Eagles 13",
+   "graded_at": "2026-12-25T04:17:35.963898+00:00"
   }
  ],
  "brain": {
@@ -7227,12 +7231,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.05624,
-   "rec": -0.04348,
-   "dog": -0.0581,
-   "home": -0.11273,
-   "over": 0.02827,
-   "long": 0.06006
+   "move": -0.17398,
+   "rec": -0.00821,
+   "dog": -0.05796,
+   "home": -0.05352,
+   "over": 0.02821,
+   "long": 0.05992
   },
   "segments": {
    "Market: NHL player shots": {
@@ -7268,20 +7272,20 @@
     "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 14,
-    "w": 7,
-    "l": 7,
+    "n": 16,
+    "w": 8,
+    "l": 8,
     "p": 0,
-    "risked": 16.0,
-    "pl": -2.868
+    "risked": 18.0,
+    "pl": -2.942
    },
    "Odds: fav (-149 to -101)": {
-    "n": 15,
-    "w": 6,
-    "l": 9,
+    "n": 17,
+    "w": 7,
+    "l": 10,
     "p": 0,
-    "risked": 17.0,
-    "pl": -5.456
+    "risked": 19.0,
+    "pl": -5.53
    },
    "Signal: steam (line moved our way)": {
     "n": 7,
@@ -7380,12 +7384,12 @@
     "pl": -3.135
    },
    "League: NFL": {
-    "n": 2,
-    "w": 0,
-    "l": 2,
+    "n": 4,
+    "w": 1,
+    "l": 3,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 4.0,
+    "pl": -2.074
    },
    "League: NBA": {
     "n": 3,
@@ -7412,12 +7416,12 @@
     "pl": -1.03
    },
    "Rest: no back-to-back": {
-    "n": 5,
-    "w": 2,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 7.0,
-    "pl": -1.752
+    "risked": 8.0,
+    "pl": -0.826
    },
    "Play: High Noon (+500 or longer)": {
     "n": 1,
@@ -7484,6 +7488,14 @@
     "pl": -1.0
    },
    "Play: The Lock": {
+    "n": 2,
+    "w": 1,
+    "l": 1,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -0.074
+   },
+   "Rest: backed the back-to-back team": {
     "n": 1,
     "w": 0,
     "l": 1,
@@ -7491,7 +7503,7 @@
     "risked": 1.0,
     "pl": -1.0
    },
-   "Rest: backed the back-to-back team": {
+   "Play: Philly Scummer": {
     "n": 1,
     "w": 0,
     "l": 1,
@@ -7501,6 +7513,112 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Board minutes: Graded 2: 1-1-0, -0.07u. Trusting line movement less now (weight -0.056 -> -0.174). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.07,
+      "picks": [
+       {
+        "pick": "Houston Texans -6.5",
+        "price": -112,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Houston Texans 17, Philadelphia Eagles 13"
+       },
+       {
+        "pick": "Philadelphia Eagles +6.5",
+        "price": -108,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.93,
+        "final": "Houston Texans 17, Philadelphia Eagles 13"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0562,
+      "new": -0.174,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1127,
+      "new": -0.0535,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0435,
+      "new": -0.0082,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly Scummer",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.07,
+      "before": 0.884,
+      "after": 0.992
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -0.83,
+      "before": 0.863,
+      "after": 0.936
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Board minutes: Graded 1: 1-0-0, +1.05u. Trusting home teams more now (weight -0.147 -> -0.113). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -10022,7 +10140,7 @@
     ]
    }
   ],
-  "graded": 38,
+  "graded": 40,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -10126,12 +10244,12 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": -0.05624,
-     "rec": -0.04348,
-     "dog": -0.0581,
-     "home": -0.11273,
-     "over": 0.02827,
-     "long": 0.06006
+     "move": -0.17398,
+     "rec": -0.00821,
+     "dog": -0.05796,
+     "home": -0.05352,
+     "over": 0.02821,
+     "long": 0.05992
     }
    }
   ]
@@ -18616,17 +18734,17 @@
    ]
   }
  },
- "updated": "2026-12-25T04:16:45.692018+00:00",
+ "updated": "2026-12-25T04:17:35.963898+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 11,
-  "losses": 28,
+  "wins": 12,
+  "losses": 29,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": 14.55,
-  "risked": 46.0,
-  "roi": 0.3163,
-  "win_pct": 0.2821
+  "pending": 0,
+  "units": 14.47,
+  "risked": 48.0,
+  "roi": 0.3015,
+  "win_pct": 0.2927
  }
 }

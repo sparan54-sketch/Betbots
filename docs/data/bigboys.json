@@ -3502,15 +3502,17 @@
    "id": "bigboys-2026-12-24-401873140-SPREAD-away",
    "date": "2026-12-24",
    "made_at": "2026-12-24T17:14:01.995207+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Big side",
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Trent Brown (380 lbs) outweighs Jordan Mailata (365 lbs). Small guys are fine. I just don't bet on them. bet365 NJ is posting Houston Texans -6.5 -112; 52.8% implied, 50.4% without the water weight. Opened +2.5 -110; market has shifted 27.0% toward this side. Records say Houston Texans is overvalued by ~11.9%. Scale says 52.9% to hit and +0.2% per unit. Memory: Big side plays are 2-3-0, -1.7u (sizing x0.80). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. See you at the weigh-in. Big side: Trent Brown (380 lbs) vs Jordan Mailata (365 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Trent Brown (380 lbs) outweighs Jordan Mailata (365 lbs). Small guys are fine. I just don't bet on them. bet365 NJ is posting Houston Texans -6.5 -112; 52.8% implied, 50.4% without the water weight. Opened +2.5 -110; market has shifted 27.0% toward this side. Records say Houston Texans is overvalued by ~11.9%. Scale says 52.9% to hit and +0.2% per unit. Memory: Big side plays are 2-3-0, -1.7u (sizing x0.80). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. See you at the weigh-in. Big side: Trent Brown (380 lbs) vs Jordan Mailata (365 lbs), heaviest on each roster (ESPN).",
+   "final": "Houston Texans 17, Philadelphia Eagles 13",
+   "graded_at": "2026-12-25T04:17:35.963898+00:00"
   },
   {
    "event_id": "401874415",
@@ -3728,15 +3730,17 @@
    "id": "bigboys-2026-12-24-401873140-TOTAL-over",
    "date": "2026-12-24",
    "made_at": "2026-12-24T19:18:56.092444+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NFL",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: big boy prop"
    ],
-   "reasoning": "Big bodies, big bets. Let's eat. Small guys are fine. I just don't bet on them. bet365 NJ is posting Over 35.5 -112; 52.8% implied, 50.4% without the water weight. Opened 41.5 -110; market has shifted 9.0% away from this side. Scale says 54.6% to hit and +3.3% per unit. Record in fav (-149 to -101) plays: 2-3-0, -1.7u, so it's x0.86. See you at the weigh-in."
+   "reasoning": "Big bodies, big bets. Let's eat. Small guys are fine. I just don't bet on them. bet365 NJ is posting Over 35.5 -112; 52.8% implied, 50.4% without the water weight. Opened 41.5 -110; market has shifted 9.0% away from this side. Scale says 54.6% to hit and +3.3% per unit. Record in fav (-149 to -101) plays: 2-3-0, -1.7u, so it's x0.86. See you at the weigh-in.",
+   "final": "Houston Texans 17, Philadelphia Eagles 13",
+   "graded_at": "2026-12-25T04:17:35.963898+00:00"
   },
   {
    "event_id": "401874416",
@@ -3828,15 +3832,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.04812,
-   "rec": 0.05633,
-   "dog": -0.10048,
-   "home": -0.05583,
-   "over": 0.25053,
-   "long": -0.05271,
-   "heavy": 0.02991,
-   "philly": 0.10918,
-   "russian": -0.15995
+   "move": 0.01367,
+   "rec": 0.07557,
+   "dog": -0.10024,
+   "home": -0.02342,
+   "over": 0.21662,
+   "long": -0.05259,
+   "heavy": -0.00196,
+   "philly": 0.10916,
+   "russian": -0.15933
   },
   "segments": {
    "Play: Russian hockey": {
@@ -3952,12 +3956,12 @@
     "pl": -0.123
    },
    "Play: Big side": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 5.5,
-    "pl": -1.68
+    "risked": 7.0,
+    "pl": -3.18
    },
    "League: NHL": {
     "n": 2,
@@ -3976,12 +3980,12 @@
     "pl": -2.5
    },
    "Odds: fav (-149 to -101)": {
-    "n": 8,
+    "n": 10,
     "w": 4,
-    "l": 4,
+    "l": 6,
     "p": 0,
-    "risked": 8.5,
-    "pl": -0.948
+    "risked": 11.0,
+    "pl": -3.448
    },
    "Play: Lightest on team": {
     "n": 7,
@@ -4016,12 +4020,12 @@
     "pl": 0.82
    },
    "Market: SPREAD": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.18
+    "risked": 5.5,
+    "pl": -1.68
    },
    "League: NCAAF": {
     "n": 3,
@@ -4032,23 +4036,177 @@
     "pl": 0.732
    },
    "Market: TOTAL": {
-    "n": 2,
-    "w": 2,
-    "l": 0,
-    "p": 0,
-    "risked": 2.0,
-    "pl": 1.732
-   },
-   "Signal: big boy prop": {
     "n": 3,
     "w": 2,
     "l": 1,
     "p": 0,
     "risked": 3.0,
     "pl": 0.732
+   },
+   "Signal: big boy prop": {
+    "n": 4,
+    "w": 2,
+    "l": 2,
+    "p": 0,
+    "risked": 4.0,
+    "pl": -0.268
+   },
+   "League: NFL": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 2.5,
+    "pl": -2.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Dojo notes: Graded 2: 0-2-0, -2.50u. Trusting line movement less now (weight +0.048 -> +0.014). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Play: Lightest on team (5-2, +2.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "picks": [
+       {
+        "pick": "Houston Texans -6.5",
+        "price": -112,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Houston Texans 17, Philadelphia Eagles 13"
+       },
+       {
+        "pick": "Over 35.5",
+        "price": -112,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Houston Texans 17, Philadelphia Eagles 13"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0481,
+      "new": 0.0137,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.2505,
+      "new": 0.2166,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0558,
+      "new": -0.0234,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0299,
+      "new": -0.002,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0563,
+      "new": 0.0756,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.5,
+      "before": 1.0,
+      "after": 0.759
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -3.45,
+      "before": 0.929,
+      "after": 0.787
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.73,
+      "before": 1.219,
+      "after": 1.081
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.68,
+      "before": 0.982,
+      "after": 0.858
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: big boy prop",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.27,
+      "before": 1.081,
+      "after": 0.974
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Play: Lightest on team",
+      "w": 5,
+      "l": 2,
+      "pl": 2.55
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Dojo notes: Graded 2: 1-1-0, -0.15u. Trusting line movement more now (weight +0.014 -> +0.048). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Play: Lightest on team (5-2, +2.5u). Leaning in.",
@@ -6455,7 +6613,7 @@
     ]
    }
   ],
-  "graded": 48,
+  "graded": 50,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -6586,15 +6744,15 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": 0.04812,
-     "rec": 0.05633,
-     "dog": -0.10048,
-     "home": -0.05583,
-     "over": 0.25053,
-     "long": -0.05271,
-     "heavy": 0.02991,
-     "philly": 0.10918,
-     "russian": -0.15995
+     "move": 0.01367,
+     "rec": 0.07557,
+     "dog": -0.10024,
+     "home": -0.02342,
+     "over": 0.21662,
+     "long": -0.05259,
+     "heavy": -0.00196,
+     "philly": 0.10916,
+     "russian": -0.15933
     }
    }
   ]
@@ -6622,18 +6780,18 @@
    "No props today: props paused: out of Odds API credits (49 left, 50 needed). No first-basket pick today: no NBA games left today. No Philly-college grad pick today: none plays in today's NBA or NFL games. No Russian hockey player pick today: none plays in today's NHL games."
   ]
  },
- "updated": "2026-12-25T04:16:45.692018+00:00",
+ "updated": "2026-12-25T04:17:35.963898+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 17,
+  "losses": 19,
   "pushes": 0,
   "voids": 1,
-  "pending": 2,
-  "units": -8.18,
-  "risked": 27.0,
-  "roi": -0.303,
-  "win_pct": 0.3704
+  "pending": 0,
+  "units": -10.68,
+  "risked": 29.5,
+  "roi": -0.362,
+  "win_pct": 0.3448
  },
  "record_start": "2026-12-19"
 }

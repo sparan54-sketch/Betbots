@@ -1364,15 +1364,17 @@
    "id": "cartel-2026-12-24-401873140-ML-home",
    "date": "2026-12-24",
    "made_at": "2026-12-24T19:18:56.092444+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -0.5,
    "segments": [
     "League: NFL",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "B\u00e1jenle a la m\u00fasica, que esto es serio. Los muchachos de la universidad tambi\u00e9n juegan duro. En bet365 NJ pagan Philadelphia Eagles ML a +250: 28.6% impl\u00edcito, 27.4% ya sin el jugo. Arranc\u00f3 en -135; desde entonces se ha movido 27.2% en contra de nosotros. Los r\u00e9cords dicen que Philadelphia Eagles est\u00e1 subestimado por un 19.7%. Mis cuentas: 21.9% de probabilidad, -23.3% de valor por unidad. Mi memoria en apuestas de a ganar: 2-9-0, -8.1u (tama\u00f1o x0.35). Pizarr\u00f3n flaco: no hay ventaja clara, es la jugada para completar las cinco, chiquita. Le pregunt\u00e9 a la abuela y ella tambi\u00e9n le va. Ya est\u00e1 escrito."
+   "reasoning": "B\u00e1jenle a la m\u00fasica, que esto es serio. Los muchachos de la universidad tambi\u00e9n juegan duro. En bet365 NJ pagan Philadelphia Eagles ML a +250: 28.6% impl\u00edcito, 27.4% ya sin el jugo. Arranc\u00f3 en -135; desde entonces se ha movido 27.2% en contra de nosotros. Los r\u00e9cords dicen que Philadelphia Eagles est\u00e1 subestimado por un 19.7%. Mis cuentas: 21.9% de probabilidad, -23.3% de valor por unidad. Mi memoria en apuestas de a ganar: 2-9-0, -8.1u (tama\u00f1o x0.35). Pizarr\u00f3n flaco: no hay ventaja clara, es la jugada para completar las cinco, chiquita. Le pregunt\u00e9 a la abuela y ella tambi\u00e9n le va. Ya est\u00e1 escrito.",
+   "final": "Houston Texans 17, Philadelphia Eagles 13",
+   "graded_at": "2026-12-25T04:17:35.963898+00:00"
   }
  ],
  "brain": {
@@ -1385,12 +1387,12 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.45871,
-   "rec": 0.14155,
-   "dog": -0.02345,
-   "home": -0.0626,
+   "move": 0.48492,
+   "rec": 0.12877,
+   "dog": -0.0365,
+   "home": -0.0756,
    "over": -0.00106,
-   "long": -0.13001
+   "long": -0.12997
   },
   "segments": {
    "League: NCAAB": {
@@ -1402,20 +1404,20 @@
     "pl": -4.635
    },
    "Market: ML": {
-    "n": 12,
+    "n": 13,
     "w": 2,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 29.5,
-    "pl": -14.635
+    "risked": 30.0,
+    "pl": -15.135
    },
    "Odds: dog (+200 to +399)": {
-    "n": 9,
+    "n": 10,
     "w": 2,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 19.5,
-    "pl": -4.635
+    "risked": 20.0,
+    "pl": -5.135
    },
    "Signal: record edge": {
     "n": 8,
@@ -1490,12 +1492,12 @@
     "pl": -4.591
    },
    "Signal: fade (line moved against)": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.5,
-    "pl": -4.5
+    "risked": 5.0,
+    "pl": -5.0
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -1504,9 +1506,108 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "League: NFL": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 0.5,
+    "pl": -0.5
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -0.50u. Ahora conf\u00edo m\u00e1s en el movimiento de la l\u00ednea (peso +0.459 -> +0.485). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -0.5,
+      "picks": [
+       {
+        "pick": "Philadelphia Eagles ML",
+        "price": 250,
+        "units": 0.5,
+        "result": "loss",
+        "pl": -0.5,
+        "final": "Houston Texans 17, Philadelphia Eagles 13"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4587,
+      "new": 0.4849,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0234,
+      "new": -0.0365,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0626,
+      "new": -0.0756,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1416,
+      "new": 0.1288,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -0.5,
+      "before": 1.0,
+      "after": 0.938
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -5.0,
+      "before": 0.646,
+      "after": 0.625
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Apuntes de la mesa: Calificadas 2: 1-1-0, -0.08u. Ahora conf\u00edo m\u00e1s en los altas (peso -0.032 -> -0.001). Zona fr\u00eda: apuestas de a ganar (2-10, -14.6u). Le bajo al tama\u00f1o.",
@@ -2541,7 +2642,7 @@
     ]
    }
   ],
-  "graded": 19,
+  "graded": 20,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -2579,28 +2680,28 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": 0.45871,
-     "rec": 0.14155,
-     "dog": -0.02345,
-     "home": -0.0626,
+     "move": 0.48492,
+     "rec": 0.12877,
+     "dog": -0.0365,
+     "home": -0.0756,
      "over": -0.00106,
-     "long": -0.13001
+     "long": -0.12997
     }
    }
   ]
  },
- "updated": "2026-12-25T04:16:45.692018+00:00",
+ "updated": "2026-12-25T04:17:35.963898+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 6,
-  "losses": 13,
+  "losses": 14,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": -11.49,
-  "risked": 39.5,
-  "roi": -0.2909,
-  "win_pct": 0.3158
+  "pending": 0,
+  "units": -11.99,
+  "risked": 40.0,
+  "roi": -0.2998,
+  "win_pct": 0.3
  }
 }

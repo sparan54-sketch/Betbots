@@ -2776,8 +2776,8 @@
    "id": "monkey-2026-12-24-401873140-SPREAD-home",
    "date": "2026-12-24",
    "made_at": "2026-12-24T17:14:01.995207+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.852,
    "segments": [
     "Play: The Lock",
     "League: NFL",
@@ -2785,7 +2785,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Badge on, beacon on. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Houston Texans 24.7, Philadelphia Eagles 19.1, so this covers by +0.9 (53% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted Philadelphia Eagles +6.5 -108 at bet365 NJ. 51.9% implied, 49.6% after the vig. Opened -2.5 -110; market has shifted 27.0% away from this side. Records say Philadelphia Eagles is undervalued by ~11.9%. Report says 45.7% to cash, -12.0% a unit. File on NFL plays: 4-1-0, +7.2u; sized x1.60. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.07 typical margins."
+   "reasoning": "Badge on, beacon on. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Houston Texans 24.7, Philadelphia Eagles 19.1, so this covers by +0.9 (53% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted Philadelphia Eagles +6.5 -108 at bet365 NJ. 51.9% implied, 49.6% after the vig. Opened -2.5 -110; market has shifted 27.0% away from this side. Records say Philadelphia Eagles is undervalued by ~11.9%. Report says 45.7% to cash, -12.0% a unit. File on NFL plays: 4-1-0, +7.2u; sized x1.60. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.07 typical margins.",
+   "final": "Houston Texans 17, Philadelphia Eagles 13",
+   "graded_at": "2026-12-25T04:17:35.963898+00:00"
   },
   {
    "event_id": "401874416",
@@ -3106,14 +3108,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.00308,
-   "rec": -0.0432,
-   "dog": -0.08731,
-   "home": -0.25589,
+   "move": -0.06986,
+   "rec": -0.02316,
+   "dog": -0.08721,
+   "home": -0.22217,
    "over": 0.0,
-   "long": -0.02656,
-   "proj": 0.18161,
-   "rest": 0.02385
+   "long": -0.02653,
+   "proj": 0.18377,
+   "rest": 0.02389
   },
   "segments": {
    "League: NCAAW": {
@@ -3141,44 +3143,44 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 27,
-    "w": 12,
+    "n": 28,
+    "w": 13,
     "l": 15,
     "p": 0,
-    "risked": 37.5,
-    "pl": -3.458
+    "risked": 39.5,
+    "pl": -1.606
    },
    "League: NFL": {
-    "n": 5,
-    "w": 4,
+    "n": 6,
+    "w": 5,
     "l": 1,
     "p": 0,
-    "risked": 8.5,
-    "pl": 7.241
+    "risked": 10.5,
+    "pl": 9.093
    },
    "Market: SPREAD": {
-    "n": 27,
-    "w": 16,
+    "n": 28,
+    "w": 17,
     "l": 11,
     "p": 0,
-    "risked": 41.0,
-    "pl": 4.611
+    "risked": 43.0,
+    "pl": 6.463
    },
    "Odds: fav (-149 to -101)": {
-    "n": 25,
-    "w": 15,
+    "n": 26,
+    "w": 16,
     "l": 10,
     "p": 0,
-    "risked": 39.5,
-    "pl": 5.891
+    "risked": 41.5,
+    "pl": 7.743
    },
    "Play: The Lock": {
-    "n": 7,
-    "w": 4,
+    "n": 8,
+    "w": 5,
     "l": 3,
     "p": 0,
-    "risked": 18.0,
-    "pl": 2.81
+    "risked": 20.0,
+    "pl": 4.662
    },
    "League: NBA": {
     "n": 13,
@@ -3278,6 +3280,124 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Incident report: Graded 1: 1-0-0, +1.85u. Trusting line movement less now (weight -0.003 -> -0.070). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (5-1, +9.1u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.85,
+      "picks": [
+       {
+        "pick": "Philadelphia Eagles +6.5",
+        "price": -108,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.85,
+        "final": "Houston Texans 17, Philadelphia Eagles 13"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0031,
+      "new": -0.0699,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.2559,
+      "new": -0.2222,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0432,
+      "new": -0.0232,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1816,
+      "new": 0.1838,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 5,
+      "l": 3,
+      "p": 0,
+      "pl": 4.66,
+      "before": 1.162,
+      "after": 1.263
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 16,
+      "l": 10,
+      "p": 0,
+      "pl": 7.74,
+      "before": 1.201,
+      "after": 1.261
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 17,
+      "l": 11,
+      "p": 0,
+      "pl": 6.46,
+      "before": 1.149,
+      "after": 1.207
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 13,
+      "l": 15,
+      "p": 0,
+      "pl": -1.61,
+      "before": 0.894,
+      "after": 0.951
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 5,
+      "pl": -5.28
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 5,
+      "l": 1,
+      "pl": 9.09
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Incident report: Graded 2: 0-2-0, -2.00u. Trusting line movement more now (weight -0.066 -> -0.003). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (4-1, +7.2u). Leaning in.",
@@ -5826,7 +5946,7 @@
     ]
    }
   ],
-  "graded": 39,
+  "graded": 40,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -5922,14 +6042,14 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": -0.00308,
-     "rec": -0.0432,
-     "dog": -0.08731,
-     "home": -0.25589,
+     "move": -0.06986,
+     "rec": -0.02316,
+     "dog": -0.08721,
+     "home": -0.22217,
      "over": 0.0,
-     "long": -0.02656,
-     "proj": 0.18161,
-     "rest": 0.02385
+     "long": -0.02653,
+     "proj": 0.18377,
+     "rest": 0.02389
     }
    }
   ]
@@ -5958,18 +6078,18 @@
    ]
   }
  },
- "updated": "2026-12-25T04:16:45.692018+00:00",
+ "updated": "2026-12-25T04:17:35.963898+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 16,
+  "wins": 17,
   "losses": 13,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": 3.54,
-  "risked": 46.5,
-  "roi": 0.0761,
-  "win_pct": 0.5517
+  "pending": 0,
+  "units": 5.4,
+  "risked": 48.5,
+  "roi": 0.1113,
+  "win_pct": 0.5667
  },
  "scoresheets": {
   "2026-12-17": [

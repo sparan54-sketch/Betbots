@@ -387,6 +387,14 @@ def choose(bot, st, games, extra=None):
         cands += pc
         if note:
             print(f"  El Chapo de Whíte Gauncho Bot props: {note}")
+    if bot.slug == "angry" and not any(g.get("historical") for g in games):
+        # The Little Angry Bot likes birthday boys: NBA player props from ESPN (free), read with each player's birthday
+        from . import espnprops
+        for g in games:
+            if g["league"] in espnprops.LEAGUES and g["event_id"] not in taken:
+                got = espnprops.event_odds(g["league"], g["event_id"])
+                if got:
+                    cands += joeyprops._rows(g, got, lo, hi, espnprops.SOURCE)
     if bot.plan:
         # Kok: women's college basketball + NHL shots props every night, plus the Devils when they play. The rest of
         # the board stays in reach only to fill a thin night up to 7 (see KokGobler.select).
@@ -452,7 +460,7 @@ def record(bot, st, chosen, now, label=None):
         for k in ("pick_en", "love", "market_label", "market_id", "spec", "mapnr", "duel_id", "competitors", "bo3", "stats", "h2h",
                   "tag", "public", "faded", "alt", "alt_prop", "alt_spread", "top_up", "player", "house", "prop", "prop_of_day", "prop_pool", "taco", "taco_origin", "taco_pool",
                   "story", "alt_line", "tour", "bigboy", "weight", "player_team", "school", "birthplace", "heaviest",
-                  "lightest", "big_side", "projection", "b2b"):
+                  "lightest", "big_side", "projection", "b2b", "scribble", "doodle"):
             if r.get(k) is not None:
                 p[k] = r[k]
         alt = ("-alt-" + "".join(ch for ch in r["player"].lower() if ch.isalnum())) if r.get("alt_prop") else ""

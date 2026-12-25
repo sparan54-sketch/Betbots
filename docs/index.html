@@ -6,7 +6,7 @@
 <title>The Book: Joey Chestnut Bot vs Kok Gobler Bot</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Monoton&family=Permanent+Marker&family=Playfair+Display:wght@600;800&family=Rye&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Gaegu:wght@400;700&family=Monoton&family=Permanent+Marker&family=Playfair+Display:wght@600;800&family=Rye&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: dark;
@@ -34,6 +34,8 @@
   nav button[data-tab="lan"][aria-selected="true"] { background: #ffd21f; color: #141414; box-shadow: inset 0 -5px 0 #141414; }
   nav button[data-tab="cartel"][aria-selected="true"] { background: linear-gradient(90deg, #006847 0 33%, #fff 33% 67%, #ce1126 67%); color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
   nav button[data-tab="hood"][aria-selected="true"] { background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/16px 16px; color: #111; text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
+  nav button[data-tab="angry"][aria-selected="true"] { background: #fff6d8; color: #d62828; font-family: Gaegu, cursive; font-size: 17px; transform: rotate(-1deg); }
+  nav button[data-tab="angry"] { font-family: Gaegu, cursive; font-size: 16px; }
   nav button[data-tab="chode"][aria-selected="true"] { background: linear-gradient(#00606b, #004c54); color: #fff; }
   main section[hidden] { display: none; }
 
@@ -46,7 +48,8 @@
   @media (max-width: 760px) {
     nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
     nav button { padding: 7px 2px; font-size: 10.5px; line-height: 1.15; white-space: normal; }
-    nav button[data-tab="cartel"] { grid-column: 1 / -1; }
+    nav button[data-tab="cartel"], nav button[data-tab="angry"] { grid-column: span 2; }
+    nav button[data-tab="angry"] { font-size: 15px; }
     .scene { height: 72vw; min-height: 300px; }
     .board-wrap { position: relative; right: auto; top: auto; width: auto; margin: -34px 12px 0; }
     .plaque { left: 12px; bottom: 44px; }
@@ -304,6 +307,35 @@
   .t-lan .scene-title b.struck::after { content: ""; position: absolute; left: -4%; right: -4%; top: 48%; height: .16em; background: #e4002b; border-radius: 3px; transform: rotate(-4deg); box-shadow: 0 2px 6px #0008; }
   .t-lan .scene-title span.future { font: 400 clamp(13px, 2cqw, 20px) Bungee, sans-serif; color: #ffd34d; background: #7a0f1d; border: 2px solid #ffd34d; padding: 3px 10px; letter-spacing: 1px; }
   .t-cartel { background: #f3e6cf; min-height: 70vh; }
+  /* ---------- The Little Angry Bot: crayon on notebook paper ---------- */
+  .t-angry { min-height: 70vh; background: #fdfbf3 repeating-linear-gradient(180deg, transparent 0 31px, #9cc3e6 31px 33px); color: #222; }
+  .angry { max-width: 720px; margin: 0 auto; padding: 22px 16px 48px; position: relative; }
+  .angry::before { content: ""; position: absolute; top: 0; bottom: 0; left: 26px; width: 2px; background: #f19aa6; }
+  .angry .cr { font-family: Gaegu, "Comic Sans MS", cursive; filter: url(#crayon); }
+  .a-title { font: 700 clamp(36px, 9vw, 60px)/1 Gaegu, cursive; text-align: center; margin: 4px 0 16px; letter-spacing: 1px; filter: url(#crayon); }
+  .a-title span:nth-child(5n+1) { color: #d62828; } .a-title span:nth-child(5n+2) { color: #1d6fd8; } .a-title span:nth-child(5n+3) { color: #2a9d3c; }
+  .a-title span:nth-child(5n+4) { color: #f08c00; } .a-title span:nth-child(5n) { color: #8338ec; }
+  .a-title span { display: inline-block; } .a-title span:nth-child(odd) { transform: rotate(-4deg) translateY(2px); } .a-title span:nth-child(even) { transform: rotate(5deg); }
+  .a-photo { margin: 0 auto 22px; max-width: 520px; position: relative; padding: 10px; background: #fff; box-shadow: 0 8px 24px #0003; transform: rotate(-1.5deg); }
+  .a-photo img { display: block; width: 100%; height: auto; }
+  .a-photo::before, .a-photo::after { content: ""; position: absolute; top: -12px; width: 96px; height: 28px; background: #ffe58acc; box-shadow: 0 1px 3px #0002; }
+  .a-photo::before { left: -16px; transform: rotate(-24deg); } .a-photo::after { right: -16px; transform: rotate(22deg); }
+  .a-card { position: relative; background: #fff; border: 3px solid #222; border-radius: 18px 26px 14px 30px / 24px 14px 28px 16px; padding: 14px 16px 16px; margin: 0 0 18px; box-shadow: 4px 5px 0 #0002; }
+  .a-card h3 { font: 700 30px/1 Gaegu, cursive; margin: 0 0 2px; color: #d62828; filter: url(#crayon); transform: rotate(-1.2deg); }
+  .a-date { font: 700 20px Gaegu, cursive; color: #1d6fd8; margin-bottom: 8px; filter: url(#crayon); }
+  .a-row { display: grid; grid-template-columns: 34px 1fr auto 46px; gap: 8px; align-items: center; padding: 10px 0; border-bottom: 2px dashed #ccc; }
+  .a-row:last-of-type { border-bottom: 0; }
+  .a-doodle { font-size: 26px; text-align: center; transform: rotate(-8deg); }
+  .a-pick { font: 700 clamp(20px, 5vw, 26px)/1.05 Gaegu, cursive; filter: url(#crayon); word-break: break-word; }
+  .a-why { font: 400 19px Gaegu, cursive; color: #555; margin-top: 2px; } .a-why b { color: #8338ec; font-weight: 700; }
+  .a-real { font: 500 11.5px/1.35 Inter, sans-serif; color: #8a8f99; margin-top: 3px; }
+  .a-odds { font: 700 22px Gaegu, cursive; white-space: nowrap; text-align: right; filter: url(#crayon); }
+  .a-res { width: 42px; height: 42px; border: 3px solid currentColor; border-radius: 50% 46% 52% 44%; display: grid; place-items: center; font: 700 22px Gaegu, cursive; transform: rotate(-6deg); filter: url(#crayon); }
+  .a-res.win { color: #2a9d3c; } .a-res.loss { color: #d62828; } .a-res.open { color: #b0b0b0; border-style: dashed; } .a-res.push, .a-res.void { color: #777; }
+  .a-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
+  .a-stats b { display: block; font: 700 30px Gaegu, cursive; filter: url(#crayon); } .a-stats small { font: 700 18px Gaegu, cursive; color: #666; }
+  .a-last { display: flex; justify-content: space-between; gap: 10px; font: 400 19px Gaegu, cursive; border-bottom: 1px dashed #ddd; padding: 4px 0; }
+  .a-note { font: 400 20px/1.25 Gaegu, cursive; color: #333; margin: 4px 0; }
   .cartel { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; }
   .cartel-title { font: 400 clamp(26px, 6vw, 44px)/1.1 Bungee, sans-serif; color: #006847; margin: 4px 0 16px; text-shadow: 2px 2px 0 #ce1126; }
   .cartel figure { margin: 0; border: 6px solid #fff; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,.35); background: #fff; }
@@ -506,7 +538,7 @@
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
   /* Season race: cumulative units / record for all five bots (palette validated for this dark surface, adjacent order) */
   .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
-    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-monkey: #c25b6b; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a; --s-ceo: #78a832; --s-cartel: #a52ad0;
+    --s-joey: #338ced; --s-kok: #e76624; --s-chode: #00a888; --s-marty: #d28e05; --s-monkey: #c25b6b; --s-gunnin: #9b7ff5; --s-bigboys: #e8579a; --s-ceo: #78a832; --s-angry: #c1121f; --s-cartel: #a52ad0;
     background: var(--surface); color: var(--ink); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 22px #0007; margin-bottom: 18px; }
   .race .cloth { height: 14px; background: repeating-conic-gradient(#d7263d 0 25%, #fff 0 50%) 0 0/14px 14px; }
   .race .in { padding: 14px 16px 12px; }
@@ -622,6 +654,9 @@
   .t-ceo .fl .k.hot { background: #5a1f1f; color: #ffb4a8; } .t-ceo .fl .k.won { background: #1f4a2c; color: #a8f0b8; } .t-ceo .fl .k.chair { background: #4a3d12; color: #f3d77a; }
   .t-ceo details.fd > summary { cursor: pointer; font: 400 14px Bungee, sans-serif; color: #e9c46a; margin: 16px 0 8px; }
   .p-cartel { background: #fbf6ea; color: #23170d; } .p-cartel .cloth { height: 18px; background: linear-gradient(90deg, #17703a 0 33.3%, #fff 33.3% 66.6%, #c8202f 66.6%); }
+  .p-angry { background: #fdfbf3 repeating-linear-gradient(180deg, transparent 0 25px, #9cc3e655 25px 27px); } .p-angry .cloth { height: 16px; background: repeating-linear-gradient(90deg, #d62828 0 20px, #1d6fd8 20px 40px, #2a9d3c 40px 60px, #f08c00 60px 80px, #8338ec 80px 100px); }
+  .p-angry .nm, .p-angry .today h4 { font-family: Gaegu, cursive; font-weight: 700; font-size: 22px; color: #d62828; } .p-angry .tr .p { font-family: Gaegu, cursive; font-size: 18px; color: #1d6fd8; }
+  .p-angry .stat { background: #fff; border: 2px solid #222; border-radius: 14px 20px 12px 18px; }
   .p-cartel .stat { background: #fff; border: 2px solid #17703a; } .p-cartel .today h4, .p-cartel .nm { color: #17703a; } .p-cartel .tr { border-bottom: 1px dashed #c9b994; } .p-cartel .deco { opacity: .16; }
   .p-ceo { background: #1f2a44; color: #f4ead5; } .p-ceo .cloth { height: 18px; background: repeating-linear-gradient(90deg, #e9c46a 0 10px, #1f2a44 10px 20px); }
   .p-ceo .stat { background: #283553; } .p-ceo .today h4, .p-ceo .nm { color: #e9c46a; } .p-ceo .tr { border-bottom: 1px dashed #3a4870; } .p-ceo .deco { opacity: .3; }
@@ -664,6 +699,7 @@
     <button role="tab" data-tab="ceo" aria-selected="false">The Round Table</button>
     <button role="tab" data-tab="hood" aria-selected="false">The Neighborhood</button>
     <button role="tab" data-tab="cartel" aria-selected="false">Cervesa de Mesa Cartele</button>
+    <button role="tab" data-tab="angry" aria-selected="false">The Little Angry Bot</button>
   </nav>
 </div></div>
 <main>
@@ -676,6 +712,7 @@
   <section id="tab-ceo" class="t-ceo" hidden></section>
   <section id="tab-hood" class="t-hood" hidden></section>
   <section id="tab-cartel" class="t-cartel" hidden></section>
+  <section id="tab-angry" class="t-angry" hidden></section>
 </main>
 <footer id="footer"></footer>
 
@@ -683,7 +720,7 @@
 const PARAMS = new URLSearchParams(location.search);
 const DATA_DIR = PARAMS.get("data") || "data";
 const FORCE_MOOD = PARAMS.get("mood");
-const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c", monkey: "#1f3a68", ceo: "#1f2a44", cartel: "#1f7a3e" };
+const COLORS = { joey: "#338ced", kok: "#e76624", marty: "#f5c518", chode: "#1b9aa0", gunnin: "#8a5a30", bigboys: "#5b3a8c", monkey: "#1f3a68", ceo: "#1f2a44", cartel: "#1f7a3e", angry: "#d62828" };
 const state = { bots: {}, filters: { joey: {}, kok: {}, marty: {}, chode: {}, gunnin: {}, bigboys: {}, monkey: {}, ceo: {} }, tab: "joey" };
 
 const fmtOdds = a => (a > 0 ? "+" : "") + a;
@@ -1738,24 +1775,57 @@ function renderCartel() {
     <section class="c-card"><h3>Apuntes de la mesa</h3>${lessons.length ? lessons.map(l => `<p class="c-sub"><b>${esc(esFecha(l.date))}:</b> ${esc(l.text)}</p>`).join("") : `<p class="c-sub">Aquí van sus apuntes en cuanto se califique su primera tarjeta.</p>`}</section>
     <section class="c-card"><h3>Cómo juega</h3><p class="c-sub">${esc(b.bot.tagline)}</p><p class="c-sub">${esc(b.bot.style)}</p></section></div>`;
 }
+function renderAngry() {
+  // the user's own picture, shown exactly as sent
+  const b = state.bots.angry, el = document.getElementById("tab-angry");
+  const title = "tHe LiTTLe aNGry BoT!!".split("").map(ch => ch === " " ? "&nbsp;" : `<span>${esc(ch)}</span>`).join("");
+  const pic = `<figure class="a-photo"><img src="img/angry.jpg" width="976" height="1024" alt="A bald man in a white shirt, suspenders and a red headband grins as he rides a tiny red toy trike across a wooden dance floor, while a big yellow Labrador lies next to him looking unimpressed."></figure>`;
+  const filt = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crayon"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></svg>`;
+  if (!b || !b.picks.length) {
+    el.innerHTML = `${filt}<div class="angry"><h2 class="a-title">${title}</h2>${pic}<div class="a-card"><p class="a-note">he is still coloring his first card. go away!!!</p></div></div>`;
+    return;
+  }
+  const s = b.summary, card = latestCard(b), last = graded(b.picks).slice(-8).reverse();
+  const INK = ["#d62828", "#1d6fd8", "#2a9d3c", "#f08c00", "#8338ec"];
+  const mark = p => !p.result ? ["open", "?"] : p.result === "win" ? ["win", "W"] : p.result === "loss" ? ["loss", "L"] : [p.result, p.result === "push" ? "P" : "V"];
+  const hoy = card.picks.filter(p => p.result && p.result !== "void").reduce((t, p) => t + p.pl, 0);
+  const when = t => new Date(t).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" });
+  const day = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" }).toLowerCase().replace(",", "").replace("dec", "deseber");
+  const row = (p, i) => `<div class="a-row"><div class="a-doodle" aria-hidden="true">${esc(p.doodle || "🖍️")}</div>
+      <div><div class="a-pick" style="color:${INK[i % INK.length]}">${esc(p.scribble || p.pick)}</div>
+        <div class="a-why">why? <b>${esc(p.reasoning)}</b></div>
+        <div class="a-real">Translation: ${esc(p.pick)} · ${esc(p.matchup.split(" @ ").map(t => t.split(" ").pop()).join(" @ "))} · ${esc(when(p.start))}${p.final ? " · Final: " + esc(p.final) : ""}</div></div>
+      <div class="a-odds">${fmtOdds(p.price)}<br><small>${p.units}u</small></div>
+      <div class="a-res ${mark(p)[0]}" title="${esc(p.result || "not graded yet")}">${mark(p)[1]}</div></div>`;
+  el.innerHTML = `${filt}<div class="angry"><h2 class="a-title">${title}</h2>${pic}
+    <section class="a-card"><h3>my piks!!!</h3><div class="a-date">${esc(day(card.date))}!!</div>
+      ${card.picks.map(row).join("")}
+      <p class="a-note" style="margin-top:8px">${card.picks.filter(p => p.result).length}/${card.picks.length} dun · today <b class="${cls(hoy)}">${fmtU(hoy)}</b></p></section>
+    <section class="a-card"><h3>my rekord</h3>
+      <div class="a-stats"><div><b>${s.wins}-${s.losses}${s.pushes ? "-" + s.pushes : ""}</b><small>wins n lose</small></div>
+        <div><b class="${cls(s.units)}">${fmtU(s.units)}</b><small>yoonits</small></div>
+        <div><b>${(s.win_pct * 100).toFixed(0)}%</b><small>win %%%</small></div></div></section>
+    <section class="a-card"><h3>wat hapend</h3>${last.length ? last.map(p => `<div class="a-last"><span>${esc(p.scribble || p.pick)}</span><b class="${cls(p.pl)}">${p.result === "win" ? "YAY" : p.result === "loss" ? "NO FAIR" : esc(p.result)} ${fmtU(p.pl)}</b></div>`).join("") : `<p class="a-note">nothing yet. stop asking!!</p>`}</section>
+    <section class="a-card"><h3>how i pik</h3><p class="a-note">${esc(b.bot.tagline)}</p><p class="a-real" style="font-size:13px">${esc(b.bot.style)}</p></section></div>`;
+}
 function renderHood() {
-  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo", "cartel"].map(k => state.bots[k]).filter(Boolean);
+  const el = document.getElementById("tab-hood"), bots = ["joey", "kok", "marty", "monkey", "chode", "gunnin", "bigboys", "ceo", "cartel", "angry"].map(k => state.bots[k]).filter(Boolean);
   const yu = Object.fromEntries(bots.map(b => [b.bot.slug, yearUnits(b)]));
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "Inmate #1217 · in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"], cartel: ["EC", "from the Cervesa de Mesa Cartele"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "Inmate #1217 · in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"], cartel: ["EC", "from the Cervesa de Mesa Cartele"], angry: ["LA", "on his trike"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⛓️", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝", cartel: "⚽" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⛓️", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝", cartel: "⚽", angry: "🖍️" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>
         <div class="today"><h4>${k === "marty" ? "Last card before lockup" : "Today's plate"}${c.date ? ` · ${esc(dayLabel(c.date))}` : " · next run"}</h4>
-          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
+          ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : k === "angry" && p.scribble ? p.scribble : p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
   seasonRace(document.getElementById("race"), bots);
@@ -1789,10 +1859,11 @@ function dayRecap(el, bots) {
 // Identity never rides on color alone: each bot has its own marker shape, a legend and an end-of-line label.
 const RACE = { joey: { nm: "Joey", shape: "circle" }, kok: { nm: "Kok", shape: "square" },
   chode: { nm: "Chode", shape: "triangle" }, marty: { nm: "Marty (jailed)", shape: "diamond" }, monkey: { nm: "Monkey", shape: "x" }, gunnin: { nm: "Gunnin'", shape: "star" },
-  bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" }, cartel: { nm: "El Chapo", shape: "pentagon" } };
-const RACE_ORDER = ["joey", "kok", "chode", "marty", "monkey", "gunnin", "bigboys", "ceo", "cartel"];  // fixed order = the validated palette order
+  bigboys: { nm: "Big Boys", shape: "hexagon" }, ceo: { nm: "CEO", shape: "plus" }, cartel: { nm: "El Chapo", shape: "pentagon" }, angry: { nm: "Lil Angry", shape: "ring" } };
+const RACE_ORDER = ["joey", "kok", "chode", "marty", "monkey", "gunnin", "bigboys", "ceo", "cartel", "angry"];  // fixed order = the validated palette order
 function raceMark(shape, cx, cy, r, fill, ring) {
   const st = ring ? ` stroke="${ring}" stroke-width="2"` : "";
+  if (shape === "ring") return `<circle cx="${cx}" cy="${cy}" r="${r * .85}" fill="none" stroke="${fill}" stroke-width="${r * .55}"/>`;
   if (shape === "circle") return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"${st}/>`;
   if (shape === "square") return `<rect x="${cx - r * .9}" y="${cy - r * .9}" width="${r * 1.8}" height="${r * 1.8}" rx="1.5" fill="${fill}"${st}/>`;
   if (shape === "star") return `<path d="${Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .55 : r * 1.3; return `${i ? "L" : "M"}${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`; }).join(" ")}Z" fill="${fill}"${st} stroke-linejoin="round"/>`;
@@ -3162,7 +3233,7 @@ function postNotice(tab) {
   else below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
 }
 function draw(tab) { drawTab(tab); postNotice(tab); }
-function drawTab(tab) { if (tab === "cartel") renderCartel(); else if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+function drawTab(tab) { if (tab === "angry") renderAngry(); else if (tab === "cartel") renderCartel(); else if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
 function xmasOn() {
   const q = new URLSearchParams(location.search).get("xmas");
   if (q !== null) return q !== "0";
@@ -3195,7 +3266,7 @@ function dressUp(tab) {
 }
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
-  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
+  ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel", "angry"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
   state.tab = tab; draw(tab); dressUp(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
@@ -3210,7 +3281,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     const RAW = location.hostname.endsWith("github.io") && DATA_DIR === "data"
       ? "https://raw.githubusercontent.com/sparan54-sketch/Betbots/main/docs/data" : null;
     const get = async url => { try { const r = await fetch(`${url}?ts=${Date.now()}`, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "monkey", "ceo", "cartel"].map(async k => {
+    await Promise.all(["joey", "kok", "marty", "chode", "gunnin", "bigboys", "monkey", "ceo", "cartel", "angry"].map(async k => {
       const [a, b] = await Promise.all([get(`${DATA_DIR}/${k}.json`), RAW ? get(`${RAW}/${k}.json`) : null]);
       const d = [b, a].filter(Boolean).sort((x, y) => String(y.updated).localeCompare(String(x.updated)))[0];
       if (d) { if (k === "marty") d.picks = d.picks.filter(p => !p.withdrawn); resetRecord(d); state.bots[k] = d; }
@@ -3223,7 +3294,7 @@ let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { cle
     document.getElementById("footer").textContent = (state.bots.chode || any).bot.disclaimer + " Lines are read from Action Network and ESPN odds pages (bet365 or Stake preferred); CS2 lines from Duel, graded with bo3.gg. Each pick shows its book, read time and source. Units are risked amounts. 21+. Gambling problem? Call 1-800-GAMBLER.";
   }
   const h = location.hash.slice(1) === "mall" ? "lan" : location.hash.slice(1);
-  show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel"].includes(h) ? h : "joey");
+  show(["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel", "angry"].includes(h) ? h : "joey");
 })();
 </script>
 </body>

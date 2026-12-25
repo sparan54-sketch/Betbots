@@ -26,6 +26,7 @@ MAIN = {"Total Points": "player_points", "Total Rebounds": "player_rebounds", "T
 LADDER = {"Points Milestones": "player_points", "Rebounds Milestones": "player_rebounds",
           "Assists Milestones": "player_assists", "3-Point Field Goals Milestones": "player_threes"}
 _cache, _names = {}, {}
+BIRTHS = {}     # player name -> "YYYY-MM-DD", read along with the name (The Little Angry Bot picks by birthdays)
 
 
 def _get(url):
@@ -41,7 +42,10 @@ def _ref(x, key):
 def _name(ref, get):
     if ref not in _names:
         try:
-            _names[ref] = get(ref).get("displayName")
+            j = get(ref)
+            _names[ref] = j.get("displayName")
+            if j.get("displayName") and j.get("dateOfBirth"):
+                BIRTHS[j["displayName"]] = str(j["dateOfBirth"])[:10]
         except Exception:
             _names[ref] = None
     return _names[ref]

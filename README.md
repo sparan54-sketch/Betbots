@@ -115,6 +115,16 @@ always make his card when those leagues are on. The general board rules hold (ve
 pick per game, equal cards, graded from ESPN, learning from every graded pick). From the Dec 22 meeting he has a seat at
 the Israeli CEO's round table, where he argues in Spanish (his picks go on the CEO's card in English). Code: `betbots/cartel.py` and `CarteleBot` in `betbots/personas.py`.
 
+### The Little Angry Bot, "Lil Angry" (tab: The Little Angry Bot, from Dec 25, 2026)
+
+A silly bit (`betbots/angry.py`). Five picks a day, 1u each, from the same verified board as everyone (plus ESPN's free
+NBA player props), chosen the way a little kid would: the two colors he likes today, the movie he just saw (a cowboy
+movie means the Cowboys and Broncos, a bird movie the Eagles and Hawks), players whose birthday is today or this month
+(birthdays read from ESPN with the props), his lucky number, and bigger is better. His mood is the same all day and
+changes daily. Each pick is written in crayon with terrible spelling and punctuation (`scribble`, with a doodle for why
+he wanted it); the real bet stays in `pick` and is graded normally. His reasoning, whatever the pick, is "Poopy head"
+or "Roy Williams". He is not invited to the CEO's round table. His tab shows the user's own photo, exactly as sent.
+
 ### Chode City Bot, "The Couch" (tab: Chode City Bot)
 
 Shirtless basement degenerate who hates Philly sports. Same shared rules (5-7 picks, 1u-3u, -175 to +1000,

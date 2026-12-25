@@ -33,10 +33,10 @@ import math
 import random
 
 from . import brain as B
-from . import cartel
+from . import angry, cartel
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 
-DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot, Israeli CEO Bot and El Chapo de Whíte Gauncho Bot are fictional bot characters, not real people "
+DISCLAIMER = ("Joey Chestnut Bot, Kok Gobler Bot, Marty Diamond Bot, Chode City Bot, Gunnin' and Gunnin' Bot, We Like Big Boys Bot, Give Me Monkey Bot, Israeli CEO Bot, El Chapo de Whíte Gauncho Bot and The Little Angry Bot are fictional bot characters, not real people "
               "and not affiliated with anyone sharing the name. Picks are for entertainment.")
 
 
@@ -1667,8 +1667,55 @@ class CarteleBot(Persona):
         return f"{self.fresh('intro', self.intros, rnd)} " + " ".join(facts) + f" {self.fresh('outro', self.outros, rnd)}"
 
 
+class LittleAngry(Persona):
+    """The Little Angry Bot: a silly bit (see angry.py). Picks like a little kid, writes in crayon, explains nothing."""
+    slug = "angry"
+    name = "The Little Angry Bot"
+    nickname = "Lil Angry"
+    tagline = "Rides a trike. Writes in crayon. Picks whatever he wants and you can't stop him."
+    style = ("Five picks a day, 1u each. He picks like a little kid: the colors he likes today, the movie he just saw "
+             "(a cowboy movie means the Cowboys), players with a birthday, his lucky number, and bigger is better. "
+             "Every pick is written in crayon. His reasoning is \"Poopy head\" or \"Roy Williams\".")
+    prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
+    min_picks = max_picks = 5
+    table = False       # not invited to the CEO's round table
+    lesson_prefix = "I lernd:"
+
+    def select(self, cands, brain, recent):
+        from datetime import datetime, timezone
+        from zoneinfo import ZoneInfo
+        from . import espnprops
+        label = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+        if cands and cands[0].get("start"):
+            label = min(c["start"] for c in cands)[:10] if all(c.get("start") for c in cands) else label
+        m = angry.mood(label)
+        rows = self.evaluate([c for c in cands if c["league"] not in self.exclude_leagues], brain)
+        for r in rows:
+            r["dumb"], r["why_dumb"] = angry.dumb_score(r, m, label, espnprops.BIRTHS)
+        rows.sort(key=lambda r: (-r["dumb"], r["pick"]))
+        chosen, games = [], set()
+        for one_per_game in (True, False):
+            for r in rows:
+                if len(chosen) >= self.max_picks:
+                    break
+                if r in chosen or (one_per_game and r["event_id"] in games):
+                    continue
+                if any(c["event_id"] == r["event_id"] and (c["market"] == r["market"] or c.get("player") and c.get("player") == r.get("player")) for c in chosen):
+                    continue
+                r["units"], r["forced"] = 1.0, False
+                chosen.append(r)
+                games.add(r["event_id"])
+        for r in chosen:
+            seed = f"{r['event_id']}{r['pick']}{label}"
+            r["scribble"], r["doodle"] = angry.scribble(r["pick"], seed), angry.doodle(r["why_dumb"])
+        return chosen
+
+    def reasoning(self, r, brain, seed):
+        return angry.reason(seed)
+
+
 BOTS = {b.slug: b for b in (JoeyChestnut(), KokGobler(), ChodeCity(), MartyDiamond(), GunninAndGunnin(),
-                                         WeLikeBigBoys(), GiveMeMonkey(), IsraeliCEO(), CarteleBot())}
+                                         WeLikeBigBoys(), GiveMeMonkey(), IsraeliCEO(), CarteleBot(), LittleAngry())}
 
 from . import voices as _voices      # each bot's bigger vocabulary (voices.py)
 _voices.apply(BOTS)

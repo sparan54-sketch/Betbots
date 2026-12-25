@@ -5813,15 +5813,17 @@
    "id": "chode-2026-12-24-401874416-ML-away",
    "date": "2026-12-24",
    "made_at": "2026-12-24T19:18:56.092444+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Public Fade",
     "League: NCAAF",
     "Market: ML",
     "Odds: short dog (+100 to +199)"
    ],
-   "reasoning": "I've been on this couch since Thursday and here's what I know. PUBLIC FADE. 90% of the money is on the other side. When the whole sports bar agrees, the sports bar is wrong. bet365 NJ's got San Diego State Aztecs ML at +175: 36.4% implied, 34.9% without the juice. Opened +114; market has shifted 9.3% away from this side. Looked it up between commercials: San Diego State Aztecs, undervalued by ~6.1%. 28.6% chance, -21.4% per unit. Good enough for me. My Public Fade plays: 3-11-0, -9.8u, so it's x0.48. Thin board: no true edge here; this is the daily-minimum play, kept small. Back to the game. Public split: 14% of tickets, 10% of the money on this side (Action Network)."
+   "reasoning": "I've been on this couch since Thursday and here's what I know. PUBLIC FADE. 90% of the money is on the other side. When the whole sports bar agrees, the sports bar is wrong. bet365 NJ's got San Diego State Aztecs ML at +175: 36.4% implied, 34.9% without the juice. Opened +114; market has shifted 9.3% away from this side. Looked it up between commercials: San Diego State Aztecs, undervalued by ~6.1%. 28.6% chance, -21.4% per unit. Good enough for me. My Public Fade plays: 3-11-0, -9.8u, so it's x0.48. Thin board: no true edge here; this is the daily-minimum play, kept small. Back to the game. Public split: 14% of tickets, 10% of the money on this side (Action Network).",
+   "final": "San Diego State Aztecs 25, UNLV Rebels 47",
+   "graded_at": "2026-12-25T04:16:45.692018+00:00"
   },
   {
    "event_id": "401874415",
@@ -6061,13 +6063,13 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.34562,
-   "rec": -0.01246,
-   "dog": -0.1263,
-   "home": 0.0741,
-   "over": 0.17464,
-   "long": -0.23752,
-   "sharp": 0.34086
+   "move": 0.3618,
+   "rec": -0.01764,
+   "dog": -0.14336,
+   "home": 0.09122,
+   "over": 0.17443,
+   "long": -0.23747,
+   "sharp": 0.34449
   },
   "segments": {
    "Play: Kok Fade": {
@@ -6111,20 +6113,20 @@
     "pl": -8.844
    },
    "Market: ML": {
-    "n": 36,
+    "n": 37,
     "w": 16,
-    "l": 20,
+    "l": 21,
     "p": 0,
-    "risked": 58.0,
-    "pl": -3.263
+    "risked": 59.5,
+    "pl": -4.763
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 27,
+    "n": 28,
     "w": 10,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "risked": 45.5,
-    "pl": -7.35
+    "risked": 47.0,
+    "pl": -8.85
    },
    "Signal: sharp money": {
     "n": 20,
@@ -6135,12 +6137,12 @@
     "pl": -7.679
    },
    "Play: Public Fade": {
-    "n": 14,
+    "n": 15,
     "w": 3,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 21.0,
-    "pl": -9.81
+    "risked": 22.5,
+    "pl": -11.31
    },
    "Market: TOTAL": {
     "n": 13,
@@ -6231,12 +6233,12 @@
     "pl": -1.5
    },
    "League: NCAAF": {
-    "n": 12,
+    "n": 13,
     "w": 2,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 15.5,
-    "pl": -9.939
+    "risked": 17.0,
+    "pl": -11.439
    },
    "Odds: big fav (-175 to -150)": {
     "n": 2,
@@ -6256,6 +6258,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Chode notes: Graded 1: 0-1-0, -1.50u. Trusting home teams more now (weight +0.074 -> +0.091). Cold spot: Market: SPREAD (11-23, -19.9u). Sizing it down. Hot spot: League: NBA (12-7, +7.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "San Diego State Aztecs ML",
+        "price": 175,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "San Diego State Aztecs 25, UNLV Rebels 47"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0741,
+      "new": 0.0912,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1263,
+      "new": -0.1434,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3456,
+      "new": 0.3618,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0125,
+      "new": -0.0176,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.3409,
+      "new": 0.3445,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 16,
+      "l": 21,
+      "p": 0,
+      "pl": -4.76,
+      "before": 0.928,
+      "after": 0.899
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 10,
+      "l": 18,
+      "p": 0,
+      "pl": -8.85,
+      "before": 0.815,
+      "after": 0.787
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 11,
+      "l": 23,
+      "pl": -19.91
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 12,
+      "l": 7,
+      "pl": 7.86
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Chode notes: Graded 2: 0-2-0, -2.00u. Trusting sharp money (money % vs tickets %) less now (weight +0.437 -> +0.341). Cold spot: Market: SPREAD (11-23, -19.9u). Sizing it down. Hot spot: League: NBA (12-7, +7.9u). Leaning in.",
@@ -10286,7 +10396,7 @@
     ]
    }
   ],
-  "graded": 83,
+  "graded": 84,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -10459,28 +10569,28 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": 0.34562,
-     "rec": -0.01246,
-     "dog": -0.1263,
-     "home": 0.0741,
-     "over": 0.17464,
-     "long": -0.23752,
-     "sharp": 0.34086
+     "move": 0.3618,
+     "rec": -0.01764,
+     "dog": -0.14336,
+     "home": 0.09122,
+     "over": 0.17443,
+     "long": -0.23747,
+     "sharp": 0.34449
     }
    }
   ]
  },
- "updated": "2026-12-25T02:22:24.889443+00:00",
+ "updated": "2026-12-25T04:16:45.692018+00:00",
  "summary": {
   "wins": 9,
-  "losses": 18,
+  "losses": 19,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -12.75,
-  "risked": 40.5,
-  "roi": -0.3148,
-  "win_pct": 0.3333
+  "pending": 2,
+  "units": -14.25,
+  "risked": 42.0,
+  "roi": -0.3393,
+  "win_pct": 0.3214
  },
  "preseason": [],
  "season_start": "2026-12-07",

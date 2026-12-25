@@ -6919,7 +6919,9 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.877
     },
     "why_original": "Lean in. The walls got ears. Somebody important moved this number. I respect that. The window at bet365 NJ says UNLV Rebels -3.5 -114: 53.3% on paper, 50.9% honest. Started life at -1.5 -118; 6.0% of movement toward this side since. We got it 53.6% to hit, which works out to +0.7% on every unit. History lesson, steam (line moved our way) plays: 14-22-0 for -15.1u. That's why it's x0.47. Tell the bookie to get the cash ready."
    },
@@ -6932,8 +6934,8 @@
    "id": "ceo-2026-12-24-3-401874416-SPREAD-home",
    "date": "2026-12-24",
    "made_at": "2026-12-24T17:14:10.768091+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.05,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -7030,7 +7032,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "One agenda item: the four best picks. From Joey's card: BetMGM has UNLV Rebels -5.5 +105. Every bot ranked all 4 picks on the table with its own model after the debate: Joey #2, Kok #2, Chode #3, Gunnin' #3, Big Boys #3, Monkey #3, El Chapo #3. Only a handful of real picks on the table, so no vote was needed. After the debate 3 of 7 back it. Pushed for it: Joey, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. The board has spoken."
+   "reasoning": "One agenda item: the four best picks. From Joey's card: BetMGM has UNLV Rebels -5.5 +105. Every bot ranked all 4 picks on the table with its own model after the debate: Joey #2, Kok #2, Chode #3, Gunnin' #3, Big Boys #3, Monkey #3, El Chapo #3. Only a handful of real picks on the table, so no vote was needed. After the debate 3 of 7 back it. Pushed for it: Joey, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. The board has spoken.",
+   "final": "San Diego State Aztecs 25, UNLV Rebels 47",
+   "graded_at": "2026-12-25T04:16:45.692018+00:00"
   },
   {
    "event_id": "401873140",
@@ -7223,12 +7227,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.07706,
-   "rec": -0.04013,
-   "dog": -0.05817,
-   "home": -0.14745,
-   "over": 0.0283,
-   "long": 0.06013
+   "move": -0.05624,
+   "rec": -0.04348,
+   "dog": -0.0581,
+   "home": -0.11273,
+   "over": 0.02827,
+   "long": 0.06006
   },
   "segments": {
    "Market: NHL player shots": {
@@ -7264,28 +7268,28 @@
     "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 13,
-    "w": 6,
+    "n": 14,
+    "w": 7,
     "l": 7,
     "p": 0,
-    "risked": 15.0,
-    "pl": -3.745
+    "risked": 16.0,
+    "pl": -2.868
    },
    "Odds: fav (-149 to -101)": {
-    "n": 14,
-    "w": 5,
+    "n": 15,
+    "w": 6,
     "l": 9,
     "p": 0,
-    "risked": 16.0,
-    "pl": -6.333
+    "risked": 17.0,
+    "pl": -5.456
    },
    "Signal: steam (line moved our way)": {
-    "n": 6,
-    "w": 2,
+    "n": 7,
+    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 7.0,
-    "pl": -3.113
+    "risked": 8.0,
+    "pl": -2.236
    },
    "League: NCAAW": {
     "n": 8,
@@ -7448,12 +7452,12 @@
     "pl": 2.66
    },
    "League: NCAAF": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": -1.123
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -7497,6 +7501,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Board minutes: Graded 1: 1-0-0, +1.05u. Trusting home teams more now (weight -0.147 -> -0.113). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.05,
+      "picks": [
+       {
+        "pick": "UNLV Rebels -5.5",
+        "price": 105,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.05,
+        "final": "San Diego State Aztecs 25, UNLV Rebels 47"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1474,
+      "new": -0.1127,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0771,
+      "new": -0.0562,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0401,
+      "new": -0.0435,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.12,
+      "before": 0.796,
+      "after": 0.887
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -2.24,
+      "before": 0.769,
+      "after": 0.836
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 7,
+      "l": 7,
+      "p": 0,
+      "pl": -2.87,
+      "before": 0.801,
+      "after": 0.849
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight -0.120 -> -0.147). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -9920,7 +10022,7 @@
     ]
    }
   ],
-  "graded": 37,
+  "graded": 38,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -10024,12 +10126,12 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": -0.07706,
-     "rec": -0.04013,
-     "dog": -0.05817,
-     "home": -0.14745,
-     "over": 0.0283,
-     "long": 0.06013
+     "move": -0.05624,
+     "rec": -0.04348,
+     "dog": -0.0581,
+     "home": -0.11273,
+     "over": 0.02827,
+     "long": 0.06006
     }
    }
   ]
@@ -18514,17 +18616,17 @@
    ]
   }
  },
- "updated": "2026-12-25T02:22:24.889443+00:00",
+ "updated": "2026-12-25T04:16:45.692018+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 10,
+  "wins": 11,
   "losses": 28,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 13.5,
-  "risked": 45.0,
-  "roi": 0.3,
-  "win_pct": 0.2632
+  "pending": 2,
+  "units": 14.55,
+  "risked": 46.0,
+  "roi": 0.3163,
+  "win_pct": 0.2821
  }
 }

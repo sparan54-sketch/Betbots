@@ -6727,8 +6727,8 @@
    "id": "ceo-2026-12-24-2-401874415-ML-home",
    "date": "2026-12-24",
    "made_at": "2026-12-24T17:14:10.768091+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -6825,7 +6825,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Tulane Green Wave ML -107. Every bot ranked all 4 picks on the table with its own model after the debate: Joey #1, Chode #2, Gunnin' #2, Big Boys #2, Monkey #2, El Chapo #2, Kok #3. Only a handful of real picks on the table, so no vote was needed. After the debate 3 of 7 back it. Pushed for it: Joey, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. Let's execute."
+   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Tulane Green Wave ML -107. Every bot ranked all 4 picks on the table with its own model after the debate: Joey #1, Chode #2, Gunnin' #2, Big Boys #2, Monkey #2, El Chapo #2, Kok #3. Only a handful of real picks on the table, so no vote was needed. After the debate 3 of 7 back it. Pushed for it: Joey, Chode, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Not enough real picks on the table for a vote: it went straight on the card. Let's execute.",
+   "final": "Wyoming Cowboys 34, Tulane Green Wave 26",
+   "graded_at": "2026-12-25T02:22:24.889443+00:00"
   },
   {
    "event_id": "401874416",
@@ -7221,12 +7223,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.05858,
-   "rec": -0.03847,
-   "dog": -0.05824,
-   "home": -0.1202,
-   "over": 0.02833,
-   "long": 0.0602
+   "move": -0.07706,
+   "rec": -0.04013,
+   "dog": -0.05817,
+   "home": -0.14745,
+   "over": 0.0283,
+   "long": 0.06013
   },
   "segments": {
    "Market: NHL player shots": {
@@ -7270,20 +7272,20 @@
     "pl": -3.745
    },
    "Odds: fav (-149 to -101)": {
-    "n": 13,
+    "n": 14,
     "w": 5,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 15.0,
-    "pl": -5.333
+    "risked": 16.0,
+    "pl": -6.333
    },
    "Signal: steam (line moved our way)": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 6.0,
-    "pl": -2.113
+    "risked": 7.0,
+    "pl": -3.113
    },
    "League: NCAAW": {
     "n": 8,
@@ -7294,12 +7296,12 @@
     "pl": -6.03
    },
    "Market: ML": {
-    "n": 21,
+    "n": 22,
     "w": 5,
-    "l": 16,
+    "l": 17,
     "p": 0,
-    "risked": 26.0,
-    "pl": 21.83
+    "risked": 27.0,
+    "pl": 20.83
    },
    "Odds: moonshot (+1001 and up)": {
     "n": 4,
@@ -7446,12 +7448,12 @@
     "pl": 2.66
    },
    "League: NCAAF": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -2.0
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -7495,6 +7497,94 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight -0.120 -> -0.147). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Tulane Green Wave ML",
+        "price": -107,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Wyoming Cowboys 34, Tulane Green Wave 26"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1202,
+      "new": -0.1474,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0586,
+      "new": -0.0771,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 0.884,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 4,
+      "p": 0,
+      "pl": -3.11,
+      "before": 0.829,
+      "after": 0.769
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 5,
+      "l": 9,
+      "p": 0,
+      "pl": -6.33,
+      "before": 0.729,
+      "after": 0.696
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Board minutes: Graded 3: 0-3-0, -3.00u. Trusting team records less now (weight +0.030 -> -0.038). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -9830,7 +9920,7 @@
     ]
    }
   ],
-  "graded": 36,
+  "graded": 37,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -9934,12 +10024,12 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": -0.05858,
-     "rec": -0.03847,
-     "dog": -0.05824,
-     "home": -0.1202,
-     "over": 0.02833,
-     "long": 0.0602
+     "move": -0.07706,
+     "rec": -0.04013,
+     "dog": -0.05817,
+     "home": -0.14745,
+     "over": 0.0283,
+     "long": 0.06013
     }
    }
   ]
@@ -18424,17 +18514,17 @@
    ]
   }
  },
- "updated": "2026-12-24T20:32:56.511636+00:00",
+ "updated": "2026-12-25T02:22:24.889443+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 27,
+  "losses": 28,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 14.5,
-  "risked": 44.0,
-  "roi": 0.3295,
-  "win_pct": 0.2703
+  "pending": 3,
+  "units": 13.5,
+  "risked": 45.0,
+  "roi": 0.3,
+  "win_pct": 0.2632
  }
 }

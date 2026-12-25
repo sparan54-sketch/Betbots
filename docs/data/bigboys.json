@@ -3576,15 +3576,17 @@
    "id": "bigboys-2026-12-24-401874415-TOTAL-over",
    "date": "2026-12-24",
    "made_at": "2026-12-24T19:18:56.092444+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.885,
    "segments": [
     "League: NCAAF",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: big boy prop"
    ],
-   "reasoning": "Stomp the ring, throw the salt.  bet365 NJ weighs Over 45.5 in at -113: 53.0% implied, 50.6% after the juice cut. I put it at 55.0%, which is +3.6% per unit. Our fav (-149 to -101) bouts: 2-3-0, -1.7u. Sizing x0.86. Pass the chanko."
+   "reasoning": "Stomp the ring, throw the salt.  bet365 NJ weighs Over 45.5 in at -113: 53.0% implied, 50.6% after the juice cut. I put it at 55.0%, which is +3.6% per unit. Our fav (-149 to -101) bouts: 2-3-0, -1.7u. Sizing x0.86. Pass the chanko.",
+   "final": "Wyoming Cowboys 34, Tulane Green Wave 26",
+   "graded_at": "2026-12-25T02:22:24.889443+00:00"
   },
   {
    "event_id": "401874416",
@@ -3822,15 +3824,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.0119,
-   "rec": 0.06211,
-   "dog": -0.10084,
-   "home": -0.08753,
-   "over": 0.19801,
-   "long": -0.05289,
-   "heavy": 0.02931,
-   "philly": 0.10921,
-   "russian": -0.16088
+   "move": 0.01428,
+   "rec": 0.0621,
+   "dog": -0.10072,
+   "home": -0.08742,
+   "over": 0.22484,
+   "long": -0.05283,
+   "heavy": 0.02951,
+   "philly": 0.1092,
+   "russian": -0.16057
   },
   "segments": {
    "Play: Russian hockey": {
@@ -3970,12 +3972,12 @@
     "pl": -2.5
    },
    "Odds: fav (-149 to -101)": {
-    "n": 5,
-    "w": 2,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 5.5,
-    "pl": -1.68
+    "risked": 6.5,
+    "pl": -0.795
    },
    "Play: Lightest on team": {
     "n": 7,
@@ -4016,9 +4018,131 @@
     "p": 0,
     "risked": 3.0,
     "pl": 0.82
+   },
+   "League: NCAAF": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.885
+   },
+   "Market: TOTAL": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.885
+   },
+   "Signal: big boy prop": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.885
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Dojo notes: Graded 1: 1-0-0, +0.89u. Trusting overs more now (weight +0.198 -> +0.225). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Play: Lightest on team (5-2, +2.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.89,
+      "picks": [
+       {
+        "pick": "Over 45.5",
+        "price": -113,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.89,
+        "final": "Wyoming Cowboys 34, Tulane Green Wave 26"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.198,
+      "new": 0.2248,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0119,
+      "new": 0.0143,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.89,
+      "before": 1.0,
+      "after": 1.115
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: big boy prop",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.89,
+      "before": 1.0,
+      "after": 1.115
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.89,
+      "before": 1.0,
+      "after": 1.115
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -0.8,
+      "before": 0.858,
+      "after": 0.934
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Play: Lightest on team",
+      "w": 5,
+      "l": 2,
+      "pl": 2.55
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Dojo notes: Graded 4: 3-1-0, +1.69u. Trusting Philly-college grads more now (weight +0.055 -> +0.109). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Play: Lightest on team (5-2, +2.5u). Leaning in.",
@@ -6201,7 +6325,7 @@
     ]
    }
   ],
-  "graded": 45,
+  "graded": 46,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -6332,15 +6456,15 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": 0.0119,
-     "rec": 0.06211,
-     "dog": -0.10084,
-     "home": -0.08753,
-     "over": 0.19801,
-     "long": -0.05289,
-     "heavy": 0.02931,
-     "philly": 0.10921,
-     "russian": -0.16088
+     "move": 0.01428,
+     "rec": 0.0621,
+     "dog": -0.10072,
+     "home": -0.08742,
+     "over": 0.22484,
+     "long": -0.05283,
+     "heavy": 0.02951,
+     "philly": 0.1092,
+     "russian": -0.16057
     }
    }
   ]
@@ -6368,18 +6492,18 @@
    "No props today: props paused: out of Odds API credits (49 left, 50 needed). No first-basket pick today: no NBA games left today. No Philly-college grad pick today: none plays in today's NBA or NFL games. No Russian hockey player pick today: none plays in today's NHL games."
   ]
  },
- "updated": "2026-12-24T20:32:56.511636+00:00",
+ "updated": "2026-12-25T02:22:24.889443+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 8,
+  "wins": 9,
   "losses": 16,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -8.91,
-  "risked": 24.0,
-  "roi": -0.3713,
-  "win_pct": 0.3333
+  "pending": 4,
+  "units": -8.03,
+  "risked": 25.0,
+  "roi": -0.3212,
+  "win_pct": 0.36
  },
  "record_start": "2026-12-19"
 }

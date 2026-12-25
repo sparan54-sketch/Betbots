@@ -6950,22 +6950,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.0
     },
     "why_original": "The phone rang early today. The smart money already came through. We follow the money, we don't fight it. Look at bet365 NJ: Tulane Green Wave +1.5 -111. Implied 52.6%, true number 50.2%. This thing opened +2.5 -105. Since then the market's moved 3.0% toward us. Records say Tulane Green Wave is undervalued by ~2.1%. The family's number: 53.8% to cash, +2.4% per unit in expectation. The ledger on steam (line moved our way) plays reads 14-22-0, -15.1u; sizing x0.47. My door's always open. Knock first."
    },
    "id": "joey-2026-12-24-401874415-SPREAD-home",
    "date": "2026-12-24",
    "made_at": "2026-12-24T19:18:56.092444+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "The phone rang early today. The smart money already came through. We follow the money, we don't fight it. Look at bet365 NJ: Tulane Green Wave +1.5 -111. Implied 52.6%, true number 50.2%. This thing opened +2.5 -105. Since then the market's moved 3.0% toward us. Records say Tulane Green Wave is undervalued by ~2.1%. The family's number: 53.8% to cash, +2.4% per unit in expectation. The ledger on steam (line moved our way) plays reads 14-22-0, -15.1u; sizing x0.47. My door's always open. Knock first. Same team, better number: Tulane Green Wave -1 +105 at BetMGM in place of Tulane Green Wave +1.5 -111."
+   "reasoning": "The phone rang early today. The smart money already came through. We follow the money, we don't fight it. Look at bet365 NJ: Tulane Green Wave +1.5 -111. Implied 52.6%, true number 50.2%. This thing opened +2.5 -105. Since then the market's moved 3.0% toward us. Records say Tulane Green Wave is undervalued by ~2.1%. The family's number: 53.8% to cash, +2.4% per unit in expectation. The ledger on steam (line moved our way) plays reads 14-22-0, -15.1u; sizing x0.47. My door's always open. Knock first. Same team, better number: Tulane Green Wave -1 +105 at BetMGM in place of Tulane Green Wave +1.5 -111.",
+   "final": "Wyoming Cowboys 34, Tulane Green Wave 26",
+   "graded_at": "2026-12-25T02:22:24.889443+00:00"
   },
   {
    "event_id": "401873140",
@@ -7282,11 +7286,11 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.16309,
-   "rec": 0.45533,
-   "dog": -0.23033,
-   "home": 0.06298,
-   "over": -0.00778,
+   "move": 0.15386,
+   "rec": 0.45177,
+   "dog": -0.23017,
+   "home": 0.03069,
+   "over": -0.00777,
    "long": -0.3
   },
   "segments": {
@@ -7299,28 +7303,28 @@
     "pl": 1.738
    },
    "Market: SPREAD": {
-    "n": 52,
+    "n": 53,
     "w": 25,
-    "l": 27,
+    "l": 28,
     "p": 0,
-    "risked": 72.0,
-    "pl": -7.639
+    "risked": 73.0,
+    "pl": -8.639
    },
    "Odds: fav (-149 to -101)": {
-    "n": 60,
+    "n": 61,
     "w": 31,
-    "l": 29,
+    "l": 30,
     "p": 0,
-    "risked": 82.0,
-    "pl": -4.764
+    "risked": 83.0,
+    "pl": -5.764
    },
    "Signal: steam (line moved our way)": {
-    "n": 36,
+    "n": 37,
     "w": 14,
-    "l": 22,
+    "l": 23,
     "p": 0,
-    "risked": 51.5,
-    "pl": -15.068
+    "risked": 52.5,
+    "pl": -16.068
    },
    "League: LALIGA": {
     "n": 1,
@@ -7411,12 +7415,12 @@
     "pl": -1.628
    },
    "League: NCAAF": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.5,
-    "pl": -1.611
+    "risked": 5.5,
+    "pl": -2.611
    },
    "Market: player props": {
     "n": 19,
@@ -7508,6 +7512,84 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-24",
+    "text": "Note to the family: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight +0.063 -> +0.031). Cold spot: Signal: steam (line moved our way) (14-23, -16.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (9-5, +2.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Tulane Green Wave -1",
+        "price": 105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Wyoming Cowboys 34, Tulane Green Wave 26"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.063,
+      "new": 0.0307,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1631,
+      "new": 0.1539,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4553,
+      "new": 0.4518,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.61,
+      "before": 0.855,
+      "after": 0.788
+     },
+     {
+      "kind": "cold",
+      "key": "Signal: steam (line moved our way)",
+      "w": 14,
+      "l": 23,
+      "pl": -16.07
+     },
+     {
+      "kind": "hot",
+      "key": "Signal: fade (line moved against)",
+      "w": 9,
+      "l": 5,
+      "pl": 2.78
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Note to the family: Graded 3: 1-2-0, -8.43u. Trusting team records more now (weight +0.426 -> +0.455). Cold spot: Signal: steam (line moved our way) (14-22, -15.1u). Sizing it down. Hot spot: Signal: fade (line moved against) (9-5, +2.8u). Leaning in.",
@@ -10802,7 +10884,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 72,
+  "graded": 73,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -10972,27 +11054,27 @@
    {
     "date": "2026-12-24",
     "w": {
-     "move": 0.16309,
-     "rec": 0.45533,
-     "dog": -0.23033,
-     "home": 0.06298,
-     "over": -0.00778,
+     "move": 0.15386,
+     "rec": 0.45177,
+     "dog": -0.23017,
+     "home": 0.03069,
+     "over": -0.00777,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-24T20:32:56.511636+00:00",
+ "updated": "2026-12-25T02:22:24.889443+00:00",
  "summary": {
   "wins": 13,
-  "losses": 12,
+  "losses": 13,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 26.23,
-  "risked": 72.0,
-  "roi": 0.3643,
-  "win_pct": 0.52
+  "pending": 4,
+  "units": 25.23,
+  "risked": 73.0,
+  "roi": 0.3456,
+  "win_pct": 0.5
  },
  "preseason": [
   {

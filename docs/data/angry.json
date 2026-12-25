@@ -198,15 +198,17 @@
    "id": "angry-2026-12-25-401909097-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:46:26.136809+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "San Antonio Spurs 93, New York Knicks 91",
+   "graded_at": "2026-12-25T20:29:07.820915+00:00"
   },
   {
    "event_id": "401909100",
@@ -356,30 +358,170 @@
    "long": 0.0
   },
   "weights": {
-   "move": 0.0,
-   "rec": 0.0,
+   "move": -0.05804,
+   "rec": -0.00407,
    "dog": 0.0,
-   "home": 0.0,
+   "home": 0.02961,
    "over": 0.0,
    "long": 0.0
   },
-  "segments": {},
-  "lessons": [],
-  "graded": 0,
-  "weight_history": []
+  "segments": {
+   "League: NBA": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Market: SPREAD": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Signal: steam (line moved our way)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   }
+  },
+  "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "I lernd: Graded 1: 0-1-0, -1.00u. Trusting line movement less now (weight +0.000 -> -0.058).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "San Antonio Spurs -5.5",
+        "price": -107,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 93, New York Knicks 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0,
+      "new": -0.058,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0,
+      "new": 0.0296,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0,
+      "new": -0.0041,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     }
+    ]
+   }
+  ],
+  "graded": 1,
+  "weight_history": [
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": -0.05804,
+     "rec": -0.00407,
+     "dog": 0.0,
+     "home": 0.02961,
+     "over": 0.0,
+     "long": 0.0
+    }
+   }
+  ]
  },
- "updated": "2026-12-25T04:46:26.136809+00:00",
+ "updated": "2026-12-25T20:29:07.820915+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 0,
-  "losses": 0,
+  "losses": 1,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 0,
-  "risked": 0,
-  "roi": 0.0,
+  "pending": 4,
+  "units": -1.0,
+  "risked": 1.0,
+  "roi": -1.0,
   "win_pct": 0.0
  }
 }

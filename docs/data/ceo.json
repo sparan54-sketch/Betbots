@@ -7287,8 +7287,8 @@
    "id": "ceo-2026-12-25-1-401909097-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:23:08.289167+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -7385,7 +7385,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "Whiteboard's clean. Let's fill it. From El Chapo's card: bet365 NJ has San Antonio Spurs -5.5 -107. Every bot ranked all 18 picks on the table with its own model after the debate: Joey #1, Chode #1, Big Boys #1, El Chapo #1, Gunnin' #2, Monkey #5, Kok #16. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 7 back it. Pushed for it: Joey, Chode, Big Boys, El Chapo. On board: Monkey. Hesitant: Gunnin'. Opposed: Kok. Nobody voted to cut it in any of the 7 rounds. Action items are on the card."
+   "reasoning": "Whiteboard's clean. Let's fill it. From El Chapo's card: bet365 NJ has San Antonio Spurs -5.5 -107. Every bot ranked all 18 picks on the table with its own model after the debate: Joey #1, Chode #1, Big Boys #1, El Chapo #1, Gunnin' #2, Monkey #5, Kok #16. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 7 back it. Pushed for it: Joey, Chode, Big Boys, El Chapo. On board: Monkey. Hesitant: Gunnin'. Opposed: Kok. Nobody voted to cut it in any of the 7 rounds. Action items are on the card.",
+   "final": "San Antonio Spurs 93, New York Knicks 91",
+   "graded_at": "2026-12-25T20:29:07.820915+00:00"
   },
   {
    "event_id": "401909099",
@@ -8012,12 +8014,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.17398,
-   "rec": -0.00821,
-   "dog": -0.05796,
-   "home": -0.05352,
-   "over": 0.02821,
-   "long": 0.05992
+   "move": -0.22528,
+   "rec": -0.01093,
+   "dog": -0.05789,
+   "home": -0.02718,
+   "over": 0.02818,
+   "long": 0.05985
   },
   "segments": {
    "Market: NHL player shots": {
@@ -8053,28 +8055,28 @@
     "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 16,
-    "w": 8,
-    "l": 8,
-    "p": 0,
-    "risked": 18.0,
-    "pl": -2.942
-   },
-   "Odds: fav (-149 to -101)": {
     "n": 17,
-    "w": 7,
-    "l": 10,
+    "w": 8,
+    "l": 9,
     "p": 0,
     "risked": 19.0,
-    "pl": -5.53
+    "pl": -3.942
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 18,
+    "w": 7,
+    "l": 11,
+    "p": 0,
+    "risked": 20.0,
+    "pl": -6.53
    },
    "Signal: steam (line moved our way)": {
-    "n": 7,
+    "n": 8,
     "w": 3,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 8.0,
-    "pl": -2.236
+    "risked": 9.0,
+    "pl": -3.236
    },
    "League: NCAAW": {
     "n": 8,
@@ -8173,12 +8175,12 @@
     "pl": -2.074
    },
    "League: NBA": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.048
+    "risked": 4.0,
+    "pl": -2.048
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -8294,6 +8296,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting line movement less now (weight -0.174 -> -0.225). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "San Antonio Spurs -5.5",
+        "price": -107,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 93, New York Knicks 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.174,
+      "new": -0.2253,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0535,
+      "new": -0.0272,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0082,
+      "new": -0.0109,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -2.05,
+      "before": 0.894,
+      "after": 0.815
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "pl": -3.24,
+      "before": 0.836,
+      "after": 0.781
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 9,
+      "p": 0,
+      "pl": -3.94,
+      "before": 0.855,
+      "after": 0.816
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 7,
+      "l": 11,
+      "p": 0,
+      "pl": -6.53,
+      "before": 0.752,
+      "after": 0.721
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Board minutes: Graded 2: 1-1-0, -0.07u. Trusting line movement less now (weight -0.056 -> -0.174). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -10921,7 +11031,7 @@
     ]
    }
   ],
-  "graded": 40,
+  "graded": 41,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11031,6 +11141,17 @@
      "home": -0.05352,
      "over": 0.02821,
      "long": 0.05992
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": -0.22528,
+     "rec": -0.01093,
+     "dog": -0.05789,
+     "home": -0.02718,
+     "over": 0.02818,
+     "long": 0.05985
     }
    }
   ]
@@ -20597,17 +20718,17 @@
    ]
   }
  },
- "updated": "2026-12-25T04:23:08.289167+00:00",
+ "updated": "2026-12-25T20:29:07.820915+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 12,
-  "losses": 29,
+  "losses": 30,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 14.47,
-  "risked": 48.0,
-  "roi": 0.3015,
-  "win_pct": 0.2927
+  "pending": 3,
+  "units": 13.47,
+  "risked": 49.0,
+  "roi": 0.2749,
+  "win_pct": 0.2857
  }
 }

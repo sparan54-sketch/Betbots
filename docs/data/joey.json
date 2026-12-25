@@ -7770,7 +7770,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: big fav (-175 to -150)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -5.0
     },
     "why_original": "Word came down from the top floor. Top of my prop list today: Castle. Here's where the ladder starts. DraftKings is hangin' Stephon Castle Over 4.5 rebounds at -152: 60.3% implied, 56.5% once you strip the juice. Way I figure it: 56.3% to cash, EV -6.7% a unit. The ledger on player props plays reads 8-13-0, -24.0u; sizing x0.56. We never had this conversation.",
     "rank": 2,
@@ -7787,14 +7789,16 @@
    "id": "joey-2026-12-25-401909097-PROP-over-alt-stephoncastle",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -5.0,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Capisce? Here's the play. Castle is on my short list today. The family takes the bigger number on him. DraftKings has Stephon Castle Over 6.5 rebounds +212 (32.0% implied, 30.0% no-vig). 29.8% it comes through; the expected take is -6.9% per unit. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Capisce."
+   "reasoning": "Capisce? Here's the play. Castle is on my short list today. The family takes the bigger number on him. DraftKings has Stephon Castle Over 6.5 rebounds +212 (32.0% implied, 30.0% no-vig). 29.8% it comes through; the expected take is -6.9% per unit. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Capisce.",
+   "final": "Stephon Castle: 3 rebounds",
+   "graded_at": "2026-12-25T20:29:07.820915+00:00"
   }
  ],
  "brain": {
@@ -7944,12 +7948,12 @@
     "pl": 6.161
    },
    "Market: player props": {
-    "n": 21,
+    "n": 22,
     "w": 8,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 69.0,
-    "pl": -23.983
+    "risked": 74.0,
+    "pl": -28.983
    },
    "Prop: NHL shots": {
     "n": 4,
@@ -7960,12 +7964,12 @@
     "pl": -2.429
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 8.0,
-    "pl": -1.638
+    "risked": 13.0,
+    "pl": -6.638
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -7976,12 +7980,12 @@
     "pl": -1.0
    },
    "Prop: NBA rebounds": {
-    "n": 3,
+    "n": 4,
     "w": 2,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 11.0,
-    "pl": 0.24
+    "risked": 16.0,
+    "pl": -4.76
    },
    "Prop: NBA assists": {
     "n": 2,
@@ -8049,6 +8053,54 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Note to the family: Graded 1: 0-1-0, -5.00u. Cold spot: Market: player props (8-14, -29.0u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -5.0,
+      "picks": [
+       {
+        "pick": "Stephon Castle Over 6.5 rebounds",
+        "price": 212,
+        "units": 5.0,
+        "result": "loss",
+        "pl": -5.0,
+        "final": "Stephon Castle: 3 rebounds"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -4.76,
+      "before": 1.017,
+      "after": 0.762
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 8,
+      "l": 14,
+      "pl": -28.98
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 3,
+      "pl": 6.16
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Note to the family: Graded 3: 1-2-0, -8.90u. Trusting line movement more now (weight +0.171 -> +0.203). Cold spot: Market: player props (8-13, -24.0u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
@@ -11840,20 +11892,31 @@
      "over": -0.00775,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": 0.20306,
+     "rec": 0.43307,
+     "dog": -0.24549,
+     "home": 0.04347,
+     "over": -0.00775,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-25T04:22:35.284773+00:00",
+ "updated": "2026-12-25T20:29:07.820915+00:00",
  "summary": {
   "wins": 15,
-  "losses": 15,
+  "losses": 16,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 26.83,
-  "risked": 94.0,
-  "roi": 0.2854,
-  "win_pct": 0.5
+  "pending": 4,
+  "units": 21.83,
+  "risked": 99.0,
+  "roi": 0.2205,
+  "win_pct": 0.4839
  },
  "preseason": [
   {
@@ -12461,18 +12524,18 @@
    }
   ],
   "started": "2026-12-19",
-  "graded": 12,
+  "graded": 13,
   "alt": {
    "w": 4,
-   "l": 8,
+   "l": 9,
    "p": 0,
-   "units": 14.75
+   "units": 9.75
   },
   "original": {
    "w": 4,
-   "l": 8,
+   "l": 9,
    "p": 0,
-   "units": -21.345
+   "units": -26.345
   },
   "series": [
    {
@@ -12546,8 +12609,14 @@
     "date": "2026-12-24",
     "alt": 14.75,
     "original": -21.345
+   },
+   {
+    "id": "joey-2026-12-25-401909097-PROP-over-alt-stephoncastle",
+    "date": "2026-12-25",
+    "alt": 9.75,
+    "original": -26.345
    }
   ],
-  "pending": 2
+  "pending": 1
  }
 }

@@ -5385,15 +5385,17 @@
    "id": "kok-2026-12-25-401909097-ML-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NBA",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Darling, take off your sunglasses for this. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ is serving New York Knicks ML at +175: 36.4% implied, 34.9% with the vig removed, sweetie. Opened -120; the line's moved 17.9% away from us since, and I noticed. New York Knicks is overvalued by roughly 3.5% by the win-loss tea. I have it at 41.6%, darling, so +14.3% per unit. Past ML looks went 16-32-0, -16.8u; we size it x0.37, darling. Toodles."
+   "reasoning": "Darling, take off your sunglasses for this. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ is serving New York Knicks ML at +175: 36.4% implied, 34.9% with the vig removed, sweetie. Opened -120; the line's moved 17.9% away from us since, and I noticed. New York Knicks is overvalued by roughly 3.5% by the win-loss tea. I have it at 41.6%, darling, so +14.3% per unit. Past ML looks went 16-32-0, -16.8u; we size it x0.37, darling. Toodles.",
+   "final": "San Antonio Spurs 93, New York Knicks 91",
+   "graded_at": "2026-12-25T20:29:07.820915+00:00"
   },
   {
    "event_id": "401909101",
@@ -5694,12 +5696,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.29919,
-   "rec": 0.18592,
-   "dog": -0.13429,
-   "home": 0.14666,
-   "over": 0.11165,
-   "long": 0.07265
+   "move": -0.25485,
+   "rec": 0.19061,
+   "dog": -0.15892,
+   "home": 0.1215,
+   "over": 0.11161,
+   "long": 0.07268
   },
   "segments": {
    "League: NCAAB": {
@@ -5711,28 +5713,28 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 48,
+    "n": 49,
     "w": 16,
-    "l": 32,
+    "l": 33,
     "p": 0,
-    "risked": 59.0,
-    "pl": -16.848
+    "risked": 60.0,
+    "pl": -17.848
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 28,
+    "n": 29,
     "w": 10,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 32.0,
-    "pl": -3.23
+    "risked": 33.0,
+    "pl": -4.23
    },
    "Signal: fade (line moved against)": {
-    "n": 16,
+    "n": 17,
     "w": 5,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 22.5,
-    "pl": -10.889
+    "risked": 23.5,
+    "pl": -11.889
    },
    "League: NFL": {
     "n": 6,
@@ -5869,9 +5871,108 @@
     "p": 0,
     "risked": 4.5,
     "pl": -1.673
+   },
+   "League: NBA": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting line movement more now (weight -0.299 -> -0.255). Cold spot: Market: ML (16-33, -17.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "New York Knicks ML",
+        "price": 175,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 93, New York Knicks 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.2992,
+      "new": -0.2549,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1467,
+      "new": 0.1215,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1343,
+      "new": -0.1589,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1859,
+      "new": 0.1906,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 10,
+      "l": 19,
+      "p": 0,
+      "pl": -4.23,
+      "before": 0.889,
+      "after": 0.86
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 16,
+      "l": 33,
+      "pl": -17.85
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Dear diary: Graded 2: 0-2-0, -3.00u. Trusting line movement more now (weight -0.370 -> -0.299). Cold spot: Market: ML (16-32, -16.8u). Sizing it down.",
@@ -9759,7 +9860,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 82,
+  "graded": 83,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -9936,20 +10037,31 @@
      "over": 0.11165,
      "long": 0.07265
     }
+   },
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": -0.25485,
+     "rec": 0.19061,
+     "dog": -0.15892,
+     "home": 0.1215,
+     "over": 0.11161,
+     "long": 0.07268
+    }
    }
   ]
  },
- "updated": "2026-12-25T04:22:35.284773+00:00",
+ "updated": "2026-12-25T20:29:07.820915+00:00",
  "summary": {
   "wins": 14,
-  "losses": 16,
+  "losses": 17,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -5.21,
-  "risked": 34.5,
-  "roi": -0.151,
-  "win_pct": 0.4667
+  "pending": 4,
+  "units": -6.21,
+  "risked": 35.5,
+  "roi": -0.1749,
+  "win_pct": 0.4516
  },
  "preseason": [
   {

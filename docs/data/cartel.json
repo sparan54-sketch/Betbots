@@ -1513,15 +1513,17 @@
    "id": "cartel-2026-12-25-401909097-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Ya revis\u00e9 todo el pizarr\u00f3n, y esto es lo que hay. Basquetbol de la NBA, mi otra pasi\u00f3n. En bet365 NJ pagan San Antonio Spurs -5.5 a -107: 51.7% impl\u00edcito, 49.4% ya sin el jugo. Arranc\u00f3 en +1.5 -110; desde entonces se ha movido 19.6% hacia nosotros. Los r\u00e9cords dicen que San Antonio Spurs est\u00e1 subestimado por un 2.1%. Mis cuentas: 56.8% de probabilidad, +9.9% de valor por unidad. Llevo 3-4-0 en favoritos, -6.1u (tama\u00f1o x0.39). Que Dios reparta suerte."
+   "reasoning": "Ya revis\u00e9 todo el pizarr\u00f3n, y esto es lo que hay. Basquetbol de la NBA, mi otra pasi\u00f3n. En bet365 NJ pagan San Antonio Spurs -5.5 a -107: 51.7% impl\u00edcito, 49.4% ya sin el jugo. Arranc\u00f3 en +1.5 -110; desde entonces se ha movido 19.6% hacia nosotros. Los r\u00e9cords dicen que San Antonio Spurs est\u00e1 subestimado por un 2.1%. Mis cuentas: 56.8% de probabilidad, +9.9% de valor por unidad. Llevo 3-4-0 en favoritos, -6.1u (tama\u00f1o x0.39). Que Dios reparta suerte.",
+   "final": "San Antonio Spurs 93, New York Knicks 91",
+   "graded_at": "2026-12-25T20:29:07.820915+00:00"
   },
   {
    "event_id": "401909099",
@@ -1753,12 +1755,12 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.48492,
-   "rec": 0.12877,
-   "dog": -0.0365,
-   "home": -0.0756,
+   "move": 0.41803,
+   "rec": 0.12544,
+   "dog": -0.0364,
+   "home": -0.04137,
    "over": -0.00106,
-   "long": -0.12997
+   "long": -0.12993
   },
   "segments": {
    "League: NCAAB": {
@@ -1818,36 +1820,36 @@
     "pl": -0.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 8,
+    "n": 9,
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 17.0,
-    "pl": -3.851
+    "risked": 19.0,
+    "pl": -5.851
    },
    "League: NBA": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
-    "p": 0,
-    "risked": 5.0,
-    "pl": -5.0
-   },
-   "Market: SPREAD": {
-    "n": 5,
-    "w": 3,
-    "l": 2,
-    "p": 0,
-    "risked": 7.0,
-    "pl": 1.409
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 7,
-    "w": 3,
     "l": 4,
     "p": 0,
-    "risked": 14.5,
-    "pl": -6.091
+    "risked": 7.0,
+    "pl": -7.0
+   },
+   "Market: SPREAD": {
+    "n": 6,
+    "w": 3,
+    "l": 3,
+    "p": 0,
+    "risked": 9.0,
+    "pl": -0.591
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 8,
+    "w": 3,
+    "l": 5,
+    "p": 0,
+    "risked": 16.5,
+    "pl": -8.091
    },
    "League: NCAAF": {
     "n": 6,
@@ -1883,6 +1885,97 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -2.00u. Ahora conf\u00edo menos en el movimiento de la l\u00ednea (peso +0.485 -> +0.418). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "San Antonio Spurs -5.5",
+        "price": -107,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "San Antonio Spurs 93, New York Knicks 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4849,
+      "new": 0.418,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0756,
+      "new": -0.0414,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1288,
+      "new": 0.1254,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -0.59,
+      "before": 1.126,
+      "after": 0.956
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -5.85,
+      "before": 0.809,
+      "after": 0.739
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "pl": -8.09,
+      "before": 0.692,
+      "after": 0.635
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -0.50u. Ahora conf\u00edo m\u00e1s en el movimiento de la l\u00ednea (peso +0.459 -> +0.485). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
@@ -3008,7 +3101,7 @@
     ]
    }
   ],
-  "graded": 20,
+  "graded": 21,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -3053,21 +3146,32 @@
      "over": -0.00106,
      "long": -0.12997
     }
+   },
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": 0.41803,
+     "rec": 0.12544,
+     "dog": -0.0364,
+     "home": -0.04137,
+     "over": -0.00106,
+     "long": -0.12993
+    }
    }
   ]
  },
- "updated": "2026-12-25T04:22:35.284773+00:00",
+ "updated": "2026-12-25T20:29:07.820915+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 6,
-  "losses": 14,
+  "losses": 15,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -11.99,
-  "risked": 40.0,
-  "roi": -0.2998,
-  "win_pct": 0.3
+  "pending": 4,
+  "units": -13.99,
+  "risked": 42.0,
+  "roi": -0.3331,
+  "win_pct": 0.2857
  }
 }

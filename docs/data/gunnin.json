@@ -4250,15 +4250,17 @@
    "id": "gunnin-2026-12-25-401909097-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: he's hot"
    ],
-   "reasoning": "Tip your hat, here's the p-play. San Antonio Spurs done won 3 straight. He's H-H-HOT, and you don't step in front of a hot streak. Stretched the line out for a bigger payday. That's how we d-do it. FanDuel has San Antonio Spurs -12.5 +270 (27.0% implied, 25.5% no-vig). 26.0% she comes home; that's -3.9% a unit by my c-count. My dog (+200 to +399) shots have gone 4-20-0 for -14.9u; sizin' her x0.38. Dry spell on the prairie. Daily-minimum play, small b-bet. Back to the r-rocker. Checked ESPN's standings on that streak. (Alt line: +250-or-longer alternate spread.)"
+   "reasoning": "Tip your hat, here's the p-play. San Antonio Spurs done won 3 straight. He's H-H-HOT, and you don't step in front of a hot streak. Stretched the line out for a bigger payday. That's how we d-do it. FanDuel has San Antonio Spurs -12.5 +270 (27.0% implied, 25.5% no-vig). 26.0% she comes home; that's -3.9% a unit by my c-count. My dog (+200 to +399) shots have gone 4-20-0 for -14.9u; sizin' her x0.38. Dry spell on the prairie. Daily-minimum play, small b-bet. Back to the r-rocker. Checked ESPN's standings on that streak. (Alt line: +250-or-longer alternate spread.)",
+   "final": "San Antonio Spurs 93, New York Knicks 91",
+   "graded_at": "2026-12-25T20:29:07.820915+00:00"
   }
  ],
  "brain": {
@@ -4275,15 +4277,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.0016,
-   "rec": 0.06019,
-   "dog": -0.09141,
-   "home": -0.03305,
+   "move": 0.00166,
+   "rec": 0.06018,
+   "dog": -0.10688,
+   "home": -0.01743,
    "over": -0.00206,
-   "long": -0.00988,
-   "due": 0.32737,
-   "hot": 0.24822,
-   "obvious": 0.25441,
+   "long": -0.00987,
+   "due": 0.32734,
+   "hot": 0.24309,
+   "obvious": 0.25446,
    "tennis": 0.12
   },
   "segments": {
@@ -4320,12 +4322,12 @@
     "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 24,
+    "n": 25,
     "w": 4,
-    "l": 20,
+    "l": 21,
     "p": 0,
-    "risked": 49.5,
-    "pl": -14.95
+    "risked": 50.5,
+    "pl": -15.95
    },
    "Signal: too obvious": {
     "n": 22,
@@ -4344,20 +4346,20 @@
     "pl": 3.95
    },
    "Market: SPREAD": {
-    "n": 10,
+    "n": 11,
     "w": 2,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 19.0,
-    "pl": -3.65
+    "risked": 20.0,
+    "pl": -4.65
    },
    "Signal: he's hot": {
-    "n": 7,
+    "n": 8,
     "w": 1,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 14.5,
-    "pl": -6.2
+    "risked": 15.5,
+    "pl": -7.2
    },
    "Signal: they're due": {
     "n": 5,
@@ -4384,12 +4386,12 @@
     "pl": 34.4
    },
    "League: NBA": {
-    "n": 6,
+    "n": 7,
     "w": 1,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 12.5,
-    "pl": -4.2
+    "risked": 13.5,
+    "pl": -5.2
    },
    "Signal: record edge": {
     "n": 4,
@@ -4465,6 +4467,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.033 -> -0.017). Cold spot: Odds: dog (+200 to +399) (4-21, -15.9u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-11, +34.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "San Antonio Spurs -12.5",
+        "price": 270,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 93, New York Knicks 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0331,
+      "new": -0.0174,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0914,
+      "new": -0.1069,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "hot",
+      "name": "he's hot (winning streak)",
+      "old": 0.2482,
+      "new": 0.2431,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 1,
+      "l": 6,
+      "p": 0,
+      "pl": -5.2,
+      "before": 0.76,
+      "after": 0.722
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 2,
+      "l": 9,
+      "p": 0,
+      "pl": -4.65,
+      "before": 0.828,
+      "after": 0.793
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: he's hot",
+      "w": 1,
+      "l": 7,
+      "p": 0,
+      "pl": -7.2,
+      "before": 0.688,
+      "after": 0.658
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 4,
+      "l": 21,
+      "pl": -15.95
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 11,
+      "pl": 34.4
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Campfire notes: Graded 3: 1-2-0, -1.07u. Trusting line movement less now (weight +0.037 -> +0.002). Cold spot: Odds: dog (+200 to +399) (4-20, -14.9u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-11, +34.4u). Leaning in.",
@@ -7168,7 +7268,7 @@
     ]
    }
   ],
-  "graded": 51,
+  "graded": 52,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -7319,20 +7419,35 @@
      "obvious": 0.25441,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": 0.00166,
+     "rec": 0.06018,
+     "dog": -0.10688,
+     "home": -0.01743,
+     "over": -0.00206,
+     "long": -0.00987,
+     "due": 0.32734,
+     "hot": 0.24309,
+     "obvious": 0.25446,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-25T04:22:35.284773+00:00",
+ "updated": "2026-12-25T20:29:07.820915+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 10,
-  "losses": 42,
+  "losses": 43,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 5.18,
-  "risked": 82.5,
-  "roi": 0.0628,
-  "win_pct": 0.1923
+  "pending": 4,
+  "units": 4.18,
+  "risked": 83.5,
+  "roi": 0.0501,
+  "win_pct": 0.1887
  }
 }

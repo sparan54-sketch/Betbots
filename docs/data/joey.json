@@ -7290,6 +7290,511 @@
    "reasoning": "Got a call from the old neighborhood about this one. Stroud is on my short list today. The family takes the bigger number on him. The window at BetRivers says C.J. Stroud Over 239.5 passing yards +205: 32.8% on paper, 31.0% honest. 30.9% it comes through; the expected take is -5.9% per unit. I remember every player props play: 8-11-0, -14.0u, so the size is x0.53. Ciao.",
    "final": "C.J. Stroud: 114 passing yards",
    "graded_at": "2026-12-25T04:17:35.963898+00:00"
+  },
+  {
+   "event_id": "401909100",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-26T01:00Z",
+   "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Minnesota Timberwolves",
+   "pick": "Minnesota Timberwolves -6.5",
+   "line": -6.5,
+   "open_line": null,
+   "price": 115,
+   "open_price": null,
+   "implied": 0.4651,
+   "fair": 0.4892,
+   "prob": 0.5543,
+   "ev": 0.0823,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 2,
+    "rec": -0.11045267663458079,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.45
+   },
+   "forced": false,
+   "seg_mult": 0.823,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/2b7218aa25cf98318a40e6f2469a5c5d/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/2b7218aa25cf98318a40e6f2469a5c5d/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-25T04:23:07+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 67,
+    "money": 76,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-25T04:22:55+00:00",
+    "other": {
+     "tickets": 33,
+     "money": 24
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Minnesota Timberwolves -5.5",
+     "market": "SPREAD",
+     "side": "home",
+     "line": -5.5,
+     "price": -105,
+     "implied": 0.5122,
+     "fair": 0.4892,
+     "prob": 0.5543,
+     "ev": 0.0823,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nba/odds",
+     "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nba?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261225",
+     "read_at": "2026-12-25T04:22:55+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": 3.5,
+     "open_price": -102,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NBA",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: steam (line moved our way)"
+     ]
+    },
+    "why_original": "Pour yourself an espresso and pay attention. The line moved, and lines don't move by accident. Somebody knows something. The window at bet365 NJ says Minnesota Timberwolves -5.5 -105: 51.2% on paper, 48.9% honest. This thing opened +3.5 -102. Since then the market's moved 25.2% toward us. Records say Minnesota Timberwolves is overvalued by ~2.2%. The family's number: 55.4% to cash, +8.2% per unit in expectation. History lesson, steam (line moved our way) plays: 15-23-0 for -7.3u. That's why it's x0.82. The envelope's already sealed."
+   },
+   "id": "joey-2026-12-25-401909100-SPREAD-home",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:22:35.284773+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Pour yourself an espresso and pay attention. The line moved, and lines don't move by accident. Somebody knows something. The window at bet365 NJ says Minnesota Timberwolves -5.5 -105: 51.2% on paper, 48.9% honest. This thing opened +3.5 -102. Since then the market's moved 25.2% toward us. Records say Minnesota Timberwolves is overvalued by ~2.2%. The family's number: 55.4% to cash, +8.2% per unit in expectation. History lesson, steam (line moved our way) plays: 15-23-0 for -7.3u. That's why it's x0.82. The envelope's already sealed. I like the side, I don't like the price. So it's Minnesota Timberwolves -6.5 +115 at BetRivers, not Minnesota Timberwolves -5.5 -105."
+  },
+  {
+   "event_id": "401909099",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-25T22:00Z",
+   "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Los Angeles Lakers",
+   "pick": "Los Angeles Lakers -1.5",
+   "line": -1.5,
+   "open_line": null,
+   "price": 108,
+   "open_price": null,
+   "implied": 0.4808,
+   "fair": 0.4826,
+   "prob": 0.5323,
+   "ev": 0.0542,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -0.3272524398725224,
+    "rec": 0.6063151717898132,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -2.0
+   },
+   "forced": false,
+   "seg_mult": 1.0,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/dfd908bad3a3bfcae9e08bf128273b18/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/dfd908bad3a3bfcae9e08bf128273b18/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-25T04:23:08+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 73,
+    "money": 35,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-25T04:22:55+00:00",
+    "other": {
+     "tickets": 27,
+     "money": 65
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Los Angeles Lakers ML",
+     "market": "ML",
+     "side": "home",
+     "line": 0,
+     "price": -102,
+     "implied": 0.505,
+     "fair": 0.4826,
+     "prob": 0.5323,
+     "ev": 0.0542,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nba/odds",
+     "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nba?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261225",
+     "read_at": "2026-12-25T04:22:55+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": null,
+     "open_price": -120,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NBA",
+      "Market: ML",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Somebody get the door. We don't chase longshots. We collect. The number at bet365 NJ: Los Angeles Lakers ML -102, 50.5% implied, 48.3% fair. Started life at -120; 3.3% of movement away from this side since. The record don't lie: Los Angeles Lakers is undervalued by ~12.1%. My accountant says 53.2% to cash, EV +5.4% per unit. I remember every fav (-149 to -101) play: 32-30-0, +3.0u, so the size is x1.00. Sleep easy tonight."
+   },
+   "id": "joey-2026-12-25-401909099-SPREAD-home",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:22:35.284773+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Somebody get the door. We don't chase longshots. We collect. The number at bet365 NJ: Los Angeles Lakers ML -102, 50.5% implied, 48.3% fair. Started life at -120; 3.3% of movement away from this side since. The record don't lie: Los Angeles Lakers is undervalued by ~12.1%. My accountant says 53.2% to cash, EV +5.4% per unit. I remember every fav (-149 to -101) play: 32-30-0, +3.0u, so the size is x1.00. Sleep easy tonight. Alt spread: off Los Angeles Lakers ML -102 to Los Angeles Lakers -1.5 +108 at BetRivers, the safest alt line that still pays plus money."
+  },
+  {
+   "event_id": "401873141",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-25T18:00Z",
+   "matchup": "Green Bay Packers @ Chicago Bears",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Chicago Bears",
+   "pick": "Chicago Bears -4.5",
+   "line": -4.5,
+   "open_line": null,
+   "price": 112,
+   "open_price": null,
+   "implied": 0.4717,
+   "fair": 0.4783,
+   "prob": 0.5179,
+   "ev": 0.0357,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.44999999999999996,
+    "rec": 0.09540034878900117,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.15
+   },
+   "forced": false,
+   "seg_mult": 0.804,
+   "book": "FanDuel",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/2828c07018dfafbe96aba205809cc7ac/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/2828c07018dfafbe96aba205809cc7ac/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-25T04:23:08+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 61,
+    "money": 58,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-25T04:22:55+00:00",
+    "other": {
+     "tickets": 39,
+     "money": 42
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Chicago Bears -3.5",
+     "market": "SPREAD",
+     "side": "home",
+     "line": -3.5,
+     "price": 100,
+     "implied": 0.5,
+     "fair": 0.4783,
+     "prob": 0.5179,
+     "ev": 0.0357,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nfl/odds",
+     "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261225",
+     "read_at": "2026-12-25T04:22:55+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": -1.5,
+     "open_price": -105,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NFL",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: steam (line moved our way)"
+     ]
+    },
+    "why_original": "You didn't hear this from me. The line moved, and lines don't move by accident. Somebody knows something. bet365 NJ is pricin' Chicago Bears -3.5 at +100; that's 50.0% implied, 47.8% with the juice squeezed out. Opening number was -1.5 -105. The money's pushed it 4.5% toward our side. Bottom line: 51.8% to cash, EV +3.6% per unit. We been down this road: steam (line moved our way) plays are 15-23-0, -7.3u, so we size it x0.80. Fuggedaboutit."
+   },
+   "id": "joey-2026-12-25-401873141-SPREAD-home",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:22:35.284773+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "You didn't hear this from me. The line moved, and lines don't move by accident. Somebody knows something. bet365 NJ is pricin' Chicago Bears -3.5 at +100; that's 50.0% implied, 47.8% with the juice squeezed out. Opening number was -1.5 -105. The money's pushed it 4.5% toward our side. Bottom line: 51.8% to cash, EV +3.6% per unit. We been down this road: steam (line moved our way) plays are 15-23-0, -7.3u, so we size it x0.80. Fuggedaboutit. Same team, better number: Chicago Bears -4.5 +112 at FanDuel in place of Chicago Bears -3.5 +100."
+  },
+  {
+   "event_id": "401909098",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-25T19:30Z",
+   "matchup": "Miami Heat @ Boston Celtics",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Baylor Scheierman Over 5.5 rebounds",
+   "line": 5.5,
+   "open_line": null,
+   "price": 212,
+   "open_price": null,
+   "implied": 0.3205,
+   "fair": 0.3005,
+   "prob": 0.2989,
+   "ev": -0.0675,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.555,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+   "read_at": "2026-12-25T04:23:01+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Baylor Scheierman Over 3.5 rebounds",
+     "market": "PROP",
+     "side": "over",
+     "line": 3.5,
+     "price": -151,
+     "implied": 0.6016,
+     "fair": 0.564,
+     "prob": 0.5621,
+     "ev": -0.0657,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+     "read_at": "2026-12-25T04:23:01+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "big fav (-175 to -150)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA rebounds",
+      "Prop odds: big fav (-175 to -150)"
+     ]
+    },
+    "why_original": "My cousin Sal looked at this and nodded. Sal never nods. Top of my prop list today: Scheierman. Here's where the ladder starts. Look at DraftKings: Baylor Scheierman Over 3.5 rebounds -151. Implied 60.2%, true number 56.4%. Numbers guy says 56.2% to land and -6.6% a unit, and I pay him too much to argue. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Ciao.",
+    "rank": 1,
+    "stake_why": "alt props +25% ROI over 12 graded: 5u each"
+   },
+   "player": "Baylor Scheierman",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-25-401909098-PROP-over-alt-baylorscheierman",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:22:35.284773+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "The family's been watchin' this one. Scheierman is on my short list today. The family takes the bigger number on him. DraftKings is dealin' Baylor Scheierman Over 5.5 rebounds +212. Implied 32.0%; take the vig out and it's 30.0%. Run it through the family's math: 29.9% to cash, -6.8% per unit. The books on player props plays: 8-13-0, -24.0u (sizing x0.56). That's the family's word."
+  },
+  {
+   "event_id": "401909097",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-25T17:00Z",
+   "matchup": "San Antonio Spurs @ New York Knicks",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Stephon Castle Over 6.5 rebounds",
+   "line": 6.5,
+   "open_line": null,
+   "price": 212,
+   "open_price": null,
+   "implied": 0.3205,
+   "fair": 0.3,
+   "prob": 0.2984,
+   "ev": -0.0691,
+   "units": 5.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.555,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909097/competitions/401909097/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909097/competitions/401909097/odds/100/propBets",
+   "read_at": "2026-12-25T04:22:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Stephon Castle Over 4.5 rebounds",
+     "market": "PROP",
+     "side": "over",
+     "line": 4.5,
+     "price": -152,
+     "implied": 0.6032,
+     "fair": 0.5646,
+     "prob": 0.5627,
+     "ev": -0.0671,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909097/competitions/401909097/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909097/competitions/401909097/odds/100/propBets",
+     "read_at": "2026-12-25T04:22:59+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "big fav (-175 to -150)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA rebounds",
+      "Prop odds: big fav (-175 to -150)"
+     ]
+    },
+    "why_original": "Word came down from the top floor. Top of my prop list today: Castle. Here's where the ladder starts. DraftKings is hangin' Stephon Castle Over 4.5 rebounds at -152: 60.3% implied, 56.5% once you strip the juice. Way I figure it: 56.3% to cash, EV -6.7% a unit. The ledger on player props plays reads 8-13-0, -24.0u; sizing x0.56. We never had this conversation.",
+    "rank": 2,
+    "stake_why": "alt props +25% ROI over 12 graded: 5u each"
+   },
+   "player": "Stephon Castle",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-25-401909097-PROP-over-alt-stephoncastle",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:22:35.284773+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Capisce? Here's the play. Castle is on my short list today. The family takes the bigger number on him. DraftKings has Stephon Castle Over 6.5 rebounds +212 (32.0% implied, 30.0% no-vig). 29.8% it comes through; the expected take is -6.9% per unit. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Capisce."
   }
  ],
  "brain": {
@@ -11338,13 +11843,13 @@
    }
   ]
  },
- "updated": "2026-12-25T04:17:35.963898+00:00",
+ "updated": "2026-12-25T04:22:35.284773+00:00",
  "summary": {
   "wins": 15,
   "losses": 15,
   "pushes": 0,
   "voids": 0,
-  "pending": 0,
+  "pending": 5,
   "units": 26.83,
   "risked": 94.0,
   "roi": 0.2854,
@@ -12043,6 +12548,6 @@
     "original": -21.345
    }
   ],
-  "pending": 0
+  "pending": 2
  }
 }

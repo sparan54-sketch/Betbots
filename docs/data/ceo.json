@@ -7219,6 +7219,787 @@
    "reasoning": "Doors are locked. Coffee's on the way. From Monkey's card: bet365 NJ has Philadelphia Eagles +6.5 -108. Every bot ranked all 4 picks on the table with its own model after the debate: Kok #1, Joey #4, Chode #4, Gunnin' #4, Big Boys #4, Monkey #4, El Chapo #4. Only a handful of real picks on the table, so no vote was needed. After the debate 1 of 7 back it. Pushed for it: Kok. Hesitant: Joey, Gunnin', Big Boys. Opposed: Chode, Monkey, El Chapo. Not enough real picks on the table for a vote: it went straight on the card. Action items are on the card.",
    "final": "Houston Texans 17, Philadelphia Eagles 13",
    "graded_at": "2026-12-25T04:17:35.963898+00:00"
+  },
+  {
+   "event_id": "401909097",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-25T17:00Z",
+   "matchup": "San Antonio Spurs @ New York Knicks",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "San Antonio Spurs",
+   "pick": "San Antonio Spurs -5.5",
+   "line": -5.5,
+   "open_line": 1.5,
+   "price": -107,
+   "open_price": -110,
+   "implied": 0.5169,
+   "fair": 0.4935,
+   "prob": 0.5679,
+   "ev": 0.0987,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.96,
+    "rec": 0.10384610798519278,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 1.25
+   },
+   "forced": false,
+   "seg_mult": 0.394,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nba?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261225",
+   "read_at": "2026-12-25T04:22:55+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 57,
+    "money": 82,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-25T04:22:55+00:00",
+    "other": {
+     "tickets": 43,
+     "money": 18
+    }
+   },
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-25-1-401909097-SPREAD-away",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:23:08.289167+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 7,
+    "votes": {
+     "joey": 1,
+     "kok": 16,
+     "chode": 1,
+     "gunnin": 2,
+     "bigboys": 1,
+     "monkey": 5,
+     "cartel": 1
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 18,
+    "total": 27,
+    "agree": 5,
+    "seats": 7,
+    "table_kelly": 0.0232,
+    "debate": {
+     "joey": {
+      "rank": 1,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.5668,
+      "ev": 0.0966,
+      "opening": 0.5585,
+      "backs": true,
+      "why": "opened at 55.9%, came up to 56.7% after hearing the table vs the market's 51.7%, EV +9.7%; likes the line movement; his steam (line moved our way) bets are 15-23, -7.3u"
+     },
+     "kok": {
+      "rank": 16,
+      "of": 18,
+      "stance": "opposed",
+      "prob": 0.4306,
+      "ev": -0.1671,
+      "opening": 0.4205,
+      "backs": false,
+      "why": "opened at 42.0%, came up to 43.1% after hearing the table vs the market's 51.7%, EV -16.7%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 11-14, -4.6u"
+     },
+     "chode": {
+      "rank": 1,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.5737,
+      "ev": 0.1098,
+      "opening": 0.5679,
+      "backs": true,
+      "why": "opened at 56.8%, came up to 57.4% after hearing the table vs the market's 51.7%, EV +11.0%; likes the line movement; his SPREAD bets are 11-24, -21.4u"
+     },
+     "gunnin": {
+      "rank": 2,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.5081,
+      "ev": -0.0171,
+      "opening": 0.504,
+      "backs": false,
+      "why": "opened at 50.4%, came up to 50.8% after hearing the table vs the market's 51.7%, EV -1.7%; likes home court/ice; his NBA bets are 1-5, -4.2u"
+     },
+     "bigboys": {
+      "rank": 1,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.5285,
+      "ev": 0.0224,
+      "opening": 0.5078,
+      "backs": true,
+      "why": "opened at 50.8%, came up to 52.8% after hearing the table vs the market's 51.7%, EV +2.2%; likes the line movement; his fav (-149 to -101) bets are 4-6, -3.4u; talked around by Joey"
+     },
+     "monkey": {
+      "rank": 5,
+      "of": 18,
+      "stance": "on board",
+      "prob": 0.5266,
+      "ev": 0.0187,
+      "opening": 0.5137,
+      "backs": true,
+      "why": "opened at 51.4%, came up to 52.7% after hearing the table vs the market's 51.7%, EV +1.9%; likes home court/ice; his fav (-149 to -101) bets are 16-10, +7.7u; talked around by Joey"
+     },
+     "cartel": {
+      "rank": 1,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.5627,
+      "ev": 0.0886,
+      "opening": 0.5679,
+      "backs": true,
+      "why": "opened at 56.8%, came down to 56.3% after hearing the table vs the market's 51.7%, EV +8.9%; likes the line movement; right in his wheelhouse; his fav (-149 to -101) bets are 3-4, -6.1u; it's his own pick"
+     }
+    },
+    "cut_votes": {},
+    "cut_log": []
+   },
+   "reasoning": "Whiteboard's clean. Let's fill it. From El Chapo's card: bet365 NJ has San Antonio Spurs -5.5 -107. Every bot ranked all 18 picks on the table with its own model after the debate: Joey #1, Chode #1, Big Boys #1, El Chapo #1, Gunnin' #2, Monkey #5, Kok #16. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 7 back it. Pushed for it: Joey, Chode, Big Boys, El Chapo. On board: Monkey. Hesitant: Gunnin'. Opposed: Kok. Nobody voted to cut it in any of the 7 rounds. Action items are on the card."
+  },
+  {
+   "event_id": "401909099",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-25T22:00Z",
+   "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Philadelphia 76ers",
+   "pick": "Philadelphia 76ers -1.5",
+   "line": -1.5,
+   "open_line": 1.5,
+   "price": -106,
+   "open_price": -110,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5583,
+   "ev": 0.0849,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8400000000000001,
+    "rec": -0.36378910307388845,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.55
+   },
+   "forced": false,
+   "seg_mult": 0.394,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nba?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261225",
+   "read_at": "2026-12-25T04:22:55+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 55,
+    "money": 66,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-25T04:22:55+00:00",
+    "other": {
+     "tickets": 45,
+     "money": 34
+    }
+   },
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-25-2-401909099-SPREAD-away",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:23:08.289167+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 7,
+    "votes": {
+     "joey": 10,
+     "kok": 14,
+     "chode": 5,
+     "gunnin": 5,
+     "bigboys": 5,
+     "monkey": 3,
+     "cartel": 3
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 18,
+    "total": 45,
+    "agree": 3,
+    "seats": 7,
+    "table_kelly": -0.0061,
+    "debate": {
+     "joey": {
+      "rank": 10,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.4974,
+      "ev": -0.0333,
+      "opening": 0.4837,
+      "backs": false,
+      "why": "opened at 48.4%, came up to 49.7% after hearing the table vs the market's 51.5%, EV -3.3%; likes the line movement; his steam (line moved our way) bets are 15-23, -7.3u"
+     },
+     "kok": {
+      "rank": 14,
+      "of": 18,
+      "stance": "opposed",
+      "prob": 0.44,
+      "ev": -0.1448,
+      "opening": 0.4233,
+      "backs": false,
+      "why": "opened at 42.3%, came up to 44.0% after hearing the table vs the market's 51.5%, EV -14.5%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 11-14, -4.6u"
+     },
+     "chode": {
+      "rank": 5,
+      "of": 18,
+      "stance": "on board",
+      "prob": 0.5498,
+      "ev": 0.0685,
+      "opening": 0.5528,
+      "backs": true,
+      "why": "opened at 55.3%, came down to 55.0% after hearing the table vs the market's 51.5%, EV +6.9%; likes the line movement; his SPREAD bets are 11-24, -21.4u"
+     },
+     "gunnin": {
+      "rank": 5,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.502,
+      "ev": -0.0245,
+      "opening": 0.4944,
+      "backs": false,
+      "why": "opened at 49.4%, came up to 50.2% after hearing the table vs the market's 51.5%, EV -2.5%; likes home court/ice; his NBA bets are 1-5, -4.2u"
+     },
+     "bigboys": {
+      "rank": 5,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.5082,
+      "ev": -0.0124,
+      "opening": 0.4932,
+      "backs": false,
+      "why": "opened at 49.3%, came up to 50.8% after hearing the table vs the market's 51.5%, EV -1.2%; marks it down for the records; his fav (-149 to -101) bets are 4-6, -3.4u"
+     },
+     "monkey": {
+      "rank": 3,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.5266,
+      "ev": 0.0234,
+      "opening": 0.5301,
+      "backs": true,
+      "why": "opened at 53.0%, came down to 52.7% after hearing the table vs the market's 51.5%, EV +2.3%; likes home court/ice; his fav (-149 to -101) bets are 16-10, +7.7u"
+     },
+     "cartel": {
+      "rank": 3,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.5571,
+      "ev": 0.0827,
+      "opening": 0.5583,
+      "backs": true,
+      "why": "opened at 55.8%, came down to 55.7% after hearing the table vs the market's 51.5%, EV +8.3%; likes the line movement; right in his wheelhouse; his fav (-149 to -101) bets are 3-4, -6.1u; it's his own pick"
+     }
+    },
+    "cut_votes": {
+     "joey": 2,
+     "chode": 1
+    },
+    "cut_log": [
+     [
+      6,
+      "joey"
+     ],
+     [
+      7,
+      "joey"
+     ],
+     [
+      7,
+      "chode"
+     ]
+    ]
+   },
+   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Philadelphia 76ers -1.5 -106. Every bot ranked all 18 picks on the table with its own model after the debate: Monkey #3, El Chapo #3, Chode #5, Gunnin' #5, Big Boys #5, Joey #10, Kok #14. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Monkey, El Chapo. On board: Chode. Hesitant: Joey, Gunnin', Big Boys. Opposed: Kok. Votes to cut it: Joey (rounds 6, 7); Chode (round 7). Never enough to knock it off in 7 rounds. Great alignment today."
+  },
+  {
+   "event_id": "401873143",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-26T01:15Z",
+   "matchup": "Los Angeles Rams @ Seattle Seahawks",
+   "market": "TOTAL",
+   "side": "under",
+   "team": null,
+   "pick": "Under 38.5",
+   "line": 38.5,
+   "open_line": 47.5,
+   "price": -102,
+   "open_price": -110,
+   "implied": 0.505,
+   "fair": 0.4826,
+   "prob": 0.5556,
+   "ev": 0.1002,
+   "signal": "sharp money",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.35,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "sharp": 1.0
+   },
+   "forced": false,
+   "seg_mult": 0.487,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?period=game&bookIds=15,30,68,69,71,75,79,2988,4455&date=20261225",
+   "read_at": "2026-12-25T04:22:55+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "football",
+   "public": {
+    "tickets": 17,
+    "money": 22,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-25T04:22:55+00:00",
+    "other": {
+     "tickets": 83,
+     "money": 78
+    }
+   },
+   "segments": [
+    "League: NFL",
+    "Market: TOTAL",
+    "Odds: fav (-149 to -101)",
+    "Signal: sharp money"
+   ],
+   "id": "ceo-2026-12-25-3-401873143-TOTAL-under",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:23:08.289167+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 7,
+    "votes": {
+     "joey": 4,
+     "kok": 18,
+     "chode": 3,
+     "gunnin": 9,
+     "bigboys": 14,
+     "monkey": 11,
+     "cartel": 4
+    },
+    "backers": [
+     "chode"
+    ],
+    "pool": 18,
+    "total": 63,
+    "agree": 3,
+    "seats": 7,
+    "table_kelly": -0.0118,
+    "debate": {
+     "joey": {
+      "rank": 4,
+      "of": 18,
+      "stance": "on board",
+      "prob": 0.5393,
+      "ev": 0.0681,
+      "opening": 0.5376,
+      "backs": true,
+      "why": "opened at 53.8%, came up to 53.9% after hearing the table vs the market's 50.5%, EV +6.8%; likes the line movement; his steam (line moved our way) bets are 15-23, -7.3u"
+     },
+     "kok": {
+      "rank": 18,
+      "of": 18,
+      "stance": "opposed",
+      "prob": 0.4112,
+      "ev": -0.1858,
+      "opening": 0.4132,
+      "backs": false,
+      "why": "opened at 41.3%, came down to 41.1% after hearing the table vs the market's 50.5%, EV -18.6%; marks it down for the line movement; not his kind of bet; his NFL bets are 1-5, -6.5u"
+     },
+     "chode": {
+      "rank": 3,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.557,
+      "ev": 0.1032,
+      "opening": 0.5556,
+      "backs": true,
+      "why": "opened at 55.6%, came up to 55.7% after hearing the table vs the market's 50.5%, EV +10.3%; likes the line movement; his fav (-149 to -101) bets are 21-26, -11.7u; it's his own pick"
+     },
+     "gunnin": {
+      "rank": 9,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.4841,
+      "ev": -0.0413,
+      "opening": 0.4837,
+      "backs": false,
+      "why": "48.4% to hit vs the market's 50.5%, EV -4.1%; his NFL bets are 1-4, -5.6u"
+     },
+     "bigboys": {
+      "rank": 14,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.4812,
+      "ev": -0.0471,
+      "opening": 0.4395,
+      "backs": false,
+      "why": "opened at 44.0%, came up to 48.1% after hearing the table vs the market's 50.5%, EV -4.7%; marks it down for the over; his fav (-149 to -101) bets are 4-6, -3.4u"
+     },
+     "monkey": {
+      "rank": 11,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.4795,
+      "ev": -0.0504,
+      "opening": 0.4598,
+      "backs": false,
+      "why": "opened at 46.0%, came up to 47.9% after hearing the table vs the market's 50.5%, EV -5.0%; marks it down for the line movement; his NFL bets are 5-1, +9.1u"
+     },
+     "cartel": {
+      "rank": 4,
+      "of": 18,
+      "stance": "on board",
+      "prob": 0.5415,
+      "ev": 0.0724,
+      "opening": 0.5555,
+      "backs": true,
+      "why": "opened at 55.5%, came down to 54.1% after hearing the table vs the market's 50.5%, EV +7.2%; likes the line movement; not his kind of bet; his fav (-149 to -101) bets are 3-4, -6.1u"
+     }
+    },
+    "cut_votes": {
+     "kok": 7,
+     "bigboys": 5
+    },
+    "cut_log": [
+     [
+      1,
+      "kok"
+     ],
+     [
+      2,
+      "kok"
+     ],
+     [
+      3,
+      "kok"
+     ],
+     [
+      3,
+      "bigboys"
+     ],
+     [
+      4,
+      "kok"
+     ],
+     [
+      4,
+      "bigboys"
+     ],
+     [
+      5,
+      "kok"
+     ],
+     [
+      5,
+      "bigboys"
+     ],
+     [
+      6,
+      "kok"
+     ],
+     [
+      6,
+      "bigboys"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      7,
+      "bigboys"
+     ]
+    ]
+   },
+   "reasoning": "I have a hard stop, so let's be efficient. From Chode's card: bet365 NJ has Under 38.5 -102. Every bot ranked all 18 picks on the table with its own model after the debate: Chode #3, Joey #4, El Chapo #4, Gunnin' #9, Monkey #11, Big Boys #14, Kok #18. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Chode. On board: Joey, El Chapo. Hesitant: Gunnin', Big Boys, Monkey. Opposed: Kok. Votes to cut it: Kok (rounds 1, 2, 3, 4, 5, 6, 7); Big Boys (rounds 3, 4, 5, 6, 7). Never enough to knock it off in 7 rounds. Same time tomorrow."
+  },
+  {
+   "event_id": "401909098",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-25T19:30Z",
+   "matchup": "Miami Heat @ Boston Celtics",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Baylor Scheierman Over 5.5 rebounds",
+   "line": 5.5,
+   "open_line": null,
+   "price": 212,
+   "open_price": null,
+   "implied": 0.3205,
+   "fair": 0.3005,
+   "prob": 0.2989,
+   "ev": -0.0675,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.555,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+   "read_at": "2026-12-25T04:23:01+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Baylor Scheierman Over 3.5 rebounds",
+     "market": "PROP",
+     "side": "over",
+     "line": 3.5,
+     "price": -151,
+     "implied": 0.6016,
+     "fair": 0.564,
+     "prob": 0.5621,
+     "ev": -0.0657,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401909098/competitions/401909098/odds/100/propBets",
+     "read_at": "2026-12-25T04:23:01+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "big fav (-175 to -150)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA rebounds",
+      "Prop odds: big fav (-175 to -150)"
+     ]
+    },
+    "why_original": "My cousin Sal looked at this and nodded. Sal never nods. Top of my prop list today: Scheierman. Here's where the ladder starts. Look at DraftKings: Baylor Scheierman Over 3.5 rebounds -151. Implied 60.2%, true number 56.4%. Numbers guy says 56.2% to land and -6.6% a unit, and I pay him too much to argue. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Ciao.",
+    "rank": 1,
+    "stake_why": "alt props +25% ROI over 12 graded: 5u each"
+   },
+   "player": "Baylor Scheierman",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "prop_of_day": false,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "id": "ceo-2026-12-25-4-401909098-PROP-over",
+   "date": "2026-12-25",
+   "made_at": "2026-12-25T04:23:08.289167+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 7,
+    "votes": {
+     "joey": 8,
+     "kok": 7,
+     "chode": 10,
+     "gunnin": 3,
+     "bigboys": 2,
+     "monkey": 8,
+     "cartel": 10
+    },
+    "backers": [
+     "joey"
+    ],
+    "pool": 18,
+    "total": 48,
+    "agree": 1,
+    "seats": 7,
+    "table_kelly": -0.015,
+    "debate": {
+     "joey": {
+      "rank": 8,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.2988,
+      "ev": -0.0678,
+      "opening": 0.2989,
+      "backs": false,
+      "why": "29.9% to hit vs the market's 32.0%, EV -6.8%; not his kind of bet; his player props bets are 8-13, -24.0u; it's his own pick"
+     },
+     "kok": {
+      "rank": 7,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.3203,
+      "ev": -0.0008,
+      "opening": 0.3234,
+      "backs": false,
+      "why": "opened at 32.3%, came down to 32.0% after hearing the table vs the market's 32.0%, EV -0.1%; likes the over; right in his wheelhouse; talked around by El Chapo"
+     },
+     "chode": {
+      "rank": 10,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.3188,
+      "ev": -0.0053,
+      "opening": 0.3301,
+      "backs": false,
+      "why": "opened at 33.0%, came down to 31.9% after hearing the table vs the market's 32.0%, EV -0.5%; likes the over; talked around by El Chapo"
+     },
+     "gunnin": {
+      "rank": 3,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.3042,
+      "ev": -0.051,
+      "opening": 0.3001,
+      "backs": false,
+      "why": "opened at 30.0%, came up to 30.4% after hearing the table vs the market's 32.0%, EV -5.1%"
+     },
+     "bigboys": {
+      "rank": 2,
+      "of": 18,
+      "stance": "pushed for it",
+      "prob": 0.3221,
+      "ev": 0.0051,
+      "opening": 0.3409,
+      "backs": true,
+      "why": "opened at 34.1%, came down to 32.2% after hearing the table vs the market's 32.0%, EV +0.5%; likes the over"
+     },
+     "monkey": {
+      "rank": 8,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.3047,
+      "ev": -0.0493,
+      "opening": 0.3005,
+      "backs": false,
+      "why": "opened at 30.0%, came up to 30.5% after hearing the table vs the market's 32.0%, EV -4.9%"
+     },
+     "cartel": {
+      "rank": 10,
+      "of": 18,
+      "stance": "hesitant",
+      "prob": 0.3035,
+      "ev": -0.053,
+      "opening": 0.3003,
+      "backs": false,
+      "why": "opened at 30.0%, came up to 30.3% after hearing the table vs the market's 32.0%, EV -5.3%; right in his wheelhouse"
+     }
+    },
+    "cut_votes": {
+     "chode": 3,
+     "cartel": 2
+    },
+    "cut_log": [
+     [
+      5,
+      "chode"
+     ],
+     [
+      6,
+      "chode"
+     ],
+     [
+      6,
+      "cartel"
+     ],
+     [
+      7,
+      "chode"
+     ],
+     [
+      7,
+      "cartel"
+     ]
+    ]
+   },
+   "reasoning": "Quarterly targets don't hit themselves. From Joey's card: DraftKings has Baylor Scheierman Over 5.5 rebounds +212. Every bot ranked all 18 picks on the table with its own model after the debate: Big Boys #2, Gunnin' #3, Kok #7, Joey #8, Monkey #8, Chode #10, El Chapo #10. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 1 of 7 back it. Pushed for it: Big Boys. Hesitant: Joey, Kok, Chode, Gunnin', Monkey, El Chapo. Votes to cut it: Chode (rounds 5, 6, 7); El Chapo (rounds 6, 7). Never enough to knock it off in 7 rounds. Last four standing."
   }
  ],
  "brain": {
@@ -18732,16 +19513,1098 @@
      "cut_votes": 0
     }
    ]
+  },
+  "2026-12-25": {
+   "format": "debate",
+   "rounds": 7,
+   "pool": 18,
+   "voters": [
+    "joey",
+    "kok",
+    "chode",
+    "gunnin",
+    "bigboys",
+    "monkey",
+    "cartel"
+   ],
+   "favorites": {
+    "joey": "Minnesota Timberwolves -5.5",
+    "kok": "Oklahoma City Thunder +5.5",
+    "chode": "San Antonio Spurs -5.5",
+    "gunnin": "Boston Celtics -14.5",
+    "bigboys": "Baylor Scheierman Over 5.5 rebounds",
+    "monkey": "Oklahoma City Thunder +5.5",
+    "cartel": "San Antonio Spurs -5.5"
+   },
+   "cuts": [
+    {
+     "round": 1,
+     "left": 18,
+     "out": [
+      {
+       "pick": "Oklahoma City Thunder +5.5",
+       "price": -115,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Los Angeles Lakers +1.5",
+       "price": -114,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 4,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 2,
+     "left": 16,
+     "out": [
+      {
+       "pick": "Green Bay Packers +3.5",
+       "price": -120,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Los Angeles Lakers -1.5",
+       "price": 108,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "chode",
+        "gunnin"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 3,
+     "left": 14,
+     "out": [
+      {
+       "pick": "Buffalo Bills -3.5",
+       "price": 108,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 2,
+       "by": [
+        "chode",
+        "gunnin"
+       ]
+      },
+      {
+       "pick": "Los Angeles Rams +3.5",
+       "price": -108,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 2,
+       "by": [
+        "chode",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 4,
+     "left": 12,
+     "out": [
+      {
+       "pick": "Boston Celtics -14.5",
+       "price": 275,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "chode",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Under 226.5",
+       "price": -108,
+       "backers": [
+        "cartel"
+       ],
+       "votes": 2,
+       "by": [
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 5,
+     "left": 10,
+     "out": [
+      {
+       "pick": "Golden State Warriors ML",
+       "price": 162,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "bigboys",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Stephon Castle Over 6.5 rebounds",
+       "price": 212,
+       "backers": [
+        "joey"
+       ],
+       "votes": 2,
+       "by": [
+        "chode",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 6,
+     "left": 8,
+     "out": [
+      {
+       "pick": "Chicago Bears -4.5",
+       "price": 112,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "chode",
+        "gunnin",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Denver Nuggets -4.5",
+       "price": -111,
+       "backers": [
+        "cartel"
+       ],
+       "votes": 2,
+       "by": [
+        "joey",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 7,
+     "left": 6,
+     "out": [
+      {
+       "pick": "Minnesota Timberwolves -6.5",
+       "price": 115,
+       "backers": [
+        "joey"
+       ],
+       "votes": 4,
+       "by": [
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Minnesota Timberwolves -5.5",
+       "price": -105,
+       "backers": [
+        "chode",
+        "cartel"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "kok",
+        "gunnin",
+        "monkey"
+       ]
+      }
+     ]
+    }
+   ],
+   "chairman": [],
+   "changed": [
+    {
+     "bot": "kok",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "from": 0.3234,
+     "to": 0.3203,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Stephon Castle Over 6.5 rebounds",
+     "from": 0.3229,
+     "to": 0.3204,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Los Angeles Rams +3.5",
+     "from": 0.5146,
+     "to": 0.5196,
+     "now": "backs it",
+     "by": "chode",
+     "how": "spite"
+    },
+    {
+     "bot": "chode",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "from": 0.3301,
+     "to": 0.3188,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Stephon Castle Over 6.5 rebounds",
+     "from": 0.3296,
+     "to": 0.316,
+     "now": "dropped it",
+     "by": "cartel",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "San Antonio Spurs -5.5",
+     "from": 0.5078,
+     "to": 0.5285,
+     "now": "backs it",
+     "by": "joey",
+     "how": "convinced"
+    },
+    {
+     "bot": "monkey",
+     "pick": "San Antonio Spurs -5.5",
+     "from": 0.5137,
+     "to": 0.5266,
+     "now": "backs it",
+     "by": "joey",
+     "how": "convinced"
+    }
+   ],
+   "pitches": [
+    {
+     "bot": "joey",
+     "pick": "Minnesota Timberwolves -5.5",
+     "price": -105,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "joey",
+      "kok",
+      "gunnin",
+      "monkey"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 17,
+     "cut_why": "opened at 42.1%, came up to 42.4% after hearing the table vs the market's 51.2%, EV -17.3%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 11-14, -4.6u"
+    },
+    {
+     "bot": "joey",
+     "pick": "San Antonio Spurs -5.5",
+     "price": -107,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "joey",
+     "pick": "Minnesota Timberwolves -6.5",
+     "price": 115,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "gunnin",
+      "bigboys",
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 16,
+     "cut_why": "opened at 38.4%, came up to 41.6% after hearing the table vs the market's 46.5%, EV -10.5%; marks it down for home court/ice"
+    },
+    {
+     "bot": "kok",
+     "pick": "Oklahoma City Thunder +5.5",
+     "price": -115,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 1,
+     "cut_by": [
+      "joey",
+      "chode",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 43.6%, came up to 44.7% after hearing the table vs the market's 53.5%, EV -16.4%; marks it down for the line movement; his SPREAD bets are 11-24, -21.4u"
+    },
+    {
+     "bot": "kok",
+     "pick": "Los Angeles Lakers +1.5",
+     "price": -114,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 1,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 44.2%, came up to 45.6% after hearing the table vs the market's 53.3%, EV -14.4%; marks it down for the line movement; right in his wheelhouse; his fav (-149 to -101) bets are 3-4, -6.1u"
+    },
+    {
+     "bot": "kok",
+     "pick": "Los Angeles Lakers -1.5",
+     "price": 108,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "chode",
+      "gunnin"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 16,
+     "cut_why": "opened at 38.7%, came up to 41.6% after hearing the table vs the market's 48.1%, EV -13.5%; marks it down for the sharp money; his SPREAD bets are 11-24, -21.4u"
+    },
+    {
+     "bot": "chode",
+     "pick": "San Antonio Spurs -5.5",
+     "price": -107,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "chode",
+     "pick": "Minnesota Timberwolves -5.5",
+     "price": -105,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "joey",
+      "kok",
+      "gunnin",
+      "monkey"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 17,
+     "cut_why": "opened at 42.1%, came up to 42.4% after hearing the table vs the market's 51.2%, EV -17.3%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 11-14, -4.6u"
+    },
+    {
+     "bot": "chode",
+     "pick": "Under 38.5",
+     "price": -102,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Boston Celtics -14.5",
+     "price": 275,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "joey",
+      "chode",
+      "cartel"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 14,
+     "cut_why": "opened at 22.1%, came down to 21.5% after hearing the table vs the market's 26.7%, EV -19.2%; marks it down for the underdog price; not his kind of bet; his NBA bets are 5-5, -1.4u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Los Angeles Rams +3.5",
+     "price": -108,
+     "rank": 7,
+     "made_it": false,
+     "cut_round": 3,
+     "cut_by": [
+      "chode",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 15,
+     "cut_why": "opened at 45.5%, came up to 47.1% after hearing the table vs the market's 51.9%, EV -9.3%; marks it down for the line movement; not his kind of bet; his fav (-149 to -101) bets are 3-4, -6.1u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "San Antonio Spurs -5.5",
+     "price": -107,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "price": 212,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Stephon Castle Over 6.5 rebounds",
+     "price": 212,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "chode",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 11,
+     "cut_why": "opened at 30.0%, came up to 30.3% after hearing the table vs the market's 32.0%, EV -5.4%; right in his wheelhouse"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "San Antonio Spurs -5.5",
+     "price": -107,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "monkey",
+     "pick": "Oklahoma City Thunder +5.5",
+     "price": -115,
+     "rank": 7,
+     "made_it": false,
+     "cut_round": 1,
+     "cut_by": [
+      "joey",
+      "chode",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 43.6%, came up to 44.7% after hearing the table vs the market's 53.5%, EV -16.4%; marks it down for the line movement; his SPREAD bets are 11-24, -21.4u"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Los Angeles Rams +3.5",
+     "price": -108,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 3,
+     "cut_by": [
+      "chode",
+      "cartel"
+     ],
+     "cut_worst": "cartel",
+     "cut_worst_rank": 15,
+     "cut_why": "opened at 45.5%, came up to 47.1% after hearing the table vs the market's 51.9%, EV -9.3%; marks it down for the line movement; not his kind of bet; his fav (-149 to -101) bets are 3-4, -6.1u"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Green Bay Packers +3.5",
+     "price": -120,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "joey",
+      "chode",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 15,
+     "cut_why": "opened at 47.6%, came up to 49.4% after hearing the table vs the market's 54.5%, EV -9.4%; marks it down for the line movement; his SPREAD bets are 11-24, -21.4u"
+    },
+    {
+     "bot": "cartel",
+     "pick": "San Antonio Spurs -5.5",
+     "price": -107,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "cartel",
+     "pick": "Minnesota Timberwolves -5.5",
+     "price": -105,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "joey",
+      "kok",
+      "gunnin",
+      "monkey"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 17,
+     "cut_why": "opened at 42.1%, came up to 42.4% after hearing the table vs the market's 51.2%, EV -17.3%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 11-14, -4.6u"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Under 38.5",
+     "price": -102,
+     "rank": 4,
+     "made_it": true
+    }
+   ],
+   "floor": [
+    {
+     "round": 0,
+     "bot": "ceo",
+     "kind": "open",
+     "line": "Doors are locked. 18 picks in the middle. Convince each other."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Minnesota Timberwolves -5.5",
+     "line": "Minnesota Timberwolves -5.5. 55% by my count. That's not a bet, that's a collection."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Oklahoma City Thunder +5.5",
+     "line": "Sweetie, Oklahoma City Thunder +5.5 is the tea. 58%. Write it down."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": null,
+     "kind": "pitch",
+     "pick": "San Antonio Spurs -5.5",
+     "line": "*cracks a beer* San Antonio Spurs -5.5, -107. Sharps are on it. 57%. Done."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Boston Celtics -14.5",
+     "line": "Pull up a r-rocker. Boston Celtics -14.5, +275. 28%. The long way home pays the b-best."
+    },
+    {
+     "round": 0,
+     "bot": "bigboys",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "line": "Baylor Scheierman Over 5.5 rebounds. 34%. Big bodies, big bets."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Oklahoma City Thunder +5.5",
+     "line": "Swept the floor, ran the numbers. Oklahoma City Thunder +5.5, 57%. Over."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": null,
+     "kind": "pitch",
+     "pick": "San Antonio Spurs -5.5",
+     "line": "San Antonio Spurs -5.5 en -107. 57% de probabilidad. En esta mesa eso se llama dinero."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "clash",
+     "pick": "Oklahoma City Thunder +5.5",
+     "line": "Kok likes Oklahoma City Thunder +5.5. That's all I need to know. Fade."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "retort",
+     "pick": null,
+     "line": "Chode, sweetie, nobody asked."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "clash",
+     "pick": "Oklahoma City Thunder +5.5",
+     "line": "Kok, I ran this table before you had a phone. Oklahoma City Thunder +5.5? Fuggedaboutit."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "joey",
+     "kind": "retort",
+     "pick": null,
+     "line": "Joey, I'm sorry, was that a take or a cry for help?"
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Minnesota Timberwolves -5.5",
+     "line": "Joey, you'd bet a f-favorite at a f-funeral. Minnesota Timberwolves -5.5 ain't worth the powder."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "retort",
+     "pick": null,
+     "line": "Talk to me when you've collected somethin', Gunnin'."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "monkey",
+     "kind": "clash",
+     "pick": "Oklahoma City Thunder +5.5",
+     "line": "Monkey, Oklahoma City Thunder +5.5 pays like a church raffle. I d-don't play for pennies."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "retort",
+     "pick": null,
+     "line": "Noted, Gunnin'. It's going in the incident report."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "clash",
+     "pick": "Denver Nuggets -4.5",
+     "line": "El Chapo, I ran this table before you had a phone. Denver Nuggets -4.5? Fuggedaboutit."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "retort",
+     "pick": null,
+     "line": "Joey, eso d\u00edselo a alguien que no sepa contar."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "line": "El Chapo ruined Baylor Scheierman Over 5.5 rebounds for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Stephon Castle Over 6.5 rebounds",
+     "line": "Fine, El Chapo, Stephon Castle Over 6.5 rebounds is giving nothing. Dropped."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "spite_in",
+     "pick": "Los Angeles Rams +3.5",
+     "line": "Chode hates Los Angeles Rams +3.5? Then it's mine now, sweetie."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "line": "Yeah, El Chapo, Baylor Scheierman Over 5.5 rebounds ain't it. I'm out."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Stephon Castle Over 6.5 rebounds",
+     "line": "*sigh* El Chapo's right. Drop Stephon Castle Over 6.5 rebounds."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "joey",
+     "kind": "convinced",
+     "pick": "San Antonio Spurs -5.5",
+     "line": "Joey pushed me out of the ring on San Antonio Spurs -5.5. Good bout. I'm in."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "joey",
+     "kind": "convinced",
+     "pick": "San Antonio Spurs -5.5",
+     "line": "Copy, Joey. San Antonio Spurs -5.5 checks out. Amending my report."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": null,
+     "kind": "dig",
+     "pick": "Minnesota Timberwolves -6.5",
+     "line": "You can all look at me like that. Minnesota Timberwolves -6.5 stays."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": null,
+     "kind": "dig",
+     "pick": "Minnesota Timberwolves -5.5",
+     "line": "Minnesota Timberwolves -5.5 stays. Wake me when you've all come around."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "dig",
+     "pick": "Boston Celtics -14.5",
+     "line": "I ain't m-movin' off Boston Celtics -14.5. That's the cowboy way."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": null,
+     "kind": "dig",
+     "pick": "Los Angeles Rams +3.5",
+     "line": "Los Angeles Rams +3.5 stays. I've got the badge."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": null,
+     "kind": "dig",
+     "pick": "Philadelphia 76ers -1.5",
+     "line": "Philadelphia 76ers -1.5 va en mi quiniela y de ah\u00ed no se mueve."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Oklahoma City Thunder +5.5",
+     "line": "Gunnin', that's going in the report. My Oklahoma City Thunder +5.5."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Los Angeles Lakers +1.5",
+     "line": "Gunnin' towed my Los Angeles Lakers +1.5. I'm writing you up."
+    },
+    {
+     "round": 2,
+     "bot": "kok",
+     "to": "joey",
+     "kind": "spite_in",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "line": "Joey hates Baylor Scheierman Over 5.5 rebounds? Then it's mine now, sweetie."
+    },
+    {
+     "round": 2,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Los Angeles Rams +3.5",
+     "line": "El Chapo ruined Los Angeles Rams +3.5 for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 2,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Green Bay Packers +3.5",
+     "line": "Gunnin' towed my Green Bay Packers +3.5. I'm writing you up."
+    },
+    {
+     "round": 2,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Los Angeles Lakers -1.5",
+     "line": "You cut my Los Angeles Lakers -1.5, Gunnin'? I'll remember this."
+    },
+    {
+     "round": 3,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "spite_in",
+     "pick": "Los Angeles Rams +3.5",
+     "line": "Chode hates Los Angeles Rams +3.5? Then it's mine now, sweetie."
+    },
+    {
+     "round": 3,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "grudge",
+     "pick": "Boston Celtics -14.5",
+     "line": "Boston Celtics -14.5? That's Gunnin's. Gone. Nothin' personal."
+    },
+    {
+     "round": 3,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Buffalo Bills -3.5",
+     "line": "Gunnin', that's going in the report. My Buffalo Bills -3.5."
+    },
+    {
+     "round": 3,
+     "bot": "monkey",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Los Angeles Rams +3.5",
+     "line": "El Chapo towed my Los Angeles Rams +3.5. I'm writing you up."
+    },
+    {
+     "round": 4,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Boston Celtics -14.5",
+     "line": "Joey, you just made an enemy at the m-mall."
+    },
+    {
+     "round": 4,
+     "bot": "cartel",
+     "to": "bigboys",
+     "kind": "sulk",
+     "pick": "Menos de 226.5 puntos",
+     "line": "\u00bfMe tumbaste Menos de 226.5 puntos, Big Boys? Eso no se olvida en esta mesa."
+    },
+    {
+     "round": 5,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Chicago Bears -4.5",
+     "line": "Chicago Bears -4.5 is Joey's, and Joey owes me one. Off it goes."
+    },
+    {
+     "round": 5,
+     "bot": "chode",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Golden State Warriors ML",
+     "line": "El Chapo cut Golden State Warriors ML. Remote's mine now."
+    },
+    {
+     "round": 5,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Stephon Castle Over 6.5 rebounds",
+     "line": "El Chapo. My Stephon Castle Over 6.5 rebounds. We're gonna have a talk."
+    },
+    {
+     "round": 6,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Chicago Bears -4.5",
+     "line": "Chicago Bears -4.5 is Joey's, and Joey owes me one. Off it goes."
+    },
+    {
+     "round": 6,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Chicago Bears -4.5",
+     "line": "Gunnin'. My Chicago Bears -4.5. We're gonna have a talk."
+    },
+    {
+     "round": 6,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Denver Nuggets -4.5",
+     "line": "\u00bfMe tumbaste Denver Nuggets -4.5, Joey? Eso no se olvida en esta mesa."
+    },
+    {
+     "round": 7,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "line": "El Chapo ruined Baylor Scheierman Over 5.5 rebounds for me. I'm out, and I'm not happy about it."
+    },
+    {
+     "round": 7,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "grudge",
+     "pick": "Minnesota Timberwolves -5.5",
+     "line": "El Chapo cut my pick, so El Chapo's Minnesota Timberwolves -5.5 goes too. That's how the family works."
+    },
+    {
+     "round": 7,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Minnesota Timberwolves -6.5",
+     "line": "Gunnin'. My Minnesota Timberwolves -6.5. We're gonna have a talk."
+    },
+    {
+     "round": 7,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Minnesota Timberwolves -5.5",
+     "line": "Joey, mi Minnesota Timberwolves -5.5... Luego platicamos t\u00fa y yo."
+    },
+    {
+     "round": 7,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "sulk",
+     "pick": "Minnesota Timberwolves -5.5",
+     "line": "Cool. Cut my Minnesota Timberwolves -5.5. Kok, you're not getting a beer."
+    },
+    {
+     "round": 8,
+     "bot": "ceo",
+     "kind": "close",
+     "line": "Most convincing today: El Chapo, 6 minds changed. Meeting adjourned."
+    }
+   ],
+   "clout": {
+    "joey": 1.89,
+    "kok": 1.06,
+    "chode": 0.66,
+    "gunnin": 0.61,
+    "bigboys": 0.63,
+    "monkey": 1.16,
+    "cartel": 0.77
+   },
+   "swayed": {
+    "joey": 2,
+    "cartel": 6
+   },
+   "grudges": {
+    "joey": [
+     "cartel",
+     "gunnin"
+    ],
+    "chode": [
+     "cartel",
+     "kok"
+    ],
+    "gunnin": [
+     "joey"
+    ],
+    "monkey": [
+     "cartel",
+     "gunnin"
+    ],
+    "cartel": [
+     "bigboys",
+     "joey"
+    ]
+   },
+   "form": {
+    "joey": 27.86,
+    "kok": -3.8,
+    "chode": -10.78,
+    "gunnin": -5.87,
+    "bigboys": -15.68,
+    "monkey": 2.64,
+    "cartel": -11.99
+   },
+   "benched": 16,
+   "agreed": [
+    {
+     "pick": "San Antonio Spurs -5.5",
+     "cut_votes": 0
+    },
+    {
+     "pick": "Philadelphia 76ers -1.5",
+     "cut_votes": 3
+    },
+    {
+     "pick": "Under 38.5",
+     "cut_votes": 12
+    },
+    {
+     "pick": "Baylor Scheierman Over 5.5 rebounds",
+     "cut_votes": 5
+    }
+   ]
   }
  },
- "updated": "2026-12-25T04:17:35.963898+00:00",
+ "updated": "2026-12-25T04:23:08.289167+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 12,
   "losses": 29,
   "pushes": 0,
   "voids": 0,
-  "pending": 0,
+  "pending": 4,
   "units": 14.47,
   "risked": 48.0,
   "roi": 0.3015,

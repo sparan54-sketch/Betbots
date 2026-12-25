@@ -174,6 +174,14 @@
   @keyframes flutter { from { transform: translateY(-1.5px) rotate(-.6deg); } to { transform: translateY(1.5px) rotate(.6deg); } }
   @keyframes patrol { 0%,100% { transform: translateX(-46px); } 50% { transform: translateX(46px); } }
   @keyframes blink { 0%,94%,100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+  /* Christmas Day dressing (Dec 25 ET, or ?xmas=1): snow, lights and a ribbon laid over each tab's picture; the
+     pictures and the cards underneath are unchanged */
+  .xmas { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+  .xmas svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .c-photo .xmas-ribbon { top: 3%; right: auto; left: 3%; }
+  .xmas-ribbon { position: absolute; right: 3%; top: 24%; padding: 5px 14px; background: #c8102e; color: #fff; border: 2px solid #ffd34d; border-radius: 6px; transform: rotate(4deg); font: 700 clamp(13px, 2cqw, 20px) Georgia, serif; box-shadow: 0 4px 12px #0007; }
+  @keyframes snowfall { from { transform: translate(0, -40px); } to { transform: translate(-30px, 620px); } }
+  @media (prefers-reduced-motion: reduce) { .xmas * { animation: none !important; } }
   @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
   @keyframes flicker { 0%,100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: .2; } 44% { opacity: 1; } 71% { opacity: .3; } 72% { opacity: 1; } }
   @keyframes rise { 0% { transform: translate(0,0) scale(.6); opacity: .7; } 100% { transform: translate(14px,-90px) scale(1.6); opacity: 0; } }
@@ -485,12 +493,16 @@
   .p-chode .stat { background: #ffd970; border: 2px solid #c98a12; }
   .p-chode .today h4, .p-chode .nm { color: #004c54; } .p-chode .tr { border-bottom: 1px dashed #d1a640; }
   .p-chode .deco { opacity: .3; }
-  .p-marty { background: #fbfcff repeating-linear-gradient(90deg, transparent 0 22px, #1c2c5b22 22px 24px); color: #0c2340; }
-  .p-marty .cloth { height: 18px; background: #0c2340 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='18'%3E%3Cpath d='M4 5 l4 4 l-4 4 M14 5 l4 4 l-4 4' stroke='%23e4002b' stroke-width='2' fill='none'/%3E%3C/svg%3E") repeat-x; }
-  .p-marty .stat { background: #fff; border: 2px solid #0c2340; }
-  .p-marty .today h4, .p-marty .nm { color: #0c2340; }
-  .p-marty .tr { border-bottom: 1px solid #c4cbdb; }
-  .p-marty .av { box-shadow: 0 0 0 3px #0c2340; }
+  .p-marty { background: #e9eaec repeating-linear-gradient(90deg, transparent 0 34px, #2b2f36 34px 39px, #6c727d 39px 40px, transparent 40px 74px); color: #15171b; }
+  .p-marty .head, .p-marty .today, .p-marty .stats { position: relative; }
+  .p-marty .today { background: #f6f6f2ee; margin: 0 12px 14px; border-radius: 10px; padding: 8px 12px 12px; border: 2px solid #2b2f36; }
+  .p-marty .head { background: #f6f6f2ee; margin: 10px 12px 0; border-radius: 10px; border: 2px solid #2b2f36; padding: 10px 12px; }
+  .p-marty .tag { color: #b3261e; text-transform: uppercase; letter-spacing: .6px; }
+  .p-marty .cloth { height: 22px; background: repeating-linear-gradient(180deg, #15171b 0 5.5px, #f2f2ee 5.5px 11px); }
+  .p-marty .stat { background: #15171b; color: #f2f2ee; border: 2px solid #15171b; } .p-marty .stat .k { opacity: .8; }
+  .p-marty .today h4, .p-marty .nm { color: #15171b; } .p-marty .today h4 { color: #b3261e; }
+  .p-marty .tr { border-bottom: 1px dashed #8b9099; }
+  .p-marty .av { box-shadow: 0 0 0 3px #15171b; background: repeating-linear-gradient(180deg, #15171b 0 6px, #f2f2ee 6px 12px) !important; color: #15171b !important; text-shadow: 0 0 3px #fff, 0 0 3px #fff; }
   .t-hood .pos { color: #1a7f37; } .t-hood .neg { color: #c42b2b; }
   /* Season race: cumulative units / record for all five bots (palette validated for this dark surface, adjacent order) */
   .race { --surface: #191919; --ink: #efefef; --ink2: #a3a3a3; --grid: #ffffff1f;
@@ -1284,6 +1296,25 @@ function bigBoyBot(x, y, s, bricks = true) {
     <g style="animation:rage 1.4s ease-in-out infinite;transform-origin:94px -128px;transform-box:view-box">${limb("M94 -128 Q104 -160 96 -186", 28)}${fist(96, -200, -6)}</g>
     </g></g>`;
 }
+// Marty Diamond Bot, retired to the county jail on Dec 17: a cell block behind the cookout fence, Marty behind the bars.
+// (cx, top) = the building's centre and roof line. Drawn before the fence, so the fence hides its lower half.
+function jailCell(cx, top) {
+  const x0 = cx - 92, w = 184, wx = cx - 66, ww = 132, wy = top + 34, wh = 96;
+  const bricks = Array.from({ length: 9 }, (_, r) => Array.from({ length: 7 }, (_, c) => `<rect x="${x0 + c * 28 - (r % 2) * 14}" y="${top + 8 + r * 16}" width="26" height="14" fill="${(r + c) % 3 ? "#8b8f97" : "#7d8189"}"/>`).join("")).join("");
+  return `<g role="img" aria-label="Marty Diamond Bot behind bars in the county jail, watching the cookout">
+    <defs><clipPath id="jailwin"><rect x="${wx}" y="${wy}" width="${ww}" height="${wh}"/></clipPath><clipPath id="jailwall"><rect x="${x0}" y="${top}" width="${w}" height="200"/></clipPath></defs>
+    <rect x="${x0}" y="${top}" width="${w}" height="200" fill="#6f737b"/><g clip-path="url(#jailwall)">${bricks}</g>
+    <rect x="${x0 - 8}" y="${top - 10}" width="${w + 16}" height="14" rx="2" fill="#4a4e56"/>
+    <rect x="${cx - 58}" y="${top + 9}" width="116" height="20" rx="3" fill="#1d2230"/><text x="${cx}" y="${top + 24}" text-anchor="middle" font-family="Bungee, sans-serif" font-size="13" fill="#ffd34d">COUNTY JAIL</text>
+    <rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="#23262d"/>
+    <g clip-path="url(#jailwin)"><rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="#646b78"/><rect x="${wx}" y="${wy + 70}" width="${ww}" height="${wh - 70}" fill="#555b66"/>
+      <ellipse cx="${cx}" cy="${wy + 10}" rx="60" ry="34" fill="#fff6c8" opacity=".25"/><rect x="${wx + 6}" y="${wy + 62}" width="40" height="9" rx="2" fill="#3e434c"/>
+      ${martyBot(cx, wy + 154, .7)}</g>
+    <g stroke="#1a1c21" stroke-width="5" stroke-linecap="round">${Array.from({ length: 8 }, (_, i) => `<line x1="${wx + 8 + i * 16.5}" y1="${wy}" x2="${wx + 8 + i * 16.5}" y2="${wy + wh}"/>`).join("")}<line x1="${wx}" y1="${wy + 30}" x2="${wx + ww}" y2="${wy + 30}"/></g>
+    <g stroke="#9aa1ad" stroke-width="1.2" opacity=".7">${Array.from({ length: 8 }, (_, i) => `<line x1="${wx + 7 + i * 16.5}" y1="${wy + 2}" x2="${wx + 7 + i * 16.5}" y2="${wy + wh - 2}"/>`).join("")}</g>
+    <rect x="${wx - 4}" y="${wy - 4}" width="${ww + 8}" height="${wh + 8}" fill="none" stroke="#3b3f47" stroke-width="6"/>
+  </g>`;
+}
 function hoodScene() {
   const lights = Array.from({ length: 22 }, (_, i) => { const t = i / 21, x = 20 + t * 1160, y = 92 + Math.sin(t * Math.PI * 3) ** 2 * 26;
     return `<line x1="${x}" y1="${y}" x2="${x}" y2="${y + 8}" stroke="#333"/><circle cx="${x}" cy="${y + 13}" r="6" fill="${["#ffd34d", "#ff7a59", "#7ee081", "#59b8ff"][i % 4]}" style="animation:twinkle 1.${i % 8 + 2}s ${i * .1}s infinite"/>`; }).join("");
@@ -1304,6 +1335,7 @@ function hoodScene() {
   <rect width="1200" height="560" fill="url(#hsky)"/><circle cx="1080" cy="70" r="40" fill="#fff3b0"/>
   ${[[180, 60], [620, 40]].map(([x, y]) => `<g fill="#fff" opacity=".9"><ellipse cx="${x}" cy="${y}" rx="50" ry="18"/><ellipse cx="${x + 34}" cy="${y - 8}" rx="34" ry="18"/><ellipse cx="${x - 30}" cy="${y + 2}" rx="28" ry="14"/></g>`).join("")}
   <g fill="#3f8f3a">${[60, 200, 360, 520, 700, 860, 1020, 1160].map((x, i) => `<circle cx="${x}" cy="${248 - (i % 3) * 14}" r="${70 + (i % 2) * 16}"/>`).join("")}</g>
+  ${jailCell(440, 108)}
   <g>${Array.from({ length: 50 }, (_, i) => `<rect x="${i * 24}" y="250" width="22" height="104" fill="${i % 2 ? "#c58a55" : "#b97c48"}"/><path d="M${i * 24} 250 l11 -12 11 12z" fill="${i % 2 ? "#c58a55" : "#b97c48"}"/>`).join("")}<rect y="276" width="1200" height="6" fill="#9a6538"/><rect y="324" width="1200" height="6" fill="#9a6538"/></g>
   <rect y="350" width="1200" height="210" fill="#5cb544"/>${Array.from({ length: 6 }, (_, i) => `<rect y="${360 + i * 34}" width="1200" height="16" fill="#69c24f" opacity=".6"/>`).join("")}
   <path d="M20 92 ${Array.from({ length: 30 }, (_, i) => { const t = (i + 1) / 30; return `L${20 + t * 1160} ${92 + Math.sin(t * Math.PI * 3) ** 2 * 26}`; }).join(" ")}" stroke="#333" stroke-width="2" fill="none"/>${lights}
@@ -1712,17 +1744,17 @@ function renderHood() {
   const ranked = bots.filter(b => graded(b.picks).length).map(b => b.bot.slug).sort((a, c) => yu[c] - yu[a]);
   const leader = ranked.length >= 2 && yu[ranked[0]] !== yu[ranked[1]] ? ranked[0] : null;
   const loser = ranked.length >= 2 && yu[ranked.at(-1)] !== yu[ranked.at(-2)] ? ranked.at(-1) : null;
-  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"], cartel: ["EC", "from the Cervesa de Mesa Cartele"] };
+  const INFO = { joey: ["JC", "from The “U” Boulevard"], kok: ["KG", "from Chiquito Kok Drive"], marty: ["MD", "Inmate #1217 · in jail since Dec 17"], monkey: ["GM", "cleaning up the LAN Party"], chode: ["CC", "from Chode City"], gunnin: ["GG", "from the Gunnin' Ranch"], bigboys: ["BB", "from the Big Boys Dojo"], ceo: ["CEO", "from The Round Table"], cartel: ["EC", "from the Cervesa de Mesa Cartele"] };
   el.innerHTML = `<div class="scene">${hoodScene()}<div class="scene-title"><b>The Neighborhood Cookout</b></div></div>
     <div class="below"><div class="race" id="race"></div><div class="race recap" id="recap"></div><div class="plates">${bots.map(b => {
       const k = b.bot.slug, s = b.summary, c = latestCard(b), dayPl = c.picks.reduce((t, p) => t + (p.result && p.result !== "void" ? p.pl : 0), 0), done = c.picks.filter(p => p.result).length;
-      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⚾", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝", cartel: "⚽" }[k]}</div>
+      return `<div class="plate p-${k} ${leader === k ? "leader" : ""}"><div class="cloth"></div><div class="deco" aria-hidden="true">${{ joey: "🌭", kok: "🏳️‍🌈", marty: "⛓️", monkey: "🔦", chode: "🍺", gunnin: "🤠", bigboys: "🍲", ceo: "🤝", cartel: "⚽" }[k]}</div>
         ${leader === k ? `<div class="crown">👑 Grill Master</div>` : loser === k ? `<div class="crown cold">🧽 Cleanup Duty</div>` : ""}
         <div class="head"><div class="av" style="background:${k === "marty" ? "#fff;color:#0c2340" : COLORS[k]}">${INFO[k][0]}</div><div><div class="nm">${esc(b.bot.name)}</div><div class="tag">${INFO[k][1]}</div></div></div>
         <div class="stats"><div class="stat"><div class="k">Record</div><div class="v">${rec(s)}</div></div>
           <div class="stat"><div class="k">Units ${new Date().getFullYear()}</div><div class="v ${cls(yu[k])}">${fmtU(yu[k])}</div></div>
           <div class="stat"><div class="k">Win %</div><div class="v">${(s.win_pct * 100).toFixed(0)}%</div></div></div>
-        <div class="today"><h4>Today's plate${c.date ? ` · ${esc(dayLabel(c.date))}` : " · next run"}</h4>
+        <div class="today"><h4>${k === "marty" ? "Last card before lockup" : "Today's plate"}${c.date ? ` · ${esc(dayLabel(c.date))}` : " · next run"}</h4>
           ${c.picks.length ? c.picks.map(p => `<div class="tr"><span class="p">${esc(p.market === "H2H" ? "Joey vs Kok — " + p.pick : p.pick)}${fbTag(p, k)}${kxTag(p)}${altTag(p)}${p.wildcard ? ' <small class="wctag">wildcard</small>' : ""}${k === "chode" ? " " + ctag(p) : ""}</span><span class="o">${fmtOdds(p.price)}</span><span class="u">${p.units}u</span><span class="st ${status(p)}">${RES[status(p)]}</span></div>`).join("") : '<div class="empty">No picks yet.</div>'}
           <div class="day"><span>${done}/${c.picks.length} graded</span><span class="${cls(dayPl)}">Today ${fmtU(dayPl)}</span></div></div></div>`;
     }).join("")}</div></div>`;
@@ -3131,13 +3163,43 @@ function postNotice(tab) {
 }
 function draw(tab) { drawTab(tab); postNotice(tab); }
 function drawTab(tab) { if (tab === "cartel") renderCartel(); else if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+function xmasOn() {
+  const q = new URLSearchParams(location.search).get("xmas");
+  if (q !== null) return q !== "0";
+  return new Date().toLocaleDateString("en-US", { timeZone: "America/New_York", month: "2-digit", day: "2-digit" }) === "12/25";
+}
+function xmasLayer() {
+  const r = i => ((i * 9301 + 49297) % 233280) / 233280;          // fixed pseudo-random, same every load
+  const BULB = ["#e5322d", "#2fbf5b", "#ffd34d", "#3d8bff", "#ff8fd0"];
+  let swag = "", bulbs = "";
+  for (let k = 0; k < 4; k++) {                                       // four swags of garland across the top
+    const x0 = k * 300, x1 = x0 + 300;
+    swag += `<path d="M${x0} 6 Q${x0 + 150} 74 ${x1} 6" fill="none" stroke="#1f6b35" stroke-width="13" stroke-linecap="round"/><path d="M${x0} 6 Q${x0 + 150} 74 ${x1} 6" fill="none" stroke="#2f8f4a" stroke-width="5" stroke-dasharray="3 7" stroke-linecap="round"/>`;
+    for (let j = 1; j < 8; j++) {
+      const t = j / 8, x = x0 + 300 * t, y = 6 + 2 * t * (1 - t) * 68 + 7, c = BULB[(k * 7 + j) % BULB.length];
+      bulbs += `<g style="animation:twinkle ${1.2 + r(k * 8 + j)}s ease-in-out ${r(k * 8 + j + 50) * 1.5}s infinite"><circle cx="${x}" cy="${y + 7}" r="11" fill="${c}" opacity=".35"/><rect x="${x - 3}" y="${y - 4}" width="6" height="5" fill="#3a3f47"/><ellipse cx="${x}" cy="${y + 7}" rx="5.5" ry="7.5" fill="${c}"/><ellipse cx="${x - 1.8}" cy="${y + 4}" rx="1.6" ry="2.4" fill="#fff" opacity=".7"/></g>`;
+    }
+  }
+  const snow = Array.from({ length: 80 }, (_, i) => {
+    const x = r(i + 1) * 1240, y = r(i + 101) * -560, sz = 1.6 + r(i + 201) * 3.4, d = 6 + r(i + 301) * 8;
+    return `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${sz.toFixed(1)}" fill="#fff" opacity="${(.55 + r(i + 401) * .4).toFixed(2)}" style="animation:snowfall ${d.toFixed(1)}s linear ${(-r(i + 501) * d).toFixed(1)}s infinite"/>`;
+  }).join("");
+  const ribbon = `<div class="xmas-ribbon">Merry Christmas</div>`;
+  return `<div class="xmas" aria-hidden="true"><svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMin slice"><g>${snow}</g>${swag}${bulbs}</svg>${ribbon}</div>`;
+}
+function dressUp(tab) {
+  if (!xmasOn()) return;
+  document.querySelectorAll(`#tab-${tab} .scene, #tab-${tab} .c-photo`).forEach(el => {
+    if (!el.querySelector(":scope > .xmas")) el.insertAdjacentHTML("beforeend", xmasLayer());
+  });
+}
 function show(tab) {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
   ["joey", "kok", "lan", "chode", "gunnin", "bigboys", "ceo", "hood", "cartel"].forEach(t => document.getElementById("tab-" + t).hidden = t !== tab);
-  state.tab = tab; draw(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
+  state.tab = tab; draw(tab); dressUp(tab); history.replaceState(null, "", location.search + "#" + tab); window.scrollTo({ top: 0 });
 }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
-let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) > 40) { lastW = window.innerWidth; draw(state.tab); } }, 200); });
+let rz, lastW = window.innerWidth; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) > 40) { lastW = window.innerWidth; draw(state.tab); dressUp(state.tab); } }, 200); });
 
 (async function init() {
   if (window.__EMBED) Object.assign(state.bots, window.__EMBED);

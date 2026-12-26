@@ -5603,15 +5603,17 @@
    "id": "kok-2026-12-25-401873142-ML-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NFL",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Not to be dramatic, but this is the one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Denver Broncos ML +150 (40.0% implied, 38.4% no-vig). Opening look was +105; it's slid 8.2% away from our side. Denver Broncos is undervalued by roughly 14.0% by the win-loss tea. My number: 44.6% to cash, EV +11.5% per unit. Memory: ML plays are 16-32-0, -16.8u (sizing x0.35). Kisses."
+   "reasoning": "Not to be dramatic, but this is the one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. bet365 NJ has Denver Broncos ML +150 (40.0% implied, 38.4% no-vig). Opening look was +105; it's slid 8.2% away from our side. Denver Broncos is undervalued by roughly 14.0% by the win-loss tea. My number: 44.6% to cash, EV +11.5% per unit. Memory: ML plays are 16-32-0, -16.8u (sizing x0.35). Kisses.",
+   "final": "Buffalo Bills 24, Denver Broncos 20",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401873143",
@@ -5696,12 +5698,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.25485,
-   "rec": 0.19061,
-   "dog": -0.15892,
-   "home": 0.1215,
-   "over": 0.11161,
-   "long": 0.07268
+   "move": -0.23358,
+   "rec": 0.17248,
+   "dog": -0.18494,
+   "home": 0.09495,
+   "over": 0.11157,
+   "long": 0.07271
   },
   "segments": {
    "League: NCAAB": {
@@ -5713,36 +5715,36 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 49,
+    "n": 50,
     "w": 16,
-    "l": 33,
+    "l": 34,
     "p": 0,
-    "risked": 60.0,
-    "pl": -17.848
+    "risked": 61.0,
+    "pl": -18.848
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 29,
+    "n": 30,
     "w": 10,
-    "l": 19,
+    "l": 20,
     "p": 0,
-    "risked": 33.0,
-    "pl": -4.23
+    "risked": 34.0,
+    "pl": -5.23
    },
    "Signal: fade (line moved against)": {
-    "n": 17,
+    "n": 18,
     "w": 5,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 23.5,
-    "pl": -11.889
+    "risked": 24.5,
+    "pl": -12.889
    },
    "League: NFL": {
-    "n": 6,
+    "n": 7,
     "w": 1,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 10.5,
-    "pl": -6.525
+    "risked": 11.5,
+    "pl": -7.525
    },
    "Odds: dog (+200 to +399)": {
     "n": 13,
@@ -5882,6 +5884,97 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight +0.121 -> +0.095). Cold spot: Market: ML (16-34, -18.8u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Denver Broncos ML",
+        "price": 150,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Buffalo Bills 24, Denver Broncos 20"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1215,
+      "new": 0.095,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1589,
+      "new": -0.1849,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.2549,
+      "new": -0.2336,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1906,
+      "new": 0.1725,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 10,
+      "l": 20,
+      "p": 0,
+      "pl": -5.23,
+      "before": 0.86,
+      "after": 0.834
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 1,
+      "l": 6,
+      "p": 0,
+      "pl": -7.53,
+      "before": 0.629,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 16,
+      "l": 34,
+      "pl": -18.85
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting line movement more now (weight -0.299 -> -0.255). Cold spot: Market: ML (16-33, -17.8u). Sizing it down.",
@@ -9860,7 +9953,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 83,
+  "graded": 84,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -10041,27 +10134,27 @@
    {
     "date": "2026-12-25",
     "w": {
-     "move": -0.25485,
-     "rec": 0.19061,
-     "dog": -0.15892,
-     "home": 0.1215,
-     "over": 0.11161,
-     "long": 0.07268
+     "move": -0.23358,
+     "rec": 0.17248,
+     "dog": -0.18494,
+     "home": 0.09495,
+     "over": 0.11157,
+     "long": 0.07271
     }
    }
   ]
  },
- "updated": "2026-12-25T20:29:07.820915+00:00",
+ "updated": "2026-12-26T02:11:06.933678+00:00",
  "summary": {
   "wins": 14,
-  "losses": 17,
+  "losses": 18,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -6.21,
-  "risked": 35.5,
-  "roi": -0.1749,
-  "win_pct": 0.4516
+  "pending": 3,
+  "units": -7.21,
+  "risked": 36.5,
+  "roi": -0.1975,
+  "win_pct": 0.4375
  },
  "preseason": [
   {

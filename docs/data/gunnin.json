@@ -4034,15 +4034,17 @@
    "id": "gunnin-2026-12-25-401909098-SPREAD-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.75,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: he's hot"
    ],
-   "reasoning": "Lemme tell y'all a story. 10 straight wins for Boston Celtics. Fire's burnin', so keep feedin' it w-wood. Regular line pays like a church raffle. The alt line pays like a cattle drive. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. Found Boston Celtics -14.5 at +275 on BetMGM; 26.7% implied, 25.2% with the vig sh-shook out. Ol' Gunnin' makes it 27.5% to cash and +3.2% per unit. Campfire tally on dog (+200 to +399) plays: 4-20-0, -14.9u. Sizin' x0.38. Ride 'em, cowpoke. Streak's straight off ESPN's standings. Alt line: an alternate point spread priced +250 or longer."
+   "reasoning": "Lemme tell y'all a story. 10 straight wins for Boston Celtics. Fire's burnin', so keep feedin' it w-wood. Regular line pays like a church raffle. The alt line pays like a cattle drive. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. Found Boston Celtics -14.5 at +275 on BetMGM; 26.7% implied, 25.2% with the vig sh-shook out. Ol' Gunnin' makes it 27.5% to cash and +3.2% per unit. Campfire tally on dog (+200 to +399) plays: 4-20-0, -14.9u. Sizin' x0.38. Ride 'em, cowpoke. Streak's straight off ESPN's standings. Alt line: an alternate point spread priced +250 or longer.",
+   "final": "Miami Heat 85, Boston Celtics 131",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401873141",
@@ -4109,14 +4111,16 @@
    "id": "gunnin-2026-12-25-401873141-PROP-over",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "Market: player props",
     "Prop: NFL anytime touchdown",
     "Prop odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. Johnson anytime touchdown, long price. My left boot itched this mornin', and it's never wrong. Kaleb Johnson anytime touchdown pays +2200 at FanDuel. Implied 4.3%, true 4.3%. I r-reckon 4.0% to cash, -8.9% a unit. Dry spell on the prairie. Daily-minimum play, small b-bet. Don't let the screen door hit ya. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own)."
+   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. Johnson anytime touchdown, long price. My left boot itched this mornin', and it's never wrong. Kaleb Johnson anytime touchdown pays +2200 at FanDuel. Implied 4.3%, true 4.3%. I r-reckon 4.0% to cash, -8.9% a unit. Dry spell on the prairie. Daily-minimum play, small b-bet. Don't let the screen door hit ya. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own).",
+   "final": "Kaleb Johnson did not play (void)",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401873142",
@@ -4183,14 +4187,16 @@
    "id": "gunnin-2026-12-25-401873142-PROP-over",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NFL anytime touchdown",
     "Prop odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "*tips the Stetson* Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Davis. BetMGM's hangin' Ray Davis anytime touchdown at +2200, partner: 4.3% on the board, 4.3% honest. Figure it 4.0% to hit, partner, and -8.9% on every unit. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Gunnin' and g-gunnin'. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own)."
+   "reasoning": "*tips the Stetson* Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Davis. BetMGM's hangin' Ray Davis anytime touchdown at +2200, partner: 4.3% on the board, 4.3% honest. Figure it 4.0% to hit, partner, and -8.9% on every unit. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Gunnin' and g-gunnin'. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own).",
+   "final": "Ray Davis: 0 touchdowns",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401909097",
@@ -4277,15 +4283,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.00166,
-   "rec": 0.06018,
-   "dog": -0.10688,
-   "home": -0.01743,
+   "move": 0.00172,
+   "rec": 0.06017,
+   "dog": -0.06322,
+   "home": 0.02613,
    "over": -0.00206,
-   "long": -0.00987,
-   "due": 0.32734,
-   "hot": 0.24309,
-   "obvious": 0.25446,
+   "long": -0.00986,
+   "due": 0.32731,
+   "hot": 0.28669,
+   "obvious": 0.25451,
    "tennis": 0.12
   },
   "segments": {
@@ -4322,12 +4328,12 @@
     "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 25,
-    "w": 4,
+    "n": 26,
+    "w": 5,
     "l": 21,
     "p": 0,
-    "risked": 50.5,
-    "pl": -15.95
+    "risked": 51.5,
+    "pl": -13.2
    },
    "Signal: too obvious": {
     "n": 22,
@@ -4346,20 +4352,20 @@
     "pl": 3.95
    },
    "Market: SPREAD": {
-    "n": 11,
-    "w": 2,
+    "n": 12,
+    "w": 3,
     "l": 9,
     "p": 0,
-    "risked": 20.0,
-    "pl": -4.65
+    "risked": 21.0,
+    "pl": -1.9
    },
    "Signal: he's hot": {
-    "n": 8,
-    "w": 1,
+    "n": 9,
+    "w": 2,
     "l": 7,
     "p": 0,
-    "risked": 15.5,
-    "pl": -7.2
+    "risked": 16.5,
+    "pl": -4.45
    },
    "Signal: they're due": {
     "n": 5,
@@ -4386,12 +4392,12 @@
     "pl": 34.4
    },
    "League: NBA": {
-    "n": 7,
-    "w": 1,
+    "n": 8,
+    "w": 2,
     "l": 6,
     "p": 0,
-    "risked": 13.5,
-    "pl": -5.2
+    "risked": 14.5,
+    "pl": -2.45
    },
    "Signal: record edge": {
     "n": 4,
@@ -4464,9 +4470,159 @@
     "p": 0,
     "risked": 2.0,
     "pl": -0.074
+   },
+   "Market: player props": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop: NFL anytime touchdown": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop odds: moonshot (+1001 and up)": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Campfire notes: Graded 2: 1-1-0, +1.75u. Trusting underdogs more now (weight -0.107 -> -0.063). Cold spot: Odds: longshot (+400 to +1000) (0-9, -14.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-11, +34.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 1.75,
+      "picks": [
+       {
+        "pick": "Boston Celtics -14.5",
+        "price": 275,
+        "units": 1.0,
+        "result": "win",
+        "pl": 2.75,
+        "final": "Miami Heat 85, Boston Celtics 131"
+       },
+       {
+        "pick": "Ray Davis anytime touchdown",
+        "price": 2200,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Ray Davis: 0 touchdowns"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1069,
+      "new": -0.0632,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "hot",
+      "name": "he's hot (winning streak)",
+      "old": 0.2431,
+      "new": 0.2867,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0174,
+      "new": 0.0261,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 2,
+      "l": 6,
+      "p": 0,
+      "pl": -2.45,
+      "before": 0.722,
+      "after": 0.862
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: he's hot",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -4.45,
+      "before": 0.658,
+      "after": 0.779
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 3,
+      "l": 9,
+      "p": 0,
+      "pl": -1.9,
+      "before": 0.793,
+      "after": 0.912
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: moonshot (+1001 and up)",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: longshot (+400 to +1000)",
+      "w": 0,
+      "l": 9,
+      "pl": -14.0
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 11,
+      "pl": 34.4
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight -0.033 -> -0.017). Cold spot: Odds: dog (+200 to +399) (4-21, -15.9u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-11, +34.4u). Leaning in.",
@@ -7268,7 +7424,7 @@
     ]
    }
   ],
-  "graded": 52,
+  "graded": 53,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -7423,31 +7579,31 @@
    {
     "date": "2026-12-25",
     "w": {
-     "move": 0.00166,
-     "rec": 0.06018,
-     "dog": -0.10688,
-     "home": -0.01743,
+     "move": 0.00172,
+     "rec": 0.06017,
+     "dog": -0.06322,
+     "home": 0.02613,
      "over": -0.00206,
-     "long": -0.00987,
-     "due": 0.32734,
-     "hot": 0.24309,
-     "obvious": 0.25446,
+     "long": -0.00986,
+     "due": 0.32731,
+     "hot": 0.28669,
+     "obvious": 0.25451,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-25T20:29:07.820915+00:00",
+ "updated": "2026-12-26T02:11:06.933678+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 10,
-  "losses": 43,
+  "wins": 11,
+  "losses": 44,
   "pushes": 0,
-  "voids": 1,
-  "pending": 4,
-  "units": 4.18,
-  "risked": 83.5,
-  "roi": 0.0501,
-  "win_pct": 0.1887
+  "voids": 2,
+  "pending": 1,
+  "units": 5.93,
+  "risked": 85.5,
+  "roi": 0.0694,
+  "win_pct": 0.2
  }
 }

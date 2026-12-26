@@ -62,14 +62,16 @@
    "id": "angry-2026-12-25-401909099-PROP-under",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:46:26.136809+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "LeBron James: 12 rebounds",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401909098",
@@ -125,14 +127,16 @@
    "id": "angry-2026-12-25-401909098-PROP-over",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:46:26.136809+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NBA assists",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "Giannis Antetokounmpo: 1 assists",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401909097",
@@ -397,9 +401,113 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "Market: player props": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -2.0
+   },
+   "Prop: NBA assists": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
+   },
+   "Prop odds: fav (-149 to -101)": {
+    "n": 2,
+    "w": 0,
+    "l": 2,
+    "p": 0,
+    "risked": 2.0,
+    "pl": -2.0
+   },
+   "Prop: NBA rebounds": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "I lernd: Graded 2: 0-2-0, -2.00u.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "LeBron James Under 6.5 rebounds",
+        "price": -117,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "LeBron James: 12 rebounds"
+       },
+       {
+        "pick": "Giannis Antetokounmpo Over 4.5 assists",
+        "price": -148,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Giannis Antetokounmpo: 1 assists"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 1.0,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 1.0,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA assists",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "I lernd: Graded 1: 0-1-0, -1.00u. Trusting line movement less now (weight +0.000 -> -0.058).",
@@ -510,17 +618,17 @@
    }
   ]
  },
- "updated": "2026-12-25T20:29:07.820915+00:00",
+ "updated": "2026-12-26T02:11:06.933678+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 0,
-  "losses": 1,
+  "losses": 3,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -1.0,
-  "risked": 1.0,
+  "pending": 2,
+  "units": -3.0,
+  "risked": 3.0,
   "roi": -1.0,
   "win_pct": 0.0
  }

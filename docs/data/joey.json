@@ -7488,22 +7488,26 @@
       "Market: ML",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "Somebody get the door. We don't chase longshots. We collect. The number at bet365 NJ: Los Angeles Lakers ML -102, 50.5% implied, 48.3% fair. Started life at -120; 3.3% of movement away from this side since. The record don't lie: Los Angeles Lakers is undervalued by ~12.1%. My accountant says 53.2% to cash, EV +5.4% per unit. I remember every fav (-149 to -101) play: 32-30-0, +3.0u, so the size is x1.00. Sleep easy tonight."
    },
    "id": "joey-2026-12-25-401909099-SPREAD-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Somebody get the door. We don't chase longshots. We collect. The number at bet365 NJ: Los Angeles Lakers ML -102, 50.5% implied, 48.3% fair. Started life at -120; 3.3% of movement away from this side since. The record don't lie: Los Angeles Lakers is undervalued by ~12.1%. My accountant says 53.2% to cash, EV +5.4% per unit. I remember every fav (-149 to -101) play: 32-30-0, +3.0u, so the size is x1.00. Sleep easy tonight. Alt spread: off Los Angeles Lakers ML -102 to Los Angeles Lakers -1.5 +108 at BetRivers, the safest alt line that still pays plus money."
+   "reasoning": "Somebody get the door. We don't chase longshots. We collect. The number at bet365 NJ: Los Angeles Lakers ML -102, 50.5% implied, 48.3% fair. Started life at -120; 3.3% of movement away from this side since. The record don't lie: Los Angeles Lakers is undervalued by ~12.1%. My accountant says 53.2% to cash, EV +5.4% per unit. I remember every fav (-149 to -101) play: 32-30-0, +3.0u, so the size is x1.00. Sleep easy tonight. Alt spread: off Los Angeles Lakers ML -102 to Los Angeles Lakers -1.5 +108 at BetRivers, the safest alt line that still pays plus money.",
+   "final": "Philadelphia 76ers 126, Los Angeles Lakers 104",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401873141",
@@ -7595,22 +7599,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.0
     },
     "why_original": "You didn't hear this from me. The line moved, and lines don't move by accident. Somebody knows something. bet365 NJ is pricin' Chicago Bears -3.5 at +100; that's 50.0% implied, 47.8% with the juice squeezed out. Opening number was -1.5 -105. The money's pushed it 4.5% toward our side. Bottom line: 51.8% to cash, EV +3.6% per unit. We been down this road: steam (line moved our way) plays are 15-23-0, -7.3u, so we size it x0.80. Fuggedaboutit."
    },
    "id": "joey-2026-12-25-401873141-SPREAD-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "You didn't hear this from me. The line moved, and lines don't move by accident. Somebody knows something. bet365 NJ is pricin' Chicago Bears -3.5 at +100; that's 50.0% implied, 47.8% with the juice squeezed out. Opening number was -1.5 -105. The money's pushed it 4.5% toward our side. Bottom line: 51.8% to cash, EV +3.6% per unit. We been down this road: steam (line moved our way) plays are 15-23-0, -7.3u, so we size it x0.80. Fuggedaboutit. Same team, better number: Chicago Bears -4.5 +112 at FanDuel in place of Chicago Bears -3.5 +100."
+   "reasoning": "You didn't hear this from me. The line moved, and lines don't move by accident. Somebody knows something. bet365 NJ is pricin' Chicago Bears -3.5 at +100; that's 50.0% implied, 47.8% with the juice squeezed out. Opening number was -1.5 -105. The money's pushed it 4.5% toward our side. Bottom line: 51.8% to cash, EV +3.6% per unit. We been down this road: steam (line moved our way) plays are 15-23-0, -7.3u, so we size it x0.80. Fuggedaboutit. Same team, better number: Chicago Bears -4.5 +112 at FanDuel in place of Chicago Bears -3.5 +100.",
+   "final": "Green Bay Packers 19, Chicago Bears 21",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401909098",
@@ -7678,7 +7686,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: big fav (-175 to -150)"
-     ]
+     ],
+     "result": "win",
+     "pl": 3.311
     },
     "why_original": "My cousin Sal looked at this and nodded. Sal never nods. Top of my prop list today: Scheierman. Here's where the ladder starts. Look at DraftKings: Baylor Scheierman Over 3.5 rebounds -151. Implied 60.2%, true number 56.4%. Numbers guy says 56.2% to land and -6.6% a unit, and I pay him too much to argue. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Ciao.",
     "rank": 1,
@@ -7695,14 +7705,16 @@
    "id": "joey-2026-12-25-401909098-PROP-over-alt-baylorscheierman",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -5.0,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "The family's been watchin' this one. Scheierman is on my short list today. The family takes the bigger number on him. DraftKings is dealin' Baylor Scheierman Over 5.5 rebounds +212. Implied 32.0%; take the vig out and it's 30.0%. Run it through the family's math: 29.9% to cash, -6.8% per unit. The books on player props plays: 8-13-0, -24.0u (sizing x0.56). That's the family's word."
+   "reasoning": "The family's been watchin' this one. Scheierman is on my short list today. The family takes the bigger number on him. DraftKings is dealin' Baylor Scheierman Over 5.5 rebounds +212. Implied 32.0%; take the vig out and it's 30.0%. Run it through the family's math: 29.9% to cash, -6.8% per unit. The books on player props plays: 8-13-0, -24.0u (sizing x0.56). That's the family's word.",
+   "final": "Baylor Scheierman: 4 rebounds",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401909097",
@@ -7811,11 +7823,11 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.20306,
-   "rec": 0.43307,
-   "dog": -0.24549,
-   "home": 0.04347,
-   "over": -0.00775,
+   "move": 0.20029,
+   "rec": 0.41046,
+   "dog": -0.24515,
+   "home": -0.01916,
+   "over": -0.00773,
    "long": -0.3
   },
   "segments": {
@@ -7828,28 +7840,28 @@
     "pl": 1.738
    },
    "Market: SPREAD": {
-    "n": 54,
+    "n": 55,
     "w": 26,
-    "l": 28,
+    "l": 29,
     "p": 0,
-    "risked": 83.0,
-    "pl": 0.133
+    "risked": 84.0,
+    "pl": -0.867
    },
    "Odds: fav (-149 to -101)": {
-    "n": 62,
+    "n": 64,
     "w": 32,
-    "l": 30,
+    "l": 32,
     "p": 0,
-    "risked": 93.0,
-    "pl": 3.008
+    "risked": 95.5,
+    "pl": 0.508
    },
    "Signal: steam (line moved our way)": {
-    "n": 38,
+    "n": 39,
     "w": 15,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "risked": 62.5,
-    "pl": -7.296
+    "risked": 63.5,
+    "pl": -8.296
    },
    "League: LALIGA": {
     "n": 1,
@@ -7868,28 +7880,28 @@
     "pl": -7.897
    },
    "League: NFL": {
-    "n": 9,
+    "n": 10,
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 14.0,
-    "pl": -1.773
+    "risked": 15.0,
+    "pl": -2.773
    },
    "League: NBA": {
-    "n": 10,
+    "n": 11,
     "w": 5,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 14.5,
-    "pl": -1.425
+    "risked": 16.0,
+    "pl": -2.925
    },
    "Market: ML": {
-    "n": 15,
+    "n": 16,
     "w": 8,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 20.0,
-    "pl": -0.83
+    "risked": 21.5,
+    "pl": -2.33
    },
    "Signal: record edge": {
     "n": 21,
@@ -7924,12 +7936,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 15,
+    "n": 16,
     "w": 9,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 23.0,
-    "pl": 1.779
+    "risked": 24.5,
+    "pl": 0.279
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -7948,12 +7960,12 @@
     "pl": 6.161
    },
    "Market: player props": {
-    "n": 22,
-    "w": 8,
+    "n": 23,
+    "w": 9,
     "l": 14,
     "p": 0,
-    "risked": 74.0,
-    "pl": -28.983
+    "risked": 79.0,
+    "pl": -25.672
    },
    "Prop: NHL shots": {
     "n": 4,
@@ -7964,12 +7976,12 @@
     "pl": -2.429
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 9,
-    "w": 4,
+    "n": 10,
+    "w": 5,
     "l": 5,
     "p": 0,
-    "risked": 13.0,
-    "pl": -6.638
+    "risked": 18.0,
+    "pl": -3.327
    },
    "Signal: no strong signal": {
     "n": 1,
@@ -7980,12 +7992,12 @@
     "pl": -1.0
    },
    "Prop: NBA rebounds": {
-    "n": 4,
-    "w": 2,
+    "n": 5,
+    "w": 3,
     "l": 2,
     "p": 0,
-    "risked": 16.0,
-    "pl": -4.76
+    "risked": 21.0,
+    "pl": -1.449
    },
    "Prop: NBA assists": {
     "n": 2,
@@ -8053,6 +8065,140 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Note to the family: Graded 3: 0-3-0, -7.50u. Trusting home teams less now (weight +0.043 -> -0.019). Cold spot: Market: player props (9-14, -25.7u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -7.5,
+      "picks": [
+       {
+        "pick": "Los Angeles Lakers -1.5",
+        "price": 108,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Philadelphia 76ers 126, Los Angeles Lakers 104"
+       },
+       {
+        "pick": "Chicago Bears -4.5",
+        "price": 112,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Green Bay Packers 19, Chicago Bears 21"
+       },
+       {
+        "pick": "Baylor Scheierman Over 5.5 rebounds",
+        "price": 212,
+        "units": 5.0,
+        "result": "loss",
+        "pl": -5.0,
+        "final": "Baylor Scheierman: 4 rebounds"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0435,
+      "new": -0.0192,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4331,
+      "new": 0.4105,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2031,
+      "new": 0.2003,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": -1.45,
+      "before": 0.762,
+      "after": 0.932
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 9,
+      "l": 7,
+      "p": 0,
+      "pl": 0.28,
+      "before": 1.085,
+      "after": 1.012
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 5,
+      "l": 6,
+      "p": 0,
+      "pl": -2.92,
+      "before": 0.918,
+      "after": 0.846
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -2.77,
+      "before": 0.897,
+      "after": 0.848
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 9,
+      "l": 14,
+      "p": 0,
+      "pl": -25.67,
+      "before": 0.607,
+      "after": 0.637
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 9,
+      "l": 14,
+      "pl": -25.67
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 3,
+      "pl": 6.16
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Note to the family: Graded 1: 0-1-0, -5.00u. Cold spot: Market: player props (8-14, -29.0u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
@@ -11715,7 +11861,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 75,
+  "graded": 77,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -11896,27 +12042,27 @@
    {
     "date": "2026-12-25",
     "w": {
-     "move": 0.20306,
-     "rec": 0.43307,
-     "dog": -0.24549,
-     "home": 0.04347,
-     "over": -0.00775,
+     "move": 0.20029,
+     "rec": 0.41046,
+     "dog": -0.24515,
+     "home": -0.01916,
+     "over": -0.00773,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-25T20:29:07.820915+00:00",
+ "updated": "2026-12-26T02:11:06.933678+00:00",
  "summary": {
   "wins": 15,
-  "losses": 16,
+  "losses": 19,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 21.83,
-  "risked": 99.0,
-  "roi": 0.2205,
-  "win_pct": 0.4839
+  "pending": 1,
+  "units": 14.33,
+  "risked": 106.5,
+  "roi": 0.1346,
+  "win_pct": 0.4412
  },
  "preseason": [
   {
@@ -12524,18 +12670,18 @@
    }
   ],
   "started": "2026-12-19",
-  "graded": 13,
+  "graded": 14,
   "alt": {
    "w": 4,
-   "l": 9,
+   "l": 10,
    "p": 0,
-   "units": 9.75
+   "units": 4.75
   },
   "original": {
-   "w": 4,
+   "w": 5,
    "l": 9,
    "p": 0,
-   "units": -26.345
+   "units": -23.034
   },
   "series": [
    {
@@ -12615,8 +12761,14 @@
     "date": "2026-12-25",
     "alt": 9.75,
     "original": -26.345
+   },
+   {
+    "id": "joey-2026-12-25-401909098-PROP-over-alt-baylorscheierman",
+    "date": "2026-12-25",
+    "alt": 4.75,
+    "original": -23.034
    }
   ],
-  "pending": 1
+  "pending": 0
  }
 }

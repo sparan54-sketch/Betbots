@@ -3168,8 +3168,8 @@
    "id": "monkey-2026-12-25-401909099-SPREAD-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -3177,7 +3177,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Philadelphia 76ers 109.5, Los Angeles Lakers 117, so this covers by +9 (77% to cover by my numbers). Wrote up a kid for skateboarding by the fountain. Still had time for this. Logged at bet365 NJ: Los Angeles Lakers +1.5 -114, 53.3% implied, 50.9% no-vig. Opened -1.5 -110; market has shifted 8.4% away from this side. Records say Los Angeles Lakers is undervalued by ~7.3%. My number: 50.0% to cash, EV -6.1% per unit. Memory: fav (-149 to -101) plays are 16-10-0, +7.7u (sizing x1.29). Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.75 typical margins."
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Philadelphia 76ers 109.5, Los Angeles Lakers 117, so this covers by +9 (77% to cover by my numbers). Wrote up a kid for skateboarding by the fountain. Still had time for this. Logged at bet365 NJ: Los Angeles Lakers +1.5 -114, 53.3% implied, 50.9% no-vig. Opened -1.5 -110; market has shifted 8.4% away from this side. Records say Los Angeles Lakers is undervalued by ~7.3%. My number: 50.0% to cash, EV -6.1% per unit. Memory: fav (-149 to -101) plays are 16-10-0, +7.7u (sizing x1.29). Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.75 typical margins.",
+   "final": "Philadelphia 76ers 126, Los Angeles Lakers 104",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401909100",
@@ -3415,15 +3417,17 @@
    "id": "monkey-2026-12-25-401873141-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.25,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Clipboard out. Pen clicked. Score Sheet: Green Bay Packers 21.7, Chicago Bears 26.7, so this covers by -1.5 (46% to cover by my numbers). Scooter battery's at 40%, confidence is at 100%. Spotted Green Bay Packers +3.5 -120 at bet365 NJ. 54.5% implied, 52.2% after the vig. Opened +1.5 -115; market has shifted 4.5% away from this side. My number: 57.0% to cash, EV +4.6% per unit. Memory: NFL plays are 5-1-0, +9.1u (sizing x1.60). Code green. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.11 typical margins."
+   "reasoning": "Clipboard out. Pen clicked. Score Sheet: Green Bay Packers 21.7, Chicago Bears 26.7, so this covers by -1.5 (46% to cover by my numbers). Scooter battery's at 40%, confidence is at 100%. Spotted Green Bay Packers +3.5 -120 at bet365 NJ. 54.5% implied, 52.2% after the vig. Opened +1.5 -115; market has shifted 4.5% away from this side. My number: 57.0% to cash, EV +4.6% per unit. Memory: NFL plays are 5-1-0, +9.1u (sizing x1.60). Code green. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.11 typical margins.",
+   "final": "Green Bay Packers 19, Chicago Bears 21",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401873142",
@@ -3497,15 +3501,17 @@
    "id": "monkey-2026-12-25-401873142-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.62,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Patrol log, entry one. Score Sheet: Buffalo Bills 26.3, Denver Broncos 23.8, so this covers by -1 (47% to cover by my numbers). The pretzel guy says hi. He's not in on this one. bet365 NJ has Buffalo Bills -3.5 +108 (48.1% implied, 46.1% no-vig). Opened -1.5 -110; market has shifted 4.5% toward this side. Records say Buffalo Bills is overvalued by ~8.4%. Report says 50.3% to cash, +4.6% a unit. Prior incidents, NFL plays: 5-1-0, +9.1u. Sizing x1.60. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.07 typical margins."
+   "reasoning": "Patrol log, entry one. Score Sheet: Buffalo Bills 26.3, Denver Broncos 23.8, so this covers by -1 (47% to cover by my numbers). The pretzel guy says hi. He's not in on this one. bet365 NJ has Buffalo Bills -3.5 +108 (48.1% implied, 46.1% no-vig). Opened -1.5 -110; market has shifted 4.5% toward this side. Records say Buffalo Bills is overvalued by ~8.4%. Report says 50.3% to cash, +4.6% a unit. Prior incidents, NFL plays: 5-1-0, +9.1u. Sizing x1.60. End of shift report submitted. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.07 typical margins.",
+   "final": "Buffalo Bills 24, Denver Broncos 20",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   }
  ],
  "brain": {
@@ -3520,14 +3526,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.06986,
-   "rec": -0.02316,
-   "dog": -0.08721,
-   "home": -0.22217,
+   "move": -0.0433,
+   "rec": -0.04842,
+   "dog": -0.08691,
+   "home": -0.30574,
    "over": 0.0,
-   "long": -0.02653,
-   "proj": 0.18377,
-   "rest": 0.02389
+   "long": -0.02644,
+   "proj": 0.15668,
+   "rest": 0.02401
   },
   "segments": {
    "League: NCAAW": {
@@ -3555,52 +3561,52 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 28,
-    "w": 13,
-    "l": 15,
+    "n": 31,
+    "w": 15,
+    "l": 16,
     "p": 0,
-    "risked": 39.5,
-    "pl": -1.606
+    "risked": 44.5,
+    "pl": -0.736
    },
    "League: NFL": {
-    "n": 6,
-    "w": 5,
+    "n": 8,
+    "w": 7,
     "l": 1,
     "p": 0,
-    "risked": 10.5,
-    "pl": 9.093
+    "risked": 13.5,
+    "pl": 11.963
    },
    "Market: SPREAD": {
-    "n": 28,
-    "w": 17,
-    "l": 11,
+    "n": 31,
+    "w": 19,
+    "l": 12,
     "p": 0,
-    "risked": 43.0,
-    "pl": 6.463
+    "risked": 48.0,
+    "pl": 7.333
    },
    "Odds: fav (-149 to -101)": {
-    "n": 26,
-    "w": 16,
-    "l": 10,
+    "n": 29,
+    "w": 18,
+    "l": 11,
     "p": 0,
-    "risked": 41.5,
-    "pl": 7.743
+    "risked": 46.5,
+    "pl": 8.613
    },
    "Play: The Lock": {
-    "n": 8,
+    "n": 9,
     "w": 5,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 20.0,
-    "pl": 4.662
+    "risked": 22.0,
+    "pl": 2.662
    },
    "League: NBA": {
-    "n": 13,
+    "n": 14,
     "w": 7,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 23.5,
-    "pl": -2.594
+    "risked": 25.5,
+    "pl": -4.594
    },
    "League: NCAAB": {
     "n": 3,
@@ -3692,6 +3698,130 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Incident report: Graded 3: 2-1-0, +0.87u. Trusting home teams less now (weight -0.222 -> -0.306). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (7-1, +12.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.87,
+      "picks": [
+       {
+        "pick": "Los Angeles Lakers +1.5",
+        "price": -114,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Philadelphia 76ers 126, Los Angeles Lakers 104"
+       },
+       {
+        "pick": "Green Bay Packers +3.5",
+        "price": -120,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.25,
+        "final": "Green Bay Packers 19, Chicago Bears 21"
+       },
+       {
+        "pick": "Buffalo Bills -3.5",
+        "price": 108,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.62,
+        "final": "Buffalo Bills 24, Denver Broncos 20"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.2222,
+      "new": -0.3057,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1838,
+      "new": 0.1567,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0699,
+      "new": -0.0433,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0232,
+      "new": -0.0484,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 5,
+      "l": 4,
+      "p": 0,
+      "pl": 2.66,
+      "before": 1.263,
+      "after": 1.133
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 7,
+      "l": 7,
+      "p": 0,
+      "pl": -4.59,
+      "before": 0.89,
+      "after": 0.822
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 15,
+      "l": 16,
+      "p": 0,
+      "pl": -0.74,
+      "before": 0.951,
+      "after": 0.979
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 5,
+      "pl": -5.28
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 7,
+      "l": 1,
+      "pl": 11.96
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "text": "Incident report: Graded 1: 1-0-0, +1.85u. Trusting line movement less now (weight -0.003 -> -0.070). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (5-1, +9.1u). Leaning in.",
@@ -6358,7 +6488,7 @@
     ]
    }
   ],
-  "graded": 40,
+  "graded": 43,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -6463,6 +6593,19 @@
      "proj": 0.18377,
      "rest": 0.02389
     }
+   },
+   {
+    "date": "2026-12-25",
+    "w": {
+     "move": -0.0433,
+     "rec": -0.04842,
+     "dog": -0.08691,
+     "home": -0.30574,
+     "over": 0.0,
+     "long": -0.02644,
+     "proj": 0.15668,
+     "rest": 0.02401
+    }
    }
   ]
  },
@@ -6490,18 +6633,18 @@
    ]
   }
  },
- "updated": "2026-12-25T20:29:07.820915+00:00",
+ "updated": "2026-12-26T02:11:06.933678+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 17,
-  "losses": 13,
+  "wins": 19,
+  "losses": 14,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 5.4,
-  "risked": 48.5,
-  "roi": 0.1113,
-  "win_pct": 0.5667
+  "pending": 2,
+  "units": 6.27,
+  "risked": 53.5,
+  "roi": 0.1172,
+  "win_pct": 0.5758
  },
  "scoresheets": {
   "2026-12-17": [

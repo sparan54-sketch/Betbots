@@ -7456,8 +7456,8 @@
    "id": "ceo-2026-12-25-2-401909099-SPREAD-away",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:23:08.289167+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.943,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -7570,7 +7570,9 @@
      ]
     ]
    },
-   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Philadelphia 76ers -1.5 -106. Every bot ranked all 18 picks on the table with its own model after the debate: Monkey #3, El Chapo #3, Chode #5, Gunnin' #5, Big Boys #5, Joey #10, Kok #14. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Monkey, El Chapo. On board: Chode. Hesitant: Joey, Gunnin', Big Boys. Opposed: Kok. Votes to cut it: Joey (rounds 6, 7); Chode (round 7). Never enough to knock it off in 7 rounds. Great alignment today."
+   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Philadelphia 76ers -1.5 -106. Every bot ranked all 18 picks on the table with its own model after the debate: Monkey #3, El Chapo #3, Chode #5, Gunnin' #5, Big Boys #5, Joey #10, Kok #14. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 3 of 7 back it. Pushed for it: Monkey, El Chapo. On board: Chode. Hesitant: Joey, Gunnin', Big Boys. Opposed: Kok. Votes to cut it: Joey (rounds 6, 7); Chode (round 7). Never enough to knock it off in 7 rounds. Great alignment today.",
+   "final": "Philadelphia 76ers 126, Los Angeles Lakers 104",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   },
   {
    "event_id": "401873143",
@@ -7857,7 +7859,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: big fav (-175 to -150)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.662
     },
     "why_original": "My cousin Sal looked at this and nodded. Sal never nods. Top of my prop list today: Scheierman. Here's where the ladder starts. Look at DraftKings: Baylor Scheierman Over 3.5 rebounds -151. Implied 60.2%, true number 56.4%. Numbers guy says 56.2% to land and -6.6% a unit, and I pay him too much to argue. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Ciao.",
     "rank": 1,
@@ -7879,8 +7883,8 @@
    "id": "ceo-2026-12-25-4-401909098-PROP-over",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:23:08.289167+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -8001,7 +8005,9 @@
      ]
     ]
    },
-   "reasoning": "Quarterly targets don't hit themselves. From Joey's card: DraftKings has Baylor Scheierman Over 5.5 rebounds +212. Every bot ranked all 18 picks on the table with its own model after the debate: Big Boys #2, Gunnin' #3, Kok #7, Joey #8, Monkey #8, Chode #10, El Chapo #10. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 1 of 7 back it. Pushed for it: Big Boys. Hesitant: Joey, Kok, Chode, Gunnin', Monkey, El Chapo. Votes to cut it: Chode (rounds 5, 6, 7); El Chapo (rounds 6, 7). Never enough to knock it off in 7 rounds. Last four standing."
+   "reasoning": "Quarterly targets don't hit themselves. From Joey's card: DraftKings has Baylor Scheierman Over 5.5 rebounds +212. Every bot ranked all 18 picks on the table with its own model after the debate: Big Boys #2, Gunnin' #3, Kok #7, Joey #8, Monkey #8, Chode #10, El Chapo #10. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 1 of 7 back it. Pushed for it: Big Boys. Hesitant: Joey, Kok, Chode, Gunnin', Monkey, El Chapo. Votes to cut it: Chode (rounds 5, 6, 7); El Chapo (rounds 6, 7). Never enough to knock it off in 7 rounds. Last four standing.",
+   "final": "Baylor Scheierman: 4 rebounds",
+   "graded_at": "2026-12-26T02:11:06.933678+00:00"
   }
  ],
  "brain": {
@@ -8014,12 +8020,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.22528,
-   "rec": -0.01093,
-   "dog": -0.05789,
-   "home": -0.02718,
-   "over": 0.02818,
-   "long": 0.05985
+   "move": -0.19755,
+   "rec": -0.02281,
+   "dog": -0.05782,
+   "home": -0.05984,
+   "over": 0.02815,
+   "long": 0.05978
   },
   "segments": {
    "Market: NHL player shots": {
@@ -8055,28 +8061,28 @@
     "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 17,
-    "w": 8,
+    "n": 18,
+    "w": 9,
     "l": 9,
     "p": 0,
-    "risked": 19.0,
-    "pl": -3.942
+    "risked": 20.0,
+    "pl": -2.999
    },
    "Odds: fav (-149 to -101)": {
-    "n": 18,
-    "w": 7,
+    "n": 19,
+    "w": 8,
     "l": 11,
     "p": 0,
-    "risked": 20.0,
-    "pl": -6.53
+    "risked": 21.0,
+    "pl": -5.587
    },
    "Signal: steam (line moved our way)": {
-    "n": 8,
-    "w": 3,
+    "n": 9,
+    "w": 4,
     "l": 5,
     "p": 0,
-    "risked": 9.0,
-    "pl": -3.236
+    "risked": 10.0,
+    "pl": -2.293
    },
    "League: NCAAW": {
     "n": 8,
@@ -8175,12 +8181,12 @@
     "pl": -2.074
    },
    "League: NBA": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -2.048
+    "risked": 5.0,
+    "pl": -1.105
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -8293,9 +8299,159 @@
     "p": 0,
     "risked": 1.0,
     "pl": -1.0
+   },
+   "Market: player props": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.662
+   },
+   "Prop: NBA rebounds": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.662
+   },
+   "Prop odds: big fav (-175 to -150)": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.662
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-25",
+    "text": "Board minutes: Graded 2: 1-1-0, -0.06u. Trusting home teams less now (weight -0.027 -> -0.060). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.06,
+      "picks": [
+       {
+        "pick": "Philadelphia 76ers -1.5",
+        "price": -106,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Philadelphia 76ers 126, Los Angeles Lakers 104"
+       },
+       {
+        "pick": "Baylor Scheierman Over 5.5 rebounds",
+        "price": 212,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Baylor Scheierman: 4 rebounds"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0272,
+      "new": -0.0598,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.2253,
+      "new": -0.1976,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0109,
+      "new": -0.0228,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.1,
+      "before": 0.815,
+      "after": 0.901
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.66,
+      "before": 1.0,
+      "after": 1.085
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.66,
+      "before": 1.0,
+      "after": 1.085
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 4,
+      "l": 5,
+      "p": 0,
+      "pl": -2.29,
+      "before": 0.781,
+      "after": 0.846
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 9,
+      "l": 9,
+      "p": 0,
+      "pl": -3.0,
+      "before": 0.816,
+      "after": 0.861
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting line movement less now (weight -0.174 -> -0.225). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -11031,7 +11187,7 @@
     ]
    }
   ],
-  "graded": 41,
+  "graded": 42,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11146,12 +11302,12 @@
    {
     "date": "2026-12-25",
     "w": {
-     "move": -0.22528,
-     "rec": -0.01093,
-     "dog": -0.05789,
-     "home": -0.02718,
-     "over": 0.02818,
-     "long": 0.05985
+     "move": -0.19755,
+     "rec": -0.02281,
+     "dog": -0.05782,
+     "home": -0.05984,
+     "over": 0.02815,
+     "long": 0.05978
     }
    }
   ]
@@ -20718,17 +20874,17 @@
    ]
   }
  },
- "updated": "2026-12-25T20:29:07.820915+00:00",
+ "updated": "2026-12-26T02:11:06.933678+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 12,
-  "losses": 30,
+  "wins": 13,
+  "losses": 31,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 13.47,
-  "risked": 49.0,
-  "roi": 0.2749,
-  "win_pct": 0.2857
+  "pending": 1,
+  "units": 13.42,
+  "risked": 51.0,
+  "roi": 0.2631,
+  "win_pct": 0.2955
  }
 }

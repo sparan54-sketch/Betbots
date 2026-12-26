@@ -89,6 +89,7 @@
 
   /* ---------- content below the house ---------- */
   .below { max-width: 1240px; margin: 0 auto; padding: 22px 16px 48px; }
+  .below.rec-top { padding: 14px 16px 14px; } .below.rec-top .card { margin: 0; } .below.rec-top .tiles { margin: 0; }
   .grid { display: grid; gap: 14px; }
   .two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
   .tiles { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
@@ -3235,7 +3236,7 @@ function noticeHtml(n, b) {
       ${before}<p class="fine">Posted Fri, Dec 18, 2026 · Management</p></div></aside>`;
 }
 function postNotice(tab) {
-  const n = NOTICES[tab], below = n && document.querySelector(`#tab-${tab} .below`);
+  const n = NOTICES[tab], below = n && document.querySelector(`#tab-${tab} .below:not(.rec-top)`);
   if (!below || below.querySelector(".notice")) return;
   // a bot's card always sits above the poster (Joey's and Kok's are already up on the house; Monkey, Chode and
   // Big Boys open their .below with theirs)
@@ -3244,7 +3245,21 @@ function postNotice(tab) {
   else below.insertAdjacentHTML("afterbegin", noticeHtml(n, state.bots[NOTICE_BOT[tab]]));
 }
 function draw(tab) { drawTab(tab); postNotice(tab); }
-function drawTab(tab) { if (tab === "angry") renderAngry(); else if (tab === "cartel") renderCartel(); else if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); }
+function drawTab(tab) { if (tab === "angry") renderAngry(); else if (tab === "cartel") renderCartel(); else if (tab === "hood") renderHood(); else if (tab === "lan") renderLan(); else if (tab === "chode") renderChode(); else if (tab === "gunnin") renderGunnin(); else if (tab === "bigboys") renderBigBoys(); else if (tab === "ceo") renderCeo(); else renderHouse(tab); recordToTop(tab); }
+// Every bot's overall record sits at the very top of its tab, first thing under the tab buttons, so it's seen at a glance
+function recordToTop(tab) {
+  const el = document.getElementById("tab-" + tab); if (!el || tab === "hood") return;
+  const byHead = (sel, h, text) => [...el.querySelectorAll(sel)].find(n => (n.querySelector(h) || {}).textContent === text);
+  if (tab === "cartel" || tab === "angry") {                       // their own notebook/table styles: right under the tab's title
+    const box = el.querySelector(tab === "cartel" ? ".cartel" : ".angry"), rec = tab === "cartel" ? byHead(".c-card", "h3", "Récord") : byHead(".a-card", "h3", "my rekord");
+    if (box && rec) { rec.classList.add("rec-top"); box.querySelector("h2").after(rec); }
+    return;
+  }
+  const rec = tab === "joey" || tab === "kok" ? el.querySelector(".below > .grid.tiles") : byHead(".card", "h2", "Scoreboard");
+  if (!rec) return;
+  rec.style.marginTop = "0";
+  const top = document.createElement("div"); top.className = "below rec-top"; top.append(rec); el.prepend(top);
+}
 function xmasOn() {
   const q = new URLSearchParams(location.search).get("xmas");
   if (q !== null) return q !== "0";

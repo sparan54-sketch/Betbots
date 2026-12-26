@@ -1805,15 +1805,17 @@
    "id": "cartel-2026-12-26-401878732-SPREAD-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: EPL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Nada me gusta m\u00e1s que un buen partido de liga. Mi jugada de futbol del d\u00eda. La l\u00ednea en Fanatics NJ: Newcastle United +0.5 -115, que es 53.5% impl\u00edcito y 50.0% justo. Abri\u00f3 en +0.5 -110 y el mercado se movi\u00f3 3.2% hacia este lado. Seg\u00fan la tabla, a Newcastle United lo tienen subestimado por un 6.1%. Mi n\u00famero: 50.8% de que pegue, valor esperado de -5.1% por unidad. Mi memoria en favoritos: 6-6-0, -4.5u (tama\u00f1o x1.09). Pizarr\u00f3n flaco: no hay ventaja clara, es la jugada para completar las cinco, chiquita. Salud, y que caiga."
+   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Nada me gusta m\u00e1s que un buen partido de liga. Mi jugada de futbol del d\u00eda. La l\u00ednea en Fanatics NJ: Newcastle United +0.5 -115, que es 53.5% impl\u00edcito y 50.0% justo. Abri\u00f3 en +0.5 -110 y el mercado se movi\u00f3 3.2% hacia este lado. Seg\u00fan la tabla, a Newcastle United lo tienen subestimado por un 6.1%. Mi n\u00famero: 50.8% de que pegue, valor esperado de -5.1% por unidad. Mi memoria en favoritos: 6-6-0, -4.5u (tama\u00f1o x1.09). Pizarr\u00f3n flaco: no hay ventaja clara, es la jugada para completar las cinco, chiquita. Salud, y que caiga.",
+   "final": "Manchester City 2, Newcastle United 1",
+   "graded_at": "2026-12-26T23:31:39.381414+00:00"
   },
   {
    "event_id": "401910194",
@@ -1953,15 +1955,17 @@
    "id": "cartel-2026-12-26-401874418-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.232,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Arr\u00edmense a la mesa, que aqu\u00ed se reparte la sabidur\u00eda. Le entro a lo universitario cuando el n\u00famero lo pide. bet365 NJ ofrece James Madison Dukes -9.5 -112. Impl\u00edcito 52.8%; sin la comisi\u00f3n queda en 50.4%. La l\u00ednea de apertura fue -2.5 -115, y el dinero la empuj\u00f3 22.5% hacia este lado. Viendo los r\u00e9cords, James Madison Dukes est\u00e1 sobrevalorado por cerca de 12.9%. Yo lo tengo en 57.8% de que se cobre, +9.4% por unidad. As\u00ed me ha ido en apuestas de F\u00fatbol americano universitario: 3-3-0, -4.6u, por eso el tama\u00f1o va x0.59. Al final se cuentan los billetes."
+   "reasoning": "Arr\u00edmense a la mesa, que aqu\u00ed se reparte la sabidur\u00eda. Le entro a lo universitario cuando el n\u00famero lo pide. bet365 NJ ofrece James Madison Dukes -9.5 -112. Impl\u00edcito 52.8%; sin la comisi\u00f3n queda en 50.4%. La l\u00ednea de apertura fue -2.5 -115, y el dinero la empuj\u00f3 22.5% hacia este lado. Viendo los r\u00e9cords, James Madison Dukes est\u00e1 sobrevalorado por cerca de 12.9%. Yo lo tengo en 57.8% de que se cobre, +9.4% por unidad. As\u00ed me ha ido en apuestas de F\u00fatbol americano universitario: 3-3-0, -4.6u, por eso el tama\u00f1o va x0.59. Al final se cuentan los billetes.",
+   "final": "James Madison Dukes 31, Pittsburgh Panthers 17",
+   "graded_at": "2026-12-26T23:31:39.381414+00:00"
   },
   {
    "event_id": "401874420",
@@ -2121,12 +2125,12 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.3964,
-   "rec": 0.10749,
-   "dog": -0.036,
-   "home": -0.12818,
-   "over": -0.02941,
-   "long": -0.12977
+   "move": 0.43736,
+   "rec": 0.08241,
+   "dog": -0.0358,
+   "home": -0.18329,
+   "over": -0.02933,
+   "long": -0.12969
   },
   "segments": {
    "League: NCAAB": {
@@ -2162,12 +2166,12 @@
     "pl": -2.135
    },
    "League: EPL": {
-    "n": 1,
+    "n": 2,
     "w": 1,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": 2.74
+    "risked": 4.0,
+    "pl": 0.74
    },
    "Market: TOTAL": {
     "n": 3,
@@ -2186,12 +2190,12 @@
     "pl": -0.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 13,
-    "w": 7,
-    "l": 6,
+    "n": 15,
+    "w": 8,
+    "l": 7,
     "p": 0,
-    "risked": 27.0,
-    "pl": -2.31
+    "risked": 31.5,
+    "pl": -2.078
    },
    "League: NBA": {
     "n": 8,
@@ -2202,28 +2206,28 @@
     "pl": -3.459
    },
    "Market: SPREAD": {
-    "n": 9,
-    "w": 5,
-    "l": 4,
+    "n": 11,
+    "w": 6,
+    "l": 5,
     "p": 0,
-    "risked": 15.0,
-    "pl": 1.098
+    "risked": 19.5,
+    "pl": 1.33
    },
    "Odds: fav (-149 to -101)": {
-    "n": 12,
-    "w": 6,
-    "l": 6,
+    "n": 14,
+    "w": 7,
+    "l": 7,
     "p": 0,
-    "risked": 24.5,
-    "pl": -4.55
+    "risked": 29.0,
+    "pl": -4.318
    },
    "League: NCAAF": {
-    "n": 6,
-    "w": 3,
+    "n": 7,
+    "w": 4,
     "l": 3,
     "p": 0,
-    "risked": 13.0,
-    "pl": -4.591
+    "risked": 15.5,
+    "pl": -2.359
    },
    "Signal: fade (line moved against)": {
     "n": 3,
@@ -2251,6 +2255,105 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Apuntes de la mesa: Calificadas 2: 1-1-0, +0.23u. Ahora conf\u00edo menos en los locales (peso -0.128 -> -0.183). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.23,
+      "picks": [
+       {
+        "pick": "Newcastle United +0.5",
+        "price": -115,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Manchester City 2, Newcastle United 1"
+       },
+       {
+        "pick": "James Madison Dukes -9.5",
+        "price": -112,
+        "units": 2.5,
+        "result": "win",
+        "pl": 2.23,
+        "final": "James Madison Dukes 31, Pittsburgh Panthers 17"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1282,
+      "new": -0.1833,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3964,
+      "new": 0.4374,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1075,
+      "new": 0.0824,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: EPL",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.74,
+      "before": 1.368,
+      "after": 1.077
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": -2.36,
+      "before": 0.745,
+      "after": 0.872
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 7,
+      "l": 7,
+      "p": 0,
+      "pl": -4.32,
+      "before": 0.819,
+      "after": 0.845
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Apuntes de la mesa: Calificadas 2: 1-1-0, -0.20u. Ahora conf\u00edo menos en los locales (peso -0.068 -> -0.128). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
@@ -3675,7 +3778,7 @@
     ]
    }
   ],
-  "graded": 25,
+  "graded": 27,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -3735,28 +3838,28 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": 0.3964,
-     "rec": 0.10749,
-     "dog": -0.036,
-     "home": -0.12818,
-     "over": -0.02941,
-     "long": -0.12977
+     "move": 0.43736,
+     "rec": 0.08241,
+     "dog": -0.0358,
+     "home": -0.18329,
+     "over": -0.02933,
+     "long": -0.12969
     }
    }
   ]
  },
- "updated": "2026-12-26T19:21:37.314725+00:00",
+ "updated": "2026-12-26T23:31:39.381414+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 9,
-  "losses": 16,
+  "wins": 10,
+  "losses": 17,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -10.45,
-  "risked": 50.0,
-  "roi": -0.209,
-  "win_pct": 0.36
+  "pending": 3,
+  "units": -10.21,
+  "risked": 54.5,
+  "roi": -0.1873,
+  "win_pct": 0.3704
  }
 }

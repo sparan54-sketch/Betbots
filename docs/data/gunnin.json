@@ -4408,15 +4408,17 @@
    "id": "gunnin-2026-12-26-401874418-ML-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAF",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "*spurs jinglin'* Here we go. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Somebody at the food court asked if I was lost. Nope. Just f-figurin' longshots. bet365 NJ has Pittsburgh Panthers ML +290 (25.6% implied, 24.6% no-vig). Line opened +114. Wind's blown it 19.9% away from our side. The ledger's got Pittsburgh Panthers undervalued by about 21.5%, s-sugar. Figure it 28.8% to hit, partner, and +12.5% on every unit. My dog (+200 to +399) shots have gone 5-21-0 for -13.2u; sizin' her x0.73. Gunnin' and g-gunnin'. Action Network keeps the money tally."
+   "reasoning": "*spurs jinglin'* Here we go. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Somebody at the food court asked if I was lost. Nope. Just f-figurin' longshots. bet365 NJ has Pittsburgh Panthers ML +290 (25.6% implied, 24.6% no-vig). Line opened +114. Wind's blown it 19.9% away from our side. The ledger's got Pittsburgh Panthers undervalued by about 21.5%, s-sugar. Figure it 28.8% to hit, partner, and +12.5% on every unit. My dog (+200 to +399) shots have gone 5-21-0 for -13.2u; sizin' her x0.73. Gunnin' and g-gunnin'. Action Network keeps the money tally.",
+   "final": "James Madison Dukes 31, Pittsburgh Panthers 17",
+   "graded_at": "2026-12-26T23:31:39.381414+00:00"
   },
   {
    "event_id": "401892999",
@@ -4676,15 +4678,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.00172,
-   "rec": 0.06017,
-   "dog": -0.06322,
-   "home": 0.02613,
+   "move": 0.03629,
+   "rec": 0.04156,
+   "dog": -0.08045,
+   "home": 0.00879,
    "over": -0.00206,
-   "long": -0.00986,
-   "due": 0.32731,
-   "hot": 0.28669,
-   "obvious": 0.25451,
+   "long": -0.00985,
+   "due": 0.32728,
+   "hot": 0.28671,
+   "obvious": 0.23725,
    "tennis": 0.12
   },
   "segments": {
@@ -4705,12 +4707,12 @@
     "pl": 17.7
    },
    "Market: ML": {
-    "n": 39,
+    "n": 40,
     "w": 7,
-    "l": 32,
+    "l": 33,
     "p": 0,
-    "risked": 60.5,
-    "pl": 9.906
+    "risked": 62.0,
+    "pl": 8.406
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 9,
@@ -4721,20 +4723,20 @@
     "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 26,
+    "n": 27,
     "w": 5,
-    "l": 21,
+    "l": 22,
     "p": 0,
-    "risked": 51.5,
-    "pl": -13.2
+    "risked": 53.0,
+    "pl": -14.7
    },
    "Signal: too obvious": {
-    "n": 22,
+    "n": 23,
     "w": 4,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 35.5,
-    "pl": 10.7
+    "risked": 37.0,
+    "pl": 9.2
    },
    "League: NHL": {
     "n": 7,
@@ -4809,12 +4811,12 @@
     "pl": -6.574
    },
    "League: NCAAF": {
-    "n": 4,
+    "n": 5,
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 5.0,
-    "pl": -3.194
+    "risked": 6.5,
+    "pl": -4.694
    },
    "Odds: fav (-149 to -101)": {
     "n": 4,
@@ -4890,6 +4892,134 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.50u. Trusting line movement more now (weight +0.002 -> +0.036). Cold spot: Odds: dog (+200 to +399) (5-22, -14.7u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-12, +33.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Pittsburgh Panthers ML",
+        "price": 290,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "James Madison Dukes 31, Pittsburgh Panthers 17"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0017,
+      "new": 0.0363,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0602,
+      "new": 0.0416,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0261,
+      "new": 0.0088,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2545,
+      "new": 0.2372,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0632,
+      "new": -0.0804,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -4.69,
+      "before": 0.74,
+      "after": 0.666
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: too obvious",
+      "w": 4,
+      "l": 19,
+      "p": 0,
+      "pl": 9.2,
+      "before": 1.419,
+      "after": 1.35
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 7,
+      "l": 33,
+      "p": 0,
+      "pl": 8.41,
+      "before": 1.244,
+      "after": 1.199
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 5,
+      "l": 22,
+      "p": 0,
+      "pl": -14.7,
+      "before": 0.717,
+      "after": 0.696
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 5,
+      "l": 22,
+      "pl": -14.7
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 4,
+      "l": 12,
+      "pl": 33.4
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Cold spot: Odds: longshot (+400 to +1000) (0-9, -14.0u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-12, +33.4u). Leaning in.",
@@ -7885,7 +8015,7 @@
     ]
    }
   ],
-  "graded": 53,
+  "graded": 54,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8055,31 +8185,31 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": 0.00172,
-     "rec": 0.06017,
-     "dog": -0.06322,
-     "home": 0.02613,
+     "move": 0.03629,
+     "rec": 0.04156,
+     "dog": -0.08045,
+     "home": 0.00879,
      "over": -0.00206,
-     "long": -0.00986,
-     "due": 0.32731,
-     "hot": 0.28669,
-     "obvious": 0.25451,
+     "long": -0.00985,
+     "due": 0.32728,
+     "hot": 0.28671,
+     "obvious": 0.23725,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-26T19:21:37.314725+00:00",
+ "updated": "2026-12-26T23:31:39.381414+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 11,
-  "losses": 45,
+  "losses": 46,
   "pushes": 0,
   "voids": 2,
-  "pending": 5,
-  "units": 4.93,
-  "risked": 86.5,
-  "roi": 0.057,
-  "win_pct": 0.1964
+  "pending": 4,
+  "units": 3.43,
+  "risked": 88.0,
+  "roi": 0.039,
+  "win_pct": 0.193
  }
 }

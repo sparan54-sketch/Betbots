@@ -7381,22 +7381,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "Pour yourself an espresso and pay attention. The line moved, and lines don't move by accident. Somebody knows something. The window at bet365 NJ says Minnesota Timberwolves -5.5 -105: 51.2% on paper, 48.9% honest. This thing opened +3.5 -102. Since then the market's moved 25.2% toward us. Records say Minnesota Timberwolves is overvalued by ~2.2%. The family's number: 55.4% to cash, +8.2% per unit in expectation. History lesson, steam (line moved our way) plays: 15-23-0 for -7.3u. That's why it's x0.82. The envelope's already sealed."
    },
    "id": "joey-2026-12-25-401909100-SPREAD-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Pour yourself an espresso and pay attention. The line moved, and lines don't move by accident. Somebody knows something. The window at bet365 NJ says Minnesota Timberwolves -5.5 -105: 51.2% on paper, 48.9% honest. This thing opened +3.5 -102. Since then the market's moved 25.2% toward us. Records say Minnesota Timberwolves is overvalued by ~2.2%. The family's number: 55.4% to cash, +8.2% per unit in expectation. History lesson, steam (line moved our way) plays: 15-23-0 for -7.3u. That's why it's x0.82. The envelope's already sealed. I like the side, I don't like the price. So it's Minnesota Timberwolves -6.5 +115 at BetRivers, not Minnesota Timberwolves -5.5 -105."
+   "reasoning": "Pour yourself an espresso and pay attention. The line moved, and lines don't move by accident. Somebody knows something. The window at bet365 NJ says Minnesota Timberwolves -5.5 -105: 51.2% on paper, 48.9% honest. This thing opened +3.5 -102. Since then the market's moved 25.2% toward us. Records say Minnesota Timberwolves is overvalued by ~2.2%. The family's number: 55.4% to cash, +8.2% per unit in expectation. History lesson, steam (line moved our way) plays: 15-23-0 for -7.3u. That's why it's x0.82. The envelope's already sealed. I like the side, I don't like the price. So it's Minnesota Timberwolves -6.5 +115 at BetRivers, not Minnesota Timberwolves -5.5 -105.",
+   "final": "Oklahoma City Thunder 114, Minnesota Timberwolves 107",
+   "graded_at": "2026-12-26T17:26:38.862219+00:00"
   },
   {
    "event_id": "401909099",
@@ -7811,6 +7815,504 @@
    "reasoning": "Capisce? Here's the play. Castle is on my short list today. The family takes the bigger number on him. DraftKings has Stephon Castle Over 6.5 rebounds +212 (32.0% implied, 30.0% no-vig). 29.8% it comes through; the expected take is -6.9% per unit. Family history on player props plays: 8-13-0, -24.0u (sizing x0.56). Capisce.",
    "final": "Stephon Castle: 3 rebounds",
    "graded_at": "2026-12-25T20:29:07.820915+00:00"
+  },
+  {
+   "event_id": "401874419",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-26T20:30Z",
+   "matchup": "Illinois Fighting Illini @ North Carolina Tar Heels",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Illinois Fighting Illini",
+   "pick": "Illinois Fighting Illini +7",
+   "line": 7.0,
+   "open_line": null,
+   "price": 105,
+   "open_price": null,
+   "implied": 0.4878,
+   "fair": 0.5,
+   "prob": 0.5344,
+   "ev": 0.0203,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -1.05,
+    "rec": 0.5763456213403556,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -1.3
+   },
+   "forced": false,
+   "seg_mult": 1.362,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/81b0c9d71581164c4ad3a7649eb2eb90/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/81b0c9d71581164c4ad3a7649eb2eb90/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-26T17:27:10+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 43,
+    "money": 17,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 57,
+     "money": 83
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Illinois Fighting Illini +7.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 7.5,
+     "price": -110,
+     "implied": 0.5238,
+     "fair": 0.5,
+     "prob": 0.5344,
+     "ev": 0.0203,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+     "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+     "read_at": "2026-12-26T17:26:49+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)",
+      "theScore Bet NJ (Action Network)"
+     ],
+     "open_line": 4.0,
+     "open_price": -112,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAF",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "This stays between us. Boring wins pay for the house. bet365 NJ has Illinois Fighting Illini +7.5 -110 (52.4% implied, 50.0% no-vig). Opened +4 -112; market has shifted 10.5% away from this side. Records say Illinois Fighting Illini is undervalued by ~11.5%. Bottom line: 53.4% to cash, EV +2.0% per unit. History lesson, NCAAF plays: 2-3-0 for +6.2u. That's why it's x1.36. That's business."
+   },
+   "id": "joey-2026-12-26-401874419-SPREAD-away",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "This stays between us. Boring wins pay for the house. bet365 NJ has Illinois Fighting Illini +7.5 -110 (52.4% implied, 50.0% no-vig). Opened +4 -112; market has shifted 10.5% away from this side. Records say Illinois Fighting Illini is undervalued by ~11.5%. Bottom line: 53.4% to cash, EV +2.0% per unit. History lesson, NCAAF plays: 2-3-0 for +6.2u. That's why it's x1.36. That's business. I like the side, I don't like the price. So it's Illinois Fighting Illini +7 +105 at Bovada, not Illinois Fighting Illini +7.5 -110."
+  },
+  {
+   "event_id": "401874422",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2026-12-27T00:30Z",
+   "matchup": "Minnesota Golden Gophers @ UCF Knights",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Minnesota Golden Gophers",
+   "pick": "Minnesota Golden Gophers +3",
+   "line": 3.0,
+   "open_line": null,
+   "price": 114,
+   "open_price": null,
+   "implied": 0.4673,
+   "fair": 0.4978,
+   "prob": 0.5299,
+   "ev": 0.0161,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -0.21693879786238934,
+    "rec": 0.27750750028980564,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.9
+   },
+   "forced": false,
+   "seg_mult": 1.291,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/91cd365f6b05c2b79cfade8a41549b89/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/events/91cd365f6b05c2b79cfade8a41549b89/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-26T17:27:11+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 48,
+    "money": 30,
+    "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 52,
+     "money": 70
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Minnesota Golden Gophers +3.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 3.5,
+     "price": -109,
+     "implied": 0.5215,
+     "fair": 0.4978,
+     "prob": 0.5299,
+     "ev": 0.0161,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/ncaaf/odds",
+     "fetched_from": "https://www.actionnetwork.com/ncaaf/odds",
+     "read_at": "2026-12-26T17:26:49+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)",
+      "theScore Bet NJ (Action Network)"
+     ],
+     "open_line": 3.5,
+     "open_price": -118,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NCAAF",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: record edge"
+     ]
+    },
+    "why_original": "Pull up a chair. Not that one. Points are insurance, and the family's always insured. Look at bet365 NJ: Minnesota Golden Gophers +3.5 -109. Implied 52.1%, true number 49.8%. This thing opened +3.5 -118. Since then the market's moved 2.2% away from us. Win-loss books have Minnesota Golden Gophers undervalued by roughly 5.5%. Way I figure it: 53.0% to cash, EV +1.6% a unit. The ledger on NCAAF plays reads 2-3-0, +6.2u; sizing x1.29. The envelope's already sealed."
+   },
+   "id": "joey-2026-12-26-401874422-SPREAD-away",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Pull up a chair. Not that one. Points are insurance, and the family's always insured. Look at bet365 NJ: Minnesota Golden Gophers +3.5 -109. Implied 52.1%, true number 49.8%. This thing opened +3.5 -118. Since then the market's moved 2.2% away from us. Win-loss books have Minnesota Golden Gophers undervalued by roughly 5.5%. Way I figure it: 53.0% to cash, EV +1.6% a unit. The ledger on NCAAF plays reads 2-3-0, +6.2u; sizing x1.29. The envelope's already sealed. We don't lay juice in this family. Minnesota Golden Gophers +3.5 -109 becomes Minnesota Golden Gophers +3 +114 at BetRivers."
+  },
+  {
+   "event_id": "401910189",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-26T22:00Z",
+   "matchup": "Indiana Pacers @ Utah Jazz",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Indiana Pacers",
+   "pick": "Indiana Pacers -4",
+   "line": -4.0,
+   "open_line": null,
+   "price": 105,
+   "open_price": null,
+   "implied": 0.4878,
+   "fair": 0.5863,
+   "prob": 0.6129,
+   "ev": 0.0033,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.05324728594594097,
+    "rec": 0.13817654261848555,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.55
+   },
+   "forced": false,
+   "seg_mult": 0.613,
+   "book": "Bovada",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/6d44f442ccd625d5aa74066003030039/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/6d44f442ccd625d5aa74066003030039/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-26T17:27:11+00:00",
+   "books_checked": [
+    "Bovada (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 76,
+    "money": 65,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 24,
+     "money": 35
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Indiana Pacers ML",
+     "market": "ML",
+     "side": "away",
+     "line": 0,
+     "price": -157,
+     "implied": 0.6109,
+     "fair": 0.5863,
+     "prob": 0.6129,
+     "ev": 0.0033,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nba/odds",
+     "fetched_from": "https://www.actionnetwork.com/nba/odds",
+     "read_at": "2026-12-26T17:26:49+00:00",
+     "books_checked": [
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": null,
+     "open_price": -145,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NBA",
+      "Market: ML",
+      "Odds: fav (-149 to -101)",
+      "Signal: no strong signal"
+     ]
+    },
+    "why_original": "Here's how it's gonna go. Favorites pay the rent. Longshots pay for regret. Over at bet365 NJ: Indiana Pacers ML -157. That's 61.1% implied, 58.6% no-vig. The record don't lie: Indiana Pacers is undervalued by ~2.8%. My accountant says 61.3% to cash, EV +0.3% per unit. We been down this road: NBA plays are 5-7-0, -4.4u, so we size it x0.61. Go have a cannoli."
+   },
+   "id": "joey-2026-12-26-401910189-SPREAD-away",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Here's how it's gonna go. Favorites pay the rent. Longshots pay for regret. Over at bet365 NJ: Indiana Pacers ML -157. That's 61.1% implied, 58.6% no-vig. The record don't lie: Indiana Pacers is undervalued by ~2.8%. My accountant says 61.3% to cash, EV +0.3% per unit. We been down this road: NBA plays are 5-7-0, -4.4u, so we size it x0.61. Go have a cannoli. Same team, better number: Indiana Pacers -4 +105 at Bovada in place of Indiana Pacers ML -157."
+  },
+  {
+   "event_id": "401910193",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T01:00Z",
+   "matchup": "Phoenix Suns @ Dallas Mavericks",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Zaccharie Risacher Over 2.5 assists",
+   "line": 2.5,
+   "open_line": null,
+   "price": 529,
+   "open_price": null,
+   "implied": 0.159,
+   "fair": 0.1493,
+   "prob": 0.125,
+   "ev": -0.214,
+   "units": 4.0,
+   "signal": "no strong signal",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.607,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910193/competitions/401910193/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910193/competitions/401910193/odds/100/propBets",
+   "read_at": "2026-12-26T17:27:09+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Zaccharie Risacher Over 1.5 assists",
+     "market": "PROP",
+     "side": "over",
+     "line": 1.5,
+     "price": 163,
+     "implied": 0.3802,
+     "fair": 0.3571,
+     "prob": 0.3113,
+     "ev": -0.1813,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910193/competitions/401910193/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910193/competitions/401910193/odds/100/propBets",
+     "read_at": "2026-12-26T17:27:09+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "short dog (+100 to +199)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA assists",
+      "Prop odds: short dog (+100 to +199)"
+     ]
+    },
+    "why_original": "Grab a cannoli and listen. Top of my prop list today: Risacher. Here's where the ladder starts. The window at DraftKings says Zaccharie Risacher Over 1.5 assists +163: 38.0% on paper, 35.7% honest. We got it 31.1% to hit, which works out to -18.1% on every unit. Family history on player props plays: 9-14-0, -25.7u (sizing x0.61). Tell your mother I said hello.",
+    "rank": 1,
+    "stake_why": "alt props +7% ROI over 14 graded: 4u each"
+   },
+   "player": "Zaccharie Risacher",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-26-401910193-PROP-over-alt-zaccharierisacher",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA assists",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "You didn't hear this from me. I like Risacher, so we don't take the short price. Up the ladder, two-to-one or better. Zaccharie Risacher Over 2.5 assists sits at +529 over at DraftKings (15.9% implied, 14.9% once the house cut's gone). Run it through the family's math: 12.5% to cash, -21.4% per unit. I remember every player props play: 9-14-0, -25.7u, so the size is x0.61. My door's always open. Knock first."
+  },
+  {
+   "event_id": "401910191",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T00:00Z",
+   "matchup": "Toronto Raptors @ Orlando Magic",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Immanuel Quickley Over 7.5 assists",
+   "line": 7.5,
+   "open_line": null,
+   "price": 216,
+   "open_price": null,
+   "implied": 0.3165,
+   "fair": 0.2965,
+   "prob": 0.2949,
+   "ev": -0.0681,
+   "units": 4.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.508,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910191/competitions/401910191/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910191/competitions/401910191/odds/100/propBets",
+   "read_at": "2026-12-26T17:27:06+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Immanuel Quickley Over 5.5 assists",
+     "market": "PROP",
+     "side": "over",
+     "line": 5.5,
+     "price": -150,
+     "implied": 0.6,
+     "fair": 0.5622,
+     "prob": 0.5603,
+     "ev": -0.0662,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910191/competitions/401910191/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910191/competitions/401910191/odds/100/propBets",
+     "read_at": "2026-12-26T17:27:06+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "big fav (-175 to -150)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA assists",
+      "Prop odds: big fav (-175 to -150)"
+     ]
+    },
+    "why_original": "Forty years in this business. Listen. Top of my prop list today: Quickley. Here's where the ladder starts. DraftKings is dealin' Immanuel Quickley Over 5.5 assists -150. Implied 60.0%; take the vig out and it's 56.2%. 56.0% it comes through; the expected take is -6.6% per unit. The books on player props plays: 9-14-0, -25.7u (sizing x0.51). Respect the number.",
+    "rank": 2,
+    "stake_why": "alt props +7% ROI over 14 graded: 4u each"
+   },
+   "player": "Immanuel Quickley",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-26-401910191-PROP-over-alt-immanuelquickley",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA assists",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Lean in. Walls got ears. Quickley is on my short list today. The family takes the bigger number on him. DraftKings is pricin' Immanuel Quickley Over 7.5 assists at +216; that's 31.6% implied, 29.6% with the juice squeezed out. My number: 29.5% to cash, EV -6.8% per unit. I keep a little black book. player props plays: 9-14-0, -25.7u. Size x0.51. Now get outta here."
   }
  ],
  "brain": {
@@ -7823,11 +8325,11 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.20029,
-   "rec": 0.41046,
-   "dog": -0.24515,
-   "home": -0.01916,
-   "over": -0.00773,
+   "move": 0.13476,
+   "rec": 0.41391,
+   "dog": -0.24498,
+   "home": -0.05202,
+   "over": -0.00772,
    "long": -0.3
   },
   "segments": {
@@ -7840,28 +8342,28 @@
     "pl": 1.738
    },
    "Market: SPREAD": {
-    "n": 55,
+    "n": 56,
     "w": 26,
-    "l": 29,
+    "l": 30,
     "p": 0,
-    "risked": 84.0,
-    "pl": -0.867
+    "risked": 85.5,
+    "pl": -2.367
    },
    "Odds: fav (-149 to -101)": {
-    "n": 64,
+    "n": 65,
     "w": 32,
-    "l": 32,
+    "l": 33,
     "p": 0,
-    "risked": 95.5,
-    "pl": 0.508
+    "risked": 97.0,
+    "pl": -0.992
    },
    "Signal: steam (line moved our way)": {
-    "n": 39,
+    "n": 40,
     "w": 15,
-    "l": 24,
+    "l": 25,
     "p": 0,
-    "risked": 63.5,
-    "pl": -8.296
+    "risked": 65.0,
+    "pl": -9.796
    },
    "League: LALIGA": {
     "n": 1,
@@ -7888,12 +8390,12 @@
     "pl": -2.773
    },
    "League: NBA": {
-    "n": 11,
+    "n": 12,
     "w": 5,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 16.0,
-    "pl": -2.925
+    "risked": 17.5,
+    "pl": -4.425
    },
    "Market: ML": {
     "n": 16,
@@ -8065,6 +8567,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Note to the family: Graded 1: 0-1-0, -1.50u. Trusting line movement less now (weight +0.200 -> +0.135). Cold spot: Market: player props (9-14, -25.7u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Minnesota Timberwolves -6.5",
+        "price": 115,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Oklahoma City Thunder 114, Minnesota Timberwolves 107"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2003,
+      "new": 0.1348,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0192,
+      "new": -0.052,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4105,
+      "new": 0.4139,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 5,
+      "l": 7,
+      "p": 0,
+      "pl": -4.42,
+      "before": 0.846,
+      "after": 0.787
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 26,
+      "l": 30,
+      "p": 0,
+      "pl": -2.37,
+      "before": 0.986,
+      "after": 0.962
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 15,
+      "l": 25,
+      "p": 0,
+      "pl": -9.8,
+      "before": 0.839,
+      "after": 0.816
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 9,
+      "l": 14,
+      "pl": -25.67
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 3,
+      "pl": 6.16
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Note to the family: Graded 3: 0-3-0, -7.50u. Trusting home teams less now (weight +0.043 -> -0.019). Cold spot: Market: player props (9-14, -25.7u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
@@ -11861,7 +12461,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 77,
+  "graded": 78,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -12049,20 +12649,31 @@
      "over": -0.00773,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-26",
+    "w": {
+     "move": 0.13476,
+     "rec": 0.41391,
+     "dog": -0.24498,
+     "home": -0.05202,
+     "over": -0.00772,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-26T02:11:06.933678+00:00",
+ "updated": "2026-12-26T17:26:39.901532+00:00",
  "summary": {
   "wins": 15,
-  "losses": 19,
+  "losses": 20,
   "pushes": 0,
   "voids": 0,
-  "pending": 1,
-  "units": 14.33,
-  "risked": 106.5,
-  "roi": 0.1346,
-  "win_pct": 0.4412
+  "pending": 5,
+  "units": 12.83,
+  "risked": 108.0,
+  "roi": 0.1188,
+  "win_pct": 0.4286
  },
  "preseason": [
   {
@@ -12769,6 +13380,6 @@
     "original": -23.034
    }
   ],
-  "pending": 0
+  "pending": 2
  }
 }

@@ -6202,15 +6202,17 @@
    "id": "chode-2026-12-25-401909100-SPREAD-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Kok Fade",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*wipes cheese dust on the cushion* KOK FADE. Kok Bot's owner put 1.0u on Oklahoma City Thunder ML +175. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Sittin' at bet365 NJ: Minnesota Timberwolves -5.5 -105, 51.2% implied, 48.9% real. Opened +3.5 -102; market has shifted 25.2% toward this side. Standings got Minnesota Timberwolves overvalued by about 2.2%. My number: 56.4% to cash, EV +10.0% per unit. Been here before: SPREAD plays went 11-24-0, -21.4u. Sizing x0.47. Couch don't lie. Public split: 67% of tickets, 76% of the money on this side (Action Network). Faded Kok's Oklahoma City Thunder ML +175: my number on it was 28.4%, EV -21.8%; the exact other side was out of range, so this is the in-range fade of the same game."
+   "reasoning": "*wipes cheese dust on the cushion* KOK FADE. Kok Bot's owner put 1.0u on Oklahoma City Thunder ML +175. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Sittin' at bet365 NJ: Minnesota Timberwolves -5.5 -105, 51.2% implied, 48.9% real. Opened +3.5 -102; market has shifted 25.2% toward this side. Standings got Minnesota Timberwolves overvalued by about 2.2%. My number: 56.4% to cash, EV +10.0% per unit. Been here before: SPREAD plays went 11-24-0, -21.4u. Sizing x0.47. Couch don't lie. Public split: 67% of tickets, 76% of the money on this side (Action Network). Faded Kok's Oklahoma City Thunder ML +175: my number on it was 28.4%, EV -21.8%; the exact other side was out of range, so this is the in-range fade of the same game.",
+   "final": "Oklahoma City Thunder 114, Minnesota Timberwolves 107",
+   "graded_at": "2026-12-26T17:26:38.862219+00:00"
   },
   {
    "event_id": "401873142",
@@ -6350,15 +6352,17 @@
    "id": "chode-2026-12-25-401909101-ML-home",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Play: Home Dog",
     "League: NBA",
     "Market: ML",
     "Odds: short dog (+100 to +199)"
    ],
-   "reasoning": "Commercial break, so here's the play. HOME DOG of the night. Getting points at home? The couch loves a home dog. bet365 NJ has Golden State Warriors ML +162 (38.2% implied, 36.6% no-vig). It opened +114 and the sharps pushed it 7.9% away from us. Records say Golden State Warriors is undervalued by ~15.9%. 42.7% to cash, EV +11.8%. Did that math with a beer in my hand. Couch records on short dog (+100 to +199) plays: 10-18-0, -8.8u; sizing x0.96. Remote's mine till this cashes. Public split: 29% of tickets, 62% of the money on this side (Action Network)."
+   "reasoning": "Commercial break, so here's the play. HOME DOG of the night. Getting points at home? The couch loves a home dog. bet365 NJ has Golden State Warriors ML +162 (38.2% implied, 36.6% no-vig). It opened +114 and the sharps pushed it 7.9% away from us. Records say Golden State Warriors is undervalued by ~15.9%. 42.7% to cash, EV +11.8%. Did that math with a beer in my hand. Couch records on short dog (+100 to +199) plays: 10-18-0, -8.8u; sizing x0.96. Remote's mine till this cashes. Public split: 29% of tickets, 62% of the money on this side (Action Network).",
+   "final": "Denver Nuggets 116, Golden State Warriors 108",
+   "graded_at": "2026-12-26T17:26:38.862219+00:00"
   },
   {
    "event_id": "401873143",
@@ -6423,6 +6427,310 @@
    "id": "chode-2026-12-25-401873143-TOTAL-under",
    "date": "2026-12-25",
    "made_at": "2026-12-25T04:22:35.284773+00:00",
+   "result": "win",
+   "pl": 1.471,
+   "segments": [
+    "League: NFL",
+    "Market: TOTAL",
+    "Odds: fav (-149 to -101)",
+    "Signal: sharp money"
+   ],
+   "reasoning": "Pause the game, this is important. The money's on this side even though the tickets aren't. Follow the big wallets. Under 38.5 -102 at bet365 NJ. 50.5% implied, 48.3% if you take out the house cut. Was 47.5 -110 this morning; 13.5% of steam toward us since. I got it 55.6% to hit, +10.0% a unit. Been here before: fav (-149 to -101) plays went 21-26-0, -11.7u. Sizing x0.49. Clicker down, ticket in. Public split: 17% of tickets, 22% of the money on this side (Action Network).",
+   "final": "Los Angeles Rams 13, Seattle Seahawks 20",
+   "graded_at": "2026-12-26T17:26:38.862219+00:00"
+  },
+  {
+   "event_id": "401892999",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-27T00:00Z",
+   "matchup": "Pittsburgh Penguins @ Carolina Hurricanes",
+   "market": "TOTAL",
+   "side": "under",
+   "team": null,
+   "pick": "Under 6.5",
+   "line": 6.5,
+   "open_line": 6.5,
+   "price": -120,
+   "open_price": -102,
+   "implied": 0.5455,
+   "fair": 0.5217,
+   "prob": 0.5803,
+   "ev": 0.0638,
+   "units": 1.5,
+   "signal": "sharp money",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.34728251432540325,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "sharp": 0.8
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-26T17:26:49+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "kok fade",
+   "public": {
+    "tickets": 9,
+    "money": 10,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 91,
+     "money": 90
+    }
+   },
+   "faded": {
+    "id": "kok-2026-12-26-401892999-TOTAL-over",
+    "pick": "Over 6.5",
+    "price": 100,
+    "units": 1.0,
+    "his_prob": 0.4197,
+    "his_ev": -0.1605,
+    "exact": true
+   },
+   "id": "chode-2026-12-26-401892999-TOTAL-under",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Kok Fade",
+    "League: NHL",
+    "Market: TOTAL",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "*finishes a cold one* KOK FADE. Somebody check on Kok Bot's owner, because Over 6.5 is a cry for help. I'm taking the other side and buying a new recliner with his money. bet365 NJ is hangin' Under 6.5 -120 (54.5% on the screen, 52.2% fair). It opened 6.5 -102 and the sharps pushed it 3.5% toward us. I got it 58.0% to hit, +6.4% a unit. My fav (-149 to -101) plays: 22-28-0, -13.3u, so it's x0.35. Don't touch my spot on the couch. Public split: 9% of tickets, 10% of the money on this side (Action Network). Faded Kok's Over 6.5 +100: my number on it was 42.0%, EV -16.1%."
+  },
+  {
+   "event_id": "401892997",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-27T00:00Z",
+   "matchup": "Toronto Maple Leafs @ Montreal Canadiens",
+   "market": "ML",
+   "side": "away",
+   "team": "Toronto Maple Leafs",
+   "pick": "Toronto Maple Leafs ML",
+   "line": 0,
+   "open_line": null,
+   "price": 136,
+   "open_price": 160,
+   "implied": 0.4237,
+   "fair": 0.4072,
+   "prob": 0.4429,
+   "ev": 0.0452,
+   "units": 1.5,
+   "signal": "sharp money",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.47947702734990827,
+    "rec": -0.1354210034353473,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.5
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-26T17:26:49+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "public fade",
+   "public": {
+    "tickets": 10,
+    "money": 5,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 90,
+     "money": 95
+    }
+   },
+   "id": "chode-2026-12-26-401892997-ML-away",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Public Fade",
+    "League: NHL",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)"
+   ],
+   "reasoning": "Hand me the remote. PUBLIC FADE. 95% of the money is on the other side. When the whole sports bar agrees, the sports bar is wrong. Toronto Maple Leafs ML +136 at bet365 NJ. 42.4% implied, 40.7% if you take out the house cut. Opened +160; market has shifted 4.8% toward this side. Looked it up between commercials: Toronto Maple Leafs, overvalued by ~2.7%. 44.3% to cash, EV +4.5%. Did that math with a beer in my hand. Been here before: Public Fade plays went 3-13-0, -12.8u. Sizing x0.35. Fade Kok. Always. Public split: 10% of tickets, 5% of the money on this side (Action Network)."
+  },
+  {
+   "event_id": "401910189",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-26T22:00Z",
+   "matchup": "Indiana Pacers @ Utah Jazz",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Utah Jazz",
+   "pick": "Utah Jazz +2.5",
+   "line": 2.5,
+   "open_line": 2.5,
+   "price": -105,
+   "open_price": -103,
+   "implied": 0.5122,
+   "fair": 0.4892,
+   "prob": 0.5585,
+   "ev": 0.0904,
+   "units": 1.5,
+   "signal": "sharp money",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.00977283674087226,
+    "rec": -0.08290592557109133,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 1.15
+   },
+   "forced": false,
+   "seg_mult": 0.516,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-26T17:26:49+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "home dog",
+   "public": {
+    "tickets": 32,
+    "money": 55,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 68,
+     "money": 45
+    }
+   },
+   "id": "chode-2026-12-26-401910189-SPREAD-home",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Home Dog",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "*kicks the recliner back* Home underdog. Their fans are louder than the books think. bet365 NJ's got Utah Jazz +2.5 at -105: 51.2% implied, 48.9% without the juice. 55.9% chance, +9.0% per unit. Good enough for me. Memory: SPREAD plays are 11-25-0, -22.9u (sizing x0.52). Pass the wings. Public split: 32% of tickets, 55% of the money on this side (Action Network)."
+  },
+  {
+   "event_id": "401873147",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-27T01:00Z",
+   "matchup": "Washington Commanders @ Minnesota Vikings",
+   "market": "TOTAL",
+   "side": "under",
+   "team": null,
+   "pick": "Under 42.5",
+   "line": 42.5,
+   "open_line": 46.5,
+   "price": -104,
+   "open_price": -110,
+   "implied": 0.5098,
+   "fair": 0.487,
+   "prob": 0.5553,
+   "ev": 0.0893,
+   "units": 1.5,
+   "signal": "sharp money",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.6,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "sharp": 0.95
+   },
+   "forced": false,
+   "seg_mult": 0.516,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-26T17:26:49+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "football",
+   "public": {
+    "tickets": 29,
+    "money": 33,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 71,
+     "money": 67
+    }
+   },
+   "id": "chode-2026-12-26-401873147-TOTAL-under",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -6431,7 +6739,81 @@
     "Odds: fav (-149 to -101)",
     "Signal: sharp money"
    ],
-   "reasoning": "Pause the game, this is important. The money's on this side even though the tickets aren't. Follow the big wallets. Under 38.5 -102 at bet365 NJ. 50.5% implied, 48.3% if you take out the house cut. Was 47.5 -110 this morning; 13.5% of steam toward us since. I got it 55.6% to hit, +10.0% a unit. Been here before: fav (-149 to -101) plays went 21-26-0, -11.7u. Sizing x0.49. Clicker down, ticket in. Public split: 17% of tickets, 22% of the money on this side (Action Network)."
+   "reasoning": "*wipes cheese dust on the cushion* The money's on this side even though the tickets aren't. Follow the big wallets. Sittin' at bet365 NJ: Under 42.5 -104, 51.0% implied, 48.7% real. Line came out 46.5 -110. Moved 6.0% toward this side since. That's the money talkin'. Call it 55.5% to land and +8.9% per unit. My fav (-149 to -101) plays: 22-28-0, -13.3u, so it's x0.52. Rent's due, so this better hit. Public split: 29% of tickets, 33% of the money on this side (Action Network)."
+  },
+  {
+   "event_id": "401873145",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-26T21:30Z",
+   "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Cincinnati Bengals",
+   "pick": "Cincinnati Bengals -9.5",
+   "line": -9.5,
+   "open_line": -1.5,
+   "price": -110,
+   "open_price": -110,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5731,
+   "ev": 0.0941,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.5801983221672763,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.1
+   },
+   "forced": false,
+   "seg_mult": 0.376,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-26T17:26:49+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "football",
+   "public": {
+    "tickets": 83,
+    "money": 85,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-26T17:26:49+00:00",
+    "other": {
+     "tickets": 17,
+     "money": 15
+    }
+   },
+   "id": "chode-2026-12-26-401873145-SPREAD-away",
+   "date": "2026-12-26",
+   "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Didn't get up for this, but I'll type it. It's a football night. Everything else can wait. bet365 NJ has Cincinnati Bengals -9.5 -110 (52.4% implied, 50.0% no-vig). Was -1.5 -110 this morning; 24.0% of steam toward us since. Cincinnati Bengals is overvalued by ~11.6% going off the records. My number: 57.3% to cash, EV +9.4% per unit. Been here before: SPREAD plays went 11-25-0, -22.9u. Sizing x0.38. Somebody grab me another cold one. Public split: 83% of tickets, 85% of the money on this side (Action Network)."
   }
  ],
  "brain": {
@@ -6445,22 +6827,22 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.34031,
-   "rec": -0.0252,
-   "dog": -0.16202,
-   "home": 0.08138,
-   "over": 0.14774,
-   "long": -0.23731,
-   "sharp": 0.44001
+   "move": 0.32947,
+   "rec": -0.0416,
+   "dog": -0.18706,
+   "home": 0.02174,
+   "over": 0.12056,
+   "long": -0.23719,
+   "sharp": 0.40942
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 16,
+    "n": 17,
     "w": 5,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 24.5,
-    "pl": -9.542
+    "risked": 26.0,
+    "pl": -11.042
    },
    "League: NCAAW": {
     "n": 16,
@@ -6471,20 +6853,20 @@
     "pl": -9.542
    },
    "Market: SPREAD": {
-    "n": 35,
+    "n": 36,
     "w": 11,
-    "l": 24,
+    "l": 25,
     "p": 0,
-    "risked": 55.0,
-    "pl": -21.405
+    "risked": 56.5,
+    "pl": -22.905
    },
    "Odds: fav (-149 to -101)": {
-    "n": 48,
-    "w": 21,
-    "l": 27,
+    "n": 50,
+    "w": 22,
+    "l": 28,
     "p": 0,
-    "risked": 69.5,
-    "pl": -13.242
+    "risked": 72.5,
+    "pl": -13.271
    },
    "League: NCAAB": {
     "n": 14,
@@ -6495,28 +6877,28 @@
     "pl": -8.844
    },
    "Market: ML": {
-    "n": 39,
+    "n": 40,
     "w": 16,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "risked": 62.5,
-    "pl": -7.763
+    "risked": 64.5,
+    "pl": -9.763
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 29,
+    "n": 30,
     "w": 10,
-    "l": 19,
+    "l": 20,
     "p": 0,
-    "risked": 48.5,
-    "pl": -10.35
+    "risked": 50.5,
+    "pl": -12.35
    },
    "Signal: sharp money": {
-    "n": 21,
-    "w": 9,
+    "n": 22,
+    "w": 10,
     "l": 12,
     "p": 0,
-    "risked": 34.0,
-    "pl": -6.29
+    "risked": 35.5,
+    "pl": -4.819
    },
    "Play: Public Fade": {
     "n": 16,
@@ -6527,12 +6909,12 @@
     "pl": -12.81
    },
    "Market: TOTAL": {
-    "n": 14,
-    "w": 6,
+    "n": 15,
+    "w": 7,
     "l": 8,
     "p": 0,
-    "risked": 18.5,
-    "pl": -5.156
+    "risked": 20.0,
+    "pl": -3.685
    },
    "Odds: dog (+200 to +399)": {
     "n": 3,
@@ -6543,12 +6925,12 @@
     "pl": -1.2
    },
    "Play: Home Dog": {
-    "n": 15,
+    "n": 16,
     "w": 8,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 24.0,
-    "pl": 1.123
+    "risked": 26.0,
+    "pl": -0.877
    },
    "League: NHL": {
     "n": 12,
@@ -6583,12 +6965,12 @@
     "pl": -3.065
    },
    "League: NBA": {
-    "n": 20,
+    "n": 22,
     "w": 12,
-    "l": 8,
+    "l": 10,
     "p": 0,
-    "risked": 30.5,
-    "pl": 6.36
+    "risked": 34.0,
+    "pl": 2.86
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 6,
@@ -6599,12 +6981,12 @@
     "pl": -9.0
    },
    "League: NFL": {
-    "n": 11,
-    "w": 6,
+    "n": 12,
+    "w": 7,
     "l": 5,
     "p": 0,
-    "risked": 15.5,
-    "pl": 0.134
+    "risked": 17.0,
+    "pl": 1.605
    },
    "League: SERIEA": {
     "n": 1,
@@ -6640,6 +7022,170 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Chode notes: Graded 3: 1-2-0, -2.03u. Trusting home teams less now (weight +0.081 -> +0.022). Cold spot: Market: SPREAD (11-25, -22.9u). Sizing it down. Hot spot: League: NBA (12-10, +2.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -2.03,
+      "picks": [
+       {
+        "pick": "Minnesota Timberwolves -5.5",
+        "price": -105,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Oklahoma City Thunder 114, Minnesota Timberwolves 107"
+       },
+       {
+        "pick": "Golden State Warriors ML",
+        "price": 162,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Denver Nuggets 116, Golden State Warriors 108"
+       },
+       {
+        "pick": "Under 38.5",
+        "price": -102,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.47,
+        "final": "Los Angeles Rams 13, Seattle Seahawks 20"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0814,
+      "new": 0.0217,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.44,
+      "new": 0.4094,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1477,
+      "new": 0.1206,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.162,
+      "new": -0.1871,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0252,
+      "new": -0.0416,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3403,
+      "new": 0.3295,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 12,
+      "l": 10,
+      "p": 0,
+      "pl": 2.86,
+      "before": 1.271,
+      "after": 1.105
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Home Dog",
+      "w": 8,
+      "l": 8,
+      "p": 0,
+      "pl": -0.88,
+      "before": 1.051,
+      "after": 0.964
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 7,
+      "l": 5,
+      "p": 0,
+      "pl": 1.6,
+      "before": 1.008,
+      "after": 1.093
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 7,
+      "l": 8,
+      "p": 0,
+      "pl": -3.69,
+      "before": 0.763,
+      "after": 0.832
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: sharp money",
+      "w": 10,
+      "l": 12,
+      "p": 0,
+      "pl": -4.82,
+      "before": 0.803,
+      "after": 0.85
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 11,
+      "l": 25,
+      "pl": -22.91
+     },
+     {
+      "kind": "hot",
+      "key": "League: NBA",
+      "w": 12,
+      "l": 10,
+      "pl": 2.86
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "text": "Chode notes: Graded 2: 0-2-0, -3.00u. Trusting sharp money (money % vs tickets %) more now (weight +0.383 -> +0.440). Cold spot: Market: SPREAD (11-24, -21.4u). Sizing it down. Hot spot: League: NBA (12-8, +6.4u). Leaning in.",
@@ -11060,7 +11606,7 @@
     ]
    }
   ],
-  "graded": 88,
+  "graded": 91,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -11253,20 +11799,32 @@
      "long": -0.23731,
      "sharp": 0.44001
     }
+   },
+   {
+    "date": "2026-12-26",
+    "w": {
+     "move": 0.32947,
+     "rec": -0.0416,
+     "dog": -0.18706,
+     "home": 0.02174,
+     "over": 0.12056,
+     "long": -0.23719,
+     "sharp": 0.40942
+    }
    }
   ]
  },
- "updated": "2026-12-26T02:11:06.933678+00:00",
+ "updated": "2026-12-26T17:26:39.901532+00:00",
  "summary": {
-  "wins": 10,
-  "losses": 22,
+  "wins": 11,
+  "losses": 24,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -17.36,
-  "risked": 48.0,
-  "roi": -0.3617,
-  "win_pct": 0.3125
+  "pending": 5,
+  "units": -19.39,
+  "risked": 53.0,
+  "roi": -0.3658,
+  "win_pct": 0.3143
  },
  "preseason": [],
  "season_start": "2026-12-07",

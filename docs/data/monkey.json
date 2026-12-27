@@ -4014,8 +4014,8 @@
    "id": "monkey-2026-12-27-401910195-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.632,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -4023,7 +4023,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Oklahoma City Thunder 109.2, Houston Rockets 116.6, so this covers by +9.1 (78% to cover by my numbers). Incident report: bet365 NJ posting Oklahoma City Thunder +16.5 at -114 (53.3% implied, 50.9% fair). Opened +8.5 -116; market has shifted 22.4% away from this side. Records say Oklahoma City Thunder is undervalued by ~11.2%. On the record: 57.9%, +8.7% per unit. Prior incidents, fav (-149 to -101) plays: 21-13-0, +9.5u. Sizing x1.29. Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.76 typical margins."
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Oklahoma City Thunder 109.2, Houston Rockets 116.6, so this covers by +9.1 (78% to cover by my numbers). Incident report: bet365 NJ posting Oklahoma City Thunder +16.5 at -114 (53.3% implied, 50.9% fair). Opened +8.5 -116; market has shifted 22.4% away from this side. Records say Oklahoma City Thunder is undervalued by ~11.2%. On the record: 57.9%, +8.7% per unit. Prior incidents, fav (-149 to -101) plays: 21-13-0, +9.5u. Sizing x1.29. Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.76 typical margins.",
+   "final": "Oklahoma City Thunder 119, Houston Rockets 102",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401873151",
@@ -4098,15 +4100,17 @@
    "id": "monkey-2026-12-27-401873151-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Patrol log, entry one. Score Sheet: New England Patriots 22.1, New York Jets 21.7, so this covers by +2.9 (58% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted New England Patriots +2.5 -105 at bet365 NJ. 51.2% implied, 48.9% after the vig. Opened -6.5 -110; market has shifted 27.0% away from this side. Records say New England Patriots is undervalued by ~8.5%. My number: 55.8% to cash, EV +8.9% per unit. Memory: NFL plays are 8-3-0, +10.1u (sizing x1.60). Have a safe evening. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.21 typical margins."
+   "reasoning": "Patrol log, entry one. Score Sheet: New England Patriots 22.1, New York Jets 21.7, so this covers by +2.9 (58% to cover by my numbers). Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted New England Patriots +2.5 -105 at bet365 NJ. 51.2% implied, 48.9% after the vig. Opened -6.5 -110; market has shifted 27.0% away from this side. Records say New England Patriots is undervalued by ~8.5%. My number: 55.8% to cash, EV +8.9% per unit. Memory: NFL plays are 8-3-0, +10.1u (sizing x1.60). Have a safe evening. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.21 typical margins.",
+   "final": "New England Patriots 0, New York Jets 34",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401873152",
@@ -4353,15 +4357,17 @@
    "id": "monkey-2026-12-27-401873150-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Ten-four, here's the play. Score Sheet: Los Angeles Chargers 20.6, Miami Dolphins 19.4, so this covers by -3.3 (40% to cover by my numbers). Incident report: bet365 NJ posting Los Angeles Chargers -4.5 at -106 (51.5% implied, 49.1% fair). Opened -7 -115; market has shifted 7.5% away from this side. Records say Los Angeles Chargers is overvalued by ~6.7%. My number: 55.5% to cash, EV +7.9% per unit. Memory: NFL plays are 8-3-0, +10.1u (sizing x1.60). Report filed. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.24 typical margins."
+   "reasoning": "Ten-four, here's the play. Score Sheet: Los Angeles Chargers 20.6, Miami Dolphins 19.4, so this covers by -3.3 (40% to cover by my numbers). Incident report: bet365 NJ posting Los Angeles Chargers -4.5 at -106 (51.5% implied, 49.1% fair). Opened -7 -115; market has shifted 7.5% away from this side. Records say Los Angeles Chargers is overvalued by ~6.7%. My number: 55.5% to cash, EV +7.9% per unit. Memory: NFL plays are 8-3-0, +10.1u (sizing x1.60). Report filed. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.24 typical margins.",
+   "final": "Los Angeles Chargers 22, Miami Dolphins 20",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   }
  ],
  "brain": {
@@ -4376,14 +4382,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.05559,
-   "rec": -0.0717,
-   "dog": -0.08621,
-   "home": -0.35285,
+   "move": -0.01612,
+   "rec": -0.0597,
+   "dog": -0.08591,
+   "home": -0.31146,
    "over": 0.0,
-   "long": -0.02623,
-   "proj": 0.15596,
-   "rest": 0.02429
+   "long": -0.02614,
+   "proj": 0.17651,
+   "rest": 0.02441
   },
   "segments": {
    "League: NCAAW": {
@@ -4411,52 +4417,52 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 38,
-    "w": 19,
-    "l": 19,
+    "n": 41,
+    "w": 20,
+    "l": 21,
     "p": 0,
-    "risked": 56.5,
-    "pl": -0.392
+    "risked": 63.5,
+    "pl": -1.76
    },
    "League: NFL": {
-    "n": 11,
+    "n": 13,
     "w": 8,
-    "l": 3,
-    "p": 0,
-    "risked": 19.0,
-    "pl": 10.144
-   },
-   "Market: SPREAD": {
-    "n": 38,
-    "w": 23,
-    "l": 15,
-    "p": 0,
-    "risked": 60.0,
-    "pl": 7.677
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 34,
-    "w": 21,
-    "l": 13,
-    "p": 0,
-    "risked": 55.5,
-    "pl": 9.537
-   },
-   "Play: The Lock": {
-    "n": 10,
-    "w": 5,
     "l": 5,
     "p": 0,
-    "risked": 24.0,
-    "pl": 0.662
+    "risked": 23.0,
+    "pl": 6.144
    },
-   "League: NBA": {
-    "n": 15,
-    "w": 8,
-    "l": 7,
+   "Market: SPREAD": {
+    "n": 41,
+    "w": 24,
+    "l": 17,
+    "p": 0,
+    "risked": 67.0,
+    "pl": 6.309
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 37,
+    "w": 22,
+    "l": 15,
+    "p": 0,
+    "risked": 62.5,
+    "pl": 8.169
+   },
+   "Play: The Lock": {
+    "n": 11,
+    "w": 6,
+    "l": 5,
     "p": 0,
     "risked": 27.0,
-    "pl": -3.29
+    "pl": 3.294
+   },
+   "League: NBA": {
+    "n": 16,
+    "w": 9,
+    "l": 7,
+    "p": 0,
+    "risked": 30.0,
+    "pl": -0.658
    },
    "League: NCAAB": {
     "n": 3,
@@ -4548,6 +4554,150 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "Incident report: Graded 3: 1-2-0, -1.37u. Trusting home teams more now (weight -0.353 -> -0.311). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: Odds: fav (-149 to -101) (22-15, +8.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.37,
+      "picks": [
+       {
+        "pick": "Oklahoma City Thunder +16.5",
+        "price": -114,
+        "units": 3.0,
+        "result": "win",
+        "pl": 2.63,
+        "final": "Oklahoma City Thunder 119, Houston Rockets 102"
+       },
+       {
+        "pick": "New England Patriots +2.5",
+        "price": -105,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "New England Patriots 0, New York Jets 34"
+       },
+       {
+        "pick": "Los Angeles Chargers -4.5",
+        "price": -106,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Los Angeles Chargers 22, Miami Dolphins 20"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.3528,
+      "new": -0.3115,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0556,
+      "new": -0.0161,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.156,
+      "new": 0.1765,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0717,
+      "new": -0.0597,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 6,
+      "l": 5,
+      "p": 0,
+      "pl": 3.29,
+      "before": 1.03,
+      "after": 1.145
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 9,
+      "l": 7,
+      "p": 0,
+      "pl": -0.66,
+      "before": 0.874,
+      "after": 0.975
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 8,
+      "l": 5,
+      "p": 0,
+      "pl": 6.14,
+      "before": 1.419,
+      "after": 1.324
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 22,
+      "l": 15,
+      "p": 0,
+      "pl": 8.17,
+      "before": 1.254,
+      "after": 1.192
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 24,
+      "l": 17,
+      "p": 0,
+      "pl": 6.31,
+      "before": 1.186,
+      "after": 1.136
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 5,
+      "pl": -5.28
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 22,
+      "l": 15,
+      "pl": 8.17
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Incident report: Graded 4: 3-1-0, +2.54u. Trusting line movement less now (weight -0.018 -> -0.056). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (8-3, +10.1u). Leaning in.",
@@ -7694,7 +7844,7 @@
     ]
    }
   ],
-  "graded": 50,
+  "graded": 53,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -7829,14 +7979,14 @@
    {
     "date": "2026-12-27",
     "w": {
-     "move": -0.05559,
-     "rec": -0.0717,
-     "dog": -0.08621,
-     "home": -0.35285,
+     "move": -0.01612,
+     "rec": -0.0597,
+     "dog": -0.08591,
+     "home": -0.31146,
      "over": 0.0,
-     "long": -0.02623,
-     "proj": 0.15596,
-     "rest": 0.02429
+     "long": -0.02614,
+     "proj": 0.17651,
+     "rest": 0.02441
     }
    }
   ]
@@ -7865,18 +8015,18 @@
    ]
   }
  },
- "updated": "2026-12-27T19:35:55.141891+00:00",
+ "updated": "2026-12-27T23:40:21.823244+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 23,
-  "losses": 17,
+  "wins": 24,
+  "losses": 19,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 6.61,
-  "risked": 65.5,
-  "roi": 0.1009,
-  "win_pct": 0.575
+  "pending": 2,
+  "units": 5.24,
+  "risked": 72.5,
+  "roi": 0.0723,
+  "win_pct": 0.5581
  },
  "scoresheets": {
   "2026-12-17": [

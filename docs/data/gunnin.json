@@ -4736,7 +4736,7 @@
    "id": "gunnin-2026-12-27-401873151-PROP-over",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
@@ -4744,7 +4744,9 @@
     "Market: PROP",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "H-hold your horses now. Clear the street, it's HIGH NOON. Today's long rifle shot. Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Patrick. Grandpappy always said the long way 'round pays the b-best. He was broke, but he said it. Found Tim Patrick anytime touchdown at +2400 on BetRivers; 4.0% implied, 4.0% with the vig sh-shook out. Figure it 3.9% to hit, partner, and -3.7% on every unit. Memory: moonshot (+1001 and up) plays are 5-12-0, +47.0u (sizing x0.69). Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Lord willin' and the creek don't rise. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own)."
+   "reasoning": "H-hold your horses now. Clear the street, it's HIGH NOON. Today's long rifle shot. Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Patrick. Grandpappy always said the long way 'round pays the b-best. He was broke, but he said it. Found Tim Patrick anytime touchdown at +2400 on BetRivers; 4.0% implied, 4.0% with the vig sh-shook out. Figure it 3.9% to hit, partner, and -3.7% on every unit. Memory: moonshot (+1001 and up) plays are 5-12-0, +47.0u (sizing x0.69). Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Lord willin' and the creek don't rise. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own).",
+   "final": "Tim Patrick did not play (void)",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401910197",
@@ -4946,15 +4948,17 @@
    "id": "gunnin-2026-12-27-401873150-SPREAD-home",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: dog (+200 to +399)",
     "Signal: they're due"
    ],
-   "reasoning": "*tips the Stetson* 8 straight losses for Miami Dolphins. Droughts end with a gully-washer, partner. Regular line pays like a church raffle. The alt line pays like a cattle drive. Miami Dolphins -4 pays +333 at BetMGM. Implied 23.1%, true 21.9%. Ol' Gunnin' makes it 26.3% to cash and +13.8% per unit. Campfire tally on dog (+200 to +399) plays: 5-25-0, -19.7u. Sizin' x0.48. That's all she wrote, darlin'. Streak per ESPN standings. (Alt line: +250-or-longer alternate spread.)"
+   "reasoning": "*tips the Stetson* 8 straight losses for Miami Dolphins. Droughts end with a gully-washer, partner. Regular line pays like a church raffle. The alt line pays like a cattle drive. Miami Dolphins -4 pays +333 at BetMGM. Implied 23.1%, true 21.9%. Ol' Gunnin' makes it 26.3% to cash and +13.8% per unit. Campfire tally on dog (+200 to +399) plays: 5-25-0, -19.7u. Sizin' x0.48. That's all she wrote, darlin'. Streak per ESPN standings. (Alt line: +250-or-longer alternate spread.)",
+   "final": "Los Angeles Chargers 22, Miami Dolphins 20",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401910205",
@@ -5051,15 +5055,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.07006,
-   "rec": 0.02794,
-   "dog": -0.07128,
-   "home": 0.04945,
+   "move": 0.07004,
+   "rec": 0.02797,
+   "dog": -0.08696,
+   "home": 0.03363,
    "over": -0.00206,
-   "long": 0.03184,
-   "due": 0.32716,
-   "hot": 0.34209,
-   "obvious": 0.19103,
+   "long": 0.01604,
+   "due": 0.31136,
+   "hot": 0.34204,
+   "obvious": 0.19116,
    "tennis": 0.12
   },
   "segments": {
@@ -5096,12 +5100,12 @@
     "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 30,
+    "n": 31,
     "w": 5,
-    "l": 25,
+    "l": 26,
     "p": 0,
-    "risked": 58.0,
-    "pl": -19.7
+    "risked": 59.0,
+    "pl": -20.7
    },
    "Signal: too obvious": {
     "n": 26,
@@ -5120,12 +5124,12 @@
     "pl": 15.55
    },
    "Market: SPREAD": {
-    "n": 13,
+    "n": 14,
     "w": 4,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 22.0,
-    "pl": 11.7
+    "risked": 23.0,
+    "pl": 10.7
    },
    "Signal: he's hot": {
     "n": 9,
@@ -5136,12 +5140,12 @@
     "pl": -4.45
    },
    "Signal: they're due": {
-    "n": 5,
+    "n": 6,
     "w": 2,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 11.0,
-    "pl": 7.45
+    "risked": 12.0,
+    "pl": 6.45
    },
    "League: NCAAW": {
     "n": 3,
@@ -5176,12 +5180,12 @@
     "pl": -6.0
    },
    "League: NFL": {
-    "n": 7,
+    "n": 8,
     "w": 1,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 10.0,
-    "pl": -8.074
+    "risked": 11.0,
+    "pl": -9.074
    },
    "League: NCAAF": {
     "n": 5,
@@ -5265,6 +5269,84 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight +0.049 -> +0.034). Cold spot: Odds: dog (+200 to +399) (5-26, -20.7u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-12, +47.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Miami Dolphins -4",
+        "price": 333,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Los Angeles Chargers 22, Miami Dolphins 20"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0495,
+      "new": 0.0336,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0318,
+      "new": 0.016,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "due",
+      "name": "they're due (losing streak)",
+      "old": 0.3272,
+      "new": 0.3114,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0713,
+      "new": -0.087,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 5,
+      "l": 26,
+      "pl": -20.7
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 12,
+      "pl": 47.0
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Campfire notes: Graded 3: 1-2-0, +10.10u. Trusting longshots more now (weight -0.024 -> +0.032). Cold spot: Odds: dog (+200 to +399) (5-25, -19.7u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-12, +47.0u). Leaning in.",
@@ -8670,7 +8752,7 @@
     ]
    }
   ],
-  "graded": 58,
+  "graded": 59,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8855,31 +8937,31 @@
    {
     "date": "2026-12-27",
     "w": {
-     "move": 0.07006,
-     "rec": 0.02794,
-     "dog": -0.07128,
-     "home": 0.04945,
+     "move": 0.07004,
+     "rec": 0.02797,
+     "dog": -0.08696,
+     "home": 0.03363,
      "over": -0.00206,
-     "long": 0.03184,
-     "due": 0.32716,
-     "hot": 0.34209,
-     "obvious": 0.19103,
+     "long": 0.01604,
+     "due": 0.31136,
+     "hot": 0.34204,
+     "obvious": 0.19116,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-27T19:35:55.141891+00:00",
+ "updated": "2026-12-27T23:40:21.823244+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 12,
-  "losses": 49,
+  "losses": 50,
   "pushes": 0,
-  "voids": 2,
-  "pending": 5,
-  "units": 12.03,
-  "risked": 94.0,
-  "roi": 0.128,
-  "win_pct": 0.1967
+  "voids": 3,
+  "pending": 3,
+  "units": 11.03,
+  "risked": 95.0,
+  "roi": 0.1161,
+  "win_pct": 0.1935
  }
 }

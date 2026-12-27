@@ -2261,15 +2261,17 @@
    "id": "cartel-2026-12-27-401910195-SPREAD-home",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Despu\u00e9s del futbol, la NBA manda. La de la NBA no puede faltar. bet365 NJ tiene Houston Rockets -16.5 en -106 (51.5% impl\u00edcito, 49.1% sin la comisi\u00f3n). Abri\u00f3 en -8.5 -105 y el mercado se movi\u00f3 22.4% hacia este lado. Viendo los r\u00e9cords, Houston Rockets est\u00e1 sobrevalorado por cerca de 11.2%. Mi n\u00famero: 56.4% de que pegue, valor esperado de +9.6% por unidad. Mi memoria en apuestas de h\u00e1ndicap: 8-6-0, +3.4u (tama\u00f1o x0.89). Nos vemos en la ventanilla."
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Despu\u00e9s del futbol, la NBA manda. La de la NBA no puede faltar. bet365 NJ tiene Houston Rockets -16.5 en -106 (51.5% impl\u00edcito, 49.1% sin la comisi\u00f3n). Abri\u00f3 en -8.5 -105 y el mercado se movi\u00f3 22.4% hacia este lado. Viendo los r\u00e9cords, Houston Rockets est\u00e1 sobrevalorado por cerca de 11.2%. Mi n\u00famero: 56.4% de que pegue, valor esperado de +9.6% por unidad. Mi memoria en apuestas de h\u00e1ndicap: 8-6-0, +3.4u (tama\u00f1o x0.89). Nos vemos en la ventanilla.",
+   "final": "Oklahoma City Thunder 119, Houston Rockets 102",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401910202",
@@ -2501,12 +2503,12 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.42062,
-   "rec": 0.07531,
-   "dog": -0.06529,
-   "home": -0.20035,
+   "move": 0.35301,
+   "rec": 0.09458,
+   "dog": -0.06515,
+   "home": -0.23384,
    "over": 0.00072,
-   "long": -0.12953
+   "long": -0.12949
   },
   "segments": {
    "League: NCAAB": {
@@ -2566,36 +2568,36 @@
     "pl": -3.26
    },
    "Signal: steam (line moved our way)": {
-    "n": 17,
+    "n": 18,
     "w": 9,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 36.0,
-    "pl": -2.792
+    "risked": 38.0,
+    "pl": -4.792
    },
    "League: NBA": {
-    "n": 10,
+    "n": 11,
     "w": 4,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 18.5,
-    "pl": -3.22
+    "risked": 20.5,
+    "pl": -5.22
    },
    "Market: SPREAD": {
-    "n": 14,
+    "n": 15,
     "w": 8,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 25.0,
-    "pl": 3.355
+    "risked": 27.0,
+    "pl": 1.355
    },
    "Odds: fav (-149 to -101)": {
-    "n": 17,
+    "n": 18,
     "w": 9,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 34.5,
-    "pl": -2.293
+    "risked": 36.5,
+    "pl": -4.293
    },
    "League: NCAAF": {
     "n": 8,
@@ -2631,6 +2633,107 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -2.00u. Ahora conf\u00edo menos en el movimiento de la l\u00ednea (peso +0.421 -> +0.353). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "Houston Rockets -16.5",
+        "price": -106,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Oklahoma City Thunder 119, Houston Rockets 102"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4206,
+      "new": 0.353,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.2004,
+      "new": -0.2338,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0753,
+      "new": 0.0946,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 7,
+      "p": 0,
+      "pl": 1.35,
+      "before": 1.156,
+      "after": 1.057
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 4,
+      "l": 7,
+      "p": 0,
+      "pl": -5.22,
+      "before": 0.845,
+      "after": 0.773
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 9,
+      "l": 9,
+      "p": 0,
+      "pl": -4.29,
+      "before": 0.924,
+      "after": 0.868
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 9,
+      "l": 9,
+      "p": 0,
+      "pl": -4.79,
+      "before": 0.911,
+      "after": 0.858
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -2.50u. Ahora conf\u00edo menos en el movimiento de la l\u00ednea (peso +0.451 -> +0.421). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (8-6, +3.4u). Le subo.",
@@ -4396,7 +4499,7 @@
     ]
    }
   ],
-  "graded": 31,
+  "graded": 32,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -4467,28 +4570,28 @@
    {
     "date": "2026-12-27",
     "w": {
-     "move": 0.42062,
-     "rec": 0.07531,
-     "dog": -0.06529,
-     "home": -0.20035,
+     "move": 0.35301,
+     "rec": 0.09458,
+     "dog": -0.06515,
+     "home": -0.23384,
      "over": 0.00072,
-     "long": -0.12953
+     "long": -0.12949
     }
    }
   ]
  },
- "updated": "2026-12-27T19:35:55.141891+00:00",
+ "updated": "2026-12-27T23:40:21.823244+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 12,
-  "losses": 19,
+  "losses": 20,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -10.69,
-  "risked": 62.5,
-  "roi": -0.171,
-  "win_pct": 0.3871
+  "pending": 3,
+  "units": -12.69,
+  "risked": 64.5,
+  "roi": -0.1967,
+  "win_pct": 0.375
  }
 }

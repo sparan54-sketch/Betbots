@@ -4732,15 +4732,17 @@
    "id": "bigboys-2026-12-27-401873149-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.984,
    "segments": [
     "Play: Big side",
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "We weighed every option. Literally. Not enough props today, so I take the big side: Dawand Jones (374 lbs) outweighs John Jenkins (360 lbs). Cleveland Browns +3.5 tips the scale at -126 on bet365 NJ (55.8% implied, 53.5% lean). Opened +9.5 -110; market has shifted 19.5% toward this side. Records say Cleveland Browns is undervalued by ~9.2%. 60.1% to win the bout, EV +7.8% per unit. Record in SPREAD plays: 11-4-0, +7.1u, so it's x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Dawand Jones (374 lbs) vs John Jenkins (360 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "We weighed every option. Literally. Not enough props today, so I take the big side: Dawand Jones (374 lbs) outweighs John Jenkins (360 lbs). Cleveland Browns +3.5 tips the scale at -126 on bet365 NJ (55.8% implied, 53.5% lean). Opened +9.5 -110; market has shifted 19.5% toward this side. Records say Cleveland Browns is undervalued by ~9.2%. 60.1% to win the bout, EV +7.8% per unit. Record in SPREAD plays: 11-4-0, +7.1u, so it's x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Dawand Jones (374 lbs) vs John Jenkins (360 lbs), heaviest on each roster (ESPN).",
+   "final": "Cleveland Browns 20, Baltimore Ravens 23",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401873154",
@@ -4981,15 +4983,17 @@
    "id": "bigboys-2026-12-27-401873146-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.358,
    "segments": [
     "Play: Big side",
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Big bodies, big bets. Let's eat. Not enough props today, so I take the big side: Vita Vea (347 lbs) outweighs Kam Dewberry (332 lbs). bet365 NJ weighs Tampa Bay Buccaneers -3.5 in at -106: 51.5% implied, 49.1% after the juice cut. Opened -1.5 -110; market has shifted 6.0% toward this side. Records say Tampa Bay Buccaneers is overvalued by ~4.1%. Weigh-in result: 55.4% to cash, +7.7% a unit. Record in SPREAD plays: 11-4-0, +7.1u, so it's x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Mass equals cash. Big side: Vita Vea (347 lbs) vs Kam Dewberry (332 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Big bodies, big bets. Let's eat. Not enough props today, so I take the big side: Vita Vea (347 lbs) outweighs Kam Dewberry (332 lbs). bet365 NJ weighs Tampa Bay Buccaneers -3.5 in at -106: 51.5% implied, 49.1% after the juice cut. Opened -1.5 -110; market has shifted 6.0% toward this side. Records say Tampa Bay Buccaneers is overvalued by ~4.1%. Weigh-in result: 55.4% to cash, +7.7% a unit. Record in SPREAD plays: 11-4-0, +7.1u, so it's x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Mass equals cash. Big side: Vita Vea (347 lbs) vs Kam Dewberry (332 lbs), heaviest on each roster (ESPN).",
+   "final": "Tampa Bay Buccaneers 26, Atlanta Falcons 9",
+   "graded_at": "2026-12-27T23:40:21.823244+00:00"
   },
   {
    "event_id": "401910200",
@@ -5086,15 +5090,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.03983,
-   "rec": 0.02887,
-   "dog": -0.09904,
-   "home": -0.17541,
-   "over": 0.21462,
-   "long": -0.05199,
-   "heavy": 0.17496,
-   "philly": 0.10906,
-   "russian": -0.15623
+   "move": 0.10241,
+   "rec": 0.03449,
+   "dog": -0.0988,
+   "home": -0.22541,
+   "over": 0.21422,
+   "long": -0.05187,
+   "heavy": 0.22544,
+   "philly": 0.10904,
+   "russian": -0.15561
   },
   "segments": {
    "Play: Russian hockey": {
@@ -5210,12 +5214,12 @@
     "pl": -0.123
    },
    "Play: Big side": {
-    "n": 16,
-    "w": 11,
+    "n": 18,
+    "w": 13,
     "l": 5,
     "p": 0,
-    "risked": 21.5,
-    "pl": 5.613
+    "risked": 26.5,
+    "pl": 9.955
    },
    "League: NHL": {
     "n": 3,
@@ -5234,12 +5238,12 @@
     "pl": -2.5
    },
    "Odds: fav (-149 to -101)": {
-    "n": 19,
-    "w": 12,
+    "n": 21,
+    "w": 14,
     "l": 7,
     "p": 0,
-    "risked": 24.0,
-    "pl": 4.425
+    "risked": 29.0,
+    "pl": 8.767
    },
    "Play: Lightest on team": {
     "n": 7,
@@ -5274,12 +5278,12 @@
     "pl": 6.042
    },
    "Market: SPREAD": {
-    "n": 15,
-    "w": 11,
+    "n": 17,
+    "w": 13,
     "l": 4,
     "p": 0,
-    "risked": 20.0,
-    "pl": 7.113
+    "risked": 25.0,
+    "pl": 11.455
    },
    "League: NCAAF": {
     "n": 3,
@@ -5306,12 +5310,12 @@
     "pl": -0.268
    },
    "League: NFL": {
-    "n": 4,
-    "w": 2,
+    "n": 6,
+    "w": 4,
     "l": 2,
     "p": 0,
-    "risked": 5.5,
-    "pl": 0.151
+    "risked": 10.5,
+    "pl": 4.493
    },
    "Odds: big fav (-175 to -150)": {
     "n": 1,
@@ -5323,6 +5327,122 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "Dojo notes: Graded 2: 2-0-0, +4.34u. Trusting line movement more now (weight +0.040 -> +0.102). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (13-4, +11.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 4.34,
+      "picks": [
+       {
+        "pick": "Cleveland Browns +3.5",
+        "price": -126,
+        "units": 2.5,
+        "result": "win",
+        "pl": 1.98,
+        "final": "Cleveland Browns 20, Baltimore Ravens 23"
+       },
+       {
+        "pick": "Tampa Bay Buccaneers -3.5",
+        "price": -106,
+        "units": 2.5,
+        "result": "win",
+        "pl": 2.36,
+        "final": "Tampa Bay Buccaneers 26, Atlanta Falcons 9"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0398,
+      "new": 0.1024,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.175,
+      "new": 0.2254,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1754,
+      "new": -0.2254,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0289,
+      "new": 0.0345,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 4,
+      "l": 2,
+      "p": 0,
+      "pl": 4.49,
+      "before": 1.014,
+      "after": 1.376
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 14,
+      "l": 7,
+      "p": 0,
+      "pl": 8.77,
+      "before": 1.217,
+      "after": 1.408
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Big side",
+      "w": 13,
+      "l": 5,
+      "p": 0,
+      "pl": 9.96,
+      "before": 1.307,
+      "after": 1.419
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 13,
+      "l": 4,
+      "pl": 11.46
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Dojo notes: Graded 3: 2-1-0, +0.66u. Trusting the bigger the better more now (weight +0.161 -> +0.175). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (11-4, +7.1u). Leaning in.",
@@ -8475,7 +8595,7 @@
     ]
    }
   ],
-  "graded": 60,
+  "graded": 62,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8648,15 +8768,15 @@
    {
     "date": "2026-12-27",
     "w": {
-     "move": 0.03983,
-     "rec": 0.02887,
-     "dog": -0.09904,
-     "home": -0.17541,
-     "over": 0.21462,
-     "long": -0.05199,
-     "heavy": 0.17496,
-     "philly": 0.10906,
-     "russian": -0.15623
+     "move": 0.10241,
+     "rec": 0.03449,
+     "dog": -0.0988,
+     "home": -0.22541,
+     "over": 0.21422,
+     "long": -0.05187,
+     "heavy": 0.22544,
+     "philly": 0.10904,
+     "russian": -0.15561
     }
    }
   ]
@@ -8693,18 +8813,18 @@
    "No props today: props paused: out of Odds API credits (3 left, 50 needed). No first-basket pick today: props paused: out of Odds API credits (3 left, 50 needed). No Philly-college grad pick today: no prop on Cam Whitmore, Chris Myarick, David Martin-Robinson, Donte DiVincenzo and others was priced in his range. No Russian hockey player pick today: no prop on Alexander Romanov, Alexey Toropchenko, Anton Silaev, Dmitri Voronkov and others was priced in his range."
   ]
  },
- "updated": "2026-12-27T19:35:55.141891+00:00",
+ "updated": "2026-12-27T23:40:21.823244+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 19,
+  "wins": 21,
   "losses": 20,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -1.88,
-  "risked": 44.0,
-  "roi": -0.0427,
-  "win_pct": 0.4872
+  "pending": 3,
+  "units": 2.46,
+  "risked": 49.0,
+  "roi": 0.0502,
+  "win_pct": 0.5122
  },
  "record_start": "2026-12-19"
 }

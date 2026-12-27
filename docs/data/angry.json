@@ -409,14 +409,16 @@
    "id": "angry-2026-12-26-401910190-PROP-under",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.813,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "Derik Queen: 5 rebounds",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401910193",
@@ -472,14 +474,16 @@
    "id": "angry-2026-12-26-401910193-PROP-over",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "Market: player props",
     "Prop: NBA points",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "Cooper Flagg: 41 points",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401893000",
@@ -545,15 +549,17 @@
    "id": "angry-2026-12-26-401893000-ML-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.719,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "Detroit Red Wings 1, Nashville Predators 3",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401910189",
@@ -684,15 +690,355 @@
    "id": "angry-2026-12-26-401892995-ML-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.763,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
+   "reasoning": "Roy Williams",
+   "final": "New York Islanders 2, Boston Bruins 5",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
+  },
+  {
+   "event_id": "401873152",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-27T21:05Z",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Tennessee Titans",
+   "pick": "Tennessee Titans +2.5",
+   "line": 2.5,
+   "open_line": 1.5,
+   "price": 109,
+   "open_price": -110,
+   "implied": 0.4785,
+   "fair": 0.4593,
+   "prob": 0.5626,
+   "ev": -0.0861,
+   "units": 1.0,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.44999999999999996,
+    "rec": 0.039416334495594285,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.05
+   },
+   "forced": false,
+   "seg_mult": 1.265,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 50,
+    "money": 49,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 50,
+     "money": 51
+    }
+   },
+   "scribble": "tennessee. titnas +2.5!!!!!",
+   "doodle": "\ud83e\uddb6",
+   "id": "angry-2026-12-27-401873152-SPREAD-away",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Poopy head"
+  },
+  {
+   "event_id": "401910197",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T23:00Z",
+   "matchup": "Charlotte Hornets @ Miami Heat",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Giannis Antetokounmpo Under 26.5 points",
+   "line": 26.5,
+   "open_line": null,
+   "price": -114,
+   "open_price": null,
+   "implied": 0.5327,
+   "fair": 0.5021,
+   "prob": 0.6059,
+   "ev": -0.0575,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910197/competitions/401910197/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910197/competitions/401910197/odds/100/propBets",
+   "read_at": "2026-12-27T11:19:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Giannis Antetokounmpo",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "scribble": "Gianis antetokownpmo UDNUR 26.5 poynts",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2026-12-27-401910197-PROP-under",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: fav (-149 to -101)"
+   ],
    "reasoning": "Roy Williams"
+  },
+  {
+   "event_id": "401910203",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-28T01:00Z",
+   "matchup": "Indiana Pacers @ Denver Nuggets",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Kelly Oubre Jr. Under 4.5 rebounds",
+   "line": 4.5,
+   "open_line": null,
+   "price": -160,
+   "open_price": null,
+   "implied": 0.6154,
+   "fair": 0.5763,
+   "prob": 0.6947,
+   "ev": -0.0635,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.21,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910203/competitions/401910203/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910203/competitions/401910203/odds/100/propBets",
+   "read_at": "2026-12-27T11:19:22+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Kelly Oubre Jr.",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "scribble": "Kelly Oubre jr.,, Udnur 4,5 reebowns!!!",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2026-12-27-401910203-PROP-under",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "Poopy head"
+  },
+  {
+   "event_id": "401910205",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-28T02:00Z",
+   "matchup": "Philadelphia 76ers @ LA Clippers",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "LeBron James Under 6.5 assists",
+   "line": 6.5,
+   "open_line": null,
+   "price": -129,
+   "open_price": null,
+   "implied": 0.5633,
+   "fair": 0.5273,
+   "prob": 0.6351,
+   "ev": -0.0639,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.145,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910205/competitions/401910205/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910205/competitions/401910205/odds/100/propBets",
+   "read_at": "2026-12-27T11:19:25+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "LeBron James",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "scribble": "lebron james,, undur 6.5 ASSITS.",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2026-12-27-401910205-PROP-under",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA assists",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Roy Williams"
+  },
+  {
+   "event_id": "401910206",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-28T02:00Z",
+   "matchup": "Memphis Grizzlies @ Los Angeles Lakers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Los Angeles Lakers",
+   "pick": "Los Angeles Lakers -2.5",
+   "line": -2.5,
+   "open_line": -2.5,
+   "price": -108,
+   "open_price": -110,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5928,
+   "ev": 0.0062,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.021645958699511025,
+    "rec": -0.05137963120135258,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.25
+   },
+   "forced": false,
+   "seg_mult": 1.101,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 54,
+    "money": 59,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 46,
+     "money": 41
+    }
+   },
+   "scribble": "LOS angeles lakurz -2,5",
+   "doodle": "\ud83d\udd8d\ufe0f",
+   "id": "angry-2026-12-27-401910206-SPREAD-home",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Poopy head"
   }
  ],
  "brain": {
@@ -705,10 +1051,10 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.04009,
-   "rec": -0.01116,
+   "move": -0.04255,
+   "rec": -0.00459,
    "dog": 0.0,
-   "home": 0.05938,
+   "home": 0.11082,
    "over": 0.0,
    "long": 0.0
   },
@@ -730,12 +1076,12 @@
     "pl": -0.107
    },
    "Odds: fav (-149 to -101)": {
-    "n": 2,
-    "w": 1,
+    "n": 4,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.107
+    "risked": 4.0,
+    "pl": 1.375
    },
    "Signal: steam (line moved our way)": {
     "n": 2,
@@ -746,12 +1092,12 @@
     "pl": -0.107
    },
    "Market: player props": {
-    "n": 4,
-    "w": 2,
+    "n": 6,
+    "w": 4,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.266
+    "risked": 6.0,
+    "pl": 1.456
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -762,20 +1108,20 @@
     "pl": -1.0
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 4,
-    "w": 2,
+    "n": 6,
+    "w": 4,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.266
+    "risked": 6.0,
+    "pl": 1.456
    },
    "Prop: NBA rebounds": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.237
+    "risked": 3.0,
+    "pl": 0.576
    },
    "League: NFL": {
     "n": 1,
@@ -786,15 +1132,175 @@
     "pl": 0.893
    },
    "Prop: NBA points": {
+    "n": 2,
+    "w": 2,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 1.88
+   },
+   "League: NHL": {
+    "n": 2,
+    "w": 2,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 1.482
+   },
+   "Market: ML": {
+    "n": 2,
+    "w": 2,
+    "l": 0,
+    "p": 0,
+    "risked": 2.0,
+    "pl": 1.482
+   },
+   "Signal: record edge": {
     "n": 1,
     "w": 1,
     "l": 0,
     "p": 0,
     "risked": 1.0,
-    "pl": 0.971
+    "pl": 0.719
+   },
+   "Signal: no strong signal": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.763
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "I lernd: Graded 4: 4-0-0, +3.20u. Trusting home teams more now (weight +0.059 -> +0.111).",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 4,
+      "l": 0,
+      "p": 0,
+      "pl": 3.2,
+      "picks": [
+       {
+        "pick": "Derik Queen Under 6.5 rebounds",
+        "price": -123,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.81,
+        "final": "Derik Queen: 5 rebounds"
+       },
+       {
+        "pick": "Cooper Flagg Over 30.5 points",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Cooper Flagg: 41 points"
+       },
+       {
+        "pick": "Nashville Predators ML",
+        "price": -139,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.72,
+        "final": "Detroit Red Wings 1, Nashville Predators 3"
+       },
+       {
+        "pick": "Boston Bruins ML",
+        "price": -131,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.76,
+        "final": "New York Islanders 2, Boston Bruins 5"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0594,
+      "new": 0.1108,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0112,
+      "new": -0.0046,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0401,
+      "new": -0.0425,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 1.48,
+      "before": 1.0,
+      "after": 1.185
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 1.48,
+      "before": 1.0,
+      "after": 1.185
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 4,
+      "l": 2,
+      "p": 0,
+      "pl": 1.46,
+      "before": 0.974,
+      "after": 1.138
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 4,
+      "l": 2,
+      "p": 0,
+      "pl": 1.46,
+      "before": 0.974,
+      "after": 1.138
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.38,
+      "before": 0.988,
+      "after": 1.147
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "I lernd: Graded 1: 1-0-0, +0.97u.",
@@ -1128,7 +1634,7 @@
     ]
    }
   ],
-  "graded": 2,
+  "graded": 4,
   "weight_history": [
    {
     "date": "2026-12-25",
@@ -1151,21 +1657,32 @@
      "over": 0.0,
      "long": 0.0
     }
+   },
+   {
+    "date": "2026-12-27",
+    "w": {
+     "move": -0.04255,
+     "rec": -0.00459,
+     "dog": 0.0,
+     "home": 0.11082,
+     "over": 0.0,
+     "long": 0.0
+    }
    }
   ]
  },
- "updated": "2026-12-27T00:59:44.220039+00:00",
+ "updated": "2026-12-27T11:18:45.244452+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 3,
+  "wins": 7,
   "losses": 3,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -0.37,
-  "risked": 6.0,
-  "roi": -0.0617,
-  "win_pct": 0.5
+  "pending": 5,
+  "units": 2.83,
+  "risked": 10.0,
+  "roi": 0.283,
+  "win_pct": 0.7
  }
 }

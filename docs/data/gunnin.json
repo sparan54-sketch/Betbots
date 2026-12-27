@@ -4326,15 +4326,17 @@
    "id": "gunnin-2026-12-26-401892996-SPREAD-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 13.6,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NHL",
     "Market: SPREAD",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. Clock's strikin' twelve. The High Noon shot: one big b-bullet a day. 6 wins in a row. Hot hands stay hot. Ride that heater, y'all. Stretched the line out for a bigger payday. That's how we d-do it. Buffalo Sabres -3.5 pays +1360 at FanDuel. Implied 6.9%, true 6.6%. Ol' Gunnin' makes it 8.0% to cash and +16.1% per unit. I recollect every moonshot (+1001 and up) play: 4-12-0, +33.4u, so it's x1.45. Now if y'all'll excuse me, there's b-boots at the mall need shinin'. (ESPN standings, if you're the checkin' type.) (Alt line: +250-or-longer alternate spread.)"
+   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. Clock's strikin' twelve. The High Noon shot: one big b-bullet a day. 6 wins in a row. Hot hands stay hot. Ride that heater, y'all. Stretched the line out for a bigger payday. That's how we d-do it. Buffalo Sabres -3.5 pays +1360 at FanDuel. Implied 6.9%, true 6.6%. Ol' Gunnin' makes it 8.0% to cash and +16.1% per unit. I recollect every moonshot (+1001 and up) play: 4-12-0, +33.4u, so it's x1.45. Now if y'all'll excuse me, there's b-boots at the mall need shinin'. (ESPN standings, if you're the checkin' type.) (Alt line: +250-or-longer alternate spread.)",
+   "final": "New Jersey Devils 1, Buffalo Sabres 5",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401874418",
@@ -4491,15 +4493,17 @@
    "id": "gunnin-2026-12-26-401892999-ML-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "Grab a sweet tea, this'll take a minute. 98% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. bet365 NJ done priced Pittsburgh Penguins ML at +290 (25.6% implied, 24.6% fair). Opened +240; market's moseyed 3.3% away from this side. My number: 27.4% to cash, EV +7.0% per unit. Campfire tally on dog (+200 to +399) plays: 5-21-0, -13.2u. Sizin' x1.25. Hold onto your hat. That money figure comes from Action Network."
+   "reasoning": "Grab a sweet tea, this'll take a minute. 98% of the cash is ridin' the other way. When the whole town agrees, I go the o-other way. bet365 NJ done priced Pittsburgh Penguins ML at +290 (25.6% implied, 24.6% fair). Opened +240; market's moseyed 3.3% away from this side. My number: 27.4% to cash, EV +7.0% per unit. Campfire tally on dog (+200 to +399) plays: 5-21-0, -13.2u. Sizin' x1.25. Hold onto your hat. That money figure comes from Action Network.",
+   "final": "Pittsburgh Penguins 2, Carolina Hurricanes 8",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401873145",
@@ -4655,6 +4659,164 @@
    "id": "gunnin-2026-12-26-401910194-ML-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": "loss",
+   "pl": -1.5,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Saddle up, d-darlin'. The herd's got 86% of the money on the other side. I ain't part of no herd. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Found LA Clippers ML at +290 on bet365 NJ; 25.6% implied, 24.6% with the vig sh-shook out. I r-reckon 28.2% to cash, +10.1% a unit. I recollect every dog (+200 to +399) play: 5-21-0, -13.2u, so it's x0.68. Somebody fetch my spittoon. (Action Network's money split.)",
+   "final": "Memphis Grizzlies 122, LA Clippers 100",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
+  },
+  {
+   "event_id": "401873151",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-27T18:00Z",
+   "matchup": "New England Patriots @ New York Jets",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Tim Patrick anytime touchdown",
+   "line": 0.5,
+   "open_line": null,
+   "price": 2400,
+   "open_price": null,
+   "implied": 0.04,
+   "fair": 0.04,
+   "prob": 0.0385,
+   "ev": -0.037,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.691,
+   "book": "BetRivers",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/669a7b568c2a64f9a136dadb0eda1da8/odds?regions=us&markets=player_anytime_td&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/669a7b568c2a64f9a136dadb0eda1da8/odds?regions=us&markets=player_anytime_td&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetOnline.ag (The Odds API)",
+    "BetRivers (The Odds API)",
+    "Bovada (The Odds API)",
+    "DraftKings (The Odds API)",
+    "FanDuel (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "high noon",
+   "player": "Tim Patrick",
+   "prop": {
+    "market": "player_anytime_td",
+    "group": null,
+    "stat": "TD",
+    "label": "anytime touchdown",
+    "anytime": true,
+    "fair_from": "one-way"
+   },
+   "story": {},
+   "id": "gunnin-2026-12-27-401873151-PROP-over",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: High Noon (+500 or longer)",
+    "League: NFL",
+    "Market: PROP",
+    "Odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "H-hold your horses now. Clear the street, it's HIGH NOON. Today's long rifle shot. Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Patrick. Grandpappy always said the long way 'round pays the b-best. He was broke, but he said it. Found Tim Patrick anytime touchdown at +2400 on BetRivers; 4.0% implied, 4.0% with the vig sh-shook out. Figure it 3.9% to hit, partner, and -3.7% on every unit. Memory: moonshot (+1001 and up) plays are 5-12-0, +47.0u (sizing x0.69). Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Lord willin' and the creek don't rise. No two-way price on this prop, so the fair chance is the median book's implied chance less an assumed 8% margin (never better than this price's own)."
+  },
+  {
+   "event_id": "401910197",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T23:00Z",
+   "matchup": "Charlotte Hornets @ Miami Heat",
+   "market": "ML",
+   "side": "away",
+   "team": "Charlotte Hornets",
+   "pick": "Charlotte Hornets ML",
+   "line": 0,
+   "open_line": null,
+   "price": 310,
+   "open_price": 334,
+   "implied": 0.2439,
+   "fair": 0.2346,
+   "prob": 0.2716,
+   "ev": 0.1137,
+   "units": 1.5,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.18133038760608539,
+    "rec": 0.206445522032115,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 1.0,
+    "due": 0.0,
+    "hot": 0.333,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.482,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 10,
+    "money": 15,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 90,
+     "money": 85
+    }
+   },
+   "story": {
+    "hot": 3,
+    "obvious": {
+     "money": 85
+    }
+   },
+   "id": "gunnin-2026-12-27-401910197-ML-away",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -4663,7 +4825,216 @@
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "Saddle up, d-darlin'. The herd's got 86% of the money on the other side. I ain't part of no herd. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Found LA Clippers ML at +290 on bet365 NJ; 25.6% implied, 24.6% with the vig sh-shook out. I r-reckon 28.2% to cash, +10.1% a unit. I recollect every dog (+200 to +399) play: 5-21-0, -13.2u, so it's x0.68. Somebody fetch my spittoon. (Action Network's money split.)"
+   "reasoning": "Dust off your b-boots for this one. 3 straight wins for Charlotte Hornets. Fire's burnin', so keep feedin' it w-wood. The herd's got 85% of the money on the other side. I ain't part of no herd. bet365 NJ's hangin' Charlotte Hornets ML at +310, partner: 24.4% on the board, 23.5% honest. Opened +334; market's moseyed 1.8% toward this side. Accordin' to the records, Charlotte Hornets's undervalued by roughly 4.1%. 27.2% she comes home; that's +11.4% a unit by my c-count. My dog (+200 to +399) shots have gone 5-25-0 for -19.7u; sizin' her x0.48. Long odds, short m-memory. (ESPN standings, if you're the checkin' type.) Action Network keeps the money tally."
+  },
+  {
+   "event_id": "401910199",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T23:00Z",
+   "matchup": "Milwaukee Bucks @ Orlando Magic",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Milwaukee Bucks",
+   "pick": "Milwaukee Bucks -3.5",
+   "line": -3.5,
+   "open_line": null,
+   "price": 331,
+   "open_price": null,
+   "implied": 0.232,
+   "fair": 0.2204,
+   "prob": 0.2563,
+   "ev": 0.1048,
+   "units": 1.5,
+   "signal": "they're due",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 1.0,
+    "hot": 0.0,
+    "obvious": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.638,
+   "book": "DraftKings",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/5629844b64f516e3ac845e724ab277ff/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/basketball_nba/events/5629844b64f516e3ac845e724ab277ff/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-27T11:18:55+00:00",
+   "books_checked": [
+    "DraftKings (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "due": 9
+   },
+   "alt_line": true,
+   "id": "gunnin-2026-12-27-401910199-SPREAD-away",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: they're due"
+   ],
+   "reasoning": "I r-reckon it's time. Milwaukee Bucks's lost 9 straight, thrown from the horse every time. Time they climb back on. Stretched the line out for a bigger payday. That's how we d-do it. DraftKings done priced Milwaukee Bucks -3.5 at +331 (23.2% implied, 22.0% fair). I r-reckon 25.6% to cash, +10.5% a unit. I recollect every dog (+200 to +399) play: 5-25-0, -19.7u, so it's x0.64. See y'all at high noon. Streak's straight off ESPN's standings. That's an alternate spread, +250 or longer."
+  },
+  {
+   "event_id": "401873150",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-27T18:00Z",
+   "matchup": "Los Angeles Chargers @ Miami Dolphins",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Miami Dolphins",
+   "pick": "Miami Dolphins -4",
+   "line": -4.0,
+   "open_line": null,
+   "price": 333,
+   "open_price": null,
+   "implied": 0.2309,
+   "fair": 0.2185,
+   "prob": 0.2627,
+   "ev": 0.1377,
+   "units": 1.0,
+   "signal": "they're due",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 1.0,
+    "hot": 0.0,
+    "obvious": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.485,
+   "book": "BetMGM",
+   "source_name": "The Odds API",
+   "source_url": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/fe2eb511d4c2da3a8e88b85b4f4e9f7e/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://api.the-odds-api.com/v4/sports/americanfootball_nfl/events/fe2eb511d4c2da3a8e88b85b4f4e9f7e/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-27T11:18:55+00:00",
+   "books_checked": [
+    "BetMGM (The Odds API)",
+    "BetRivers (The Odds API)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "due": 8
+   },
+   "alt_line": true,
+   "id": "gunnin-2026-12-27-401873150-SPREAD-home",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: dog (+200 to +399)",
+    "Signal: they're due"
+   ],
+   "reasoning": "*tips the Stetson* 8 straight losses for Miami Dolphins. Droughts end with a gully-washer, partner. Regular line pays like a church raffle. The alt line pays like a cattle drive. Miami Dolphins -4 pays +333 at BetMGM. Implied 23.1%, true 21.9%. Ol' Gunnin' makes it 26.3% to cash and +13.8% per unit. Campfire tally on dog (+200 to +399) plays: 5-25-0, -19.7u. Sizin' x0.48. That's all she wrote, darlin'. Streak per ESPN standings. (Alt line: +250-or-longer alternate spread.)"
+  },
+  {
+   "event_id": "401910205",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-28T02:00Z",
+   "matchup": "Philadelphia 76ers @ LA Clippers",
+   "market": "ML",
+   "side": "home",
+   "team": "LA Clippers",
+   "pick": "LA Clippers ML",
+   "line": 0,
+   "open_line": null,
+   "price": 290,
+   "open_price": 291,
+   "implied": 0.2564,
+   "fair": 0.2457,
+   "prob": 0.2766,
+   "ev": 0.0789,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0790528923960751,
+    "rec": 0.15479790434115515,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.05,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 1.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.482,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 4,
+    "money": 3,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 96,
+     "money": 97
+    }
+   },
+   "story": {
+    "obvious": {
+     "money": 97
+    }
+   },
+   "id": "gunnin-2026-12-27-401910205-ML-home",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: dog (+200 to +399)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "*creaks back in the rocker* 97% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Somebody at the food court asked if I was lost. Nope. Just f-figurin' longshots. bet365 NJ has LA Clippers ML +290 (25.6% implied, 24.6% no-vig). LA Clippers is undervalued by ~3.1%, standings say. Gut and pencil both say 27.7%, EV +7.9%. My dog (+200 to +399) shots have gone 5-25-0 for -19.7u; sizin' her x0.48. Keep your powder dry. That money figure comes from Action Network."
   }
  ],
  "brain": {
@@ -4680,25 +5051,25 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.06373,
-   "rec": 0.02831,
-   "dog": -0.09407,
-   "home": -0.00493,
+   "move": 0.07006,
+   "rec": 0.02794,
+   "dog": -0.07128,
+   "home": 0.04945,
    "over": -0.00206,
-   "long": -0.02355,
-   "due": 0.32725,
-   "hot": 0.28673,
-   "obvious": 0.22361,
+   "long": 0.03184,
+   "due": 0.32716,
+   "hot": 0.34209,
+   "obvious": 0.19103,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 11,
-    "w": 1,
+    "n": 12,
+    "w": 2,
     "l": 10,
     "p": 0,
-    "risked": 12.5,
-    "pl": -1.5
+    "risked": 13.5,
+    "pl": 12.1
    },
    "League: NCAAB": {
     "n": 27,
@@ -4709,12 +5080,12 @@
     "pl": 17.7
    },
    "Market: ML": {
-    "n": 41,
+    "n": 43,
     "w": 7,
-    "l": 34,
+    "l": 36,
     "p": 0,
-    "risked": 63.5,
-    "pl": 6.906
+    "risked": 67.0,
+    "pl": 3.406
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 9,
@@ -4725,36 +5096,36 @@
     "pl": -14.0
    },
    "Odds: dog (+200 to +399)": {
-    "n": 28,
+    "n": 30,
     "w": 5,
-    "l": 23,
+    "l": 25,
     "p": 0,
-    "risked": 54.5,
-    "pl": -16.2
+    "risked": 58.0,
+    "pl": -19.7
    },
    "Signal: too obvious": {
-    "n": 24,
+    "n": 26,
     "w": 4,
-    "l": 20,
+    "l": 22,
     "p": 0,
-    "risked": 38.5,
-    "pl": 7.7
+    "risked": 42.0,
+    "pl": 4.2
    },
    "League: NHL": {
-    "n": 7,
-    "w": 2,
-    "l": 5,
+    "n": 9,
+    "w": 3,
+    "l": 6,
     "p": 0,
-    "risked": 14.5,
-    "pl": 3.95
+    "risked": 17.5,
+    "pl": 15.55
    },
    "Market: SPREAD": {
-    "n": 12,
-    "w": 3,
+    "n": 13,
+    "w": 4,
     "l": 9,
     "p": 0,
-    "risked": 21.0,
-    "pl": -1.9
+    "risked": 22.0,
+    "pl": 11.7
    },
    "Signal: he's hot": {
     "n": 9,
@@ -4781,20 +5152,20 @@
     "pl": -3.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 16,
-    "w": 4,
+    "n": 17,
+    "w": 5,
     "l": 12,
     "p": 0,
-    "risked": 16.0,
-    "pl": 33.4
+    "risked": 17.0,
+    "pl": 47.0
    },
    "League: NBA": {
-    "n": 8,
+    "n": 9,
     "w": 2,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 14.5,
-    "pl": -2.45
+    "risked": 16.0,
+    "pl": -3.95
    },
    "Signal: record edge": {
     "n": 4,
@@ -4894,6 +5265,170 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "Campfire notes: Graded 3: 1-2-0, +10.10u. Trusting longshots more now (weight -0.024 -> +0.032). Cold spot: Odds: dog (+200 to +399) (5-25, -19.7u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-12, +47.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": 10.1,
+      "picks": [
+       {
+        "pick": "Buffalo Sabres -3.5",
+        "price": 1360,
+        "units": 1.0,
+        "result": "win",
+        "pl": 13.6,
+        "final": "New Jersey Devils 1, Buffalo Sabres 5"
+       },
+       {
+        "pick": "Pittsburgh Penguins ML",
+        "price": 290,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Pittsburgh Penguins 2, Carolina Hurricanes 8"
+       },
+       {
+        "pick": "LA Clippers ML",
+        "price": 290,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Memphis Grizzlies 122, LA Clippers 100"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0236,
+      "new": 0.0318,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "hot",
+      "name": "he's hot (winning streak)",
+      "old": 0.2867,
+      "new": 0.3421,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0049,
+      "new": 0.0495,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2236,
+      "new": 0.191,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0941,
+      "new": -0.0713,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0637,
+      "new": 0.0701,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Play: High Noon (+500 or longer)",
+      "w": 2,
+      "l": 10,
+      "p": 0,
+      "pl": 12.1,
+      "before": 0.907,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 4,
+      "l": 9,
+      "p": 0,
+      "pl": 11.7,
+      "before": 0.912,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 3,
+      "l": 6,
+      "p": 0,
+      "pl": 15.55,
+      "before": 1.269,
+      "after": 1.419
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: too obvious",
+      "w": 4,
+      "l": 22,
+      "p": 0,
+      "pl": 4.2,
+      "before": 1.276,
+      "after": 1.133
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 7,
+      "l": 36,
+      "p": 0,
+      "pl": 3.41,
+      "before": 1.158,
+      "after": 1.071
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 5,
+      "l": 25,
+      "pl": -19.7
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 12,
+      "pl": 47.0
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.50u. Trusting line movement more now (weight +0.036 -> +0.064). Cold spot: Odds: dog (+200 to +399) (5-23, -16.2u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (4-12, +33.4u). Leaning in.",
@@ -8135,7 +8670,7 @@
     ]
    }
   ],
-  "graded": 55,
+  "graded": 58,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8316,20 +8851,35 @@
      "obvious": 0.22361,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-27",
+    "w": {
+     "move": 0.07006,
+     "rec": 0.02794,
+     "dog": -0.07128,
+     "home": 0.04945,
+     "over": -0.00206,
+     "long": 0.03184,
+     "due": 0.32716,
+     "hot": 0.34209,
+     "obvious": 0.19103,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-27T00:59:44.220039+00:00",
+ "updated": "2026-12-27T11:18:45.244452+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 11,
-  "losses": 47,
+  "wins": 12,
+  "losses": 49,
   "pushes": 0,
   "voids": 2,
-  "pending": 3,
-  "units": 1.93,
-  "risked": 89.5,
-  "roi": 0.0216,
-  "win_pct": 0.1897
+  "pending": 5,
+  "units": 12.03,
+  "risked": 94.0,
+  "roi": 0.128,
+  "win_pct": 0.1967
  }
 }

@@ -1881,15 +1881,17 @@
    "id": "cartel-2026-12-26-401910194-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.739,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Noche de NBA, noche de cobrar. Mi favorita de la NBA para hoy. bet365 NJ tiene Memphis Grizzlies -8.5 en -115 (53.5% impl\u00edcito, 51.1% sin la comisi\u00f3n). Arranc\u00f3 en -8.5 -117; desde entonces se ha movido 2.8% hacia nosotros. Mis cuentas: 56.0% de probabilidad, +4.6% de valor por unidad. Llevo 6-6-0 en favoritos, -4.5u (tama\u00f1o x0.63). El chamaco ya sali\u00f3 corriendo a apostar. Y que conste en actas."
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Noche de NBA, noche de cobrar. Mi favorita de la NBA para hoy. bet365 NJ tiene Memphis Grizzlies -8.5 en -115 (53.5% impl\u00edcito, 51.1% sin la comisi\u00f3n). Arranc\u00f3 en -8.5 -117; desde entonces se ha movido 2.8% hacia nosotros. Mis cuentas: 56.0% de probabilidad, +4.6% de valor por unidad. Llevo 6-6-0 en favoritos, -4.5u (tama\u00f1o x0.63). El chamaco ya sali\u00f3 corriendo a apostar. Y que conste en actas.",
+   "final": "Memphis Grizzlies 122, LA Clippers 100",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401874418",
@@ -2031,15 +2033,17 @@
    "id": "cartel-2026-12-26-401874420-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.786,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Destapen las chelas, que hoy se cobra. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Marshall Thundering Herd -4.5 a -112: 52.8% impl\u00edcito, 50.4% ya sin el jugo. Abri\u00f3 en -2.5 -108 y el mercado se movi\u00f3 6.0% hacia este lado. Los r\u00e9cords dicen que Marshall Thundering Herd est\u00e1 sobrevalorado por un 8.7%. Mi n\u00famero: 56.3% de que pegue, valor esperado de +6.6% por unidad. Mi memoria en apuestas de F\u00fatbol americano universitario: 3-3-0, -4.6u (tama\u00f1o x0.59). Ya est\u00e1 escrito."
+   "reasoning": "Destapen las chelas, que hoy se cobra. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Marshall Thundering Herd -4.5 a -112: 52.8% impl\u00edcito, 50.4% ya sin el jugo. Abri\u00f3 en -2.5 -108 y el mercado se movi\u00f3 6.0% hacia este lado. Los r\u00e9cords dicen que Marshall Thundering Herd est\u00e1 sobrevalorado por un 8.7%. Mi n\u00famero: 56.3% de que pegue, valor esperado de +6.6% por unidad. Mi memoria en apuestas de F\u00fatbol americano universitario: 3-3-0, -4.6u (tama\u00f1o x0.59). Ya est\u00e1 escrito.",
+   "final": "Marshall Thundering Herd 41, Central Michigan Chippewas 24",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
   },
   {
    "event_id": "401910193",
@@ -2104,6 +2108,230 @@
    "id": "cartel-2026-12-26-401910193-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
+   "result": "loss",
+   "pl": -1.5,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "A ver, compadres, pongan atenci\u00f3n. Basquetbol de la NBA, mi otra pasi\u00f3n. La l\u00ednea en bet365 NJ: Phoenix Suns +2.5 -110, que es 52.4% impl\u00edcito y 50.0% justo. Arranc\u00f3 en +3.5 -108; desde entonces se ha movido 2.8% hacia nosotros. Seg\u00fan la tabla, a Phoenix Suns lo tienen sobrevalorado por un 2.4%. Mis cuentas: 54.8% de probabilidad, +4.6% de valor por unidad. Llevo 6-6-0 en favoritos, -4.5u (tama\u00f1o x0.63). El abuelo dice que esto ya lo vio en el 86. Que se enfr\u00ede la cerveza, no la racha.",
+   "final": "Phoenix Suns 109, Dallas Mavericks 117",
+   "graded_at": "2026-12-27T11:18:41.523111+00:00"
+  },
+  {
+   "event_id": "401878736",
+   "source": "espn",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "start": "2026-12-27T14:00Z",
+   "matchup": "Chelsea @ Coventry City",
+   "market": "TOTAL",
+   "side": "under",
+   "team": null,
+   "pick": "Menos de 2.5 goles",
+   "line": 2.5,
+   "open_line": 3.5,
+   "price": 120,
+   "open_price": -180,
+   "implied": 0.4545,
+   "fair": 0.431,
+   "prob": 0.4982,
+   "ev": 0.096,
+   "units": 2.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 1.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0,
+    "sharp": 0.65
+   },
+   "forced": false,
+   "seg_mult": 1.394,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/soccer/odds",
+   "fetched_from": "https://www.actionnetwork.com/soccer/odds",
+   "read_at": "2026-12-27T11:18:57+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "Kalshi (Kalshi)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Under 2.5",
+   "love": "soccer",
+   "public": {
+    "tickets": 7,
+    "money": 5,
+    "source_url": "https://www.actionnetwork.com/soccer/odds",
+    "read_at": "2026-12-27T11:18:57+00:00",
+    "other": {
+     "tickets": 93,
+     "money": 95
+    }
+   },
+   "id": "cartel-2026-12-27-401878736-TOTAL-under",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: EPL",
+    "Market: TOTAL",
+    "Odds: short dog (+100 to +199)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "B\u00e1jenle a la m\u00fasica, que esto es serio. Aqu\u00ed se respeta el futbol de primera. Mi partido favorito de hoy. bet365 NJ ofrece Menos de 2.5 goles +120. Impl\u00edcito 45.5%; sin la comisi\u00f3n queda en 43.1%. Arranc\u00f3 en 3.5 -180; desde entonces se ha movido 10.0% hacia nosotros. Mis cuentas: 49.8% de probabilidad, +9.6% de valor por unidad. As\u00ed me ha ido en apuestas de total: 2-1-0, +3.6u, por eso el tama\u00f1o va x1.39. Que Dios reparta suerte."
+  },
+  {
+   "event_id": "401910195",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T20:30Z",
+   "matchup": "Oklahoma City Thunder @ Houston Rockets",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Houston Rockets",
+   "pick": "Houston Rockets -16.5",
+   "line": -16.5,
+   "open_line": -8.5,
+   "price": -106,
+   "open_price": -105,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5641,
+   "ev": 0.0963,
+   "units": 2.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.5623080285236456,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 2.0
+   },
+   "forced": false,
+   "seg_mult": 0.893,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Houston Rockets -16.5",
+   "love": "NBA",
+   "public": {
+    "tickets": 38,
+    "money": 66,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 62,
+     "money": 34
+    }
+   },
+   "id": "cartel-2026-12-27-401910195-SPREAD-home",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Despu\u00e9s del futbol, la NBA manda. La de la NBA no puede faltar. bet365 NJ tiene Houston Rockets -16.5 en -106 (51.5% impl\u00edcito, 49.1% sin la comisi\u00f3n). Abri\u00f3 en -8.5 -105 y el mercado se movi\u00f3 22.4% hacia este lado. Viendo los r\u00e9cords, Houston Rockets est\u00e1 sobrevalorado por cerca de 11.2%. Mi n\u00famero: 56.4% de que pegue, valor esperado de +9.6% por unidad. Mi memoria en apuestas de h\u00e1ndicap: 8-6-0, +3.4u (tama\u00f1o x0.89). Nos vemos en la ventanilla."
+  },
+  {
+   "event_id": "401910202",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-28T00:00Z",
+   "matchup": "Atlanta Hawks @ San Antonio Spurs",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Atlanta Hawks",
+   "pick": "Atlanta Hawks +5.5",
+   "line": 5.5,
+   "open_line": 6.5,
+   "price": -110,
+   "open_price": -115,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5598,
+   "ev": 0.0687,
+   "units": 2.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": 0.04784364693774762,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 1.5
+   },
+   "forced": false,
+   "seg_mult": 0.838,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Atlanta Hawks +5.5",
+   "public": {
+    "tickets": 35,
+    "money": 50,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 65,
+     "money": 50
+    }
+   },
+   "id": "cartel-2026-12-27-401910202-SPREAD-away",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -2112,7 +2340,153 @@
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "A ver, compadres, pongan atenci\u00f3n. Basquetbol de la NBA, mi otra pasi\u00f3n. La l\u00ednea en bet365 NJ: Phoenix Suns +2.5 -110, que es 52.4% impl\u00edcito y 50.0% justo. Arranc\u00f3 en +3.5 -108; desde entonces se ha movido 2.8% hacia nosotros. Seg\u00fan la tabla, a Phoenix Suns lo tienen sobrevalorado por un 2.4%. Mis cuentas: 54.8% de probabilidad, +4.6% de valor por unidad. Llevo 6-6-0 en favoritos, -4.5u (tama\u00f1o x0.63). El abuelo dice que esto ya lo vio en el 86. Que se enfr\u00ede la cerveza, no la racha."
+   "reasoning": "Arr\u00edmense a la mesa, que aqu\u00ed se reparte la sabidur\u00eda. La NBA es mi segundo amor. En bet365 NJ pagan Atlanta Hawks +5.5 a -110: 52.4% impl\u00edcito, 50.0% ya sin el jugo. La l\u00ednea de apertura fue +6.5 -115, y el dinero la empuj\u00f3 2.8% hacia este lado. Yo lo tengo en 56.0% de que se cobre, +6.9% por unidad. Llevo 8-6-0 en apuestas de h\u00e1ndicap, +3.4u (tama\u00f1o x0.84). Brindo por esa."
+  },
+  {
+   "event_id": "401910197",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-27T23:00Z",
+   "matchup": "Charlotte Hornets @ Miami Heat",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Charlotte Hornets",
+   "pick": "Charlotte Hornets +9.5",
+   "line": 9.5,
+   "open_line": 9.5,
+   "price": -111,
+   "open_price": -105,
+   "implied": 0.5261,
+   "fair": 0.5022,
+   "prob": 0.5549,
+   "ev": 0.0548,
+   "units": 2.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.11838140335772795,
+    "rec": 0.123867313219269,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.25
+   },
+   "forced": false,
+   "seg_mult": 0.838,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Charlotte Hornets +9.5",
+   "public": {
+    "tickets": 68,
+    "money": 73,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 32,
+     "money": 27
+    }
+   },
+   "id": "cartel-2026-12-27-401910197-SPREAD-away",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "A ver, compadres, pongan atenci\u00f3n. Noche de NBA, noche de cobrar. bet365 NJ ofrece Charlotte Hornets +9.5 -111. Impl\u00edcito 52.6%; sin la comisi\u00f3n queda en 50.2%. Los r\u00e9cords dicen que Charlotte Hornets est\u00e1 subestimado por un 2.5%. Mis cuentas: 55.5% de probabilidad, +5.5% de valor por unidad. As\u00ed me ha ido en apuestas de h\u00e1ndicap: 8-6-0, +3.4u, por eso el tama\u00f1o va x0.84. Salud, y que caiga."
+  },
+  {
+   "event_id": "401910201",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-28T00:00Z",
+   "matchup": "Portland Trail Blazers @ Detroit Pistons",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Portland Trail Blazers",
+   "pick": "Portland Trail Blazers +3.5",
+   "line": 3.5,
+   "open_line": 3.5,
+   "price": -112,
+   "open_price": -111,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5558,
+   "ev": 0.0521,
+   "units": 1.5,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.09673544465821582,
+    "rec": 0.1382605988281269,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.45
+   },
+   "forced": false,
+   "seg_mult": 0.838,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-27T11:18:56+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Portland Trail Blazers +3.5",
+   "public": {
+    "tickets": 47,
+    "money": 56,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-27T11:18:56+00:00",
+    "other": {
+     "tickets": 53,
+     "money": 44
+    }
+   },
+   "id": "cartel-2026-12-27-401910201-SPREAD-away",
+   "date": "2026-12-27",
+   "made_at": "2026-12-27T11:18:45.244452+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "P\u00e1senme el lim\u00f3n y escuchen. Despu\u00e9s del futbol, la NBA manda. La l\u00ednea en bet365 NJ: Portland Trail Blazers +3.5 -112, que es 52.8% impl\u00edcito y 50.4% justo. Seg\u00fan la tabla, a Portland Trail Blazers lo tienen subestimado por un 2.8%. Mi n\u00famero: 55.6% de que pegue, valor esperado de +5.2% por unidad. Mi memoria en apuestas de h\u00e1ndicap: 8-6-0, +3.4u (tama\u00f1o x0.84). Con fe y con n\u00fameros."
   }
  ],
  "brain": {
@@ -2125,12 +2499,12 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.43736,
-   "rec": 0.08241,
-   "dog": -0.0358,
-   "home": -0.18329,
-   "over": -0.02933,
-   "long": -0.12969
+   "move": 0.45057,
+   "rec": 0.07504,
+   "dog": -0.0355,
+   "home": -0.20065,
+   "over": -0.02921,
+   "long": -0.12957
   },
   "segments": {
    "League: NCAAB": {
@@ -2190,44 +2564,44 @@
     "pl": -0.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 15,
-    "w": 8,
+    "n": 16,
+    "w": 9,
     "l": 7,
     "p": 0,
-    "risked": 31.5,
-    "pl": -2.078
+    "risked": 33.5,
+    "pl": -0.292
    },
    "League: NBA": {
-    "n": 8,
-    "w": 3,
-    "l": 5,
+    "n": 10,
+    "w": 4,
+    "l": 6,
     "p": 0,
-    "risked": 15.0,
-    "pl": -3.459
+    "risked": 18.5,
+    "pl": -3.22
    },
    "Market: SPREAD": {
-    "n": 11,
-    "w": 6,
-    "l": 5,
+    "n": 14,
+    "w": 8,
+    "l": 6,
     "p": 0,
-    "risked": 19.5,
-    "pl": 1.33
+    "risked": 25.0,
+    "pl": 3.355
    },
    "Odds: fav (-149 to -101)": {
-    "n": 14,
-    "w": 7,
-    "l": 7,
+    "n": 17,
+    "w": 9,
+    "l": 8,
     "p": 0,
-    "risked": 29.0,
-    "pl": -4.318
+    "risked": 34.5,
+    "pl": -2.293
    },
    "League: NCAAF": {
-    "n": 7,
-    "w": 4,
+    "n": 8,
+    "w": 5,
     "l": 3,
     "p": 0,
-    "risked": 15.5,
-    "pl": -2.359
+    "risked": 17.5,
+    "pl": -0.573
    },
    "Signal: fade (line moved against)": {
     "n": 3,
@@ -2238,12 +2612,12 @@
     "pl": -5.0
    },
    "Signal: no strong signal": {
-    "n": 1,
-    "w": 0,
-    "l": 1,
+    "n": 3,
+    "w": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 4.5,
+    "pl": -0.761
    },
    "League: NFL": {
     "n": 1,
@@ -2255,6 +2629,140 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-27",
+    "text": "Apuntes de la mesa: Calificadas 3: 2-1-0, +2.03u. Ahora conf\u00edo menos en los locales (peso -0.183 -> -0.201). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (8-6, +3.4u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 2.03,
+      "picks": [
+       {
+        "pick": "Memphis Grizzlies -8.5",
+        "price": -115,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.74,
+        "final": "Memphis Grizzlies 122, LA Clippers 100"
+       },
+       {
+        "pick": "Marshall Thundering Herd -4.5",
+        "price": -112,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.79,
+        "final": "Marshall Thundering Herd 41, Central Michigan Chippewas 24"
+       },
+       {
+        "pick": "Phoenix Suns +2.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Phoenix Suns 109, Dallas Mavericks 117"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1833,
+      "new": -0.2006,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4374,
+      "new": 0.4506,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0824,
+      "new": 0.075,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 5,
+      "l": 3,
+      "p": 0,
+      "pl": -0.57,
+      "before": 0.872,
+      "after": 0.969
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 6,
+      "p": 0,
+      "pl": 3.35,
+      "before": 1.07,
+      "after": 1.156
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 9,
+      "l": 8,
+      "p": 0,
+      "pl": -2.29,
+      "before": 0.845,
+      "after": 0.924
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 9,
+      "l": 7,
+      "p": 0,
+      "pl": -0.29,
+      "before": 0.926,
+      "after": 0.99
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -0.76,
+      "before": 0.884,
+      "after": 0.929
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 8,
+      "l": 6,
+      "pl": 3.35
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Apuntes de la mesa: Calificadas 2: 1-1-0, +0.23u. Ahora conf\u00edo menos en los locales (peso -0.128 -> -0.183). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
@@ -3778,7 +4286,7 @@
     ]
    }
   ],
-  "graded": 27,
+  "graded": 30,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -3845,21 +4353,32 @@
      "over": -0.02933,
      "long": -0.12969
     }
+   },
+   {
+    "date": "2026-12-27",
+    "w": {
+     "move": 0.45057,
+     "rec": 0.07504,
+     "dog": -0.0355,
+     "home": -0.20065,
+     "over": -0.02921,
+     "long": -0.12957
+    }
    }
   ]
  },
- "updated": "2026-12-27T00:59:44.220039+00:00",
+ "updated": "2026-12-27T11:18:45.244452+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 10,
-  "losses": 17,
+  "wins": 12,
+  "losses": 18,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -10.21,
-  "risked": 54.5,
-  "roi": -0.1873,
-  "win_pct": 0.3704
+  "pending": 5,
+  "units": -8.19,
+  "risked": 60.0,
+  "roi": -0.1365,
+  "win_pct": 0.4
  }
 }

@@ -38,7 +38,7 @@ from datetime import timedelta
 
 from . import brain as B
 from . import espn
-from . import cartel
+from . import angry, cartel
 from . import roundtable as RT
 from .odds import fmt
 
@@ -89,7 +89,7 @@ FEATURE = {"move": "the line movement", "rec": "the records", "dog": "the underd
            "over": "the over", "long": "the long price", "sharp": "the sharp money", "heavy": "the big man",
            "philly": "the Philly grad", "russian": "the Russian", "due": "the \"they're due\" story",
            "hot": "the \"he's hot\" story", "obvious": "the \"too obvious\" story", "tennis": "the tennis"}
-NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey", "cartel": "El Chapo"}
+NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey", "cartel": "El Chapo", "angry": "Lil Angry"}
 
 
 LONGSHOT = 400          # +400 or longer: the Chairman's longshot rule applies
@@ -185,6 +185,8 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
         kw = {"who": nm(to) if to else ""}
         if k is not None:
             kw.update(pick=by_key[k]["pick"], price=fmt(price[k]), pct=f"{view[s][k]:.0%}")
+            if getattr(voters[s][0], "crayon", False):      # Lil Angry argues in crayon
+                kw["pick"] = angry.scribble(by_key[k]["pick"], by_key[k]["pick"])
             if getattr(voters[s][0], "spanish", False):     # El Chapo argues in Spanish
                 try:
                     kw["pick"] = cartel.pick_es(by_key[k])

@@ -7905,22 +7905,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "win",
+     "pl": 1.364
     },
     "why_original": "This stays between us. Boring wins pay for the house. bet365 NJ has Illinois Fighting Illini +7.5 -110 (52.4% implied, 50.0% no-vig). Opened +4 -112; market has shifted 10.5% away from this side. Records say Illinois Fighting Illini is undervalued by ~11.5%. Bottom line: 53.4% to cash, EV +2.0% per unit. History lesson, NCAAF plays: 2-3-0 for +6.2u. That's why it's x1.36. That's business."
    },
    "id": "joey-2026-12-26-401874419-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.575,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "This stays between us. Boring wins pay for the house. bet365 NJ has Illinois Fighting Illini +7.5 -110 (52.4% implied, 50.0% no-vig). Opened +4 -112; market has shifted 10.5% away from this side. Records say Illinois Fighting Illini is undervalued by ~11.5%. Bottom line: 53.4% to cash, EV +2.0% per unit. History lesson, NCAAF plays: 2-3-0 for +6.2u. That's why it's x1.36. That's business. I like the side, I don't like the price. So it's Illinois Fighting Illini +7 +105 at Bovada, not Illinois Fighting Illini +7.5 -110."
+   "reasoning": "This stays between us. Boring wins pay for the house. bet365 NJ has Illinois Fighting Illini +7.5 -110 (52.4% implied, 50.0% no-vig). Opened +4 -112; market has shifted 10.5% away from this side. Records say Illinois Fighting Illini is undervalued by ~11.5%. Bottom line: 53.4% to cash, EV +2.0% per unit. History lesson, NCAAF plays: 2-3-0 for +6.2u. That's why it's x1.36. That's business. I like the side, I don't like the price. So it's Illinois Fighting Illini +7 +105 at Bovada, not Illinois Fighting Illini +7.5 -110.",
+   "final": "Illinois Fighting Illini 35, North Carolina Tar Heels 14",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   },
   {
    "event_id": "401874422",
@@ -8113,14 +8117,16 @@
       "Market: ML",
       "Odds: fav (-149 to -101)",
       "Signal: no strong signal"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.637
     },
     "why_original": "Here's how it's gonna go. Favorites pay the rent. Longshots pay for regret. Over at bet365 NJ: Indiana Pacers ML -157. That's 61.1% implied, 58.6% no-vig. The record don't lie: Indiana Pacers is undervalued by ~2.8%. My accountant says 61.3% to cash, EV +0.3% per unit. We been down this road: NBA plays are 5-7-0, -4.4u, so we size it x0.61. Go have a cannoli."
    },
    "id": "joey-2026-12-26-401910189-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
+   "result": "push",
    "pl": 0.0,
    "segments": [
     "League: NBA",
@@ -8128,7 +8134,9 @@
     "Odds: short dog (+100 to +199)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Here's how it's gonna go. Favorites pay the rent. Longshots pay for regret. Over at bet365 NJ: Indiana Pacers ML -157. That's 61.1% implied, 58.6% no-vig. The record don't lie: Indiana Pacers is undervalued by ~2.8%. My accountant says 61.3% to cash, EV +0.3% per unit. We been down this road: NBA plays are 5-7-0, -4.4u, so we size it x0.61. Go have a cannoli. Same team, better number: Indiana Pacers -4 +105 at Bovada in place of Indiana Pacers ML -157."
+   "reasoning": "Here's how it's gonna go. Favorites pay the rent. Longshots pay for regret. Over at bet365 NJ: Indiana Pacers ML -157. That's 61.1% implied, 58.6% no-vig. The record don't lie: Indiana Pacers is undervalued by ~2.8%. My accountant says 61.3% to cash, EV +0.3% per unit. We been down this road: NBA plays are 5-7-0, -4.4u, so we size it x0.61. Go have a cannoli. Same team, better number: Indiana Pacers -4 +105 at Bovada in place of Indiana Pacers ML -157.",
+   "final": "Indiana Pacers 118, Utah Jazz 114",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   },
   {
    "event_id": "401910193",
@@ -8325,11 +8333,11 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.13476,
-   "rec": 0.41391,
-   "dog": -0.24498,
-   "home": -0.05202,
-   "over": -0.00772,
+   "move": 0.10768,
+   "rec": 0.43276,
+   "dog": -0.24464,
+   "home": -0.1025,
+   "over": -0.0077,
    "long": -0.3
   },
   "segments": {
@@ -8342,20 +8350,20 @@
     "pl": 1.738
    },
    "Market: SPREAD": {
-    "n": 56,
-    "w": 26,
+    "n": 57,
+    "w": 27,
     "l": 30,
     "p": 0,
-    "risked": 85.5,
-    "pl": -2.367
+    "risked": 87.0,
+    "pl": -1.003
    },
    "Odds: fav (-149 to -101)": {
-    "n": 65,
-    "w": 32,
+    "n": 67,
+    "w": 34,
     "l": 33,
     "p": 0,
-    "risked": 97.0,
-    "pl": -0.992
+    "risked": 99.5,
+    "pl": 1.009
    },
    "Signal: steam (line moved our way)": {
     "n": 40,
@@ -8390,20 +8398,20 @@
     "pl": -2.773
    },
    "League: NBA": {
-    "n": 12,
-    "w": 5,
+    "n": 13,
+    "w": 6,
     "l": 7,
     "p": 0,
-    "risked": 17.5,
-    "pl": -4.425
+    "risked": 18.5,
+    "pl": -3.788
    },
    "Market: ML": {
-    "n": 16,
-    "w": 8,
+    "n": 17,
+    "w": 9,
     "l": 8,
     "p": 0,
-    "risked": 21.5,
-    "pl": -2.33
+    "risked": 22.5,
+    "pl": -1.693
    },
    "Signal: record edge": {
     "n": 21,
@@ -8438,12 +8446,12 @@
     "pl": -5.731
    },
    "Signal: fade (line moved against)": {
-    "n": 16,
-    "w": 9,
+    "n": 17,
+    "w": 10,
     "l": 7,
     "p": 0,
-    "risked": 24.5,
-    "pl": 0.279
+    "risked": 26.0,
+    "pl": 1.643
    },
    "Odds: big fav (-175 to -150)": {
     "n": 3,
@@ -8454,12 +8462,12 @@
     "pl": -1.628
    },
    "League: NCAAF": {
-    "n": 5,
-    "w": 2,
+    "n": 6,
+    "w": 3,
     "l": 3,
     "p": 0,
-    "risked": 15.5,
-    "pl": 6.161
+    "risked": 17.0,
+    "pl": 7.525
    },
    "Market: player props": {
     "n": 23,
@@ -8486,12 +8494,12 @@
     "pl": -3.327
    },
    "Signal: no strong signal": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.363
    },
    "Prop: NBA rebounds": {
     "n": 5,
@@ -8567,6 +8575,122 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Note to the family: Graded 2: 1-0-1, +1.57u. Trusting home teams less now (weight -0.052 -> -0.102). Cold spot: Market: player props (9-14, -25.7u). Sizing it down. Hot spot: League: NCAAF (3-3, +7.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 0,
+      "p": 1,
+      "pl": 1.57,
+      "picks": [
+       {
+        "pick": "Illinois Fighting Illini +7",
+        "price": 105,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.57,
+        "final": "Illinois Fighting Illini 35, North Carolina Tar Heels 14"
+       },
+       {
+        "pick": "Indiana Pacers -4",
+        "price": 105,
+        "units": 1.0,
+        "result": "push",
+        "pl": 0.0,
+        "final": "Indiana Pacers 118, Utah Jazz 114"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.052,
+      "new": -0.1025,
+      "n": 2,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1348,
+      "new": 0.1077,
+      "n": 2,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4139,
+      "new": 0.4328,
+      "n": 2,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.36,
+      "before": 0.884,
+      "after": 0.959
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 10,
+      "l": 7,
+      "p": 0,
+      "pl": 1.64,
+      "before": 1.012,
+      "after": 1.072
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -3.79,
+      "before": 0.787,
+      "after": 0.82
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 27,
+      "l": 30,
+      "p": 0,
+      "pl": -1.0,
+      "before": 0.962,
+      "after": 0.984
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 9,
+      "l": 14,
+      "pl": -25.67
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 3,
+      "l": 3,
+      "pl": 7.53
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Note to the family: Graded 1: 0-1-0, -1.50u. Trusting line movement less now (weight +0.200 -> +0.135). Cold spot: Market: player props (9-14, -25.7u). Sizing it down. Hot spot: League: NCAAF (2-3, +6.2u). Leaning in.",
@@ -12461,7 +12585,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 78,
+  "graded": 80,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -12653,27 +12777,27 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": 0.13476,
-     "rec": 0.41391,
-     "dog": -0.24498,
-     "home": -0.05202,
-     "over": -0.00772,
+     "move": 0.10768,
+     "rec": 0.43276,
+     "dog": -0.24464,
+     "home": -0.1025,
+     "over": -0.0077,
      "long": -0.3
     }
    }
   ]
  },
- "updated": "2026-12-26T23:31:39.381414+00:00",
+ "updated": "2026-12-27T00:59:44.220039+00:00",
  "summary": {
-  "wins": 15,
+  "wins": 16,
   "losses": 20,
-  "pushes": 0,
+  "pushes": 1,
   "voids": 0,
-  "pending": 5,
-  "units": 12.83,
-  "risked": 108.0,
-  "roi": 0.1188,
-  "win_pct": 0.4286
+  "pending": 3,
+  "units": 14.41,
+  "risked": 110.5,
+  "roi": 0.1304,
+  "win_pct": 0.4444
  },
  "preseason": [
   {

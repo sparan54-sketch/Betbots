@@ -24,7 +24,7 @@ class Angry(unittest.TestCase):
         self.assertEqual(len(picks), 5)
         self.assertEqual({p["units"] for p in picks}, {1.0})
         self.assertTrue(all(p["scribble"] and p["doodle"] for p in picks))
-        self.assertFalse(BOT.table)                       # not at the CEO's round table
+        self.assertEqual(BOT.table_from, "2026-12-27")    # a seat at the CEO's round table from Dec 27
 
     def test_only_two_reasons(self):
         self.assertEqual({BOT.reasoning({}, {}, str(i)) for i in range(200)}, {"Poopy head", "Roy Williams"})
@@ -35,6 +35,16 @@ class Angry(unittest.TestCase):
             self.assertEqual(re.findall(r"\d+", s), re.findall(r"\d+", t))
             self.assertNotEqual(s, t)
             self.assertEqual(s, angry.scribble(t, t))     # the same every time it's drawn
+
+
+    def test_table_seat_and_no_longshot_selling(self):
+        from betbots import roundtable as RT
+        self.assertIn("angry", RT.TEMPER)
+        long = dict(cand(1, "Dallas Cowboys"), price=+1360, implied=.068, fair=.065)
+        row = BOT.evaluate([long], {"weights": BOT.prior, "segments": {}})[0]
+        self.assertLessEqual(row["prob"], .065 * 1.35 + 1e-9)   # he can want it, but he can't make it a good bet
+        line = RT.say("angry", "pitch", "s", pick="x", price="+1360", pct="9%")
+        self.assertTrue("Poopy head" in line or "Roy Williams" in line or "poopy head" in line or "WANT" in line or "favrit" in line)
 
 
 if __name__ == "__main__":

@@ -8687,7 +8687,9 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: fade (line moved against)"
-     ]
+     ],
+     "result": "win",
+     "pl": 0.909
     },
     "why_original": "This stays between us. Boring wins pay for the house. bet365 NJ has Illinois Fighting Illini +7.5 -110 (52.4% implied, 50.0% no-vig). Opened +4 -112; market has shifted 10.5% away from this side. Records say Illinois Fighting Illini is undervalued by ~11.5%. Bottom line: 53.4% to cash, EV +2.0% per unit. History lesson, NCAAF plays: 2-3-0 for +6.2u. That's why it's x1.36. That's business."
    },
@@ -8700,8 +8702,8 @@
    "id": "ceo-2026-12-26-4-401874419-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:27:11.337043+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.05,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -8858,7 +8860,9 @@
      ]
     ]
    },
-   "reasoning": "Nobody leaves this room until four are left. From Joey's card: Bovada has Illinois Fighting Illini +7 +105. Every bot ranked all 28 picks on the table with its own model after the debate: Joey #3, Kok #4, Big Boys #5, Monkey #6, Gunnin' #13, Chode #20, El Chapo #24. Then 11 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Joey. On board: Kok, Big Boys, Monkey. Hesitant: Gunnin'. Opposed: Chode, El Chapo. Votes to cut it: El Chapo (rounds 3, 4, 5, 6, 7, 8, 9, 10, 11); Chode (rounds 7, 8, 9, 10, 11). Never enough to knock it off in 11 rounds. Meeting adjourned."
+   "reasoning": "Nobody leaves this room until four are left. From Joey's card: Bovada has Illinois Fighting Illini +7 +105. Every bot ranked all 28 picks on the table with its own model after the debate: Joey #3, Kok #4, Big Boys #5, Monkey #6, Gunnin' #13, Chode #20, El Chapo #24. Then 11 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 7 back it. Pushed for it: Joey. On board: Kok, Big Boys, Monkey. Hesitant: Gunnin'. Opposed: Chode, El Chapo. Votes to cut it: El Chapo (rounds 3, 4, 5, 6, 7, 8, 9, 10, 11); Chode (rounds 7, 8, 9, 10, 11). Never enough to knock it off in 11 rounds. Meeting adjourned.",
+   "final": "Illinois Fighting Illini 35, North Carolina Tar Heels 14",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   }
  ],
  "brain": {
@@ -8871,12 +8875,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.15086,
-   "rec": -0.02278,
-   "dog": -0.05775,
-   "home": -0.05977,
-   "over": -0.00629,
-   "long": 0.05971
+   "move": -0.18154,
+   "rec": -0.00581,
+   "dog": -0.05768,
+   "home": -0.08909,
+   "over": -0.00628,
+   "long": 0.05964
   },
   "segments": {
    "Market: NHL player shots": {
@@ -8912,20 +8916,20 @@
     "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 18,
-    "w": 9,
+    "n": 19,
+    "w": 10,
     "l": 9,
     "p": 0,
-    "risked": 20.0,
-    "pl": -2.999
+    "risked": 21.0,
+    "pl": -2.09
    },
    "Odds: fav (-149 to -101)": {
-    "n": 20,
-    "w": 9,
+    "n": 21,
+    "w": 10,
     "l": 11,
     "p": 0,
-    "risked": 22.0,
-    "pl": -4.607
+    "risked": 23.0,
+    "pl": -3.698
    },
    "Signal: steam (line moved our way)": {
     "n": 9,
@@ -9000,12 +9004,12 @@
     "pl": -1.0
    },
    "Signal: fade (line moved against)": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": -2.115
+    "risked": 5.0,
+    "pl": -1.206
    },
    "Odds: dog (+200 to +399)": {
     "n": 11,
@@ -9096,12 +9100,12 @@
     "pl": 2.66
    },
    "League: NCAAF": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.123
+    "risked": 4.0,
+    "pl": -0.214
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -9177,6 +9181,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Board minutes: Graded 1: 1-0-0, +1.05u. Trusting line movement less now (weight -0.151 -> -0.182). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.05,
+      "picks": [
+       {
+        "pick": "Illinois Fighting Illini +7",
+        "price": 105,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.05,
+        "final": "Illinois Fighting Illini 35, North Carolina Tar Heels 14"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.1509,
+      "new": -0.1815,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0598,
+      "new": -0.0891,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0228,
+      "new": -0.0058,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.21,
+      "before": 0.887,
+      "after": 0.979
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.21,
+      "before": 0.809,
+      "after": 0.893
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 10,
+      "l": 9,
+      "p": 0,
+      "pl": -2.09,
+      "before": 0.861,
+      "after": 0.904
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Board minutes: Graded 1: 1-0-0, +0.98u. Trusting line movement more now (weight -0.198 -> -0.151). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -12136,7 +12238,7 @@
     ]
    }
   ],
-  "graded": 43,
+  "graded": 44,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -12262,12 +12364,12 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": -0.15086,
-     "rec": -0.02278,
-     "dog": -0.05775,
-     "home": -0.05977,
-     "over": -0.00629,
-     "long": 0.05971
+     "move": -0.18154,
+     "rec": -0.00581,
+     "dog": -0.05768,
+     "home": -0.08909,
+     "over": -0.00628,
+     "long": 0.05964
     }
    }
   ]
@@ -23362,17 +23464,17 @@
    ]
   }
  },
- "updated": "2026-12-26T23:31:39.381414+00:00",
+ "updated": "2026-12-27T00:59:44.220039+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 14,
+  "wins": 15,
   "losses": 31,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 14.4,
-  "risked": 52.0,
-  "roi": 0.2769,
-  "win_pct": 0.3111
+  "pending": 3,
+  "units": 15.45,
+  "risked": 53.0,
+  "roi": 0.2915,
+  "win_pct": 0.3261
  }
 }

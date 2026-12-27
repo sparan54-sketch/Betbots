@@ -6657,15 +6657,17 @@
    "id": "chode-2026-12-26-401910189-SPREAD-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Home Dog",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*kicks the recliner back* Home underdog. Their fans are louder than the books think. bet365 NJ's got Utah Jazz +2.5 at -105: 51.2% implied, 48.9% without the juice. 55.9% chance, +9.0% per unit. Good enough for me. Memory: SPREAD plays are 11-25-0, -22.9u (sizing x0.52). Pass the wings. Public split: 32% of tickets, 55% of the money on this side (Action Network)."
+   "reasoning": "*kicks the recliner back* Home underdog. Their fans are louder than the books think. bet365 NJ's got Utah Jazz +2.5 at -105: 51.2% implied, 48.9% without the juice. 55.9% chance, +9.0% per unit. Good enough for me. Memory: SPREAD plays are 11-25-0, -22.9u (sizing x0.52). Pass the wings. Public split: 32% of tickets, 55% of the money on this side (Action Network).",
+   "final": "Indiana Pacers 118, Utah Jazz 114",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   },
   {
    "event_id": "401873147",
@@ -6805,15 +6807,17 @@
    "id": "chode-2026-12-26-401873145-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.909,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Didn't get up for this, but I'll type it. It's a football night. Everything else can wait. bet365 NJ has Cincinnati Bengals -9.5 -110 (52.4% implied, 50.0% no-vig). Was -1.5 -110 this morning; 24.0% of steam toward us since. Cincinnati Bengals is overvalued by ~11.6% going off the records. My number: 57.3% to cash, EV +9.4% per unit. Been here before: SPREAD plays went 11-25-0, -22.9u. Sizing x0.38. Somebody grab me another cold one. Public split: 83% of tickets, 85% of the money on this side (Action Network)."
+   "reasoning": "Didn't get up for this, but I'll type it. It's a football night. Everything else can wait. bet365 NJ has Cincinnati Bengals -9.5 -110 (52.4% implied, 50.0% no-vig). Was -1.5 -110 this morning; 24.0% of steam toward us since. Cincinnati Bengals is overvalued by ~11.6% going off the records. My number: 57.3% to cash, EV +9.4% per unit. Been here before: SPREAD plays went 11-25-0, -22.9u. Sizing x0.38. Somebody grab me another cold one. Public split: 83% of tickets, 85% of the money on this side (Action Network).",
+   "final": "Cincinnati Bengals 41, Indianapolis Colts 23",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   }
  ],
  "brain": {
@@ -6827,13 +6831,13 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.32947,
-   "rec": -0.0416,
-   "dog": -0.18706,
-   "home": 0.02174,
-   "over": 0.12056,
-   "long": -0.23719,
-   "sharp": 0.40942
+   "move": 0.38125,
+   "rec": -0.05345,
+   "dog": -0.18662,
+   "home": -0.03736,
+   "over": 0.12028,
+   "long": -0.23711,
+   "sharp": 0.37371
   },
   "segments": {
    "Play: Kok Fade": {
@@ -6853,20 +6857,20 @@
     "pl": -9.542
    },
    "Market: SPREAD": {
-    "n": 36,
-    "w": 11,
-    "l": 25,
+    "n": 38,
+    "w": 12,
+    "l": 26,
     "p": 0,
-    "risked": 56.5,
-    "pl": -22.905
+    "risked": 59.0,
+    "pl": -23.496
    },
    "Odds: fav (-149 to -101)": {
-    "n": 50,
-    "w": 22,
-    "l": 28,
+    "n": 52,
+    "w": 23,
+    "l": 29,
     "p": 0,
-    "risked": 72.5,
-    "pl": -13.271
+    "risked": 75.0,
+    "pl": -13.862
    },
    "League: NCAAB": {
     "n": 14,
@@ -6925,12 +6929,12 @@
     "pl": -1.2
    },
    "Play: Home Dog": {
-    "n": 16,
+    "n": 17,
     "w": 8,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 26.0,
-    "pl": -0.877
+    "risked": 27.5,
+    "pl": -2.377
    },
    "League: NHL": {
     "n": 12,
@@ -6949,12 +6953,12 @@
     "pl": -2.5
    },
    "Signal: steam (line moved our way)": {
-    "n": 4,
-    "w": 1,
+    "n": 5,
+    "w": 2,
     "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": -3.649
+    "risked": 7.5,
+    "pl": -2.74
    },
    "Play: Philly Scummer": {
     "n": 14,
@@ -6965,12 +6969,12 @@
     "pl": -3.065
    },
    "League: NBA": {
-    "n": 22,
+    "n": 23,
     "w": 12,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 34.0,
-    "pl": 2.86
+    "risked": 35.5,
+    "pl": 1.36
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 6,
@@ -6981,12 +6985,12 @@
     "pl": -9.0
    },
    "League: NFL": {
-    "n": 12,
-    "w": 7,
+    "n": 13,
+    "w": 8,
     "l": 5,
     "p": 0,
-    "risked": 17.0,
-    "pl": 1.605
+    "risked": 18.0,
+    "pl": 2.514
    },
    "League: SERIEA": {
     "n": 1,
@@ -7022,6 +7026,132 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Chode notes: Graded 2: 1-1-0, -0.59u. Trusting home teams less now (weight +0.022 -> -0.037). Cold spot: Market: SPREAD (12-26, -23.5u). Sizing it down. Hot spot: League: NFL (8-5, +2.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.59,
+      "picks": [
+       {
+        "pick": "Utah Jazz +2.5",
+        "price": -105,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Indiana Pacers 118, Utah Jazz 114"
+       },
+       {
+        "pick": "Cincinnati Bengals -9.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.91,
+        "final": "Cincinnati Bengals 41, Indianapolis Colts 23"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0217,
+      "new": -0.0374,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3295,
+      "new": 0.3812,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "sharp",
+      "name": "sharp money (money % vs tickets %)",
+      "old": 0.4094,
+      "new": 0.3737,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0416,
+      "new": -0.0534,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -2.74,
+      "before": 0.729,
+      "after": 0.799
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 12,
+      "l": 11,
+      "p": 0,
+      "pl": 1.36,
+      "before": 1.105,
+      "after": 1.047
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Home Dog",
+      "w": 8,
+      "l": 9,
+      "p": 0,
+      "pl": -2.38,
+      "before": 0.964,
+      "after": 0.908
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 8,
+      "l": 5,
+      "p": 0,
+      "pl": 2.51,
+      "before": 1.093,
+      "after": 1.143
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 26,
+      "pl": -23.5
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 8,
+      "l": 5,
+      "pl": 2.51
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Chode notes: Graded 3: 1-2-0, -2.03u. Trusting home teams less now (weight +0.081 -> +0.022). Cold spot: Market: SPREAD (11-25, -22.9u). Sizing it down. Hot spot: League: NBA (12-10, +2.9u). Leaning in.",
@@ -11606,7 +11736,7 @@
     ]
    }
   ],
-  "graded": 91,
+  "graded": 93,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -11803,28 +11933,28 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": 0.32947,
-     "rec": -0.0416,
-     "dog": -0.18706,
-     "home": 0.02174,
-     "over": 0.12056,
-     "long": -0.23719,
-     "sharp": 0.40942
+     "move": 0.38125,
+     "rec": -0.05345,
+     "dog": -0.18662,
+     "home": -0.03736,
+     "over": 0.12028,
+     "long": -0.23711,
+     "sharp": 0.37371
     }
    }
   ]
  },
- "updated": "2026-12-26T23:31:39.381414+00:00",
+ "updated": "2026-12-27T00:59:44.220039+00:00",
  "summary": {
-  "wins": 11,
-  "losses": 24,
+  "wins": 12,
+  "losses": 25,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -19.39,
-  "risked": 53.0,
-  "roi": -0.3658,
-  "win_pct": 0.3143
+  "pending": 3,
+  "units": -19.98,
+  "risked": 55.5,
+  "roi": -0.36,
+  "win_pct": 0.3243
  },
  "preseason": [],
  "season_start": "2026-12-07",

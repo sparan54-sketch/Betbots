@@ -2993,7 +2993,7 @@ function renderBigBoys() {
   renderLog("bigboys");
 }
 // ---------------------------------------------------------------- the round table (Israeli CEO Bot)
-const SEATS = [["joey", "JOEY", 210], ["kok", "KOK", 270], ["monkey", "MONKEY", 330], ["chode", "CHODE", 37.4], ["cartel", "EL CHAPO", 74.6], ["gunnin", "GUNNIN'", 105.4], ["bigboys", "BIG BOYS", 142.6]];
+const SEATS = [["joey", "JOEY", 210], ["kok", "KOK", 250], ["monkey", "MONKEY", 290], ["angry", "LIL ANGRY", 330], ["chode", "CHODE", 37.4], ["cartel", "EL CHAPO", 74.6], ["gunnin", "GUNNIN'", 105.4], ["bigboys", "BIG BOYS", 142.6]];
 function seat(k, name, ang, signed) {
   const a = ang * Math.PI / 180, back = Math.sin(a) < 0, x = 600 + 340 * Math.cos(a), y = back ? 410 + 150 * Math.sin(a) : 452 + 70 * Math.sin(a);
   const col = COLORS[k], w = 124, h = 116, top = back ? y - h : y - 30;
@@ -3002,7 +3002,7 @@ function seat(k, name, ang, signed) {
   return `<g><rect x="${x - w / 2}" y="${top}" width="${w}" height="${h}" rx="22" fill="${fill}" stroke="#0b0f17" stroke-width="4"/>
     <rect x="${x - w / 2 + 10}" y="${top + 10}" width="${w - 20}" height="${h - 20}" rx="16" fill="#0b0f1733"/>
     <rect x="${x - 54}" y="${top + 22}" width="108" height="30" rx="6" fill="#f4ead5" stroke="#0b0f17" stroke-width="2"/>
-    <text x="${x}" y="${top + 43}" text-anchor="middle" font-family="Bungee, sans-serif" font-size="${name.length > 6 ? 14 : 17}" fill="#121722">${name}</text>
+    <text x="${x}" y="${top + 43}" text-anchor="middle" font-family="Bungee, sans-serif" font-size="${name.length > 8 ? 12 : name.length > 6 ? 14 : 17}" fill="#121722">${name}</text>
     ${signed ? `<g transform="translate(${x + 44} ${top + 18})"><circle r="13" fill="#78a832" stroke="#0b0f17" stroke-width="2"/><path d="M-6 0 l4 5 l8 -9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` : ""}</g>`;
 }
 function tableScene(card) {
@@ -3040,7 +3040,7 @@ function tableScene(card) {
     ${front.map(s => seat(s[0], s[1], s[2], sat(s[0]))).join("")}
   </svg>`;
 }
-const CEO_NAMES = { ceo: "Chairman", joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey", cartel: "El Chapo" };
+const CEO_NAMES = { ceo: "Chairman", joey: "Joey", kok: "Kok", chode: "Chode", marty: "Marty", gunnin: "Gunnin'", bigboys: "Big Boys", monkey: "Monkey", cartel: "El Chapo", angry: "Lil Angry" };
 const STANCE = { "pushed for it": ["pushed", "Pushed for it"], "on board": ["board", "On board"], hesitant: ["hesitant", "Hesitant"], opposed: ["opposed", "Opposed"] };
 const stBadge = st => `<span class="stb ${(STANCE[st] || ["board"])[0]}">${esc((STANCE[st] || [0, st])[1])}</span>`;
 const whoChip = k => `<span class="who" style="background:${COLORS[k] || "#555"}${k === "marty" ? ";color:#121722" : ""}">${esc(CEO_NAMES[k] || k)}</span>`;
@@ -3102,7 +3102,7 @@ function renderCeo() {
   const el = document.getElementById("tab-ceo"), b = state.bots.ceo;
   const card = b && b.picks.length ? latestCard(b) : { date: "", picks: [] };
   const head = `<div class="scene">${tableScene(card)}<div class="scene-title"><b>The Round Table</b><span>Israeli CEO Bot's boardroom</span></div></div>`;
-  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks). Opening statements: each bot sells its favorite and gives its chance on every pick. The debate is a real room: proud bots barely budge (and dig in hardest on their own picks), the convincing ones pull hardest (Joey the old boss and loud Kok most, and anyone on a hot week), and rivals don't listen to each other at all: Chode fades Kok, Joey feuds with Kok and Gunnin', the mall cop keeps writing up the boot-shiner, and El Chapo (who argues only in Spanish) and Joey are two bosses at one table. A rival pushing a pick drives a bot the other way. The Chairman's longshot rule: a +400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose pick got cut holds a grudge against the bots that cut it. Stakes: 3u when every seat backs a survivor, 2u when all but one do, otherwise 1u. El Chapo de Whíte Gauncho Bot takes his seat from the Dec 22 meeting.";
+  const how = "Once every bot has posted its card, the Chairman puts every real pick on the table (no fallbacks). Opening statements: each bot sells its favorite and gives its chance on every pick. The debate is a real room: proud bots barely budge (and dig in hardest on their own picks), the convincing ones pull hardest (Joey the old boss and loud Kok most, and anyone on a hot week), and rivals don't listen to each other at all: Chode fades Kok, Joey feuds with Kok and Gunnin', the mall cop keeps writing up the boot-shiner, and El Chapo (who argues only in Spanish) and Joey are two bosses at one table. A rival pushing a pick drives a bot the other way. The Chairman's longshot rule: a +400-or-longer pick stays only if the table's chance beats its break-even by 15%, and only one stays. Then the vote-off, two at a time until four are left: nobody votes off his own pick, and a bot whose pick got cut holds a grudge against the bots that cut it. Stakes: 3u when every seat backs a survivor, 2u when all but one do, otherwise 1u. El Chapo de Whíte Gauncho Bot takes his seat from the Dec 22 meeting, and The Little Angry Bot from the Dec 27 meeting: he argues in crayon, won't budge, nobody listens to him, and he can't stand Kok.";
   if (!b || !b.picks.length) { el.innerHTML = head + `<div class="below"><div class="card"><h2>Israeli CEO Bot</h2><p class="muted">${esc(how)}</p><div class="empty">The table hasn't met yet.</div></div></div>`; return; }
   const s = b.summary, last10 = graded(b.picks).slice(-10), open = b.picks.filter(p => !p.result), m = (b.meetings || {})[card.date];
   const minutes = m && (m.format === "voteoff" || m.format === "debate") ? [`${m.pool} real picks on the table from ${m.voters.length} bots${m.benched ? ` (${m.benched} fallback pick${m.benched === 1 ? "" : "s"} kept off)` : ""}.`,

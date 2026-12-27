@@ -3591,8 +3591,8 @@
    "id": "monkey-2026-12-26-401873145-SPREAD-home",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Play: The Lock",
     "League: NFL",
@@ -3600,7 +3600,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Ten-four, here's the play. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Cincinnati Bengals 27.1, Indianapolis Colts 21.2, so this covers by +3.6 (60% to cover by my numbers). Logged at bet365 NJ: Indianapolis Colts +9.5 -110, 52.4% implied, 50.0% no-vig. Opened +1.5 -110; market has shifted 24.0% away from this side. Records say Indianapolis Colts is undervalued by ~11.6%. My number: 46.8% to cash, EV -10.7% per unit. Prior incidents, NFL plays: 7-2-0, +10.5u. Sizing x1.60. Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.27 typical margins."
+   "reasoning": "Ten-four, here's the play. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Cincinnati Bengals 27.1, Indianapolis Colts 21.2, so this covers by +3.6 (60% to cover by my numbers). Logged at bet365 NJ: Indianapolis Colts +9.5 -110, 52.4% implied, 50.0% no-vig. Opened +1.5 -110; market has shifted 24.0% away from this side. Records say Indianapolis Colts is undervalued by ~11.6%. My number: 46.8% to cash, EV -10.7% per unit. Prior incidents, NFL plays: 7-2-0, +10.5u. Sizing x1.60. Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.27 typical margins.",
+   "final": "Cincinnati Bengals 41, Indianapolis Colts 23",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   },
   {
    "event_id": "401873147",
@@ -3944,14 +3946,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.07402,
-   "rec": -0.05336,
-   "dog": -0.08671,
-   "home": -0.297,
+   "move": -0.01775,
+   "rec": -0.06953,
+   "dog": -0.08661,
+   "home": -0.32471,
    "over": 0.0,
-   "long": -0.02638,
-   "proj": 0.15702,
-   "rest": 0.02409
+   "long": -0.02635,
+   "proj": 0.14949,
+   "rest": 0.02413
   },
   "segments": {
    "League: NCAAW": {
@@ -3979,44 +3981,44 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 33,
+    "n": 34,
     "w": 16,
-    "l": 17,
-    "p": 0,
-    "risked": 47.5,
-    "pl": -0.932
-   },
-   "League: NFL": {
-    "n": 9,
-    "w": 7,
-    "l": 2,
-    "p": 0,
-    "risked": 15.0,
-    "pl": 10.463
-   },
-   "Market: SPREAD": {
-    "n": 33,
-    "w": 20,
-    "l": 13,
-    "p": 0,
-    "risked": 51.0,
-    "pl": 7.137
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 31,
-    "w": 19,
-    "l": 12,
+    "l": 18,
     "p": 0,
     "risked": 49.5,
-    "pl": 8.417
+    "pl": -2.932
+   },
+   "League: NFL": {
+    "n": 10,
+    "w": 7,
+    "l": 3,
+    "p": 0,
+    "risked": 17.0,
+    "pl": 8.463
+   },
+   "Market: SPREAD": {
+    "n": 34,
+    "w": 20,
+    "l": 14,
+    "p": 0,
+    "risked": 53.0,
+    "pl": 5.137
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 32,
+    "w": 19,
+    "l": 13,
+    "p": 0,
+    "risked": 51.5,
+    "pl": 6.417
    },
    "Play: The Lock": {
-    "n": 9,
+    "n": 10,
     "w": 5,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 22.0,
-    "pl": 2.662
+    "risked": 24.0,
+    "pl": 0.662
    },
    "League: NBA": {
     "n": 15,
@@ -4116,6 +4118,124 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Incident report: Graded 1: 0-1-0, -2.00u. Trusting line movement more now (weight -0.074 -> -0.018). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (7-3, +8.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.0,
+      "picks": [
+       {
+        "pick": "Indianapolis Colts +9.5",
+        "price": -110,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Cincinnati Bengals 41, Indianapolis Colts 23"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.074,
+      "new": -0.0177,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.297,
+      "new": -0.3247,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0534,
+      "new": -0.0695,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.157,
+      "new": 0.1495,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 5,
+      "l": 5,
+      "p": 0,
+      "pl": 0.66,
+      "before": 1.133,
+      "after": 1.03
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 19,
+      "l": 13,
+      "p": 0,
+      "pl": 6.42,
+      "before": 1.245,
+      "after": 1.175
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 20,
+      "l": 14,
+      "p": 0,
+      "pl": 5.14,
+      "before": 1.199,
+      "after": 1.135
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: no back-to-back",
+      "w": 16,
+      "l": 18,
+      "p": 0,
+      "pl": -2.93,
+      "before": 0.975,
+      "after": 0.927
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 5,
+      "pl": -5.28
+     },
+     {
+      "kind": "hot",
+      "key": "League: NFL",
+      "w": 7,
+      "l": 3,
+      "pl": 8.46
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Incident report: Graded 2: 1-1-0, -0.20u. Trusting line movement less now (weight -0.043 -> -0.074). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NFL (7-2, +10.5u). Leaning in.",
@@ -7002,7 +7122,7 @@
     ]
    }
   ],
-  "graded": 45,
+  "graded": 46,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -7124,14 +7244,14 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": -0.07402,
-     "rec": -0.05336,
-     "dog": -0.08671,
-     "home": -0.297,
+     "move": -0.01775,
+     "rec": -0.06953,
+     "dog": -0.08661,
+     "home": -0.32471,
      "over": 0.0,
-     "long": -0.02638,
-     "proj": 0.15702,
-     "rest": 0.02409
+     "long": -0.02635,
+     "proj": 0.14949,
+     "rest": 0.02413
     }
    }
   ]
@@ -7160,18 +7280,18 @@
    ]
   }
  },
- "updated": "2026-12-26T23:31:39.381414+00:00",
+ "updated": "2026-12-27T00:59:44.220039+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 20,
-  "losses": 15,
+  "losses": 16,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 6.07,
-  "risked": 56.5,
-  "roi": 0.1074,
-  "win_pct": 0.5714
+  "pending": 4,
+  "units": 4.07,
+  "risked": 58.5,
+  "roi": 0.0696,
+  "win_pct": 0.5556
  },
  "scoresheets": {
   "2026-12-17": [

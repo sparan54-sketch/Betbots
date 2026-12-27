@@ -870,7 +870,7 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
             return
         st["picks"] = [p for p in st["picks"] if p["date"] != label]
     others = {b.slug: load(b, data_dir) for b in BOTS.values()
-              if not b.meta and not b.retired and getattr(b, "table", True)}
+              if not b.meta and not b.retired and getattr(b, "table", True) and label >= getattr(b, "table_from", "")}
     cards = {s: [p for p in o["picks"] if p["date"] == label] for s, o in others.items()}
     missing = [BOTS[s].name for s, c in cards.items() if not c]
     if missing:

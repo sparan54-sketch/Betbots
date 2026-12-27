@@ -21,6 +21,7 @@ TEMPER = {
     "monkey":  {"pride": 0.55, "clout": 1.05},   # the badge buys some respect
     "marty":   {"pride": 0.50, "clout": 1.00},
     "cartel":  {"pride": 0.70, "clout": 1.10},   # El Patrón de la Mesa: proud, and the room listens when he talks
+    "angry":   {"pride": 0.85, "clout": 0.45},   # Lil Angry: won't budge an inch, and nobody listens to him
 }
 DEFAULT = {"pride": 0.50, "clout": 1.00}
 
@@ -30,6 +31,7 @@ RIVALS = {
     frozenset(("joey", "gunnin")): 0.20,    # chalk collector vs the long-shot cowboy
     frozenset(("monkey", "gunnin")): 0.15,  # the mall cop keeps writing up the boot-shiner
     frozenset(("cartel", "joey")): 0.20,    # two bosses, one table
+    frozenset(("angry", "kok")): 0.25,      # the two loudest at the table can't stand each other
 }
 
 
@@ -193,6 +195,19 @@ LINES = {
         "grudge": ["{who} me cortó una, así que {pick} de {who} también se va. Así es la mesa.",
                    "{pick} es de {who}. Fuera. Nada personal, compadre."],
     },
+}
+LINES["angry"] = {     # The Little Angry Bot: crayon talk; his only reasons are "Poopy head" and "Roy Williams"
+    "pitch": ["{pick}!!! becuz Poopy head.", "I WANT {pick}. Roy Williams.", "{pick} {price}!!!! its my favrit. Poopy head!!",
+              "{pick}. Roy Williams. thats why. STOP LOOKING AT ME"],
+    "clash": ["{who} ur {pick} is DUMB. poopy head!!!", "NO {who}. {pick} is stinky.", "{who}, {pick}?? Roy Williams says no."],
+    "retort": ["{who} is a poopy head.", "NO U {who}!!!", "{who} Roy Williams!!!!"],
+    "convinced": ["ok fine {who}. {pick}. but im still mad.", "{who} gave me a sticker. {pick} is ok now."],
+    "dropped": ["{pick} is boring now. byeee", "{who} said {pick} is bad. i dont care. bye {pick}"],
+    "spite_in": ["{who} hates {pick}?? then I LOVE IT. poopy head.", "{who} said no so {pick} YES."],
+    "spite_out": ["{who} likes {pick} so EW.", "if {who} wants {pick} then NO. Roy Williams."],
+    "dig": ["{pick} STAYS. im holding my breath.", "u cant make me. {pick}. Roy Williams."],
+    "sulk": ["{who} took my {pick}. im telling.", "{who} ur not invited to my birthday. my {pick}!!!"],
+    "grudge": ["{who} cut my thing so {pick} goes in the trash. HA.", "{pick} is {who}s. its in timeout."],
 }
 GENERIC = {
     "pitch": ["{pick}, {price}. I have it at {pct}."], "clash": ["{who}, {pick} doesn't add up."],

@@ -1485,7 +1485,7 @@ class IsraeliCEO(Persona):
     outros = ["Meeting adjourned.", "Last four standing.", "The board has spoken.", "Ship it.",
               "Same time tomorrow.", "Good meeting, everyone."]
     NAMES = {"joey": "Joey", "kok": "Kok", "chode": "Chode", "marty": "Marty", "gunnin": "Gunnin'", "bigboys": "Big Boys", "monkey": "Monkey",
-             "cartel": "El Chapo"}
+             "cartel": "El Chapo", "angry": "Lil Angry"}
 
     def reasoning(self, r, brain, seed):
         rnd = random.Random(seed)
@@ -1678,8 +1678,31 @@ class LittleAngry(Persona):
              "Every pick is written in crayon. His reasoning is \"Poopy head\" or \"Roy Williams\".")
     prior = {"move": 0.0, "rec": 0.0, "dog": 0.0, "home": 0.0, "over": 0.0, "long": 0.0}
     min_picks = max_picks = 5
-    table = False       # not invited to the CEO's round table
+    table_from = "2026-12-27"   # a seat at the CEO's round table from this meeting on (the user's call, Dec 26)
+    crayon = True               # at the table he argues in crayon too (ceo.meeting scribbles his picks)
     lesson_prefix = "I lernd:"
+
+    def _mood_rows(self, rows):
+        from . import espnprops
+        label = min((r.get("start") or "")[:10] for r in rows) if rows and all(r.get("start") for r in rows) else ""
+        m = angry.mood(label)
+        for r in rows:
+            r["dumb"], r["why_dumb"] = angry.dumb_score(r, m, label, espnprops.BIRTHS)
+        return rows
+
+    def evaluate(self, cands, brain):
+        """At the table his "chance" on a pick leans on how much he wants it (colors, movies, birthdays), not the math.
+        It starts from the market's fair price and he can only puff it up so far, so he can't sell the room a longshot."""
+        rows = self._mood_rows(super().evaluate(cands, brain))
+        for r in rows:
+            fair = r.get("fair") or r.get("implied") or r["prob"]
+            r["prob"] = round(min(fair * 1.35, fair + 0.12, 0.9, max(fair * 0.8, fair * (0.9 + 0.08 * r["dumb"]))), 4)
+        return rows
+
+    def fit(self, c):
+        """He yells loudest for what he loves and barely notices the rest."""
+        d = c.get("dumb")
+        return 1.0 if d is None else 1.3 if d >= 2.0 else 0.5
 
     def select(self, cands, brain, recent):
         from datetime import datetime, timezone

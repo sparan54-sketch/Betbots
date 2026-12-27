@@ -4641,15 +4641,17 @@
    "id": "bigboys-2026-12-26-401873145-SPREAD-away",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.818,
    "segments": [
     "Play: Big side",
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Orlando Brown Jr. (350 lbs) outweighs Jalen Travis (339 lbs). Somebody said speed kills. Mass also does pretty well. bet365 NJ has Cincinnati Bengals -9.5 -110 (52.4% implied, 50.0% no-vig). Opened -1.5 -110; market has shifted 24.0% toward this side. Records say Cincinnati Bengals is overvalued by ~11.6%. 54.1% to win the bout, EV +3.2% per unit. Record in SPREAD plays: 7-3-0, +2.8u, so it's x1.19. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Orlando Brown Jr. (350 lbs) vs Jalen Travis (339 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Orlando Brown Jr. (350 lbs) outweighs Jalen Travis (339 lbs). Somebody said speed kills. Mass also does pretty well. bet365 NJ has Cincinnati Bengals -9.5 -110 (52.4% implied, 50.0% no-vig). Opened -1.5 -110; market has shifted 24.0% toward this side. Records say Cincinnati Bengals is overvalued by ~11.6%. 54.1% to win the bout, EV +3.2% per unit. Record in SPREAD plays: 7-3-0, +2.8u, so it's x1.19. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Orlando Brown Jr. (350 lbs) vs Jalen Travis (339 lbs), heaviest on each roster (ESPN).",
+   "final": "Cincinnati Bengals 41, Indianapolis Colts 23",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   }
  ],
  "brain": {
@@ -4665,15 +4667,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": -0.01514,
-   "rec": 0.04597,
-   "dog": -0.09952,
-   "home": -0.13553,
-   "over": 0.21542,
-   "long": -0.05223,
-   "heavy": 0.13344,
-   "philly": 0.1091,
-   "russian": -0.15747
+   "move": 0.03948,
+   "rec": 0.03015,
+   "dog": -0.0994,
+   "home": -0.16264,
+   "over": 0.21522,
+   "long": -0.05217,
+   "heavy": 0.16079,
+   "philly": 0.10909,
+   "russian": -0.15716
   },
   "segments": {
    "Play: Russian hockey": {
@@ -4789,12 +4791,12 @@
     "pl": -0.123
    },
    "Play: Big side": {
-    "n": 12,
-    "w": 8,
+    "n": 13,
+    "w": 9,
     "l": 4,
     "p": 0,
-    "risked": 14.0,
-    "pl": 3.136
+    "risked": 16.0,
+    "pl": 4.954
    },
    "League: NHL": {
     "n": 2,
@@ -4813,12 +4815,12 @@
     "pl": -2.5
    },
    "Odds: fav (-149 to -101)": {
-    "n": 16,
-    "w": 10,
+    "n": 17,
+    "w": 11,
     "l": 6,
     "p": 0,
-    "risked": 18.0,
-    "pl": 2.868
+    "risked": 20.0,
+    "pl": 4.686
    },
    "Play: Lightest on team": {
     "n": 7,
@@ -4853,12 +4855,12 @@
     "pl": 6.303
    },
    "Market: SPREAD": {
-    "n": 11,
-    "w": 8,
+    "n": 12,
+    "w": 9,
     "l": 3,
     "p": 0,
-    "risked": 12.5,
-    "pl": 4.636
+    "risked": 14.5,
+    "pl": 6.454
    },
    "League: NCAAF": {
     "n": 3,
@@ -4885,15 +4887,133 @@
     "pl": -0.268
    },
    "League: NFL": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.667
+    "risked": 5.5,
+    "pl": 0.151
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "Dojo notes: Graded 1: 1-0-0, +1.82u. Trusting line movement more now (weight -0.015 -> +0.039). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (9-3, +6.5u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.82,
+      "picks": [
+       {
+        "pick": "Cincinnati Bengals -9.5",
+        "price": -110,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.82,
+        "final": "Cincinnati Bengals 41, Indianapolis Colts 23"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0151,
+      "new": 0.0395,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.1334,
+      "new": 0.1608,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1355,
+      "new": -0.1626,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.046,
+      "new": 0.0301,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": 0.15,
+      "before": 0.842,
+      "after": 1.014
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Big side",
+      "w": 9,
+      "l": 4,
+      "p": 0,
+      "pl": 4.95,
+      "before": 1.213,
+      "after": 1.327
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 11,
+      "l": 6,
+      "p": 0,
+      "pl": 4.69,
+      "before": 1.165,
+      "after": 1.264
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 9,
+      "l": 3,
+      "p": 0,
+      "pl": 6.45,
+      "before": 1.354,
+      "after": 1.419
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 9,
+      "l": 3,
+      "pl": 6.45
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "Dojo notes: Graded 1: 1-0-0, +1.85u. Trusting home teams less now (weight -0.108 -> -0.136). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: League: NBA (7-1, +6.3u). Leaning in.",
@@ -7824,7 +7944,7 @@
     ]
    }
   ],
-  "graded": 56,
+  "graded": 57,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -7983,15 +8103,15 @@
    {
     "date": "2026-12-26",
     "w": {
-     "move": -0.01514,
-     "rec": 0.04597,
-     "dog": -0.09952,
-     "home": -0.13553,
-     "over": 0.21542,
-     "long": -0.05223,
-     "heavy": 0.13344,
-     "philly": 0.1091,
-     "russian": -0.15747
+     "move": 0.03948,
+     "rec": 0.03015,
+     "dog": -0.0994,
+     "home": -0.16264,
+     "over": 0.21522,
+     "long": -0.05217,
+     "heavy": 0.16079,
+     "philly": 0.10909,
+     "russian": -0.15716
     }
    }
   ]
@@ -8025,18 +8145,18 @@
    "No props today: props paused: out of Odds API credits (13 left, 50 needed). No first-basket pick today: props paused: out of Odds API credits (13 left, 50 needed). No Philly-college grad pick today: no prop on Collin Gillespie, Jordan Magee, Rasheer Fleming, Saddiq Bey was priced in his range. No Russian hockey player pick today: no prop on Alexander Nikishin, Alexander Romanov, Andrei Svechnikov, Andrei Vasilevskiy and others was priced in his range."
   ]
  },
- "updated": "2026-12-26T23:31:39.381414+00:00",
+ "updated": "2026-12-27T00:59:44.220039+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 16,
+  "wins": 17,
   "losses": 19,
   "pushes": 0,
   "voids": 1,
-  "pending": 4,
-  "units": -4.36,
-  "risked": 36.5,
-  "roi": -0.1195,
-  "win_pct": 0.4571
+  "pending": 3,
+  "units": -2.54,
+  "risked": 38.5,
+  "roi": -0.066,
+  "win_pct": 0.4722
  },
  "record_start": "2026-12-19"
 }

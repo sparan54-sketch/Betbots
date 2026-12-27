@@ -609,14 +609,16 @@
    "id": "angry-2026-12-26-401910189-PROP-over",
    "date": "2026-12-26",
    "made_at": "2026-12-26T17:26:39.901532+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.971,
    "segments": [
     "Market: player props",
     "Prop: NBA points",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "Kelly Oubre Jr.: 18 points",
+   "graded_at": "2026-12-27T00:59:44.220039+00:00"
   },
   {
    "event_id": "401892995",
@@ -744,12 +746,12 @@
     "pl": -0.107
    },
    "Market: player props": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.237
+    "risked": 4.0,
+    "pl": -0.266
    },
    "Prop: NBA assists": {
     "n": 1,
@@ -760,12 +762,12 @@
     "pl": -1.0
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": -1.237
+    "risked": 4.0,
+    "pl": -0.266
    },
    "Prop: NBA rebounds": {
     "n": 2,
@@ -782,9 +784,71 @@
     "p": 0,
     "risked": 1.0,
     "pl": 0.893
+   },
+   "Prop: NBA points": {
+    "n": 1,
+    "w": 1,
+    "l": 0,
+    "p": 0,
+    "risked": 1.0,
+    "pl": 0.971
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-26",
+    "text": "I lernd: Graded 1: 1-0-0, +0.97u.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.97,
+      "picks": [
+       {
+        "pick": "Kelly Oubre Jr. Over 13.5 points",
+        "price": -103,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.97,
+        "final": "Kelly Oubre Jr.: 18 points"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.97,
+      "before": 1.0,
+      "after": 1.127
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.27,
+      "before": 0.876,
+      "after": 0.974
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.27,
+      "before": 0.876,
+      "after": 0.974
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "text": "I lernd: Graded 2: 2-0-0, +1.66u. Trusting home teams more now (weight +0.030 -> +0.059).",
@@ -1090,18 +1154,18 @@
    }
   ]
  },
- "updated": "2026-12-26T23:31:39.381414+00:00",
+ "updated": "2026-12-27T00:59:44.220039+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 2,
+  "wins": 3,
   "losses": 3,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -1.34,
-  "risked": 5.0,
-  "roi": -0.268,
-  "win_pct": 0.4
+  "pending": 4,
+  "units": -0.37,
+  "risked": 6.0,
+  "roi": -0.0617,
+  "win_pct": 0.5
  }
 }

@@ -268,16 +268,28 @@ class Memory(unittest.TestCase):
 
 
 class EqualCards(unittest.TestCase):
-    def test_bigboys_card_is_cut_with_the_rest_and_keeps_specials(self):
+    def cards(self, size):
         from tests.test_equal_cards import row
         r = lambda i: dict(row(i), raw_move=0.0, raw_rec=0.0, team="B")
         mine = BIG.select(cands()[0], st()["brain"], [])
         ranked = {"kok": [r(100 + i) for i in range(2)], "bigboys": mine}
         states = {s: {"picks": [], "brain": B.new_brain(BOTS[s].prior)} for s in ranked}
-        with mock.patch.object(engine, "choose", side_effect=lambda bot, st, g, *a: ranked[bot.slug]):
-            cards = engine.make_cards(states, [], NOW)
-        self.assertEqual(len(cards["bigboys"]), 2)
+        with mock.patch.object(engine, "choose", side_effect=lambda bot, st, g, *a: ranked[bot.slug]), \
+                mock.patch.object(engine, "CARD_SIZE", size):
+            return mine, engine.make_cards(states, [], NOW)
+
+    def test_a_shorter_card_elsewhere_never_shrinks_his(self):
+        """RULE (Dec 24, 2026): five each. Before that, every card was cut down to the shortest one."""
+        self.assertEqual(engine.CARD_SIZE, 5)
+        mine, cards = self.cards(5)
+        self.assertEqual(len(cards["kok"]), 2)
+        self.assertEqual(len(mine), 3)                      # all this small board has for him
+        self.assertEqual(len(cards["bigboys"]), 3)
+
+    def test_a_cut_keeps_his_daily_specials(self):
+        _, cards = self.cards(2)
         self.assertEqual({p["tag"] for p in cards["bigboys"]}, {"philly grad", "russian"})
+        self.assertEqual(len(cards["bigboys"]), 2)
         p = cards["bigboys"][0]
         self.assertTrue(p["bigboy"] and p["weight"] and p["segments"][0].startswith("Play: "))
 

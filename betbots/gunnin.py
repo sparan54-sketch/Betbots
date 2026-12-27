@@ -228,7 +228,8 @@ def settle_tennis(p, comp, a, b):
     name = st.get("name", "")
     text = " ".join([st.get("detail") or "", st.get("description") or ""] +
                     [n.get("text") or "" for n in comp.get("notes") or []]).lower()
-    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED")) or "walkover" in text or "w/o" in text:
+    # Not CALLED_OFF: a suspended tennis match often resumes, so it stays pending.
+    if any(k in name for k in espn.NEVER_PLAYED) or "walkover" in text or "w/o" in text:
         return {"status": "void", "detail": name or "walkover"}
     if not st.get("completed"):
         return {"status": "pending", "detail": name}
@@ -347,13 +348,9 @@ def box_tds(summary, player):
 
 
 def settle_anytime(p, summary):
-    comp = summary["header"]["competitions"][0]
-    st = comp["status"]["type"]
-    name = st.get("name", "")
-    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED", "FORFEIT")):
-        return {"status": "void", "detail": name}
-    if not st.get("completed"):
-        return {"status": "pending", "detail": name}
+    off = espn.unsettled(summary)
+    if off:
+        return off
     if p["league"] == "NFL":
         val, why = box_tds(summary, p["player"])
     else:

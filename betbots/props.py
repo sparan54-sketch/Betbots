@@ -227,13 +227,9 @@ def box_shots(summary, player):
 
 def settle(p, summary):
     """Grade a shots prop from an ESPN NHL summary: {'status': final|void|pending, 'outcome'?, 'detail'}."""
-    comp = summary["header"]["competitions"][0]
-    st = comp["status"]["type"]
-    name = st.get("name", "")
-    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED", "FORFEIT")):
-        return {"status": "void", "detail": name}
-    if not st.get("completed"):
-        return {"status": "pending", "detail": name}
+    off = espn.unsettled(summary)
+    if off:
+        return off
     shots, why = box_shots(summary, p["player"])
     if shots is None:
         return {"status": "void", "detail": f"{why} (void)"}

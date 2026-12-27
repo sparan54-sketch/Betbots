@@ -319,13 +319,9 @@ def box_stat(summary, player, group, stat):
 
 
 def settle(p, summary):
-    comp = summary["header"]["competitions"][0]
-    st = comp["status"]["type"]
-    name = st.get("name", "")
-    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED", "FORFEIT")):
-        return {"status": "void", "detail": name}
-    if not st.get("completed"):
-        return {"status": "pending", "detail": name}
+    off = espn.unsettled(summary)
+    if off:
+        return off
     pr = p["prop"]
     val, why = box_stat(summary, p["player"], pr.get("group"), pr["stat"])
     if val is None:

@@ -331,13 +331,9 @@ def first_field_goal(summary):
 
 
 def settle_first_basket(p, summary):
-    comp = summary["header"]["competitions"][0]
-    st = comp["status"]["type"]
-    name = st.get("name", "")
-    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED", "FORFEIT")):
-        return {"status": "void", "detail": name}
-    if not st.get("completed"):
-        return {"status": "pending", "detail": name}
+    off = espn.unsettled(summary)
+    if off:
+        return off
     played = False
     for team in (summary.get("boxscore") or {}).get("players") or []:
         for grp in team.get("statistics") or []:

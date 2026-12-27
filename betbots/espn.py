@@ -246,16 +246,30 @@ def _undo_result(g):
                 g[side][key] = r
 
 
-def result(league, event_id):
-    """Final state for grading: {'status': final|void|pending, 'home': int, 'away': int}."""
-    sm = summary(league, event_id)
-    comp = sm["header"]["competitions"][0]
-    st = comp["status"]["type"]
+# ESPN status words for a game that won't count. Every grader reads them from here, so a new one is added once.
+NEVER_PLAYED = ("POSTPONED", "CANCELED", "CANCELLED")
+CALLED_OFF = NEVER_PLAYED + ("SUSPENDED", "FORFEIT")
+
+
+def unsettled(summary):
+    """The void or pending result for a game that was called off or isn't over yet; None when it can be graded."""
+    st = summary["header"]["competitions"][0]["status"]["type"]
     name = st.get("name", "")
-    if any(k in name for k in ("POSTPONED", "CANCELED", "CANCELLED", "SUSPENDED", "FORFEIT")):
+    if any(k in name for k in CALLED_OFF):
         return {"status": "void", "detail": name}
     if not st.get("completed"):
         return {"status": "pending", "detail": name}
+    return None
+
+
+def result(league, event_id):
+    """Final state for grading: {'status': final|void|pending, 'home': int, 'away': int}."""
+    sm = summary(league, event_id)
+    off = unsettled(sm)
+    if off:
+        return off
+    comp = sm["header"]["competitions"][0]
+    st = comp["status"]["type"]
     sc = {c["homeAway"]: int(float(c.get("score") or 0)) for c in comp["competitors"]}
     return {"status": "final", "home": sc["home"], "away": sc["away"], "detail": st.get("detail", "Final")}
 

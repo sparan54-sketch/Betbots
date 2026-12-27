@@ -237,3 +237,69 @@ def tidy(line):
 
 def chair(kind, seed, **kw):
     return tidy(random.Random(f"{seed}|chair|{kind}|{kw.get('pick')}").choice(CHAIR[kind]).format(**kw))
+
+
+# The receipts: after its line, a bot backs it with its real numbers and the real reason from its own model or record.
+# {mine} its chance, {be} the price's break-even, {their} the other bot's chance, {table} the rest of the table's average,
+# {reason} its own reason (for or against), {why} the other bot's reason, said about it. Lil Angry has no receipts.
+RECEIPTS = {
+    "joey": {"pitch": "It needs {be}. {reason}.",
+             "clash": "You got it at {their}? I got {mine}, and it needs {be}. {reason}.",
+             "retort": "I got {mine} on {pick}, it needs {be}. {reason}. You do the math.",
+             "convinced": "{who} has it at {their}, and {why}. That's a real point.",
+             "dropped": "{who} has it at {their}, and {why}. Can't argue with that.",
+             "dig": "The table's at {table}. I'm at {mine}. It needs {be}. I'm right."},
+    "kok": {"pitch": "And babe, it only needs {be}. {reason}.",
+            "clash": "{their}? Darling, I have {mine}, and it needs {be}. {reason}.",
+            "retort": "Sweetie, {mine} against a {be} break-even. {reason}.",
+            "convinced": "Ugh. {who} has {their}, and {why}. I hate that it's a good point.",
+            "dropped": "Fine. {who} has {their}, and {why}. I'll allow it.",
+            "dig": "The table says {table}. I say {mine}. One of us is fabulous."},
+    "chode": {"pitch": "Needs {be}. {reason}.",
+              "clash": "{their}? I got {mine}. Needs {be}. {reason}.",
+              "retort": "{mine}. Needs {be}. {reason}.",
+              "convinced": "{who}: {their}, and {why}. Fine.",
+              "dropped": "{who}: {their}, and {why}. Fine.",
+              "dig": "Table {table}, me {mine}. Needs {be}. Not moving off this couch."},
+    "gunnin": {"pitch": "And she only needs {be}, partner. {reason}.",
+               "clash": "Y-you got {their}? I got {mine}, and it needs {be}. {reason}.",
+               "retort": "{mine}, p-partner, and it needs {be}. {reason}.",
+               "convinced": "W-well, {who} has {their}, and {why}. That's fair shootin'.",
+               "dropped": "{who} has {their}, and {why}. I'll h-holster that one.",
+               "dig": "Table's at {table}. I'm at {mine}. It needs {be}. I ain't movin'."},
+    "bigboys": {"pitch": "Weigh-in is {be}. {reason}.",
+                "clash": "{their}? I've got {mine}, and it needs {be} to make weight. {reason}.",
+                "retort": "{mine} against a {be} weigh-in. {reason}.",
+                "convinced": "{who} has {their}, and {why}. Clean throw.",
+                "dropped": "{who} has {their}, and {why}. Clean throw.",
+                "dig": "Table's at {table}. I'm at {mine}. Needs {be}. Planted."},
+    "monkey": {"pitch": "Threshold {be}. {reason}.",
+               "clash": "Your report says {their}? Mine says {mine}, threshold {be}. {reason}.",
+               "retort": "Report says {mine}, threshold {be}. {reason}. Over.",
+               "convinced": "Copy. {who} logged {their}, and {why}. Report amended.",
+               "dropped": "Copy. {who} logged {their}, and {why}. Report amended.",
+               "dig": "Table's at {table}. My report says {mine}, threshold {be}. Holding my post."},
+    "cartel": {"pitch": "Necesita {be}. {reason}.",
+               "clash": "¿{their}? Yo la tengo en {mine} y necesita {be}. {reason}.",
+               "retort": "{mine} contra {be} de equilibrio. {reason}.",
+               "convinced": "{who} la tiene en {their}, y {why}. Buen punto.",
+               "dropped": "{who} la tiene en {their}, y {why}. Buen punto.",
+               "dig": "La mesa dice {table}. Yo digo {mine}. Necesita {be}. Aquí me quedo."},
+}
+GENERIC_RECEIPTS = {"pitch": "Needs {be}. {reason}.", "clash": "{their}? I have {mine}, it needs {be}. {reason}.",
+                    "retort": "{mine} vs {be}. {reason}.", "convinced": "{who} has {their}, and {why}.",
+                    "dropped": "{who} has {their}, and {why}.", "dig": "Table {table}, me {mine}, needs {be}."}
+
+
+def receipt(slug, kind, **kw):
+    """The numbers and the reason behind a line, in the bot's voice ("" when it has none for this kind)."""
+    if slug == "angry":
+        return ""
+    t = RECEIPTS.get(slug, GENERIC_RECEIPTS).get(kind)
+    if not t:
+        return ""
+    try:
+        line = t.format(**kw)
+    except KeyError:
+        return ""
+    return tidy(line[0].upper() + line[1:])

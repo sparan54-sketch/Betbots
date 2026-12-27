@@ -246,7 +246,13 @@ backing (3u all seats, 2u all but one, else 1u). It needs the `ANTHROPIC_API_KEY
 simulated meeting below runs instead and the minutes say "Simulated meeting". Tests use a stand-in client
 (`tests/fake_claude.py`) and never call Claude.
 
-The simulated meeting (`ceo.meeting`, the fallback):
+The simulated meeting (`ceo.meeting`, the fallback, and what runs while there's no key). Every line on its floor is a
+stock line in the bot's voice followed by its receipts (`roundtable.RECEIPTS`): its own chance, the break-even, the
+other bot's chance when it's answering someone, and the real reason from its own model or record (`ceo.reasons`: the
+signal that moved its model most, whether the bet is in its lane, its record on bets like it, the EV). Every opening
+pitch is challenged by the bot that likes it least and answered, on top of the rival clashes. A bot rates a bet in its
+own lane 3% higher than its model alone and one far outside its lane 4% lower (`LANE_IN`, `LANE_OUT`), so the table
+really disagrees:
 
 - **The table:** every real pick on every card for that date that hasn't started yet. **No fallbacks:** a pick its
   own bot flagged as filler (`forced` or `fallback`) never reaches the table, and if fewer than four real picks are

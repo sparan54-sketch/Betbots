@@ -102,6 +102,11 @@ WOUNDED = 0.10          # ...and touchier once one of its picks has been voted o
 BACKLASH = 0.30         # how hard a rival's view pushes a bot the other way (times the rivalry's heat)
 LOCKED_IN = 25          # most closing sessions before the Chairman calls it
 GRUDGE = 0.015          # Kelly a pick loses in the eyes of a bot whose own pick its poster helped cut
+LANE_IN = 1.03          # a bot rates a bet in its own lane a little higher than its model alone...
+LANE_OUT = 0.96         # ...and one far outside its lane a little lower: a real difference of taste at the table
+FEATURE_ES = {"move": "el movimiento de la línea", "rec": "los récords", "dog": "el precio de perro",
+              "home": "la localía", "over": "el over", "long": "el precio largo", "sharp": "el dinero profesional",
+              "heavy": "el grandote"}
 
 
 def b_of(price):
@@ -116,6 +121,36 @@ def kelly(p, price):
     """Share of a bankroll a chance of p justifies at this price (negative: the bot would bet against it)."""
     b = b_of(price)
     return (p * (b + 1) - 1) / b
+
+
+def reasons(bot, brain, row, prob, person=1, es=False):
+    """The real reasons a bot's own model and record give for and against a pick, as short phrases:
+    (for, against). person=3 says them about the bot ("his" record); es: in Spanish (El Chapo)."""
+    pro, con = [], []
+    contrib = {k: w * row["features"].get(k, 0.0) for k, w in brain["weights"].items()}
+    for k in sorted(contrib, key=lambda x: -abs(contrib[x])):
+        if abs(contrib[k]) < 0.02:
+            break
+        if es:
+            if k in FEATURE_ES:
+                (pro if contrib[k] > 0 else con).append(f"{FEATURE_ES[k]} está {'a su favor' if contrib[k] > 0 else 'en contra'}")
+        else:
+            (pro if contrib[k] > 0 else con).append(f"it's got {FEATURE.get(k, k)} {'going for it' if contrib[k] > 0 else 'against it'}")
+    my = ("mi" if person == 1 else "su") if es else ("my" if person == 1 else "his")
+    fit = bot.fit(row)
+    if fit >= 1.15:
+        pro.append(f"está en {my} terreno" if es else f"it's right in {my} wheelhouse")
+    elif fit <= 0.6:
+        con.append(f"no es {my} tipo de apuesta" if es else f"it's not {my} kind of bet")
+    if not es:
+        segs = [(key, B.seg_stats(brain, key)) for key in B.segment_keys(row)]
+        segs = [(key, st) for key, st in segs if st["n"] >= 3 and abs(st["pl"]) >= 1]
+        for key, st in sorted(segs, key=lambda x: -abs(x[1]["pl"]))[:2]:
+            (pro if st["pl"] > 0 else con).append(f"{my} {key.split(': ', 1)[-1]} bets are {st['w']}-{st['l']}, {st['pl']:+.1f}u")
+    ev = prob * (b_of(row["price"]) + 1) - 1
+    evs = f"el valor esperado es {ev:+.1%}" if es else f"that's {ev:+.1%} EV"
+    (pro if ev > 0 else con).append(evs)
+    return pro, con
 
 
 def stance(rank, ev, backs=None):
@@ -174,10 +209,11 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
     rows, weight, opening = {}, {}, {}
     for slug, (bot, brain) in voters.items():
         rows[slug] = {id_(r): r for r in bot.evaluate(pool, brain)}
-        opening[slug] = {k: rows[slug][k]["prob"] for k in keys}
-        weight[slug] = {}
+        opening[slug], weight[slug] = {}, {}
         for k in keys:
             f = bot.fit(rows[slug][k])
+            shade = LANE_IN if f >= 1.15 else LANE_OUT if f <= 0.6 else 1.0     # taste: its own lane looks better
+            opening[slug][k] = round(min(0.99, rows[slug][k]["prob"] * shade), 4)
             weight[slug][k] = (2.0 if f >= 1.15 else 0.5 if f <= 0.6 else 1.0) * clout[slug]
     view = {s: dict(opening[s]) for s in voters}
     wounded, grudges = set(), {s: set() for s in voters}
@@ -187,7 +223,7 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
     def talk(rnd, s, kind, k=None, to=None):
         kw = {"who": nm(to) if to else ""}
         if k is not None:
-            kw.update(pick=by_key[k]["pick"], price=fmt(price[k]), pct=f"{view[s][k]:.0%}")
+            kw.update(pick=by_key[k]["pick"], price=fmt(price[k]), pct=f"{view[s][k]:.1%}")
             if getattr(voters[s][0], "crayon", False):      # Lil Angry argues in crayon
                 kw["pick"] = angry.scribble(by_key[k]["pick"], by_key[k]["pick"])
             if getattr(voters[s][0], "spanish", False):     # El Chapo argues in Spanish
@@ -195,8 +231,28 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
                     kw["pick"] = cartel.pick_es(by_key[k])
                 except (KeyError, TypeError, ValueError):
                     pass
-        floor.append({"round": rnd, "bot": s, "to": to, "kind": kind, "pick": kw.get("pick"),
-                      "line": RT.say(s, kind, seed, **kw)})
+        line = RT.say(s, kind, seed, **kw)
+        if k is not None and kind in ("pitch", "clash", "retort", "convinced", "dropped", "dig"):
+            line += receipt(s, kind, k, to, kw)
+        floor.append({"round": rnd, "bot": s, "to": to, "kind": kind, "pick": kw.get("pick"), "line": line})
+
+    def reason_of(s, k, backs, person=1, es=False):
+        pro, con = reasons(voters[s][0], voters[s][1], rows[s][k], view[s][k], person, es)
+        return (pro if backs else con or pro)[0]
+
+    def receipt(s, kind, k, to, kw):
+        """The numbers and the real reason behind the line: its own chance, the break-even, the other bot's chance."""
+        es = bool(getattr(voters[s][0], "spanish", False))
+        be = breakeven(price[k])
+        others = [o for o in voters if o != s]
+        r = {"pick": kw.get("pick"), "who": kw.get("who"), "mine": f"{view[s][k]:.1%}", "be": f"{be:.1%}",
+             "table": f"{sum(view[o][k] for o in others) / max(1, len(others)):.1%}",
+             "reason": reason_of(s, k, view[s][k] > be, 1, es)}
+        if to:
+            r["their"] = f"{view[to][k]:.1%}"
+            r["why"] = reason_of(to, k, kind == "convinced" if kind in ("convinced", "dropped") else view[to][k] > be, 3, es)
+        txt = RT.receipt(s, kind, **r)
+        return f" {txt}" if txt else ""
 
     def pride(s, k):
         return min(0.9, RT.temper(s)["pride"] + (OWN_PRIDE if s in own[k] else 0) + (WOUNDED if s in wounded else 0))
@@ -237,8 +293,10 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
 
     alive = list(keys)
     floor.append({"round": 0, "bot": "ceo", "kind": "open", "line": RT.chair("open", seed, n=len(keys))})
+    pitched, fought = {}, set()
     for s in voters:                    # opening pitches: each bot sells its favorite
-        talk(0, s, "pitch", max(keys, key=lambda k: (kelly(opening[s][k], price[k]), k)))
+        pitched[s] = max(keys, key=lambda k: (kelly(opening[s][k], price[k]), k))
+        talk(0, s, "pitch", pitched[s])
     for pair in RT.RIVALS:              # rivals go at each other over the pick they disagree on most
         a, b = sorted(pair)
         if a not in voters or b not in voters:
@@ -249,7 +307,18 @@ def meeting(pool, voters, n=CARD, per_round=2, form=None, seed=""):
         k = max(split, key=lambda k: (abs(kelly(opening[a][k], price[k]) - kelly(opening[b][k], price[k])), k))
         fan, hater = (a, b) if opening[a][k] > breakeven(price[k]) else (b, a)
         talk(0, hater, "clash", k, fan)
-        talk(0, fan, "retort", None, hater)
+        talk(0, fan, "retort", k, hater)
+        fought.add((frozenset((a, b)), k))
+    for s in voters:                    # every pitch gets challenged by the bot that likes it least, and answered
+        k = pitched[s]
+        doubters = [o for o in voters if o != s and opening[o][k] <= breakeven(price[k])
+                    and (frozenset((o, s)), k) not in fought]
+        if not doubters:
+            continue
+        o = min(doubters, key=lambda o: (kelly(opening[o][k], price[k]), o))
+        talk(0, o, "clash", k, s)
+        talk(0, s, "retort", k, o)
+        fought.add((frozenset((o, s)), k))
     debate(alive, 1)
     dug = set()
     for s in voters:                    # pride: a bot standing by its own pick against the room

@@ -1,4 +1,5 @@
 """Israeli CEO Bot: the table pool (no fallbacks), the vote-off meeting, stakes, and the run step."""
+import re
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -115,7 +116,22 @@ class Meeting(unittest.TestCase):
         rival, mins = kok_view("chode")         # Chode fades Kok: Kok won't hear him and digs in the other way
         self.assertLess(rival, friendly)
         clash = [f for f in mins["floor"] if f["kind"] in ("clash", "retort")]
-        self.assertEqual({f["bot"] for f in clash}, {"kok", "chode"})
+        self.assertTrue(any({f["bot"], f["to"]} == {"kok", "chode"} for f in clash))     # the rivals go at it
+        pitched = {f["pick"] for f in mins["floor"] if f["kind"] == "pitch"}
+        self.assertTrue(all(f["pick"] in pitched for f in clash if f["kind"] == "clash"))   # fights are over pitches
+
+    def test_lines_carry_real_numbers(self):
+        """Every pitch and clash quotes the break-even, and every clash quotes the other bot's number back at it."""
+        pool = [dict(pick(n, n), backers=["x"]) for n in "ABCDEF"]
+        br = B.new_brain({"move": 0.0})
+        voters = {"joey": (Ranker(list("ABCDEF")), br), "kok": (Ranker(list("FEDCBA")), br),
+                  "monkey": (Ranker(list("ABCDEF")), br)}
+        _, mins = ceo.meeting(pool, voters, n=4, seed="t")
+        for f in mins["floor"]:
+            if f["kind"] in ("pitch", "clash"):
+                self.assertRegex(f["line"], r"\d+\.\d%")
+            if f["kind"] == "clash":
+                self.assertGreaterEqual(len(re.findall(r"\d+\.\d%", f["line"])), 3, f["line"])   # theirs, mine, break-even
 
     def test_pride_and_grudges(self):
         names = list("ABCDEFGH")

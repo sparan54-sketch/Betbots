@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 from . import brain as B
 from . import altlines, altprops, bigboys, bo3, cartel, ceo, duel, espn, gunnin, joeyprops, monkey, pricing, props
-from . import altspreads
+from . import altspreads, debate
 from .features import candidates
 from .odds import MAX_ODDS, MIN_ODDS, fmt, profit_per_unit
 from .personas import BOTS, DISCLAIMER
@@ -880,8 +880,20 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
     week = (datetime.strptime(label, "%Y-%m-%d") - timedelta(days=7)).strftime("%Y-%m-%d")
     form = {s: round(sum(p.get("pl") or 0.0 for p in o["picks"] if p.get("result") and week <= p["date"] < label), 2)
             for s, o in others.items()}
-    agreed, minutes = ceo.meeting(pool, {s: (BOTS[s], o["brain"]) for s, o in others.items()}, form=form,
-                                  seed=f"ceo{label}")
+    voters = {s: (BOTS[s], o["brain"]) for s, o in others.items()}
+    records = {}
+    for s, o in others.items():
+        g = [p for p in o["picks"] if p.get("result") in ("win", "loss", "push") and p["date"] < label]
+        w, l = sum(p["result"] == "win" for p in g), sum(p["result"] == "loss" for p in g)
+        records[s] = f"{w}-{l}, {sum(p.get('pl') or 0.0 for p in g):+.2f}u all time"
+    held = debate.claude_meeting(pool, voters, form=form, records=records) if debate.available() else None
+    if held is None:
+        if debate.available():
+            print("Israeli CEO Bot: the Claude debate couldn't run; holding the simulated meeting")
+        agreed, minutes = ceo.meeting(pool, voters, form=form, seed=f"ceo{label}")
+        minutes["engine"] = "sim"
+    else:
+        agreed, minutes = held
     minutes["form"] = form
     benched = sum(1 for c in cards.values() for p in c if p["market"] != "H2H" and ceo.is_fallback(p))
     if not agreed:
@@ -911,7 +923,7 @@ def cmd_ceo(data_dir, label, now=None, dry=False, force=False):
     moved = f" {len(moved)} mind{'s' if len(moved) != 1 else ''} changed in the debate." if moved else ""
     agree = "; ".join(f"{p['pick']} {p['ceo']['agree']}/{p['ceo']['seats']}" for p in picks if "agree" in p["ceo"])
     floor = minutes.get("floor") or []
-    heated = [f for f in floor if f["kind"] in ("clash", "spite_in", "spite_out", "sulk", "grudge")][:3]
+    heated = [f for f in floor if f["kind"] in ("clash", "spite_in", "spite_out", "sulk", "grudge", "reply")][:3]
     floor_txt = "".join(f"\n> **{bot.NAMES.get(f['bot'], f['bot'])}:** {f['line']}" for f in heated)
     close = next((f["line"] for f in reversed(floor) if f["kind"] in ("close", "quiet")), "")
     post += (f"\n_The table: {minutes['pool']} real picks from {len(minutes['voters'])} bots ({benched} fallback "

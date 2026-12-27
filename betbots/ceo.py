@@ -1,4 +1,7 @@
-"""Israeli CEO Bot: the daily table meeting, a real debate and a vote-off.
+"""Israeli CEO Bot: the daily table meeting, a debate and a vote-off.
+
+Since Dec 28, 2026 the meeting is argued for real by Claude agents (debate.claude_meeting). This module is the
+simulated meeting it falls back to when that can't run: the bots' numbers are averaged and the lines are stock lines.
 
 Once every other bot has posted its card for a date, the CEO puts every real pick from every card on the table (the pool:
 the picks that haven't started, without Marty's Joey-vs-Kok call, one entry per bet when two bots made the same one;

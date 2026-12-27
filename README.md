@@ -231,7 +231,22 @@ his trust in the projections, the rest edge and line moves shifts as results com
 
 He picks nothing from the board. Once every bot has posted its card for a date (seven seats from Dec 22, El Chapo included), he holds the table meeting
 (`betbots/ceo.py`), automatically after every `nightly`/`daily`/`picks` run, or by hand with
-`python -m betbots ceo --date YYYY-MM-DD`:
+`python -m betbots ceo --date YYYY-MM-DD`.
+
+**From Dec 28, 2026 the table argues for real** (`betbots/debate.py`): every seat is its own Claude agent, with its
+own persona, record and model notes. Every seat reads the same sheet (every pick, its price, the market's chance, the
+no-vig chance, why its poster picked it, and every bot's model chance) and everything said so far. Opening
+statements, then up to three rounds where each bot answers another bot's actual point, says which picks it backs and
+votes off as many picks as the round cuts (most votes go; ties go to the pick fewer seats back, then the lower table
+Kelly), then a closing word on the last four. A bot may use only numbers from the sheet or the table, may change its
+mind only for a reason someone gave (the minutes say who and why), and can't vote off its own pick while there's
+anything else to cut. The longshot rule runs on the models' numbers after the opening. Stakes come from the closing
+backing (3u all seats, 2u all but one, else 1u). It needs the `ANTHROPIC_API_KEY` Actions secret (model:
+`claude-opus-5-6`, or set `BETBOTS_DEBATE_MODEL`); without it, or if half the table can't get a turn through, the
+simulated meeting below runs instead and the minutes say "Simulated meeting". Tests use a stand-in client
+(`tests/fake_claude.py`) and never call Claude.
+
+The simulated meeting (`ceo.meeting`, the fallback):
 
 - **The table:** every real pick on every card for that date that hasn't started yet. **No fallbacks:** a pick its
   own bot flagged as filler (`forced` or `fallback`) never reaches the table, and if fewer than four real picks are

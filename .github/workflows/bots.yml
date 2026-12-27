@@ -30,12 +30,14 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install the Claude SDK (the CEO's round table debate)
+        run: pip install "anthropic>=2.25,<3"
       - name: Decide command
         id: cmd
         run: |
@@ -51,6 +53,7 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}  # optional: posts announcements
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}  # Joey's alt-line trial (The Odds API); without it the trial skips
           PARLAY_API_KEY: ${{ secrets.PARLAY_API_KEY }}  # ParlayAPI, the free backup line source (Joey's alt spreads)
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # the CEO's round table, argued by Claude; without it the table is simulated
         run: python -m betbots ${{ steps.cmd.outputs.c }}
       - name: Commit ledgers
         if: steps.cmd.outputs.c != 'skip'

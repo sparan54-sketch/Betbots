@@ -13447,13 +13447,13 @@
    }
   ]
  },
- "updated": "2026-12-27T11:30:13.449422+00:00",
+ "updated": "2026-12-27T19:00:32.109649+00:00",
  "summary": {
   "wins": 16,
   "losses": 23,
   "pushes": 1,
   "voids": 0,
-  "pending": 10,
+  "pending": 5,
   "units": 4.91,
   "risked": 120.0,
   "roi": 0.0409,
@@ -14176,6 +14176,6 @@
     "original": -24.367
    }
   ],
-  "pending": 4
+  "pending": 2
  }
 }

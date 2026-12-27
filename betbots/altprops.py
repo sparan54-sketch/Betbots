@@ -163,7 +163,11 @@ def apply(bot, st, card, cands, now, label, ladder=None, budget=CREDIT_BUDGET):
             break
         if r["player"] in players:
             continue
-        k = (r["league"], odds_event(r), r["prop"]["market"])
+        try:
+            k = (r["league"], odds_event(r), r["prop"]["market"])
+        except Exception as e:          # looking the event up can fail too, and that never sinks the card either
+            print(f"  Alt prop event lookup failed for {r['pick']} ({type(e).__name__})")
+            continue
         if k not in got:
             if spent >= budget:
                 break                   # strictly in his order: never skip ahead to a cheaper, lower-ranked prop

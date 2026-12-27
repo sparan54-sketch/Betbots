@@ -521,8 +521,8 @@ def top_up(bot, st, games, have, k, now):
 
 
 def make_cards(states, games, now, label=None, cs2=None, posted=None, existing=None, extras=None):
-    """RULE: every bot posts the same number of picks. Each bot ranks its verified plays, then every card is
-    cut to the smallest count (never padded), keeping each bot's best-ranked plays.
+    """RULE: every bot posts CARD_SIZE picks. Each bot ranks its verified plays, a long card is cut to its best
+    CARD_SIZE and a short one is topped up from the slate. One bot's short card never shrinks another's.
     Marty's count includes his daily Joey-vs-Kok call, so his regular plays fill n-1 slots and the call is
     made last, from the cards Joey and Kok actually posted.
     `posted` is Marty's card for this date if he already posted it early (CS2 lines go up a day ahead): those

@@ -21,7 +21,8 @@ def odds(rows):
     for market, player, pt, over, under in rows:
         mk.setdefault(market, []).extend([{"name": "Over", "description": player, "point": pt, "price": over},
                                           {"name": "Under", "description": player, "point": pt, "price": under}])
-    return {"url": "https://api.the-odds-api.com/x", "read_at": "2026-12-15T14:00:00+00:00",
+    # the URL has a real read's shape, event id included: without it altprops looks the event up on the live service
+    return {"url": "https://api.the-odds-api.com/v4/sports/s/events/oa1/odds", "read_at": "2026-12-15T14:00:00+00:00",
             "bookmakers": [{"title": "DraftKings", "markets": [{"key": k, "outcomes": v} for k, v in mk.items()]}]}
 
 

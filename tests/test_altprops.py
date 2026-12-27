@@ -1,7 +1,8 @@
 """Joey's alt prop trial: the +200 rung, two a day for 10u, the main line graded alongside, the exit rule."""
 import unittest
+from unittest import mock
 
-from betbots import altprops, joeyprops, engine
+from betbots import altlines, altprops, joeyprops, engine
 from betbots import brain as B
 from betbots.personas import BOTS
 from test_joey_prop import NOW, evs, game, odds
@@ -77,6 +78,15 @@ class Trial(unittest.TestCase):
         self.assertEqual(out, self.card)
         self.assertIn("No alt props today", note)
         self.assertEqual(self.st["alt_prop_trial"]["skipped"][-1]["date"], "2026-12-16")
+
+    def test_a_failed_event_lookup_never_sinks_the_card(self):
+        for c in self.cands:
+            c["source_url"] = "https://api.the-odds-api.com/no-event-id"     # so the event has to be looked up
+        with mock.patch.object(altlines, "events", side_effect=OSError("odds service down")):
+            out, note = altprops.apply(JOEY, self.st, self.card, self.cands, NOW, "2026-12-15",
+                                       ladder=lambda lg, eid, mk: ladder(LADDERS))
+        self.assertEqual(out, self.card)
+        self.assertIn("No alt props today", note)
 
     def test_main_line_graded_alongside_and_exit_rule(self):
         out, _ = altprops.apply(JOEY, self.st, self.card, self.cands, NOW, "2026-12-15",

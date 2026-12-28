@@ -67,6 +67,24 @@ class Apply(unittest.TestCase):
         self.assertEqual(len(out), 5)
         self.assertIn("Only 1 alt spread", note)
 
+    def test_free_reads_dont_use_up_the_budget(self):
+        """Dec 28, 2026: his top plays were college games, which ParlayAPI has no alt spreads for. Those empty free
+        reads used up the 6-read budget and he got 1 alt spread of 3. Only Odds API credits count now."""
+        from unittest import mock
+        college = [dict(r(i), league="NCAAB", league_name="College Basketball") for i in range(1, 8)]
+        nba = [r(i) for i in range(8, 11)]
+        card = [college[0], college[1], college[2], self.prop, self.prop2]
+        reads = []
+        def free(x):            # ParlayAPI: nothing for college, alt spreads for the NBA, and no Odds API credit spent
+            reads.append(x["event_id"])
+            return None if x["league"] == "NCAAB" else odds(HEAT)
+        with mock.patch.object(altspreads, "_lookup", free), mock.patch.object(altspreads.parlay, "key", lambda: "k"):
+            out, note = altspreads.apply(JOEY, self.st, card, college + nba, NOW, "2026-12-28")
+        self.assertIsNone(note)
+        self.assertEqual([p["event_id"] for p in out if p.get("alt_spread")], ["8", "9", "10"])
+        self.assertEqual(len(reads), 10)
+        self.assertEqual(len(out), 5)
+
     def test_not_before_dec_23(self):
         card = [r(1), self.prop]
         self.assertEqual(altspreads.apply(JOEY, self.st, card, card, NOW, "2026-12-22", lookup=lambda x: odds(HEAT)),

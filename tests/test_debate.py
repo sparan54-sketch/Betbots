@@ -20,7 +20,9 @@ def table():
     now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
     others = {b.slug: engine.load(b, DATA) for b in engine.BOTS.values()
               if not b.meta and not b.retired and getattr(b, "table", True) and LABEL >= getattr(b, "table_from", "")}
-    cards = {s: [p for p in o["picks"] if p["date"] == LABEL] for s, o in others.items()}
+    ungraded = ("result", "pl", "graded_at", "final")    # graded since: put the cards back as they were that morning
+    cards = {s: [{k: v for k, v in p.items() if k not in ungraded} for p in o["picks"] if p["date"] == LABEL]
+             for s, o in others.items()}
     pool = ceo.table_pool(cards, now)
     voters = {s: (engine.BOTS[s], o["brain"]) for s, o in others.items()}
     return pool, voters

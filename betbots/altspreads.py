@@ -25,6 +25,9 @@ SLOTS = 3
 MIN_PRICE = 105
 MAX_PRICE = 150
 CREDIT_BUDGET = 6
+READ_CAP = 25              # reads a day in all: ParlayAPI's are nearly free (1,000 a month), so only Odds API reads
+                           # count against CREDIT_BUDGET. Its feed has no college alt spreads, so on a day of college
+                           # plays the hunt has to look further down his list (Dec 28, 2026: 6 reads, 1 alt spread).
 CREDIT_FLOOR = 10          # below this many credits left, no reads: his regular picks stand
 GAME_MARKETS = ("ML", "SPREAD")
 
@@ -144,7 +147,8 @@ def apply(bot, st, card, pool, now, label, lookup=None, budget=CREDIT_BUDGET, sl
             seen.add(k)
             ranked.append(r)
     from . import brain as B
-    got, spent, errors = [], 0, []
+    got, spent, reads, errors = [], 0, 0, []
+    counted = lookup is _lookup          # the real sources: count only the Odds API credits they actually spend
     for r in ranked:
         if len(got) >= want:
             break
@@ -156,14 +160,16 @@ def apply(bot, st, card, pool, now, label, lookup=None, budget=CREDIT_BUDGET, sl
                 continue
         except (KeyError, ValueError):
             continue
-        if spent >= budget:
+        if spent >= budget or reads >= READ_CAP:
             break
+        used_before = altlines.CREDITS["used"]
         try:
             odds = lookup(r)
         except (urllib.error.URLError, OSError, ValueError, KeyError) as e:
             errors.append(f"{r['pick']}: {type(e).__name__}")
             odds = None
-        spent += 1
+        reads += 1
+        spent += (1 if altlines.CREDITS["used"] > used_before else 0) if counted else 1
         alt = find_alt(r, odds) if odds else None
         if alt:
             why = bot.reasoning(r, st["brain"], f"{bot.slug}{r['event_id']}{label}")

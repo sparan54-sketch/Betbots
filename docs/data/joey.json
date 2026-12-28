@@ -8422,22 +8422,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: record edge"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.5
     },
     "why_original": "Sit down, I'm only sayin' this once. They wanna give us all those points? Thank you very much. bet365 NJ is hangin' Washington Wizards +11.5 at -110: 52.4% implied, 50.0% once you strip the juice. Records say Washington Wizards is undervalued by ~11.6%. I make it 55.7% to cash, EV +6.4% per unit. Family history on NBA plays: 6-7-0, -3.8u (sizing x0.71). Capisce."
    },
    "id": "joey-2026-12-27-401910196-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:30:13.449422+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Sit down, I'm only sayin' this once. They wanna give us all those points? Thank you very much. bet365 NJ is hangin' Washington Wizards +11.5 at -110: 52.4% implied, 50.0% once you strip the juice. Records say Washington Wizards is undervalued by ~11.6%. I make it 55.7% to cash, EV +6.4% per unit. Family history on NBA plays: 6-7-0, -3.8u (sizing x0.71). Capisce. Same team, better number: Washington Wizards +9.5 +117 at BetRivers in place of Washington Wizards +11.5 -110."
+   "reasoning": "Sit down, I'm only sayin' this once. They wanna give us all those points? Thank you very much. bet365 NJ is hangin' Washington Wizards +11.5 at -110: 52.4% implied, 50.0% once you strip the juice. Records say Washington Wizards is undervalued by ~11.6%. I make it 55.7% to cash, EV +6.4% per unit. Family history on NBA plays: 6-7-0, -3.8u (sizing x0.71). Capisce. Same team, better number: Washington Wizards +9.5 +117 at BetRivers in place of Washington Wizards +11.5 -110.",
+   "final": "Washington Wizards 104, Cleveland Cavaliers 123",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401873154",
@@ -8530,22 +8534,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "win",
+     "pl": 1.415
     },
     "why_original": "You didn't hear this from me. I seen this before. Heavy money shows up early, the number moves, we ride along. bet365 NJ is pricin' Jacksonville Jaguars -3.5 at -106; that's 51.5% implied, 49.1% with the juice squeezed out. Came out at +2.5 -105, and it's walked 18.0% toward this side since. Numbers guy says 54.5% to land and +6.0% a unit, and I pay him too much to argue. Memory: steam (line moved our way) plays are 15-25-0, -9.8u (sizing x0.66). Business is business."
    },
    "id": "joey-2026-12-27-401873154-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:30:13.449422+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.65,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "You didn't hear this from me. I seen this before. Heavy money shows up early, the number moves, we ride along. bet365 NJ is pricin' Jacksonville Jaguars -3.5 at -106; that's 51.5% implied, 49.1% with the juice squeezed out. Came out at +2.5 -105, and it's walked 18.0% toward this side since. Numbers guy says 54.5% to land and +6.0% a unit, and I pay him too much to argue. Memory: steam (line moved our way) plays are 15-25-0, -9.8u (sizing x0.66). Business is business. Moved off Jacksonville Jaguars -3.5 -106 to Jacksonville Jaguars -4.5 +110 (BetMGM). The closest alt spread at plus money."
+   "reasoning": "You didn't hear this from me. I seen this before. Heavy money shows up early, the number moves, we ride along. bet365 NJ is pricin' Jacksonville Jaguars -3.5 at -106; that's 51.5% implied, 49.1% with the juice squeezed out. Came out at +2.5 -105, and it's walked 18.0% toward this side since. Numbers guy says 54.5% to land and +6.0% a unit, and I pay him too much to argue. Memory: steam (line moved our way) plays are 15-25-0, -9.8u (sizing x0.66). Business is business. Moved off Jacksonville Jaguars -3.5 -106 to Jacksonville Jaguars -4.5 +110 (BetMGM). The closest alt spread at plus money.",
+   "final": "Jacksonville Jaguars 30, Dallas Cowboys 24",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401873153",
@@ -8638,22 +8646,26 @@
       "Market: SPREAD",
       "Odds: fav (-149 to -101)",
       "Signal: steam (line moved our way)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -1.0
     },
     "why_original": "Somebody get the door. Big money walked in and moved this line. When the big boys talk, I listen. San Francisco 49ers -2.5 sits at -119 over at bet365 NJ (54.3% implied, 51.9% once the house cut's gone). This thing opened +2.5 -102. Since then the market's moved 16.5% toward us. My number: 56.7% to cash, EV +4.3% per unit. The books on steam (line moved our way) plays: 15-25-0, -9.8u (sizing x0.66). We'll talk after the final whistle."
    },
    "id": "joey-2026-12-27-401873153-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:30:13.449422+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NFL",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Somebody get the door. Big money walked in and moved this line. When the big boys talk, I listen. San Francisco 49ers -2.5 sits at -119 over at bet365 NJ (54.3% implied, 51.9% once the house cut's gone). This thing opened +2.5 -102. Since then the market's moved 16.5% toward us. My number: 56.7% to cash, EV +4.3% per unit. The books on steam (line moved our way) plays: 15-25-0, -9.8u (sizing x0.66). We'll talk after the final whistle. I like the side, I don't like the price. So it's San Francisco 49ers -3.5 +118 at FanDuel, not San Francisco 49ers -2.5 -119."
+   "reasoning": "Somebody get the door. Big money walked in and moved this line. When the big boys talk, I listen. San Francisco 49ers -2.5 sits at -119 over at bet365 NJ (54.3% implied, 51.9% once the house cut's gone). This thing opened +2.5 -102. Since then the market's moved 16.5% toward us. My number: 56.7% to cash, EV +4.3% per unit. The books on steam (line moved our way) plays: 15-25-0, -9.8u (sizing x0.66). We'll talk after the final whistle. I like the side, I don't like the price. So it's San Francisco 49ers -3.5 +118 at FanDuel, not San Francisco 49ers -2.5 -119.",
+   "final": "San Francisco 49ers 9, Kansas City Chiefs 20",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401910202",
@@ -8721,7 +8733,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: big fav (-175 to -150)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -3.0
     },
     "why_original": "My cousin Sal looked at this and nodded. Sal never nods. Flemings is one of my two favorite props today. This is the main line we climb from. The number at DraftKings: Kingston Flemings Over 3.5 rebounds -155, 60.8% implied, 56.9% fair. Way I figure it: 56.7% to cash, EV -6.7% a unit. We been down this road: player props plays are 10-15-0, -27.0u, so we size it x0.58. Tell your mother I said hello.",
     "rank": 2,
@@ -8738,14 +8752,16 @@
    "id": "joey-2026-12-27-401910202-PROP-over-alt-kingstonflemings",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:30:13.449422+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -3.0,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "Here's how it's gonna go. Alt prop. Flemings is one of my two favorite props today, so we climb the ladder to plus money. Look at DraftKings: Kingston Flemings Over 5.5 rebounds +259. Implied 27.9%, true number 26.1%. 25.9% it comes through; the expected take is -6.9% per unit. I keep a little black book. player props plays: 10-15-0, -27.0u. Size x0.58. Make it happen."
+   "reasoning": "Here's how it's gonna go. Alt prop. Flemings is one of my two favorite props today, so we climb the ladder to plus money. Look at DraftKings: Kingston Flemings Over 5.5 rebounds +259. Implied 27.9%, true number 26.1%. 25.9% it comes through; the expected take is -6.9% per unit. I keep a little black book. player props plays: 10-15-0, -27.0u. Size x0.58. Make it happen.",
+   "final": "Kingston Flemings: 1 rebounds",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401910202",
@@ -8813,7 +8829,9 @@
       "Market: player props",
       "Prop: NBA rebounds",
       "Prop odds: big fav (-175 to -150)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -3.0
     },
     "why_original": "Don't write this down. Remember it. Dort is one of my two favorite props today. This is the main line we climb from. DraftKings is dealin' Luguentz Dort Over 3.5 rebounds -160. Implied 61.5%; take the vig out and it's 57.6%. My accountant says 57.4% to cash, EV -6.7% per unit. I remember every player props play: 10-15-0, -27.0u, so the size is x0.58. Lock it and leave it.",
     "rank": 3,
@@ -8830,14 +8848,454 @@
    "id": "joey-2026-12-27-401910202-PROP-over-alt-luguentzdort",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:30:13.449422+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -3.0,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "I'm gonna say this nice, one time. Alt prop. Dort is one of my two favorite props today, so we climb the ladder to plus money. The window at DraftKings says Luguentz Dort Over 5.5 rebounds +239: 29.5% on paper, 27.6% honest. We got it 27.5% to hit, which works out to -6.9% on every unit. History lesson, player props plays: 10-15-0 for -27.0u. That's why it's x0.58. End of discussion."
+   "reasoning": "I'm gonna say this nice, one time. Alt prop. Dort is one of my two favorite props today, so we climb the ladder to plus money. The window at DraftKings says Luguentz Dort Over 5.5 rebounds +239: 29.5% on paper, 27.6% honest. We got it 27.5% to hit, which works out to -6.9% on every unit. History lesson, player props plays: 10-15-0 for -27.0u. That's why it's x0.58. End of discussion.",
+   "final": "Luguentz Dort: 3 rebounds",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
+  },
+  {
+   "event_id": "401910209",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T02:00Z",
+   "matchup": "Golden State Warriors @ Phoenix Suns",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Golden State Warriors",
+   "pick": "Golden State Warriors +7.5",
+   "line": 7.5,
+   "open_line": null,
+   "price": 115,
+   "open_price": null,
+   "implied": 0.4651,
+   "fair": 0.5065,
+   "prob": 0.5567,
+   "ev": 0.0494,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -0.28,
+    "rec": 0.6068891803573211,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.1
+   },
+   "forced": false,
+   "seg_mult": 0.61,
+   "book": "BetMGM",
+   "source_name": "ParlayAPI",
+   "source_url": "https://parlay-api.com/v1/sports/basketball_nba/events/6d1176d54fef6d2e863c9a6ed9f1a241/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://parlay-api.com/v1/sports/basketball_nba/events/6d1176d54fef6d2e863c9a6ed9f1a241/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-28T17:01:41+00:00",
+   "books_checked": [
+    "BetMGM (ParlayAPI)",
+    "BetRivers (ParlayAPI)",
+    "Fliff (ParlayAPI)",
+    "Parx Casino (ParlayAPI)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 52,
+    "money": 54,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 48,
+     "money": 46
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "Golden State Warriors +9.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 9.5,
+     "price": -113,
+     "implied": 0.5305,
+     "fair": 0.5065,
+     "prob": 0.5567,
+     "ev": 0.0494,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nba/odds",
+     "fetched_from": "https://www.actionnetwork.com/nba/odds",
+     "read_at": "2026-12-28T17:01:26+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": 8.5,
+     "open_price": -110,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NBA",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: record edge"
+     ]
+    },
+    "why_original": "Sit down, I'm only sayin' this once. We don't chase longshots. We collect. Over at bet365 NJ: Golden State Warriors +9.5 -113. That's 53.0% implied, 50.6% no-vig. This thing opened +8.5 -110. Since then the market's moved 2.8% away from us. The record don't lie: Golden State Warriors is undervalued by ~12.1%. Run it through the family's math: 55.7% to cash, +4.9% per unit. We been down this road: NBA plays are 6-8-0, -5.3u, so we size it x0.61. We never had this conversation."
+   },
+   "id": "joey-2026-12-28-401910209-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Sit down, I'm only sayin' this once. We don't chase longshots. We collect. Over at bet365 NJ: Golden State Warriors +9.5 -113. That's 53.0% implied, 50.6% no-vig. This thing opened +8.5 -110. Since then the market's moved 2.8% away from us. The record don't lie: Golden State Warriors is undervalued by ~12.1%. Run it through the family's math: 55.7% to cash, +4.9% per unit. We been down this road: NBA plays are 6-8-0, -5.3u, so we size it x0.61. We never had this conversation. Same team, better number: Golden State Warriors +7.5 +115 at BetMGM in place of Golden State Warriors +9.5 -113."
+  },
+  {
+   "event_id": "401924726",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-29T03:00Z",
+   "matchup": "Cornell Big Red @ Washington Huskies",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Cornell Big Red",
+   "pick": "Cornell Big Red +15.5",
+   "line": 15.5,
+   "open_line": 12.5,
+   "price": -111,
+   "open_price": -109,
+   "implied": 0.5261,
+   "fair": 0.5022,
+   "prob": 0.5601,
+   "ev": 0.0647,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.8999999999999999,
+    "rec": 0.9464183779503381,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.9
+   },
+   "forced": false,
+   "seg_mult": 1.038,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-28T17:01:20+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 50,
+    "money": 32,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-28T17:01:20+00:00",
+    "other": {
+     "tickets": 50,
+     "money": 68
+    }
+   },
+   "id": "joey-2026-12-28-401924726-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "The phone rang early today. We don't chase longshots. We collect. Look at bet365 NJ: Cornell Big Red +15.5 -111. Implied 52.6%, true number 50.2%. Started life at +12.5 -109; 9.0% of movement away from this side since. Records say Cornell Big Red is undervalued by ~18.9%. Numbers guy says 56.0% to land and +6.5% a unit, and I pay him too much to argue. Family history on SPREAD plays: 28-33-0, -3.6u (sizing x1.04). Go have a cannoli."
+  },
+  {
+   "event_id": "401906799",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-29T00:30Z",
+   "matchup": "Campbell Fighting Camels @ Mississippi State Bulldogs",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Campbell Fighting Camels",
+   "pick": "Campbell Fighting Camels +18.5",
+   "line": 18.5,
+   "open_line": 16.5,
+   "price": -110,
+   "open_price": -113,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5525,
+   "ev": 0.0548,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.6,
+    "rec": 0.7404757431257516,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -1.3
+   },
+   "forced": false,
+   "seg_mult": 1.038,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-28T17:01:20+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 53,
+    "money": 27,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-28T17:01:20+00:00",
+    "other": {
+     "tickets": 47,
+     "money": 73
+    }
+   },
+   "id": "joey-2026-12-28-401906799-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Before you ask: yes, I checked the injuries. They wanna give us all those points? Thank you very much. bet365 NJ has Campbell Fighting Camels +18.5 -110 (52.4% implied, 50.0% no-vig). Opened +16.5 -113; market has shifted 6.0% away from this side. Win-loss books have Campbell Fighting Camels undervalued by roughly 14.8%. My accountant says 55.2% to cash, EV +5.5% per unit. Memory: SPREAD plays are 28-33-0, -3.6u (sizing x1.04). That's the way it's done."
+  },
+  {
+   "event_id": "401910210",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T03:30Z",
+   "matchup": "Minnesota Timberwolves @ Denver Nuggets",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Nikola Jokic Over 29.5 points",
+   "line": 29.5,
+   "open_line": null,
+   "price": 203,
+   "open_price": null,
+   "implied": 0.33,
+   "fair": 0.3115,
+   "prob": 0.3099,
+   "ev": -0.0611,
+   "units": 3.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910210/competitions/401910210/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910210/competitions/401910210/odds/100/propBets",
+   "read_at": "2026-12-28T17:01:38+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Nikola Jokic Over 25.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 25.5,
+     "price": -104,
+     "implied": 0.5098,
+     "fair": 0.4812,
+     "prob": 0.4793,
+     "ev": -0.0599,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910210/competitions/401910210/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910210/competitions/401910210/odds/100/propBets",
+     "read_at": "2026-12-28T17:01:38+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Word came down from the top floor. Jokic is one of my two favorite props today. This is the main line we climb from. DraftKings put up Nikola Jokic Over 25.5 points -104 (51.0% implied, 48.1% without the vig). The family's number: 47.9% to cash, -6.0% per unit in expectation. History lesson, player props plays: 10-17-0 for -33.0u. That's why it's x0.35. This conversation never happened.",
+    "rank": 1,
+    "stake_why": "alt props -11% ROI over 18 graded: 3u each"
+   },
+   "player": "Nikola Jokic",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-28-401910210-PROP-over-alt-nikolajokic",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "My cousin Sal looked at this and nodded. Sal never nods. Alt prop. Jokic is one of my two favorite props today, so we climb the ladder to plus money. Nikola Jokic Over 29.5 points sits at +203 over at DraftKings (33.0% implied, 31.1% once the house cut's gone). I make it 31.0% to cash, EV -6.1% per unit. I keep a little black book. player props plays: 10-17-0, -33.0u. Size x0.35. Now get outta here."
+  },
+  {
+   "event_id": "401910208",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T01:00Z",
+   "matchup": "Cleveland Cavaliers @ Boston Celtics",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Jarrett Allen Over 14.5 points",
+   "line": 14.5,
+   "open_line": null,
+   "price": 231,
+   "open_price": null,
+   "implied": 0.3021,
+   "fair": 0.2848,
+   "prob": 0.2832,
+   "ev": -0.0625,
+   "units": 3.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910208/competitions/401910208/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910208/competitions/401910208/odds/100/propBets",
+   "read_at": "2026-12-28T17:01:34+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Jarrett Allen Over 11.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 11.5,
+     "price": -102,
+     "implied": 0.505,
+     "fair": 0.4761,
+     "prob": 0.4742,
+     "ev": -0.0609,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910208/competitions/401910208/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910208/competitions/401910208/odds/100/propBets",
+     "read_at": "2026-12-28T17:01:34+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Turn the radio down. I'm talkin'. Allen is one of my two favorite props today. This is the main line we climb from. The window at DraftKings says Jarrett Allen Over 11.5 points -102: 50.5% on paper, 47.6% honest. 47.4% it comes through; the expected take is -6.1% per unit. The books on player props plays: 10-17-0, -33.0u (sizing x0.35). Tell the boys.",
+    "rank": 2,
+    "stake_why": "alt props -11% ROI over 18 graded: 3u each"
+   },
+   "player": "Jarrett Allen",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-28-401910208-PROP-over-alt-jarrettallen",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "The consigliere ran the numbers twice. Allen is on my short list today. The family takes the bigger number on him. DraftKings is hangin' Jarrett Allen Over 14.5 points at +231: 30.2% implied, 28.5% once you strip the juice. We got it 28.3% to hit, which works out to -6.2% on every unit. The ledger on player props plays reads 10-17-0, -33.0u; sizing x0.35. Put it on the books."
   }
  ],
  "brain": {
@@ -8850,11 +9308,11 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.11526,
-   "rec": 0.42353,
-   "dog": -0.24447,
-   "home": -0.0698,
-   "over": -0.00769,
+   "move": 0.11644,
+   "rec": 0.40619,
+   "dog": -0.24396,
+   "home": -0.031,
+   "over": -0.00766,
    "long": -0.3
   },
   "segments": {
@@ -8867,28 +9325,28 @@
     "pl": 1.738
    },
    "Market: SPREAD": {
-    "n": 58,
-    "w": 27,
-    "l": 31,
+    "n": 61,
+    "w": 28,
+    "l": 33,
     "p": 0,
-    "risked": 88.5,
-    "pl": -2.503
+    "risked": 92.5,
+    "pl": -3.588
    },
    "Odds: fav (-149 to -101)": {
-    "n": 68,
-    "w": 34,
-    "l": 34,
+    "n": 71,
+    "w": 35,
+    "l": 36,
     "p": 0,
-    "risked": 101.0,
-    "pl": -0.491
+    "risked": 105.0,
+    "pl": -1.576
    },
    "Signal: steam (line moved our way)": {
-    "n": 40,
-    "w": 15,
-    "l": 25,
+    "n": 42,
+    "w": 16,
+    "l": 26,
     "p": 0,
-    "risked": 65.0,
-    "pl": -9.796
+    "risked": 67.5,
+    "pl": -9.381
    },
    "League: LALIGA": {
     "n": 1,
@@ -8907,20 +9365,20 @@
     "pl": -7.897
    },
    "League: NFL": {
-    "n": 10,
-    "w": 4,
-    "l": 6,
-    "p": 0,
-    "risked": 15.0,
-    "pl": -2.773
-   },
-   "League: NBA": {
-    "n": 13,
-    "w": 6,
+    "n": 12,
+    "w": 5,
     "l": 7,
     "p": 0,
-    "risked": 18.5,
-    "pl": -3.788
+    "risked": 17.5,
+    "pl": -2.358
+   },
+   "League: NBA": {
+    "n": 14,
+    "w": 6,
+    "l": 8,
+    "p": 0,
+    "risked": 20.0,
+    "pl": -5.288
    },
    "Market: ML": {
     "n": 17,
@@ -8931,12 +9389,12 @@
     "pl": -1.693
    },
    "Signal: record edge": {
-    "n": 22,
+    "n": 23,
     "w": 11,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 28.0,
-    "pl": -2.5
+    "risked": 29.5,
+    "pl": -4.0
    },
    "League: NHL": {
     "n": 8,
@@ -8987,12 +9445,12 @@
     "pl": 6.025
    },
    "Market: player props": {
-    "n": 25,
+    "n": 27,
     "w": 10,
-    "l": 15,
+    "l": 17,
     "p": 0,
-    "risked": 87.0,
-    "pl": -27.005
+    "risked": 93.0,
+    "pl": -33.005
    },
    "Prop: NHL shots": {
     "n": 4,
@@ -9003,12 +9461,12 @@
     "pl": -2.429
    },
    "Prop odds: big fav (-175 to -150)": {
-    "n": 11,
+    "n": 13,
     "w": 6,
-    "l": 5,
+    "l": 7,
     "p": 0,
-    "risked": 22.0,
-    "pl": -0.66
+    "risked": 28.0,
+    "pl": -6.66
    },
    "Signal: no strong signal": {
     "n": 2,
@@ -9019,12 +9477,12 @@
     "pl": -0.363
    },
    "Prop: NBA rebounds": {
-    "n": 5,
+    "n": 7,
     "w": 3,
-    "l": 2,
+    "l": 4,
     "p": 0,
-    "risked": 21.0,
-    "pl": -1.449
+    "risked": 27.0,
+    "pl": -7.449
    },
    "Prop: NBA assists": {
     "n": 4,
@@ -9100,6 +9558,146 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Note to the family: Graded 5: 1-4-0, -6.85u. Trusting home teams more now (weight -0.070 -> -0.031). Cold spot: Market: player props (10-17, -33.0u). Sizing it down. Hot spot: League: NCAAF (3-4, +6.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -6.85,
+      "picks": [
+       {
+        "pick": "Washington Wizards +9.5",
+        "price": 117,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Washington Wizards 104, Cleveland Cavaliers 123"
+       },
+       {
+        "pick": "Jacksonville Jaguars -4.5",
+        "price": 110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.65,
+        "final": "Jacksonville Jaguars 30, Dallas Cowboys 24"
+       },
+       {
+        "pick": "San Francisco 49ers -3.5",
+        "price": 118,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Francisco 49ers 9, Kansas City Chiefs 20"
+       },
+       {
+        "pick": "Kingston Flemings Over 5.5 rebounds",
+        "price": 259,
+        "units": 3.0,
+        "result": "loss",
+        "pl": -3.0,
+        "final": "Kingston Flemings: 1 rebounds"
+       },
+       {
+        "pick": "Luguentz Dort Over 5.5 rebounds",
+        "price": 239,
+        "units": 3.0,
+        "result": "loss",
+        "pl": -3.0,
+        "final": "Luguentz Dort: 3 rebounds"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0698,
+      "new": -0.031,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4235,
+      "new": 0.4062,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -7.45,
+      "before": 0.932,
+      "after": 0.737
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 6,
+      "l": 8,
+      "p": 0,
+      "pl": -5.29,
+      "before": 0.82,
+      "after": 0.768
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 11,
+      "l": 12,
+      "p": 0,
+      "pl": -4.0,
+      "before": 0.905,
+      "after": 0.857
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 10,
+      "l": 17,
+      "p": 0,
+      "pl": -33.01,
+      "before": 0.646,
+      "after": 0.607
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 5,
+      "l": 7,
+      "p": 0,
+      "pl": -2.36,
+      "before": 0.848,
+      "after": 0.88
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 10,
+      "l": 17,
+      "pl": -33.01
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 3,
+      "l": 4,
+      "pl": 6.03
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Note to the family: Graded 3: 0-3-0, -9.50u. Trusting home teams more now (weight -0.102 -> -0.070). Cold spot: Market: player props (10-15, -27.0u). Sizing it down. Hot spot: League: NCAAF (3-4, +6.0u). Leaning in.",
@@ -13234,7 +13832,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 81,
+  "graded": 84,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -13444,20 +14042,31 @@
      "over": -0.00769,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-28",
+    "w": {
+     "move": 0.11644,
+     "rec": 0.40619,
+     "dog": -0.24396,
+     "home": -0.031,
+     "over": -0.00766,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-27T23:40:21.823244+00:00",
+ "updated": "2026-12-28T17:01:17.122722+00:00",
  "summary": {
-  "wins": 16,
-  "losses": 23,
+  "wins": 17,
+  "losses": 27,
   "pushes": 1,
   "voids": 0,
   "pending": 5,
-  "units": 4.91,
-  "risked": 120.0,
-  "roi": 0.0409,
-  "win_pct": 0.4103
+  "units": -1.94,
+  "risked": 130.0,
+  "roi": -0.0149,
+  "win_pct": 0.3864
  },
  "preseason": [
   {
@@ -14065,18 +14674,18 @@
    }
   ],
   "started": "2026-12-19",
-  "graded": 16,
+  "graded": 18,
   "alt": {
    "w": 4,
-   "l": 12,
+   "l": 14,
    "p": 0,
-   "units": -3.25
+   "units": -9.25
   },
   "original": {
    "w": 6,
-   "l": 10,
+   "l": 12,
    "p": 0,
-   "units": -24.367
+   "units": -30.367
   },
   "series": [
    {
@@ -14174,6 +14783,18 @@
     "date": "2026-12-26",
     "alt": -3.25,
     "original": -24.367
+   },
+   {
+    "id": "joey-2026-12-27-401910202-PROP-over-alt-kingstonflemings",
+    "date": "2026-12-27",
+    "alt": -6.25,
+    "original": -27.367
+   },
+   {
+    "id": "joey-2026-12-27-401910202-PROP-over-alt-luguentzdort",
+    "date": "2026-12-27",
+    "alt": -9.25,
+    "original": -30.367
    }
   ],
   "pending": 2

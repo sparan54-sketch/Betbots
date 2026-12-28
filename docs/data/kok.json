@@ -6127,15 +6127,17 @@
    "id": "kok-2026-12-27-401893009-ML-home",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: heavy fav (-250 to -176)",
     "Signal: no strong signal"
    ],
-   "reasoning": "I woke up and chose underdogs. It's a Devils night, darling, and in this trailer we wear red and black. Spotted at bet365 NJ: New Jersey Devils ML -210 (67.7% on paper, 65.1% without the juice). Records read New Jersey Devils as undervalued by ~2.8%. I'm just the messenger. 68.1% to hit by my count; +0.5% a unit. Delicious. I never forget a ML play: 18-37-0, -19.5u. Sizing x0.64. Serve."
+   "reasoning": "I woke up and chose underdogs. It's a Devils night, darling, and in this trailer we wear red and black. Spotted at bet365 NJ: New Jersey Devils ML -210 (67.7% on paper, 65.1% without the juice). Records read New Jersey Devils as undervalued by ~2.8%. I'm just the messenger. 68.1% to hit by my count; +0.5% a unit. Delicious. I never forget a ML play: 18-37-0, -19.5u. Sizing x0.64. Serve.",
+   "final": "Boston Bruins 4, New Jersey Devils 1",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401912976",
@@ -6315,15 +6317,17 @@
    "id": "kok-2026-12-27-401893008-TOTAL-over",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NHL",
     "Market: TOTAL",
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Babes, sit down for this one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. The look at bet365 NJ: Over 5.5 +106. 48.5% implied, 46.5% fair. Gorgeous. Opened 5.5 -125; the line's moved 5.9% away from us since, and I noticed. I have it at 50.2%, darling, so +3.4% per unit. I never forget a fade (line moved against) play: 9-15-0, -11.1u. Sizing x0.64. Don't be jealous when it hits."
+   "reasoning": "Babes, sit down for this one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. The look at bet365 NJ: Over 5.5 +106. 48.5% implied, 46.5% fair. Gorgeous. Opened 5.5 -125; the line's moved 5.9% away from us since, and I noticed. I have it at 50.2%, darling, so +3.4% per unit. I never forget a fade (line moved against) play: 9-15-0, -11.1u. Sizing x0.64. Don't be jealous when it hits.",
+   "final": "Dallas Stars 2, Montreal Canadiens 3",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401893005",
@@ -6398,6 +6402,289 @@
    "reasoning": "Bestie, I simply cannot stay quiet. I like my games like my brunches: high scoring and over the limit. bet365 NJ has Over 5.5 -132 (56.9% implied, 54.7% no-vig). Opening look was 5.5 -142; it's slid 2.1% away from our side. The math says 59.5%, EV +4.5%. Numbers never lie to me, babe. Past no strong signal looks went 9-11-0, -2.9u; we size it x1.01, darling. Cancel your plans, we're celebrating.",
    "final": "Philadelphia Flyers 1, Chicago Blackhawks 3",
    "graded_at": "2026-12-27T23:40:21.823244+00:00"
+  },
+  {
+   "event_id": "401918269",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-29T00:00Z",
+   "matchup": "Notre Dame Fighting Irish @ Pittsburgh Panthers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Pittsburgh Panthers",
+   "pick": "Pittsburgh Panthers +20.5",
+   "line": 20.5,
+   "open_line": 20.5,
+   "price": -108,
+   "open_price": -108,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5551,
+   "ev": 0.069,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.604857687846636,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.609,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918269",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261228&limit=500&groups=50",
+   "read_at": "2026-12-28T17:01:18+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-28-401918269-SPREAD-home",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Bestie, I simply cannot stay quiet. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. DraftKings is serving Pittsburgh Panthers +20.5 at -108: 51.9% implied, 49.6% with the vig removed, sweetie. The records say Pittsburgh Panthers is undervalued by about 32.1%. The receipts don't lie. My number: 55.5% to cash, EV +6.9% per unit. I never forget a record edge play: 19-28-0, -6.2u. Sizing x0.61. Don't @ me."
+  },
+  {
+   "event_id": "401913910",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-29T00:00Z",
+   "matchup": "UT Arlington Mavericks @ West Florida Argonauts",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "West Florida Argonauts",
+   "pick": "West Florida Argonauts +12.5",
+   "line": 12.5,
+   "open_line": null,
+   "price": -142,
+   "open_price": null,
+   "implied": 0.5868,
+   "fair": 0.5624,
+   "prob": 0.6137,
+   "ev": 0.0459,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.198977332788754,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.609,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-28T17:01:21+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-28-401913910-SPREAD-home",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "I woke up and chose underdogs. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Spotted at Kalshi: West Florida Argonauts +12.5 -142 (58.7% on paper, 56.2% without the juice). Records read West Florida Argonauts as undervalued by ~24.0%. I'm just the messenger. My read: 61.4% to land, +4.6% on every unit. Past record edge looks went 19-28-0, -6.2u; we size it x0.61, darling. Serve."
+  },
+  {
+   "event_id": "401918268",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-28T23:00Z",
+   "matchup": "Syracuse Orange @ Duke Blue Devils",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Syracuse Orange",
+   "pick": "Syracuse Orange +20.5",
+   "line": 20.5,
+   "open_line": 19.5,
+   "price": -110,
+   "open_price": -112,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5471,
+   "ev": 0.0444,
+   "units": 1.0,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.4553459087783274,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.45,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918268",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261228&limit=500&groups=50",
+   "read_at": "2026-12-28T17:01:18+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-28-401918268-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Okay, gather 'round, darlings. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings has Syracuse Orange +20.5 -110 (52.4% implied, 50.0% no-vig). Started at +19.5 -112. 3.0% of movement away from us since. The market is gossiping. Check the standings, sweetie: Syracuse Orange is undervalued by ~29.1%. 54.7% to hit by my count; +4.4% a unit. Delicious. Memory: fade (line moved against) plays are 9-16-0, -12.6u (sizing x0.45). Mwah."
+  },
+  {
+   "event_id": "401918839",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-29T00:30Z",
+   "matchup": "Little Rock Trojans @ Vanderbilt Commodores",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Vanderbilt Commodores",
+   "pick": "Vanderbilt Commodores -47.5",
+   "line": -47.5,
+   "open_line": -48.5,
+   "price": -108,
+   "open_price": -105,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5348,
+   "ev": 0.03,
+   "units": 1.0,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.45,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918839",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261228&limit=500&groups=50",
+   "read_at": "2026-12-28T17:01:18+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-28-401918839-SPREAD-home",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Babes, sit down for this one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. Vanderbilt Commodores -47.5 at -108 on DraftKings, darling: 51.9% implied and 49.6% once you take the makeup off. Opened -48.5 -105; the line's moved 3.0% away from us since, and I noticed. The math says 53.5%, EV +3.0%. Numbers never lie to me, babe. My diary on fade (line moved against) plays: 9-16-0, -12.6u, so it's sized x0.45. Kisses."
+  },
+  {
+   "event_id": "401921398",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-28T21:00Z",
+   "matchup": "Vermont Catamounts @ Dartmouth Big Green",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Dartmouth Big Green",
+   "pick": "Dartmouth Big Green +10.5",
+   "line": 10.5,
+   "open_line": null,
+   "price": -208,
+   "open_price": null,
+   "implied": 0.6753,
+   "fair": 0.6483,
+   "prob": 0.6832,
+   "ev": 0.0117,
+   "units": 1.0,
+   "signal": "record edge",
+   "bucket": "heavy fav (-250 to -176)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.5988539958938099,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.66,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-28T17:01:21+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-28-401921398-SPREAD-home",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: heavy fav (-250 to -176)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Sweetie, I have NOTES. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. The look at Kalshi: Dartmouth Big Green +10.5 -208. 67.5% implied, 64.8% fair. Gorgeous. Dartmouth Big Green is undervalued by roughly 12.0% by the win-loss tea. I'm seeing 68.3% to cash and +1.2% per unit. Mother is pleased. Past record edge looks went 19-28-0, -6.2u; we size it x0.66, darling. Toodles."
   }
  ],
  "brain": {
@@ -6410,12 +6697,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.31375,
-   "rec": 0.15448,
-   "dog": -0.21868,
-   "home": 0.12599,
-   "over": 0.12624,
-   "long": 0.07304
+   "move": -0.29694,
+   "rec": 0.14963,
+   "dog": -0.24712,
+   "home": 0.08478,
+   "over": 0.09687,
+   "long": 0.0731
   },
   "segments": {
    "League: NCAAB": {
@@ -6427,28 +6714,28 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 55,
+    "n": 56,
     "w": 18,
-    "l": 37,
+    "l": 38,
     "p": 0,
-    "risked": 66.0,
-    "pl": -19.477
+    "risked": 67.5,
+    "pl": -20.977
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 34,
+    "n": 35,
     "w": 11,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "risked": 38.5,
-    "pl": -6.98
+    "risked": 40.0,
+    "pl": -8.48
    },
    "Signal: fade (line moved against)": {
-    "n": 24,
+    "n": 25,
     "w": 9,
-    "l": 15,
+    "l": 16,
     "p": 0,
-    "risked": 30.5,
-    "pl": -11.118
+    "risked": 32.0,
+    "pl": -12.618
    },
    "League: NFL": {
     "n": 8,
@@ -6507,12 +6794,12 @@
     "pl": -1.823
    },
    "Signal: no strong signal": {
-    "n": 23,
+    "n": 24,
     "w": 10,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 25.5,
-    "pl": -5.197
+    "risked": 27.0,
+    "pl": -6.697
    },
    "Odds: big fav (-175 to -150)": {
     "n": 6,
@@ -6523,12 +6810,12 @@
     "pl": -2.784
    },
    "Market: TOTAL": {
-    "n": 14,
+    "n": 15,
     "w": 8,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 16.5,
-    "pl": 0.18
+    "risked": 18.0,
+    "pl": -1.32
    },
    "Market: NHL player shots": {
     "n": 13,
@@ -6555,20 +6842,20 @@
     "pl": -2.519
    },
    "Odds: heavy fav (-250 to -176)": {
-    "n": 6,
+    "n": 7,
     "w": 5,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 7.0,
-    "pl": 1.784
+    "risked": 8.5,
+    "pl": 0.284
    },
    "League: NHL": {
-    "n": 11,
+    "n": 13,
     "w": 6,
-    "l": 5,
+    "l": 7,
     "p": 0,
-    "risked": 11.5,
-    "pl": -1.616
+    "risked": 14.5,
+    "pl": -4.616
    },
    "Signal: steam (line moved our way)": {
     "n": 1,
@@ -6596,6 +6883,145 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Dear diary: Graded 2: 0-2-0, -3.00u. Trusting home teams less now (weight +0.126 -> +0.085). Cold spot: Market: ML (18-38, -21.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "New Jersey Devils ML",
+        "price": -210,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Boston Bruins 4, New Jersey Devils 1"
+       },
+       {
+        "pick": "Over 5.5",
+        "price": 106,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Dallas Stars 2, Montreal Canadiens 3"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.126,
+      "new": 0.0848,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1262,
+      "new": 0.0969,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.2187,
+      "new": -0.2471,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.3137,
+      "new": -0.2969,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1545,
+      "new": 0.1496,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: heavy fav (-250 to -176)",
+      "w": 5,
+      "l": 2,
+      "p": 0,
+      "pl": 0.28,
+      "before": 1.162,
+      "after": 1.022
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 6,
+      "l": 7,
+      "p": 0,
+      "pl": -4.62,
+      "before": 0.896,
+      "after": 0.757
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 8,
+      "l": 7,
+      "p": 0,
+      "pl": -1.32,
+      "before": 1.01,
+      "after": 0.932
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 10,
+      "l": 14,
+      "p": 0,
+      "pl": -6.7,
+      "before": 0.801,
+      "after": 0.76
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 11,
+      "l": 24,
+      "p": 0,
+      "pl": -8.48,
+      "before": 0.802,
+      "after": 0.77
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 18,
+      "l": 38,
+      "pl": -20.98
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Dear diary: Graded 3: 1-2-0, -2.31u. Trusting overs less now (weight +0.168 -> +0.126). Cold spot: Market: ML (18-37, -19.5u). Sizing it down.",
@@ -11049,7 +11475,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 95,
+  "graded": 97,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -11259,20 +11685,31 @@
      "over": 0.12624,
      "long": 0.07304
     }
+   },
+   {
+    "date": "2026-12-28",
+    "w": {
+     "move": -0.29694,
+     "rec": 0.14963,
+     "dog": -0.24712,
+     "home": 0.08478,
+     "over": 0.09687,
+     "long": 0.0731
+    }
    }
   ]
  },
- "updated": "2026-12-27T23:40:21.823244+00:00",
+ "updated": "2026-12-28T17:01:17.122722+00:00",
  "summary": {
   "wins": 20,
-  "losses": 23,
+  "losses": 25,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": -7.79,
-  "risked": 49.0,
-  "roi": -0.159,
-  "win_pct": 0.4651
+  "pending": 5,
+  "units": -10.79,
+  "risked": 52.0,
+  "roi": -0.2075,
+  "win_pct": 0.4444
  },
  "preseason": [
   {
@@ -11736,6 +12173,9 @@
   ],
   "2026-12-27": [
    "props paused: out of Odds API credits (3 left, 50 needed). No shots props tonight."
+  ],
+  "2026-12-28": [
+   "props paused: out of Odds API credits (0 left, 50 needed). No shots props tonight."
   ]
  },
  "record_start": "2026-12-19"

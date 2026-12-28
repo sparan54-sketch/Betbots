@@ -9183,8 +9183,8 @@
    "id": "ceo-2026-12-27-2-401910197-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:19:27.519229+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.901,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -9299,7 +9299,9 @@
      ]
     ]
    },
-   "reasoning": "Doors are locked. Coffee's on the way. From El Chapo's card: bet365 NJ has Charlotte Hornets +9.5 -111. Every bot ranked all 29 picks on the table with its own model after the debate: Big Boys #2, Joey #4, Monkey #4, Lil Angry #5, Chode #6, El Chapo #7, Gunnin' #15, Kok #19. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 8 back it. Pushed for it: Big Boys. On board: Joey, Chode, Monkey, El Chapo, Lil Angry. Hesitant: Gunnin'. Opposed: Kok. Votes to cut it: Chode (round 13). Never enough to knock it off in 13 rounds. Ship it."
+   "reasoning": "Doors are locked. Coffee's on the way. From El Chapo's card: bet365 NJ has Charlotte Hornets +9.5 -111. Every bot ranked all 29 picks on the table with its own model after the debate: Big Boys #2, Joey #4, Monkey #4, Lil Angry #5, Chode #6, El Chapo #7, Gunnin' #15, Kok #19. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 8 back it. Pushed for it: Big Boys. On board: Joey, Chode, Monkey, El Chapo, Lil Angry. Hesitant: Gunnin'. Opposed: Kok. Votes to cut it: Chode (round 13). Never enough to knock it off in 13 rounds. Ship it.",
+   "final": "Charlotte Hornets 129, Miami Heat 123",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401910202",
@@ -9368,8 +9370,8 @@
    "id": "ceo-2026-12-27-3-401910202-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:19:27.519229+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -9534,7 +9536,9 @@
      ]
     ]
    },
-   "reasoning": "One agenda item: the four best picks. From El Chapo's card: bet365 NJ has Atlanta Hawks +5.5 -110. Every bot ranked all 29 picks on the table with its own model after the debate: Chode #3, Big Boys #3, El Chapo #4, Joey #6, Monkey #6, Gunnin' #16, Kok #21, Lil Angry #25. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 8 back it. Pushed for it: Chode, Big Boys. On board: Joey, Monkey, El Chapo. Hesitant: Gunnin', Lil Angry. Opposed: Kok. Votes to cut it: Lil Angry (rounds 4, 5, 6, 7, 8, 9, 10, 11, 12, 13); Gunnin' (rounds 12, 13); Joey (round 13). Never enough to knock it off in 13 rounds. The board has spoken."
+   "reasoning": "One agenda item: the four best picks. From El Chapo's card: bet365 NJ has Atlanta Hawks +5.5 -110. Every bot ranked all 29 picks on the table with its own model after the debate: Chode #3, Big Boys #3, El Chapo #4, Joey #6, Monkey #6, Gunnin' #16, Kok #21, Lil Angry #25. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 8 back it. Pushed for it: Chode, Big Boys. On board: Joey, Monkey, El Chapo. Hesitant: Gunnin', Lil Angry. Opposed: Kok. Votes to cut it: Lil Angry (rounds 4, 5, 6, 7, 8, 9, 10, 11, 12, 13); Gunnin' (rounds 12, 13); Joey (round 13). Never enough to knock it off in 13 rounds. The board has spoken.",
+   "final": "Atlanta Hawks 96, San Antonio Spurs 132",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401910201",
@@ -9603,8 +9607,8 @@
    "id": "ceo-2026-12-27-4-401910201-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:19:27.519229+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -9745,7 +9749,875 @@
      ]
     ]
    },
-   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Portland Trail Blazers +3.5 -112. Every bot ranked all 29 picks on the table with its own model after the debate: Joey #5, Big Boys #5, Chode #7, Monkey #7, El Chapo #8, Kok #17, Lil Angry #17, Gunnin' #19. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 8 back it. On board: Joey, Chode, Big Boys, Monkey, El Chapo. Hesitant: Gunnin', Lil Angry. Opposed: Kok. Votes to cut it: Gunnin' (rounds 9, 10, 11, 12, 13); Chode (round 13); Big Boys (round 13). Never enough to knock it off in 13 rounds. Great alignment today."
+   "reasoning": "Sit down. Phones on the table. From El Chapo's card: bet365 NJ has Portland Trail Blazers +3.5 -112. Every bot ranked all 29 picks on the table with its own model after the debate: Joey #5, Big Boys #5, Chode #7, Monkey #7, El Chapo #8, Kok #17, Lil Angry #17, Gunnin' #19. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 8 back it. On board: Joey, Chode, Big Boys, Monkey, El Chapo. Hesitant: Gunnin', Lil Angry. Opposed: Kok. Votes to cut it: Gunnin' (rounds 9, 10, 11, 12, 13); Chode (round 13); Big Boys (round 13). Never enough to knock it off in 13 rounds. Great alignment today.",
+   "final": "Portland Trail Blazers 97, Detroit Pistons 104",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
+  },
+  {
+   "event_id": "401911388",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-28T22:00Z",
+   "matchup": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Charleston Southern Buccaneers",
+   "pick": "Charleston Southern Buccaneers +12.5",
+   "line": 12.5,
+   "open_line": 16.5,
+   "price": -120,
+   "open_price": -110,
+   "implied": 0.5455,
+   "fair": 0.5217,
+   "prob": 0.5935,
+   "ev": 0.0882,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.2,
+    "rec": 0.3954272105194107,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.5
+   },
+   "forced": false,
+   "seg_mult": 0.561,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-28T17:01:20+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)",
+    "theScore Bet NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 50,
+    "money": 40,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-28T17:01:20+00:00",
+    "other": {
+     "tickets": 50,
+     "money": 60
+    }
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-28-1-401911388-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:43.381637+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 2.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 13,
+    "votes": {
+     "joey": 1,
+     "kok": 32,
+     "chode": 1,
+     "gunnin": 4,
+     "bigboys": 1,
+     "monkey": 1,
+     "cartel": 2,
+     "angry": 1
+    },
+    "backers": [
+     "cartel",
+     "angry"
+    ],
+    "pool": 32,
+    "total": 43,
+    "agree": 7,
+    "seats": 8,
+    "table_kelly": 0.0664,
+    "debate": {
+     "joey": {
+      "rank": 1,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.6078,
+      "ev": 0.1143,
+      "opening": 0.5811,
+      "backs": true,
+      "why": "opened at 58.1%, came up to 60.8% after hearing the table vs the market's 54.5%, EV +11.4%; likes the records; his steam (line moved our way) bets are 16-26, -9.4u"
+     },
+     "kok": {
+      "rank": 32,
+      "of": 32,
+      "stance": "opposed",
+      "prob": 0.4145,
+      "ev": -0.2401,
+      "opening": 0.4394,
+      "backs": false,
+      "why": "opened at 43.9%, came down to 41.4% after hearing the table vs the market's 54.5%, EV -24.0%; marks it down for the line movement; not his kind of bet; his NCAAB bets are 0-3, -6.0u"
+     },
+     "chode": {
+      "rank": 1,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.6107,
+      "ev": 0.1196,
+      "opening": 0.5837,
+      "backs": true,
+      "why": "opened at 58.4%, came up to 61.1% after hearing the table vs the market's 54.5%, EV +12.0%; likes the line movement; his SPREAD bets are 12-26, -23.5u"
+     },
+     "gunnin": {
+      "rank": 4,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.555,
+      "ev": 0.0174,
+      "opening": 0.5493,
+      "backs": true,
+      "why": "opened at 54.9%, came up to 55.5% after hearing the table vs the market's 54.5%, EV +1.7%; likes the line movement; his NCAAB bets are 5-22, +17.7u"
+     },
+     "bigboys": {
+      "rank": 1,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.5878,
+      "ev": 0.0776,
+      "opening": 0.5887,
+      "backs": true,
+      "why": "opened at 58.9%, came down to 58.8% after hearing the table vs the market's 54.5%, EV +7.8%; likes home court/ice; his SPREAD bets are 14-5, +11.3u"
+     },
+     "monkey": {
+      "rank": 1,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.5834,
+      "ev": 0.0695,
+      "opening": 0.5761,
+      "backs": true,
+      "why": "opened at 57.6%, came up to 58.3% after hearing the table vs the market's 54.5%, EV +7.0%; likes home court/ice"
+     },
+     "cartel": {
+      "rank": 2,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.5914,
+      "ev": 0.0843,
+      "opening": 0.5935,
+      "backs": true,
+      "why": "opened at 59.4%, came down to 59.1% after hearing the table vs the market's 54.5%, EV +8.4%; likes the line movement; his fav (-149 to -101) bets are 10-11, -6.0u; it's his own pick"
+     },
+     "angry": {
+      "rank": 1,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.6545,
+      "ev": 0.2,
+      "opening": 0.6418,
+      "backs": true,
+      "why": "opened at 64.2%, came up to 65.5% after hearing the table vs the market's 54.5%, EV +20.0%; marks it down for home court/ice; right in his wheelhouse; it's his own pick"
+     }
+    },
+    "cut_votes": {
+     "kok": 13
+    },
+    "cut_log": [
+     [
+      1,
+      "kok"
+     ],
+     [
+      2,
+      "kok"
+     ],
+     [
+      3,
+      "kok"
+     ],
+     [
+      4,
+      "kok"
+     ],
+     [
+      5,
+      "kok"
+     ],
+     [
+      6,
+      "kok"
+     ],
+     [
+      7,
+      "kok"
+     ],
+     [
+      8,
+      "kok"
+     ],
+     [
+      9,
+      "kok"
+     ],
+     [
+      10,
+      "kok"
+     ],
+     [
+      11,
+      "kok"
+     ],
+     [
+      12,
+      "kok"
+     ],
+     [
+      13,
+      "kok"
+     ]
+    ]
+   },
+   "reasoning": "Okay, team. Let's align. From El Chapo and Lil Angry's card: bet365 NJ has Charleston Southern Buccaneers +12.5 -120. Every bot ranked all 32 picks on the table with its own model after the debate: Joey #1, Chode #1, Big Boys #1, Monkey #1, Lil Angry #1, El Chapo #2, Gunnin' #4, Kok #32. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 7 of 8 back it. Pushed for it: Joey, Chode, Big Boys, Monkey, El Chapo, Lil Angry. On board: Gunnin'. Opposed: Kok. Votes to cut it: Kok (rounds 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13). Never enough to knock it off in 13 rounds. Ship it."
+  },
+  {
+   "event_id": "401909749",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-29T02:00Z",
+   "matchup": "Incarnate Word Cardinals @ Arizona Wildcats",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Incarnate Word Cardinals",
+   "pick": "Incarnate Word Cardinals +36.5",
+   "line": 36.5,
+   "open_line": 38.5,
+   "price": -110,
+   "open_price": -104,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5648,
+   "ev": 0.0782,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.6,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.85
+   },
+   "forced": false,
+   "seg_mult": 0.561,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/ncaab/odds",
+   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
+   "read_at": "2026-12-28T17:01:20+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 51,
+    "money": 34,
+    "source_url": "https://www.actionnetwork.com/ncaab/odds",
+    "read_at": "2026-12-28T17:01:20+00:00",
+    "other": {
+     "tickets": 49,
+     "money": 66
+    }
+   },
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-28-2-401909749-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:43.381637+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 13,
+    "votes": {
+     "joey": 8,
+     "kok": 29,
+     "chode": 9,
+     "gunnin": 8,
+     "bigboys": 2,
+     "monkey": 4,
+     "cartel": 4,
+     "angry": 2
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 32,
+    "total": 66,
+    "agree": 6,
+    "seats": 8,
+    "table_kelly": 0.0358,
+    "debate": {
+     "joey": {
+      "rank": 8,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5492,
+      "ev": 0.0484,
+      "opening": 0.5243,
+      "backs": true,
+      "why": "opened at 52.4%, came up to 54.9% after hearing the table vs the market's 52.4%, EV +4.8%; likes the line movement; his steam (line moved our way) bets are 16-26, -9.4u"
+     },
+     "kok": {
+      "rank": 29,
+      "of": 32,
+      "stance": "opposed",
+      "prob": 0.4142,
+      "ev": -0.2092,
+      "opening": 0.4294,
+      "backs": false,
+      "why": "opened at 42.9%, came down to 41.4% after hearing the table vs the market's 52.4%, EV -20.9%; marks it down for the line movement; not his kind of bet; his NCAAB bets are 0-3, -6.0u"
+     },
+     "chode": {
+      "rank": 9,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5446,
+      "ev": 0.0398,
+      "opening": 0.5052,
+      "backs": true,
+      "why": "opened at 50.5%, came up to 54.5% after hearing the table vs the market's 52.4%, EV +4.0%; marks it down for the sharp money; his SPREAD bets are 12-26, -23.5u; talked around by Lil Angry"
+     },
+     "gunnin": {
+      "rank": 8,
+      "of": 32,
+      "stance": "hesitant",
+      "prob": 0.5212,
+      "ev": -0.005,
+      "opening": 0.5141,
+      "backs": false,
+      "why": "opened at 51.4%, came up to 52.1% after hearing the table vs the market's 52.4%, EV -0.5%; likes the line movement; his NCAAB bets are 5-22, +17.7u"
+     },
+     "bigboys": {
+      "rank": 2,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.5544,
+      "ev": 0.0585,
+      "opening": 0.5606,
+      "backs": true,
+      "why": "opened at 56.1%, came down to 55.4% after hearing the table vs the market's 52.4%, EV +5.9%; likes home court/ice; his SPREAD bets are 14-5, +11.3u"
+     },
+     "monkey": {
+      "rank": 4,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.558,
+      "ev": 0.0652,
+      "opening": 0.5573,
+      "backs": true,
+      "why": "opened at 55.7%, came up to 55.8% after hearing the table vs the market's 52.4%, EV +6.5%; likes home court/ice"
+     },
+     "cartel": {
+      "rank": 4,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5642,
+      "ev": 0.077,
+      "opening": 0.5648,
+      "backs": true,
+      "why": "opened at 56.5%, came down to 56.4% after hearing the table vs the market's 52.4%, EV +7.7%; likes the line movement; his fav (-149 to -101) bets are 10-11, -6.0u; it's his own pick"
+     },
+     "angry": {
+      "rank": 2,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.6211,
+      "ev": 0.1857,
+      "opening": 0.6118,
+      "backs": true,
+      "why": "opened at 61.2%, came up to 62.1% after hearing the table vs the market's 52.4%, EV +18.6%; marks it down for home court/ice; right in his wheelhouse"
+     }
+    },
+    "cut_votes": {
+     "kok": 1,
+     "chode": 2
+    },
+    "cut_log": [
+     [
+      12,
+      "chode"
+     ],
+     [
+      13,
+      "kok"
+     ],
+     [
+      13,
+      "chode"
+     ]
+    ]
+   },
+   "reasoning": "Quick sync, then we ship. From El Chapo's card: bet365 NJ has Incarnate Word Cardinals +36.5 -110. Every bot ranked all 32 picks on the table with its own model after the debate: Big Boys #2, Lil Angry #2, Monkey #4, El Chapo #4, Joey #8, Gunnin' #8, Chode #9, Kok #29. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 8 back it. Pushed for it: Big Boys, Lil Angry. On board: Joey, Chode, Monkey, El Chapo. Hesitant: Gunnin'. Opposed: Kok. Votes to cut it: Chode (rounds 12, 13); Kok (round 13). Never enough to knock it off in 13 rounds. Minutes are filed."
+  },
+  {
+   "event_id": "401910210",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T03:30Z",
+   "matchup": "Minnesota Timberwolves @ Denver Nuggets",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Minnesota Timberwolves",
+   "pick": "Minnesota Timberwolves +5.5",
+   "line": 5.5,
+   "open_line": 5.5,
+   "price": -111,
+   "open_price": -110,
+   "implied": 0.5261,
+   "fair": 0.5022,
+   "prob": 0.5648,
+   "ev": 0.0737,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.043297540699689385,
+    "rec": 0.5876238561596678,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.4,
+    "rest": 0.0,
+    "proj": 0.5417
+   },
+   "forced": false,
+   "seg_mult": 1.588,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "public": {
+    "tickets": 30,
+    "money": 38,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 70,
+     "money": 62
+    }
+   },
+   "projection": {
+    "home": 112.9,
+    "away": 113.9,
+    "z": 0.542,
+    "cover": 6.5,
+    "cover_prob": 0.706,
+    "lock_edge": 0.2038
+   },
+   "b2b": {
+    "tired": [
+     "Denver Nuggets",
+     "Minnesota Timberwolves"
+    ],
+    "rest": 0.0
+   },
+   "segments": [
+    "Play: The Lock",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: back-to-back game"
+   ],
+   "id": "ceo-2026-12-28-3-401910210-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:43.381637+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 13,
+    "votes": {
+     "joey": 4,
+     "kok": 22,
+     "chode": 7,
+     "gunnin": 14,
+     "bigboys": 5,
+     "monkey": 3,
+     "cartel": 6,
+     "angry": 21
+    },
+    "backers": [
+     "monkey"
+    ],
+    "pool": 32,
+    "total": 82,
+    "agree": 5,
+    "seats": 8,
+    "table_kelly": 0.0209,
+    "debate": {
+     "joey": {
+      "rank": 4,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5643,
+      "ev": 0.0728,
+      "opening": 0.5563,
+      "backs": true,
+      "why": "opened at 55.6%, came up to 56.4% after hearing the table vs the market's 52.6%, EV +7.3%; likes the records; his NBA bets are 6-8, -5.3u"
+     },
+     "kok": {
+      "rank": 22,
+      "of": 32,
+      "stance": "hesitant",
+      "prob": 0.4781,
+      "ev": -0.0913,
+      "opening": 0.4798,
+      "backs": false,
+      "why": "opened at 48.0%, came down to 47.8% after hearing the table vs the market's 52.6%, EV -9.1%; likes the records; not his kind of bet; his record edge bets are 19-28, -6.2u"
+     },
+     "chode": {
+      "rank": 7,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.557,
+      "ev": 0.0587,
+      "opening": 0.5466,
+      "backs": true,
+      "why": "opened at 54.7%, came up to 55.7% after hearing the table vs the market's 52.6%, EV +5.9%; likes the sharp money; his SPREAD bets are 12-26, -23.5u"
+     },
+     "gunnin": {
+      "rank": 14,
+      "of": 32,
+      "stance": "hesitant",
+      "prob": 0.5142,
+      "ev": -0.0225,
+      "opening": 0.5108,
+      "backs": false,
+      "why": "opened at 51.1%, came up to 51.4% after hearing the table vs the market's 52.6%, EV -2.2%; likes the records; his record edge bets are 0-4, -6.0u"
+     },
+     "bigboys": {
+      "rank": 5,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5501,
+      "ev": 0.0457,
+      "opening": 0.5557,
+      "backs": true,
+      "why": "opened at 55.6%, came down to 55.0% after hearing the table vs the market's 52.6%, EV +4.6%; likes home court/ice; his SPREAD bets are 14-5, +11.3u"
+     },
+     "monkey": {
+      "rank": 3,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.5639,
+      "ev": 0.0719,
+      "opening": 0.5648,
+      "backs": true,
+      "why": "opened at 56.5%, came down to 56.4% after hearing the table vs the market's 52.6%, EV +7.2%; likes home court/ice; his fav (-149 to -101) bets are 23-16, +7.6u; it's his own pick"
+     },
+     "cartel": {
+      "rank": 6,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5644,
+      "ev": 0.0728,
+      "opening": 0.5712,
+      "backs": true,
+      "why": "opened at 57.1%, came down to 56.4% after hearing the table vs the market's 52.6%, EV +7.3%; likes home court/ice; right in his wheelhouse; his NBA bets are 5-9, -6.9u"
+     },
+     "angry": {
+      "rank": 21,
+      "of": 32,
+      "stance": "hesitant",
+      "prob": 0.4957,
+      "ev": -0.0578,
+      "opening": 0.4877,
+      "backs": false,
+      "why": "opened at 48.8%, came up to 49.6% after hearing the table vs the market's 52.6%, EV -5.8%; marks it down for home court/ice; not his kind of bet; his fav (-149 to -101) bets are 4-2, +1.3u"
+     }
+    },
+    "cut_votes": {
+     "chode": 1,
+     "gunnin": 2,
+     "bigboys": 1,
+     "cartel": 2,
+     "angry": 4
+    },
+    "cut_log": [
+     [
+      10,
+      "angry"
+     ],
+     [
+      11,
+      "angry"
+     ],
+     [
+      12,
+      "gunnin"
+     ],
+     [
+      12,
+      "cartel"
+     ],
+     [
+      12,
+      "angry"
+     ],
+     [
+      13,
+      "chode"
+     ],
+     [
+      13,
+      "gunnin"
+     ],
+     [
+      13,
+      "bigboys"
+     ],
+     [
+      13,
+      "cartel"
+     ],
+     [
+      13,
+      "angry"
+     ]
+    ]
+   },
+   "reasoning": "Whiteboard's clean. Let's fill it. From Monkey's card: bet365 NJ has Minnesota Timberwolves +5.5 -111. Every bot ranked all 32 picks on the table with its own model after the debate: Monkey #3, Joey #4, Big Boys #5, El Chapo #6, Chode #7, Gunnin' #14, Lil Angry #21, Kok #22. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 8 back it. Pushed for it: Monkey. On board: Joey, Chode, Big Boys, El Chapo. Hesitant: Kok, Gunnin', Lil Angry. Votes to cut it: Lil Angry (rounds 10, 11, 12, 13); Gunnin' (rounds 12, 13); El Chapo (rounds 12, 13); Chode (round 13); Big Boys (round 13). Never enough to knock it off in 13 rounds. Let's execute."
+  },
+  {
+   "event_id": "401910207",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T00:30Z",
+   "matchup": "New Orleans Pelicans @ Toronto Raptors",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "New Orleans Pelicans",
+   "pick": "New Orleans Pelicans +4.5",
+   "line": 4.5,
+   "open_line": 5.5,
+   "price": -120,
+   "open_price": -103,
+   "implied": 0.5455,
+   "fair": 0.5217,
+   "prob": 0.5847,
+   "ev": 0.0719,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.56,
+    "rec": -0.07734398048388125,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.15
+   },
+   "forced": false,
+   "seg_mult": 0.53,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "love": "NBA",
+   "public": {
+    "tickets": 45,
+    "money": 42,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 55,
+     "money": 58
+    }
+   },
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "id": "ceo-2026-12-28-4-401910207-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:43.381637+00:00",
+   "result": null,
+   "pl": 0.0,
+   "units": 1.0,
+   "ceo": {
+    "format": "debate",
+    "rounds": 13,
+    "votes": {
+     "joey": 13,
+     "kok": 28,
+     "chode": 4,
+     "gunnin": 10,
+     "bigboys": 3,
+     "monkey": 6,
+     "cartel": 1,
+     "angry": 13
+    },
+    "backers": [
+     "cartel"
+    ],
+    "pool": 32,
+    "total": 78,
+    "agree": 5,
+    "seats": 8,
+    "table_kelly": 0.0115,
+    "debate": {
+     "joey": {
+      "rank": 13,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5543,
+      "ev": 0.0162,
+      "opening": 0.5376,
+      "backs": true,
+      "why": "opened at 53.8%, came up to 55.4% after hearing the table vs the market's 54.5%, EV +1.6%; likes the line movement; his steam (line moved our way) bets are 16-26, -9.4u; talked around by Big Boys"
+     },
+     "kok": {
+      "rank": 28,
+      "of": 32,
+      "stance": "opposed",
+      "prob": 0.446,
+      "ev": -0.1823,
+      "opening": 0.4501,
+      "backs": false,
+      "why": "opened at 45.0%, came down to 44.6% after hearing the table vs the market's 54.5%, EV -18.2%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 12-14, -4.2u"
+     },
+     "chode": {
+      "rank": 4,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5877,
+      "ev": 0.0774,
+      "opening": 0.5745,
+      "backs": true,
+      "why": "opened at 57.5%, came up to 58.8% after hearing the table vs the market's 54.5%, EV +7.7%; likes the line movement; his SPREAD bets are 12-26, -23.5u"
+     },
+     "gunnin": {
+      "rank": 10,
+      "of": 32,
+      "stance": "hesitant",
+      "prob": 0.5404,
+      "ev": -0.0092,
+      "opening": 0.5343,
+      "backs": false,
+      "why": "opened at 53.4%, came up to 54.0% after hearing the table vs the market's 54.5%, EV -0.9%; likes the line movement; his SPREAD bets are 4-11, +9.2u"
+     },
+     "bigboys": {
+      "rank": 3,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.5703,
+      "ev": 0.0455,
+      "opening": 0.5811,
+      "backs": true,
+      "why": "opened at 58.1%, came down to 57.0% after hearing the table vs the market's 54.5%, EV +4.5%; likes home court/ice; his SPREAD bets are 14-5, +11.3u"
+     },
+     "monkey": {
+      "rank": 6,
+      "of": 32,
+      "stance": "on board",
+      "prob": 0.5761,
+      "ev": 0.0562,
+      "opening": 0.5791,
+      "backs": true,
+      "why": "opened at 57.9%, came down to 57.6% after hearing the table vs the market's 54.5%, EV +5.6%; likes home court/ice; his fav (-149 to -101) bets are 23-16, +7.6u"
+     },
+     "cartel": {
+      "rank": 1,
+      "of": 32,
+      "stance": "pushed for it",
+      "prob": 0.6001,
+      "ev": 0.1002,
+      "opening": 0.6022,
+      "backs": true,
+      "why": "opened at 60.2%, came down to 60.0% after hearing the table vs the market's 54.5%, EV +10.0%; likes the line movement; right in his wheelhouse; his NBA bets are 5-9, -6.9u; it's his own pick"
+     },
+     "angry": {
+      "rank": 13,
+      "of": 32,
+      "stance": "hesitant",
+      "prob": 0.5305,
+      "ev": -0.0274,
+      "opening": 0.5186,
+      "backs": false,
+      "why": "opened at 51.9%, came up to 53.0% after hearing the table vs the market's 54.5%, EV -2.7%; marks it down for home court/ice; not his kind of bet"
+     }
+    },
+    "cut_votes": {
+     "joey": 1,
+     "monkey": 1
+    },
+    "cut_log": [
+     [
+      13,
+      "joey"
+     ],
+     [
+      13,
+      "monkey"
+     ]
+    ]
+   },
+   "reasoning": "Let's not waste the room. From El Chapo's card: bet365 NJ has New Orleans Pelicans +4.5 -120. Every bot ranked all 32 picks on the table with its own model after the debate: El Chapo #1, Big Boys #3, Chode #4, Monkey #6, Gunnin' #10, Joey #13, Lil Angry #13, Kok #28. Then 13 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 5 of 8 back it. Pushed for it: Big Boys, El Chapo. On board: Joey, Chode, Monkey. Hesitant: Gunnin', Lil Angry. Opposed: Kok. Votes to cut it: Joey (round 13); Monkey (round 13). Never enough to knock it off in 13 rounds. Last four standing."
   }
  ],
  "brain": {
@@ -9758,12 +10630,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.11967,
-   "rec": 0.0032,
-   "dog": -0.0574,
-   "home": -0.08381,
-   "over": -0.00624,
-   "long": 0.05936
+   "move": -0.12758,
+   "rec": 0.00094,
+   "dog": -0.05719,
+   "home": -0.04986,
+   "over": -0.00621,
+   "long": 0.05915
   },
   "segments": {
    "Market: NHL player shots": {
@@ -9799,20 +10671,20 @@
     "pl": 24.915
    },
    "Market: SPREAD": {
-    "n": 23,
-    "w": 12,
-    "l": 11,
+    "n": 26,
+    "w": 13,
+    "l": 13,
     "p": 0,
-    "risked": 26.0,
-    "pl": -1.633
+    "risked": 29.0,
+    "pl": -2.732
    },
    "Odds: fav (-149 to -101)": {
-    "n": 24,
-    "w": 12,
-    "l": 12,
+    "n": 27,
+    "w": 13,
+    "l": 14,
     "p": 0,
-    "risked": 27.0,
-    "pl": -2.241
+    "risked": 30.0,
+    "pl": -3.34
    },
    "Signal: steam (line moved our way)": {
     "n": 10,
@@ -9919,12 +10791,12 @@
     "pl": 0.493
    },
    "League: NBA": {
-    "n": 7,
-    "w": 3,
-    "l": 4,
+    "n": 10,
+    "w": 4,
+    "l": 6,
     "p": 0,
-    "risked": 7.0,
-    "pl": -1.235
+    "risked": 10.0,
+    "pl": -2.334
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -10063,15 +10935,139 @@
     "pl": 0.662
    },
    "Signal: no strong signal": {
-    "n": 2,
-    "w": 1,
-    "l": 1,
+    "n": 5,
+    "w": 2,
+    "l": 3,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.13
+    "risked": 5.0,
+    "pl": -1.229
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Board minutes: Graded 3: 1-2-0, -1.10u. Trusting home teams more now (weight -0.084 -> -0.050). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.1,
+      "picks": [
+       {
+        "pick": "Charlotte Hornets +9.5",
+        "price": -111,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.9,
+        "final": "Charlotte Hornets 129, Miami Heat 123"
+       },
+       {
+        "pick": "Atlanta Hawks +5.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Atlanta Hawks 96, San Antonio Spurs 132"
+       },
+       {
+        "pick": "Portland Trail Blazers +3.5",
+        "price": -112,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Portland Trail Blazers 97, Detroit Pistons 104"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0838,
+      "new": -0.0499,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.1197,
+      "new": -0.1276,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0032,
+      "new": 0.0009,
+      "n": 3,
+      "w": 1,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.23,
+      "before": 0.985,
+      "after": 0.891
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 4,
+      "l": 6,
+      "p": 0,
+      "pl": -2.33,
+      "before": 0.901,
+      "after": 0.844
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 13,
+      "l": 13,
+      "p": 0,
+      "pl": -2.73,
+      "before": 0.934,
+      "after": 0.899
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 13,
+      "l": 14,
+      "p": 0,
+      "pl": -3.34,
+      "before": 0.912,
+      "after": 0.881
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Board minutes: Graded 1: 1-0-0, +1.59u. Trusting line movement more now (weight -0.181 -> -0.120). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -13351,7 +14347,7 @@
     ]
    }
   ],
-  "graded": 48,
+  "graded": 51,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -13494,6 +14490,17 @@
      "home": -0.08381,
      "over": -0.00624,
      "long": 0.05936
+    }
+   },
+   {
+    "date": "2026-12-28",
+    "w": {
+     "move": -0.12758,
+     "rec": 0.00094,
+     "dog": -0.05719,
+     "home": -0.04986,
+     "over": -0.00621,
+     "long": 0.05915
     }
    }
   ]
@@ -26198,19 +27205,1963 @@
      "cut_votes": 7
     }
    ]
+  },
+  "2026-12-28": {
+   "format": "debate",
+   "rounds": 13,
+   "pool": 32,
+   "voters": [
+    "joey",
+    "kok",
+    "chode",
+    "gunnin",
+    "bigboys",
+    "monkey",
+    "cartel",
+    "angry"
+   ],
+   "favorites": {
+    "joey": "Pittsburgh Panthers +20.5",
+    "kok": "Duke Blue Devils ML",
+    "chode": "Army Black Knights -5.5",
+    "gunnin": "Cleveland Cavaliers ML",
+    "bigboys": "Army Black Knights -5.5",
+    "monkey": "Nashville Predators +1.5",
+    "cartel": "New Orleans Pelicans +4.5",
+    "angry": "Charleston Southern Buccaneers +12.5"
+   },
+   "cuts": [
+    {
+     "round": 1,
+     "left": 29,
+     "out": [
+      {
+       "pick": "Dartmouth Big Green +10.5",
+       "price": -208,
+       "backers": [
+        "kok"
+       ],
+       "votes": 6,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel",
+        "angry"
+       ]
+      },
+      {
+       "pick": "Vanderbilt Commodores -47.5",
+       "price": -108,
+       "backers": [
+        "kok"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 2,
+     "left": 27,
+     "out": [
+      {
+       "pick": "West Florida Argonauts +12.5",
+       "price": -142,
+       "backers": [
+        "kok"
+       ],
+       "votes": 6,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel",
+        "angry"
+       ]
+      },
+      {
+       "pick": "Pittsburgh Panthers +20.5",
+       "price": -108,
+       "backers": [
+        "kok"
+       ],
+       "votes": 5,
+       "by": [
+        "chode",
+        "bigboys",
+        "monkey",
+        "cartel",
+        "angry"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 3,
+     "left": 25,
+     "out": [
+      {
+       "pick": "Tampa Bay Lightning +1.5",
+       "price": -134,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "cartel",
+        "angry"
+       ]
+      },
+      {
+       "pick": "Notre Dame Fighting Irish -20.5",
+       "price": -107,
+       "backers": [
+        "chode"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 4,
+     "left": 23,
+     "out": [
+      {
+       "pick": "Arizona Wildcats -10.5",
+       "price": -104,
+       "backers": [
+        "chode"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "bigboys",
+        "monkey"
+       ]
+      },
+      {
+       "pick": "Nashville Predators +1.5",
+       "price": -172,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 2,
+       "by": [
+        "gunnin",
+        "angry"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 5,
+     "left": 21,
+     "out": [
+      {
+       "pick": "Campbell Fighting Camels +18.5",
+       "price": -110,
+       "backers": [
+        "joey"
+       ],
+       "votes": 4,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys",
+        "angry"
+       ]
+      },
+      {
+       "pick": "Cornell Big Red +15.5",
+       "price": -111,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "chode",
+        "gunnin",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 6,
+     "left": 19,
+     "out": [
+      {
+       "pick": "New York Giants +6.5",
+       "price": 102,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 3,
+       "by": [
+        "chode",
+        "gunnin",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Duke Blue Devils ML",
+       "price": 310,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "bigboys",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 7,
+     "left": 17,
+     "out": [
+      {
+       "pick": "San Jose Sharks ML",
+       "price": 120,
+       "backers": [
+        "angry"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "gunnin",
+        "bigboys"
+       ]
+      },
+      {
+       "pick": "Derik Queen Over 5.5 rebounds",
+       "price": -117,
+       "backers": [
+        "angry"
+       ],
+       "votes": 3,
+       "by": [
+        "gunnin",
+        "monkey",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 8,
+     "left": 15,
+     "out": [
+      {
+       "pick": "Will Richard Over 2.5 rebounds",
+       "price": -101,
+       "backers": [
+        "angry"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Over 50.5",
+       "price": -108,
+       "backers": [
+        "chode"
+       ],
+       "votes": 2,
+       "by": [
+        "monkey",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 9,
+     "left": 13,
+     "out": [
+      {
+       "pick": "Nikola Jokic Over 29.5 points",
+       "price": 203,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "monkey",
+        "cartel",
+        "angry"
+       ]
+      },
+      {
+       "pick": "Jarrett Allen Over 14.5 points",
+       "price": 231,
+       "backers": [
+        "joey"
+       ],
+       "votes": 3,
+       "by": [
+        "bigboys",
+        "monkey",
+        "cartel"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 10,
+     "left": 11,
+     "out": [
+      {
+       "pick": "Syracuse Orange +20.5",
+       "price": -110,
+       "backers": [
+        "kok"
+       ],
+       "votes": 5,
+       "by": [
+        "chode",
+        "bigboys",
+        "monkey",
+        "cartel",
+        "angry"
+       ]
+      },
+      {
+       "pick": "Cleveland Cavaliers ML",
+       "price": 320,
+       "backers": [
+        "gunnin"
+       ],
+       "votes": 3,
+       "by": [
+        "joey",
+        "bigboys",
+        "monkey"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 11,
+     "left": 9,
+     "out": [
+      {
+       "pick": "Golden State Warriors +7.5",
+       "price": 115,
+       "backers": [
+        "joey"
+       ],
+       "votes": 5,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Golden State Warriors +9.5",
+       "price": -113,
+       "backers": [
+        "monkey"
+       ],
+       "votes": 3,
+       "by": [
+        "chode",
+        "gunnin",
+        "bigboys"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 12,
+     "left": 7,
+     "out": [
+      {
+       "pick": "Mississippi Valley State Delta Devils +37.5",
+       "price": -110,
+       "backers": [
+        "angry"
+       ],
+       "votes": 5,
+       "by": [
+        "joey",
+        "chode",
+        "gunnin",
+        "bigboys",
+        "cartel"
+       ]
+      },
+      {
+       "pick": "Army Black Knights -5.5",
+       "price": -115,
+       "backers": [
+        "cartel"
+       ],
+       "votes": 4,
+       "by": [
+        "joey",
+        "kok",
+        "monkey",
+        "angry"
+       ]
+      }
+     ]
+    },
+    {
+     "round": 13,
+     "left": 5,
+     "out": [
+      {
+       "pick": "Gardner-Webb Runnin' Bulldogs +30.5",
+       "price": -110,
+       "backers": [
+        "cartel"
+       ],
+       "votes": 6,
+       "by": [
+        "joey",
+        "gunnin",
+        "bigboys",
+        "monkey",
+        "cartel",
+        "angry"
+       ]
+      }
+     ]
+    }
+   ],
+   "chairman": [
+    {
+     "pick": "Charleston Southern Buccaneers ML",
+     "price": 575,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 15.1%; a +575 needs 17.0% to stay"
+    },
+    {
+     "pick": "Campbell Fighting Camels ML",
+     "price": 1200,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 7.6%; a +1200 needs 8.8% to stay"
+    },
+    {
+     "pick": "Washington State Cougars ML",
+     "price": 1450,
+     "backers": [
+      "gunnin"
+     ],
+     "why": "the table has it at 6.2%; a +1450 needs 7.4% to stay"
+    }
+   ],
+   "changed": [
+    {
+     "bot": "joey",
+     "pick": "Dartmouth Big Green +10.5",
+     "from": 0.6888,
+     "to": 0.6661,
+     "now": "dropped it",
+     "by": "bigboys",
+     "how": "convinced"
+    },
+    {
+     "bot": "joey",
+     "pick": "Nashville Predators +1.5",
+     "from": 0.6264,
+     "to": 0.6419,
+     "now": "backs it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "joey",
+     "pick": "New York Giants +6.5",
+     "from": 0.4927,
+     "to": 0.496,
+     "now": "backs it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "joey",
+     "pick": "New Orleans Pelicans +4.5",
+     "from": 0.5376,
+     "to": 0.5543,
+     "now": "backs it",
+     "by": "bigboys",
+     "how": "convinced"
+    },
+    {
+     "bot": "joey",
+     "pick": "Army Black Knights -5.5",
+     "from": 0.5227,
+     "to": 0.5421,
+     "now": "backs it",
+     "by": "bigboys",
+     "how": "convinced"
+    },
+    {
+     "bot": "kok",
+     "pick": "Campbell Fighting Camels +18.5",
+     "from": 0.5225,
+     "to": 0.5307,
+     "now": "backs it",
+     "by": "chode",
+     "how": "spite"
+    },
+    {
+     "bot": "kok",
+     "pick": "New York Giants +6.5",
+     "from": 0.4946,
+     "to": 0.5025,
+     "now": "backs it",
+     "by": "chode",
+     "how": "spite"
+    },
+    {
+     "bot": "chode",
+     "pick": "Nikola Jokic Over 29.5 points",
+     "from": 0.3331,
+     "to": 0.3249,
+     "now": "dropped it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Jarrett Allen Over 14.5 points",
+     "from": 0.3054,
+     "to": 0.2983,
+     "now": "dropped it",
+     "by": "monkey",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Incarnate Word Cardinals +36.5",
+     "from": 0.5052,
+     "to": 0.5446,
+     "now": "backs it",
+     "by": "angry",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Derik Queen Over 5.5 rebounds",
+     "from": 0.5287,
+     "to": 0.5403,
+     "now": "backs it",
+     "by": "angry",
+     "how": "convinced"
+    },
+    {
+     "bot": "chode",
+     "pick": "Will Richard Over 2.5 rebounds",
+     "from": 0.4945,
+     "to": 0.5035,
+     "now": "backs it",
+     "by": "angry",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Notre Dame Fighting Irish -20.5",
+     "from": 0.5318,
+     "to": 0.5053,
+     "now": "dropped it",
+     "by": "joey",
+     "how": "convinced"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Tampa Bay Lightning +1.5",
+     "from": 0.5836,
+     "to": 0.5626,
+     "now": "dropped it",
+     "by": "chode",
+     "how": "convinced"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Syracuse Orange +20.5",
+     "from": 0.5254,
+     "to": 0.5215,
+     "now": "dropped it",
+     "by": "chode",
+     "how": "convinced"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "from": 0.5216,
+     "to": 0.5286,
+     "now": "backs it",
+     "by": "angry",
+     "how": "convinced"
+    }
+   ],
+   "pitches": [
+    {
+     "bot": "joey",
+     "pick": "Pittsburgh Panthers +20.5",
+     "price": -108,
+     "rank": 10,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "chode",
+      "bigboys",
+      "monkey",
+      "cartel",
+      "angry"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 29,
+     "cut_why": "opened at 43.1%, came up to 45.6% after hearing the table vs the market's 51.9%, EV -12.1%; marks it down for home court/ice"
+    },
+    {
+     "bot": "joey",
+     "pick": "Syracuse Orange +20.5",
+     "price": -110,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 10,
+     "cut_by": [
+      "chode",
+      "bigboys",
+      "monkey",
+      "cartel",
+      "angry"
+     ],
+     "cut_worst": "angry",
+     "cut_worst_rank": 26,
+     "cut_why": "opened at 47.9%, came up to 48.1% after hearing the table vs the market's 52.4%, EV -8.3%; marks it down for home court/ice; not his kind of bet"
+    },
+    {
+     "bot": "joey",
+     "pick": "West Florida Argonauts +12.5",
+     "price": -142,
+     "rank": 12,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "bigboys",
+      "monkey",
+      "cartel",
+      "angry"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 31,
+     "cut_why": "opened at 49.9%, came up to 52.3% after hearing the table vs the market's 58.7%, EV -10.9%; marks it down for home court/ice"
+    },
+    {
+     "bot": "kok",
+     "pick": "Duke Blue Devils ML",
+     "price": 310,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 6,
+     "cut_by": [
+      "joey",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 27,
+     "cut_why": "opened at 19.1%, came up to 19.6% after hearing the table vs the market's 24.4%, EV -19.7%; likes the records; not his kind of bet; his NCAAF bets are 3-4, +6.0u"
+    },
+    {
+     "bot": "kok",
+     "pick": "Pittsburgh Panthers +20.5",
+     "price": -108,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 2,
+     "cut_by": [
+      "chode",
+      "bigboys",
+      "monkey",
+      "cartel",
+      "angry"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 29,
+     "cut_why": "opened at 43.1%, came up to 45.6% after hearing the table vs the market's 51.9%, EV -12.1%; marks it down for home court/ice"
+    },
+    {
+     "bot": "kok",
+     "pick": "Cornell Big Red +15.5",
+     "price": -111,
+     "rank": 5,
+     "made_it": false,
+     "cut_round": 5,
+     "cut_by": [
+      "chode",
+      "gunnin",
+      "cartel"
+     ],
+     "cut_worst": "chode",
+     "cut_worst_rank": 26,
+     "cut_why": "opened at 42.9%, came up to 47.5% after hearing the table vs the market's 52.6%, EV -9.8%; marks it down for the line movement; his SPREAD bets are 12-26, -23.5u"
+    },
+    {
+     "bot": "chode",
+     "pick": "Army Black Knights -5.5",
+     "price": -115,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 12,
+     "cut_by": [
+      "joey",
+      "kok",
+      "monkey",
+      "angry"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 31,
+     "cut_why": "opened at 42.0%, came down to 41.3% after hearing the table vs the market's 53.5%, EV -22.8%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 12-14, -4.2u"
+    },
+    {
+     "bot": "chode",
+     "pick": "Arizona Wildcats -10.5",
+     "price": -104,
+     "rank": 5,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "joey",
+      "bigboys",
+      "monkey"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 28,
+     "cut_why": "opened at 43.5%, came up to 45.2% after hearing the table vs the market's 51.0%, EV -11.4%; marks it down for home court/ice"
+    },
+    {
+     "bot": "chode",
+     "pick": "Over 50.5",
+     "price": -108,
+     "rank": 6,
+     "made_it": false,
+     "cut_round": 8,
+     "cut_by": [
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "monkey",
+     "cut_worst_rank": 25,
+     "cut_why": "opened at 49.6%, came up to 50.3% after hearing the table vs the market's 51.9%, EV -3.1%; his fav (-149 to -101) bets are 23-16, +7.6u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Cleveland Cavaliers ML",
+     "price": 320,
+     "rank": 1,
+     "made_it": false,
+     "cut_round": 10,
+     "cut_by": [
+      "joey",
+      "bigboys",
+      "monkey"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 28,
+     "cut_why": "opened at 17.8%, came up to 18.8% after hearing the table vs the market's 23.8%, EV -21.0%; marks it down for the long price; not his kind of bet; his NBA bets are 6-8, -5.3u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Duke Blue Devils ML",
+     "price": 310,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 6,
+     "cut_by": [
+      "joey",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 27,
+     "cut_why": "opened at 19.1%, came up to 19.6% after hearing the table vs the market's 24.4%, EV -19.7%; likes the records; not his kind of bet; his NCAAF bets are 3-4, +6.0u"
+    },
+    {
+     "bot": "gunnin",
+     "pick": "Charleston Southern Buccaneers ML",
+     "price": 575,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 0,
+     "cut_by": [
+      "chairman"
+     ],
+     "cut_worst": "chairman",
+     "cut_worst_rank": 0,
+     "cut_why": "the table has it at 15.1%; a +575 needs 17.0% to stay"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Army Black Knights -5.5",
+     "price": -115,
+     "rank": 4,
+     "made_it": false,
+     "cut_round": 12,
+     "cut_by": [
+      "joey",
+      "kok",
+      "monkey",
+      "angry"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 31,
+     "cut_why": "opened at 42.0%, came down to 41.3% after hearing the table vs the market's 53.5%, EV -22.8%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 12-14, -4.2u"
+    },
+    {
+     "bot": "bigboys",
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "price": -120,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "bigboys",
+     "pick": "New Orleans Pelicans +4.5",
+     "price": -120,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "monkey",
+     "pick": "Nashville Predators +1.5",
+     "price": -172,
+     "rank": 2,
+     "made_it": false,
+     "cut_round": 4,
+     "cut_by": [
+      "gunnin",
+      "angry"
+     ],
+     "cut_worst": "angry",
+     "cut_worst_rank": 27,
+     "cut_why": "opened at 58.5%, came up to 59.6% after hearing the table vs the market's 63.2%, EV -5.8%; marks it down for home court/ice; not his kind of bet; his SPREAD bets are 2-2, -0.2u"
+    },
+    {
+     "bot": "monkey",
+     "pick": "Minnesota Timberwolves +5.5",
+     "price": -111,
+     "rank": 3,
+     "made_it": true
+    },
+    {
+     "bot": "monkey",
+     "pick": "Notre Dame Fighting Irish -20.5",
+     "price": -107,
+     "rank": 17,
+     "made_it": false,
+     "cut_round": 3,
+     "cut_by": [
+      "joey",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "joey",
+     "cut_worst_rank": 32,
+     "cut_why": "opened at 41.9%, came up to 45.7% after hearing the table vs the market's 51.7%, EV -11.7%; marks it down for the records"
+    },
+    {
+     "bot": "cartel",
+     "pick": "New Orleans Pelicans +4.5",
+     "price": -120,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "cartel",
+     "pick": "Army Black Knights -5.5",
+     "price": -115,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 12,
+     "cut_by": [
+      "joey",
+      "kok",
+      "monkey",
+      "angry"
+     ],
+     "cut_worst": "kok",
+     "cut_worst_rank": 31,
+     "cut_why": "opened at 42.0%, came down to 41.3% after hearing the table vs the market's 53.5%, EV -22.8%; marks it down for the line movement; not his kind of bet; his SPREAD bets are 12-14, -4.2u"
+    },
+    {
+     "bot": "cartel",
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "price": -120,
+     "rank": 2,
+     "made_it": true
+    },
+    {
+     "bot": "angry",
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "price": -120,
+     "rank": 1,
+     "made_it": true
+    },
+    {
+     "bot": "angry",
+     "pick": "Derik Queen Over 5.5 rebounds",
+     "price": -117,
+     "rank": 3,
+     "made_it": false,
+     "cut_round": 7,
+     "cut_by": [
+      "gunnin",
+      "monkey",
+      "cartel"
+     ],
+     "cut_worst": "gunnin",
+     "cut_worst_rank": 26,
+     "cut_why": "opened at 50.3%, came up to 51.5% after hearing the table vs the market's 53.9%, EV -4.4%"
+    },
+    {
+     "bot": "angry",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "price": -110,
+     "rank": 4,
+     "made_it": false,
+     "cut_round": 12,
+     "cut_by": [
+      "joey",
+      "chode",
+      "gunnin",
+      "bigboys",
+      "cartel"
+     ],
+     "cut_worst": "gunnin",
+     "cut_worst_rank": 18,
+     "cut_why": "opened at 49.7%, came up to 50.6% after hearing the table vs the market's 52.4%, EV -3.4%; marks it down for the line movement; his NCAAB bets are 5-22, +17.7u"
+    }
+   ],
+   "floor": [
+    {
+     "round": 0,
+     "bot": "ceo",
+     "kind": "open",
+     "line": "Doors are locked. 32 picks in the middle. Convince each other."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Pittsburgh Panthers +20.5",
+     "line": "Listen to me. Pittsburgh Panthers +20.5, -108. I got it at 56.8%. The money's already movin', so we move with it. It needs 51.9%. It's got the records going for it."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Duke Blue Devils ML",
+     "line": "Sweetie, Duke Blue Devils ML is the tea. 28.1%. Write it down. And babe, it only needs 24.4%. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Army Black Knights -5.5",
+     "line": "Pause the game. Army Black Knights -5.5 at -115. I got 58.5%. Back to the game. Needs 53.5%. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Pull up a r-rocker. Cleveland Cavaliers ML, +320. 28.3%. The long way home pays the b-best. And she only needs 23.8%, partner. It's got the \"he's hot\" story going for it."
+    },
+    {
+     "round": 0,
+     "bot": "bigboys",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Army Black Knights -5.5",
+     "line": "Army Black Knights -5.5, -115. 58.1%. Heavy pick, heavy edge. Stomp the ring. Weigh-in is 53.5%. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": null,
+     "kind": "pitch",
+     "pick": "Nashville Predators +1.5",
+     "line": "Swept the floor, ran the numbers. Nashville Predators +1.5, 66.8%. Over. Threshold 63.2%. It's got home court/ice going for it."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": null,
+     "kind": "pitch",
+     "pick": "New Orleans Pelicans +4.5",
+     "line": "Esc\u00fachenme bien. New Orleans Pelicans +4.5, -120. Yo la tengo en 60.2%. S\u00edrvanse una cerveza y firmen. Necesita 54.5%. El movimiento de la l\u00ednea est\u00e1 a su favor."
+    },
+    {
+     "round": 0,
+     "bot": "angry",
+     "to": null,
+     "kind": "pitch",
+     "pick": "charletson. Sowthern BUCCANEURZ +12,5??",
+     "line": "charletson. Sowthern BUCCANEURZ +12,5??. Roy Williams. Thats why. STOP LOOKING AT ME"
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "clash",
+     "pick": "Army Black Knights -5.5",
+     "line": "Chode, babe, Army Black Knights -5.5? That's the most basic thing I've ever heard. 58.5%? Darling, I have 42.0%, and it needs 53.5%. It's got the line movement against it."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "retort",
+     "pick": "Army Black Knights -5.5",
+     "line": "Kok, shut up, I'm watchin' the game. 58.5%. Needs 53.5%. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "line": "Joey, babe, Charleston Southern Buccaneers +12.5? That's the most basic thing I've ever heard. 58.1%? Darling, I have 43.9%, and it needs 54.5%. It's got the line movement against it."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "kok",
+     "kind": "retort",
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "line": "Talk to me when you've collected somethin', Kok. I got 58.1% on Charleston Southern Buccaneers +12.5, it needs 54.5%. It's got the records going for it. You do the math."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "West Florida Argonauts +12.5",
+     "line": "Joey, you'd bet a f-favorite at a f-funeral. West Florida Argonauts +12.5 ain't worth the powder. Y-you got 62.8%? I got 57.0%, and it needs 58.7%. My record edge bets are 0-4, -6.0u."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "retort",
+     "pick": "West Florida Argonauts +12.5",
+     "line": "Talk to me when you've collected somethin', Gunnin'. I got 62.8% on West Florida Argonauts +12.5, it needs 58.7%. It's got the records going for it. You do the math."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "monkey",
+     "kind": "clash",
+     "pick": "Notre Dame Fighting Irish -20.5",
+     "line": "Monkey, Notre Dame Fighting Irish -20.5 pays like a church raffle. I d-don't play for pennies. Y-you got 55.6%? I got 47.9%, and it needs 51.7%. It's got the records against it."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "retort",
+     "pick": "Notre Dame Fighting Irish -20.5",
+     "line": "Noted, Gunnin'. It's going in the incident report. Report says 55.6%, threshold 51.7%. It's got home court/ice going for it. Over."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Dartmouth Big Green +10.5",
+     "line": "Joey, con todo respeto, tu Dartmouth Big Green +10.5 no vale ni la tapa de una cerveza. \u00bf68.9%? Yo la tengo en 59.4% y necesita 67.5%. La local\u00eda est\u00e1 en contra."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "retort",
+     "pick": "Dartmouth Big Green +10.5",
+     "line": "Talk to me when you've collected somethin', El Chapo. I got 68.9% on Dartmouth Big Green +10.5, it needs 67.5%. It's got the records going for it. You do the math."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "angry",
+     "kind": "clash",
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "line": "Lil Angry, babe, Charleston Southern Buccaneers +12.5? That's the most basic thing I've ever heard. 64.2%? Darling, I have 43.9%, and it needs 54.5%. It's got the line movement against it."
+    },
+    {
+     "round": 0,
+     "bot": "angry",
+     "to": "kok",
+     "kind": "retort",
+     "pick": "charletson. Sowthern BUCCANEURZ +12,5??",
+     "line": "Kok Roy Williams!!!!"
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": "joey",
+     "kind": "clash",
+     "pick": "Pittsburgh Panthers +20.5",
+     "line": "Joey, I'm gonna need you to step away from Pittsburgh Panthers +20.5. That bet's a code violation. Your report says 56.8%? Mine says 43.1%, threshold 51.9%. It's got home court/ice against it."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "monkey",
+     "kind": "retort",
+     "pick": "Pittsburgh Panthers +20.5",
+     "line": "Monkey, you're out of line. Sit down. I got 56.8% on Pittsburgh Panthers +20.5, it needs 51.9%. It's got the records going for it. You do the math."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": "kok",
+     "kind": "clash",
+     "pick": "Duke Blue Devils ML",
+     "line": "Kok, Duke Blue Devils ML is a public bet and you're the public. 28.1%? I got 18.5%. Needs 24.4%. It's got the line movement against it."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "retort",
+     "pick": "Duke Blue Devils ML",
+     "line": "Chode, I'm sorry, was that a take or a cry for help? Sweetie, 28.1% against a 24.4% break-even. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "angry",
+     "to": "chode",
+     "kind": "clash",
+     "pick": "armie blak knights -5,5??",
+     "line": "Chode, armie blak knights -5,5???? Roy Williams says no."
+    },
+    {
+     "round": 0,
+     "bot": "chode",
+     "to": "angry",
+     "kind": "retort",
+     "pick": "Army Black Knights -5.5",
+     "line": "Says the guy whose card I fade for a living, Lil Angry. 58.5%. Needs 53.5%. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "clash",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Gunnin', I ran this table before you had a phone. Cleveland Cavaliers ML? Fuggedaboutit. You got it at 28.3%? I got 17.8%, and it needs 23.8%. It's got the long price against it."
+    },
+    {
+     "round": 0,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "retort",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Joey, I've f-forgotten more about long shots than you'll ever kn-know. 28.3%, p-partner, and it needs 23.8%. It's got the \"he's hot\" story going for it."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "bigboys",
+     "kind": "clash",
+     "pick": "Army Black Knights -5.5",
+     "line": "Big Boys, babe, Army Black Knights -5.5? That's the most basic thing I've ever heard. 58.1%? Darling, I have 42.0%, and it needs 53.5%. It's got the line movement against it."
+    },
+    {
+     "round": 0,
+     "bot": "bigboys",
+     "to": "kok",
+     "kind": "retort",
+     "pick": "Army Black Knights -5.5",
+     "line": "Kok, come say that in the ring. 58.1% against a 53.5% weigh-in. It's got the line movement going for it."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "monkey",
+     "kind": "clash",
+     "pick": "Nashville Predators +1.5",
+     "line": "Oh Monkey, honey, no. Nashville Predators +1.5 is chalk in a cheap outfit. 66.8%? Darling, I have 56.5%, and it needs 63.2%. It's got home court/ice against it."
+    },
+    {
+     "round": 0,
+     "bot": "monkey",
+     "to": "kok",
+     "kind": "retort",
+     "pick": "Nashville Predators +1.5",
+     "line": "Kok, that's your second warning. Report says 66.8%, threshold 63.2%. It's got home court/ice going for it. Over."
+    },
+    {
+     "round": 0,
+     "bot": "kok",
+     "to": "cartel",
+     "kind": "clash",
+     "pick": "New Orleans Pelicans +4.5",
+     "line": "El Chapo, babe, New Orleans Pelicans +4.5? That's the most basic thing I've ever heard. 60.2%? Darling, I have 45.0%, and it needs 54.5%. It's got the line movement against it."
+    },
+    {
+     "round": 0,
+     "bot": "cartel",
+     "to": "kok",
+     "kind": "retort",
+     "pick": "New Orleans Pelicans +4.5",
+     "line": "C\u00e1lmate, Kok. Si\u00e9ntate y t\u00f3mate algo. 60.2% contra 54.5% de equilibrio. El movimiento de la l\u00ednea est\u00e1 a su favor."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "bigboys",
+     "kind": "dropped",
+     "pick": "Dartmouth Big Green +10.5",
+     "line": "I been thinkin'. Big Boys has a point. Dartmouth Big Green +10.5, I pass. Big Boys has it at 60.4%, and it's got home court/ice against it. Can't argue with that."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "monkey",
+     "kind": "convinced",
+     "pick": "Nashville Predators +1.5",
+     "line": "Alright, alright. Monkey talked me into Nashville Predators +1.5. It's business. Monkey has it at 66.8%, and it's got home court/ice going for it. That's a real point."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "monkey",
+     "kind": "convinced",
+     "pick": "New York Giants +6.5",
+     "line": "Fine. Monkey makes a good case on New York Giants +6.5. Don't get used to it. Monkey has it at 52.9%, and it's got home court/ice going for it. That's a real point."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "bigboys",
+     "kind": "convinced",
+     "pick": "New Orleans Pelicans +4.5",
+     "line": "Fine. Big Boys makes a good case on New Orleans Pelicans +4.5. Don't get used to it. Big Boys has it at 58.1%, and it's got home court/ice going for it. That's a real point."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": "bigboys",
+     "kind": "convinced",
+     "pick": "Army Black Knights -5.5",
+     "line": "Alright, alright. Big Boys talked me into Army Black Knights -5.5. It's business. Big Boys has it at 58.1%, and it's got the line movement going for it. That's a real point."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "spite_in",
+     "pick": "Campbell Fighting Camels +18.5",
+     "line": "Oh, Chode wants Campbell Fighting Camels +18.5 gone? Now I love it."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "spite_in",
+     "pick": "New York Giants +6.5",
+     "line": "Oh, Chode wants New York Giants +6.5 gone? Now I love it."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Nikola Jokic Over 29.5 points",
+     "line": "*sigh* Monkey's right. Drop Nikola Jokic Over 29.5 points. Monkey: 31.1%, and that's -5.6% EV. Fine."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "dropped",
+     "pick": "Jarrett Allen Over 14.5 points",
+     "line": "Yeah, Monkey, Jarrett Allen Over 14.5 points ain't it. I'm out. Monkey: 28.5%, and that's -5.7% EV. Fine."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "gunnin",
+     "kind": "convinced",
+     "pick": "Charleston Southern Buccaneers ML",
+     "line": "*burps* Okay Gunnin', yeah, Charleston Southern Buccaneers ML. I'll get off the couch for that one. Gunnin': 17.3%, and it's got the \"too obvious\" story going for it. Fine."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Incarnate Word Cardinals +36.5",
+     "line": "*burps* Okay Lil Angry, yeah, Incarnate Word Cardinals +36.5. I'll get off the couch for that one. Lil Angry: 61.2%, and it's right in his wheelhouse. Fine."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": "chode",
+     "kind": "convinced",
+     "pick": "Arizona Wildcats -10.5",
+     "line": "Well sh-shoot, Chode. Alright. Arizona Wildcats -10.5. W-well, Chode has 54.6%, and it's got the line movement going for it. That's fair shootin'."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Incarnate Word Cardinals +36.5",
+     "line": "I r-reckon Lil Angry talked sense. Incarnate Word Cardinals +36.5, I'm r-ridin'. W-well, Lil Angry has 61.2%, and it's right in his wheelhouse. That's fair shootin'."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Campbell Fighting Camels +18.5",
+     "line": "Campbell Fighting Camels +18.5 didn't make weight, Chode is right. Out. Chode has 47.4%, and it's got the sharp money against it. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "joey",
+     "kind": "dropped",
+     "pick": "Notre Dame Fighting Irish -20.5",
+     "line": "Notre Dame Fighting Irish -20.5 didn't make weight, Joey is right. Out. Joey has 45.8%, and it's got the records against it. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Washington State Cougars ML",
+     "line": "Washington State Cougars ML didn't make weight, Chode is right. Out. Chode has 5.7%, and it's got the underdog price against it. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Tampa Bay Lightning +1.5",
+     "line": "Tampa Bay Lightning +1.5 didn't make weight, Chode is right. Out. Chode has 52.4%, and it's got the line movement against it. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Derik Queen Over 5.5 rebounds",
+     "line": "El Chapo slapped me off Derik Queen Over 5.5 rebounds. Fair bout. I'm out. El Chapo has 51.9%, and that's -3.7% EV. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "kok",
+     "kind": "dropped",
+     "pick": "San Jose Sharks ML",
+     "line": "Kok slapped me off San Jose Sharks ML. Fair bout. I'm out. Kok has 38.8%, and it's got the underdog price against it. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "bigboys",
+     "to": "cartel",
+     "kind": "dropped",
+     "pick": "Will Richard Over 2.5 rebounds",
+     "line": "El Chapo slapped me off Will Richard Over 2.5 rebounds. Fair bout. I'm out. El Chapo has 48.4%, and that's -3.7% EV. Clean throw."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Syracuse Orange +20.5",
+     "line": "Chode tiene raz\u00f3n, Syracuse Orange +20.5 est\u00e1 flojita. Me salgo. Chode la tiene en 50.0%, y el movimiento de la l\u00ednea est\u00e1 en contra. Buen punto."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "spite_in",
+     "pick": "Washington State Cougars a ganar",
+     "line": "Si Joey la odia tanto, Washington State Cougars a ganar se queda en mi mesa."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "line": "\u00d3rale, Lil Angry, tienes raz\u00f3n con Mississippi Valley State Delta Devils +37.5. Entro. Lil Angry la tiene en 61.4%, y est\u00e1 en su terreno. Buen punto."
+    },
+    {
+     "round": 1,
+     "bot": "joey",
+     "to": null,
+     "kind": "dig",
+     "pick": "Campbell Fighting Camels +18.5",
+     "line": "I put Campbell Fighting Camels +18.5 on my card and it stays on my card. Nobody tells me what to do. The table's at 50.9%. I'm at 55.1%. It needs 52.4%. I'm right."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": null,
+     "kind": "dig",
+     "pick": "Pittsburgh Panthers +20.5",
+     "line": "Say what you want about Pittsburgh Panthers +20.5. I'll be gracious when it hits. The table says 47.8%. I say 53.3%. One of us is fabulous."
+    },
+    {
+     "round": 1,
+     "bot": "chode",
+     "to": null,
+     "kind": "dig",
+     "pick": "Arizona Wildcats -10.5",
+     "line": "Arizona Wildcats -10.5 stays. Wake me when you've all come around. Table 47.4%, me 54.6%. Needs 51.0%. Not moving off this couch."
+    },
+    {
+     "round": 1,
+     "bot": "gunnin",
+     "to": null,
+     "kind": "dig",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Y'all can holler all day. Cleveland Cavaliers ML stays in my h-holster. Table's at 23.4%. I'm at 28.0%. It needs 23.8%. I ain't movin'."
+    },
+    {
+     "round": 1,
+     "bot": "monkey",
+     "to": null,
+     "kind": "dig",
+     "pick": "Nashville Predators +1.5",
+     "line": "This is my post. Nashville Predators +1.5 isn't moving, sir. Table's at 62.1%. My report says 65.9%, threshold 63.2%. Holding my post."
+    },
+    {
+     "round": 1,
+     "bot": "cartel",
+     "to": null,
+     "kind": "dig",
+     "pick": "Army Black Knights -5.5",
+     "line": "Pueden gritar lo que quieran. Army Black Knights -5.5 se queda. La mesa dice 53.5%. Yo digo 58.3%. Necesita 53.5%. Aqu\u00ed me quedo."
+    },
+    {
+     "round": 1,
+     "bot": "angry",
+     "to": null,
+     "kind": "dig",
+     "pick": "MISSISSIPPI, valleie state delta devils +37.5!!!",
+     "line": "u cant make me. MISSISSIPPI, valleie state delta devils +37.5!!!. Roy Williams."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "Charleston Southern Buccaneers ML",
+     "line": "Charleston Southern Buccaneers ML, +575. I don't fund lottery tickets: The table has it at 15.1%; a +575 needs 17.0% to stay."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "Campbell Fighting Camels ML",
+     "line": "Campbell Fighting Camels ML, +1200. I don't fund lottery tickets: The table has it at 7.6%; a +1200 needs 8.8% to stay."
+    },
+    {
+     "round": 1,
+     "bot": "ceo",
+     "kind": "longshot",
+     "pick": "Washington State Cougars ML",
+     "line": "Washington State Cougars ML at +1450? Lovely story. The table has it at 6.2%; a +1450 needs 7.4% to stay. Out."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "Dartmouth Big Green +10.5",
+     "line": "You voted off my Dartmouth Big Green +10.5? Chode, I will be bringing this up at Thanksgiving."
+    },
+    {
+     "round": 1,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "Vanderbilt Commodores -47.5",
+     "line": "You voted off my Vanderbilt Commodores -47.5? Chode, I will be bringing this up at Thanksgiving."
+    },
+    {
+     "round": 2,
+     "bot": "joey",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "line": "Fine. Lil Angry makes a good case on Mississippi Valley State Delta Devils +37.5. Don't get used to it. Lil Angry has it at 61.5%, and it's right in his wheelhouse. That's a real point."
+    },
+    {
+     "round": 2,
+     "bot": "chode",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Derik Queen Over 5.5 rebounds",
+     "line": "*burps* Okay Lil Angry, yeah, Derik Queen Over 5.5 rebounds. I'll get off the couch for that one. Lil Angry: 62.7%, and it's right in his wheelhouse. Fine."
+    },
+    {
+     "round": 2,
+     "bot": "chode",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Will Richard Over 2.5 rebounds",
+     "line": "Alright Lil Angry, that's a real number. Will Richard Over 2.5 rebounds, I'm in. Lil Angry: 57.9%, and it's right in his wheelhouse. Fine."
+    },
+    {
+     "round": 2,
+     "bot": "gunnin",
+     "to": "kok",
+     "kind": "dropped",
+     "pick": "Arizona Wildcats -10.5",
+     "line": "Alright Kok, Arizona Wildcats -10.5 ain't got the legs. I'm off. Kok has 39.6%, and it's got the line movement against it. I'll h-holster that one."
+    },
+    {
+     "round": 2,
+     "bot": "bigboys",
+     "to": "joey",
+     "kind": "convinced",
+     "pick": "Campbell Fighting Camels +18.5",
+     "line": "Fair, Joey. Campbell Fighting Camels +18.5 has weight to it. In. Joey has 55.0%, and it's got the records going for it. Clean throw."
+    },
+    {
+     "round": 2,
+     "bot": "bigboys",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Derik Queen Over 5.5 rebounds",
+     "line": "Fair, Lil Angry. Derik Queen Over 5.5 rebounds has weight to it. In. Lil Angry has 62.7%, and it's right in his wheelhouse. Clean throw."
+    },
+    {
+     "round": 2,
+     "bot": "bigboys",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "San Jose Sharks ML",
+     "line": "Lil Angry pushed me out of the ring on San Jose Sharks ML. Good bout. I'm in. Lil Angry has 54.3%, and it's right in his wheelhouse. Clean throw."
+    },
+    {
+     "round": 2,
+     "bot": "bigboys",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Will Richard Over 2.5 rebounds",
+     "line": "Fair, Lil Angry. Will Richard Over 2.5 rebounds has weight to it. In. Lil Angry has 57.9%, and it's right in his wheelhouse. Clean throw."
+    },
+    {
+     "round": 2,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "West Florida Argonauts +12.5",
+     "line": "You voted off my West Florida Argonauts +12.5? Chode, I will be bringing this up at Thanksgiving."
+    },
+    {
+     "round": 2,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "Pittsburgh Panthers +20.5",
+     "line": "You voted off my Pittsburgh Panthers +20.5? Chode, I will be bringing this up at Thanksgiving."
+    },
+    {
+     "round": 3,
+     "bot": "chode",
+     "to": "gunnin",
+     "kind": "convinced",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Alright Gunnin', that's a real number. Cleveland Cavaliers ML, I'm in. Gunnin': 28.0%, and it's got the \"he's hot\" story going for it. Fine."
+    },
+    {
+     "round": 3,
+     "bot": "chode",
+     "to": "angry",
+     "kind": "convinced",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "line": "Alright Lil Angry, that's a real number. Mississippi Valley State Delta Devils +37.5, I'm in. Lil Angry: 61.5%, and it's right in his wheelhouse. Fine."
+    },
+    {
+     "round": 3,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Tampa Bay Lightning +1.5",
+     "line": "Gunnin', that's going in the report. My Tampa Bay Lightning +1.5."
+    },
+    {
+     "round": 3,
+     "bot": "chode",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Notre Dame Fighting Irish -20.5",
+     "line": "Cool. Cut my Notre Dame Fighting Irish -20.5. Joey, you're not getting a beer."
+    },
+    {
+     "round": 4,
+     "bot": "chode",
+     "to": "joey",
+     "kind": "dropped",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Yeah, Joey, Cleveland Cavaliers ML ain't it. I'm out. Joey: 19.7%, and it's got the long price against it. Fine."
+    },
+    {
+     "round": 4,
+     "bot": "chode",
+     "to": "gunnin",
+     "kind": "dropped",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "line": "*sigh* Gunnin's right. Drop Mississippi Valley State Delta Devils +37.5. Gunnin': 51.2%, and it's got the line movement against it. Fine."
+    },
+    {
+     "round": 4,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "sulk",
+     "pick": "Arizona Wildcats -10.5",
+     "line": "Monkey cut Arizona Wildcats -10.5. Remote's mine now."
+    },
+    {
+     "round": 4,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Nashville Predators +1.5",
+     "line": "Gunnin' towed my Nashville Predators +1.5. I'm writing you up."
+    },
+    {
+     "round": 5,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Campbell Fighting Camels +18.5",
+     "line": "You cut my Campbell Fighting Camels +18.5, Gunnin'? I'll remember this."
+    },
+    {
+     "round": 5,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Cornell Big Red +15.5",
+     "line": "Gunnin'. My Cornell Big Red +15.5. We're gonna have a talk."
+    },
+    {
+     "round": 6,
+     "bot": "joey",
+     "to": "chode",
+     "kind": "dropped",
+     "pick": "Mississippi Valley State Delta Devils +37.5",
+     "line": "I been thinkin'. Chode has a point. Mississippi Valley State Delta Devils +37.5, I pass. Chode has it at 52.0%, and it's got the line movement against it. Can't argue with that."
+    },
+    {
+     "round": 6,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "New York Giants +6.5",
+     "line": "Gunnin', that's going in the report. My New York Giants +6.5."
+    },
+    {
+     "round": 6,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Duke Blue Devils ML",
+     "line": "Joey shot my Duke Blue Devils ML off the table. Th-that's a d-duel, partner."
+    },
+    {
+     "round": 7,
+     "bot": "gunnin",
+     "to": "kok",
+     "kind": "dropped",
+     "pick": "Incarnate Word Cardinals +36.5",
+     "line": "Alright Kok, Incarnate Word Cardinals +36.5 ain't got the legs. I'm off. Kok has 41.5%, and it's got the line movement against it. I'll h-holster that one."
+    },
+    {
+     "round": 7,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "grudge",
+     "pick": "Golden State Warriors +9.5",
+     "line": "Monkey cut mine, so Golden State Warriors +9.5's gone. Pass the remote."
+    },
+    {
+     "round": 7,
+     "bot": "angry",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "san jose SHARKS 2 win.",
+     "line": "Joey ur not invited to my birthday. My san jose SHARKS 2 win.!!!"
+    },
+    {
+     "round": 7,
+     "bot": "angry",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "DERIK,, queen ovur 5,5 reebowns!?!",
+     "line": "Gunnin' took my DERIK,, queen ovur 5,5 reebowns!?!. Im telling."
+    },
+    {
+     "round": 8,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Golden State Warriors +7.5",
+     "line": "Golden State Warriors +7.5 is Joey's, and Joey owes me one. Off it goes."
+    },
+    {
+     "round": 8,
+     "bot": "angry",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Will Richard OVUR 2,5 REEBOWNS!!.",
+     "line": "Gunnin' took my Will Richard OVUR 2,5 REEBOWNS!!.. Im telling."
+    },
+    {
+     "round": 8,
+     "bot": "chode",
+     "to": "monkey",
+     "kind": "sulk",
+     "pick": "Over 50.5",
+     "line": "Cool. Cut my Over 50.5. Monkey, you're not getting a beer."
+    },
+    {
+     "round": 9,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Golden State Warriors +7.5",
+     "line": "Golden State Warriors +7.5 is Joey's, and Joey owes me one. Off it goes."
+    },
+    {
+     "round": 9,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Nikola Jokic Over 29.5 points",
+     "line": "You cut my Nikola Jokic Over 29.5 points, El Chapo? I'll remember this."
+    },
+    {
+     "round": 9,
+     "bot": "joey",
+     "to": "cartel",
+     "kind": "sulk",
+     "pick": "Jarrett Allen Over 14.5 points",
+     "line": "El Chapo. My Jarrett Allen Over 14.5 points. We're gonna have a talk."
+    },
+    {
+     "round": 10,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Golden State Warriors +7.5",
+     "line": "Golden State Warriors +7.5 is Joey's, and Joey owes me one. Off it goes."
+    },
+    {
+     "round": 10,
+     "bot": "kok",
+     "to": "chode",
+     "kind": "sulk",
+     "pick": "Syracuse Orange +20.5",
+     "line": "You voted off my Syracuse Orange +20.5? Chode, I will be bringing this up at Thanksgiving."
+    },
+    {
+     "round": 10,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Cleveland Cavaliers ML",
+     "line": "Joey, you just made an enemy at the m-mall."
+    },
+    {
+     "round": 11,
+     "bot": "gunnin",
+     "to": "joey",
+     "kind": "grudge",
+     "pick": "Golden State Warriors +7.5",
+     "line": "Golden State Warriors +7.5 is Joey's, and Joey owes me one. Off it goes."
+    },
+    {
+     "round": 11,
+     "bot": "joey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Golden State Warriors +7.5",
+     "line": "You cut my Golden State Warriors +7.5, Gunnin'? I'll remember this."
+    },
+    {
+     "round": 11,
+     "bot": "monkey",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "Golden State Warriors +9.5",
+     "line": "Gunnin' towed my Golden State Warriors +9.5. I'm writing you up."
+    },
+    {
+     "round": 12,
+     "bot": "angry",
+     "to": "gunnin",
+     "kind": "sulk",
+     "pick": "MISSISSIPPI, valleie state delta devils +37.5!!!",
+     "line": "Gunnin' ur not invited to my birthday. My MISSISSIPPI, valleie state delta devils +37.5!!!!!!"
+    },
+    {
+     "round": 12,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Army Black Knights -5.5",
+     "line": "\u00bfMe tumbaste Army Black Knights -5.5, Joey? Eso no se olvida en esta mesa."
+    },
+    {
+     "round": 13,
+     "bot": "cartel",
+     "to": "joey",
+     "kind": "sulk",
+     "pick": "Gardner-Webb Runnin' Bulldogs +30.5",
+     "line": "\u00bfMe tumbaste Gardner-Webb Runnin' Bulldogs +30.5, Joey? Eso no se olvida en esta mesa."
+    },
+    {
+     "round": 14,
+     "bot": "ceo",
+     "kind": "close",
+     "line": "Most convincing today: Lil Angry, 10 minds changed. Meeting adjourned."
+    }
+   ],
+   "clout": {
+    "joey": 0.94,
+    "kok": 0.88,
+    "chode": 0.66,
+    "gunnin": 0.79,
+    "bigboys": 1.19,
+    "monkey": 0.96,
+    "cartel": 0.77,
+    "angry": 0.49
+   },
+   "swayed": {
+    "joey": 3,
+    "kok": 3,
+    "chode": 6,
+    "gunnin": 3,
+    "bigboys": 3,
+    "monkey": 4,
+    "cartel": 2,
+    "angry": 10
+   },
+   "grudges": {
+    "joey": [
+     "cartel",
+     "gunnin"
+    ],
+    "kok": [
+     "chode"
+    ],
+    "chode": [
+     "joey",
+     "monkey"
+    ],
+    "gunnin": [
+     "joey"
+    ],
+    "monkey": [
+     "gunnin"
+    ],
+    "cartel": [
+     "joey"
+    ],
+    "angry": [
+     "gunnin",
+     "joey"
+    ]
+   },
+   "engine": "sim",
+   "form": {
+    "joey": -20.41,
+    "kok": -8.19,
+    "chode": -19.75,
+    "gunnin": -0.17,
+    "bigboys": 8.09,
+    "monkey": -2.15,
+    "cartel": -14.39,
+    "angry": 2.38
+   },
+   "benched": 7,
+   "agreed": [
+    {
+     "pick": "Charleston Southern Buccaneers +12.5",
+     "cut_votes": 13
+    },
+    {
+     "pick": "Incarnate Word Cardinals +36.5",
+     "cut_votes": 3
+    },
+    {
+     "pick": "Minnesota Timberwolves +5.5",
+     "cut_votes": 10
+    },
+    {
+     "pick": "New Orleans Pelicans +4.5",
+     "cut_votes": 2
+    }
+   ]
   }
  },
- "updated": "2026-12-27T23:40:21.823244+00:00",
+ "updated": "2026-12-28T17:01:43.381637+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 17,
-  "losses": 33,
+  "wins": 18,
+  "losses": 35,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": 15.9,
-  "risked": 58.0,
-  "roi": 0.2741,
-  "win_pct": 0.34
+  "pending": 4,
+  "units": 14.81,
+  "risked": 61.0,
+  "roi": 0.2428,
+  "win_pct": 0.3396
  }
 }

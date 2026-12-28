@@ -4817,15 +4817,17 @@
    "id": "bigboys-2026-12-27-401873154-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.358,
    "segments": [
     "Play: Big side",
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Daniel Faalele (380 lbs) outweighs Tyler Booker (330 lbs). Somebody said speed kills. Mass also does pretty well. On bet365 NJ's scale: Jacksonville Jaguars -3.5 -106, 51.5% implied, 49.1% fair. Opened +2.5 -105; market has shifted 18.0% toward this side. Scale says 55.8% to hit and +8.3% per unit. Our SPREAD bouts: 11-4-0, +7.1u. Sizing x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Daniel Faalele (380 lbs) vs Tyler Booker (330 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Daniel Faalele (380 lbs) outweighs Tyler Booker (330 lbs). Somebody said speed kills. Mass also does pretty well. On bet365 NJ's scale: Jacksonville Jaguars -3.5 -106, 51.5% implied, 49.1% fair. Opened +2.5 -105; market has shifted 18.0% toward this side. Scale says 55.8% to hit and +8.3% per unit. Our SPREAD bouts: 11-4-0, +7.1u. Sizing x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Daniel Faalele (380 lbs) vs Tyler Booker (330 lbs), heaviest on each roster (ESPN).",
+   "final": "Jacksonville Jaguars 30, Dallas Cowboys 24",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401873152",
@@ -4900,15 +4902,17 @@
    "id": "bigboys-2026-12-27-401873152-SPREAD-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "Play: Big side",
     "League: NFL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Weigh-in's done. Here's who tipped the scale. Not enough props today, so I take the big side: Laki Tasi (373 lbs) outweighs DJ Glaze (331 lbs). Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. bet365 NJ is posting Tennessee Titans +2.5 +109; 47.9% implied, 45.9% without the water weight. Opened +1.5 -110; market has shifted 4.5% away from this side. I put it at 52.0%, which is +8.6% per unit. Memory: SPREAD plays are 11-4-0, +7.1u (sizing x1.60). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Throw the salt for luck. Big side: Laki Tasi (373 lbs) vs DJ Glaze (331 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. Not enough props today, so I take the big side: Laki Tasi (373 lbs) outweighs DJ Glaze (331 lbs). Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. bet365 NJ is posting Tennessee Titans +2.5 +109; 47.9% implied, 45.9% without the water weight. Opened +1.5 -110; market has shifted 4.5% away from this side. I put it at 52.0%, which is +8.6% per unit. Memory: SPREAD plays are 11-4-0, +7.1u (sizing x1.60). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Throw the salt for luck. Big side: Laki Tasi (373 lbs) vs DJ Glaze (331 lbs), heaviest on each roster (ESPN).",
+   "final": "Tennessee Titans 10, Las Vegas Raiders 16",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
   },
   {
    "event_id": "401873146",
@@ -5066,15 +5070,427 @@
    "id": "bigboys-2026-12-27-401910200-ML-away",
    "date": "2026-12-27",
    "made_at": "2026-12-27T11:18:45.244452+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.481,
    "segments": [
     "Play: Big side",
     "League: NBA",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Mawashi tied, salt thrown, here we go. Not enough props today, so I take the big side: Jusuf Nurkic (290 lbs) outweighs Dylan Cardwell (255 lbs). Small guys are fine. I just don't bet on them. bet365 NJ has Utah Jazz ML -135 (57.5% implied, 55.3% no-vig). 61.3% to win the bout, EV +6.7% per unit. Our NBA bouts: 8-2-0, +6.0u. Sizing x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Heavy is the head that wears the belt. Big side: Jusuf Nurkic (290 lbs) vs Dylan Cardwell (255 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Mawashi tied, salt thrown, here we go. Not enough props today, so I take the big side: Jusuf Nurkic (290 lbs) outweighs Dylan Cardwell (255 lbs). Small guys are fine. I just don't bet on them. bet365 NJ has Utah Jazz ML -135 (57.5% implied, 55.3% no-vig). 61.3% to win the bout, EV +6.7% per unit. Our NBA bouts: 8-2-0, +6.0u. Sizing x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Heavy is the head that wears the belt. Big side: Jusuf Nurkic (290 lbs) vs Dylan Cardwell (255 lbs), heaviest on each roster (ESPN).",
+   "final": "Utah Jazz 122, Sacramento Kings 117",
+   "graded_at": "2026-12-28T17:01:14.634788+00:00"
+  },
+  {
+   "event_id": "401910207",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T00:30Z",
+   "matchup": "New Orleans Pelicans @ Toronto Raptors",
+   "market": "ML",
+   "side": "away",
+   "team": "New Orleans Pelicans",
+   "pick": "New Orleans Pelicans ML",
+   "line": 0,
+   "open_line": null,
+   "price": 142,
+   "open_price": 195,
+   "implied": 0.4132,
+   "fair": 0.3978,
+   "prob": 0.4657,
+   "ev": 0.127,
+   "units": 2.5,
+   "signal": "the big side",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.6624462279443705,
+    "rec": -0.12890663413980208,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 1.35,
+    "heavy": 0.98,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 17,
+    "money": 29,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 83,
+     "money": 71
+    }
+   },
+   "bigboy": true,
+   "big_side": {
+    "player": "Zion Williamson",
+    "weight": 284.0,
+    "vs": "Jakob Poeltl",
+    "vs_weight": 253.0
+   },
+   "id": "bigboys-2026-12-28-401910207-ML-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)"
+   ],
+   "reasoning": "The scale just groaned. Good sign. Not enough props today, so I take the big side: Zion Williamson (284 lbs) outweighs Jakob Poeltl (253 lbs). You can't teach size. You can only bet on it. On bet365 NJ's scale: New Orleans Pelicans ML +142, 41.3% implied, 39.8% fair. Opened +195; market has shifted 6.6% toward this side. Records say New Orleans Pelicans is overvalued by ~2.6%. Weigh-in result: 46.6% to cash, +12.7% a unit. Record in Big side plays: 15-6-0, +11.3u, so it's x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. We like big boys. Big side: Zion Williamson (284 lbs) vs Jakob Poeltl (253 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401873155",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-29T01:15Z",
+   "matchup": "New York Giants @ Detroit Lions",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "New York Giants",
+   "pick": "New York Giants +6.5",
+   "line": 6.5,
+   "open_line": 5.5,
+   "price": 102,
+   "open_price": -110,
+   "implied": 0.495,
+   "fair": 0.4739,
+   "prob": 0.5402,
+   "ev": 0.0913,
+   "units": 2.5,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.44999999999999996,
+    "rec": 0.24238293991522805,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.1,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nfl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "HardRock NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 33,
+    "money": 31,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 67,
+     "money": 69
+    }
+   },
+   "bigboy": true,
+   "big_side": {
+    "player": "CJ Okoye",
+    "weight": 370.0,
+    "vs": "Giovanni Manu",
+    "vs_weight": 345.0
+   },
+   "id": "bigboys-2026-12-28-401873155-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. Not enough props today, so I take the big side: CJ Okoye (370 lbs) outweighs Giovanni Manu (345 lbs). Small guys are fine. I just don't bet on them. bet365 NJ is posting New York Giants +6.5 +102; 49.5% implied, 47.4% without the water weight. Opened +5.5 -110; market has shifted 4.5% away from this side. Records say New York Giants is undervalued by ~4.9%. I put it at 54.0%, which is +9.1% per unit. Memory: SPREAD plays are 14-5-0, +11.3u (sizing x1.60). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Big man, big moment. Big side: CJ Okoye (370 lbs) vs Giovanni Manu (345 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401893014",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-29T00:00Z",
+   "matchup": "Nashville Predators @ Florida Panthers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Nashville Predators",
+   "pick": "Nashville Predators +1.5",
+   "line": 1.5,
+   "open_line": 1.5,
+   "price": -172,
+   "open_price": -170,
+   "implied": 0.6324,
+   "fair": 0.6087,
+   "prob": 0.6728,
+   "ev": 0.064,
+   "units": 2.0,
+   "signal": "the big side",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.05479263516081523,
+    "rec": 0.09666911669296929,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.15,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 45,
+    "money": 48,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 55,
+     "money": 52
+    }
+   },
+   "bigboy": true,
+   "big_side": {
+    "player": "Nicolas Hague",
+    "weight": 245.0,
+    "vs": "Brady Tkachuk",
+    "vs_weight": 226.0
+   },
+   "id": "bigboys-2026-12-28-401893014-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NHL",
+    "Market: SPREAD",
+    "Odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Nicolas Hague (245 lbs) outweighs Brady Tkachuk (226 lbs). Nashville Predators +1.5 tips the scale at -172 on bet365 NJ (63.2% implied, 60.9% lean). 67.3% to win the bout, EV +6.4% per unit. Our SPREAD bouts: 14-5-0, +11.3u. Sizing x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. See you at the weigh-in. Big side: Nicolas Hague (245 lbs) vs Brady Tkachuk (226 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401910208",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-29T01:00Z",
+   "matchup": "Cleveland Cavaliers @ Boston Celtics",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Cleveland Cavaliers",
+   "pick": "Cleveland Cavaliers +10.5",
+   "line": 10.5,
+   "open_line": 10.5,
+   "price": -116,
+   "open_price": -110,
+   "implied": 0.537,
+   "fair": 0.513,
+   "prob": 0.5778,
+   "ev": 0.0759,
+   "units": 2.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.043297540699689385,
+    "rec": 0.08676158742113513,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.75,
+    "heavy": 0.62,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nba/odds",
+   "fetched_from": "https://www.actionnetwork.com/nba/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 51,
+    "money": 66,
+    "source_url": "https://www.actionnetwork.com/nba/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 49,
+     "money": 34
+    }
+   },
+   "bigboy": true,
+   "big_side": {
+    "player": "Ernest Udeh Jr.",
+    "weight": 266.0,
+    "vs": "Amari Williams",
+    "vs_weight": 262.0
+   },
+   "id": "bigboys-2026-12-28-401910208-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Ernest Udeh Jr. (266 lbs) outweighs Amari Williams (262 lbs). A small man can have a big game. A big man IS a big game. bet365 NJ weighs Cleveland Cavaliers +10.5 in at -116: 53.7% implied, 51.3% after the juice cut. My number: 57.8% to cash, EV +7.6% per unit. Record in SPREAD plays: 14-5-0, +11.3u, so it's x1.60. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Ernest Udeh Jr. (266 lbs) vs Amari Williams (262 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401893016",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-29T00:00Z",
+   "matchup": "Tampa Bay Lightning @ Carolina Hurricanes",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Tampa Bay Lightning",
+   "pick": "Tampa Bay Lightning +1.5",
+   "line": 1.5,
+   "open_line": 1.5,
+   "price": -134,
+   "open_price": -175,
+   "implied": 0.5726,
+   "fair": 0.5507,
+   "prob": 0.6072,
+   "ev": 0.0603,
+   "units": 2.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.5779511974171037,
+    "rec": -0.12654700115806145,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.55,
+    "heavy": 0.675,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "bet365 NJ",
+   "source_name": "Action Network",
+   "source_url": "https://www.actionnetwork.com/nhl/odds",
+   "fetched_from": "https://www.actionnetwork.com/nhl/odds",
+   "read_at": "2026-12-28T17:01:26+00:00",
+   "books_checked": [
+    "BetMGM NJ (Action Network)",
+    "BetRivers NJ (Action Network)",
+    "DK NJ (Action Network)",
+    "DraftKings (ESPN)",
+    "FanDuel NJ (Action Network)",
+    "Fanatics NJ (Action Network)",
+    "bet365 NJ (Action Network)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "public": {
+    "tickets": 38,
+    "money": 27,
+    "source_url": "https://www.actionnetwork.com/nhl/odds",
+    "read_at": "2026-12-28T17:01:26+00:00",
+    "other": {
+     "tickets": 62,
+     "money": 73
+    }
+   },
+   "bigboy": true,
+   "big_side": {
+    "player": "Erik Cernak",
+    "weight": 232.0,
+    "vs": "Jordan Staal",
+    "vs_weight": 220.0
+   },
+   "id": "bigboys-2026-12-28-401893016-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T17:01:17.122722+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NHL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Somebody reinforce the floor. Not enough props today, so I take the big side: Erik Cernak (232 lbs) outweighs Jordan Staal (220 lbs). On bet365 NJ's scale: Tampa Bay Lightning +1.5 -134, 57.3% implied, 55.1% fair. Opened +1.5 -175; market has shifted 5.8% away from this side. Records say Tampa Bay Lightning is overvalued by ~2.5%. Scale says 60.7% to hit and +6.0% per unit. Memory: SPREAD plays are 14-5-0, +11.3u (sizing x1.60). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. The bigger they are, the bigger the payout. Big side: Erik Cernak (232 lbs) vs Jordan Staal (220 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -5090,15 +5506,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.10241,
-   "rec": 0.03449,
-   "dog": -0.0988,
-   "home": -0.22541,
-   "over": 0.21422,
-   "long": -0.05187,
-   "heavy": 0.22544,
-   "philly": 0.10904,
-   "russian": -0.15561
+   "move": 0.16239,
+   "rec": 0.03506,
+   "dog": -0.09844,
+   "home": -0.24243,
+   "over": 0.21362,
+   "long": -0.05169,
+   "heavy": 0.24318,
+   "philly": 0.10901,
+   "russian": -0.15468
   },
   "segments": {
    "Play: Russian hockey": {
@@ -5214,12 +5630,12 @@
     "pl": -0.123
    },
    "Play: Big side": {
-    "n": 18,
-    "w": 13,
-    "l": 5,
+    "n": 21,
+    "w": 15,
+    "l": 6,
     "p": 0,
-    "risked": 26.5,
-    "pl": 9.955
+    "risked": 33.5,
+    "pl": 11.294
    },
    "League: NHL": {
     "n": 3,
@@ -5230,20 +5646,20 @@
     "pl": -1.58
    },
    "Market: ML": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.5,
-    "pl": -2.5
+    "risked": 4.5,
+    "pl": -1.019
    },
    "Odds: fav (-149 to -101)": {
-    "n": 21,
-    "w": 14,
-    "l": 7,
+    "n": 24,
+    "w": 16,
+    "l": 8,
     "p": 0,
-    "risked": 29.0,
-    "pl": 8.767
+    "risked": 36.0,
+    "pl": 10.106
    },
    "Play: Lightest on team": {
     "n": 7,
@@ -5270,20 +5686,20 @@
     "pl": -3.751
    },
    "League: NBA": {
-    "n": 10,
-    "w": 8,
+    "n": 11,
+    "w": 9,
     "l": 2,
     "p": 0,
-    "risked": 13.0,
-    "pl": 6.042
+    "risked": 15.0,
+    "pl": 7.523
    },
    "Market: SPREAD": {
-    "n": 17,
-    "w": 13,
-    "l": 4,
+    "n": 19,
+    "w": 14,
+    "l": 5,
     "p": 0,
-    "risked": 25.0,
-    "pl": 11.455
+    "risked": 30.0,
+    "pl": 11.313
    },
    "League: NCAAF": {
     "n": 3,
@@ -5310,12 +5726,12 @@
     "pl": -0.268
    },
    "League: NFL": {
-    "n": 6,
-    "w": 4,
-    "l": 2,
+    "n": 8,
+    "w": 5,
+    "l": 3,
     "p": 0,
-    "risked": 10.5,
-    "pl": 4.493
+    "risked": 15.5,
+    "pl": 4.351
    },
    "Odds: big fav (-175 to -150)": {
     "n": 1,
@@ -5327,6 +5743,110 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Dojo notes: Graded 3: 2-1-0, +1.34u. Trusting line movement more now (weight +0.102 -> +0.162). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (14-5, +11.3u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.34,
+      "picks": [
+       {
+        "pick": "Jacksonville Jaguars -3.5",
+        "price": -106,
+        "units": 2.5,
+        "result": "win",
+        "pl": 2.36,
+        "final": "Jacksonville Jaguars 30, Dallas Cowboys 24"
+       },
+       {
+        "pick": "Tennessee Titans +2.5",
+        "price": 109,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "Tennessee Titans 10, Las Vegas Raiders 16"
+       },
+       {
+        "pick": "Utah Jazz ML",
+        "price": -135,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.48,
+        "final": "Utah Jazz 122, Sacramento Kings 117"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1024,
+      "new": 0.1624,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.2254,
+      "new": 0.2432,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.2254,
+      "new": -0.2424,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.02,
+      "before": 0.759,
+      "after": 0.906
+     },
+     {
+      "kind": "segment",
+      "key": "League: NFL",
+      "w": 5,
+      "l": 3,
+      "p": 0,
+      "pl": 4.35,
+      "before": 1.376,
+      "after": 1.288
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 14,
+      "l": 5,
+      "pl": 11.31
+     }
+    ]
+   },
    {
     "date": "2026-12-27",
     "text": "Dojo notes: Graded 2: 2-0-0, +4.34u. Trusting line movement more now (weight +0.040 -> +0.102). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (13-4, +11.5u). Leaning in.",
@@ -8595,7 +9115,7 @@
     ]
    }
   ],
-  "graded": 62,
+  "graded": 65,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -8778,6 +9298,20 @@
      "philly": 0.10904,
      "russian": -0.15561
     }
+   },
+   {
+    "date": "2026-12-28",
+    "w": {
+     "move": 0.16239,
+     "rec": 0.03506,
+     "dog": -0.09844,
+     "home": -0.24243,
+     "over": 0.21362,
+     "long": -0.05169,
+     "heavy": 0.24318,
+     "philly": 0.10901,
+     "russian": -0.15468
+    }
    }
   ]
  },
@@ -8811,20 +9345,23 @@
   ],
   "2026-12-27": [
    "No props today: props paused: out of Odds API credits (3 left, 50 needed). No first-basket pick today: props paused: out of Odds API credits (3 left, 50 needed). No Philly-college grad pick today: no prop on Cam Whitmore, Chris Myarick, David Martin-Robinson, Donte DiVincenzo and others was priced in his range. No Russian hockey player pick today: no prop on Alexander Romanov, Alexey Toropchenko, Anton Silaev, Dmitri Voronkov and others was priced in his range."
+  ],
+  "2026-12-28": [
+   "No props today: props paused: out of Odds API credits (0 left, 50 needed). No first-basket pick today: props paused: out of Odds API credits (0 left, 50 needed). No Philly-college grad pick today: no prop on Cam Whitmore, Collin Gillespie, Donte DiVincenzo, Rasheer Fleming and others was priced in his range. No Russian hockey player pick today: no prop on Alexander Nikishin, Andrei Svechnikov, Andrei Vasilevskiy, Daniil Tarasov and others was priced in his range."
   ]
  },
- "updated": "2026-12-27T23:40:21.823244+00:00",
+ "updated": "2026-12-28T17:01:17.122722+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 21,
-  "losses": 20,
+  "wins": 23,
+  "losses": 21,
   "pushes": 0,
   "voids": 1,
-  "pending": 3,
-  "units": 2.46,
-  "risked": 49.0,
-  "roi": 0.0502,
-  "win_pct": 0.5122
+  "pending": 5,
+  "units": 3.8,
+  "risked": 56.0,
+  "roi": 0.0679,
+  "win_pct": 0.5227
  },
  "record_start": "2026-12-19"
 }

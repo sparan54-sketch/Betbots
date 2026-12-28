@@ -414,6 +414,9 @@
     border: 1px solid #cbb983; }
   .below .notice::before { left: 22px; transform: rotate(-8deg); } .below .notice::after { right: 22px; transform: rotate(7deg); }
   .below .notice svg { width: 190px; height: auto; display: block; }
+  .below .notice .ry-bow { transform-box: view-box; animation: ry-bow 5s ease-in-out infinite; }
+  @keyframes ry-bow { 0%, 38%, 100% { transform: scaleY(1); } 52%, 66% { transform: scaleY(.8); } }
+  @media (prefers-reduced-motion: reduce) { .below .notice .ry-bow { animation: none; } }
   .below .notice h3 { font: 400 38px/1 Bungee, sans-serif; color: #c62828; letter-spacing: 6px; margin: 0 0 10px; text-shadow: none; }
   .below .notice .msg { font: 800 19px/1.35 Inter, system-ui, sans-serif; text-transform: uppercase; margin: 0 0 12px; color: #1b1b1b; }
   .below .notice .msg b { color: #c62828; }
@@ -3085,10 +3088,23 @@ const NOTICES = {
   joey: { art: "gary", name: "Gary", quote: "\"Oh, the bets? Yeah. I'll do the bets, I guess.\"" },
   kok: { art: "dale", name: "Dale", quote: "\"I don't really watch sports. Which one has the hoops?\"" },
   lan: { art: "skeeter", name: "Skeeter", quote: "\"Is this the line for the bathroom?\"" },
-  chode: { art: "wendell", name: "Wendell", quote: "\"I'd put it all on the blue team. No reason.\"" },
+  // Joe's picture (img/ryemoto.png, 520x599, cut out of its canal): he bows from the belt (y 247), his legs and the boat
+  // stay where they are, so his feet never leave the deck
+  chode: { img: "img/ryemoto.png", w: 520, h: 599, waist: 247, torso: 358, name: "Ryemoto Tagamelder",
+           quote: "\"He bows to the board. Then he bets the whole thing.\"" },
   bigboys: { art: "timmy", name: "Lil' Timmy", quote: "\"Whatever, bro.\"" },
 };
 const NOTICE_BOT = { joey: "joey", kok: "kok", lan: "monkey", chode: "chode", bigboys: "bigboys" };
+function noticePhoto(n) {
+  // the upper body (above the belt, left of the boat's canopy) is a second copy of the picture that bows; the first
+  // copy shows everything else. They overlap by 1px at the belt so no seam shows.
+  const img = `<image href="${n.img}" width="${n.w}" height="${n.h}"/>`;
+  return `<svg class="n-photo" viewBox="0 0 ${n.w} ${n.h}" role="img" aria-label="${esc(n.name)}, the replacement: a smiling bearded man in a straw hat and a blue kimono, holding an oar in a wooden boat, bowing">
+    <defs><clipPath id="ry-up"><rect width="${n.torso}" height="${n.waist + 1}"/></clipPath>
+      <clipPath id="ry-down"><path d="M0 ${n.waist}H${n.torso}V0H${n.w}V${n.h}H0Z"/></clipPath></defs>
+    <g clip-path="url(#ry-down)">${img}</g>
+    <g class="ry-bow" style="transform-origin:${n.torso / 2}px ${n.waist}px"><g clip-path="url(#ry-up)">${img}</g></g></svg>`;
+}
 function noticeHtml(n, b) {
   const done = b && b.history, when = done ? `Records reset ${esc(dayLabel(b.record_start))}....` : "Tomorrow records reset....";
   let before = "";
@@ -3098,7 +3114,7 @@ function noticeHtml(n, b) {
     before = `<p class="fine" style="border:0;padding:0;margin:0 0 6px">${esc(b.bot.name)} before the reset: ${c("win")}-${c("loss")}-${c("push")}, ${fmtU(pl)} (kept in the match history; his learning carries over)</p>`;
   }
   return `<aside class="notice" role="note" aria-label="Notice from management">
-    <svg viewBox="0 0 200 220" role="img" aria-label="${esc(n.name)}, the replacement">${NOTICE_ART[n.art]}</svg>
+    ${n.img ? noticePhoto(n) : `<svg viewBox="0 0 200 220" role="img" aria-label="${esc(n.name)}, the replacement">${NOTICE_ART[n.art]}</svg>`}
     <div><h3>NOTICE</h3>
       <p class="msg">${when} All bots <b>retired/terminated</b> and replaced with him if <b>-25 units</b> at any point.</p>
       <p class="who">Meet your replacement: <span>${esc(n.name)}</span></p>

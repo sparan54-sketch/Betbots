@@ -959,8 +959,22 @@ def fill_cards(states, games, now, label):
             card, st["_alt_note"] = altspreads.apply(bot, st, card, ranked, now, label,
                                                      slots=altspreads.SLOTS - sum(1 for p in today if p.get("alt_spread")))
             card += top_up(bot, st, games, today + card, k - len(card), now)
+            card = joey_top_up_units(today, card, label)
         print(f"  {bot.name}: +{len(card)} to reach {len(today) + len(card)}")
         out[slug] = record(bot, st, card, now, label)
+    return out
+
+
+def joey_top_up_units(posted, card, label):
+    """Joey risks at least 10u a day. A top-up leaves his posted picks as staked and grows only the new ones, in
+    half-unit steps, until the day adds up to 10u (Dec 28, 2026: Campbell's 1.5u went out, Giants came in at 1u)."""
+    if not card or label < altprops.CARD_RISK_FROM:
+        return card
+    steps = round((altprops.DAILY_RISK - sum(float(p.get("units") or 0) for p in posted + card)) / altprops.STEP)
+    out = [dict(p) for p in card]
+    for i in range(max(steps, 0)):
+        p = out[i % len(out)]
+        p["units"] = round(float(p.get("units") or 0) + altprops.STEP, 2)
     return out
 
 
@@ -969,6 +983,7 @@ def card_breaks(slug, picks, label):
     holds 4), Joey's 2 alt props + 3 alt spreads, El Chapo's 10u. Empty = the card is legal. Printed after every
     publish and by `python -m betbots check`, so a card that quietly lost a rule never goes out as if it were fine."""
     bot, out = BOTS[slug], []
+    picks = [p for p in picks if not p.get("withdrawn")]   # a pick pulled before its game is off the card
     if bot.retired or slug == "marty" or not picks:
         return out
     want = 4 if slug == "ceo" else CARD_SIZE
@@ -981,6 +996,9 @@ def card_breaks(slug, picks, label):
             out.append(f"{n_prop} alt props, the rule is 2 (+200 or longer)")
         if n_spread != altspreads.SLOTS:
             out.append(f"{n_spread} alt spreads, the rule is {altspreads.SLOTS}")
+        u = round(sum(float(p.get("units") or 0) for p in picks), 2)
+        if u < altprops.DAILY_RISK:
+            out.append(f"{u}u staked, the rule is at least {altprops.DAILY_RISK:g}u")
     if slug == "cartel":
         u = round(sum(p.get("units") or 0 for p in picks), 2)
         if u != 10:

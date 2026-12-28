@@ -9040,80 +9040,6 @@
    "reasoning": "The phone rang early today. We don't chase longshots. We collect. Look at bet365 NJ: Cornell Big Red +15.5 -111. Implied 52.6%, true number 50.2%. Started life at +12.5 -109; 9.0% of movement away from this side since. Records say Cornell Big Red is undervalued by ~18.9%. Numbers guy says 56.0% to land and +6.5% a unit, and I pay him too much to argue. Family history on SPREAD plays: 28-33-0, -3.6u (sizing x1.04). Go have a cannoli."
   },
   {
-   "event_id": "401906799",
-   "source": "espn",
-   "league": "NCAAB",
-   "league_name": "College Basketball",
-   "start": "2026-12-29T00:30Z",
-   "matchup": "Campbell Fighting Camels @ Mississippi State Bulldogs",
-   "market": "SPREAD",
-   "side": "away",
-   "team": "Campbell Fighting Camels",
-   "pick": "Campbell Fighting Camels +18.5",
-   "line": 18.5,
-   "open_line": 16.5,
-   "price": -110,
-   "open_price": -113,
-   "implied": 0.5238,
-   "fair": 0.5,
-   "prob": 0.5525,
-   "ev": 0.0548,
-   "units": 1.5,
-   "signal": "fade (line moved against)",
-   "bucket": "fav (-149 to -101)",
-   "features": {
-    "move": -0.6,
-    "rec": 0.7404757431257516,
-    "dog": 0.0,
-    "home": -1.0,
-    "over": 0.0,
-    "long": 0.0,
-    "sharp": -1.3
-   },
-   "forced": false,
-   "seg_mult": 1.038,
-   "book": "bet365 NJ",
-   "source_name": "Action Network",
-   "source_url": "https://www.actionnetwork.com/ncaab/odds",
-   "fetched_from": "https://www.actionnetwork.com/ncaab/odds",
-   "read_at": "2026-12-28T17:01:20+00:00",
-   "books_checked": [
-    "BetMGM NJ (Action Network)",
-    "BetRivers NJ (Action Network)",
-    "DK NJ (Action Network)",
-    "DraftKings (ESPN)",
-    "FanDuel NJ (Action Network)",
-    "Fanatics NJ (Action Network)",
-    "HardRock NJ (Action Network)",
-    "bet365 NJ (Action Network)",
-    "theScore Bet NJ (Action Network)"
-   ],
-   "fallback": false,
-   "wildcard": false,
-   "public": {
-    "tickets": 53,
-    "money": 27,
-    "source_url": "https://www.actionnetwork.com/ncaab/odds",
-    "read_at": "2026-12-28T17:01:20+00:00",
-    "other": {
-     "tickets": 47,
-     "money": 73
-    }
-   },
-   "id": "joey-2026-12-28-401906799-SPREAD-away",
-   "date": "2026-12-28",
-   "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
-   "segments": [
-    "League: NCAAB",
-    "Market: SPREAD",
-    "Odds: fav (-149 to -101)",
-    "Signal: fade (line moved against)"
-   ],
-   "reasoning": "Before you ask: yes, I checked the injuries. They wanna give us all those points? Thank you very much. bet365 NJ has Campbell Fighting Camels +18.5 -110 (52.4% implied, 50.0% no-vig). Opened +16.5 -113; market has shifted 6.0% away from this side. Win-loss books have Campbell Fighting Camels undervalued by roughly 14.8%. My accountant says 55.2% to cash, EV +5.5% per unit. Memory: SPREAD plays are 28-33-0, -3.6u (sizing x1.04). That's the way it's done."
-  },
-  {
    "event_id": "401910210",
    "source": "espn",
    "league": "NBA",
@@ -9296,6 +9222,112 @@
     "Prop odds: dog (+200 to +399)"
    ],
    "reasoning": "The consigliere ran the numbers twice. Allen is on my short list today. The family takes the bigger number on him. DraftKings is hangin' Jarrett Allen Over 14.5 points at +231: 30.2% implied, 28.5% once you strip the juice. We got it 28.3% to hit, which works out to -6.2% on every unit. The ledger on player props plays reads 10-17-0, -33.0u; sizing x0.35. Put it on the books."
+  },
+  {
+   "event_id": "401873155",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2026-12-29T01:15Z",
+   "matchup": "New York Giants @ Detroit Lions",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "New York Giants",
+   "pick": "New York Giants +6",
+   "line": 6.0,
+   "open_line": null,
+   "price": 105,
+   "open_price": null,
+   "implied": 0.4878,
+   "fair": 0.4739,
+   "prob": 0.4927,
+   "ev": -0.0047,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -0.44999999999999996,
+    "rec": 0.24238293991522805,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": -0.05
+   },
+   "forced": true,
+   "seg_mult": 0.874,
+   "book": "BetMGM",
+   "source_name": "ParlayAPI",
+   "source_url": "https://parlay-api.com/v1/sports/americanfootball_nfl/events/2d0f57018fd182d70aec6dea0530b3ca/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "fetched_from": "https://parlay-api.com/v1/sports/americanfootball_nfl/events/2d0f57018fd182d70aec6dea0530b3ca/odds?regions=us&markets=alternate_spreads&oddsFormat=american&dateFormat=iso",
+   "read_at": "2026-12-28T19:48:30+00:00",
+   "books_checked": [
+    "BetMGM (ParlayAPI)",
+    "BetRivers (ParlayAPI)",
+    "Parx Casino (ParlayAPI)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "public": {
+    "tickets": 32,
+    "money": 31,
+    "source_url": "https://www.actionnetwork.com/nfl/odds",
+    "read_at": "2026-12-28T19:48:26+00:00",
+    "other": {
+     "tickets": 68,
+     "money": 69
+    }
+   },
+   "alt_spread": {
+    "original": {
+     "pick": "New York Giants +6.5",
+     "market": "SPREAD",
+     "side": "away",
+     "line": 6.5,
+     "price": 102,
+     "implied": 0.495,
+     "fair": 0.4739,
+     "prob": 0.4927,
+     "ev": -0.0047,
+     "book": "bet365 NJ",
+     "source_name": "Action Network",
+     "source_url": "https://www.actionnetwork.com/nfl/odds",
+     "fetched_from": "https://www.actionnetwork.com/nfl/odds",
+     "read_at": "2026-12-28T19:48:26+00:00",
+     "books_checked": [
+      "BetMGM NJ (Action Network)",
+      "BetRivers NJ (Action Network)",
+      "DK NJ (Action Network)",
+      "DraftKings (ESPN)",
+      "FanDuel NJ (Action Network)",
+      "Fanatics NJ (Action Network)",
+      "HardRock NJ (Action Network)",
+      "bet365 NJ (Action Network)"
+     ],
+     "open_line": 5.5,
+     "open_price": -110,
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "League: NFL",
+      "Market: SPREAD",
+      "Odds: fav (-149 to -101)",
+      "Signal: fade (line moved against)"
+     ]
+    },
+    "why_original": "Before you ask: yes, I checked the injuries. Small price, plus side. The house can live with that. The window at bet365 NJ says New York Giants +6.5 +102: 49.5% on paper, 47.4% honest. Opened +5.5 -110; market has shifted 4.5% away from this side. Check the ledger: New York Giants is undervalued by ~4.9%. 49.3% it comes through; the expected take is -0.5% per unit. Memory: SPREAD plays are 28-33-0, -3.6u (sizing x0.87). Slow night on the street: no real edge, so it's the minimum play at the minimum size. Now get outta here."
+   },
+   "id": "joey-2026-12-28-401873155-SPREAD-away",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T19:48:21.621290+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: short dog (+100 to +199)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Before you ask: yes, I checked the injuries. Small price, plus side. The house can live with that. The window at bet365 NJ says New York Giants +6.5 +102: 49.5% on paper, 47.4% honest. Opened +5.5 -110; market has shifted 4.5% away from this side. Check the ledger: New York Giants is undervalued by ~4.9%. 49.3% it comes through; the expected take is -0.5% per unit. Memory: SPREAD plays are 28-33-0, -3.6u (sizing x0.87). Slow night on the street: no real edge, so it's the minimum play at the minimum size. Now get outta here. We don't lay juice in this family. New York Giants +6.5 +102 becomes New York Giants +6 +105 at BetMGM."
   }
  ],
  "brain": {
@@ -14056,7 +14088,7 @@
    }
   ]
  },
- "updated": "2026-12-28T17:01:17.122722+00:00",
+ "updated": "2026-12-28T19:48:21.621290+00:00",
  "summary": {
   "wins": 17,
   "losses": 27,

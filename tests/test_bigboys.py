@@ -2,7 +2,7 @@ import unittest
 from datetime import datetime, timezone
 from unittest import mock
 
-from betbots import altlines, bigboys, engine
+from betbots import altlines, bigboys, engine, kalshiprops
 from betbots import brain as B
 from betbots.personas import BOTS
 from tests.test_joey_prop import odds
@@ -98,7 +98,8 @@ class Reads(unittest.TestCase):
         self.assertEqual(read, ["oa2", "oa3"])   # Philly game first, then the Russian's NHL game; 3+1 credits
 
     def test_no_key_and_low_credits(self):
-        with mock.patch.object(altlines, "api_key", return_value=None):
+        with mock.patch.object(altlines, "api_key", return_value=None), \
+                mock.patch.object(kalshiprops, "event_odds", return_value=None):   # Kalshi has nothing either
             self.assertEqual(bigboys.candidates(GAMES, NOW, roster_of=roster_of)[0], [])
         with mock.patch.dict(altlines.CREDITS, {"left": 10}), mock.patch.object(altlines, "api_key", return_value="k"):
             rows, note = bigboys.candidates(GAMES, NOW, list_events=evs, roster_of=roster_of,

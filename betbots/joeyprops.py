@@ -21,7 +21,7 @@ that stat group (a quarterback with no carries) counts as 0.
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import altlines, espn, espnprops, props
+from . import altlines, espn, espnprops, kalshiprops, props
 from .odds import fmt, implied, odds_bucket
 
 SOURCE = "The Odds API"
@@ -123,6 +123,13 @@ def candidates(games, taken=(), lo=-175, hi=1000, now=None, fetch=None, list_eve
     left = altlines.CREDITS["left"]
     if left is not None and left < MIN_CREDITS:
         why = f"{props.PAUSED} ({left} left, {MIN_CREDITS} needed)"
+    if why and live:
+        # no Odds API read today: Kalshi's player contracts (free, public) are the backup for what ESPN didn't cover
+        for g in pool:
+            got = kalshiprops.event_odds(g)
+            if got:
+                out += _rows(g, got, lo, hi, kalshiprops.SOURCE)
+        print(f"  Joey player props: Odds API off ({why}); {len(out)} prop side(s) in range from ESPN and Kalshi")
     if why:
         if not out:
             return [], why
@@ -148,6 +155,11 @@ def candidates(games, taken=(), lo=-175, hi=1000, now=None, fetch=None, list_eve
         read += 1
         out += _rows(g, odds, lo, hi, SOURCE)
     left = altlines.CREDITS["left"]
+    if live and pool and not any(r["source_name"] == SOURCE for r in out) and (left is None or left < MIN_CREDITS):
+        for g in pool:            # the Odds API reads failed or ran dry: Kalshi's prices for the same games
+            got = kalshiprops.event_odds(g)
+            if got:
+                out += _rows(g, got, lo, hi, kalshiprops.SOURCE)
     print(f"  Joey player props: read {read} game(s), about {spent} credit(s), {len(out)} prop side(s) in range"
           + (f"; {left} credits left" if left is not None else ""))
     if not out:

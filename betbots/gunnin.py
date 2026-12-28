@@ -26,7 +26,7 @@ left, or with no ODDS_API_KEY, he plays the free board only and the note says wh
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import altlines, espn, joeyprops, props
+from . import altlines, espn, joeyprops, props, kalshiprops
 from .odds import implied, in_range, no_vig, odds_bucket
 
 LO, HI = 250, 2500
@@ -326,6 +326,22 @@ def prop_candidates(game, read, lo=LO, hi=HI):
     return out
 
 
+def kalshi_props(games, taken, ok_time, lo=LO, hi=HI):
+    """His anytime goal and touchdown props from Kalshi's player contracts, for a day The Odds API can't be read."""
+    out = []
+    for g in sorted([g for g in games if g["league"] in PROP_MARKETS and g["event_id"] not in taken
+                     and not g.get("historical") and ok_time(g["start"])], key=lambda g: g["start"]):
+        odds = kalshiprops.event_odds(g)
+        if not odds:
+            continue
+        for r in prop_candidates(g, {"data": odds, "url": odds["url"], "read_at": odds["read_at"]}, lo, hi):
+            r["source_name"] = kalshiprops.SOURCE
+            r["fetched_from"] = odds["fetched_from"]
+            r["books_checked"] = [x.replace(f"({SOURCE})", f"({kalshiprops.SOURCE})") for x in r["books_checked"]]
+            out.append(r)
+    return out
+
+
 def box_tds(summary, player):
     """(touchdowns scored, None) for an NFL player: rushing, receiving, returns and defense (not passing)."""
     seen, tds = False, 0.0
@@ -374,11 +390,15 @@ def extras(games, now, taken=(), ok_time=None, lo=LO, hi=HI, budget=CREDIT_BUDGE
     ok_time = ok_time or (lambda t: espn.parse_time(t) > now + timedelta(minutes=10))
     live = api is None
     if live:
+        why = None
         if not altlines.api_key():
-            return [], {}, "No tennis, alt lines or props today: no ODDS_API_KEY, so there's no verified price."
-        left = altlines.CREDITS["left"]
-        if left is not None and left < MIN_CREDITS:
-            return [], {}, f"No tennis, alt lines or props today: out of Odds API credits ({left} left)."
+            why = "No tennis, alt lines or props today: no ODDS_API_KEY, so there's no verified price"
+        elif altlines.CREDITS["left"] is not None and altlines.CREDITS["left"] < MIN_CREDITS:
+            why = f"No tennis or alt lines today: out of Odds API credits ({altlines.CREDITS['left']} left)"
+        if why:
+            got = kalshi_props(games, taken, ok_time, lo, hi)
+            print(f"  Gunnin' extras: Odds API off; {len(got)} anytime prop side(s) in range from Kalshi")
+            return got, {}, why + (". His anytime props come from Kalshi instead." if got else ".")
         api = _LiveApi()
     out, drops, notes, spent = [], {}, [], 0
 
@@ -441,6 +461,9 @@ def extras(games, now, taken=(), ok_time=None, lo=LO, hi=HI, budget=CREDIT_BUDGE
                                        lo, hi)
         except Exception as ex:
             print(f"  Gunnin' prop read failed for {g['event_id']} ({type(ex).__name__})")
+    left = altlines.CREDITS["left"]
+    if live and not any(r["market"] == "PROP" for r in out) and (left is None or left < MIN_CREDITS):
+        out += kalshi_props(games, taken, ok_time, lo, hi)     # the Odds API reads failed or ran dry: Kalshi's instead
     out = [r for r in out if r["event_id"] not in taken]
     kinds = {"tennis": sum(r["league"] == "TENNIS" for r in out), "alt": sum(bool(r.get("alt_line")) for r in out),
              "props": sum(r["market"] == "PROP" for r in out)}

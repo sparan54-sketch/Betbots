@@ -55,6 +55,17 @@ def kok_choose(ncaaw, prop_rows, games=(), dev=(), note=None, other=()):
     return card, st
 
 
+_offline = mock.patch("betbots.kalshiprops.event_odds", return_value=None)   # these cards never read Kalshi live
+
+
+def setUpModule():
+    _offline.start()
+
+
+def tearDownModule():
+    _offline.stop()
+
+
 class FullNight(unittest.TestCase):
     def test_five_ncaaw_plus_two_props(self):
         card, st = kok_choose(women(8), shots(4))

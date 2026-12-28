@@ -2,7 +2,7 @@ import unittest
 from datetime import datetime, timezone
 from unittest import mock
 
-from betbots import engine, gunnin
+from betbots import engine, gunnin, kalshiprops
 from betbots import brain as B
 from betbots.personas import BOTS
 
@@ -207,7 +207,8 @@ class Reads(unittest.TestCase):
         self.assertEqual(api.calls[3][1], "player_goal_scorer_anytime")
 
     def test_no_key_means_free_board_only(self):
-        with mock.patch.dict("os.environ", {"ODDS_API_KEY": ""}):
+        with mock.patch.dict("os.environ", {"ODDS_API_KEY": ""}), \
+                mock.patch.object(kalshiprops, "event_odds", return_value=None):   # and Kalshi has none either
             out, _, note = gunnin.extras([GAME], NOW)
         self.assertEqual(out, [])
         self.assertIn("no ODDS_API_KEY", note)

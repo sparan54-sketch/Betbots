@@ -34,7 +34,7 @@ ESPN's play-by-play; a player who doesn't play voids it.
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import altlines, espn, joeyprops, props
+from . import kalshiprops, altlines, espn, joeyprops, props
 from .odds import implied, odds_bucket
 
 LEAGUES = ("NBA", "NFL", "NHL")
@@ -116,7 +116,7 @@ def _order(pool, roster_of):
 
 
 def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CREDIT_BUDGET, fetch=None,
-               list_events=None, roster_of=None):
+               list_events=None, roster_of=None, _backup=None):
     """Every main-line prop side priced today on the players he cares about, each tagged with the player's weight,
     whether he's the heaviest priced player in his game or the lightest priced player on his team, his Philly school
     and his Russian birthplace.
@@ -127,34 +127,44 @@ def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CRED
             and ok_time(g["start"])]
     if not pool:
         return [], "no NBA, NFL or NHL games left to price player props on"
+    backup = _backup     # why The Odds API is off today; Kalshi's player contracts stand in for it
+    if fetch is None and list_events is None:
+        left = altlines.CREDITS["left"]
+        if not altlines.api_key():
+            backup = "no ODDS_API_KEY, so there's no verified prop price"
+        elif left is not None and left < props.MIN_CREDITS:
+            backup = f"{props.PAUSED} ({left} left, {props.MIN_CREDITS} needed)"
     fetch = fetch or joeyprops.event_odds
     if list_events is None:
-        if not altlines.api_key():
-            return [], "no ODDS_API_KEY, so there's no verified prop price"
         list_events = altlines.events
     left = altlines.CREDITS["left"]
-    if left is not None and left < props.MIN_CREDITS:
+    if not backup and left is not None and left < props.MIN_CREDITS:
         return [], f"{props.PAUSED} ({left} left, {props.MIN_CREDITS} needed)"
     live = fetch is joeyprops.event_odds
     out, spent, read, evs = [], 0, 0, {}
     for g in _order(pool, roster_of):
         lg = g["league"]
-        c = joeyprops.cost(lg, g["event_id"]) if live else len(joeyprops.MARKETS[lg])
-        if read >= MAX_READS or spent + c > budget:
-            continue
-        used0 = altlines.CREDITS["used"]
-        try:
-            if lg not in evs:
-                evs[lg] = list_events(lg)
-            matchup = f"{g['away']['name']} @ {g['home']['name']}"
-            e = altlines.match_event(evs[lg], {"matchup": matchup, "start": g["start"]})
-            if not e:
+        matchup = f"{g['away']['name']} @ {g['home']['name']}"
+        if backup:
+            odds = kalshiprops.event_odds(g)
+            if not odds:
                 continue
-            odds = fetch(lg, e["id"])
-        except Exception as ex:   # one bad read never sinks the card
-            print(f"  Big Boys prop read failed for {g['event_id']} ({type(ex).__name__})")
-            continue
-        spent += (altlines.CREDITS["used"] - used0) if live else c
+        else:
+            c = joeyprops.cost(lg, g["event_id"]) if live else len(joeyprops.MARKETS[lg])
+            if read >= MAX_READS or spent + c > budget:
+                continue
+            used0 = altlines.CREDITS["used"]
+            try:
+                if lg not in evs:
+                    evs[lg] = list_events(lg)
+                e = altlines.match_event(evs[lg], {"matchup": matchup, "start": g["start"]})
+                if not e:
+                    continue
+                odds = fetch(lg, e["id"])
+            except Exception as ex:   # one bad read never sinks the card
+                print(f"  Big Boys prop read failed for {g['event_id']} ({type(ex).__name__})")
+                continue
+            spent += (altlines.CREDITS["used"] - used0) if live else c
         read += 1
         ros = players(g, roster_of)
         rows = []
@@ -180,8 +190,11 @@ def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CRED
                                      "over": 1.0 if over else -1.0, "long": 1.0 if q["price"] >= 300 else 0.0,
                                      "heavy": heavy(who["weight"], lg), "philly": 1.0 if school else 0.0,
                                      "russian": 1.0 if russian else 0.0},
-                        "book": q["book"], "source_name": joeyprops.SOURCE, "source_url": odds["url"],
-                        "fetched_from": odds["url"], "read_at": odds["read_at"], "books_checked": q["books_checked"],
+                        "book": q["book"], "source_name": odds.get("source") or joeyprops.SOURCE,
+                        "source_url": odds["url"], "fetched_from": odds.get("fetched_from") or odds["url"],
+                        "read_at": odds["read_at"],
+                        "books_checked": [x.replace(f"({props.SOURCE})", f"({odds.get('source') or props.SOURCE})")
+                                          for x in q["books_checked"]],
                         "bigboy": True, "weight": who["weight"], "player_team": who["team"],
                         "school": school, "birthplace": (", ".join(x for x in (who.get("city"), "Russia") if x)
                                                          if russian else None),
@@ -198,6 +211,9 @@ def candidates(games, now, taken=(), ok_time=None, lo=-175, hi=1000, budget=CRED
                         r["lightest"] = r["weight"] == low and not r["heaviest"]
         out += rows
     left = altlines.CREDITS["left"]
+    if live and not backup and not out and (left is None or left < props.MIN_CREDITS):
+        return candidates(games, now, taken, ok_time, lo, hi, budget, roster_of=roster_of,
+                          _backup="the Odds API reads failed")      # so Kalshi's prices stand in
     print(f"  Big Boys props: read {read} game(s), about {spent} credit(s), {len(out)} prop side(s) in range"
           + (f"; {left} credits left" if left is not None else ""))
     if not out:

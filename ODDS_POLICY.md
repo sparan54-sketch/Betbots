@@ -60,6 +60,17 @@ given, and the notes under each one explain how the code enforces it.
     - Graded from ESPN's final score like any other pick.
     - Kalshi's prices shown on Action Network are not used (no fee, no size); Kalshi is read directly.
     - Whether Kalshi's sports contracts are available depends on where you are; check before betting one.
+  - **Kalshi player props** are the backup when The Odds API can't be read (out of credits, no key, or its reads
+    fail). NBA points, rebounds and assists; NFL passing and receiving yards and anytime touchdowns; NHL anytime
+    goals (`KXNBAPTS`, `KXNBAREB`, `KXNBAAST`, `KXNFLPASSYDS`, `KXNFLRECYDS`, `KXNFLANYTD`, `KXNHLGOAL`; see
+    `betbots/kalshiprops.py`). Joey's and El Chapo's prop board, the Big Boys board (and the Philly-grad pick
+    that reads it) and Gunnin's anytime props use it. Kok's shots on goal and the first-basket pick have no Kalshi
+    market, so they still pause.
+    - Each contract is one ladder step: "Player: 15+ points" bought YES is Over 14.5, bought NO is Under 14.5.
+      The main line is the step closest to a coin flip, as for every prop.
+    - Same price and tradability rules as above, and the step must have traded at least 25 contracts.
+    - Matched to the ESPN game by date and both team names from the contract's own rules text.
+    - Graded from ESPN's box score like every other prop.
 
 - **No futures or outrights.** Every pick is on a single game (or match) on that day's card, so it
   settles the same day or the next. Season-long, award and tournament-winner markets are never bet,

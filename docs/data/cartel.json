@@ -2933,15 +2933,17 @@
    "id": "cartel-2026-12-29-401879186-SPREAD-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: EPL",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Futbol de verdad, de liga grande. Mi jugada de futbol del d\u00eda. En Fanatics NJ pagan Brighton & Hove Albion -0.5 a +130: 43.5% impl\u00edcito, 40.8% ya sin el jugo. Arranc\u00f3 en +0.5 -205; desde entonces se ha movido 15.0% hacia nosotros. Los r\u00e9cords dicen que Brighton & Hove Albion est\u00e1 sobrevalorado por un 2.7%. Mi n\u00famero: 48.2% de que pegue, valor esperado de +10.8% por unidad. As\u00ed me ha ido en apuestas de h\u00e1ndicap: 13-10-0, +4.6u, por eso el tama\u00f1o va x0.76. Nos vemos en la ventanilla."
+   "reasoning": "\u00c9chenle ojo a esta jugada, mi gente. Futbol de verdad, de liga grande. Mi jugada de futbol del d\u00eda. En Fanatics NJ pagan Brighton & Hove Albion -0.5 a +130: 43.5% impl\u00edcito, 40.8% ya sin el jugo. Arranc\u00f3 en +0.5 -205; desde entonces se ha movido 15.0% hacia nosotros. Los r\u00e9cords dicen que Brighton & Hove Albion est\u00e1 sobrevalorado por un 2.7%. Mi n\u00famero: 48.2% de que pegue, valor esperado de +10.8% por unidad. As\u00ed me ha ido en apuestas de h\u00e1ndicap: 13-10-0, +4.6u, por eso el tama\u00f1o va x0.76. Nos vemos en la ventanilla.",
+   "final": "Brighton & Hove Albion 1, Tottenham Hotspur 1",
+   "graded_at": "2026-12-29T21:47:42.988186+00:00"
   },
   {
    "event_id": "401910214",
@@ -3243,12 +3245,12 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.43387,
-   "rec": 0.09273,
-   "dog": -0.06403,
-   "home": -0.25599,
+   "move": 0.39046,
+   "rec": 0.09683,
+   "dog": -0.09281,
+   "home": -0.22671,
    "over": 0.00072,
-   "long": -0.12917
+   "long": -0.12913
   },
   "segments": {
    "League: NCAAB": {
@@ -3284,12 +3286,12 @@
     "pl": -2.135
    },
    "League: EPL": {
-    "n": 3,
+    "n": 4,
     "w": 1,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 6.5,
-    "pl": -1.76
+    "risked": 8.0,
+    "pl": -3.26
    },
    "Market: TOTAL": {
     "n": 4,
@@ -3300,20 +3302,20 @@
     "pl": 1.092
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 4,
+    "n": 5,
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 8.0,
-    "pl": -3.26
+    "risked": 9.5,
+    "pl": -4.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 23,
+    "n": 24,
     "w": 13,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 48.0,
-    "pl": 0.193
+    "risked": 49.5,
+    "pl": -1.307
    },
    "League: NBA": {
     "n": 15,
@@ -3324,12 +3326,12 @@
     "pl": -8.918
    },
    "Market: SPREAD": {
-    "n": 23,
+    "n": 24,
     "w": 13,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 42.5,
-    "pl": 4.642
+    "risked": 44.0,
+    "pl": 3.142
    },
    "Odds: fav (-149 to -101)": {
     "n": 26,
@@ -3373,6 +3375,124 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-29",
+    "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -1.50u. Ahora conf\u00edo menos en el movimiento de la l\u00ednea (peso +0.434 -> +0.390). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (13-11, +3.1u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Brighton & Hove Albion -0.5",
+        "price": 130,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Brighton & Hove Albion 1, Tottenham Hotspur 1"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4339,
+      "new": 0.3905,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.256,
+      "new": -0.2267,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.064,
+      "new": -0.0928,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0927,
+      "new": 0.0968,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: EPL",
+      "w": 1,
+      "l": 3,
+      "p": 0,
+      "pl": -3.26,
+      "before": 0.859,
+      "after": 0.77
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -4.76,
+      "before": 0.77,
+      "after": 0.702
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 13,
+      "l": 11,
+      "p": 0,
+      "pl": 3.14,
+      "before": 1.146,
+      "after": 1.094
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 13,
+      "l": 11,
+      "p": 0,
+      "pl": -1.31,
+      "before": 1.005,
+      "after": 0.967
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 13,
+      "l": 11,
+      "pl": 3.14
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Apuntes de la mesa: Calificadas 1: 1-0-0, +1.36u. Ahora conf\u00edo menos en los locales (peso -0.230 -> -0.256). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (13-10, +4.6u). Le subo.",
@@ -5686,7 +5806,7 @@
     ]
    }
   ],
-  "graded": 40,
+  "graded": 41,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -5779,28 +5899,28 @@
    {
     "date": "2026-12-29",
     "w": {
-     "move": 0.43387,
-     "rec": 0.09273,
-     "dog": -0.06403,
-     "home": -0.25599,
+     "move": 0.39046,
+     "rec": 0.09683,
+     "dog": -0.09281,
+     "home": -0.22671,
      "over": 0.00072,
-     "long": -0.12917
+     "long": -0.12913
     }
    }
   ]
  },
- "updated": "2026-12-29T18:43:07.167267+00:00",
+ "updated": "2026-12-29T21:47:42.988186+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 17,
-  "losses": 23,
+  "losses": 24,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -9.4,
-  "risked": 80.0,
-  "roi": -0.1175,
-  "win_pct": 0.425
+  "pending": 4,
+  "units": -10.9,
+  "risked": 81.5,
+  "roi": -0.1337,
+  "win_pct": 0.4146
  }
 }

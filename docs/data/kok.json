@@ -6872,15 +6872,17 @@
    "id": "kok-2026-12-29-401919882-SPREAD-home",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.635,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Okay, gather 'round, darlings. Underdog energy is my whole personality. Kalshi has Chicago State Cougars +20.5 +109 (47.9% implied, 45.3% no-vig). Records read Chicago State Cougars as undervalued by ~31.3%. I'm just the messenger. I have it at 50.0%, darling, so +4.5% per unit. Past short dog (+100 to +199) looks went 11-24-0, -8.5u; we size it x0.60, darling. Bye, haters."
+   "reasoning": "Okay, gather 'round, darlings. Underdog energy is my whole personality. Kalshi has Chicago State Cougars +20.5 +109 (47.9% implied, 45.3% no-vig). Records read Chicago State Cougars as undervalued by ~31.3%. I'm just the messenger. I have it at 50.0%, darling, so +4.5% per unit. Past short dog (+100 to +199) looks went 11-24-0, -8.5u; we size it x0.60, darling. Bye, haters.",
+   "final": "Howard Bison 76, Chicago State Cougars 69",
+   "graded_at": "2026-12-29T21:47:42.988186+00:00"
   },
   {
    "event_id": "401922062",
@@ -7007,12 +7009,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.31438,
-   "rec": 0.23731,
-   "dog": -0.24492,
-   "home": 0.09415,
-   "over": 0.09677,
-   "long": 0.07325
+   "move": -0.31454,
+   "rec": 0.28466,
+   "dog": -0.21447,
+   "home": 0.124,
+   "over": 0.09675,
+   "long": 0.07328
   },
   "segments": {
    "League: NCAAB": {
@@ -7032,12 +7034,12 @@
     "pl": -20.977
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 35,
-    "w": 11,
+    "n": 36,
+    "w": 12,
     "l": 24,
     "p": 0,
-    "risked": 40.0,
-    "pl": -8.48
+    "risked": 41.5,
+    "pl": -6.845
    },
    "Signal: fade (line moved against)": {
     "n": 27,
@@ -7064,20 +7066,20 @@
     "pl": -12.24
    },
    "Signal: record edge": {
-    "n": 50,
-    "w": 21,
+    "n": 51,
+    "w": 22,
     "l": 29,
     "p": 0,
-    "risked": 55.0,
-    "pl": -5.598
+    "risked": 56.5,
+    "pl": -3.963
    },
    "League: NCAAW": {
-    "n": 72,
-    "w": 33,
+    "n": 73,
+    "w": 34,
     "l": 39,
     "p": 0,
-    "risked": 76.5,
-    "pl": -3.014
+    "risked": 78.0,
+    "pl": -1.379
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -7088,12 +7090,12 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 31,
-    "w": 16,
+    "n": 32,
+    "w": 17,
     "l": 15,
     "p": 0,
-    "risked": 31.5,
-    "pl": -1.781
+    "risked": 33.0,
+    "pl": -0.146
    },
    "Odds: fav (-149 to -101)": {
     "n": 39,
@@ -7193,6 +7195,107 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-29",
+    "text": "Dear diary: Graded 1: 1-0-0, +1.64u. Trusting team records more now (weight +0.237 -> +0.285). Cold spot: Market: ML (18-38, -21.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 1.64,
+      "picks": [
+       {
+        "pick": "Chicago State Cougars +20.5",
+        "price": 109,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.64,
+        "final": "Howard Bison 76, Chicago State Cougars 69"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2373,
+      "new": 0.2847,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.2449,
+      "new": -0.2145,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0941,
+      "new": 0.124,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 17,
+      "l": 15,
+      "p": 0,
+      "pl": -0.15,
+      "before": 0.937,
+      "after": 0.995
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 12,
+      "l": 24,
+      "p": 0,
+      "pl": -6.84,
+      "before": 0.77,
+      "after": 0.815
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 22,
+      "l": 29,
+      "p": 0,
+      "pl": -3.96,
+      "before": 0.875,
+      "after": 0.912
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 34,
+      "l": 39,
+      "p": 0,
+      "pl": -1.38,
+      "before": 0.947,
+      "after": 0.976
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 18,
+      "l": 38,
+      "pl": -20.98
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Dear diary: Graded 4: 4-0-0, +3.46u. Trusting team records more now (weight +0.126 -> +0.237). Cold spot: Market: ML (18-38, -21.0u). Sizing it down.",
@@ -11991,7 +12094,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 102,
+  "graded": 103,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -12212,20 +12315,31 @@
      "over": 0.09677,
      "long": 0.07325
     }
+   },
+   {
+    "date": "2026-12-29",
+    "w": {
+     "move": -0.31454,
+     "rec": 0.28466,
+     "dog": -0.21447,
+     "home": 0.124,
+     "over": 0.09675,
+     "long": 0.07328
+    }
    }
   ]
  },
- "updated": "2026-12-29T18:43:07.167267+00:00",
+ "updated": "2026-12-29T21:47:42.988186+00:00",
  "summary": {
-  "wins": 24,
+  "wins": 25,
   "losses": 26,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -8.33,
-  "risked": 57.0,
-  "roi": -0.1461,
-  "win_pct": 0.48
+  "pending": 4,
+  "units": -6.69,
+  "risked": 58.5,
+  "roi": -0.1144,
+  "win_pct": 0.4902
  },
  "preseason": [
   {

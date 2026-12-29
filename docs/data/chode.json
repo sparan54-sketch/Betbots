@@ -7709,15 +7709,17 @@
    "id": "chode-2026-12-29-401919882-SPREAD-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*cracks a beer* KOK FADE. Somebody check on Kok Bot's owner, because Chicago State Cougars +20.5 is a cry for help. I'm taking the other side and buying a new recliner with his money. Howard Bison -20.5 -137 at Kalshi. 57.8% implied, 54.7% if you take out the house cut. Howard Bison is overvalued by ~31.3% going off the records. 56.9% chance, -1.5% per unit. Good enough for me. My SPREAD plays: 12-28-0, -26.0u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Fade Kok. Always. Faded Kok's Chicago State Cougars +20.5 +109: my number on it was 39.0%, EV -18.5%."
+   "reasoning": "*cracks a beer* KOK FADE. Somebody check on Kok Bot's owner, because Chicago State Cougars +20.5 is a cry for help. I'm taking the other side and buying a new recliner with his money. Howard Bison -20.5 -137 at Kalshi. 57.8% implied, 54.7% if you take out the house cut. Howard Bison is overvalued by ~31.3% going off the records. 56.9% chance, -1.5% per unit. Good enough for me. My SPREAD plays: 12-28-0, -26.0u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Fade Kok. Always. Faded Kok's Chicago State Cougars +20.5 +109: my number on it was 39.0%, EV -18.5%.",
+   "final": "Howard Bison 76, Chicago State Cougars 69",
+   "graded_at": "2026-12-29T21:47:42.988186+00:00"
   },
   {
    "event_id": "401893029",
@@ -7951,46 +7953,46 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.35905,
-   "rec": -0.00404,
-   "dog": -0.299,
-   "home": -0.08705,
-   "over": 0.06877,
-   "long": -0.23659,
-   "sharp": 0.3202
+   "move": 0.35916,
+   "rec": 0.04957,
+   "dog": -0.29864,
+   "home": -0.05278,
+   "over": 0.06869,
+   "long": -0.23655,
+   "sharp": 0.32042
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 20,
+    "n": 21,
     "w": 6,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 30.5,
-    "pl": -12.852
+    "risked": 32.0,
+    "pl": -14.352
    },
    "League: NCAAW": {
-    "n": 17,
+    "n": 18,
     "w": 5,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 26.0,
-    "pl": -11.042
+    "risked": 27.5,
+    "pl": -12.542
    },
    "Market: SPREAD": {
-    "n": 40,
+    "n": 41,
     "w": 12,
-    "l": 28,
+    "l": 29,
     "p": 0,
-    "risked": 61.5,
-    "pl": -25.996
+    "risked": 63.0,
+    "pl": -27.496
    },
    "Odds: fav (-149 to -101)": {
-    "n": 58,
+    "n": 59,
     "w": 25,
-    "l": 33,
+    "l": 34,
     "p": 0,
-    "risked": 83.5,
-    "pl": -16.73
+    "risked": 85.0,
+    "pl": -18.23
    },
    "League: NCAAB": {
     "n": 14,
@@ -8146,6 +8148,67 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-29",
+    "text": "Chode notes: Graded 1: 0-1-0, -1.50u. Trusting team records more now (weight -0.004 -> +0.050). Cold spot: Market: SPREAD (12-29, -27.5u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Howard Bison -20.5",
+        "price": -137,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Howard Bison 76, Chicago State Cougars 69"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.004,
+      "new": 0.0496,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0871,
+      "new": -0.0528,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 5,
+      "l": 13,
+      "p": 0,
+      "pl": -12.54,
+      "before": 0.628,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 29,
+      "pl": -27.5
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Chode notes: Graded 2: 0-2-0, -3.00u. Trusting overs less now (weight +0.102 -> +0.069). Cold spot: Market: SPREAD (12-28, -26.0u). Sizing it down.",
@@ -13603,7 +13666,7 @@
     ]
    }
   ],
-  "graded": 106,
+  "graded": 107,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -13836,28 +13899,28 @@
    {
     "date": "2026-12-29",
     "w": {
-     "move": 0.35905,
-     "rec": -0.00404,
-     "dog": -0.299,
-     "home": -0.08705,
-     "over": 0.06877,
-     "long": -0.23659,
-     "sharp": 0.3202
+     "move": 0.35916,
+     "rec": 0.04957,
+     "dog": -0.29864,
+     "home": -0.05278,
+     "over": 0.06869,
+     "long": -0.23655,
+     "sharp": 0.32042
     }
    }
   ]
  },
- "updated": "2026-12-29T18:43:07.167267+00:00",
+ "updated": "2026-12-29T21:47:42.988186+00:00",
  "summary": {
   "wins": 15,
-  "losses": 35,
+  "losses": 36,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -30.89,
-  "risked": 74.5,
-  "roi": -0.4146,
-  "win_pct": 0.3
+  "pending": 4,
+  "units": -32.4,
+  "risked": 76.0,
+  "roi": -0.4263,
+  "win_pct": 0.2941
  },
  "preseason": [],
  "season_start": "2026-12-07",

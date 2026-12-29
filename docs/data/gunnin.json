@@ -5118,15 +5118,17 @@
    "id": "gunnin-2026-12-28-401906799-ML-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "*spits* L-listen here, sugar. Clear the street, it's HIGH NOON. Today's long rifle shot. 81% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ's hangin' Campbell Fighting Camels ML at +1200, partner: 7.7% on the board, 7.4% honest. Opened +1140; market's moseyed 1.4% away from this side. The ledger's got Campbell Fighting Camels undervalued by about 24.7%, s-sugar. Figure it 8.7% to hit, partner, and +13.2% on every unit. I recollect every moonshot (+1001 and up) play: 5-12-0, +47.0u, so it's x1.40. Ride or die, p-partner. (Action Network's money split.)"
+   "reasoning": "*spits* L-listen here, sugar. Clear the street, it's HIGH NOON. Today's long rifle shot. 81% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. bet365 NJ's hangin' Campbell Fighting Camels ML at +1200, partner: 7.7% on the board, 7.4% honest. Opened +1140; market's moseyed 1.4% away from this side. The ledger's got Campbell Fighting Camels undervalued by about 24.7%, s-sugar. Figure it 8.7% to hit, partner, and +13.2% on every unit. I recollect every moonshot (+1001 and up) play: 5-12-0, +47.0u, so it's x1.40. Ride or die, p-partner. (Action Network's money split.)",
+   "final": "Campbell Fighting Camels 67, Mississippi State Bulldogs 89",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   },
   {
    "event_id": "401910208",
@@ -5282,15 +5284,17 @@
    "id": "gunnin-2026-12-28-401921814-ML-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)",
     "Signal: too obvious"
    ],
-   "reasoning": "Tip your hat, here's the p-play. The herd's got 99% of the money on the other side. I ain't part of no herd. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. bet365 NJ done priced Washington State Cougars ML at +1450 (6.5% implied, 6.2% fair). Records say Washington State Cougars is undervalued by ~14.2%. Gut and pencil both say 7.4%, EV +14.2%. Memory: moonshot (+1001 and up) plays are 5-12-0, +47.0u (sizing x1.40). See y'all at high noon. That money figure comes from Action Network."
+   "reasoning": "Tip your hat, here's the p-play. The herd's got 99% of the money on the other side. I ain't part of no herd. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. bet365 NJ done priced Washington State Cougars ML at +1450 (6.5% implied, 6.2% fair). Records say Washington State Cougars is undervalued by ~14.2%. Gut and pencil both say 7.4%, EV +14.2%. Memory: moonshot (+1001 and up) plays are 5-12-0, +47.0u (sizing x1.40). See y'all at high noon. That money figure comes from Action Network.",
+   "final": "Washington State Cougars 63, LSU Tigers 86",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   },
   {
    "event_id": "401911388",
@@ -5449,15 +5453,17 @@
    "id": "gunnin-2026-12-28-401915453-ML-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAF",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: too obvious"
    ],
-   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. 98% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Over yonder at bet365 NJ: Duke Blue Devils ML +310. That's 24.4% implied, 23.5% once ya drain the juice. Started out at +170, and she's drifted 12.1% away from us since. Duke Blue Devils is undervalued by ~19.2%, standings say. 25.9% she comes home; that's +6.0% a unit by my c-count. Campfire tally on dog (+200 to +399) plays: 6-28-0, -18.6u. Sizin' x0.57. Somebody fetch my spittoon. (Action Network's money split.)"
+   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. 98% of the money's on the other side. It's T-T-TOO obvious. Vegas didn't build them casinos on obvious. Over yonder at bet365 NJ: Duke Blue Devils ML +310. That's 24.4% implied, 23.5% once ya drain the juice. Started out at +170, and she's drifted 12.1% away from us since. Duke Blue Devils is undervalued by ~19.2%, standings say. 25.9% she comes home; that's +6.0% a unit by my c-count. Campfire tally on dog (+200 to +399) plays: 6-28-0, -18.6u. Sizin' x0.57. Somebody fetch my spittoon. (Action Network's money split.)",
+   "final": "Duke Blue Devils 14, Arizona Wildcats 24",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   }
  ],
  "brain": {
@@ -5474,41 +5480,41 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.07459,
-   "rec": 0.02787,
-   "dog": -0.08552,
-   "home": -0.00096,
+   "move": 0.09369,
+   "rec": 0.00478,
+   "dog": -0.10901,
+   "home": 0.02283,
    "over": -0.00206,
-   "long": 0.03369,
-   "due": 0.29546,
-   "hot": 0.35637,
-   "obvious": 0.20857,
+   "long": 0.00978,
+   "due": 0.29549,
+   "hot": 0.35616,
+   "obvious": 0.18574,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 12,
+    "n": 13,
     "w": 2,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 13.5,
-    "pl": 12.1
+    "risked": 14.5,
+    "pl": 11.1
    },
    "League: NCAAB": {
-    "n": 28,
+    "n": 30,
     "w": 5,
-    "l": 23,
+    "l": 25,
     "p": 0,
-    "risked": 41.0,
-    "pl": 16.2
+    "risked": 43.0,
+    "pl": 14.2
    },
    "Market: ML": {
-    "n": 46,
+    "n": 49,
     "w": 8,
-    "l": 38,
+    "l": 41,
     "p": 0,
-    "risked": 71.0,
-    "pl": 5.556
+    "risked": 74.0,
+    "pl": 2.556
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 10,
@@ -5519,20 +5525,20 @@
     "pl": -15.5
    },
    "Odds: dog (+200 to +399)": {
-    "n": 34,
+    "n": 35,
     "w": 6,
-    "l": 28,
+    "l": 29,
     "p": 0,
-    "risked": 63.0,
-    "pl": -18.55
+    "risked": 64.0,
+    "pl": -19.55
    },
    "Signal: too obvious": {
-    "n": 29,
+    "n": 31,
     "w": 5,
-    "l": 24,
+    "l": 26,
     "p": 0,
-    "risked": 46.0,
-    "pl": 6.35
+    "risked": 48.0,
+    "pl": 4.35
    },
    "League: NHL": {
     "n": 9,
@@ -5575,12 +5581,12 @@
     "pl": -3.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 17,
+    "n": 19,
     "w": 5,
-    "l": 12,
+    "l": 14,
     "p": 0,
-    "risked": 17.0,
-    "pl": 47.0
+    "risked": 19.0,
+    "pl": 45.0
    },
    "League: NBA": {
     "n": 12,
@@ -5607,12 +5613,12 @@
     "pl": -9.074
    },
    "League: NCAAF": {
-    "n": 5,
+    "n": 6,
     "w": 1,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 6.5,
-    "pl": -4.694
+    "risked": 7.5,
+    "pl": -5.694
    },
    "Odds: fav (-149 to -101)": {
     "n": 4,
@@ -5688,6 +5694,150 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Campfire notes: Graded 3: 0-3-0, -3.00u. Trusting longshots less now (weight +0.034 -> +0.010). Cold spot: Odds: dog (+200 to +399) (6-29, -19.6u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-14, +45.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Campbell Fighting Camels ML",
+        "price": 1200,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Campbell Fighting Camels 67, Mississippi State Bulldogs 89"
+       },
+       {
+        "pick": "Washington State Cougars ML",
+        "price": 1450,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Washington State Cougars 63, LSU Tigers 86"
+       },
+       {
+        "pick": "Duke Blue Devils ML",
+        "price": 310,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Duke Blue Devils 14, Arizona Wildcats 24"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0337,
+      "new": 0.0098,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.001,
+      "new": 0.0228,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0855,
+      "new": -0.109,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0279,
+      "new": 0.0048,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2086,
+      "new": 0.1857,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0746,
+      "new": 0.0937,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: too obvious",
+      "w": 5,
+      "l": 26,
+      "p": 0,
+      "pl": 4.35,
+      "before": 1.191,
+      "after": 1.123
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 8,
+      "l": 41,
+      "p": 0,
+      "pl": 2.56,
+      "before": 1.113,
+      "after": 1.049
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 1,
+      "l": 5,
+      "p": 0,
+      "pl": -5.69,
+      "before": 0.666,
+      "after": 0.627
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 6,
+      "l": 29,
+      "pl": -19.55
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 14,
+      "pl": 45.0
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.50u. Trusting longshots less now (weight +0.044 -> +0.034). Cold spot: Odds: dog (+200 to +399) (6-28, -18.6u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-12, +47.0u). Leaning in.",
@@ -9463,7 +9613,7 @@
     ]
    }
   ],
-  "graded": 63,
+  "graded": 66,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -9663,31 +9813,31 @@
    {
     "date": "2026-12-28",
     "w": {
-     "move": 0.07459,
-     "rec": 0.02787,
-     "dog": -0.08552,
-     "home": -0.00096,
+     "move": 0.09369,
+     "rec": 0.00478,
+     "dog": -0.10901,
+     "home": 0.02283,
      "over": -0.00206,
-     "long": 0.03369,
-     "due": 0.29546,
-     "hot": 0.35637,
-     "obvious": 0.20857,
+     "long": 0.00978,
+     "due": 0.29549,
+     "hot": 0.35616,
+     "obvious": 0.18574,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-29T00:08:47.343314+00:00",
+ "updated": "2026-12-29T03:37:24.915539+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 13,
-  "losses": 53,
+  "losses": 56,
   "pushes": 0,
   "voids": 3,
-  "pending": 4,
-  "units": 11.68,
-  "risked": 100.5,
-  "roi": 0.1162,
-  "win_pct": 0.197
+  "pending": 1,
+  "units": 8.68,
+  "risked": 103.5,
+  "roi": 0.0839,
+  "win_pct": 0.1884
  }
 }

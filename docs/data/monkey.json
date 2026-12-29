@@ -4536,15 +4536,17 @@
    "id": "monkey-2026-12-28-401893014-SPREAD-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.872,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: big fav (-175 to -150)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Dispatch, I've got a situation. A good one. Score Sheet: Nashville Predators 2.9, Florida Panthers 3.2, so this covers by +1.2 (69% to cover by my numbers). Wrote up a kid for skateboarding by the fountain. Still had time for this. bet365 NJ has Nashville Predators +1.5 -172 (63.2% implied, 60.9% no-vig). Report says 66.8% to cash, +5.7% a unit. File on NHL plays: 8-2-0, +6.8u; sized x1.60. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.50 typical margins."
+   "reasoning": "Dispatch, I've got a situation. A good one. Score Sheet: Nashville Predators 2.9, Florida Panthers 3.2, so this covers by +1.2 (69% to cover by my numbers). Wrote up a kid for skateboarding by the fountain. Still had time for this. bet365 NJ has Nashville Predators +1.5 -172 (63.2% implied, 60.9% no-vig). Report says 66.8% to cash, +5.7% a unit. File on NHL plays: 8-2-0, +6.8u; sized x1.60. Stay behind the tape. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.50 typical margins.",
+   "final": "Nashville Predators 2, Florida Panthers 3",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   },
   {
    "event_id": "401893016",
@@ -4618,15 +4620,17 @@
    "id": "monkey-2026-12-28-401893016-SPREAD-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NHL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Shift starts now. Scooter's charged. Score Sheet: Tampa Bay Lightning 2.2, Carolina Hurricanes 3.8, so this covers by -0.1 (48% to cover by my numbers). Logged at bet365 NJ: Tampa Bay Lightning +1.5 -134, 57.3% implied, 55.1% no-vig. Opened +1.5 -175; market has shifted 5.8% away from this side. Records say Tampa Bay Lightning is overvalued by ~2.5%. Assessment: 60.7% to hit, EV +5.9% per unit. Prior incidents, fav (-149 to -101) plays: 23-16-0, +7.6u. Sizing x1.60. Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.04 typical margins."
+   "reasoning": "Shift starts now. Scooter's charged. Score Sheet: Tampa Bay Lightning 2.2, Carolina Hurricanes 3.8, so this covers by -0.1 (48% to cover by my numbers). Logged at bet365 NJ: Tampa Bay Lightning +1.5 -134, 57.3% implied, 55.1% no-vig. Opened +1.5 -175; market has shifted 5.8% away from this side. Records say Tampa Bay Lightning is overvalued by ~2.5%. Assessment: 60.7% to hit, EV +5.9% per unit. Prior incidents, fav (-149 to -101) plays: 23-16-0, +7.6u. Sizing x1.60. Scooter out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge -0.04 typical margins.",
+   "final": "Tampa Bay Lightning 2, Carolina Hurricanes 6",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   },
   {
    "event_id": "401910209",
@@ -4812,14 +4816,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.00264,
-   "rec": -0.06258,
-   "dog": -0.08571,
-   "home": -0.30258,
+   "move": 0.02491,
+   "rec": -0.05579,
+   "dog": -0.08551,
+   "home": -0.28524,
    "over": 0.0,
-   "long": -0.02608,
-   "proj": 0.18506,
-   "rest": 0.02449
+   "long": -0.02602,
+   "proj": 0.19637,
+   "rest": 0.02457
   },
   "segments": {
    "League: NCAAW": {
@@ -4847,12 +4851,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 42,
-    "w": 20,
-    "l": 22,
+    "n": 44,
+    "w": 21,
+    "l": 23,
     "p": 0,
-    "risked": 65.5,
-    "pl": -3.76
+    "risked": 68.5,
+    "pl": -4.388
    },
    "League: NFL": {
     "n": 14,
@@ -4863,20 +4867,20 @@
     "pl": 4.144
    },
    "Market: SPREAD": {
-    "n": 43,
-    "w": 25,
-    "l": 18,
+    "n": 45,
+    "w": 26,
+    "l": 19,
     "p": 0,
-    "risked": 71.0,
-    "pl": 5.738
+    "risked": 74.0,
+    "pl": 5.11
    },
    "Odds: fav (-149 to -101)": {
-    "n": 39,
+    "n": 40,
     "w": 23,
-    "l": 16,
+    "l": 17,
     "p": 0,
-    "risked": 66.5,
-    "pl": 7.598
+    "risked": 68.0,
+    "pl": 6.098
    },
    "Play: The Lock": {
     "n": 11,
@@ -4927,20 +4931,20 @@
     "pl": -5.277
    },
    "League: NHL": {
-    "n": 10,
-    "w": 8,
-    "l": 2,
+    "n": 12,
+    "w": 9,
+    "l": 3,
     "p": 0,
-    "risked": 15.5,
-    "pl": 6.822
+    "risked": 18.5,
+    "pl": 6.194
    },
    "Odds: big fav (-175 to -150)": {
-    "n": 5,
-    "w": 4,
+    "n": 6,
+    "w": 5,
     "l": 1,
     "p": 0,
-    "risked": 6.0,
-    "pl": 1.25
+    "risked": 7.5,
+    "pl": 2.122
    },
    "Rest: back-to-back game": {
     "n": 2,
@@ -4984,6 +4988,122 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Incident report: Graded 2: 1-1-0, -0.63u. Trusting line movement more now (weight +0.003 -> +0.025). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: League: NHL (9-3, +6.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.63,
+      "picks": [
+       {
+        "pick": "Nashville Predators +1.5",
+        "price": -172,
+        "units": 1.5,
+        "result": "win",
+        "pl": 0.87,
+        "final": "Nashville Predators 2, Florida Panthers 3"
+       },
+       {
+        "pick": "Tampa Bay Lightning +1.5",
+        "price": -134,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Tampa Bay Lightning 2, Carolina Hurricanes 6"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0026,
+      "new": 0.0249,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.3026,
+      "new": -0.2852,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1851,
+      "new": 0.1964,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0626,
+      "new": -0.0558,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 5,
+      "l": 1,
+      "p": 0,
+      "pl": 2.12,
+      "before": 1.118,
+      "after": 1.19
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 23,
+      "l": 17,
+      "p": 0,
+      "pl": 6.1,
+      "before": 1.167,
+      "after": 1.13
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 9,
+      "l": 3,
+      "p": 0,
+      "pl": 6.19,
+      "before": 1.419,
+      "after": 1.384
+     },
+     {
+      "kind": "cold",
+      "key": "League: NCAAF",
+      "w": 2,
+      "l": 5,
+      "pl": -5.28
+     },
+     {
+      "kind": "hot",
+      "key": "League: NHL",
+      "w": 9,
+      "l": 3,
+      "pl": 6.19
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Incident report: Graded 2: 1-1-0, -0.57u. Trusting line movement more now (weight -0.016 -> +0.003). Cold spot: League: NCAAF (2-5, -5.3u). Sizing it down. Hot spot: Odds: fav (-149 to -101) (23-16, +7.6u). Leaning in.",
@@ -8400,7 +8520,7 @@
     ]
    }
   ],
-  "graded": 55,
+  "graded": 57,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -8548,14 +8668,14 @@
    {
     "date": "2026-12-28",
     "w": {
-     "move": 0.00264,
-     "rec": -0.06258,
-     "dog": -0.08571,
-     "home": -0.30258,
+     "move": 0.02491,
+     "rec": -0.05579,
+     "dog": -0.08551,
+     "home": -0.28524,
      "over": 0.0,
-     "long": -0.02608,
-     "proj": 0.18506,
-     "rest": 0.02449
+     "long": -0.02602,
+     "proj": 0.19637,
+     "rest": 0.02457
     }
    }
   ]
@@ -8575,27 +8695,27 @@
   "NHL": {
    "su": [
     6,
-    9
+    10
    ],
    "ats": [
     6,
-    9,
+    10,
     0
    ]
   }
  },
- "updated": "2026-12-29T00:08:47.343314+00:00",
+ "updated": "2026-12-29T03:37:24.915539+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 25,
-  "losses": 20,
+  "wins": 26,
+  "losses": 21,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 4.67,
-  "risked": 76.5,
-  "roi": 0.061,
-  "win_pct": 0.5556
+  "pending": 3,
+  "units": 4.04,
+  "risked": 79.5,
+  "roi": 0.0508,
+  "win_pct": 0.5532
  },
  "scoresheets": {
   "2026-12-17": [
@@ -13708,7 +13828,10 @@
     "away": "Edmonton Oilers"
    },
    "home_line": -1.5,
-   "result": null
+   "result": {
+    "home": 4,
+    "away": 2
+   }
   }
  ],
  "record_start": "2026-12-19"

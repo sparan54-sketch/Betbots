@@ -2562,15 +2562,17 @@
    "id": "cartel-2026-12-28-401910207-SPREAD-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. bet365 NJ tiene New Orleans Pelicans +4.5 en -120 (54.5% impl\u00edcito, 52.2% sin la comisi\u00f3n). La l\u00ednea de apertura fue +5.5 -103, y el dinero la empuj\u00f3 5.6% hacia este lado. Yo lo tengo en 58.5% de que se cobre, +7.2% por unidad. As\u00ed me ha ido en apuestas de NBA: 5-9-0, -6.9u, por eso el tama\u00f1o va x0.53. Y que conste en actas."
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Basquetbol de la NBA, mi otra pasi\u00f3n. Mi favorita de la NBA para hoy. bet365 NJ tiene New Orleans Pelicans +4.5 en -120 (54.5% impl\u00edcito, 52.2% sin la comisi\u00f3n). La l\u00ednea de apertura fue +5.5 -103, y el dinero la empuj\u00f3 5.6% hacia este lado. Yo lo tengo en 58.5% de que se cobre, +7.2% por unidad. As\u00ed me ha ido en apuestas de NBA: 5-9-0, -6.9u, por eso el tama\u00f1o va x0.53. Y que conste en actas.",
+   "final": "New Orleans Pelicans 95, Toronto Raptors 108",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   },
   {
    "event_id": "401874423",
@@ -2790,15 +2792,17 @@
    "id": "cartel-2026-12-28-401911400-SPREAD-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.364,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "P\u00e1senme el lim\u00f3n y escuchen. Los muchachos de la universidad tambi\u00e9n juegan duro. bet365 NJ tiene Gardner-Webb Runnin' Bulldogs +30.5 en -110 (52.4% impl\u00edcito, 50.0% sin la comisi\u00f3n). La l\u00ednea de apertura fue +32.5 -109, y el dinero la empuj\u00f3 6.0% hacia este lado. Yo lo tengo en 56.5% de que se cobre, +7.8% por unidad. As\u00ed me ha ido en favoritos: 10-11-0, -6.0u, por eso el tama\u00f1o va x0.56. El chamaco ya sali\u00f3 corriendo a apostar. Hasta la pr\u00f3xima ronda."
+   "reasoning": "P\u00e1senme el lim\u00f3n y escuchen. Los muchachos de la universidad tambi\u00e9n juegan duro. bet365 NJ tiene Gardner-Webb Runnin' Bulldogs +30.5 en -110 (52.4% impl\u00edcito, 50.0% sin la comisi\u00f3n). La l\u00ednea de apertura fue +32.5 -109, y el dinero la empuj\u00f3 6.0% hacia este lado. Yo lo tengo en 56.5% de que se cobre, +7.8% por unidad. As\u00ed me ha ido en favoritos: 10-11-0, -6.0u, por eso el tama\u00f1o va x0.56. El chamaco ya sali\u00f3 corriendo a apostar. Hasta la pr\u00f3xima ronda.",
+   "final": "Gardner-Webb Runnin' Bulldogs 60, Kentucky Wildcats 73",
+   "graded_at": "2026-12-29T03:37:24.915539+00:00"
   },
   {
    "event_id": "401909749",
@@ -2885,21 +2889,21 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.42278,
-   "rec": 0.08924,
-   "dog": -0.06445,
-   "home": -0.24077,
+   "move": 0.41837,
+   "rec": 0.09248,
+   "dog": -0.06417,
+   "home": -0.23045,
    "over": 0.00072,
-   "long": -0.12929
+   "long": -0.12921
   },
   "segments": {
    "League: NCAAB": {
-    "n": 10,
-    "w": 3,
+    "n": 11,
+    "w": 4,
     "l": 7,
     "p": 0,
-    "risked": 22.0,
-    "pl": -2.552
+    "risked": 23.5,
+    "pl": -1.188
    },
    "Market: ML": {
     "n": 13,
@@ -2950,36 +2954,36 @@
     "pl": -3.26
    },
    "Signal: steam (line moved our way)": {
-    "n": 20,
-    "w": 11,
-    "l": 9,
+    "n": 22,
+    "w": 12,
+    "l": 10,
     "p": 0,
-    "risked": 43.0,
-    "pl": -0.535
+    "risked": 46.5,
+    "pl": -1.171
    },
    "League: NBA": {
-    "n": 14,
+    "n": 15,
     "w": 5,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 26.0,
-    "pl": -6.918
+    "risked": 28.0,
+    "pl": -8.918
    },
    "Market: SPREAD": {
-    "n": 20,
-    "w": 11,
-    "l": 9,
+    "n": 22,
+    "w": 12,
+    "l": 10,
     "p": 0,
-    "risked": 37.5,
-    "pl": 3.914
+    "risked": 41.0,
+    "pl": 3.278
    },
    "Odds: fav (-149 to -101)": {
-    "n": 23,
-    "w": 12,
-    "l": 11,
+    "n": 25,
+    "w": 13,
+    "l": 12,
     "p": 0,
-    "risked": 47.0,
-    "pl": -1.734
+    "risked": 50.5,
+    "pl": -2.37
    },
    "League: NCAAF": {
     "n": 9,
@@ -3015,6 +3019,112 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Apuntes de la mesa: Calificadas 2: 1-1-0, -0.64u. Ahora conf\u00edo m\u00e1s en los locales (peso -0.241 -> -0.230). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (12-10, +3.3u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.64,
+      "picks": [
+       {
+        "pick": "New Orleans Pelicans +4.5",
+        "price": -120,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "New Orleans Pelicans 95, Toronto Raptors 108"
+       },
+       {
+        "pick": "Gardner-Webb Runnin' Bulldogs +30.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.36,
+        "final": "Gardner-Webb Runnin' Bulldogs 60, Kentucky Wildcats 73"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.2408,
+      "new": -0.2304,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.4228,
+      "new": 0.4184,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0892,
+      "new": 0.0925,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 4,
+      "l": 7,
+      "p": 0,
+      "pl": -1.19,
+      "before": 0.887,
+      "after": 0.948
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 5,
+      "l": 10,
+      "p": 0,
+      "pl": -8.92,
+      "before": 0.747,
+      "after": 0.7
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 10,
+      "p": 0,
+      "pl": 3.28,
+      "before": 1.135,
+      "after": 1.104
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 10,
+      "pl": 3.28
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Apuntes de la mesa: Calificadas 2: 2-0-0, +4.26u. Ahora conf\u00edo m\u00e1s en el movimiento de la l\u00ednea (peso +0.344 -> +0.423). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (11-9, +3.9u). Le subo.",
@@ -5124,7 +5234,7 @@
     ]
    }
   ],
-  "graded": 37,
+  "graded": 39,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -5206,28 +5316,28 @@
    {
     "date": "2026-12-28",
     "w": {
-     "move": 0.42278,
-     "rec": 0.08924,
-     "dog": -0.06445,
-     "home": -0.24077,
+     "move": 0.41837,
+     "rec": 0.09248,
+     "dog": -0.06417,
+     "home": -0.23045,
      "over": 0.00072,
-     "long": -0.12929
+     "long": -0.12921
     }
    }
   ]
  },
- "updated": "2026-12-29T00:08:47.343314+00:00",
+ "updated": "2026-12-29T03:37:24.915539+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 15,
-  "losses": 22,
+  "wins": 16,
+  "losses": 23,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -10.13,
-  "risked": 75.0,
-  "roi": -0.1351,
-  "win_pct": 0.4054
+  "pending": 1,
+  "units": -10.76,
+  "risked": 78.5,
+  "roi": -0.1371,
+  "win_pct": 0.4103
  }
 }

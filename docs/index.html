@@ -294,26 +294,16 @@
   .t-chode .scene.cc { height: auto; min-height: 0; aspect-ratio: 1600 / 1243; background: #3b281a; }
   .t-chode .cc-scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .cc-scene image[class] { transform-box: view-box; }
-  .cc-shake { animation: cc-shake .9s ease-in-out infinite; } .cc-slow { animation-duration: 1.3s; }
-  .cc-jitter { animation: cc-shake .35s linear infinite; } .cc-late { animation-delay: -.4s; }
-  .cc-pop { animation: cc-pop 2.4s ease-in-out infinite; }
-  .cc-blink { animation: cc-blink 1.2s steps(2, jump-none) infinite; }
-  .cc-glow { animation: cc-glow 1.2s ease-in-out infinite; }
-  .cc-beam { opacity: .1; animation: cc-beam 3.1s linear infinite; }
-  .cc-drop { opacity: 0; animation: cc-drop 2s ease-in infinite; }
-  .cc-flame { transform-box: view-box; animation: cc-flame .5s ease-in-out infinite alternate; }
-  .cc-smoke { opacity: 0; animation: cc-smoke 3.9s ease-out infinite; }
-  .cc-spark { transform-box: view-box; opacity: 0; animation: cc-spark 3.2s ease-in-out infinite; }
-  @keyframes cc-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
-  @keyframes cc-pop { 0%, 70%, 100% { transform: translateY(0); } 78% { transform: translateY(-5px); } 86% { transform: translateY(0); } 92% { transform: translateY(-2px); } }
-  @keyframes cc-blink { 0% { opacity: 1; } 100% { opacity: .55; } }
-  @keyframes cc-glow { 0%, 100% { opacity: 0; } 50% { opacity: .85; } }
-  @keyframes cc-beam { 0%, 100% { opacity: .1; } 40% { opacity: .18; } 43% { opacity: .05; } 46% { opacity: .2; } }
-  @keyframes cc-drop { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(70px); } }
-  @keyframes cc-flame { from { transform: scale(.85, .8); } to { transform: scale(1.05, 1.15); } }
-  @keyframes cc-smoke { 0% { opacity: 0; transform: translateY(0) scale(.6); } 20% { opacity: .5; } 100% { opacity: 0; transform: translateY(-120px) scale(1.8); } }
-  @keyframes cc-spark { 0%, 60%, 100% { opacity: 0; transform: scale(.2); } 75% { opacity: 1; transform: scale(1); } }
-  @media (prefers-reduced-motion: reduce) { .cc-scene * { animation: none !important; } .cc-drop, .cc-smoke, .cc-spark { opacity: 0; } }
+  .cc-scene .ry { animation-duration: 10s; }
+  .cc-beam { opacity: .12; animation: cc-beam 8s ease-in-out infinite; }
+  .cc-flame { transform-box: view-box; animation: cc-flame 1.8s ease-in-out infinite alternate; }
+  .cc-smoke { opacity: 0; animation: cc-smoke 7.2s ease-out infinite; }
+  .cc-spark { transform-box: view-box; opacity: 0; animation: cc-spark 6.2s ease-in-out infinite; }
+  @keyframes cc-beam { 0%, 100% { opacity: .1; } 50% { opacity: .16; } }
+  @keyframes cc-flame { from { transform: scale(.9, .88); } to { transform: scale(1, 1.05); } }
+  @keyframes cc-smoke { 0% { opacity: 0; transform: translateY(0) scale(.6); } 25% { opacity: .35; } 100% { opacity: 0; transform: translateY(-110px) scale(1.7); } }
+  @keyframes cc-spark { 0%, 70%, 100% { opacity: 0; transform: scale(.2); } 82% { opacity: .8; transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .cc-scene * { animation: none !important; } .cc-smoke, .cc-spark { opacity: 0; } }
   .t-chode .card { background: #1d1813ee; color: #efe8de; border: 1px solid #3a2d22; }
   .t-chode .card h2 { font: 400 18px Bungee, sans-serif; color: #7fd3c0; margin: 0 0 10px; }
   .t-chode .empty { color: #c9bfae; }
@@ -418,9 +408,14 @@
     border: 1px solid #cbb983; }
   .below .notice::before { left: 22px; transform: rotate(-8deg); } .below .notice::after { right: 22px; transform: rotate(7deg); }
   .below .notice svg { width: 190px; height: auto; display: block; }
-  .below .notice .ry-bow { transform-box: view-box; animation: ry-bow 5s ease-in-out infinite; }
-  @keyframes ry-bow { 0%, 38%, 100% { transform: scaleY(1); } 52%, 66% { transform: scaleY(.8); } }
-  @media (prefers-reduced-motion: reduce) { .below .notice .ry-bow { animation: none; } }
+  .ry { transform-box: view-box; animation: 6.5s ease-in-out infinite; }
+  .ry-torso { transform-origin: 257px 250px; animation-name: ry-torso; }
+  .ry-head { transform-origin: 262px 104px; animation-name: ry-head; }
+  .ry-hat { transform-origin: 257px 60px; animation-name: ry-hat; }
+  @keyframes ry-torso { 0%, 18%, 82%, 100% { transform: none; } 33%, 58% { transform: rotate(-24deg) scale(1.02, .9); } }
+  @keyframes ry-head { 0%, 18%, 82%, 100% { transform: none; } 33%, 58% { transform: rotate(-8deg) scale(1, .9); } }
+  @keyframes ry-hat { 0%, 18%, 82%, 100% { transform: none; } 33%, 58% { transform: translate(0, 13px) rotate(-4deg); } }
+  @media (prefers-reduced-motion: reduce) { .ry { animation: none; } }
   .below .notice h3 { font: 400 38px/1 Bungee, sans-serif; color: #c62828; letter-spacing: 6px; margin: 0 0 10px; text-shadow: none; }
   .below .notice .msg { font: 800 19px/1.35 Inter, system-ui, sans-serif; text-transform: uppercase; margin: 0 0 12px; color: #1b1b1b; }
   .below .notice .msg b { color: #c62828; }
@@ -2409,29 +2404,23 @@ function renderLan() {
 // life with overlays. People only shake side to side, so their feet stay on the floor (ground-contact skill).
 // A moving part is a copy of its own patch of the picture, clipped to it, laid over the original.
 function chodeScene() {
-  const W = 1600, H = 1243, IMG = "img/chode-city.jpg";
-  const patch = (id, clip, cls) => `<clipPath id="${id}">${clip}</clipPath>
-    <g clip-path="url(#${id})"><image class="${cls}" href="${IMG}" width="${W}" height="${H}"/></g>`;
-  const drop = (x, y, d) => `<path class="cc-drop" style="animation-delay:${d}s" d="M${x} ${y} q-6 10 -6 15 a6 6 0 0 0 12 0 q0 -5 -6 -15z" fill="#7fc8f0" stroke="#2c7fb8" stroke-width="2"/>`;
-  const spark = (x, y, d) => `<path class="cc-spark" style="animation-delay:${d}s;transform-origin:${x}px ${y}px" d="M${x} ${y - 12} L${x + 3} ${y - 3} L${x + 12} ${y} L${x + 3} ${y + 3} L${x} ${y + 12} L${x - 3} ${y + 3} L${x - 12} ${y} L${x - 3} ${y - 3}Z" fill="#fff8d0"/>`;
-  const flame = (x, d, s = 1) => `<path class="cc-flame" style="animation-delay:${d}s;transform-origin:${x}px 1022px" d="M${x} 1022 q-${11 * s} -${16 * s} -2 -${36 * s} q3 ${12 * s} 9 ${14 * s} q4 -${8 * s} 2 -${18 * s} q${12 * s} ${16 * s} 3 ${40 * s}z" fill="#ffb02e" opacity=".9"/>`;
+  // Joe's Chode City picture, made calm (tools/calm_chode_city.py): Chode is gone, the family is relaxed, and Ryemoto
+  // Tagamelder stands in front of the couch where Chode stood, bowing now and then. Motion is slow and soft on purpose.
+  const W = 1600, H = 1243, IMG = "img/chode-city-calm.jpg";
+  const spark = (x, y, d) => `<path class="cc-spark" style="animation-delay:${d}s;transform-origin:${x}px ${y}px" d="M${x} ${y - 10} L${x + 2.5} ${y - 2.5} L${x + 10} ${y} L${x + 2.5} ${y + 2.5} L${x} ${y + 10} L${x - 2.5} ${y + 2.5} L${x - 10} ${y} L${x - 2.5} ${y - 2.5}Z" fill="#fff8d0"/>`;
+  const flame = (x, d, s = 1) => `<path class="cc-flame" style="animation-delay:${d}s;transform-origin:${x}px 1022px" d="M${x} 1022 q-${11 * s} -${16 * s} -2 -${36 * s} q3 ${12 * s} 9 ${14 * s} q4 -${8 * s} 2 -${18 * s} q${12 * s} ${16 * s} 3 ${40 * s}z" fill="#ffb02e" opacity=".85"/>`;
   const puff = (x, d) => `<circle class="cc-smoke" style="animation-delay:${d}s" cx="${x}" cy="985" r="14" fill="#d9d4cc"/>`;
+  // Ryemoto: 1.3x his poster size, hem of his hakama on the carpet at y 1040.4 (the rig keeps everything below his belt still)
+  const RX = 386, RY = 484, RK = 1.3;
   return `<svg class="cc-scene" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img"
-      aria-label="Chode City, home of Chode City Bot. On a TV in his den a red notice says he is close to minus 25 units and the house will be confiscated if performance doesn't improve. Chode, shirtless and sweating in front of his green couch, grabs his head and yells: Oh God! The house?! Minus 25u?! His wife, holding a broken college fund jar and a hammer, yells: The college fund is gone?! Two kids panic by the grill, and his wall of Philly team urinals is behind them.">
+      aria-label="Chode City, home of Chode City Bot, on a calm night. Ryemoto Tagamelder, a smiling bearded man in a straw hat and a blue kimono holding an oar, stands in front of the green couch and bows now and then. His speech bubble says: Breathe. We bow, then we bet. A woman in a pink shirt raises a red cup and asks who wants burgers. Two kids smile, one in a chef's hat by the grill and one holding up two hot dogs.">
     <image href="${IMG}" width="${W}" height="${H}"/>
     <polygon class="cc-beam" points="902,170 946,160 1000,440 958,452" fill="#fff6c8"/>
-    <rect class="cc-glow" x="1036" y="352" width="524" height="238" rx="14" fill="none" stroke="#ff4b3a" stroke-width="10"/>
-    ${patch("cc-n", `<rect x="1048" y="364" width="500" height="68" rx="6"/>`, "cc-blink")}
-    ${patch("cc-b1", `<rect x="812" y="428" width="210" height="128" rx="26"/>`, "cc-pop")}
-    ${patch("cc-b2", `<rect x="1330" y="588" width="246" height="90" rx="26"/>`, "cc-pop cc-late")}
-    ${patch("cc-me", `<path d="M598 470 H880 V1050 H598Z"/>`, "cc-shake")}
-    ${patch("cc-wife", `<path d="M1062 628 H1328 V688 H1380 V1118 H1062Z"/>`, "cc-shake cc-slow")}
-    ${patch("cc-k1", `<rect x="282" y="884" width="124" height="198"/>`, "cc-jitter")}
-    ${patch("cc-k2", `<rect x="418" y="884" width="172" height="242"/>`, "cc-jitter cc-late")}
-    <g>${flame(168, 0, .8)}${flame(200, .25)}${flame(236, .5, .85)}</g>
-    <g>${puff(180, 0)}${puff(226, 1.3)}${puff(204, 2.6)}</g>
-    <g>${drop(668, 540, 0)}${drop(794, 536, .5)}${drop(812, 574, 1)}${drop(700, 600, 1.5)}</g>
-    <g>${spark(1040, 1126, 0)}${spark(1180, 1150, .9)}${spark(1330, 1120, 1.7)}${spark(1450, 1160, 2.4)}</g>
+    <ellipse cx="${RX + 250 * RK}" cy="${RY + 429 * RK}" rx="96" ry="9" fill="#000" opacity=".22"/>
+    <g class="cc-ry" data-ground="${RY + 429 * RK}">${ryRig(null, "img/ryemoto-man.png", RX, RY, RK)}</g>
+    <g>${flame(168, 0, .7)}${flame(200, .6, .9)}${flame(236, 1.2, .75)}</g>
+    <g>${puff(180, 0)}${puff(226, 2.4)}${puff(204, 4.8)}</g>
+    <g>${spark(1040, 1126, 0)}${spark(1330, 1120, 3.1)}</g>
   </svg>`;
 }
 const CTAG = { "philly scummer": ["Philly Scummer", "#004c54"], "kok fade": ["Kok Fade", "#c2185b"], "public fade": ["Public Fade", "#6a3fb5"],
@@ -3115,22 +3104,33 @@ const NOTICES = {
   joey: { art: "gary", name: "Gary", quote: "\"Oh, the bets? Yeah. I'll do the bets, I guess.\"" },
   kok: { art: "dale", name: "Dale", quote: "\"I don't really watch sports. Which one has the hoops?\"" },
   lan: { art: "skeeter", name: "Skeeter", quote: "\"Is this the line for the bathroom?\"" },
-  // Joe's picture (img/ryemoto.png, 520x599, cut out of its canal): he bows from the belt (y 247), his legs and the boat
+  // Joe's picture, cut out of its canal and split in two: the boat with his legs (img/ryemoto-boat.png) and the man alone (img/ryemoto-man.png), so he can bow from the hips
   // stay where they are, so his feet never leave the deck
-  chode: { img: "img/ryemoto.png", w: 520, h: 599, waist: 247, torso: 358, name: "Ryemoto Tagamelder",
+  chode: { img: "img/ryemoto-boat.png", man: "img/ryemoto-man.png", w: 520, h: 599, name: "Ryemoto Tagamelder",
            quote: "\"He bows to the board. Then he bets the whole thing.\"" },
   bigboys: { art: "timmy", name: "Lil' Timmy", quote: "\"Whatever, bro.\"" },
 };
 const NOTICE_BOT = { joey: "joey", kok: "kok", lan: "monkey", chode: "chode", bigboys: "bigboys" };
+// A real standing bow (see .claude/skills/real-bow): the body hinges forward at the hips with the back and neck in one
+// straight line, so from the front the shoulders and head drop and come toward you, and the face ends up under the hat
+// brim. Rig: the boat and everything below his belt never move; the upper body, the head and the hat are separate
+// pieces of his cut-out that stay joined at the belt and the neck. Down in about 1s, hold, then up slower.
+const RY_HAT = "M257 5L326 60L305 49L285 42L260 39L232 42L210 50L189 58Z";
+function ryRig(img, man, x = 0, y = 0, k = 1) {
+  // the head rides on the torso and the hat on the head, so the neck and the belt never come apart
+  const W = 520, H = 599, pic = `<image href="${man}" width="${W}" height="429"/>`;   // the man ends at his hem (row 428)
+  return `<g transform="translate(${x} ${y}) scale(${k})">${img ? `<image href="${img}" width="${W}" height="${H}"/>` : ""}
+    <clipPath id="ry-t${x}"><rect x="0" y="96" width="${W}" height="160"/></clipPath>
+    <clipPath id="ry-h${x}"><path clip-rule="evenodd" d="M150 0H360V104H150Z${RY_HAT}"/></clipPath>
+    <clipPath id="ry-c${x}"><path d="${RY_HAT}"/></clipPath>
+    ${img ? "" : `<clipPath id="ry-l${x}"><rect x="0" y="226" width="${W}" height="${H}"/></clipPath><g clip-path="url(#ry-l${x})">${pic}</g>`}
+    <g class="ry ry-torso"><g clip-path="url(#ry-t${x})">${pic}</g>
+      <g class="ry ry-head"><g clip-path="url(#ry-h${x})">${pic}</g>
+        <g class="ry ry-hat"><g clip-path="url(#ry-c${x})">${pic}</g></g></g></g></g>`;
+}
 function noticePhoto(n) {
-  // the upper body (above the belt, left of the boat's canopy) is a second copy of the picture that bows; the first
-  // copy shows everything else. They overlap by 1px at the belt so no seam shows.
-  const img = `<image href="${n.img}" width="${n.w}" height="${n.h}"/>`;
   return `<svg class="n-photo" viewBox="0 0 ${n.w} ${n.h}" role="img" aria-label="${esc(n.name)}, the replacement: a smiling bearded man in a straw hat and a blue kimono, holding an oar in a wooden boat, bowing">
-    <defs><clipPath id="ry-up"><rect width="${n.torso}" height="${n.waist + 1}"/></clipPath>
-      <clipPath id="ry-down"><path d="M0 ${n.waist}H${n.torso}V0H${n.w}V${n.h}H0Z"/></clipPath></defs>
-    <g clip-path="url(#ry-down)">${img}</g>
-    <g class="ry-bow" style="transform-origin:${n.torso / 2}px ${n.waist}px"><g clip-path="url(#ry-up)">${img}</g></g></svg>`;
+    ${ryRig(n.img, n.man)}</svg>`;
 }
 function noticeHtml(n, b) {
   const done = b && b.history, when = done ? `Records reset ${esc(dayLabel(b.record_start))}....` : "Tomorrow records reset....";

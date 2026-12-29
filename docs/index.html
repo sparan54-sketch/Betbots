@@ -367,6 +367,8 @@
   .a-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
   .a-stats b { display: block; font: 700 30px Gaegu, cursive; filter: url(#crayon); } .a-stats small { font: 700 18px Gaegu, cursive; color: #666; }
   .a-last { display: flex; justify-content: space-between; gap: 10px; font: 400 19px Gaegu, cursive; border-bottom: 1px dashed #ddd; padding: 4px 0; }
+  .angry .a-day { margin: 12px 0 2px; font: 700 20px Gaegu, cursive; color: #1d6fd8; } .angry .a-day:first-of-type { margin-top: 4px; }
+  .angry .a-total { margin-top: 10px; padding-top: 8px; border-top: 2px dashed #bbb; font: 700 21px Gaegu, cursive; }
   .a-note { font: 400 20px/1.25 Gaegu, cursive; color: #333; margin: 4px 0; }
   .cartel { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; }
   .cartel-title { font: 400 clamp(26px, 6vw, 44px)/1.1 Bungee, sans-serif; color: #006847; margin: 4px 0 16px; text-shadow: 2px 2px 0 #ce1126; }
@@ -403,6 +405,8 @@
   .c-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
   .c-stats b { display: block; font: 800 20px Inter, sans-serif; } .c-stats small { font: 600 10px Inter, sans-serif; color: #7a6a52; text-transform: uppercase; }
   .c-last { display: flex; justify-content: space-between; gap: 10px; border-top: 1px dashed #c9b48f; padding: 6px 0; font: 500 13px Inter, sans-serif; }
+  .cartel .c-day { margin: 12px 0 2px; font-weight: 700; opacity: .85; }
+  .cartel .c-total { margin-top: 10px; padding-top: 8px; border-top: 1px dashed currentColor; font-weight: 700; }
   .c-card .pos { color: #0b6b2f; } .c-card .neg { color: #a11a1a; }
   .cartel-soon { margin: 18px auto 0; max-width: 520px; padding: 12px 16px; border-radius: 10px; background: #fff; color: #3b2a1a; font: 500 15px/1.4 Inter, system-ui, sans-serif; border: 2px dashed #ce1126; }
   nav button[data-tab="lan"] s { text-decoration: line-through #e4002b 3px; }
@@ -1784,7 +1788,7 @@ function renderCartel() {
       <div class="cartel-soon"><b>Muy pronto.</b> El bot de esta mesa todavía se está armando: aún no hay apuestas ni récord.</div></div>`;
     return;
   }
-  const s = b.summary, card = latestCard(b), g = graded(b.picks), last = g.slice(-10).reverse();
+  const s = b.summary, card = latestCard(b), g = graded(b.picks), days = byDay(b.picks), all = tallyOf(g);
   const total = card.picks.reduce((t, p) => t + p.units, 0), hoy = card.picks.filter(p => p.result).reduce((t, p) => t + p.pl, 0);
   const row = p => `<div class="c-row"><div class="c-top"><span class="c-lg">${esc(ES_LIGA[p.league] || p.league)}</span>
       <b class="c-pick">${esc(p.pick)}</b><span class="c-odds">${p.price > 0 ? "+" : ""}${p.price}</span><span class="c-u">${p.units}u</span>
@@ -1805,13 +1809,31 @@ function renderCartel() {
       ${card.picks.map(row).join("")}
       <div class="c-tot">Riesgo <b>${total.toFixed(1)}u</b> · Hoy <b class="${cls(hoy)}">${fmtU(hoy)}</b> · Calificadas <b>${card.picks.filter(p => p.result).length}/${card.picks.length}</b></div></section>
     <section class="c-card"><h3>Récord</h3>
-      <div class="c-stats"><div><b>${s.wins}-${s.losses}-${s.pushes}</b><small>G-P-E</small></div>
+      <div class="c-stats" data-record="${s.wins}-${s.losses}-${s.pushes}"><div><b>${s.wins}-${s.losses}-${s.pushes}</b><small>G-P-E</small></div>
         <div><b class="${cls(s.units)}">${fmtU(s.units)}</b><small>unidades</small></div>
         <div><b class="${cls(s.roi)}">${(s.roi * 100).toFixed(1)}%</b><small>rendimiento</small></div>
         <div><b>${s.pending}</b><small>pendientes</small></div></div></section>
-    <section class="c-card"><h3>Últimos resultados</h3>${last.length ? last.map(p => `<div class="c-last"><span>${esc(esFecha(p.date))}: ${esc(p.pick)} ${p.price > 0 ? "+" : ""}${p.price}</span><b class="${cls(p.pl)}">${esc(ES_RES[p.result])} ${fmtU(p.pl)}</b></div>`).join("") : `<p class="c-sub">Todavía no hay apuestas calificadas.</p>`}</section>
+    <section class="c-card"><h3>Todos los resultados</h3>${days.length ? days.map(([d, ps]) => {
+        const t = tallyOf(ps);
+        return `<div class="c-day">${esc(esFecha(d))}: ${t.w}-${t.l}-${t.p}${t.v ? ` (${t.v} nula${t.v > 1 ? "s" : ""})` : ""} <b class="${cls(t.u)}">${fmtU(t.u)}</b></div>` +
+          ps.map(p => `<div class="c-last"><span>${esc(p.pick)} ${p.price > 0 ? "+" : ""}${p.price}</span><b class="${cls(p.pl)}">${esc(ES_RES[p.result])} ${fmtU(p.pl)}</b></div>`).join("");
+      }).join("") + `<div class="c-total" data-scope="all" data-tally="${tallyKey(all)}">Total: ${all.w}-${all.l}-${all.p}${all.v ? `, ${all.v} nula${all.v > 1 ? "s" : ""}` : ""} <b class="${cls(all.u)}">${fmtU(all.u)}</b> = el récord</div>`
+        : `<p class="c-sub">Todavía no hay apuestas calificadas.</p>`}</section>
     <section class="c-card"><h3>Apuntes de la mesa</h3>${lessons.length ? lessons.map(l => `<p class="c-sub"><b>${esc(esFecha(l.date))}:</b> ${esc(l.text)}</p>`).join("") : `<p class="c-sub">Aquí van sus apuntes en cuanto se califique su primera tarjeta.</p>`}</section>
     <section class="c-card"><h3>Cómo juega</h3><p class="c-sub">${esc(b.bot.tagline)}</p><p class="c-sub">${esc(b.bot.style)}</p></section></div>`;
+}
+// A pick list shown next to a record either holds every graded pick and adds up to that record (tallyOf over the
+// same picks the summary counts), or says plainly it is only the latest few. Dec 28, 2026: Lil Angry's "wat hapend"
+// showed his last 8 (6-2) under a 10-5 record and the user caught it. See .claude/skills/record-adds-up.
+function tallyOf(ps) {
+  const g = ps.filter(p => p.result), c = r => g.filter(p => p.result === r).length;
+  return { w: c("win"), l: c("loss"), p: c("push"), v: c("void"), u: Math.round(g.reduce((t, p) => t + (p.pl || 0), 0) * 100) / 100 };
+}
+const tallyKey = t => `${t.w}-${t.l}-${t.p}`;
+function byDay(ps) {
+  const days = {};
+  graded(ps).forEach(p => (days[p.date] = days[p.date] || []).push(p));
+  return Object.keys(days).sort().reverse().map(d => [d, days[d]]);
 }
 function renderAngry() {
   // the user's own picture, shown exactly as sent
@@ -1823,7 +1845,7 @@ function renderAngry() {
     el.innerHTML = `${filt}<div class="angry"><h2 class="a-title">${title}</h2>${pic}<div class="a-card"><p class="a-note">he is still coloring his first card. go away!!!</p></div></div>`;
     return;
   }
-  const s = b.summary, card = latestCard(b), last = graded(b.picks).slice(-8).reverse();
+  const s = b.summary, card = latestCard(b), days = byDay(b.picks), all = tallyOf(graded(b.picks));
   const INK = ["#d62828", "#1d6fd8", "#2a9d3c", "#f08c00", "#8338ec"];
   const mark = p => !p.result ? ["open", "?"] : p.result === "win" ? ["win", "W"] : p.result === "loss" ? ["loss", "L"] : [p.result, p.result === "push" ? "P" : "V"];
   const hoy = card.picks.filter(p => p.result && p.result !== "void").reduce((t, p) => t + p.pl, 0);
@@ -1840,10 +1862,15 @@ function renderAngry() {
       ${card.picks.map(row).join("")}
       <p class="a-note" style="margin-top:8px">${card.picks.filter(p => p.result).length}/${card.picks.length} dun · today <b class="${cls(hoy)}">${fmtU(hoy)}</b></p></section>
     <section class="a-card"><h3>my rekord</h3>
-      <div class="a-stats"><div><b>${s.wins}-${s.losses}${s.pushes ? "-" + s.pushes : ""}</b><small>wins n lose</small></div>
+      <div class="a-stats" data-record="${s.wins}-${s.losses}-${s.pushes}"><div><b>${s.wins}-${s.losses}${s.pushes ? "-" + s.pushes : ""}</b><small>wins n lose</small></div>
         <div><b class="${cls(s.units)}">${fmtU(s.units)}</b><small>yoonits</small></div>
         <div><b>${(s.win_pct * 100).toFixed(0)}%</b><small>win %%%</small></div></div></section>
-    <section class="a-card"><h3>wat hapend</h3>${last.length ? last.map(p => `<div class="a-last"><span>${esc(p.scribble || p.pick)}</span><b class="${cls(p.pl)}">${p.result === "win" ? "YAY" : p.result === "loss" ? "NO FAIR" : esc(p.result)} ${fmtU(p.pl)}</b></div>`).join("") : `<p class="a-note">nothing yet. stop asking!!</p>`}</section>
+    <section class="a-card"><h3>wat hapend (all of em!!)</h3>${days.length ? days.map(([d, ps]) => {
+        const t = tallyOf(ps);
+        return `<div class="a-day">${esc(day(d))}: ${t.w}-${t.l}${t.p ? "-" + t.p : ""}${t.v ? ` (${t.v} void)` : ""} <b class="${cls(t.u)}">${fmtU(t.u)}</b></div>` +
+          ps.map(p => `<div class="a-last"><span>${esc(p.scribble || p.pick)}</span><b class="${cls(p.pl)}">${p.result === "win" ? "YAY" : p.result === "loss" ? "NO FAIR" : esc(p.result)} ${fmtU(p.pl)}</b></div>`).join("");
+      }).join("") + `<div class="a-total" data-scope="all" data-tally="${tallyKey(all)}">all of em: ${all.w}-${all.l}${all.p ? "-" + all.p : ""}${all.v ? `, ${all.v} void` : ""} <b class="${cls(all.u)}">${fmtU(all.u)}</b> = my rekord!!</div>`
+        : `<p class="a-note">nothing yet. stop asking!!</p>`}</section>
     <section class="a-card"><h3>how i pik</h3><p class="a-note">${esc(b.bot.tagline)}</p><p class="a-real" style="font-size:13px">${esc(b.bot.style)}</p></section></div>`;
 }
 function renderHood() {

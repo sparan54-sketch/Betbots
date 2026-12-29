@@ -2636,15 +2636,17 @@
    "id": "cartel-2026-12-28-401874423-SPREAD-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.174,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Les cuento lo que vi en las l\u00edneas de hoy. Le entro a lo universitario cuando el n\u00famero lo pide. bet365 NJ ofrece Army Black Knights -5.5 -115. Impl\u00edcito 53.5%; sin la comisi\u00f3n queda en 51.1%. Abri\u00f3 en +3.5 -105 y el mercado se movi\u00f3 27.0% hacia este lado. Los r\u00e9cords dicen que Army Black Knights est\u00e1 sobrevalorado por un 10.6%. Mis cuentas: 58.4% de probabilidad, +9.3% de valor por unidad. Mi memoria en favoritos: 10-11-0, -6.0u (tama\u00f1o x0.69). En esta mesa no se apuesta con el coraz\u00f3n, se apuesta con la cabeza. Ni modo, as\u00ed se juega."
+   "reasoning": "Les cuento lo que vi en las l\u00edneas de hoy. Le entro a lo universitario cuando el n\u00famero lo pide. bet365 NJ ofrece Army Black Knights -5.5 -115. Impl\u00edcito 53.5%; sin la comisi\u00f3n queda en 51.1%. Abri\u00f3 en +3.5 -105 y el mercado se movi\u00f3 27.0% hacia este lado. Los r\u00e9cords dicen que Army Black Knights est\u00e1 sobrevalorado por un 10.6%. Mis cuentas: 58.4% de probabilidad, +9.3% de valor por unidad. Mi memoria en favoritos: 10-11-0, -6.0u (tama\u00f1o x0.69). En esta mesa no se apuesta con el coraz\u00f3n, se apuesta con la cabeza. Ni modo, as\u00ed se juega.",
+   "final": "Army Black Knights 34, Virginia Tech Hokies 18",
+   "graded_at": "2026-12-29T00:08:47.343314+00:00"
   },
   {
    "event_id": "401911388",
@@ -2711,15 +2713,17 @@
    "id": "cartel-2026-12-28-401911388-SPREAD-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.083,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Silencio en la mesa, que el patr\u00f3n est\u00e1 hablando. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Charleston Southern Buccaneers +12.5 a -120: 54.5% impl\u00edcito, 52.2% ya sin el jugo. Arranc\u00f3 en +16.5 -110; desde entonces se ha movido 12.0% hacia nosotros. Viendo los r\u00e9cords, Charleston Southern Buccaneers est\u00e1 subestimado por cerca de 7.9%. Mi n\u00famero: 59.4% de que pegue, valor esperado de +8.8% por unidad. Llevo 10-11-0 en favoritos, -6.0u (tama\u00f1o x0.56). Puro polvo levant\u00f3 el chamaco, como esta l\u00ednea. \u00a1A cobrar se ha dicho!"
+   "reasoning": "Silencio en la mesa, que el patr\u00f3n est\u00e1 hablando. El deporte universitario tambi\u00e9n deja. En bet365 NJ pagan Charleston Southern Buccaneers +12.5 a -120: 54.5% impl\u00edcito, 52.2% ya sin el jugo. Arranc\u00f3 en +16.5 -110; desde entonces se ha movido 12.0% hacia nosotros. Viendo los r\u00e9cords, Charleston Southern Buccaneers est\u00e1 subestimado por cerca de 7.9%. Mi n\u00famero: 59.4% de que pegue, valor esperado de +8.8% por unidad. Llevo 10-11-0 en favoritos, -6.0u (tama\u00f1o x0.56). Puro polvo levant\u00f3 el chamaco, como esta l\u00ednea. \u00a1A cobrar se ha dicho!",
+   "final": "Charleston Southern Buccaneers 83, Old Dominion Monarchs 84",
+   "graded_at": "2026-12-29T00:08:47.343314+00:00"
   },
   {
    "event_id": "401911400",
@@ -2881,21 +2885,21 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.34363,
-   "rec": 0.09235,
-   "dog": -0.06473,
-   "home": -0.1921,
+   "move": 0.42278,
+   "rec": 0.08924,
+   "dog": -0.06445,
+   "home": -0.24077,
    "over": 0.00072,
-   "long": -0.12937
+   "long": -0.12929
   },
   "segments": {
    "League: NCAAB": {
-    "n": 9,
-    "w": 2,
+    "n": 10,
+    "w": 3,
     "l": 7,
     "p": 0,
-    "risked": 19.5,
-    "pl": -4.635
+    "risked": 22.0,
+    "pl": -2.552
    },
    "Market: ML": {
     "n": 13,
@@ -2946,12 +2950,12 @@
     "pl": -3.26
    },
    "Signal: steam (line moved our way)": {
-    "n": 18,
-    "w": 9,
+    "n": 20,
+    "w": 11,
     "l": 9,
     "p": 0,
-    "risked": 38.0,
-    "pl": -4.792
+    "risked": 43.0,
+    "pl": -0.535
    },
    "League: NBA": {
     "n": 14,
@@ -2962,28 +2966,28 @@
     "pl": -6.918
    },
    "Market: SPREAD": {
-    "n": 18,
-    "w": 9,
+    "n": 20,
+    "w": 11,
     "l": 9,
     "p": 0,
-    "risked": 32.5,
-    "pl": -0.343
+    "risked": 37.5,
+    "pl": 3.914
    },
    "Odds: fav (-149 to -101)": {
-    "n": 21,
-    "w": 10,
+    "n": 23,
+    "w": 12,
     "l": 11,
     "p": 0,
-    "risked": 42.0,
-    "pl": -5.991
+    "risked": 47.0,
+    "pl": -1.734
    },
    "League: NCAAF": {
-    "n": 8,
-    "w": 5,
+    "n": 9,
+    "w": 6,
     "l": 3,
     "p": 0,
-    "risked": 17.5,
-    "pl": -0.573
+    "risked": 20.0,
+    "pl": 1.601
    },
    "Signal: fade (line moved against)": {
     "n": 3,
@@ -3011,6 +3015,132 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Apuntes de la mesa: Calificadas 2: 2-0-0, +4.26u. Ahora conf\u00edo m\u00e1s en el movimiento de la l\u00ednea (peso +0.344 -> +0.423). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (11-9, +3.9u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 4.26,
+      "picks": [
+       {
+        "pick": "Army Black Knights -5.5",
+        "price": -115,
+        "units": 2.5,
+        "result": "win",
+        "pl": 2.17,
+        "final": "Army Black Knights 34, Virginia Tech Hokies 18"
+       },
+       {
+        "pick": "Charleston Southern Buccaneers +12.5",
+        "price": -120,
+        "units": 2.5,
+        "result": "win",
+        "pl": 2.08,
+        "final": "Charleston Southern Buccaneers 83, Old Dominion Monarchs 84"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3436,
+      "new": 0.4228,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1921,
+      "new": -0.2408,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0924,
+      "new": 0.0892,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 11,
+      "l": 9,
+      "p": 0,
+      "pl": 3.91,
+      "before": 0.988,
+      "after": 1.135
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 11,
+      "l": 9,
+      "p": 0,
+      "pl": -0.54,
+      "before": 0.858,
+      "after": 0.985
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 12,
+      "l": 11,
+      "p": 0,
+      "pl": -1.73,
+      "before": 0.837,
+      "after": 0.954
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 6,
+      "l": 3,
+      "p": 0,
+      "pl": 1.6,
+      "before": 0.969,
+      "after": 1.083
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 3,
+      "l": 7,
+      "p": 0,
+      "pl": -2.55,
+      "before": 0.79,
+      "after": 0.887
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 11,
+      "l": 9,
+      "pl": 3.91
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Apuntes de la mesa: Calificadas 3: 1-2-0, -1.70u. Ahora conf\u00edo m\u00e1s en los locales (peso -0.234 -> -0.192). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
@@ -4994,7 +5124,7 @@
     ]
    }
   ],
-  "graded": 35,
+  "graded": 37,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -5076,28 +5206,28 @@
    {
     "date": "2026-12-28",
     "w": {
-     "move": 0.34363,
-     "rec": 0.09235,
-     "dog": -0.06473,
-     "home": -0.1921,
+     "move": 0.42278,
+     "rec": 0.08924,
+     "dog": -0.06445,
+     "home": -0.24077,
      "over": 0.00072,
-     "long": -0.12937
+     "long": -0.12929
     }
    }
   ]
  },
- "updated": "2026-12-28T17:01:17.122722+00:00",
+ "updated": "2026-12-29T00:08:47.343314+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 13,
+  "wins": 15,
   "losses": 22,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -14.39,
-  "risked": 70.0,
-  "roi": -0.2056,
-  "win_pct": 0.3714
+  "pending": 3,
+  "units": -10.13,
+  "risked": 75.0,
+  "roi": -0.1351,
+  "win_pct": 0.4054
  }
 }

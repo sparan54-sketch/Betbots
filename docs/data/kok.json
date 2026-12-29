@@ -6676,15 +6676,17 @@
    "id": "kok-2026-12-28-401921398-SPREAD-home",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: heavy fav (-250 to -176)",
     "Signal: record edge"
    ],
-   "reasoning": "Sweetie, I have NOTES. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. The look at Kalshi: Dartmouth Big Green +10.5 -208. 67.5% implied, 64.8% fair. Gorgeous. Dartmouth Big Green is undervalued by roughly 12.0% by the win-loss tea. I'm seeing 68.3% to cash and +1.2% per unit. Mother is pleased. Past record edge looks went 19-28-0, -6.2u; we size it x0.66, darling. Toodles."
+   "reasoning": "Sweetie, I have NOTES. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. The look at Kalshi: Dartmouth Big Green +10.5 -208. 67.5% implied, 64.8% fair. Gorgeous. Dartmouth Big Green is undervalued by roughly 12.0% by the win-loss tea. I'm seeing 68.3% to cash and +1.2% per unit. Mother is pleased. Past record edge looks went 19-28-0, -6.2u; we size it x0.66, darling. Toodles.",
+   "final": "Vermont Catamounts 81, Dartmouth Big Green 48",
+   "graded_at": "2026-12-29T00:08:47.343314+00:00"
   }
  ],
  "brain": {
@@ -6697,12 +6699,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.29694,
-   "rec": 0.14963,
-   "dog": -0.24712,
-   "home": 0.08478,
-   "over": 0.09687,
-   "long": 0.0731
+   "move": -0.29712,
+   "rec": 0.1255,
+   "dog": -0.24668,
+   "home": 0.04364,
+   "over": 0.09685,
+   "long": 0.07313
   },
   "segments": {
    "League: NCAAB": {
@@ -6754,20 +6756,20 @@
     "pl": -12.24
    },
    "Signal: record edge": {
-    "n": 47,
+    "n": 48,
     "w": 19,
-    "l": 28,
+    "l": 29,
     "p": 0,
-    "risked": 52.0,
-    "pl": -6.228
+    "risked": 53.0,
+    "pl": -7.228
    },
    "League: NCAAW": {
-    "n": 67,
+    "n": 68,
     "w": 29,
-    "l": 38,
+    "l": 39,
     "p": 0,
-    "risked": 71.5,
-    "pl": -5.479
+    "risked": 72.5,
+    "pl": -6.479
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -6778,12 +6780,12 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 26,
+    "n": 27,
     "w": 12,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 26.5,
-    "pl": -4.246
+    "risked": 27.5,
+    "pl": -5.246
    },
    "Odds: fav (-149 to -101)": {
     "n": 35,
@@ -6842,12 +6844,12 @@
     "pl": -2.519
    },
    "Odds: heavy fav (-250 to -176)": {
-    "n": 7,
+    "n": 8,
     "w": 5,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 8.5,
-    "pl": 0.284
+    "risked": 9.5,
+    "pl": -0.716
    },
    "League: NHL": {
     "n": 13,
@@ -6883,6 +6885,77 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight +0.085 -> +0.044). Cold spot: Market: ML (18-38, -21.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Dartmouth Big Green +10.5",
+        "price": -208,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Vermont Catamounts 81, Dartmouth Big Green 48"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0848,
+      "new": 0.0436,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1496,
+      "new": 0.1255,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: heavy fav (-250 to -176)",
+      "w": 5,
+      "l": 3,
+      "p": 0,
+      "pl": -0.72,
+      "before": 1.022,
+      "after": 0.948
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 12,
+      "l": 15,
+      "p": 0,
+      "pl": -5.25,
+      "before": 0.838,
+      "after": 0.809
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 18,
+      "l": 38,
+      "pl": -20.98
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Dear diary: Graded 2: 0-2-0, -3.00u. Trusting home teams less now (weight +0.126 -> +0.085). Cold spot: Market: ML (18-38, -21.0u). Sizing it down.",
@@ -11475,7 +11548,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 97,
+  "graded": 98,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -11689,27 +11762,27 @@
    {
     "date": "2026-12-28",
     "w": {
-     "move": -0.29694,
-     "rec": 0.14963,
-     "dog": -0.24712,
-     "home": 0.08478,
-     "over": 0.09687,
-     "long": 0.0731
+     "move": -0.29712,
+     "rec": 0.1255,
+     "dog": -0.24668,
+     "home": 0.04364,
+     "over": 0.09685,
+     "long": 0.07313
     }
    }
   ]
  },
- "updated": "2026-12-28T17:01:17.122722+00:00",
+ "updated": "2026-12-29T00:08:47.343314+00:00",
  "summary": {
   "wins": 20,
-  "losses": 25,
+  "losses": 26,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -10.79,
-  "risked": 52.0,
-  "roi": -0.2075,
-  "win_pct": 0.4444
+  "pending": 4,
+  "units": -11.79,
+  "risked": 53.0,
+  "roi": -0.2225,
+  "win_pct": 0.4348
  },
  "preseason": [
   {

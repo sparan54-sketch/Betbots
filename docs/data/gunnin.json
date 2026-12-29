@@ -5365,15 +5365,17 @@
    "id": "gunnin-2026-12-28-401911388-ML-away",
    "date": "2026-12-28",
    "made_at": "2026-12-28T17:01:17.122722+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: longshot (+400 to +1000)",
     "Signal: too obvious"
    ],
-   "reasoning": "Mornin', y'all. Or evenin'. Hard to t-tell from this porch. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Found Charleston Southern Buccaneers ML at +575 on bet365 NJ; 14.8% implied, 14.2% with the vig sh-shook out. Line opened +730. Wind's blown it 1.9% toward our side. Accordin' to the records, Charleston Southern Buccaneers's undervalued by roughly 13.2%. Ol' Gunnin' makes it 16.8% to cash and +13.3% per unit. My NCAAB shots have gone 5-22-0 for +17.7u; sizin' her x0.60. Back to the r-rocker. Money split's from Action Network."
+   "reasoning": "Mornin', y'all. Or evenin'. Hard to t-tell from this porch. 91% of folks' money is on the obvious side. Obvious is how cowboys lose their s-saddles. Shined three strangers' boots at the mall this mornin'. Good luck, all of it. Found Charleston Southern Buccaneers ML at +575 on bet365 NJ; 14.8% implied, 14.2% with the vig sh-shook out. Line opened +730. Wind's blown it 1.9% toward our side. Accordin' to the records, Charleston Southern Buccaneers's undervalued by roughly 13.2%. Ol' Gunnin' makes it 16.8% to cash and +13.3% per unit. My NCAAB shots have gone 5-22-0 for +17.7u; sizin' her x0.60. Back to the r-rocker. Money split's from Action Network.",
+   "final": "Charleston Southern Buccaneers 83, Old Dominion Monarchs 84",
+   "graded_at": "2026-12-29T00:08:47.343314+00:00"
   },
   {
    "event_id": "401915453",
@@ -5472,15 +5474,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.07657,
-   "rec": 0.03449,
-   "dog": -0.07554,
-   "home": -0.01104,
+   "move": 0.07459,
+   "rec": 0.02787,
+   "dog": -0.08552,
+   "home": -0.00096,
    "over": -0.00206,
-   "long": 0.04381,
-   "due": 0.29545,
-   "hot": 0.35644,
-   "obvious": 0.21854,
+   "long": 0.03369,
+   "due": 0.29546,
+   "hot": 0.35637,
+   "obvious": 0.20857,
    "tennis": 0.12
   },
   "segments": {
@@ -5493,28 +5495,28 @@
     "pl": 12.1
    },
    "League: NCAAB": {
-    "n": 27,
+    "n": 28,
     "w": 5,
-    "l": 22,
+    "l": 23,
     "p": 0,
-    "risked": 39.5,
-    "pl": 17.7
+    "risked": 41.0,
+    "pl": 16.2
    },
    "Market: ML": {
-    "n": 45,
+    "n": 46,
     "w": 8,
-    "l": 37,
+    "l": 38,
     "p": 0,
-    "risked": 69.5,
-    "pl": 7.056
+    "risked": 71.0,
+    "pl": 5.556
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 9,
+    "n": 10,
     "w": 0,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 14.0,
-    "pl": -14.0
+    "risked": 15.5,
+    "pl": -15.5
    },
    "Odds: dog (+200 to +399)": {
     "n": 34,
@@ -5525,12 +5527,12 @@
     "pl": -18.55
    },
    "Signal: too obvious": {
-    "n": 28,
+    "n": 29,
     "w": 5,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "risked": 44.5,
-    "pl": 7.85
+    "risked": 46.0,
+    "pl": 6.35
    },
    "League: NHL": {
     "n": 9,
@@ -5686,6 +5688,114 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-28",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.50u. Trusting longshots less now (weight +0.044 -> +0.034). Cold spot: Odds: dog (+200 to +399) (6-28, -18.6u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-12, +47.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Charleston Southern Buccaneers ML",
+        "price": 575,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Charleston Southern Buccaneers 83, Old Dominion Monarchs 84"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": 0.0438,
+      "new": 0.0337,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.011,
+      "new": -0.001,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0755,
+      "new": -0.0855,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "obvious",
+      "name": "it's too obvious (public on the other side)",
+      "old": 0.2185,
+      "new": 0.2086,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0345,
+      "new": 0.0279,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: too obvious",
+      "w": 5,
+      "l": 24,
+      "p": 0,
+      "pl": 6.35,
+      "before": 1.249,
+      "after": 1.191
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 8,
+      "l": 38,
+      "p": 0,
+      "pl": 5.56,
+      "before": 1.149,
+      "after": 1.113
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 6,
+      "l": 28,
+      "pl": -18.55
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 12,
+      "pl": 47.0
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "text": "Campfire notes: Graded 3: 1-2-0, +2.15u. Trusting home teams less now (weight +0.034 -> -0.011). Cold spot: Odds: dog (+200 to +399) (6-28, -18.6u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-12, +47.0u). Leaning in.",
@@ -9353,7 +9463,7 @@
     ]
    }
   ],
-  "graded": 62,
+  "graded": 63,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -9553,31 +9663,31 @@
    {
     "date": "2026-12-28",
     "w": {
-     "move": 0.07657,
-     "rec": 0.03449,
-     "dog": -0.07554,
-     "home": -0.01104,
+     "move": 0.07459,
+     "rec": 0.02787,
+     "dog": -0.08552,
+     "home": -0.00096,
      "over": -0.00206,
-     "long": 0.04381,
-     "due": 0.29545,
-     "hot": 0.35644,
-     "obvious": 0.21854,
+     "long": 0.03369,
+     "due": 0.29546,
+     "hot": 0.35637,
+     "obvious": 0.20857,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-28T17:01:17.122722+00:00",
+ "updated": "2026-12-29T00:08:47.343314+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 13,
-  "losses": 52,
+  "losses": 53,
   "pushes": 0,
   "voids": 3,
-  "pending": 5,
-  "units": 13.18,
-  "risked": 99.0,
-  "roi": 0.1331,
-  "win_pct": 0.2
+  "pending": 4,
+  "units": 11.68,
+  "risked": 100.5,
+  "roi": 0.1162,
+  "win_pct": 0.197
  }
 }

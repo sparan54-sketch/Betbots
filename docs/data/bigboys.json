@@ -5563,15 +5563,17 @@
    "id": "bigboys-2026-12-29-401910217-PROP-over",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.73,
    "segments": [
     "Play: Heaviest player",
     "Prop: NBA rebounds",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Tachiai! Here's the charge. Clingan weighs in at 280 pounds, the heaviest man in this game with a prop on the board. My scale goes to 400 and I've never once worried about it. Kalshi weighs Donovan Clingan Over 9.5 rebounds in at -137: 57.8% implied, 55.3% after the juice cut. Scale says 61.3% to hit and +6.1% per unit. Our fav (-149 to -101) bouts: 10-17-0, -8.8u. Sizing x0.35. Gravity's on our side. Weigh-in: Donovan Clingan is listed at 280 lbs on the Portland Trail Blazers roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Tachiai! Here's the charge. Clingan weighs in at 280 pounds, the heaviest man in this game with a prop on the board. My scale goes to 400 and I've never once worried about it. Kalshi weighs Donovan Clingan Over 9.5 rebounds in at -137: 57.8% implied, 55.3% after the juice cut. Scale says 61.3% to hit and +6.1% per unit. Our fav (-149 to -101) bouts: 10-17-0, -8.8u. Sizing x0.35. Gravity's on our side. Weigh-in: Donovan Clingan is listed at 280 lbs on the Portland Trail Blazers roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Donovan Clingan: 16 rebounds",
+   "graded_at": "2026-12-30T23:21:06.727994+00:00"
   },
   {
    "event_id": "401910214",
@@ -5634,15 +5636,17 @@
    "id": "bigboys-2026-12-29-401910214-PROP-over",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.862,
    "segments": [
     "Play: Lightest on team",
     "Prop: NBA assists",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Somebody reinforce the floor. Even a dojo needs a little guy. Davion Mitchell, 210 pounds, the lightest priced man on the Miami Heat. I'll allow it once. Kalshi has Davion Mitchell Over 7.5 assists -116 (53.7% implied, 51.4% no-vig). 56.0% to win the bout, EV +4.2% per unit. Memory: fav (-149 to -101) plays are 10-17-0, -8.8u (sizing x0.48). Pass the chanko. Weigh-in: Davion Mitchell is listed at 210 lbs on the Miami Heat roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Somebody reinforce the floor. Even a dojo needs a little guy. Davion Mitchell, 210 pounds, the lightest priced man on the Miami Heat. I'll allow it once. Kalshi has Davion Mitchell Over 7.5 assists -116 (53.7% implied, 51.4% no-vig). 56.0% to win the bout, EV +4.2% per unit. Memory: fav (-149 to -101) plays are 10-17-0, -8.8u (sizing x0.48). Pass the chanko. Weigh-in: Davion Mitchell is listed at 210 lbs on the Miami Heat roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Davion Mitchell: 9 assists",
+   "graded_at": "2026-12-30T23:21:06.727994+00:00"
   },
   {
    "event_id": "401893029",
@@ -5716,15 +5720,17 @@
    "id": "bigboys-2026-12-29-401893029-ML-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.376,
    "segments": [
     "Play: Big side",
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Anthony Stolarz (248 lbs) outweighs Noah Warren (233 lbs). On bet365 NJ's scale: Toronto Maple Leafs ML -109, 52.1% implied, 49.8% fair. Opened +105; market has shifted 2.8% toward this side. Records say Toronto Maple Leafs is overvalued by ~14.9%. Weigh-in result: 55.6% to cash, +6.6% a unit. Record in fav (-149 to -101) plays: 16-11-0, +3.6u, so it's x0.75. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. The bigger they are, the bigger the payout. Big side: Anthony Stolarz (248 lbs) vs Noah Warren (233 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Not enough props today, so I take the big side: Anthony Stolarz (248 lbs) outweighs Noah Warren (233 lbs). On bet365 NJ's scale: Toronto Maple Leafs ML -109, 52.1% implied, 49.8% fair. Opened +105; market has shifted 2.8% toward this side. Records say Toronto Maple Leafs is overvalued by ~14.9%. Weigh-in result: 55.6% to cash, +6.6% a unit. Record in fav (-149 to -101) plays: 16-11-0, +3.6u, so it's x0.75. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. The bigger they are, the bigger the payout. Big side: Anthony Stolarz (248 lbs) vs Noah Warren (233 lbs), heaviest on each roster (ESPN).",
+   "final": "Toronto Maple Leafs 5, Anaheim Ducks 2",
+   "graded_at": "2026-12-30T23:21:06.727994+00:00"
   },
   {
    "event_id": "401893027",
@@ -5798,15 +5804,17 @@
    "id": "bigboys-2026-12-29-401893027-ML-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Big side",
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Mawashi tied, salt thrown, here we go. Not enough props today, so I take the big side: Anthony Mantha (240 lbs) outweighs Anders Lee (234 lbs). Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. bet365 NJ is posting New Jersey Devils ML -111; 52.6% implied, 50.2% without the water weight. Records say New Jersey Devils is undervalued by ~4.0%. My number: 55.8% to cash, EV +6.0% per unit. Our fav (-149 to -101) bouts: 16-11-0, +3.6u. Sizing x0.75. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Bow, stomp, cash. Big side: Anthony Mantha (240 lbs) vs Anders Lee (234 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Mawashi tied, salt thrown, here we go. Not enough props today, so I take the big side: Anthony Mantha (240 lbs) outweighs Anders Lee (234 lbs). Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. bet365 NJ is posting New Jersey Devils ML -111; 52.6% implied, 50.2% without the water weight. Records say New Jersey Devils is undervalued by ~4.0%. My number: 55.8% to cash, EV +6.0% per unit. Our fav (-149 to -101) bouts: 16-11-0, +3.6u. Sizing x0.75. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Bow, stomp, cash. Big side: Anthony Mantha (240 lbs) vs Anders Lee (234 lbs), heaviest on each roster (ESPN).",
+   "final": "New Jersey Devils 2, Utah Mammoth 5",
+   "graded_at": "2026-12-30T23:21:06.727994+00:00"
   },
   {
    "event_id": "401910212",
@@ -5890,6 +5898,352 @@
    "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Wendell Carter Jr. (270 lbs) outweighs Naz Reid (264 lbs). Somebody said speed kills. Mass also does pretty well. bet365 NJ weighs Orlando Magic ML in at -106: 51.5% implied, 49.1% after the juice cut. Opened -110; market has shifted 2.1% away from this side. Records say Orlando Magic is undervalued by ~9.5%. Scale says 53.8% to hit and +4.6% per unit. Memory: fav (-149 to -101) plays are 16-11-0, +3.6u (sizing x1.06). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Wendell Carter Jr. (270 lbs) vs Naz Reid (264 lbs), heaviest on each roster (ESPN).",
    "final": "Orlando Magic 79, Charlotte Hornets 102",
    "graded_at": "2026-12-30T02:35:04.872106+00:00"
+  },
+  {
+   "event_id": "401910224",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-31T02:00Z",
+   "matchup": "New York Knicks @ Utah Jazz",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Mikal Bridges Over 3.5 rebounds",
+   "line": 3.5,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4858,
+   "prob": 0.5489,
+   "ev": 0.0818,
+   "units": 1.0,
+   "signal": "Philly grad",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 1.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.695,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnbapts",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAPTS&status=open&limit=1000",
+   "read_at": "2026-12-30T23:21:16+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "philly grad",
+   "player": "Mikal Bridges",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "bigboy": true,
+   "weight": 209.0,
+   "player_team": "New York Knicks",
+   "school": "Villanova",
+   "heaviest": false,
+   "lightest": false,
+   "id": "bigboys-2026-12-30-401910224-PROP-over",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Philly grad",
+    "Prop: NBA rebounds",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Ladies and gentlemen, the heavyweights have entered the ring. Philly-made big man: Mikal Bridges went to Villanova. City of Brotherly Love, city of brotherly props. Bridges weighs in at 209 pounds. You can't teach size. You can only bet on it. Kalshi weighs Mikal Bridges Over 3.5 rebounds in at -103: 50.7% implied, 48.6% after the juice cut. I put it at 54.9%, which is +8.2% per unit. Our fav (-149 to -101) bouts: 12-17-0, -7.2u. Sizing x0.69. We like big boys. Weigh-in: Mikal Bridges is listed at 209 lbs on the New York Knicks roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster)."
+  },
+  {
+   "event_id": "401910220",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-31T00:00Z",
+   "matchup": "New Orleans Pelicans @ Detroit Pistons",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Zion Williamson Over 5.5 rebounds",
+   "line": 5.5,
+   "open_line": null,
+   "price": -116,
+   "open_price": null,
+   "implied": 0.537,
+   "fair": 0.5142,
+   "prob": 0.5795,
+   "ev": 0.0791,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.98,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.454,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnbapts",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAPTS&status=open&limit=1000",
+   "read_at": "2026-12-30T23:21:16+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "heaviest",
+   "player": "Zion Williamson",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "bigboy": true,
+   "weight": 284.0,
+   "player_team": "New Orleans Pelicans",
+   "heaviest": true,
+   "lightest": false,
+   "id": "bigboys-2026-12-30-401910220-PROP-over",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NBA rebounds",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. Williamson weighs in at 284 pounds, the heaviest man in this game with a prop on the board. Kalshi has Zion Williamson Over 5.5 rebounds -116 (53.7% implied, 51.4% no-vig). My number: 58.0% to cash, EV +7.9% per unit. Record in fav (-149 to -101) plays: 12-17-0, -7.2u, so it's x0.45. Pass the chanko. Weigh-in: Zion Williamson is listed at 284 lbs on the New Orleans Pelicans roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401910222",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-31T01:00Z",
+   "matchup": "Boston Celtics @ Chicago Bulls",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Derrick White Over 3.5 rebounds",
+   "line": 3.5,
+   "open_line": null,
+   "price": -112,
+   "open_price": null,
+   "implied": 0.5283,
+   "fair": 0.5055,
+   "prob": 0.5579,
+   "ev": 0.056,
+   "units": 1.0,
+   "signal": "lightest on his team",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.695,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnbapts",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAPTS&status=open&limit=1000",
+   "read_at": "2026-12-30T23:21:16+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lightest",
+   "player": "Derrick White",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "bigboy": true,
+   "weight": 200.0,
+   "player_team": "Boston Celtics",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2026-12-30-401910222-PROP-over",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Lightest on team",
+    "Prop: NBA rebounds",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Stomp the ring, throw the salt. My one small boy of the day: White at 200 pounds. Somebody has to carry the chanko. Derrick White Over 3.5 rebounds tips the scale at -112 on Kalshi (52.8% implied, 50.5% lean). Scale says 55.8% to hit and +5.6% per unit. Memory: fav (-149 to -101) plays are 12-17-0, -7.2u (sizing x0.69). Out of the ring, into the money. Weigh-in: Derrick White is listed at 200 lbs on the Boston Celtics roster (ESPN), the lightest player on his team with a prop posted in this game."
+  },
+  {
+   "event_id": "401910223",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-31T02:00Z",
+   "matchup": "Philadelphia 76ers @ Phoenix Suns",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Philadelphia 76ers",
+   "pick": "Philadelphia 76ers +4.5",
+   "line": 4.5,
+   "open_line": 4.5,
+   "price": -116,
+   "open_price": -116,
+   "implied": 0.537,
+   "fair": 0.513,
+   "prob": 0.5627,
+   "ev": 0.0478,
+   "units": 2.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.59637090874638,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.441,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910223",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=500",
+   "read_at": "2026-12-30T23:21:09+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Tacko Fall",
+    "weight": 299.0,
+    "vs": "Khaman Maluach",
+    "vs_weight": 250.0
+   },
+   "id": "bigboys-2026-12-30-401910223-SPREAD-away",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Clear the dohyo, the big boys are here. Not enough props today, so I take the big side: Tacko Fall (299 lbs) outweighs Khaman Maluach (250 lbs). DraftKings is posting Philadelphia 76ers +4.5 -116; 53.7% implied, 51.3% without the water weight. Records say Philadelphia 76ers is undervalued by ~11.9%. Weigh-in result: 56.3% to cash, +4.8% a unit. Our SPREAD bouts: 15-8-0, +6.0u. Sizing x1.44. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Tacko Fall (299 lbs) vs Khaman Maluach (250 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401893034",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-31T03:00Z",
+   "matchup": "Toronto Maple Leafs @ Los Angeles Kings",
+   "market": "ML",
+   "side": "away",
+   "team": "Toronto Maple Leafs",
+   "pick": "Toronto Maple Leafs ML",
+   "line": null,
+   "open_line": null,
+   "price": 130,
+   "open_price": 160,
+   "implied": 0.4348,
+   "fair": 0.417,
+   "prob": 0.4621,
+   "ev": 0.0628,
+   "units": 1.0,
+   "signal": "the big side",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.47947702734990827,
+    "rec": -0.12709821019727396,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.47,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nhl/game/_/gameId/401893034",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261230&limit=500",
+   "read_at": "2026-12-30T23:21:09+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Anthony Stolarz",
+    "weight": 248.0,
+    "vs": "Quinton Byfield",
+    "vs_weight": 230.0
+   },
+   "id": "bigboys-2026-12-30-401893034-ML-away",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NHL",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)"
+   ],
+   "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Anthony Stolarz (248 lbs) outweighs Quinton Byfield (230 lbs). Somebody said speed kills. Mass also does pretty well. On DraftKings's scale: Toronto Maple Leafs ML +130, 43.5% implied, 41.7% fair. Opened +160; market has shifted 4.8% toward this side. Records say Toronto Maple Leafs is overvalued by ~2.5%. 46.2% to win the bout, EV +6.3% per unit. Record in ML plays: 2-5-0, -5.1u, so it's x0.47. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Gravity's on our side. Big side: Anthony Stolarz (248 lbs) vs Quinton Byfield (230 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -5905,15 +6259,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.18482,
-   "rec": 0.01933,
-   "dog": -0.12556,
-   "home": -0.09763,
-   "over": 0.21242,
-   "long": -0.05133,
-   "heavy": 0.13492,
-   "philly": 0.10895,
-   "russian": -0.15286
+   "move": 0.18969,
+   "rec": -0.00737,
+   "dog": -0.12496,
+   "home": -0.09141,
+   "over": 0.26124,
+   "long": -0.05109,
+   "heavy": 0.15455,
+   "philly": 0.10891,
+   "russian": -0.15166
   },
   "segments": {
    "Play: Russian hockey": {
@@ -5933,28 +6287,28 @@
     "pl": -10.178
    },
    "Prop side: Over": {
-    "n": 17,
-    "w": 7,
+    "n": 19,
+    "w": 9,
     "l": 10,
     "p": 0,
-    "risked": 17.5,
-    "pl": -4.545
+    "risked": 19.5,
+    "pl": -2.953
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 27,
-    "w": 10,
+    "n": 29,
+    "w": 12,
     "l": 17,
     "p": 0,
-    "risked": 27.5,
-    "pl": -8.824
+    "risked": 29.5,
+    "pl": -7.232
    },
    "Play: Heaviest player": {
-    "n": 12,
-    "w": 3,
+    "n": 13,
+    "w": 4,
     "l": 9,
     "p": 0,
-    "risked": 13.0,
-    "pl": -7.658
+    "risked": 14.0,
+    "pl": -6.928
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -6005,12 +6359,12 @@
     "pl": -9.0
    },
    "Prop: NBA assists": {
-    "n": 1,
-    "w": 0,
+    "n": 2,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -0.138
    },
    "Play: Philly grad": {
     "n": 4,
@@ -6021,52 +6375,52 @@
     "pl": -0.214
    },
    "Prop: NBA rebounds": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.123
+    "risked": 3.0,
+    "pl": 0.607
    },
    "Play: Big side": {
-    "n": 27,
-    "w": 16,
-    "l": 11,
-    "p": 0,
-    "risked": 46.0,
-    "pl": 1.957
-   },
-   "League: NHL": {
-    "n": 5,
-    "w": 2,
-    "l": 3,
-    "p": 0,
-    "risked": 8.0,
-    "pl": -2.417
-   },
-   "Market: ML": {
-    "n": 5,
-    "w": 1,
-    "l": 4,
-    "p": 0,
-    "risked": 8.5,
-    "pl": -5.019
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 28,
-    "w": 16,
+    "n": 29,
+    "w": 17,
     "l": 12,
     "p": 0,
-    "risked": 44.0,
-    "pl": 2.106
+    "risked": 49.0,
+    "pl": 1.833
+   },
+   "League: NHL": {
+    "n": 7,
+    "w": 3,
+    "l": 4,
+    "p": 0,
+    "risked": 11.0,
+    "pl": -2.541
+   },
+   "Market: ML": {
+    "n": 7,
+    "w": 2,
+    "l": 5,
+    "p": 0,
+    "risked": 11.5,
+    "pl": -5.143
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 30,
+    "w": 17,
+    "l": 13,
+    "p": 0,
+    "risked": 47.0,
+    "pl": 1.982
    },
    "Play: Lightest on team": {
-    "n": 7,
-    "w": 5,
+    "n": 8,
+    "w": 6,
     "l": 2,
     "p": 0,
-    "risked": 7.0,
-    "pl": 2.548
+    "risked": 8.0,
+    "pl": 3.41
    },
    "Prop: NFL receiving yards": {
     "n": 4,
@@ -6150,6 +6504,168 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-30",
+    "text": "Dojo notes: Graded 4: 3-1-0, +1.47u. Trusting overs more now (weight +0.212 -> +0.261). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-8, +6.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.47,
+      "picks": [
+       {
+        "pick": "Donovan Clingan Over 9.5 rebounds",
+        "price": -137,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.73,
+        "final": "Donovan Clingan: 16 rebounds"
+       },
+       {
+        "pick": "Davion Mitchell Over 7.5 assists",
+        "price": -116,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.86,
+        "final": "Davion Mitchell: 9 assists"
+       },
+       {
+        "pick": "Toronto Maple Leafs ML",
+        "price": -109,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.38,
+        "final": "Toronto Maple Leafs 5, Anaheim Ducks 2"
+       },
+       {
+        "pick": "New Jersey Devils ML",
+        "price": -111,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "New Jersey Devils 2, Utah Mammoth 5"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.2124,
+      "new": 0.2612,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0193,
+      "new": -0.0074,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.1349,
+      "new": 0.1545,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0976,
+      "new": -0.0914,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1848,
+      "new": 0.1897,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA assists",
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.14,
+      "before": 0.884,
+      "after": 0.984
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.61,
+      "before": 0.986,
+      "after": 1.067
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Over",
+      "w": 9,
+      "l": 10,
+      "p": 0,
+      "pl": -2.95,
+      "before": 0.782,
+      "after": 0.861
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 6,
+      "l": 2,
+      "p": 0,
+      "pl": 3.41,
+      "before": 1.239,
+      "after": 1.314
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 12,
+      "l": 17,
+      "p": 0,
+      "pl": -7.23,
+      "before": 0.699,
+      "after": 0.757
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 15,
+      "l": 8,
+      "pl": 5.98
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Dojo notes: Graded 1: 0-1-0, -1.50u. Trusting home teams more now (weight -0.130 -> -0.098). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-8, +6.0u). Leaning in.",
@@ -9930,7 +10446,7 @@
     ]
    }
   ],
-  "graded": 71,
+  "graded": 75,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -10141,6 +10657,20 @@
      "philly": 0.10895,
      "russian": -0.15286
     }
+   },
+   {
+    "date": "2026-12-30",
+    "w": {
+     "move": 0.18969,
+     "rec": -0.00737,
+     "dog": -0.12496,
+     "home": -0.09141,
+     "over": 0.26124,
+     "long": -0.05109,
+     "heavy": 0.15455,
+     "philly": 0.10891,
+     "russian": -0.15166
+    }
    }
   ]
  },
@@ -10180,20 +10710,23 @@
   ],
   "2026-12-29": [
    "No first-basket pick today: props paused: out of Odds API credits (0 left, 50 needed). No Philly-college grad pick today: none plays in today's NBA or NFL games. No Russian hockey player pick today: no prop on Alexander Nikishin, Alexey Toropchenko, Andrei Svechnikov, Andrei Vasilevskiy and others was priced in his range."
+  ],
+  "2026-12-30": [
+   "No first-basket pick today: no ODDS_API_KEY, so there's no verified first-basket price. No Russian hockey player pick today: no prop on Kirill Kudryavtsev, Kirill Marchenko, Marat Khusnutdinov, Nikita Zadorov and others was priced in his range."
   ]
  },
- "updated": "2026-12-30T02:35:04.872106+00:00",
+ "updated": "2026-12-30T23:21:08.889382+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 24,
-  "losses": 26,
+  "wins": 27,
+  "losses": 27,
   "pushes": 0,
   "voids": 1,
-  "pending": 4,
-  "units": -5.54,
-  "risked": 68.5,
-  "roi": -0.0809,
-  "win_pct": 0.48
+  "pending": 5,
+  "units": -4.07,
+  "risked": 73.5,
+  "roi": -0.0554,
+  "win_pct": 0.5
  },
  "record_start": "2026-12-19"
 }

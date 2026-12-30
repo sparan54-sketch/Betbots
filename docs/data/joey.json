@@ -9629,15 +9629,17 @@
    "id": "joey-2026-12-29-401906768-SPREAD-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.351,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Lean in. Walls got ears. I seen this before. Heavy money shows up early, the number moves, we ride along. Over at bet365 NJ: Samford Bulldogs +25.5 -111. That's 52.6% implied, 50.2% no-vig. This thing opened +27.5 -114. Since then the market's moved 6.0% toward us. Win-loss books have Samford Bulldogs undervalued by roughly 22.6%. 57.2% it comes through; the expected take is +8.8% per unit. I keep a little black book. steam (line moved our way) plays: 16-26-0, -9.4u. Size x0.73. The envelope comes Monday."
+   "reasoning": "Lean in. Walls got ears. I seen this before. Heavy money shows up early, the number moves, we ride along. Over at bet365 NJ: Samford Bulldogs +25.5 -111. That's 52.6% implied, 50.2% no-vig. This thing opened +27.5 -114. Since then the market's moved 6.0% toward us. Win-loss books have Samford Bulldogs undervalued by roughly 22.6%. 57.2% it comes through; the expected take is +8.8% per unit. I keep a little black book. steam (line moved our way) plays: 16-26-0, -9.4u. Size x0.73. The envelope comes Monday.",
+   "final": "Samford Bulldogs 64, Alabama Crimson Tide 82",
+   "graded_at": "2026-12-30T23:21:06.727994+00:00"
   },
   {
    "event_id": "401910213",
@@ -9801,7 +9803,9 @@
       "Market: player props",
       "Prop: NBA points",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "loss",
+     "pl": -3.0
     },
     "why_original": "Got a call from the old neighborhood about this one. McCain is one of my two favorite props today. This is the main line we climb from. DraftKings is pricin' Jared McCain Over 18.5 points at -103; that's 50.7% implied, 47.9% with the juice squeezed out. We got it 47.7% to hit, which works out to -5.9% on every unit. History lesson, player props plays: 11-18-0 for -33.1u. That's why it's x0.35. End of discussion.",
     "rank": 2,
@@ -9818,6 +9822,360 @@
    "id": "joey-2026-12-29-401910216-PROP-over-alt-jaredmccain",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
+   "result": "loss",
+   "pl": -3.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "This stays between us. Alt prop. McCain is one of my two favorite props today, so we climb the ladder to plus money. DraftKings put up Jared McCain Over 24.5 points +326 (23.5% implied, 22.2% without the vig). Numbers guy says 22.0% to land and -6.2% a unit, and I pay him too much to argue. Memory: player props plays are 11-18-0, -33.1u (sizing x0.35). Put it on the books.",
+   "final": "Jared McCain: 16 points",
+   "graded_at": "2026-12-30T23:21:06.727994+00:00"
+  },
+  {
+   "event_id": "401918098",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-31T00:30Z",
+   "matchup": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Georgia Tech Yellow Jackets",
+   "pick": "Georgia Tech Yellow Jackets +20.5",
+   "line": 20.5,
+   "open_line": 20.5,
+   "price": -106,
+   "open_price": -114,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5614,
+   "ev": 0.0909,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.17328019407381712,
+    "rec": 1.3218863395162803,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.835,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918098",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&limit=500&groups=50",
+   "read_at": "2026-12-30T23:21:09+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-30-401918098-SPREAD-home",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Sit down, I'm only sayin' this once. They wanna give us all those points? Thank you very much. DraftKings has Georgia Tech Yellow Jackets +20.5 -106 (51.5% implied, 49.1% no-vig). Came out at +20.5 -114, and it's walked 1.7% away from this side since. The record don't lie: Georgia Tech Yellow Jackets is undervalued by ~26.4%. My number: 56.1% to cash, EV +9.1% per unit. Family history on record edge plays: 12-13-0, -4.1u (sizing x0.83). My door's always open. Knock first."
+  },
+  {
+   "event_id": "401919218",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-31T00:00Z",
+   "matchup": "Wright State Raiders @ Cleveland State Vikings",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Cleveland State Vikings",
+   "pick": "Cleveland State Vikings +11.5",
+   "line": 11.5,
+   "open_line": 10.5,
+   "price": -109,
+   "open_price": -116,
+   "implied": 0.5215,
+   "fair": 0.4978,
+   "prob": 0.5606,
+   "ev": 0.0749,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.01407785735349,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.972,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919218",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&limit=500&groups=50",
+   "read_at": "2026-12-30T23:21:09+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-30-401919218-SPREAD-home",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Close the blinds. We don't chase longshots. We collect. Cleveland State Vikings +11.5 sits at -109 over at DraftKings (52.1% implied, 49.8% once the house cut's gone). Started life at +10.5 -116; 3.0% of movement away from this side since. Win-loss books have Cleveland State Vikings undervalued by roughly 20.3%. Bottom line: 56.1% to cash, EV +7.5% per unit. The books on SPREAD plays: 31-35-0, -3.0u (sizing x0.97). Go have a cannoli."
+  },
+  {
+   "event_id": "401927339",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2026-12-31T00:00Z",
+   "matchup": "Saint Louis Billikens @ Fordham Rams",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Fordham Rams",
+   "pick": "Fordham Rams +4.5",
+   "line": 4.5,
+   "open_line": 5.5,
+   "price": -104,
+   "open_price": -109,
+   "implied": 0.5098,
+   "fair": 0.487,
+   "prob": 0.5555,
+   "ev": 0.0896,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": 1.03729769353262,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.829,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927339",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&limit=500&groups=50",
+   "read_at": "2026-12-30T23:21:09+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2026-12-30-401927339-SPREAD-home",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Forty years in this business. Listen. The line moved, and lines don't move by accident. Somebody knows something. The window at DraftKings says Fordham Rams +4.5 -104: 51.0% on paper, 48.7% honest. Opened +5.5 -109; market has shifted 3.0% toward this side. Records say Fordham Rams is undervalued by ~20.8%. Numbers guy says 55.5% to land and +9.0% a unit, and I pay him too much to argue. I keep a little black book. steam (line moved our way) plays: 17-26-0, -8.0u. Size x0.83. Ciao."
+  },
+  {
+   "event_id": "401910223",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-31T02:00Z",
+   "matchup": "Philadelphia 76ers @ Phoenix Suns",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Khaman Maluach Over 2.5 assists",
+   "line": 2.5,
+   "open_line": null,
+   "price": 593,
+   "open_price": null,
+   "implied": 0.1443,
+   "fair": 0.1355,
+   "prob": 0.1132,
+   "ev": -0.2153,
+   "units": 3.0,
+   "signal": "no strong signal",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.375,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910223/competitions/401910223/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910223/competitions/401910223/odds/100/propBets",
+   "read_at": "2026-12-30T23:21:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Khaman Maluach Over 1.5 assists",
+     "market": "PROP",
+     "side": "over",
+     "line": 1.5,
+     "price": 175,
+     "implied": 0.3636,
+     "fair": 0.3414,
+     "prob": 0.2969,
+     "ev": -0.1835,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910223/competitions/401910223/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910223/competitions/401910223/odds/100/propBets",
+     "read_at": "2026-12-30T23:21:28+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "short dog (+100 to +199)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA assists",
+      "Prop odds: short dog (+100 to +199)"
+     ]
+    },
+    "why_original": "I had my guy run this one twice. Top of my prop list today: Maluach. Here's where the ladder starts. DraftKings is hangin' Khaman Maluach Over 1.5 assists at +175: 36.4% implied, 34.1% once you strip the juice. I make it 29.7% to cash, EV -18.4% per unit. Memory: player props plays are 12-19-0, -33.2u (sizing x0.38). The envelope comes Monday.",
+    "rank": 1,
+    "stake_why": "alt props -0% ROI over 22 graded: 3u each"
+   },
+   "player": "Khaman Maluach",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-30-401910223-PROP-over-alt-khamanmaluach",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA assists",
+    "Prop odds: longshot (+400 to +1000)"
+   ],
+   "reasoning": "I'm gonna say this nice, one time. Five units on Maluach up the ladder. If I trust a guy, I trust him at plus money. The number at DraftKings: Khaman Maluach Over 2.5 assists +593, 14.4% implied, 13.6% fair. We got it 11.3% to hit, which works out to -21.5% on every unit. The ledger on player props plays reads 12-19-0, -33.2u; sizing x0.38. Fuggedaboutit."
+  },
+  {
+   "event_id": "401910224",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2026-12-31T02:00Z",
+   "matchup": "New York Knicks @ Utah Jazz",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Jaxson Hayes Over 11.5 points",
+   "line": 11.5,
+   "open_line": null,
+   "price": 239,
+   "open_price": null,
+   "implied": 0.295,
+   "fair": 0.2785,
+   "prob": 0.277,
+   "ev": -0.0611,
+   "units": 3.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910224/competitions/401910224/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910224/competitions/401910224/odds/100/propBets",
+   "read_at": "2026-12-30T23:21:30+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Jaxson Hayes Over 8.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 8.5,
+     "price": -103,
+     "implied": 0.5074,
+     "fair": 0.4791,
+     "prob": 0.4772,
+     "ev": -0.0595,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910224/competitions/401910224/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910224/competitions/401910224/odds/100/propBets",
+     "read_at": "2026-12-30T23:21:30+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "Take your hat off, we're talkin' business. Hayes is one of my two favorite props today. This is the main line we climb from. DraftKings put up Jaxson Hayes Over 8.5 points -103 (50.7% implied, 47.9% without the vig). Way I figure it: 47.7% to cash, EV -5.9% a unit. I remember every player props play: 12-19-0, -33.2u, so the size is x0.35. We never had this conversation.",
+    "rank": 2,
+    "stake_why": "alt props -0% ROI over 22 graded: 3u each"
+   },
+   "player": "Jaxson Hayes",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2026-12-30-401910224-PROP-over-alt-jaxsonhayes",
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T23:21:08.889382+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -9825,7 +10183,7 @@
     "Prop: NBA points",
     "Prop odds: dog (+200 to +399)"
    ],
-   "reasoning": "This stays between us. Alt prop. McCain is one of my two favorite props today, so we climb the ladder to plus money. DraftKings put up Jared McCain Over 24.5 points +326 (23.5% implied, 22.2% without the vig). Numbers guy says 22.0% to land and -6.2% a unit, and I pay him too much to argue. Memory: player props plays are 11-18-0, -33.1u (sizing x0.35). Put it on the books."
+   "reasoning": "Business before pleasure. Alt prop. Hayes is one of my two favorite props today, so we climb the ladder to plus money. DraftKings is dealin' Jaxson Hayes Over 11.5 points +239. Implied 29.5%; take the vig out and it's 27.9%. The family's number: 27.7% to cash, -6.1% per unit in expectation. We been down this road: player props plays are 12-19-0, -33.2u, so we size it x0.35. End of discussion."
   }
  ],
  "brain": {
@@ -9838,45 +10196,45 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.13718,
-   "rec": 0.39355,
-   "dog": -0.24311,
-   "home": 0.01061,
-   "over": -0.00761,
+   "move": 0.15308,
+   "rec": 0.4224,
+   "dog": -0.24294,
+   "home": -0.01498,
+   "over": -0.0076,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 38,
-    "w": 21,
+    "n": 39,
+    "w": 22,
     "l": 17,
     "p": 0,
-    "risked": 51.5,
-    "pl": 0.238
+    "risked": 53.0,
+    "pl": 1.589
    },
    "Market: SPREAD": {
-    "n": 65,
-    "w": 30,
+    "n": 66,
+    "w": 31,
     "l": 35,
     "p": 0,
-    "risked": 98.0,
-    "pl": -4.339
+    "risked": 99.5,
+    "pl": -2.988
    },
    "Odds: fav (-149 to -101)": {
-    "n": 76,
-    "w": 37,
+    "n": 77,
+    "w": 38,
     "l": 39,
     "p": 0,
-    "risked": 111.5,
-    "pl": -3.327
+    "risked": 113.0,
+    "pl": -1.976
    },
    "Signal: steam (line moved our way)": {
-    "n": 42,
-    "w": 16,
+    "n": 43,
+    "w": 17,
     "l": 26,
     "p": 0,
-    "risked": 67.5,
-    "pl": -9.381
+    "risked": 69.0,
+    "pl": -8.03
    },
    "League: LALIGA": {
     "n": 1,
@@ -9975,12 +10333,12 @@
     "pl": 7.389
    },
    "Market: player props": {
-    "n": 30,
+    "n": 31,
     "w": 12,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 102.0,
-    "pl": -30.207
+    "risked": 105.0,
+    "pl": -33.207
    },
    "Prop: NHL shots": {
     "n": 4,
@@ -10031,12 +10389,12 @@
     "pl": -1.37
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 16,
+    "n": 17,
     "w": 6,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 70.0,
-    "pl": -19.547
+    "risked": 73.0,
+    "pl": -22.547
    },
    "Prop: NFL rushing yards": {
     "n": 3,
@@ -10047,12 +10405,12 @@
     "pl": -5.413
    },
    "Prop: NBA points": {
-    "n": 7,
+    "n": 8,
     "w": 3,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 29.0,
-    "pl": -7.394
+    "risked": 32.0,
+    "pl": -10.394
    },
    "Play: Taco Tuesday": {
     "n": 1,
@@ -10088,6 +10446,112 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-30",
+    "text": "Note to the family: Graded 2: 1-1-0, -1.65u. Trusting team records more now (weight +0.394 -> +0.422). Cold spot: Market: player props (12-19, -33.2u). Sizing it down. Hot spot: League: NCAAF (4-4, +7.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -1.65,
+      "picks": [
+       {
+        "pick": "Samford Bulldogs +25.5",
+        "price": -111,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.35,
+        "final": "Samford Bulldogs 64, Alabama Crimson Tide 82"
+       },
+       {
+        "pick": "Jared McCain Over 24.5 points",
+        "price": 326,
+        "units": 3.0,
+        "result": "loss",
+        "pl": -3.0,
+        "final": "Jared McCain: 16 points"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.3936,
+      "new": 0.4224,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0106,
+      "new": -0.015,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1372,
+      "new": 0.1531,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "pl": -10.39,
+      "before": 0.749,
+      "after": 0.685
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 22,
+      "l": 17,
+      "p": 0,
+      "pl": 1.59,
+      "before": 1.006,
+      "after": 1.04
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 17,
+      "l": 26,
+      "p": 0,
+      "pl": -8.03,
+      "before": 0.828,
+      "after": 0.853
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 12,
+      "l": 19,
+      "pl": -33.21
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 4,
+      "l": 4,
+      "pl": 7.39
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Note to the family: Graded 3: 2-1-0, +9.27u. Trusting line movement less now (weight +0.154 -> +0.137). Cold spot: Market: player props (12-18, -30.2u). Sizing it down. Hot spot: League: NCAAF (4-4, +7.4u). Leaning in.",
@@ -14646,7 +15110,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 89,
+  "graded": 90,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -14878,20 +15342,31 @@
      "over": -0.00761,
      "long": -0.3
     }
+   },
+   {
+    "date": "2026-12-30",
+    "w": {
+     "move": 0.15308,
+     "rec": 0.4224,
+     "dog": -0.24294,
+     "home": -0.01498,
+     "over": -0.0076,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2026-12-30T02:35:04.872106+00:00",
+ "updated": "2026-12-30T23:21:08.889382+00:00",
  "summary": {
-  "wins": 21,
-  "losses": 31,
+  "wins": 22,
+  "losses": 32,
   "pushes": 1,
   "voids": 0,
-  "pending": 2,
-  "units": 8.57,
-  "risked": 145.5,
-  "roi": 0.0589,
-  "win_pct": 0.4038
+  "pending": 5,
+  "units": 6.92,
+  "risked": 150.0,
+  "roi": 0.0461,
+  "win_pct": 0.4074
  },
  "preseason": [
   {
@@ -15499,18 +15974,18 @@
    }
   ],
   "started": "2026-12-19",
-  "graded": 21,
+  "graded": 22,
   "alt": {
    "w": 6,
-   "l": 15,
+   "l": 16,
    "p": 0,
-   "units": 2.54
+   "units": -0.46
   },
   "original": {
    "w": 8,
-   "l": 13,
+   "l": 14,
    "p": 0,
-   "units": -27.569
+   "units": -30.569
   },
   "series": [
    {
@@ -15638,8 +16113,14 @@
     "date": "2026-12-29",
     "alt": 2.54,
     "original": -27.569
+   },
+   {
+    "id": "joey-2026-12-29-401910216-PROP-over-alt-jaredmccain",
+    "date": "2026-12-29",
+    "alt": -0.46,
+    "original": -30.569
    }
   ],
-  "pending": 1
+  "pending": 2
  }
 }

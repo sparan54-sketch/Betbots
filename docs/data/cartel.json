@@ -3084,15 +3084,17 @@
    "id": "cartel-2026-12-29-401918093-SPREAD-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "\u00a1\u00d3rale, raza! Aqu\u00ed va la quiniela. Los muchachos de la universidad tambi\u00e9n juegan duro. bet365 NJ tiene Syracuse Orange -2.5 en -103 (50.7% impl\u00edcito, 48.5% sin la comisi\u00f3n). La l\u00ednea de apertura fue +1.5 -118, y el dinero la empuj\u00f3 12.0% hacia este lado. Viendo los r\u00e9cords, Syracuse Orange est\u00e1 sobrevalorado por cerca de 6.7%. Mis cuentas: 55.9% de probabilidad, +10.1% de valor por unidad. Mi memoria en apuestas de h\u00e1ndicap: 13-10-0, +4.6u (tama\u00f1o x1.13). Que se enfr\u00ede la cerveza, no la racha."
+   "reasoning": "\u00a1\u00d3rale, raza! Aqu\u00ed va la quiniela. Los muchachos de la universidad tambi\u00e9n juegan duro. bet365 NJ tiene Syracuse Orange -2.5 en -103 (50.7% impl\u00edcito, 48.5% sin la comisi\u00f3n). La l\u00ednea de apertura fue +1.5 -118, y el dinero la empuj\u00f3 12.0% hacia este lado. Viendo los r\u00e9cords, Syracuse Orange est\u00e1 sobrevalorado por cerca de 6.7%. Mis cuentas: 55.9% de probabilidad, +10.1% de valor por unidad. Mi memoria en apuestas de h\u00e1ndicap: 13-10-0, +4.6u (tama\u00f1o x1.13). Que se enfr\u00ede la cerveza, no la racha.",
+   "final": "Syracuse Orange 53, Florida State Seminoles 67",
+   "graded_at": "2026-12-30T02:35:04.872106+00:00"
   },
   {
    "event_id": "401922525",
@@ -3245,21 +3247,21 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.39046,
-   "rec": 0.09683,
-   "dog": -0.09281,
-   "home": -0.22671,
+   "move": 0.35031,
+   "rec": 0.10835,
+   "dog": -0.09264,
+   "home": -0.19291,
    "over": 0.00072,
-   "long": -0.12913
+   "long": -0.1291
   },
   "segments": {
    "League: NCAAB": {
-    "n": 12,
+    "n": 13,
     "w": 5,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 25.0,
-    "pl": 0.176
+    "risked": 27.5,
+    "pl": -2.324
    },
    "Market: ML": {
     "n": 13,
@@ -3310,12 +3312,12 @@
     "pl": -4.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 24,
+    "n": 25,
     "w": 13,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 49.5,
-    "pl": -1.307
+    "risked": 52.0,
+    "pl": -3.807
    },
    "League: NBA": {
     "n": 15,
@@ -3326,20 +3328,20 @@
     "pl": -8.918
    },
    "Market: SPREAD": {
-    "n": 24,
+    "n": 25,
     "w": 13,
-    "l": 11,
-    "p": 0,
-    "risked": 44.0,
-    "pl": 3.142
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 26,
-    "w": 14,
     "l": 12,
     "p": 0,
-    "risked": 52.0,
-    "pl": -1.006
+    "risked": 46.5,
+    "pl": 0.642
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 27,
+    "w": 14,
+    "l": 13,
+    "p": 0,
+    "risked": 54.5,
+    "pl": -3.506
    },
    "League: NCAAF": {
     "n": 9,
@@ -3375,6 +3377,107 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-29",
+    "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -2.50u. Ahora conf\u00edo menos en el movimiento de la l\u00ednea (peso +0.390 -> +0.350). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -2.5,
+      "picks": [
+       {
+        "pick": "Syracuse Orange -2.5",
+        "price": -103,
+        "units": 2.5,
+        "result": "loss",
+        "pl": -2.5,
+        "final": "Syracuse Orange 53, Florida State Seminoles 67"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3905,
+      "new": 0.3503,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.2267,
+      "new": -0.1929,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0968,
+      "new": 0.1084,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 5,
+      "l": 8,
+      "p": 0,
+      "pl": -2.32,
+      "before": 1.008,
+      "after": 0.91
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 13,
+      "l": 12,
+      "p": 0,
+      "pl": 0.64,
+      "before": 1.094,
+      "after": 1.018
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 13,
+      "l": 12,
+      "p": 0,
+      "pl": -3.81,
+      "before": 0.967,
+      "after": 0.909
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 14,
+      "l": 13,
+      "p": 0,
+      "pl": -3.51,
+      "before": 0.975,
+      "after": 0.919
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Apuntes de la mesa: Calificadas 1: 0-1-0, -1.50u. Ahora conf\u00edo menos en el movimiento de la l\u00ednea (peso +0.434 -> +0.390). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de h\u00e1ndicap (13-11, +3.1u). Le subo.",
@@ -5806,7 +5909,7 @@
     ]
    }
   ],
-  "graded": 41,
+  "graded": 42,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -5899,28 +6002,28 @@
    {
     "date": "2026-12-29",
     "w": {
-     "move": 0.39046,
-     "rec": 0.09683,
-     "dog": -0.09281,
-     "home": -0.22671,
+     "move": 0.35031,
+     "rec": 0.10835,
+     "dog": -0.09264,
+     "home": -0.19291,
      "over": 0.00072,
-     "long": -0.12913
+     "long": -0.1291
     }
    }
   ]
  },
- "updated": "2026-12-29T21:47:42.988186+00:00",
+ "updated": "2026-12-30T02:35:04.872106+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 17,
-  "losses": 24,
+  "losses": 25,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": -10.9,
-  "risked": 81.5,
-  "roi": -0.1337,
-  "win_pct": 0.4146
+  "pending": 3,
+  "units": -13.4,
+  "risked": 84.0,
+  "roi": -0.1595,
+  "win_pct": 0.4048
  }
 }

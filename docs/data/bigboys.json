@@ -5879,15 +5879,17 @@
    "id": "bigboys-2026-12-29-401910212-ML-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Big side",
     "League: NBA",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Wendell Carter Jr. (270 lbs) outweighs Naz Reid (264 lbs). Somebody said speed kills. Mass also does pretty well. bet365 NJ weighs Orlando Magic ML in at -106: 51.5% implied, 49.1% after the juice cut. Opened -110; market has shifted 2.1% away from this side. Records say Orlando Magic is undervalued by ~9.5%. Scale says 53.8% to hit and +4.6% per unit. Memory: fav (-149 to -101) plays are 16-11-0, +3.6u (sizing x1.06). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Wendell Carter Jr. (270 lbs) vs Naz Reid (264 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "The ring creaks when this one walks in. Not enough props today, so I take the big side: Wendell Carter Jr. (270 lbs) outweighs Naz Reid (264 lbs). Somebody said speed kills. Mass also does pretty well. bet365 NJ weighs Orlando Magic ML in at -106: 51.5% implied, 49.1% after the juice cut. Opened -110; market has shifted 2.1% away from this side. Records say Orlando Magic is undervalued by ~9.5%. Scale says 53.8% to hit and +4.6% per unit. Memory: fav (-149 to -101) plays are 16-11-0, +3.6u (sizing x1.06). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Size wins. Big side: Wendell Carter Jr. (270 lbs) vs Naz Reid (264 lbs), heaviest on each roster (ESPN).",
+   "final": "Orlando Magic 79, Charlotte Hornets 102",
+   "graded_at": "2026-12-30T02:35:04.872106+00:00"
   }
  ],
  "brain": {
@@ -5903,15 +5905,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.17822,
-   "rec": 0.03457,
-   "dog": -0.12571,
-   "home": -0.13007,
-   "over": 0.21262,
-   "long": -0.05139,
-   "heavy": 0.15747,
-   "philly": 0.10896,
-   "russian": -0.15316
+   "move": 0.18482,
+   "rec": 0.01933,
+   "dog": -0.12556,
+   "home": -0.09763,
+   "over": 0.21242,
+   "long": -0.05133,
+   "heavy": 0.13492,
+   "philly": 0.10895,
+   "russian": -0.15286
   },
   "segments": {
    "Play: Russian hockey": {
@@ -6027,12 +6029,12 @@
     "pl": -0.123
    },
    "Play: Big side": {
-    "n": 26,
+    "n": 27,
     "w": 16,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 44.5,
-    "pl": 3.457
+    "risked": 46.0,
+    "pl": 1.957
    },
    "League: NHL": {
     "n": 5,
@@ -6043,20 +6045,20 @@
     "pl": -2.417
    },
    "Market: ML": {
-    "n": 4,
+    "n": 5,
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 7.0,
-    "pl": -3.519
+    "risked": 8.5,
+    "pl": -5.019
    },
    "Odds: fav (-149 to -101)": {
-    "n": 27,
+    "n": 28,
     "w": 16,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 42.5,
-    "pl": 3.606
+    "risked": 44.0,
+    "pl": 2.106
    },
    "Play: Lightest on team": {
     "n": 7,
@@ -6083,12 +6085,12 @@
     "pl": -3.751
    },
    "League: NBA": {
-    "n": 13,
+    "n": 14,
     "w": 9,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 19.5,
-    "pl": 3.023
+    "risked": 21.0,
+    "pl": 1.523
    },
    "Market: SPREAD": {
     "n": 23,
@@ -6148,6 +6150,124 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-29",
+    "text": "Dojo notes: Graded 1: 0-1-0, -1.50u. Trusting home teams more now (weight -0.130 -> -0.098). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-8, +6.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.5,
+      "picks": [
+       {
+        "pick": "Orlando Magic ML",
+        "price": -106,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Orlando Magic 79, Charlotte Hornets 102"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1301,
+      "new": -0.0976,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.1575,
+      "new": 0.1349,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0346,
+      "new": 0.0193,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1782,
+      "new": 0.1848,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 9,
+      "l": 5,
+      "p": 0,
+      "pl": 1.52,
+      "before": 1.166,
+      "after": 1.077
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -5.02,
+      "before": 0.744,
+      "after": 0.676
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 16,
+      "l": 12,
+      "p": 0,
+      "pl": 2.11,
+      "before": 1.112,
+      "after": 1.062
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Big side",
+      "w": 16,
+      "l": 11,
+      "p": 0,
+      "pl": 1.96,
+      "before": 1.103,
+      "after": 1.055
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 15,
+      "l": 8,
+      "pl": 5.98
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "Dojo notes: Graded 2: 0-2-0, -4.50u. Trusting home teams more now (weight -0.197 -> -0.130). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-8, +6.0u). Leaning in.",
@@ -9810,7 +9930,7 @@
     ]
    }
   ],
-  "graded": 70,
+  "graded": 71,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -10011,15 +10131,15 @@
    {
     "date": "2026-12-29",
     "w": {
-     "move": 0.17822,
-     "rec": 0.03457,
-     "dog": -0.12571,
-     "home": -0.13007,
-     "over": 0.21262,
-     "long": -0.05139,
-     "heavy": 0.15747,
-     "philly": 0.10896,
-     "russian": -0.15316
+     "move": 0.18482,
+     "rec": 0.01933,
+     "dog": -0.12556,
+     "home": -0.09763,
+     "over": 0.21242,
+     "long": -0.05133,
+     "heavy": 0.13492,
+     "philly": 0.10895,
+     "russian": -0.15286
     }
    }
   ]
@@ -10062,18 +10182,18 @@
    "No first-basket pick today: props paused: out of Odds API credits (0 left, 50 needed). No Philly-college grad pick today: none plays in today's NBA or NFL games. No Russian hockey player pick today: no prop on Alexander Nikishin, Alexey Toropchenko, Andrei Svechnikov, Andrei Vasilevskiy and others was priced in his range."
   ]
  },
- "updated": "2026-12-29T21:47:42.988186+00:00",
+ "updated": "2026-12-30T02:35:04.872106+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 24,
-  "losses": 25,
+  "losses": 26,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -4.04,
-  "risked": 67.0,
-  "roi": -0.0603,
-  "win_pct": 0.4898
+  "pending": 4,
+  "units": -5.54,
+  "risked": 68.5,
+  "roi": -0.0809,
+  "win_pct": 0.48
  },
  "record_start": "2026-12-19"
 }

@@ -1462,15 +1462,17 @@
    "id": "angry-2026-12-29-401906778-SPREAD-away",
    "date": "2026-12-29",
    "made_at": "2026-12-29T18:43:07.167267+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.87,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "Long Island University Sharks 48, Florida Gators 77",
+   "graded_at": "2026-12-30T02:35:04.872106+00:00"
   },
   {
    "event_id": "401893025",
@@ -1746,10 +1748,10 @@
    "long": 0.0
   },
   "weights": {
-   "move": 0.01481,
-   "rec": 0.00544,
-   "dog": 0.03596,
-   "home": 0.12529,
+   "move": -0.00395,
+   "rec": 0.00543,
+   "dog": 0.03592,
+   "home": 0.0939,
    "over": 0.0,
    "long": 0.0
   },
@@ -1763,20 +1765,20 @@
     "pl": -0.074
    },
    "Market: SPREAD": {
-    "n": 6,
-    "w": 3,
+    "n": 7,
+    "w": 4,
     "l": 3,
     "p": 0,
-    "risked": 6.0,
-    "pl": -0.348
+    "risked": 7.0,
+    "pl": 0.522
    },
    "Odds: fav (-149 to -101)": {
-    "n": 8,
-    "w": 5,
+    "n": 9,
+    "w": 6,
     "l": 3,
     "p": 0,
-    "risked": 8.0,
-    "pl": 1.134
+    "risked": 9.0,
+    "pl": 2.004
    },
    "Signal: steam (line moved our way)": {
     "n": 3,
@@ -1867,12 +1869,12 @@
     "pl": 2.889
    },
    "Signal: fade (line moved against)": {
-    "n": 2,
-    "w": 0,
+    "n": 3,
+    "w": 1,
     "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": -1.13
    },
    "Prop odds: big fav (-175 to -150)": {
     "n": 1,
@@ -1883,12 +1885,12 @@
     "pl": 0.625
    },
    "League: NCAAB": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.167
+    "risked": 3.0,
+    "pl": 0.703
    },
    "Odds: short dog (+100 to +199)": {
     "n": 1,
@@ -1900,6 +1902,97 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-29",
+    "text": "I lernd: Graded 1: 1-0-0, +0.87u. Trusting home teams less now (weight +0.125 -> +0.094). Hot spot: Odds: fav (-149 to -101) (6-3, +2.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.87,
+      "picks": [
+       {
+        "pick": "Long Island University Sharks +41.5",
+        "price": -115,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.87,
+        "final": "Long Island University Sharks 48, Florida Gators 77"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1253,
+      "new": 0.0939,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0148,
+      "new": -0.004,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.7,
+      "before": 0.981,
+      "after": 1.078
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.13,
+      "before": 0.796,
+      "after": 0.886
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": 0.52,
+      "before": 0.97,
+      "after": 1.045
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 6,
+      "l": 3,
+      "p": 0,
+      "pl": 2.0,
+      "before": 1.095,
+      "after": 1.165
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 6,
+      "l": 3,
+      "pl": 2.0
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "text": "I lernd: Graded 1: 0-1-0, -1.00u.",
@@ -2771,7 +2864,7 @@
     ]
    }
   ],
-  "graded": 9,
+  "graded": 10,
   "weight_history": [
    {
     "date": "2026-12-25",
@@ -2820,28 +2913,28 @@
    {
     "date": "2026-12-29",
     "w": {
-     "move": 0.01481,
-     "rec": 0.00544,
-     "dog": 0.03596,
-     "home": 0.12529,
+     "move": -0.00395,
+     "rec": 0.00543,
+     "dog": 0.03592,
+     "home": 0.0939,
      "over": 0.0,
      "long": 0.0
     }
    }
   ]
  },
- "updated": "2026-12-29T21:47:42.988186+00:00",
+ "updated": "2026-12-30T02:35:04.872106+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 12,
+  "wins": 13,
   "losses": 7,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 3.27,
-  "risked": 19.0,
-  "roi": 0.1721,
-  "win_pct": 0.6316
+  "pending": 4,
+  "units": 4.14,
+  "risked": 20.0,
+  "roi": 0.207,
+  "win_pct": 0.65
  }
 }

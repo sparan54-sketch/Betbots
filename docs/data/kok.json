@@ -7052,15 +7052,17 @@
    "id": "kok-2026-12-30-401927630-ML-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: record edge"
    ],
-   "reasoning": "Okay, hold my iced latte. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi priced Florida Atlantic Owls ML at +173. That's 36.6% implied and only 35.2% real. Rude of them, honestly. Check the standings, sweetie: Florida Atlantic Owls is undervalued by ~26.2%. 39.6% to hit by my count; +8.2% a unit. Delicious. Memory: ML plays are 18-39-0, -22.0u (sizing x0.48). Toodles."
+   "reasoning": "Okay, hold my iced latte. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi priced Florida Atlantic Owls ML at +173. That's 36.6% implied and only 35.2% real. Rude of them, honestly. Check the standings, sweetie: Florida Atlantic Owls is undervalued by ~26.2%. 39.6% to hit by my count; +8.2% a unit. Delicious. Memory: ML plays are 18-39-0, -22.0u (sizing x0.48). Toodles.",
+   "final": "UTSA Roadrunners 59, Florida Atlantic Owls 48",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401922865",
@@ -7109,15 +7111,17 @@
    "id": "kok-2026-12-30-401922865-SPREAD-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Babes, sit down for this one. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Colorado Buffaloes +1.5 +105 (48.8% implied, 46.7% no-vig). Colorado Buffaloes is undervalued by roughly 3.6% by the win-loss tea. I'm seeing 51.2% to cash and +5.1% per unit. Mother is pleased. My diary on no strong signal plays: 10-15-0, -7.7u, so it's sized x0.83. We love an underdog era."
+   "reasoning": "Babes, sit down for this one. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi has Colorado Buffaloes +1.5 +105 (48.8% implied, 46.7% no-vig). Colorado Buffaloes is undervalued by roughly 3.6% by the win-loss tea. I'm seeing 51.2% to cash and +5.1% per unit. Mother is pleased. My diary on no strong signal plays: 10-15-0, -7.7u, so it's sized x0.83. We love an underdog era.",
+   "final": "Arizona State Sun Devils 70, Colorado Buffaloes 54",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401927631",
@@ -7165,15 +7169,17 @@
    "id": "kok-2026-12-30-401927631-ML-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: dog (+200 to +399)",
     "Signal: record edge"
    ],
-   "reasoning": "Mmm. I need everyone's attention, please. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. North Texas Mean Green ML at +240 on Kalshi, darling: 29.4% implied and 28.3% once you take the makeup off. The records say North Texas Mean Green is undervalued by about 24.4%. The receipts don't lie. I have it at 32.1%, darling, so +9.3% per unit. Past ML looks went 18-39-0, -22.0u; we size it x0.36, darling. Main character energy only."
+   "reasoning": "Mmm. I need everyone's attention, please. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. North Texas Mean Green ML at +240 on Kalshi, darling: 29.4% implied and 28.3% once you take the makeup off. The records say North Texas Mean Green is undervalued by about 24.4%. The receipts don't lie. I have it at 32.1%, darling, so +9.3% per unit. Past ML looks went 18-39-0, -22.0u; we size it x0.36, darling. Main character energy only.",
+   "final": "South Florida Bulls 81, North Texas Mean Green 50",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401922065",
@@ -7222,15 +7228,17 @@
    "id": "kok-2026-12-30-401922065-SPREAD-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "The group chat is SCREAMING about this one. Everyone piled on the other side. Cute. I'll take the discount. The look at Kalshi: UCLA Bruins -26.5 +105. 48.8% implied, 46.7% fair. Gorgeous. Started at -28.5 -112. 6.0% of movement away from us since. The market is gossiping. Check the standings, sweetie: UCLA Bruins is overvalued by ~20.2%. My number: 50.8% to cash, EV +4.1% per unit. Memory: fade (line moved against) plays are 13-17-0, -9.1u (sizing x0.85). And that's on period."
+   "reasoning": "The group chat is SCREAMING about this one. Everyone piled on the other side. Cute. I'll take the discount. The look at Kalshi: UCLA Bruins -26.5 +105. 48.8% implied, 46.7% fair. Gorgeous. Started at -28.5 -112. 6.0% of movement away from us since. The market is gossiping. Check the standings, sweetie: UCLA Bruins is overvalued by ~20.2%. My number: 50.8% to cash, EV +4.1% per unit. Memory: fade (line moved against) plays are 13-17-0, -9.1u (sizing x0.85). And that's on period.",
+   "final": "Northwestern Wildcats 48, UCLA Bruins 73",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401922870",
@@ -7279,6 +7287,122 @@
    "id": "kok-2026-12-30-401922870-SPREAD-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": "win",
+   "pl": 1.364,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. DraftKings is serving Iowa State Cyclones +10.5 at -110: 52.4% implied, 50.0% with the vig removed, sweetie. It debuted at +8.5 -108, babe, and it's drifted 6.0% away from this side. Records read Iowa State Cyclones as undervalued by ~22.5%. I'm just the messenger. My read: 57.2% to land, +9.2% on every unit. I never forget a fade (line moved against) play: 13-17-0, -9.1u. Sizing x0.85. Don't @ me.",
+   "final": "TCU Horned Frogs 75, Iowa State Cyclones 84",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
+  },
+  {
+   "event_id": "401912829",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Oklahoma Sooners @ Ole Miss Rebels",
+   "market": "ML",
+   "side": "home",
+   "team": "Ole Miss Rebels",
+   "pick": "Ole Miss Rebels ML",
+   "line": null,
+   "open_line": null,
+   "price": 198,
+   "open_price": 120,
+   "implied": 0.3356,
+   "fair": 0.3256,
+   "prob": 0.3913,
+   "ev": 0.1662,
+   "units": 1.0,
+   "signal": "fade (line moved against)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -1.1153918350341763,
+    "rec": 1.6292099828068816,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.37,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:29+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-31-401912829-ML-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Pour the ros\u00e9, here's the tea. Everyone piled on the other side. Cute. I'll take the discount. Spotted at Kalshi: Ole Miss Rebels ML +198 (33.6% on paper, 32.6% without the juice). Opening look was +120; it's slid 11.2% away from our side. The records say Ole Miss Rebels is undervalued by about 32.6%. The receipts don't lie. The math says 39.1%, EV +16.6%. Numbers never lie to me, babe. I never forget a ML play: 18-41-0, -24.0u. Sizing x0.37. Don't be jealous when it hits."
+  },
+  {
+   "event_id": "401918276",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-31T23:00Z",
+   "matchup": "Stanford Cardinal @ Clemson Tigers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Stanford Cardinal",
+   "pick": "Stanford Cardinal +12.5",
+   "line": 12.5,
+   "open_line": 10.5,
+   "price": 105,
+   "open_price": -110,
+   "implied": 0.4878,
+   "fair": 0.4667,
+   "prob": 0.5079,
+   "ev": 0.0413,
+   "units": 1.0,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.6,
+    "rec": 0.36504211824694366,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.796,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:29+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-31-401918276-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -7287,7 +7411,178 @@
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. DraftKings is serving Iowa State Cyclones +10.5 at -110: 52.4% implied, 50.0% with the vig removed, sweetie. It debuted at +8.5 -108, babe, and it's drifted 6.0% away from this side. Records read Iowa State Cyclones as undervalued by ~22.5%. I'm just the messenger. My read: 57.2% to land, +9.2% on every unit. I never forget a fade (line moved against) play: 13-17-0, -9.1u. Sizing x0.85. Don't @ me."
+   "reasoning": "Fluff the pillows, we're doing a deep dive. Everyone piled on the other side. Cute. I'll take the discount. Kalshi has Stanford Cardinal +12.5 +105 (48.8% implied, 46.7% no-vig). It debuted at +10.5 -110, babe, and it's drifted 6.0% away from this side. Check the standings, sweetie: Stanford Cardinal is undervalued by ~7.3%. I have it at 50.8%, darling, so +4.1% per unit. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Mwah."
+  },
+  {
+   "event_id": "401912824",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T00:00Z",
+   "matchup": "LSU Tigers @ Auburn Tigers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Auburn Tigers",
+   "pick": "Auburn Tigers +29.5",
+   "line": 29.5,
+   "open_line": 26.5,
+   "price": -103,
+   "open_price": -108,
+   "implied": 0.5074,
+   "fair": 0.4858,
+   "prob": 0.5592,
+   "ev": 0.102,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.8999999999999999,
+    "rec": 1.4383787619424946,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.796,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:29+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-31-401912824-SPREAD-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Not to be dramatic, but this is the one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. The look at Kalshi: Auburn Tigers +29.5 -103. 50.7% implied, 48.6% fair. Gorgeous. Opened +26.5 -108; the line's moved 9.0% away from us since, and I noticed. Auburn Tigers is undervalued by roughly 28.8% by the win-loss tea. My number: 55.9% to cash, EV +10.2% per unit. My diary on fade (line moved against) plays: 14-18-0, -8.7u, so it's sized x0.80. Iconic behavior, honestly."
+  },
+  {
+   "event_id": "401918271",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Duke Blue Devils @ Virginia Cavaliers",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Virginia Cavaliers",
+   "pick": "Virginia Cavaliers +14.5",
+   "line": 14.5,
+   "open_line": 13.5,
+   "price": -112,
+   "open_price": -112,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5734,
+   "ev": 0.0853,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.3,
+    "rec": 1.4323483736618046,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.796,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918271",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-31-401918271-SPREAD-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Hunty, listen. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings priced Virginia Cavaliers +14.5 at -112. That's 52.8% implied and only 50.4% real. Rude of them, honestly. Opening look was +13.5 -112; it's slid 3.0% away from our side. The records say Virginia Cavaliers is undervalued by about 28.6%. The receipts don't lie. My read: 57.3% to land, +8.5% on every unit. Memory: fade (line moved against) plays are 14-18-0, -8.7u (sizing x0.80). Put it on my tab."
+  },
+  {
+   "event_id": "401918270",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-31T22:00Z",
+   "matchup": "California Golden Bears @ Notre Dame Fighting Irish",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "California Golden Bears",
+   "pick": "California Golden Bears +18.5",
+   "line": 18.5,
+   "open_line": 15.5,
+   "price": -105,
+   "open_price": -110,
+   "implied": 0.5122,
+   "fair": 0.4892,
+   "prob": 0.5565,
+   "ev": 0.0865,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.8999999999999999,
+    "rec": 1.112265057140471,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.796,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918270",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2026-12-31-401918270-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. California Golden Bears +18.5 at -105 on DraftKings, darling: 51.2% implied and 48.9% once you take the makeup off. It debuted at +15.5 -110, babe, and it's drifted 9.0% away from this side. Records read California Golden Bears as undervalued by ~22.2%. I'm just the messenger. 55.6% to hit by my count; +8.6% a unit. Delicious. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Toodles."
   }
  ],
  "brain": {
@@ -7300,12 +7595,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.35089,
-   "rec": 0.20083,
-   "dog": -0.21287,
-   "home": 0.17615,
-   "over": 0.09667,
-   "long": 0.0734
+   "move": -0.34873,
+   "rec": 0.20326,
+   "dog": -0.25294,
+   "home": 0.09769,
+   "over": 0.09657,
+   "long": 0.07355
   },
   "segments": {
    "League: NCAAB": {
@@ -7317,28 +7612,28 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 57,
+    "n": 59,
     "w": 18,
-    "l": 39,
+    "l": 41,
     "p": 0,
-    "risked": 68.5,
-    "pl": -21.977
+    "risked": 70.5,
+    "pl": -23.977
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 36,
+    "n": 37,
     "w": 12,
-    "l": 24,
+    "l": 25,
     "p": 0,
-    "risked": 41.5,
-    "pl": -6.845
+    "risked": 42.5,
+    "pl": -7.845
    },
    "Signal: fade (line moved against)": {
-    "n": 30,
-    "w": 13,
-    "l": 17,
+    "n": 32,
+    "w": 14,
+    "l": 18,
     "p": 0,
-    "risked": 38.5,
-    "pl": -9.073
+    "risked": 41.0,
+    "pl": -8.709
    },
    "League: NFL": {
     "n": 8,
@@ -7349,28 +7644,28 @@
     "pl": -8.525
    },
    "Odds: dog (+200 to +399)": {
-    "n": 13,
+    "n": 14,
     "w": 2,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 18.5,
-    "pl": -12.24
+    "risked": 19.5,
+    "pl": -13.24
    },
    "Signal: record edge": {
-    "n": 51,
+    "n": 53,
     "w": 22,
-    "l": 29,
+    "l": 31,
     "p": 0,
-    "risked": 56.5,
-    "pl": -3.963
+    "risked": 58.5,
+    "pl": -5.963
    },
    "League: NCAAW": {
-    "n": 76,
-    "w": 36,
-    "l": 40,
+    "n": 81,
+    "w": 37,
+    "l": 44,
     "p": 0,
-    "risked": 82.5,
-    "pl": 0.331
+    "risked": 88.0,
+    "pl": -2.305
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -7381,28 +7676,28 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 35,
-    "w": 19,
-    "l": 16,
+    "n": 38,
+    "w": 20,
+    "l": 18,
     "p": 0,
-    "risked": 37.5,
-    "pl": 1.564
+    "risked": 41.0,
+    "pl": 0.928
    },
    "Odds: fav (-149 to -101)": {
-    "n": 43,
-    "w": 24,
-    "l": 19,
+    "n": 46,
+    "w": 25,
+    "l": 21,
     "p": 0,
-    "risked": 47.0,
-    "pl": 2.352
+    "risked": 50.5,
+    "pl": 1.716
    },
    "Signal: no strong signal": {
-    "n": 25,
+    "n": 26,
     "w": 10,
-    "l": 15,
+    "l": 16,
     "p": 0,
-    "risked": 28.0,
-    "pl": -7.697
+    "risked": 29.0,
+    "pl": -8.697
    },
    "Odds: big fav (-175 to -150)": {
     "n": 6,
@@ -7486,6 +7781,159 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Dear diary: Graded 5: 1-4-0, -2.64u. Trusting home teams less now (weight +0.176 -> +0.098). Cold spot: Market: ML (18-41, -24.0u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 1,
+      "l": 4,
+      "p": 0,
+      "pl": -2.64,
+      "picks": [
+       {
+        "pick": "Florida Atlantic Owls ML",
+        "price": 173,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "UTSA Roadrunners 59, Florida Atlantic Owls 48"
+       },
+       {
+        "pick": "Colorado Buffaloes +1.5",
+        "price": 105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Arizona State Sun Devils 70, Colorado Buffaloes 54"
+       },
+       {
+        "pick": "North Texas Mean Green ML",
+        "price": 240,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "South Florida Bulls 81, North Texas Mean Green 50"
+       },
+       {
+        "pick": "UCLA Bruins -26.5",
+        "price": 105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Northwestern Wildcats 48, UCLA Bruins 73"
+       },
+       {
+        "pick": "Iowa State Cyclones +10.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.36,
+        "final": "TCU Horned Frogs 75, Iowa State Cyclones 84"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1762,
+      "new": 0.0977,
+      "n": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.2129,
+      "new": -0.2529,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2008,
+      "new": 0.2033,
+      "n": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.3509,
+      "new": -0.3487,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 37,
+      "l": 44,
+      "p": 0,
+      "pl": -2.31,
+      "before": 1.006,
+      "after": 0.964
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 22,
+      "l": 31,
+      "p": 0,
+      "pl": -5.96,
+      "before": 0.912,
+      "after": 0.873
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 20,
+      "l": 18,
+      "p": 0,
+      "pl": 0.93,
+      "before": 1.052,
+      "after": 1.028
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 10,
+      "l": 16,
+      "p": 0,
+      "pl": -8.7,
+      "before": 0.735,
+      "after": 0.712
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 25,
+      "l": 21,
+      "p": 0,
+      "pl": 1.72,
+      "before": 1.066,
+      "after": 1.045
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 18,
+      "l": 41,
+      "pl": -23.98
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Dear diary: Graded 1: 0-1-0, -1.00u. Trusting home teams more now (weight +0.148 -> +0.176). Cold spot: Market: ML (18-39, -22.0u). Sizing it down. Hot spot: Odds: fav (-149 to -101) (24-19, +2.4u). Leaning in.",
@@ -12597,7 +13045,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 107,
+  "graded": 112,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -12840,20 +13288,31 @@
      "over": 0.09667,
      "long": 0.0734
     }
+   },
+   {
+    "date": "2026-12-31",
+    "w": {
+     "move": -0.34873,
+     "rec": 0.20326,
+     "dog": -0.25294,
+     "home": 0.09769,
+     "over": 0.09657,
+     "long": 0.07355
+    }
    }
   ]
  },
- "updated": "2026-12-31T02:24:59.091079+00:00",
+ "updated": "2026-12-31T21:18:27.095149+00:00",
  "summary": {
-  "wins": 27,
-  "losses": 28,
+  "wins": 28,
+  "losses": 32,
   "pushes": 0,
   "voids": 0,
   "pending": 5,
-  "units": -5.98,
-  "risked": 64.0,
-  "roi": -0.0934,
-  "win_pct": 0.4909
+  "units": -8.62,
+  "risked": 69.5,
+  "roi": -0.124,
+  "win_pct": 0.4667
  },
  "preseason": [
   {
@@ -13324,7 +13783,8 @@
   "2026-12-29": [
    "props paused: out of Odds API credits (0 left, 50 needed). No shots props tonight."
   ],
-  "2026-12-30": []
+  "2026-12-30": [],
+  "2026-12-31": []
  },
  "record_start": "2026-12-19"
 }

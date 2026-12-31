@@ -7996,15 +7996,17 @@
    "id": "chode-2026-12-30-401910223-ML-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.872,
    "segments": [
     "Play: Philly Scummer",
     "League: NBA",
     "Market: ML",
     "Odds: big fav (-175 to -150)"
    ],
-   "reasoning": "*finishes a cold one* Philly Scummer, Sixers edition. Different jersey, same loser energy. DraftKings has Phoenix Suns ML -172 (63.2% implied, 60.8% no-vig). Phoenix Suns is overvalued by ~19.9% going off the records. 57.9% chance, -8.4% per unit. Good enough for me. Couch records on ML plays: 17-32-0, -20.8u; sizing x0.65. Thin board: no true edge here; this is the daily-minimum play, kept small. *falls asleep mid-sentence*"
+   "reasoning": "*finishes a cold one* Philly Scummer, Sixers edition. Different jersey, same loser energy. DraftKings has Phoenix Suns ML -172 (63.2% implied, 60.8% no-vig). Phoenix Suns is overvalued by ~19.9% going off the records. 57.9% chance, -8.4% per unit. Good enough for me. Couch records on ML plays: 17-32-0, -20.8u; sizing x0.65. Thin board: no true edge here; this is the daily-minimum play, kept small. *falls asleep mid-sentence*",
+   "final": "Philadelphia 76ers 117, Phoenix Suns 123",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401927631",
@@ -8062,15 +8064,17 @@
    "id": "chode-2026-12-30-401927631-SPREAD-away",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.402,
    "segments": [
     "Play: Kok Fade",
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Yeah, I watched the line all day. From the couch. KOK FADE. Kok Bot's owner put 1.0u on North Texas Mean Green ML +240. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Kalshi is hangin' South Florida Bulls -7.5 -107 (51.7% on the screen, 49.5% fair). Records say South Florida Bulls is overvalued by ~14.6%. Call it 51.8% to land and +0.2% per unit. Been here before: SPREAD plays went 12-30-0, -29.0u. Sizing x0.35. *burps* Faded Kok's North Texas Mean Green ML +240: my number on it was 23.4%, EV -20.4%; the exact other side was out of range, so this is the in-range fade of the same game."
+   "reasoning": "Yeah, I watched the line all day. From the couch. KOK FADE. Kok Bot's owner put 1.0u on North Texas Mean Green ML +240. My guy builds parlays like he builds IKEA furniture: extra pieces left over and the whole thing falls apart. Kalshi is hangin' South Florida Bulls -7.5 -107 (51.7% on the screen, 49.5% fair). Records say South Florida Bulls is overvalued by ~14.6%. Call it 51.8% to land and +0.2% per unit. Been here before: SPREAD plays went 12-30-0, -29.0u. Sizing x0.35. *burps* Faded Kok's North Texas Mean Green ML +240: my number on it was 23.4%, EV -20.4%; the exact other side was out of range, so this is the in-range fade of the same game.",
+   "final": "South Florida Bulls 81, North Texas Mean Green 50",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401910225",
@@ -8119,15 +8123,17 @@
    "id": "chode-2026-12-30-401910225-SPREAD-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.339,
    "segments": [
     "Play: Home Dog",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Hand me the remote. HOME DOG of the night. Getting points at home? The couch loves a home dog. DraftKings's got Golden State Warriors +4.5 at -112: 52.8% implied, 50.4% without the juice. Opened +6.5 -105; market has shifted 5.6% toward this side. Standings got Golden State Warriors undervalued by about 5.7%. 52.1% to cash, EV -1.5%. Did that math with a beer in my hand. My SPREAD plays: 12-30-0, -29.0u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Somebody grab me another cold one."
+   "reasoning": "Hand me the remote. HOME DOG of the night. Getting points at home? The couch loves a home dog. DraftKings's got Golden State Warriors +4.5 at -112: 52.8% implied, 50.4% without the juice. Opened +6.5 -105; market has shifted 5.6% toward this side. Standings got Golden State Warriors undervalued by about 5.7%. 52.1% to cash, EV -1.5%. Did that math with a beer in my hand. My SPREAD plays: 12-30-0, -29.0u, so it's x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Somebody grab me another cold one.",
+   "final": "Houston Rockets 105, Golden State Warriors 106",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401874299",
@@ -8176,15 +8182,17 @@
    "id": "chode-2026-12-30-401874299-TOTAL-over",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAF",
     "Market: TOTAL",
     "Odds: fav (-149 to -101)",
     "Signal: no strong signal"
    ],
-   "reasoning": "*shoves the pizza box off the coffee table* It's a football night. Everything else can wait. Sittin' at DraftKings: Over 60.5 -115, 53.5% implied, 51.1% real. It opened 59.5 -110 and the sharps pushed it 1.5% toward us. My number: 53.1% to cash, EV -0.8% per unit. Couch records on fav (-149 to -101) plays: 25-37-0, -22.2u; sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Rent's due, so this better hit."
+   "reasoning": "*shoves the pizza box off the coffee table* It's a football night. Everything else can wait. Sittin' at DraftKings: Over 60.5 -115, 53.5% implied, 51.1% real. It opened 59.5 -110 and the sharps pushed it 1.5% toward us. My number: 53.1% to cash, EV -0.8% per unit. Couch records on fav (-149 to -101) plays: 25-37-0, -22.2u; sizing x0.35. Thin board: no true edge here; this is the daily-minimum play, kept small. Rent's due, so this better hit.",
+   "final": "Miami Hurricanes 18, Utah Utes 35",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401922065",
@@ -8234,6 +8242,304 @@
    "id": "chode-2026-12-30-401922065-SPREAD-away",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": "win",
+   "pl": 0.893,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "Pause the game, this is important. The line's moving and so am I (to the fridge). DraftKings has Northwestern Wildcats +26.5 -112 (52.8% implied, 50.4% no-vig). Was +28.5 -108 this morning; 6.0% of steam toward us since. Looked it up between commercials: Northwestern Wildcats, undervalued by ~20.2%. I got it 56.6% to hit, +7.2% a unit. Been here before: SPREAD plays went 12-30-0, -29.0u. Sizing x0.35. Remote's mine till this cashes.",
+   "final": "Northwestern Wildcats 48, UCLA Bruins 73",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
+  },
+  {
+   "event_id": "401912829",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Oklahoma Sooners @ Ole Miss Rebels",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Oklahoma Sooners",
+   "pick": "Oklahoma Sooners -5.5",
+   "line": -5.5,
+   "open_line": -2.5,
+   "price": -110,
+   "open_price": -110,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5659,
+   "ev": 0.0804,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8999999999999999,
+    "rec": -0.9775259896841291,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912829",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "kok fade",
+   "faded": {
+    "id": "kok-2026-12-31-401912829-ML-home",
+    "pick": "Ole Miss Rebels ML",
+    "price": 198,
+    "units": 1.0,
+    "his_prob": 0.2641,
+    "his_ev": -0.2131,
+    "exact": false
+   },
+   "id": "chode-2026-12-31-401912829-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Kok Fade",
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "*kicks the recliner back* KOK FADE. Kok Bot's owner picks games like he's throwing darts in the dark with oven mitts on. Ole Miss Rebels ML is his worst one today, so I'm on the opposite. Oklahoma Sooners -5.5 -110 at DraftKings. 52.4% implied, 50.0% if you take out the house cut. It opened -2.5 -110 and the sharps pushed it 9.0% toward us. Looked it up between commercials: Oklahoma Sooners, overvalued by ~19.6%. 56.6% chance, +8.0% per unit. Good enough for me. Couch records on SPREAD plays: 15-30-0, -25.4u; sizing x0.35. Fade Kok. Always. Faded Kok's Ole Miss Rebels ML +198: my number on it was 26.4%, EV -21.3%; the exact other side was out of range, so this is the in-range fade of the same game."
+  },
+  {
+   "event_id": "401910232",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Los Angeles Lakers @ New Orleans Pelicans",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "New Orleans Pelicans",
+   "pick": "New Orleans Pelicans +10.5",
+   "line": 10.5,
+   "open_line": 12.5,
+   "price": -106,
+   "open_price": -110,
+   "implied": 0.5146,
+   "fair": 0.4903,
+   "prob": 0.5085,
+   "ev": -0.0118,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.56,
+    "rec": 0.03313095852336048,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.412,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910232",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500",
+   "read_at": "2026-12-31T21:18:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "home dog",
+   "id": "chode-2026-12-31-401910232-SPREAD-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Home Dog",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "*cracks a beer* Home underdog. Their fans are louder than the books think. DraftKings is hangin' New Orleans Pelicans +10.5 -106 (51.5% on the screen, 49.0% fair). Was +12.5 -110 this morning; 5.6% of steam toward us since. 50.8% to cash, EV -1.2%. Did that math with a beer in my hand. My SPREAD plays: 15-30-0, -25.4u, so it's x0.41. Thin board: no true edge here; this is the daily-minimum play, kept small. Chode has spoken."
+  },
+  {
+   "event_id": "401873156",
+   "source": "espn",
+   "league": "NFL",
+   "league_name": "NFL",
+   "start": "2027-01-01T01:15Z",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Cincinnati Bengals",
+   "pick": "Cincinnati Bengals -10.5",
+   "line": -10.5,
+   "open_line": -1.5,
+   "price": -113,
+   "open_price": -115,
+   "implied": 0.5305,
+   "fair": 0.5076,
+   "prob": 0.5787,
+   "ev": 0.0909,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 2,
+    "rec": -0.3866827298981851,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.46,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nfl/game/_/gameId/401873156",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=500",
+   "read_at": "2026-12-31T21:18:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "football",
+   "id": "chode-2026-12-31-401873156-SPREAD-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NFL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "*wipes cheese dust on the cushion* Football's on, so football comes first. DraftKings's got Cincinnati Bengals -10.5 at -113: 53.0% implied, 50.8% without the juice. Line came out -1.5 -115. Moved 27.0% toward this side since. That's the money talkin'. Standings got Cincinnati Bengals overvalued by about 7.7%. I got it 57.9% to hit, +9.1% a unit. Been here before: SPREAD plays went 15-30-0, -25.4u. Sizing x0.46. *falls asleep mid-sentence*"
+  },
+  {
+   "event_id": "401874431",
+   "source": "espn",
+   "league": "NCAAF",
+   "league_name": "College Football",
+   "start": "2027-01-01T00:30Z",
+   "matchup": "Baylor Bears @ Missouri Tigers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Baylor Bears",
+   "pick": "Baylor Bears +3.5",
+   "line": 3.5,
+   "open_line": 7.0,
+   "price": -110,
+   "open_price": -110,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5694,
+   "ev": 0.087,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 1.05,
+    "rec": 0.17259822519084683,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/college-football/game/_/gameId/401874431",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261231&limit=500&groups=80",
+   "read_at": "2026-12-31T21:18:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "football",
+   "id": "chode-2026-12-31-401874431-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAF",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "I've been on this couch since Thursday and here's what I know. It's a football night. Everything else can wait. Sittin' at DraftKings: Baylor Bears +3.5 -110, 52.4% implied, 50.0% real. It opened +7 -110 and the sharps pushed it 10.5% toward us. Baylor Bears is undervalued by ~3.5% going off the records. My number: 56.9% to cash, EV +8.7% per unit. Memory: SPREAD plays are 15-30-0, -25.4u (sizing x0.35). Back to the game."
+  },
+  {
+   "event_id": "401912824",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T00:00Z",
+   "matchup": "LSU Tigers @ Auburn Tigers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "LSU Tigers",
+   "pick": "LSU Tigers -29.5",
+   "line": -29.5,
+   "open_line": -26.5,
+   "price": -112,
+   "open_price": -112,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5695,
+   "ev": 0.0779,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8999999999999999,
+    "rec": -1.4383787619424948,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912824",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "sharp",
+   "id": "chode-2026-12-31-401912824-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -8242,7 +8548,7 @@
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Pause the game, this is important. The line's moving and so am I (to the fridge). DraftKings has Northwestern Wildcats +26.5 -112 (52.8% implied, 50.4% no-vig). Was +28.5 -108 this morning; 6.0% of steam toward us since. Looked it up between commercials: Northwestern Wildcats, undervalued by ~20.2%. I got it 56.6% to hit, +7.2% a unit. Been here before: SPREAD plays went 12-30-0, -29.0u. Sizing x0.35. Remote's mine till this cashes."
+   "reasoning": "Hand me the remote. The line's moving and so am I (to the fridge). DraftKings has LSU Tigers -29.5 -112 (52.8% implied, 50.4% no-vig). Was -26.5 -112 this morning; 9.0% of steam toward us since. Records say LSU Tigers is overvalued by ~28.8%. Call it 57.0% to land and +7.8% per unit. Couch records on SPREAD plays: 15-30-0, -25.4u; sizing x0.35. Wake me up when it cashes."
   }
  ],
  "brain": {
@@ -8256,46 +8562,46 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.32299,
-   "rec": 0.03723,
-   "dog": -0.30917,
-   "home": -0.12489,
-   "over": 0.0341,
-   "long": -0.23639,
-   "sharp": 0.26454
+   "move": 0.35388,
+   "rec": 0.02583,
+   "dog": -0.30732,
+   "home": -0.12472,
+   "over": 0.00217,
+   "long": -0.23619,
+   "sharp": 0.26594
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 21,
-    "w": 6,
+    "n": 22,
+    "w": 7,
     "l": 15,
     "p": 0,
-    "risked": 32.0,
-    "pl": -14.352
+    "risked": 33.5,
+    "pl": -12.95
    },
    "League: NCAAW": {
-    "n": 18,
-    "w": 5,
+    "n": 20,
+    "w": 7,
     "l": 13,
     "p": 0,
-    "risked": 27.5,
-    "pl": -12.542
+    "risked": 30.0,
+    "pl": -10.247
    },
    "Market: SPREAD": {
-    "n": 42,
-    "w": 12,
+    "n": 45,
+    "w": 15,
     "l": 30,
     "p": 0,
-    "risked": 64.5,
-    "pl": -28.996
+    "risked": 68.5,
+    "pl": -25.362
    },
    "Odds: fav (-149 to -101)": {
-    "n": 62,
-    "w": 25,
-    "l": 37,
+    "n": 66,
+    "w": 28,
+    "l": 38,
     "p": 0,
-    "risked": 89.0,
-    "pl": -22.23
+    "risked": 94.0,
+    "pl": -19.596
    },
    "League: NCAAB": {
     "n": 14,
@@ -8306,12 +8612,12 @@
     "pl": -8.844
    },
    "Market: ML": {
-    "n": 49,
-    "w": 17,
+    "n": 50,
+    "w": 18,
     "l": 32,
     "p": 0,
-    "risked": 78.0,
-    "pl": -20.808
+    "risked": 79.5,
+    "pl": -19.936
    },
    "Odds: short dog (+100 to +199)": {
     "n": 35,
@@ -8338,12 +8644,12 @@
     "pl": -18.81
    },
    "Market: TOTAL": {
-    "n": 20,
+    "n": 21,
     "w": 9,
-    "l": 11,
+    "l": 12,
     "p": 0,
-    "risked": 27.0,
-    "pl": -5.053
+    "risked": 28.0,
+    "pl": -6.053
    },
    "Odds: dog (+200 to +399)": {
     "n": 5,
@@ -8354,12 +8660,12 @@
     "pl": -4.2
    },
    "Play: Home Dog": {
-    "n": 20,
-    "w": 8,
+    "n": 21,
+    "w": 9,
     "l": 12,
     "p": 0,
-    "risked": 32.0,
-    "pl": -6.877
+    "risked": 33.5,
+    "pl": -5.538
    },
    "League: NHL": {
     "n": 19,
@@ -8378,28 +8684,28 @@
     "pl": -2.5
    },
    "Signal: steam (line moved our way)": {
-    "n": 6,
-    "w": 3,
+    "n": 7,
+    "w": 4,
     "l": 3,
     "p": 0,
-    "risked": 9.0,
-    "pl": -1.785
+    "risked": 10.0,
+    "pl": -0.892
    },
    "Play: Philly Scummer": {
-    "n": 16,
-    "w": 6,
+    "n": 17,
+    "w": 7,
     "l": 10,
     "p": 0,
-    "risked": 24.0,
-    "pl": -6.065
+    "risked": 25.5,
+    "pl": -5.193
    },
    "League: NBA": {
-    "n": 26,
-    "w": 12,
+    "n": 28,
+    "w": 14,
     "l": 14,
     "p": 0,
-    "risked": 40.0,
-    "pl": -3.14
+    "risked": 43.0,
+    "pl": -0.929
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 6,
@@ -8426,31 +8732,174 @@
     "pl": -1.5
    },
    "League: NCAAF": {
-    "n": 15,
+    "n": 16,
     "w": 2,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 19.0,
-    "pl": -13.439
+    "risked": 20.0,
+    "pl": -14.439
    },
    "Odds: big fav (-175 to -150)": {
-    "n": 3,
-    "w": 2,
+    "n": 4,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "risked": 4.5,
-    "pl": 0.423
+    "risked": 6.0,
+    "pl": 1.295
    },
    "Signal: no strong signal": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.091
+    "risked": 3.0,
+    "pl": -1.091
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Chode notes: Graded 5: 4-1-0, +3.51u. Trusting overs less now (weight +0.034 -> +0.002). Cold spot: Market: SPREAD (15-30, -25.4u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 5,
+      "w": 4,
+      "l": 1,
+      "p": 0,
+      "pl": 3.51,
+      "picks": [
+       {
+        "pick": "Phoenix Suns ML",
+        "price": -172,
+        "units": 1.5,
+        "result": "win",
+        "pl": 0.87,
+        "final": "Philadelphia 76ers 117, Phoenix Suns 123"
+       },
+       {
+        "pick": "South Florida Bulls -7.5",
+        "price": -107,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.4,
+        "final": "South Florida Bulls 81, North Texas Mean Green 50"
+       },
+       {
+        "pick": "Golden State Warriors +4.5",
+        "price": -112,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.34,
+        "final": "Houston Rockets 105, Golden State Warriors 106"
+       },
+       {
+        "pick": "Over 60.5",
+        "price": -115,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Miami Hurricanes 18, Utah Utes 35"
+       },
+       {
+        "pick": "Northwestern Wildcats +26.5",
+        "price": -112,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.89,
+        "final": "Northwestern Wildcats 48, UCLA Bruins 73"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.0341,
+      "new": 0.0022,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.323,
+      "new": 0.3539,
+      "n": 4,
+      "w": 3,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0372,
+      "new": 0.0258,
+      "n": 4,
+      "w": 4,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.09,
+      "before": 0.99,
+      "after": 0.89
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: big fav (-175 to -150)",
+      "w": 3,
+      "l": 1,
+      "p": 0,
+      "pl": 1.29,
+      "before": 1.042,
+      "after": 1.122
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 7,
+      "l": 13,
+      "p": 0,
+      "pl": -10.25,
+      "before": 0.607,
+      "after": 0.677
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 14,
+      "l": 14,
+      "p": 0,
+      "pl": -0.93,
+      "before": 0.908,
+      "after": 0.973
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": -0.89,
+      "before": 0.873,
+      "after": 0.937
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 15,
+      "l": 30,
+      "pl": -25.36
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Chode notes: Graded 4: 0-4-0, -5.50u. Trusting home teams less now (weight -0.053 -> -0.125). Cold spot: Market: SPREAD (12-30, -29.0u). Sizing it down.",
@@ -14134,7 +14583,7 @@
     ]
    }
   ],
-  "graded": 111,
+  "graded": 116,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -14387,20 +14836,32 @@
      "long": -0.23639,
      "sharp": 0.26454
     }
+   },
+   {
+    "date": "2026-12-31",
+    "w": {
+     "move": 0.35388,
+     "rec": 0.02583,
+     "dog": -0.30732,
+     "home": -0.12472,
+     "over": 0.00217,
+     "long": -0.23619,
+     "sharp": 0.26594
+    }
    }
   ]
  },
- "updated": "2026-12-31T02:24:59.091079+00:00",
+ "updated": "2026-12-31T21:18:27.095149+00:00",
  "summary": {
-  "wins": 15,
-  "losses": 40,
+  "wins": 19,
+  "losses": 41,
   "pushes": 0,
   "voids": 0,
   "pending": 5,
-  "units": -37.9,
-  "risked": 81.5,
-  "roi": -0.465,
-  "win_pct": 0.2727
+  "units": -34.39,
+  "risked": 88.0,
+  "roi": -0.3908,
+  "win_pct": 0.3167
  },
  "preseason": [],
  "season_start": "2026-12-07",

@@ -5292,8 +5292,8 @@
    "id": "monkey-2026-12-30-401910222-SPREAD-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "Play: The Lock",
     "League: NBA",
@@ -5301,7 +5301,9 @@
     "Odds: fav (-149 to -101)",
     "Rest: backed the back-to-back team"
    ],
-   "reasoning": "Swept the LAN floor, filed the report, made the card. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Boston Celtics 118.3, Chicago Bulls 108.4, so this covers by +2.6 (59% to cover by my numbers). Back-to-back alert: Chicago Bulls played last night. Logged at DraftKings: Chicago Bulls +12.5 -112, 52.8% implied, 50.4% no-vig. Opened +11.5 -106; market has shifted 2.8% away from this side. Records say Chicago Bulls is undervalued by ~9.2%. Assessment: 47.2% to hit, EV -10.6% per unit. File on The Lock plays: 8-5-0, +7.9u; sized x1.60. Ten-four. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.22 typical margins. B2B tracker: second-night teams are 18-31 straight up and 22-27-0 against the spread since he started tracking."
+   "reasoning": "Swept the LAN floor, filed the report, made the card. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Boston Celtics 118.3, Chicago Bulls 108.4, so this covers by +2.6 (59% to cover by my numbers). Back-to-back alert: Chicago Bulls played last night. Logged at DraftKings: Chicago Bulls +12.5 -112, 52.8% implied, 50.4% no-vig. Opened +11.5 -106; market has shifted 2.8% away from this side. Records say Chicago Bulls is undervalued by ~9.2%. Assessment: 47.2% to hit, EV -10.6% per unit. File on The Lock plays: 8-5-0, +7.9u; sized x1.60. Ten-four. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.22 typical margins. B2B tracker: second-night teams are 18-31 straight up and 22-27-0 against the spread since he started tracking.",
+   "final": "Boston Celtics 115, Chicago Bulls 100",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401918098",
@@ -5351,15 +5353,17 @@
    "id": "monkey-2026-12-30-401918098-SPREAD-away",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Patrol log, entry one. Wrote up a kid for skateboarding by the fountain. Still had time for this. Incident report: DraftKings posting Duke Blue Devils -20.5 at -114 (53.3% implied, 50.9% fair). Opened -20.5 -106; market has shifted 1.7% toward this side. Records say Duke Blue Devils is overvalued by ~26.4%. On the record: 55.6%, +4.3% per unit. Memory: no back-to-back plays are 22-28-0, -10.5u (sizing x0.82). Stay behind the tape."
+   "reasoning": "Patrol log, entry one. Wrote up a kid for skateboarding by the fountain. Still had time for this. Incident report: DraftKings posting Duke Blue Devils -20.5 at -114 (53.3% implied, 50.9% fair). Opened -20.5 -106; market has shifted 1.7% toward this side. Records say Duke Blue Devils is overvalued by ~26.4%. On the record: 55.6%, +4.3% per unit. Memory: no back-to-back plays are 22-28-0, -10.5u (sizing x0.82). Stay behind the tape.",
+   "final": "Duke Blue Devils 80, Georgia Tech Yellow Jackets 60",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401893033",
@@ -5421,15 +5425,17 @@
    "id": "monkey-2026-12-30-401893033-ML-away",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)",
     "Rest: backed the back-to-back team"
    ],
-   "reasoning": "Clipboard out. Pen clicked. Score Sheet: Seattle Kraken 3.9, Vancouver Canucks 3.1. Seattle Kraken on the second night of a back-to-back. Tired legs, logged. DraftKings has Seattle Kraken ML -118 (54.1% implied, 51.7% no-vig). Records say Seattle Kraken is undervalued by ~12.3%. My number: 55.6% to cash, EV +2.7% per unit. Prior incidents, backed the back-to-back team plays: 4-1-0, +6.1u. Sizing x1.30. Badge number on file. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.34 typical margins. B2B tracker: second-night teams are 18-31 straight up and 22-27-0 against the spread since he started tracking."
+   "reasoning": "Clipboard out. Pen clicked. Score Sheet: Seattle Kraken 3.9, Vancouver Canucks 3.1. Seattle Kraken on the second night of a back-to-back. Tired legs, logged. DraftKings has Seattle Kraken ML -118 (54.1% implied, 51.7% no-vig). Records say Seattle Kraken is undervalued by ~12.3%. My number: 55.6% to cash, EV +2.7% per unit. Prior incidents, backed the back-to-back team plays: 4-1-0, +6.1u. Sizing x1.30. Badge number on file. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.34 typical margins. B2B tracker: second-night teams are 18-31 straight up and 22-27-0 against the spread since he started tracking.",
+   "final": "Seattle Kraken 1, Vancouver Canucks 3",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401919218",
@@ -5540,6 +5546,135 @@
    "id": "monkey-2026-12-30-401922870-SPREAD-away",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
+   "result": "loss",
+   "pl": -1.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Dispatch, I've got a situation. A good one.  Logged at DraftKings: TCU Horned Frogs -10.5 -110, 52.4% implied, 50.0% no-vig. Opened -8.5 -112; market has shifted 6.0% toward this side. Records say TCU Horned Frogs is overvalued by ~22.5%. On the record: 55.0%, +5.1% per unit. Memory: no back-to-back plays are 22-28-0, -10.5u (sizing x0.68). Have a safe evening.",
+   "final": "TCU Horned Frogs 75, Iowa State Cyclones 84",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
+  },
+  {
+   "event_id": "401910233",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Miami Heat @ Oklahoma City Thunder",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Oklahoma City Thunder",
+   "pick": "Oklahoma City Thunder -2.5",
+   "line": -2.5,
+   "open_line": -1.5,
+   "price": -106,
+   "open_price": -115,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.4848,
+   "ev": -0.0578,
+   "units": 2.0,
+   "signal": "the lock (biggest projected cover)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": 0.03371273539858799,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": 0.0,
+    "proj": 0.2417
+   },
+   "forced": false,
+   "seg_mult": 0.862,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910233",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500",
+   "read_at": "2026-12-31T21:18:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lock",
+   "projection": {
+    "home": 118.4,
+    "away": 113.0,
+    "z": 0.242,
+    "cover": 2.9,
+    "cover_prob": 0.595,
+    "lock_edge": 0.1042
+   },
+   "id": "monkey-2026-12-31-401910233-SPREAD-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: The Lock",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Mall's quiet, board's not. THE LOCK. Biggest cover on my whole Score Sheet tonight, past what the price already gives you. Score Sheet: Miami Heat 113, Oklahoma City Thunder 118.4, so this covers by +2.9 (60% to cover by my numbers). Somebody left a whole pizza in the Duck Derby booth. Evidence. DraftKings has Oklahoma City Thunder -2.5 -106 (51.5% implied, 49.1% no-vig). Opened -1.5 -115; market has shifted 2.8% toward this side. Assessment: 48.5% to hit, EV -5.8% per unit. Memory: no back-to-back plays are 23-30-0, -11.6u (sizing x0.86). No loitering by the sportsbook. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge; edge +0.24 typical margins."
+  },
+  {
+   "event_id": "401912824",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T00:00Z",
+   "matchup": "LSU Tigers @ Auburn Tigers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "LSU Tigers",
+   "pick": "LSU Tigers -29.5",
+   "line": -29.5,
+   "open_line": -26.5,
+   "price": -112,
+   "open_price": -112,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5486,
+   "ev": 0.0384,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8999999999999999,
+    "rec": -1.4383787619424948,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.545,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912824",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "monkey-2026-12-31-401912824-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
    "result": null,
    "pl": 0.0,
    "segments": [
@@ -5548,7 +5683,183 @@
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Dispatch, I've got a situation. A good one.  Logged at DraftKings: TCU Horned Frogs -10.5 -110, 52.4% implied, 50.0% no-vig. Opened -8.5 -112; market has shifted 6.0% toward this side. Records say TCU Horned Frogs is overvalued by ~22.5%. On the record: 55.0%, +5.1% per unit. Memory: no back-to-back plays are 22-28-0, -10.5u (sizing x0.68). Have a safe evening."
+   "reasoning": "Badge on, beacon on. The tape says do not enter. The line says enter. Logged at DraftKings: LSU Tigers -29.5 -112, 52.8% implied, 50.4% no-vig. Opened -26.5 -112; market has shifted 9.0% toward this side. Records say LSU Tigers is overvalued by ~28.8%. On the record: 54.9%, +3.8% per unit. File on no back-to-back plays: 23-30-0, -11.6u; sized x0.55. Back on patrol."
+  },
+  {
+   "event_id": "401912829",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Oklahoma Sooners @ Ole Miss Rebels",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Oklahoma Sooners",
+   "pick": "Oklahoma Sooners -5.5",
+   "line": -5.5,
+   "open_line": -2.5,
+   "price": -110,
+   "open_price": -110,
+   "implied": 0.5238,
+   "fair": 0.5,
+   "prob": 0.5417,
+   "ev": 0.0341,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8999999999999999,
+    "rec": -0.9775259896841291,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.545,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912829",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "monkey-2026-12-31-401912829-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Clipboard out. Pen clicked. I patrol the food court at noon. I patrol the board at night. Spotted Oklahoma Sooners -5.5 -110 at DraftKings. 52.4% implied, 50.0% after the vig. Opened -2.5 -110; market has shifted 9.0% toward this side. Records say Oklahoma Sooners is overvalued by ~19.6%. Report says 54.2% to cash, +3.4% a unit. Prior incidents, no back-to-back plays: 23-30-0, -11.6u. Sizing x0.55. Scooter out."
+  },
+  {
+   "event_id": "401917389",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2027-01-01T02:00Z",
+   "matchup": "UC Santa Barbara Gauchos @ California Baptist Lancers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "UC Santa Barbara Gauchos",
+   "pick": "UC Santa Barbara Gauchos -9.5",
+   "line": -9.5,
+   "open_line": -7.5,
+   "price": -106,
+   "open_price": -109,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5267,
+   "ev": 0.0235,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.6,
+    "rec": -0.5971238890220917,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.723,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917389",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "monkey-2026-12-31-401917389-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Lights flashing, but it's just for this pick.  Incident report: DraftKings posting UC Santa Barbara Gauchos -9.5 at -106 (51.5% implied, 49.1% fair). Opened -7.5 -109; market has shifted 6.0% toward this side. Records say UC Santa Barbara Gauchos is overvalued by ~11.9%. Assessment: 52.7% to hit, EV +2.4% per unit. Memory: no back-to-back plays are 23-30-0, -11.6u (sizing x0.72). Code green."
+  },
+  {
+   "event_id": "401918271",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Duke Blue Devils @ Virginia Cavaliers",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Duke Blue Devils",
+   "pick": "Duke Blue Devils -14.5",
+   "line": -14.5,
+   "open_line": -13.5,
+   "price": -108,
+   "open_price": -108,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5325,
+   "ev": 0.0256,
+   "units": 1.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.3,
+    "rec": -1.4323483736618046,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "rest": 0.0,
+    "proj": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.545,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918271",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/scoreboard?dates=20261231&limit=500&groups=50",
+   "read_at": "2026-12-31T21:18:28+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "monkey-2026-12-31-401918271-SPREAD-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Rest: no back-to-back"
+   ],
+   "reasoning": "Radio check. Copy. Here's the card. Scooter battery's at 40%, confidence is at 100%. Logged at DraftKings: Duke Blue Devils -14.5 -108, 51.9% implied, 49.6% no-vig. Opened -13.5 -108; market has shifted 3.0% toward this side. Records say Duke Blue Devils is overvalued by ~28.6%. My number: 53.2% to cash, EV +2.6% per unit. File on no back-to-back plays: 23-30-0, -11.6u; sized x0.55. End of shift report submitted."
   }
  ],
  "brain": {
@@ -5563,31 +5874,31 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.08918,
-   "rec": -0.08298,
-   "dog": -0.08461,
-   "home": -0.1611,
+   "move": 0.07166,
+   "rec": -0.03487,
+   "dog": -0.08421,
+   "home": -0.08997,
    "over": 0.0,
-   "long": -0.02575,
-   "proj": 0.2048,
-   "rest": -0.00118
+   "long": -0.02563,
+   "proj": 0.18681,
+   "rest": 0.06149
   },
   "segments": {
    "League: NCAAW": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 4.5,
+    "pl": -4.5
    },
    "Market: ML": {
-    "n": 13,
+    "n": 14,
     "w": 4,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 19.0,
-    "pl": -5.63
+    "risked": 20.5,
+    "pl": -7.13
    },
    "Odds: dog (+200 to +399)": {
     "n": 9,
@@ -5598,12 +5909,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 51,
+    "n": 53,
     "w": 23,
-    "l": 28,
+    "l": 30,
     "p": 0,
-    "risked": 79.5,
-    "pl": -9.564
+    "risked": 81.5,
+    "pl": -11.564
    },
    "League: NFL": {
     "n": 15,
@@ -5614,44 +5925,44 @@
     "pl": 2.644
    },
    "Market: SPREAD": {
-    "n": 53,
+    "n": 56,
     "w": 30,
-    "l": 23,
+    "l": 26,
     "p": 0,
-    "risked": 88.5,
-    "pl": 5.907
+    "risked": 92.5,
+    "pl": 1.907
    },
    "Odds: fav (-149 to -101)": {
-    "n": 49,
+    "n": 53,
     "w": 27,
-    "l": 22,
+    "l": 26,
     "p": 0,
-    "risked": 84.0,
-    "pl": 5.395
+    "risked": 89.5,
+    "pl": -0.105
    },
    "Play: The Lock": {
-    "n": 13,
+    "n": 14,
     "w": 8,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 32.0,
-    "pl": 7.92
+    "risked": 34.0,
+    "pl": 5.92
    },
    "League: NBA": {
-    "n": 21,
+    "n": 22,
     "w": 12,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 40.0,
-    "pl": 2.738
+    "risked": 42.0,
+    "pl": 0.738
    },
    "League: NCAAB": {
-    "n": 4,
+    "n": 5,
     "w": 2,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 4.5,
-    "pl": -0.682
+    "risked": 5.5,
+    "pl": -1.682
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -5678,12 +5989,12 @@
     "pl": -5.277
    },
    "League: NHL": {
-    "n": 14,
+    "n": 15,
     "w": 9,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "risked": 22.0,
-    "pl": 2.694
+    "risked": 23.5,
+    "pl": 1.194
    },
    "Odds: big fav (-175 to -150)": {
     "n": 6,
@@ -5718,12 +6029,12 @@
     "pl": -0.882
    },
    "Rest: backed the back-to-back team": {
-    "n": 5,
+    "n": 7,
     "w": 4,
-    "l": 1,
+    "l": 3,
     "p": 0,
-    "risked": 11.5,
-    "pl": 6.131
+    "risked": 15.0,
+    "pl": 2.631
    },
    "Signal: fade (line moved against)": {
     "n": 2,
@@ -5735,6 +6046,168 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Incident report: Graded 4: 0-4-0, -5.50u. Trusting home teams more now (weight -0.161 -> -0.090). Cold spot: Rest: no back-to-back (23-30, -11.6u). Sizing it down. Hot spot: Play: The Lock (8-6, +5.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -5.5,
+      "picks": [
+       {
+        "pick": "Chicago Bulls +12.5",
+        "price": -112,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Boston Celtics 115, Chicago Bulls 100"
+       },
+       {
+        "pick": "Duke Blue Devils -20.5",
+        "price": -114,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Duke Blue Devils 80, Georgia Tech Yellow Jackets 60"
+       },
+       {
+        "pick": "Seattle Kraken ML",
+        "price": -118,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Seattle Kraken 1, Vancouver Canucks 3"
+       },
+       {
+        "pick": "TCU Horned Frogs -10.5",
+        "price": -110,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "TCU Horned Frogs 75, Iowa State Cyclones 84"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1611,
+      "new": -0.09,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "rest",
+      "name": "Rest edge (back-to-backs)",
+      "old": -0.0012,
+      "new": 0.0615,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.083,
+      "new": -0.0349,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.2048,
+      "new": 0.1868,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0892,
+      "new": 0.0717,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed the back-to-back team",
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": 2.63,
+      "before": 1.419,
+      "after": 1.169
+     },
+     {
+      "kind": "segment",
+      "key": "Play: The Lock",
+      "w": 8,
+      "l": 6,
+      "p": 0,
+      "pl": 5.92,
+      "before": 1.334,
+      "after": 1.229
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 27,
+      "l": 26,
+      "p": 0,
+      "pl": -0.1,
+      "before": 1.094,
+      "after": 0.998
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 9,
+      "l": 6,
+      "p": 0,
+      "pl": 1.19,
+      "before": 1.135,
+      "after": 1.055
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "pl": -1.68,
+      "before": 0.936,
+      "after": 0.857
+     },
+     {
+      "kind": "cold",
+      "key": "Rest: no back-to-back",
+      "w": 23,
+      "l": 30,
+      "pl": -11.56
+     },
+     {
+      "kind": "hot",
+      "key": "Play: The Lock",
+      "w": 8,
+      "l": 6,
+      "pl": 5.92
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Incident report: Graded 1: 1-0-0, +0.90u. Trusting team records less now (weight -0.056 -> -0.083). Cold spot: Rest: no back-to-back (23-28, -9.6u). Sizing it down. Hot spot: Play: The Lock (8-5, +7.9u). Leaning in.",
@@ -9769,7 +10242,7 @@
     ]
    }
   ],
-  "graded": 66,
+  "graded": 70,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -9952,6 +10425,19 @@
      "proj": 0.2048,
      "rest": -0.00118
     }
+   },
+   {
+    "date": "2026-12-31",
+    "w": {
+     "move": 0.07166,
+     "rec": -0.03487,
+     "dog": -0.08421,
+     "home": -0.08997,
+     "over": 0.0,
+     "long": -0.02563,
+     "proj": 0.18681,
+     "rest": 0.06149
+    }
    }
   ]
  },
@@ -9959,152 +10445,40 @@
   "NBA": {
    "su": [
     10,
-    19
+    22
    ],
    "ats": [
     13,
-    16,
+    19,
     0
    ]
   },
   "NHL": {
    "su": [
     8,
-    12
+    14
    ],
    "ats": [
-    9,
-    11,
+    10,
+    12,
     0
    ]
   }
  },
- "updated": "2026-12-31T02:24:59.091079+00:00",
+ "updated": "2026-12-31T21:18:27.095149+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 30,
-  "losses": 26,
+  "losses": 30,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 3.34,
-  "risked": 95.5,
-  "roi": 0.035,
-  "win_pct": 0.5357
+  "pending": 5,
+  "units": -2.16,
+  "risked": 101.0,
+  "roi": -0.0214,
+  "win_pct": 0.5
  },
  "scoresheets": {
-  "2026-12-17": [
-   {
-    "event_id": "401910132",
-    "league": "NBA",
-    "start": "2026-12-18T02:00Z",
-    "away": "Atlanta Hawks",
-    "home": "Denver Nuggets",
-    "proj": {
-     "home": 115.5,
-     "away": 114.8
-    },
-    "home_line": -4.5,
-    "total": 234.5,
-    "b2b": [],
-    "best": {
-     "pick": "Atlanta Hawks +4.5",
-     "price": -110,
-     "cover": 3.8,
-     "z": 0.317,
-     "cover_prob": 0.624,
-     "edge": 0.1243
-    }
-   },
-   {
-    "event_id": "401873124",
-    "league": "NFL",
-    "start": "2026-12-18T01:15Z",
-    "away": "San Francisco 49ers",
-    "home": "Los Angeles Chargers",
-    "proj": {
-     "home": 17.7,
-     "away": 30.8
-    },
-    "home_line": 10.0,
-    "total": 50.5,
-    "b2b": [],
-    "best": {
-     "pick": "San Francisco 49ers -9.5",
-     "price": -114,
-     "cover": 3.6,
-     "z": 0.267,
-     "cover_prob": 0.605,
-     "edge": 0.0964
-    }
-   },
-   {
-    "event_id": "401892953",
-    "league": "NHL",
-    "start": "2026-12-18T02:00Z",
-    "away": "Carolina Hurricanes",
-    "home": "Utah Mammoth",
-    "proj": {
-     "home": 2.6,
-     "away": 4.0
-    },
-    "home_line": 1.5,
-    "total": 6.5,
-    "b2b": [],
-    "best": {
-     "pick": "Carolina Hurricanes -1.5",
-     "price": 127,
-     "cover": -0.1,
-     "z": -0.042,
-     "cover_prob": 0.483,
-     "edge": 0.0613
-    }
-   },
-   {
-    "event_id": "401892948",
-    "league": "NHL",
-    "start": "2026-12-18T00:30Z",
-    "away": "Toronto Maple Leafs",
-    "home": "New Jersey Devils",
-    "proj": {
-     "home": 4.1,
-     "away": 2.7
-    },
-    "home_line": -1.5,
-    "total": 6.5,
-    "b2b": [],
-    "best": {
-     "pick": "New Jersey Devils -1.5",
-     "price": 116,
-     "cover": -0.1,
-     "z": -0.042,
-     "cover_prob": 0.483,
-     "edge": 0.0379
-    }
-   },
-   {
-    "event_id": "401892952",
-    "league": "NHL",
-    "start": "2026-12-18T01:00Z",
-    "away": "Dallas Stars",
-    "home": "Edmonton Oilers",
-    "proj": {
-     "home": 3.1,
-     "away": 2.7
-    },
-    "home_line": -1.5,
-    "total": 5.5,
-    "b2b": [],
-    "best": {
-     "pick": "Edmonton Oilers -1.5",
-     "price": 230,
-     "cover": -1.1,
-     "z": -0.458,
-     "cover_prob": 0.323,
-     "edge": 0.0329
-    }
-   }
-  ],
   "2026-12-18": [
    {
     "event_id": "401910140",
@@ -14788,6 +15162,189 @@
      "edge": -0.0279
     }
    }
+  ],
+  "2026-12-31": [
+   {
+    "event_id": "401910233",
+    "league": "NBA",
+    "start": "2027-01-01T01:00Z",
+    "away": "Miami Heat",
+    "home": "Oklahoma City Thunder",
+    "proj": {
+     "home": 118.4,
+     "away": 113.0
+    },
+    "home_line": -2.5,
+    "total": 226.5,
+    "b2b": [],
+    "best": {
+     "pick": "Oklahoma City Thunder -2.5",
+     "price": -106,
+     "cover": 2.9,
+     "z": 0.242,
+     "cover_prob": 0.595,
+     "edge": 0.1042
+    }
+   },
+   {
+    "event_id": "401910232",
+    "league": "NBA",
+    "start": "2027-01-01T01:00Z",
+    "away": "Los Angeles Lakers",
+    "home": "New Orleans Pelicans",
+    "proj": {
+     "home": 111.6,
+     "away": 119.8
+    },
+    "home_line": 10.5,
+    "total": 225.5,
+    "b2b": [
+     "New Orleans Pelicans"
+    ],
+    "best": {
+     "pick": "New Orleans Pelicans +10.5",
+     "price": -106,
+     "cover": 2.3,
+     "z": 0.192,
+     "cover_prob": 0.576,
+     "edge": 0.0857
+    }
+   },
+   {
+    "event_id": "401910234",
+    "league": "NBA",
+    "start": "2027-01-01T02:00Z",
+    "away": "New York Knicks",
+    "home": "Phoenix Suns",
+    "proj": {
+     "home": 108.6,
+     "away": 108.9
+    },
+    "home_line": -1.5,
+    "total": 211.5,
+    "b2b": [
+     "Phoenix Suns",
+     "New York Knicks"
+    ],
+    "best": {
+     "pick": "New York Knicks +1.5",
+     "price": -108,
+     "cover": 1.8,
+     "z": 0.15,
+     "cover_prob": 0.56,
+     "edge": 0.0639
+    }
+   },
+   {
+    "event_id": "401873156",
+    "league": "NFL",
+    "start": "2027-01-01T01:15Z",
+    "away": "Baltimore Ravens",
+    "home": "Cincinnati Bengals",
+    "proj": {
+     "home": 30.2,
+     "away": 21.4
+    },
+    "home_line": -10.5,
+    "total": 51.5,
+    "b2b": [],
+    "best": {
+     "pick": "Baltimore Ravens +10.5",
+     "price": -106,
+     "cover": 1.7,
+     "z": 0.126,
+     "cover_prob": 0.55,
+     "edge": 0.0577
+    }
+   },
+   {
+    "event_id": "401910231",
+    "league": "NBA",
+    "start": "2026-12-31T23:00Z",
+    "away": "Brooklyn Nets",
+    "home": "Sacramento Kings",
+    "proj": {
+     "home": 110.7,
+     "away": 114.4
+    },
+    "home_line": 5.5,
+    "total": 224.5,
+    "b2b": [],
+    "best": {
+     "pick": "Sacramento Kings +5.5",
+     "price": -114,
+     "cover": 1.8,
+     "z": 0.15,
+     "cover_prob": 0.56,
+     "edge": 0.0509
+    }
+   },
+   {
+    "event_id": "401891812",
+    "league": "NHL",
+    "start": "2026-12-31T23:00Z",
+    "away": "Colorado Avalanche",
+    "home": "Utah Mammoth",
+    "proj": {
+     "home": 3.0,
+     "away": 3.7
+    },
+    "home_line": 1.5,
+    "total": 6.5,
+    "b2b": [],
+    "best": {
+     "pick": "Colorado Avalanche -1.5",
+     "price": 190,
+     "cover": -0.8,
+     "z": -0.333,
+     "cover_prob": 0.369,
+     "edge": 0.0384
+    }
+   },
+   {
+    "event_id": "401893041",
+    "league": "NHL",
+    "start": "2027-01-01T02:00Z",
+    "away": "New York Rangers",
+    "home": "Dallas Stars",
+    "proj": {
+     "home": 3.2,
+     "away": 2.6
+    },
+    "home_line": -1.5,
+    "total": 6.5,
+    "b2b": [],
+    "best": {
+     "pick": "Dallas Stars -1.5",
+     "price": 180,
+     "cover": -0.9,
+     "z": -0.375,
+     "cover_prob": 0.354,
+     "edge": 0.0113
+    }
+   },
+   {
+    "event_id": "401893040",
+    "league": "NHL",
+    "start": "2027-01-01T01:00Z",
+    "away": "Winnipeg Jets",
+    "home": "Calgary Flames",
+    "proj": {
+     "home": 2.8,
+     "away": 3.2
+    },
+    "home_line": 1.5,
+    "total": 6.5,
+    "b2b": [],
+    "best": {
+     "pick": "Winnipeg Jets -1.5",
+     "price": 190,
+     "cover": -1.1,
+     "z": -0.458,
+     "cover_prob": 0.323,
+     "edge": -0.0076
+    }
+   }
   ]
  },
  "b2b": [
@@ -15896,7 +16453,10 @@
     "away": "Boston Celtics"
    },
    "home_line": 12.5,
-   "result": null
+   "result": {
+    "home": 100,
+    "away": 115
+   }
   },
   {
    "date": "2026-12-30",
@@ -15912,7 +16472,10 @@
     "away": "Philadelphia 76ers"
    },
    "home_line": -4.5,
-   "result": null
+   "result": {
+    "home": 123,
+    "away": 117
+   }
   },
   {
    "date": "2026-12-30",
@@ -15928,7 +16491,10 @@
     "away": "Houston Rockets"
    },
    "home_line": 4.5,
-   "result": null
+   "result": {
+    "home": 106,
+    "away": 105
+   }
   },
   {
    "date": "2026-12-30",
@@ -15944,7 +16510,10 @@
     "away": "Seattle Kraken"
    },
    "home_line": 1.5,
-   "result": null
+   "result": {
+    "home": 3,
+    "away": 1
+   }
   },
   {
    "date": "2026-12-30",
@@ -15958,6 +16527,42 @@
    "teams": {
     "home": "Los Angeles Kings",
     "away": "Toronto Maple Leafs"
+   },
+   "home_line": -1.5,
+   "result": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "league": "NBA",
+   "event_id": "401910232",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Los Angeles Lakers @ New Orleans Pelicans",
+   "tired": [
+    "home"
+   ],
+   "teams": {
+    "home": "New Orleans Pelicans",
+    "away": "Los Angeles Lakers"
+   },
+   "home_line": 10.5,
+   "result": null
+  },
+  {
+   "date": "2026-12-31",
+   "league": "NBA",
+   "event_id": "401910234",
+   "start": "2027-01-01T02:00Z",
+   "matchup": "New York Knicks @ Phoenix Suns",
+   "tired": [
+    "home",
+    "away"
+   ],
+   "teams": {
+    "home": "Phoenix Suns",
+    "away": "New York Knicks"
    },
    "home_line": -1.5,
    "result": null

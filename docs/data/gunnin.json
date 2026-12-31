@@ -5937,15 +5937,17 @@
    "id": "gunnin-2026-12-30-401918098-ML-home",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAB",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "H-hold your horses now. Tumbleweeds are rollin'. High Noon pick, +500 or longer, d-draw! Everybody's leanin' one way. I lean the o-other and let the wind decide. DraftKings's hangin' Georgia Tech Yellow Jackets ML at +1940, partner: 4.9% on the board, 4.8% honest. It was +1500 at sunup; 1.3% of movement away from us since, darlin'. Records say Georgia Tech Yellow Jackets is undervalued by ~44.1%. Ol' Gunnin' makes it 4.2% to cash and -13.9% per unit. Memory: moonshot (+1001 and up) plays are 5-16-0, +43.0u (sizing x1.07). Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. That's all she wrote, darlin'. The favorite's 95% to win, no-vig."
+   "reasoning": "H-hold your horses now. Tumbleweeds are rollin'. High Noon pick, +500 or longer, d-draw! Everybody's leanin' one way. I lean the o-other and let the wind decide. DraftKings's hangin' Georgia Tech Yellow Jackets ML at +1940, partner: 4.9% on the board, 4.8% honest. It was +1500 at sunup; 1.3% of movement away from us since, darlin'. Records say Georgia Tech Yellow Jackets is undervalued by ~44.1%. Ol' Gunnin' makes it 4.2% to cash and -13.9% per unit. Memory: moonshot (+1001 and up) plays are 5-16-0, +43.0u (sizing x1.07). Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. That's all she wrote, darlin'. The favorite's 95% to win, no-vig.",
+   "final": "Duke Blue Devils 80, Georgia Tech Yellow Jackets 60",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401893032",
@@ -6007,14 +6009,16 @@
    "id": "gunnin-2026-12-30-401893032-PROP-over",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL anytime goal",
     "Prop odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Grab a sweet tea, this'll take a minute. Jokiharju's my long shot tonight. Got a hunch the size of Texas. My horse don't bet, but if he did, he'd bet this. Found Henri Jokiharju anytime goal at +2243 on Kalshi; 4.3% implied, 4.2% with the vig sh-shook out. My number: 3.6% to cash, EV -16.4% per unit. Dry spell on the prairie. Daily-minimum play, small b-bet. Giddy-up."
+   "reasoning": "Grab a sweet tea, this'll take a minute. Jokiharju's my long shot tonight. Got a hunch the size of Texas. My horse don't bet, but if he did, he'd bet this. Found Henri Jokiharju anytime goal at +2243 on Kalshi; 4.3% implied, 4.2% with the vig sh-shook out. My number: 3.6% to cash, EV -16.4% per unit. Dry spell on the prairie. Daily-minimum play, small b-bet. Giddy-up.",
+   "final": "Henri Jokiharju: 0 goals",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401893031",
@@ -6076,14 +6080,16 @@
    "id": "gunnin-2026-12-30-401893031-PROP-over",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL anytime goal",
     "Prop odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Pull up a r-rocker, y'all. Timmins anytime goal. I got a f-f-feelin' in my spurs. Rocked so hard on the porch thinkin' about this one I near flipped the chair. Conor Timmins anytime goal pays +2243 at Kalshi. Implied 4.3%, true 4.2%. Gut and pencil both say 3.5%, EV -17.2%. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Somebody fetch my spittoon."
+   "reasoning": "Pull up a r-rocker, y'all. Timmins anytime goal. I got a f-f-feelin' in my spurs. Rocked so hard on the porch thinkin' about this one I near flipped the chair. Conor Timmins anytime goal pays +2243 at Kalshi. Implied 4.3%, true 4.2%. Gut and pencil both say 3.5%, EV -17.2%. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Somebody fetch my spittoon.",
+   "final": "Conor Timmins: 0 goals",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401893034",
@@ -6145,14 +6151,16 @@
    "id": "gunnin-2026-12-30-401893034-PROP-over",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL anytime goal",
     "Prop odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Stecher. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. Over yonder at Kalshi: Troy Stecher anytime goal +2243. That's 4.3% implied, 4.2% once ya drain the juice. 3.5% she comes home; that's -17.2% a unit by my c-count. Dry spell on the prairie. Daily-minimum play, small b-bet. Lord willin' and the creek don't rise."
+   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. Sometimes you just know a fella's fixin' to find the end zone. Or the net. Tonight it's Stecher. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. Over yonder at Kalshi: Troy Stecher anytime goal +2243. That's 4.3% implied, 4.2% once ya drain the juice. 3.5% she comes home; that's -17.2% a unit by my c-count. Dry spell on the prairie. Daily-minimum play, small b-bet. Lord willin' and the creek don't rise.",
+   "final": "Troy Stecher: 0 goals",
+   "graded_at": "2026-12-31T21:18:24.338025+00:00"
   },
   {
    "event_id": "401922871",
@@ -6216,6 +6224,339 @@
    "reasoning": "I r-reckon it's time. Small bet, big sky. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. Kalshi has Under 111.5 +1464 (6.4% implied, 6.1% no-vig). I r-reckon 5.2% to cash, -18.5% a unit. My moonshot (+1001 and up) shots have gone 5-16-0 for +43.0u; sizin' her x0.87. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Happy trails.",
    "final": "Texas Tech Lady Raiders 46, Baylor Bears 68",
    "graded_at": "2026-12-31T02:24:59.091079+00:00"
+  },
+  {
+   "event_id": "401918270",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-31T22:00Z",
+   "matchup": "California Golden Bears @ Notre Dame Fighting Irish",
+   "market": "ML",
+   "side": "away",
+   "team": "California Golden Bears",
+   "pick": "California Golden Bears ML",
+   "line": null,
+   "open_line": null,
+   "price": 1775,
+   "open_price": 750,
+   "implied": 0.0533,
+   "fair": 0.0525,
+   "prob": 0.0429,
+   "ev": -0.1952,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": -0.32751507457949847,
+    "rec": 1.8537750952341183,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.909,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:29+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)",
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "high noon",
+   "story": {
+    "obvious": {
+     "favorite": 0.948
+    }
+   },
+   "id": "gunnin-2026-12-31-401918270-ML-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: High Noon (+500 or longer)",
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "Lemme tell y'all a story. Clear the street, it's HIGH NOON. Today's long rifle shot. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Kalshi has California Golden Bears ML +1775 (5.3% implied, 5.2% no-vig). It was +750 at sunup; 3.3% of movement away from us since, darlin'. Records say California Golden Bears is undervalued by ~37.1%. I r-reckon 4.3% to cash, -19.5% a unit. Memory: moonshot (+1001 and up) plays are 5-18-0, +41.0u (sizing x0.91). Dry spell on the prairie. Daily-minimum play, small b-bet. Keep your powder dry. Takin' the juice out, the favorite's 95% to win."
+  },
+  {
+   "event_id": "401910232",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-01T01:00Z",
+   "matchup": "Los Angeles Lakers @ New Orleans Pelicans",
+   "market": "ML",
+   "side": "home",
+   "team": "New Orleans Pelicans",
+   "pick": "New Orleans Pelicans ML",
+   "line": null,
+   "open_line": null,
+   "price": 424,
+   "open_price": 447,
+   "implied": 0.1908,
+   "fair": 0.1834,
+   "prob": 0.2003,
+   "ev": 0.0495,
+   "units": 1.0,
+   "signal": "they're due",
+   "bucket": "longshot (+400 to +1000)",
+   "features": {
+    "move": 0.07926519843904467,
+    "rec": 0.0552182642056008,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 1.0,
+    "hot": 0.0,
+    "obvious": 0.0,
+    "tennis": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.35,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910232",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=500",
+   "read_at": "2026-12-31T21:18:27+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "due": 9
+   },
+   "id": "gunnin-2026-12-31-401910232-ML-home",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: ML",
+    "Odds: longshot (+400 to +1000)",
+    "Signal: they're due"
+   ],
+   "reasoning": "Ol' Gunnin' been chewin' on this one since sunup. New Orleans Pelicans's lost 9 straight, and even a busted clock's right twice a day. They're o-overdue. Folks at the mall think I'm crazy, kneelin' down to buff a stranger's boots. Folks thought this p-pick was crazy too. Found New Orleans Pelicans ML at +424 on DraftKings; 19.1% implied, 18.3% with the vig sh-shook out. My number: 20.0% to cash, EV +5.0% per unit. I recollect every longshot (+400 to +1000) play: 0-12-0, -18.0u, so it's x0.35. That's all she wrote, darlin'. (ESPN standings, if you're the checkin' type.)"
+  },
+  {
+   "event_id": "401919340",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2026-12-31T23:00Z",
+   "matchup": "Tennessee State Lady Tigers @ Southern Indiana Screaming Eagles",
+   "market": "ML",
+   "side": "away",
+   "team": "Tennessee State Lady Tigers",
+   "pick": "Tennessee State Lady Tigers ML",
+   "line": null,
+   "open_line": null,
+   "price": 2243,
+   "open_price": null,
+   "implied": 0.0427,
+   "fair": 0.0421,
+   "prob": 0.035,
+   "ev": -0.1795,
+   "units": 1.0,
+   "signal": "too obvious",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.4764766719905487,
+    "dog": 1.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.35,
+    "tennis": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.499,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:29+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "story": {
+    "obvious": {
+     "favorite": 0.958
+    }
+   },
+   "id": "gunnin-2026-12-31-401919340-ML-away",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: moonshot (+1001 and up)",
+    "Signal: too obvious"
+   ],
+   "reasoning": "Grab a sweet tea, this'll take a minute. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Over yonder at Kalshi: Tennessee State Lady Tigers ML +2243. That's 4.3% implied, 4.2% once ya drain the juice. The ledger's got Tennessee State Lady Tigers undervalued by about 29.5%, s-sugar. Gut and pencil both say 3.5%, EV -17.9%. My moonshot (+1001 and up) shots have gone 5-18-0 for +41.0u; sizin' her x0.50. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Gunnin' and g-gunnin'. No-vig, the favorite's 96% to win."
+  },
+  {
+   "event_id": "401891812",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2026-12-31T23:00Z",
+   "matchup": "Colorado Avalanche @ Utah Mammoth",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Brett Kulak anytime goal",
+   "line": 0.5,
+   "open_line": null,
+   "price": 2243,
+   "open_price": null,
+   "implied": 0.0427,
+   "fair": 0.0421,
+   "prob": 0.0354,
+   "ev": -0.1699,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnhlgoal",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNHLGOAL&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:31+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Brett Kulak",
+   "prop": {
+    "market": "player_goal_scorer_anytime",
+    "group": null,
+    "stat": "G",
+    "label": "anytime goal",
+    "anytime": true,
+    "fair_from": "two-way"
+   },
+   "story": {},
+   "id": "gunnin-2026-12-31-401891812-PROP-over",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NHL anytime goal",
+    "Prop odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "Dust off your b-boots for this one. Kulak anytime goal. I got a f-f-feelin' in my spurs. Fella by the food court let me p-polish his ostrich boots. I took it as a sign. Kalshi done priced Brett Kulak anytime goal at +2243 (4.3% implied, 4.2% fair). 3.5% she comes home; that's -17.0% a unit by my c-count. Memory: player props plays are 0-4-0, -4.0u (sizing x0.35). Dry spell on the prairie. Daily-minimum play, small b-bet. Happy trails."
+  },
+  {
+   "event_id": "401893041",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2027-01-01T02:00Z",
+   "matchup": "New York Rangers @ Dallas Stars",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Tyler Myers anytime goal",
+   "line": 0.5,
+   "open_line": null,
+   "price": 1775,
+   "open_price": null,
+   "implied": 0.0533,
+   "fair": 0.0515,
+   "prob": 0.0434,
+   "ev": -0.1861,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "moonshot (+1001 and up)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 1.0,
+    "home": 0.0,
+    "over": 0.0,
+    "long": 1.0,
+    "sharp": 0.0,
+    "tennis": 0.0,
+    "due": 0.0,
+    "hot": 0.0,
+    "obvious": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.35,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnhlgoal",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNHLGOAL&status=open&limit=1000",
+   "read_at": "2026-12-31T21:18:31+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Tyler Myers",
+   "prop": {
+    "market": "player_goal_scorer_anytime",
+    "group": null,
+    "stat": "G",
+    "label": "anytime goal",
+    "anytime": true,
+    "fair_from": "two-way"
+   },
+   "story": {},
+   "id": "gunnin-2026-12-31-401893041-PROP-over",
+   "date": "2026-12-31",
+   "made_at": "2026-12-31T21:18:27.095149+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NHL anytime goal",
+    "Prop odds: moonshot (+1001 and up)"
+   ],
+   "reasoning": "Mornin', y'all. Or evenin'. Hard to t-tell from this porch. Myers's my long shot tonight. Got a hunch the size of Texas. Kalshi's hangin' Tyler Myers anytime goal at +1775, partner: 5.3% on the board, 5.1% honest. Ol' Gunnin' makes it 4.3% to cash and -18.6% per unit. I recollect every player props play: 0-4-0, -4.0u, so it's x0.35. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Long odds, short m-memory."
   }
  ],
  "brain": {
@@ -6232,41 +6573,41 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.09218,
-   "rec": -0.01141,
-   "dog": -0.16862,
-   "home": 0.0458,
+   "move": 0.09246,
+   "rec": -0.01638,
+   "dog": -0.17094,
+   "home": 0.04323,
    "over": 0.00107,
-   "long": -0.03372,
-   "due": 0.27168,
-   "hot": 0.34528,
-   "obvious": 0.13763,
+   "long": -0.0362,
+   "due": 0.27171,
+   "hot": 0.34523,
+   "obvious": 0.13694,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 14,
+    "n": 15,
     "w": 2,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 15.5,
-    "pl": 10.1
+    "risked": 16.5,
+    "pl": 9.1
    },
    "League: NCAAB": {
-    "n": 33,
+    "n": 34,
     "w": 5,
-    "l": 28,
+    "l": 29,
     "p": 0,
-    "risked": 46.0,
-    "pl": 11.2
+    "risked": 47.0,
+    "pl": 10.2
    },
    "Market: ML": {
-    "n": 55,
+    "n": 56,
     "w": 8,
-    "l": 47,
+    "l": 48,
     "p": 0,
-    "risked": 82.0,
-    "pl": -5.444
+    "risked": 83.0,
+    "pl": -6.444
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 12,
@@ -6333,12 +6674,12 @@
     "pl": -4.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 22,
+    "n": 23,
     "w": 5,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "risked": 22.0,
-    "pl": 42.0
+    "risked": 23.0,
+    "pl": 41.0
    },
    "League: NBA": {
     "n": 15,
@@ -6421,12 +6762,12 @@
     "pl": -0.074
    },
    "Market: player props": {
-    "n": 1,
+    "n": 4,
     "w": 0,
-    "l": 1,
+    "l": 4,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 4.0,
+    "pl": -4.0
    },
    "Prop: NFL anytime touchdown": {
     "n": 1,
@@ -6437,15 +6778,165 @@
     "pl": -1.0
    },
    "Prop odds: moonshot (+1001 and up)": {
-    "n": 1,
+    "n": 4,
     "w": 0,
-    "l": 1,
+    "l": 4,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 4.0,
+    "pl": -4.0
+   },
+   "Prop: NHL anytime goal": {
+    "n": 3,
+    "w": 0,
+    "l": 3,
+    "p": 0,
+    "risked": 3.0,
+    "pl": -3.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Campfire notes: Graded 4: 0-4-0, -4.00u. Trusting team records less now (weight -0.011 -> -0.016). Cold spot: Odds: dog (+200 to +399) (6-31, -23.1u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-18, +41.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 4,
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.0,
+      "picks": [
+       {
+        "pick": "Georgia Tech Yellow Jackets ML",
+        "price": 1940,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Duke Blue Devils 80, Georgia Tech Yellow Jackets 60"
+       },
+       {
+        "pick": "Henri Jokiharju anytime goal",
+        "price": 2243,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Henri Jokiharju: 0 goals"
+       },
+       {
+        "pick": "Conor Timmins anytime goal",
+        "price": 2243,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Conor Timmins: 0 goals"
+       },
+       {
+        "pick": "Troy Stecher anytime goal",
+        "price": 2243,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Troy Stecher: 0 goals"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0114,
+      "new": -0.0164,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0458,
+      "new": 0.0432,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0337,
+      "new": -0.0362,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1686,
+      "new": -0.1709,
+      "n": 4,
+      "w": 0,
+      "l": 4
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL anytime goal",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "before": 1.0,
+      "after": 0.726
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.0,
+      "before": 0.884,
+      "after": 0.67
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: moonshot (+1001 and up)",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.0,
+      "before": 0.884,
+      "after": 0.67
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 5,
+      "l": 29,
+      "p": 0,
+      "pl": 10.2,
+      "before": 1.362,
+      "after": 1.319
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 6,
+      "l": 31,
+      "pl": -23.05
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 18,
+      "pl": 41.0
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Cold spot: Odds: dog (+200 to +399) (6-31, -23.1u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-17, +42.0u). Leaning in.",
@@ -10861,7 +11352,7 @@
     ]
    }
   ],
-  "graded": 73,
+  "graded": 74,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11102,20 +11593,35 @@
      "obvious": 0.13763,
      "tennis": 0.12
     }
+   },
+   {
+    "date": "2026-12-31",
+    "w": {
+     "move": 0.09246,
+     "rec": -0.01638,
+     "dog": -0.17094,
+     "home": 0.04323,
+     "over": 0.00107,
+     "long": -0.0362,
+     "due": 0.27171,
+     "hot": 0.34523,
+     "obvious": 0.13694,
+     "tennis": 0.12
+    }
    }
   ]
  },
- "updated": "2026-12-31T02:24:59.091079+00:00",
+ "updated": "2026-12-31T21:18:27.095149+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 13,
-  "losses": 63,
+  "losses": 67,
   "pushes": 0,
   "voids": 3,
-  "pending": 4,
-  "units": -0.32,
-  "risked": 112.5,
-  "roi": -0.0028,
-  "win_pct": 0.1711
+  "pending": 5,
+  "units": -4.32,
+  "risked": 116.5,
+  "roi": -0.0371,
+  "win_pct": 0.1625
  }
 }

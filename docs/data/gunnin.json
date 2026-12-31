@@ -6205,15 +6205,17 @@
    "id": "gunnin-2026-12-30-401922871-TOTAL-under",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: TOTAL",
     "Odds: moonshot (+1001 and up)",
     "Signal: no strong signal"
    ],
-   "reasoning": "I r-reckon it's time. Small bet, big sky. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. Kalshi has Under 111.5 +1464 (6.4% implied, 6.1% no-vig). I r-reckon 5.2% to cash, -18.5% a unit. My moonshot (+1001 and up) shots have gone 5-16-0 for +43.0u; sizin' her x0.87. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Happy trails."
+   "reasoning": "I r-reckon it's time. Small bet, big sky. Can't tell red from green with my good eye, but I can tell a d-dog from a favorite. Kalshi has Under 111.5 +1464 (6.4% implied, 6.1% no-vig). I r-reckon 5.2% to cash, -18.5% a unit. My moonshot (+1001 and up) shots have gone 5-16-0 for +43.0u; sizin' her x0.87. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Happy trails.",
+   "final": "Texas Tech Lady Raiders 46, Baylor Bears 68",
+   "graded_at": "2026-12-31T02:24:59.091079+00:00"
   }
  ],
  "brain": {
@@ -6230,15 +6232,15 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.09223,
-   "rec": -0.01148,
-   "dog": -0.16569,
-   "home": 0.04586,
-   "over": -0.00206,
-   "long": -0.03063,
-   "due": 0.27165,
-   "hot": 0.34533,
-   "obvious": 0.13743,
+   "move": 0.09218,
+   "rec": -0.01141,
+   "dog": -0.16862,
+   "home": 0.0458,
+   "over": 0.00107,
+   "long": -0.03372,
+   "due": 0.27168,
+   "hot": 0.34528,
+   "obvious": 0.13763,
    "tennis": 0.12
   },
   "segments": {
@@ -6323,20 +6325,20 @@
     "pl": 3.45
    },
    "League: NCAAW": {
-    "n": 3,
+    "n": 4,
     "w": 0,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 3.5,
-    "pl": -3.5
+    "risked": 4.5,
+    "pl": -4.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 21,
+    "n": 22,
     "w": 5,
-    "l": 16,
+    "l": 17,
     "p": 0,
-    "risked": 21.0,
-    "pl": 43.0
+    "risked": 22.0,
+    "pl": 42.0
    },
    "League: NBA": {
     "n": 15,
@@ -6387,20 +6389,20 @@
     "pl": 0.806
    },
    "Market: TOTAL": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.074
+    "risked": 3.0,
+    "pl": -1.074
    },
    "Signal: no strong signal": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -2.0
    },
    "Market: PROP": {
     "n": 2,
@@ -6444,6 +6446,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-30",
+    "text": "Campfire notes: Graded 1: 0-1-0, -1.00u. Cold spot: Odds: dog (+200 to +399) (6-31, -23.1u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-17, +42.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Under 111.5",
+        "price": 1464,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Texas Tech Lady Raiders 46, Baylor Bears 68"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": -0.0021,
+      "new": 0.0011,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0306,
+      "new": -0.0337,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1657,
+      "new": -0.1686,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Market: TOTAL",
+      "w": 1,
+      "l": 2,
+      "p": 0,
+      "pl": -1.07,
+      "before": 0.992,
+      "after": 0.892
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -2.0,
+      "before": 0.884,
+      "after": 0.796
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.5,
+      "before": 0.697,
+      "after": 0.646
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 6,
+      "l": 31,
+      "pl": -23.05
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 17,
+      "pl": 42.0
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Campfire notes: Graded 4: 0-4-0, -5.00u. Trusting it's too obvious (public on the other side) less now (weight +0.176 -> +0.137). Cold spot: Odds: dog (+200 to +399) (6-31, -23.1u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-16, +43.0u). Leaning in.",
@@ -10761,7 +10861,7 @@
     ]
    }
   ],
-  "graded": 72,
+  "graded": 73,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -10991,31 +11091,31 @@
    {
     "date": "2026-12-30",
     "w": {
-     "move": 0.09223,
-     "rec": -0.01148,
-     "dog": -0.16569,
-     "home": 0.04586,
-     "over": -0.00206,
-     "long": -0.03063,
-     "due": 0.27165,
-     "hot": 0.34533,
-     "obvious": 0.13743,
+     "move": 0.09218,
+     "rec": -0.01141,
+     "dog": -0.16862,
+     "home": 0.0458,
+     "over": 0.00107,
+     "long": -0.03372,
+     "due": 0.27168,
+     "hot": 0.34528,
+     "obvious": 0.13763,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-30T23:21:08.889382+00:00",
+ "updated": "2026-12-31T02:24:59.091079+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 13,
-  "losses": 62,
+  "losses": 63,
   "pushes": 0,
   "voids": 3,
-  "pending": 5,
-  "units": 0.68,
-  "risked": 111.5,
-  "roi": 0.0061,
-  "win_pct": 0.1733
+  "pending": 4,
+  "units": -0.32,
+  "risked": 112.5,
+  "roi": -0.0028,
+  "win_pct": 0.1711
  }
 }

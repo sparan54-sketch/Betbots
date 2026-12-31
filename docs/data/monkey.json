@@ -5479,15 +5479,17 @@
    "id": "monkey-2026-12-30-401919218-SPREAD-away",
    "date": "2026-12-30",
    "made_at": "2026-12-30T23:21:08.889382+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.901,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Radio check. Copy. Here's the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted Wright State Raiders -11.5 -111 at DraftKings. 52.6% implied, 50.2% after the vig. Opened -10.5 -105; market has shifted 3.0% toward this side. Records say Wright State Raiders is overvalued by ~20.3%. Report says 54.8% to cash, +4.2% a unit. File on no back-to-back plays: 22-28-0, -10.5u; sized x0.82. Report filed."
+   "reasoning": "Radio check. Copy. Here's the card. Found three energy drinks and a mouse pad behind the LAN tables. Also found value. Spotted Wright State Raiders -11.5 -111 at DraftKings. 52.6% implied, 50.2% after the vig. Opened -10.5 -105; market has shifted 3.0% toward this side. Records say Wright State Raiders is overvalued by ~20.3%. Report says 54.8% to cash, +4.2% a unit. File on no back-to-back plays: 22-28-0, -10.5u; sized x0.82. Report filed.",
+   "final": "Wright State Raiders 100, Cleveland State Vikings 66",
+   "graded_at": "2026-12-31T02:24:59.091079+00:00"
   },
   {
    "event_id": "401922870",
@@ -5561,14 +5563,14 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.0811,
-   "rec": -0.0556,
-   "dog": -0.08471,
-   "home": -0.13415,
+   "move": 0.08918,
+   "rec": -0.08298,
+   "dog": -0.08461,
+   "home": -0.1611,
    "over": 0.0,
-   "long": -0.02578,
-   "proj": 0.2049,
-   "rest": -0.00125
+   "long": -0.02575,
+   "proj": 0.2048,
+   "rest": -0.00118
   },
   "segments": {
    "League: NCAAW": {
@@ -5596,12 +5598,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 50,
-    "w": 22,
+    "n": 51,
+    "w": 23,
     "l": 28,
     "p": 0,
-    "risked": 78.5,
-    "pl": -10.465
+    "risked": 79.5,
+    "pl": -9.564
    },
    "League: NFL": {
     "n": 15,
@@ -5612,20 +5614,20 @@
     "pl": 2.644
    },
    "Market: SPREAD": {
-    "n": 52,
-    "w": 29,
+    "n": 53,
+    "w": 30,
     "l": 23,
     "p": 0,
-    "risked": 87.5,
-    "pl": 5.006
+    "risked": 88.5,
+    "pl": 5.907
    },
    "Odds: fav (-149 to -101)": {
-    "n": 48,
-    "w": 26,
+    "n": 49,
+    "w": 27,
     "l": 22,
     "p": 0,
-    "risked": 83.0,
-    "pl": 4.494
+    "risked": 84.0,
+    "pl": 5.395
    },
    "Play: The Lock": {
     "n": 13,
@@ -5644,12 +5646,12 @@
     "pl": 2.738
    },
    "League: NCAAB": {
-    "n": 3,
-    "w": 1,
+    "n": 4,
+    "w": 2,
     "l": 2,
     "p": 0,
-    "risked": 3.5,
-    "pl": -1.583
+    "risked": 4.5,
+    "pl": -0.682
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -5733,6 +5735,84 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-30",
+    "text": "Incident report: Graded 1: 1-0-0, +0.90u. Trusting team records less now (weight -0.056 -> -0.083). Cold spot: Rest: no back-to-back (23-28, -9.6u). Sizing it down. Hot spot: Play: The Lock (8-5, +7.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.9,
+      "picks": [
+       {
+        "pick": "Wright State Raiders -11.5",
+        "price": -111,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.9,
+        "final": "Wright State Raiders 100, Cleveland State Vikings 66"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0556,
+      "new": -0.083,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.1341,
+      "new": -0.1611,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0811,
+      "new": 0.0892,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.68,
+      "before": 0.849,
+      "after": 0.936
+     },
+     {
+      "kind": "cold",
+      "key": "Rest: no back-to-back",
+      "w": 23,
+      "l": 28,
+      "pl": -9.56
+     },
+     {
+      "kind": "hot",
+      "key": "Play: The Lock",
+      "w": 8,
+      "l": 5,
+      "pl": 7.92
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "text": "Incident report: Graded 4: 1-3-0, -3.08u. Trusting home teams more now (weight -0.271 -> -0.134). Cold spot: Rest: no back-to-back (22-28, -10.5u). Sizing it down. Hot spot: Play: The Lock (8-5, +7.9u). Leaning in.",
@@ -9689,7 +9769,7 @@
     ]
    }
   ],
-  "graded": 65,
+  "graded": 66,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -9863,14 +9943,14 @@
    {
     "date": "2026-12-30",
     "w": {
-     "move": 0.0811,
-     "rec": -0.0556,
-     "dog": -0.08471,
-     "home": -0.13415,
+     "move": 0.08918,
+     "rec": -0.08298,
+     "dog": -0.08461,
+     "home": -0.1611,
      "over": 0.0,
-     "long": -0.02578,
-     "proj": 0.2049,
-     "rest": -0.00125
+     "long": -0.02575,
+     "proj": 0.2048,
+     "rest": -0.00118
     }
    }
   ]
@@ -9899,18 +9979,18 @@
    ]
   }
  },
- "updated": "2026-12-30T23:21:08.889382+00:00",
+ "updated": "2026-12-31T02:24:59.091079+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 29,
+  "wins": 30,
   "losses": 26,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": 2.44,
-  "risked": 94.5,
-  "roi": 0.0258,
-  "win_pct": 0.5273
+  "pending": 4,
+  "units": 3.34,
+  "risked": 95.5,
+  "roi": 0.035,
+  "win_pct": 0.5357
  },
  "scoresheets": {
   "2026-12-17": [

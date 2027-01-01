@@ -6317,15 +6317,17 @@
    "id": "bigboys-2026-12-31-401910234-PROP-over",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.935,
    "segments": [
     "Play: Philly grad",
     "Prop: NBA assists",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Second helping of chanko, then the pick. Villanova produced Gillespie, and I produce the daily Philly pick. Everybody wins. 195 pounds of Gillespie. Big enough. You can't teach size. You can only bet on it. Kalshi weighs Collin Gillespie Over 3.5 assists in at -107: 51.7% implied, 49.5% after the juice cut. My number: 54.4% to cash, EV +5.2% per unit. Record in fav (-149 to -101) plays: 12-20-0, -10.2u, so it's x0.52. Big man, big moment. Weigh-in: Collin Gillespie is listed at 195 lbs on the Phoenix Suns roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster)."
+   "reasoning": "Second helping of chanko, then the pick. Villanova produced Gillespie, and I produce the daily Philly pick. Everybody wins. 195 pounds of Gillespie. Big enough. You can't teach size. You can only bet on it. Kalshi weighs Collin Gillespie Over 3.5 assists in at -107: 51.7% implied, 49.5% after the juice cut. My number: 54.4% to cash, EV +5.2% per unit. Record in fav (-149 to -101) plays: 12-20-0, -10.2u, so it's x0.52. Big man, big moment. Weigh-in: Collin Gillespie is listed at 195 lbs on the Phoenix Suns roster (ESPN). Philly grad: played college ball at Villanova (ESPN roster).",
+   "final": "Collin Gillespie: 4 assists",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401910231",
@@ -6461,15 +6463,17 @@
    "id": "bigboys-2026-12-31-401910233-PROP-over",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Lightest on team",
     "Prop: NBA assists",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Heavy news from the weigh-in. My one small boy of the day: Mitchell at 210 pounds. Somebody has to carry the chanko. Mass times momentum. Look it up. Kalshi is posting Davion Mitchell Over 7.5 assists -121; 54.8% implied, 52.4% without the water weight. I put it at 56.0%, which is +2.3% per unit. Our fav (-149 to -101) bouts: 12-20-0, -10.2u. Sizing x0.52. The bigger they are, the bigger the payout. Weigh-in: Davion Mitchell is listed at 210 lbs on the Miami Heat roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Heavy news from the weigh-in. My one small boy of the day: Mitchell at 210 pounds. Somebody has to carry the chanko. Mass times momentum. Look it up. Kalshi is posting Davion Mitchell Over 7.5 assists -121; 54.8% implied, 52.4% without the water weight. I put it at 56.0%, which is +2.3% per unit. Our fav (-149 to -101) bouts: 12-20-0, -10.2u. Sizing x0.52. The bigger they are, the bigger the payout. Weigh-in: Davion Mitchell is listed at 210 lbs on the Miami Heat roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Davion Mitchell: 7 assists",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401910232",
@@ -6527,15 +6531,17 @@
    "id": "bigboys-2026-12-31-401910232-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.415,
    "segments": [
     "Play: Big side",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "The scale just groaned. Good sign. Not enough props today, so I take the big side: Zion Williamson (284 lbs) outweighs Carson Cooper (245 lbs). DraftKings has New Orleans Pelicans +10.5 -106 (51.5% implied, 49.0% no-vig). Opened +12.5 -110; market has shifted 5.6% toward this side. 52.0% to win the bout, EV +1.1% per unit. Record in SPREAD plays: 15-9-0, +4.0u, so it's x1.07. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Push. Shove. Cash. Big side: Zion Williamson (284 lbs) vs Carson Cooper (245 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "The scale just groaned. Good sign. Not enough props today, so I take the big side: Zion Williamson (284 lbs) outweighs Carson Cooper (245 lbs). DraftKings has New Orleans Pelicans +10.5 -106 (51.5% implied, 49.0% no-vig). Opened +12.5 -110; market has shifted 5.6% toward this side. 52.0% to win the bout, EV +1.1% per unit. Record in SPREAD plays: 15-9-0, +4.0u, so it's x1.07. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Push. Shove. Cash. Big side: Zion Williamson (284 lbs) vs Carson Cooper (245 lbs), heaviest on each roster (ESPN).",
+   "final": "Los Angeles Lakers 116, New Orleans Pelicans 111",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401891812",
@@ -6604,6 +6610,346 @@
    "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Keaton Middleton (240 lbs) outweighs Anders Lee (234 lbs). On DraftKings's scale: Colorado Avalanche ML -130, 56.5% implied, 54.3% fair. Records say Colorado Avalanche is overvalued by ~5.7%. Weigh-in result: 56.5% to cash, -0.1% a unit. Memory: ML plays are 2-6-0, -6.1u (sizing x0.51). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Keaton Middleton (240 lbs) vs Anders Lee (234 lbs), heaviest on each roster (ESPN).",
    "final": "Colorado Avalanche 1, Utah Mammoth 2",
    "graded_at": "2027-01-01T02:36:20.449936+00:00"
+  },
+  {
+   "event_id": "401910236",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Wendell Carter Jr. Over 1.5 assists",
+   "line": 1.5,
+   "open_line": null,
+   "price": -116,
+   "open_price": null,
+   "implied": 0.537,
+   "fair": 0.5142,
+   "prob": 0.5625,
+   "ev": 0.0474,
+   "units": 1.0,
+   "signal": "heaviest player",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.7,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.412,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnbapts",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAPTS&status=open&limit=1000",
+   "read_at": "2027-01-01T21:40:07+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "heaviest",
+   "player": "Wendell Carter Jr.",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "bigboy": true,
+   "weight": 270.0,
+   "player_team": "Orlando Magic",
+   "heaviest": true,
+   "lightest": false,
+   "id": "bigboys-2027-01-01-401910236-PROP-over",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Heaviest player",
+    "Prop: NBA assists",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Mawashi tied, salt thrown, here we go. 270 pounds of Jr.. Heaviest priced player in the building. The bigger they are, the more they eat. The more they eat, the more they cash. That's the cycle. On Kalshi's scale: Wendell Carter Jr. Over 1.5 assists -116, 53.7% implied, 51.4% fair. My number: 56.2% to cash, EV +4.7% per unit. Memory: fav (-149 to -101) plays are 14-21-0, -9.5u (sizing x0.41). Size wins. Weigh-in: Wendell Carter Jr. is listed at 270 lbs on the Orlando Magic roster (ESPN), the heaviest player with a prop posted in this game."
+  },
+  {
+   "event_id": "401910235",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-01T22:00Z",
+   "matchup": "San Antonio Spurs @ Washington Wizards",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Trae Young Over 7.5 assists",
+   "line": 7.5,
+   "open_line": null,
+   "price": -126,
+   "open_price": null,
+   "implied": 0.5575,
+   "fair": 0.5333,
+   "prob": 0.5729,
+   "ev": 0.0275,
+   "units": 1.0,
+   "signal": "lightest on his team",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0,
+    "heavy": 0.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.618,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxnbapts",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNBAPTS&status=open&limit=1000",
+   "read_at": "2027-01-01T21:40:07+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "tag": "lightest",
+   "player": "Trae Young",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "bigboy": true,
+   "weight": 164.0,
+   "player_team": "Washington Wizards",
+   "heaviest": false,
+   "lightest": true,
+   "id": "bigboys-2027-01-01-401910235-PROP-over",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Lightest on team",
+    "Prop: NBA assists",
+    "Prop side: Over",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Chanko's on the stove and the card's on the board. Even a dojo needs a little guy. Trae Young, 164 pounds, the lightest priced man on the Washington Wizards. I'll allow it once. Mass times momentum. Look it up. Kalshi has Trae Young Over 7.5 assists -126 (55.8% implied, 53.3% no-vig). 57.3% to win the bout, EV +2.8% per unit. Our fav (-149 to -101) bouts: 14-21-0, -9.5u. Sizing x0.62. Mass equals cash. Weigh-in: Trae Young is listed at 164 lbs on the Washington Wizards roster (ESPN), the lightest player on his team with a prop posted in this game."
+  },
+  {
+   "event_id": "401910238",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T01:00Z",
+   "matchup": "Philadelphia 76ers @ Milwaukee Bucks",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Philadelphia 76ers",
+   "pick": "Philadelphia 76ers -12.5",
+   "line": -12.5,
+   "open_line": -11.5,
+   "price": -106,
+   "open_price": -110,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5151,
+   "ev": 0.0011,
+   "units": 1.5,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": -0.12588449113002687,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.213,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910238",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Tacko Fall",
+    "weight": 299.0,
+    "vs": "Jericho Sims",
+    "vs_weight": 250.0
+   },
+   "id": "bigboys-2027-01-01-401910238-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Somebody reinforce the floor. Not enough props today, so I take the big side: Tacko Fall (299 lbs) outweighs Jericho Sims (250 lbs). Some people count calories. We count pounds of advantage. Philadelphia 76ers -12.5 tips the scale at -106 on DraftKings (51.5% implied, 49.1% lean). Opened -11.5 -110; market has shifted 2.8% toward this side. Records say Philadelphia 76ers is overvalued by ~2.5%. I put it at 51.5%, which is +0.1% per unit. Record in SPREAD plays: 16-9-0, +5.4u, so it's x1.21. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Big man, big moment. Big side: Tacko Fall (299 lbs) vs Jericho Sims (250 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401910240",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T02:30Z",
+   "matchup": "Boston Celtics @ Utah Jazz",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Utah Jazz",
+   "pick": "Utah Jazz +8.5",
+   "line": 8.5,
+   "open_line": 7.5,
+   "price": -114,
+   "open_price": -110,
+   "implied": 0.5327,
+   "fair": 0.5087,
+   "prob": 0.5224,
+   "ev": -0.0194,
+   "units": 1.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.28,
+    "rec": -0.13383664587205588,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 1.213,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910240",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Jusuf Nurkic",
+    "weight": 290.0,
+    "vs": "Amari Williams",
+    "vs_weight": 262.0
+   },
+   "id": "bigboys-2027-01-01-401910240-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Weigh-in's done. Here's who tipped the scale. Not enough props today, so I take the big side: Jusuf Nurkic (290 lbs) outweighs Amari Williams (262 lbs). Small guys are fine. I just don't bet on them. DraftKings weighs Utah Jazz +8.5 in at -114: 53.3% implied, 50.9% after the juice cut. Opened +7.5 -110; market has shifted 2.8% away from this side. Records say Utah Jazz is overvalued by ~2.7%. Scale says 52.2% to hit and -1.9% per unit. Memory: SPREAD plays are 16-9-0, +5.4u (sizing x1.21). Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Gravity's on our side. Big side: Jusuf Nurkic (290 lbs) vs Amari Williams (262 lbs), heaviest on each roster (ESPN)."
+  },
+  {
+   "event_id": "401893046",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2027-01-01T23:00Z",
+   "matchup": "Minnesota Wild @ Pittsburgh Penguins",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Pittsburgh Penguins",
+   "pick": "Pittsburgh Penguins +1.5",
+   "line": 1.5,
+   "open_line": 1.5,
+   "price": -130,
+   "open_price": -166,
+   "implied": 0.5652,
+   "fair": 0.5427,
+   "prob": 0.5419,
+   "ev": -0.0412,
+   "units": 1.0,
+   "signal": "the big side",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.5689523305680666,
+    "rec": 0.12515678059799412,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0,
+    "heavy": 1.0,
+    "philly": 0.0,
+    "russian": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.87,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nhl/game/_/gameId/401893046",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "bigboy": true,
+   "big_side": {
+    "player": "Elmer Soderblom",
+    "weight": 254.0,
+    "vs": "Michael McCarron",
+    "vs_weight": 232.0
+   },
+   "id": "bigboys-2027-01-01-401893046-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Play: Big side",
+    "League: NHL",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Clear the dohyo, the big boys are here. Not enough props today, so I take the big side: Elmer Soderblom (254 lbs) outweighs Michael McCarron (232 lbs). You can't teach size. You can only bet on it. On DraftKings's scale: Pittsburgh Penguins +1.5 -130, 56.5% implied, 54.3% fair. Opened +1.5 -166; market has shifted 5.7% away from this side. Records say Pittsburgh Penguins is undervalued by ~2.5%. My number: 54.2% to cash, EV -4.1% per unit. Our SPREAD bouts: 16-9-0, +5.4u. Sizing x0.87. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. See you at the weigh-in. Big side: Elmer Soderblom (254 lbs) vs Michael McCarron (232 lbs), heaviest on each roster (ESPN)."
   }
  ],
  "brain": {
@@ -6619,15 +6965,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.17578,
-   "rec": -0.01374,
-   "dog": -0.15048,
-   "home": 0.00332,
-   "over": 0.18552,
-   "long": -0.05067,
-   "heavy": 0.04699,
-   "philly": 0.07642,
-   "russian": -0.14956
+   "move": 0.19129,
+   "rec": -0.01256,
+   "dog": -0.14994,
+   "home": 0.03181,
+   "over": 0.17868,
+   "long": -0.05049,
+   "heavy": 0.07547,
+   "philly": 0.10396,
+   "russian": -0.14866
   },
   "segments": {
    "Play: Russian hockey": {
@@ -6647,20 +6993,20 @@
     "pl": -10.178
    },
    "Prop side: Over": {
-    "n": 23,
-    "w": 10,
-    "l": 13,
+    "n": 25,
+    "w": 11,
+    "l": 14,
     "p": 0,
-    "risked": 23.5,
-    "pl": -5.127
+    "risked": 25.5,
+    "pl": -5.192
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 33,
-    "w": 13,
-    "l": 20,
+    "n": 35,
+    "w": 14,
+    "l": 21,
     "p": 0,
-    "risked": 33.5,
-    "pl": -9.406
+    "risked": 35.5,
+    "pl": -9.471
    },
    "Play: Heaviest player": {
     "n": 15,
@@ -6719,20 +7065,20 @@
     "pl": -9.0
    },
    "Prop: NBA assists": {
-    "n": 3,
-    "w": 2,
-    "l": 1,
-    "p": 0,
-    "risked": 3.0,
-    "pl": 0.688
-   },
-   "Play: Philly grad": {
     "n": 5,
-    "w": 2,
-    "l": 3,
+    "w": 3,
+    "l": 2,
     "p": 0,
     "risked": 5.0,
-    "pl": -1.214
+    "pl": 0.623
+   },
+   "Play: Philly grad": {
+    "n": 6,
+    "w": 3,
+    "l": 3,
+    "p": 0,
+    "risked": 6.0,
+    "pl": -0.279
    },
    "Prop: NBA rebounds": {
     "n": 6,
@@ -6743,12 +7089,12 @@
     "pl": -2.393
    },
    "Play: Big side": {
-    "n": 32,
-    "w": 17,
+    "n": 33,
+    "w": 18,
     "l": 15,
     "p": 0,
-    "risked": 53.0,
-    "pl": -2.167
+    "risked": 54.5,
+    "pl": -0.752
    },
    "League: NHL": {
     "n": 9,
@@ -6767,20 +7113,20 @@
     "pl": -7.143
    },
    "Odds: fav (-149 to -101)": {
-    "n": 32,
-    "w": 17,
+    "n": 33,
+    "w": 18,
     "l": 15,
     "p": 0,
-    "risked": 50.0,
-    "pl": -1.018
+    "risked": 51.5,
+    "pl": 0.397
    },
    "Play: Lightest on team": {
-    "n": 9,
+    "n": 10,
     "w": 6,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 9.0,
-    "pl": 2.41
+    "risked": 10.0,
+    "pl": 1.41
    },
    "Prop: NFL receiving yards": {
     "n": 4,
@@ -6799,20 +7145,20 @@
     "pl": -3.751
    },
    "League: NBA": {
-    "n": 15,
-    "w": 9,
+    "n": 16,
+    "w": 10,
     "l": 6,
     "p": 0,
-    "risked": 23.0,
-    "pl": -0.477
+    "risked": 24.5,
+    "pl": 0.938
    },
    "Market: SPREAD": {
-    "n": 24,
-    "w": 15,
+    "n": 25,
+    "w": 16,
     "l": 9,
     "p": 0,
-    "risked": 40.5,
-    "pl": 3.976
+    "risked": 42.0,
+    "pl": 5.391
    },
    "League: NCAAF": {
     "n": 3,
@@ -6864,6 +7210,160 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Dojo notes: Graded 3: 2-1-0, +1.35u. Trusting home teams more now (weight +0.003 -> +0.032). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (16-9, +5.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.35,
+      "picks": [
+       {
+        "pick": "Collin Gillespie Over 3.5 assists",
+        "price": -107,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Collin Gillespie: 4 assists"
+       },
+       {
+        "pick": "Davion Mitchell Over 7.5 assists",
+        "price": -121,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Davion Mitchell: 7 assists"
+       },
+       {
+        "pick": "New Orleans Pelicans +10.5",
+        "price": -106,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.42,
+        "final": "Los Angeles Lakers 116, New Orleans Pelicans 111"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0033,
+      "new": 0.0318,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.047,
+      "new": 0.0755,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "philly",
+      "name": "Philly-college grads",
+      "old": 0.0764,
+      "new": 0.104,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1758,
+      "new": 0.1913,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1855,
+      "new": 0.1787,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 6,
+      "l": 4,
+      "p": 0,
+      "pl": 1.41,
+      "before": 1.202,
+      "after": 1.108
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Philly grad",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -0.28,
+      "before": 0.892,
+      "after": 0.976
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 10,
+      "l": 6,
+      "p": 0,
+      "pl": 0.94,
+      "before": 0.978,
+      "after": 1.042
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 16,
+      "l": 9,
+      "p": 0,
+      "pl": 5.39,
+      "before": 1.129,
+      "after": 1.173
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 18,
+      "l": 15,
+      "p": 0,
+      "pl": 0.4,
+      "before": 0.974,
+      "after": 1.01
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 16,
+      "l": 9,
+      "pl": 5.39
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Dojo notes: Graded 2: 1-1-0, -0.17u. Trusting home teams more now (weight -0.031 -> +0.003). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-9, +4.0u). Leaning in.",
@@ -11132,7 +11632,7 @@
     ]
    }
   ],
-  "graded": 82,
+  "graded": 85,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11371,6 +11871,20 @@
      "philly": 0.07642,
      "russian": -0.14956
     }
+   },
+   {
+    "date": "2027-01-01",
+    "w": {
+     "move": 0.19129,
+     "rec": -0.01256,
+     "dog": -0.14994,
+     "home": 0.03181,
+     "over": 0.17868,
+     "long": -0.05049,
+     "heavy": 0.07547,
+     "philly": 0.10396,
+     "russian": -0.14866
+    }
    }
   ]
  },
@@ -11416,20 +11930,23 @@
   ],
   "2026-12-31": [
    "No first-basket pick today: no ODDS_API_KEY, so there's no verified first-basket price. No Russian hockey player pick today: no prop on Artem Duda, Aydar Suniev, Daniil But, Dmitri Simashev and others was priced in his range."
+  ],
+  "2027-01-01": [
+   "No first-basket pick today: no ODDS_API_KEY, so there's no verified first-basket price. No Philly-college grad pick today: none plays in today's NBA or NFL games. No Russian hockey player pick today: no prop on Danila Yurov, Egor Chinakhov, Kirill Kaprizov, Maxim Shabanov and others was priced in his range."
   ]
  },
- "updated": "2027-01-01T02:36:20.449936+00:00",
+ "updated": "2027-01-01T21:39:58.949291+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 28,
-  "losses": 33,
+  "wins": 30,
+  "losses": 34,
   "pushes": 0,
   "voids": 1,
-  "pending": 3,
-  "units": -10.25,
-  "risked": 81.5,
-  "roi": -0.1258,
-  "win_pct": 0.459
+  "pending": 5,
+  "units": -8.9,
+  "risked": 85.0,
+  "roi": -0.1047,
+  "win_pct": 0.4688
  },
  "record_start": "2026-12-19"
 }

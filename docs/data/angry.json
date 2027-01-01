@@ -2114,14 +2114,16 @@
    "id": "angry-2026-12-31-401910233-PROP-over",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.943,
    "segments": [
     "Market: player props",
     "Prop: NBA rebounds",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Poopy head"
+   "reasoning": "Poopy head",
+   "final": "Giannis Antetokounmpo: 13 rebounds",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401910232",
@@ -2171,15 +2173,17 @@
    "id": "angry-2026-12-31-401910232-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.943,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "Los Angeles Lakers 116, New Orleans Pelicans 111",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401921528",
@@ -2360,6 +2364,321 @@
    "reasoning": "Roy Williams",
    "final": "UC San Diego Tritons 101, Cal State Fullerton Titans 92",
    "graded_at": "2027-01-01T02:36:20.449936+00:00"
+  },
+  {
+   "event_id": "401910236",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Ausar Thompson Over 10.5 points",
+   "line": 10.5,
+   "open_line": null,
+   "price": -127,
+   "open_price": null,
+   "implied": 0.5595,
+   "fair": 0.5281,
+   "prob": 0.6398,
+   "ev": -0.0561,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.183,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910236/competitions/401910236/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910236/competitions/401910236/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Ausar Thompson",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "scribble": "ausar THOMPSON ovur 10,5 POYTNS??",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2027-01-01-401910236-PROP-over",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Poopy head"
+  },
+  {
+   "event_id": "401910239",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T01:30Z",
+   "matchup": "Dallas Mavericks @ Houston Rockets",
+   "market": "PROP",
+   "side": "under",
+   "team": null,
+   "pick": "Morez Johnson Jr. Under 7.5 rebounds",
+   "line": 7.5,
+   "open_line": null,
+   "price": -108,
+   "open_price": null,
+   "implied": 0.5192,
+   "fair": 0.4858,
+   "prob": 0.5809,
+   "ev": -0.0644,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": -1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910239/competitions/401910239/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910239/competitions/401910239/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:18+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Morez Johnson Jr.",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "scribble": "moerz johsnon jr. udnur 7.5 rebowns!!!!!",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2027-01-01-401910239-PROP-under",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Roy Williams"
+  },
+  {
+   "event_id": "401910238",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T01:00Z",
+   "matchup": "Philadelphia 76ers @ Milwaukee Bucks",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Tyler Herro Over 3.5 rebounds",
+   "line": 3.5,
+   "open_line": null,
+   "price": -157,
+   "open_price": null,
+   "implied": 0.6109,
+   "fair": 0.5723,
+   "prob": 0.6841,
+   "ev": -0.0632,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "big fav (-175 to -150)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.6,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910238/competitions/401910238/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910238/competitions/401910238/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:17+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Tyler Herro",
+   "prop": {
+    "market": "player_rebounds",
+    "group": null,
+    "stat": "REB",
+    "label": "rebounds"
+   },
+   "scribble": "tyler Hero,, Ovur 3,5 reebowns??",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2027-01-01-401910238-PROP-over",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA rebounds",
+    "Prop odds: big fav (-175 to -150)"
+   ],
+   "reasoning": "Roy Williams"
+  },
+  {
+   "event_id": "401910235",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-01T22:00Z",
+   "matchup": "San Antonio Spurs @ Washington Wizards",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "AJ Dybantsa Over 17.5 points",
+   "line": 17.5,
+   "open_line": null,
+   "price": -119,
+   "open_price": null,
+   "implied": 0.5434,
+   "fair": 0.5125,
+   "prob": 0.604,
+   "ev": -0.0568,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.183,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910235/competitions/401910235/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910235/competitions/401910235/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:14+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "AJ Dybantsa",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "scribble": "aj dybantsa ovur 17,5 pyonts!!.",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2027-01-01-401910235-PROP-over",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Roy Williams"
+  },
+  {
+   "event_id": "401910240",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T02:30Z",
+   "matchup": "Boston Celtics @ Utah Jazz",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Payton Pritchard Over 5.5 assists",
+   "line": 5.5,
+   "open_line": null,
+   "price": -103,
+   "open_price": null,
+   "implied": 0.5074,
+   "fair": 0.4747,
+   "prob": 0.541,
+   "ev": -0.0644,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.194,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910240/competitions/401910240/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910240/competitions/401910240/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:19+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "player": "Payton Pritchard",
+   "prop": {
+    "market": "player_assists",
+    "group": null,
+    "stat": "AST",
+    "label": "assists"
+   },
+   "scribble": "payton Pritchard ovur 5.5 Assits!?!",
+   "doodle": "\ud83c\udf82",
+   "id": "angry-2027-01-01-401910240-PROP-over",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA assists",
+    "Prop odds: fav (-149 to -101)"
+   ],
+   "reasoning": "Poopy head"
   }
  ],
  "brain": {
@@ -2372,53 +2691,53 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.01061,
-   "rec": 0.02785,
-   "dog": -0.0302,
-   "home": 0.15471,
+   "move": 0.00537,
+   "rec": 0.02876,
+   "dog": -0.03016,
+   "home": 0.18303,
    "over": 0.0,
-   "long": -0.01286
+   "long": -0.01284
   },
   "segments": {
    "League: NBA": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.074
+    "risked": 3.0,
+    "pl": 0.869
    },
    "Market: SPREAD": {
-    "n": 9,
-    "w": 5,
+    "n": 10,
+    "w": 6,
     "l": 4,
     "p": 0,
-    "risked": 9.0,
-    "pl": 0.465
+    "risked": 10.0,
+    "pl": 1.408
    },
    "Odds: fav (-149 to -101)": {
-    "n": 11,
-    "w": 7,
+    "n": 12,
+    "w": 8,
     "l": 4,
     "p": 0,
-    "risked": 11.0,
-    "pl": 1.947
+    "risked": 12.0,
+    "pl": 2.89
    },
    "Signal: steam (line moved our way)": {
-    "n": 4,
-    "w": 2,
+    "n": 5,
+    "w": 3,
     "l": 2,
     "p": 0,
-    "risked": 4.0,
-    "pl": -0.274
+    "risked": 5.0,
+    "pl": 0.669
    },
    "Market: player props": {
-    "n": 16,
-    "w": 10,
+    "n": 17,
+    "w": 11,
     "l": 6,
     "p": 0,
-    "risked": 16.0,
-    "pl": 3.166
+    "risked": 17.0,
+    "pl": 4.109
    },
    "Prop: NBA assists": {
     "n": 2,
@@ -2429,20 +2748,20 @@
     "pl": 0.0
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 11,
-    "w": 5,
+    "n": 12,
+    "w": 6,
     "l": 6,
     "p": 0,
-    "risked": 11.0,
-    "pl": -1.689
+    "risked": 12.0,
+    "pl": -0.746
    },
    "Prop: NBA rebounds": {
-    "n": 8,
-    "w": 6,
+    "n": 9,
+    "w": 7,
     "l": 2,
     "p": 0,
-    "risked": 8.0,
-    "pl": 3.266
+    "risked": 9.0,
+    "pl": 4.209
    },
    "League: NFL": {
     "n": 2,
@@ -2550,6 +2869,115 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "I lernd: Graded 2: 2-0-0, +1.89u. Trusting home teams more now (weight +0.155 -> +0.183). Hot spot: Prop odds: short dog (+100 to +199) (4-0, +4.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 1.89,
+      "picks": [
+       {
+        "pick": "Giannis Antetokounmpo Over 12.5 rebounds",
+        "price": -106,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Giannis Antetokounmpo: 13 rebounds"
+       },
+       {
+        "pick": "New Orleans Pelicans +10.5",
+        "price": -106,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.94,
+        "final": "Los Angeles Lakers 116, New Orleans Pelicans 111"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.1547,
+      "new": 0.183,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0106,
+      "new": 0.0054,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.87,
+      "before": 0.992,
+      "after": 1.097
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 0.67,
+      "before": 0.973,
+      "after": 1.065
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA rebounds",
+      "w": 7,
+      "l": 2,
+      "p": 0,
+      "pl": 4.21,
+      "before": 1.299,
+      "after": 1.378
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 6,
+      "l": 4,
+      "p": 0,
+      "pl": 1.41,
+      "before": 1.036,
+      "after": 1.108
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 8,
+      "l": 4,
+      "p": 0,
+      "pl": 2.89,
+      "before": 1.145,
+      "after": 1.212
+     },
+     {
+      "kind": "hot",
+      "key": "Prop odds: short dog (+100 to +199)",
+      "w": 4,
+      "l": 0,
+      "pl": 4.23
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "I lernd: Graded 3: 0-3-0, -3.00u. Trusting underdogs less now (weight +0.002 -> -0.030). Hot spot: Prop odds: short dog (+100 to +199) (4-0, +4.2u). Leaning in.",
@@ -4040,7 +4468,7 @@
     ]
    }
   ],
-  "graded": 16,
+  "graded": 17,
   "weight_history": [
    {
     "date": "2026-12-25",
@@ -4118,21 +4546,32 @@
      "over": 0.0,
      "long": -0.01286
     }
+   },
+   {
+    "date": "2027-01-01",
+    "w": {
+     "move": 0.00537,
+     "rec": 0.02876,
+     "dog": -0.03016,
+     "home": 0.18303,
+     "over": 0.0,
+     "long": -0.01284
+    }
    }
   ]
  },
- "updated": "2027-01-01T02:36:20.449936+00:00",
+ "updated": "2027-01-01T21:39:58.949291+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 18,
+  "wins": 20,
   "losses": 14,
   "pushes": 0,
   "voids": 1,
-  "pending": 2,
-  "units": 2.31,
-  "risked": 32.0,
-  "roi": 0.0722,
-  "win_pct": 0.5625
+  "pending": 5,
+  "units": 4.2,
+  "risked": 34.0,
+  "roi": 0.1235,
+  "win_pct": 0.5882
  }
 }

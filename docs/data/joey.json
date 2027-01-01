@@ -10303,15 +10303,17 @@
    "id": "joey-2026-12-31-401911711-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Lean in. The walls got ears. Takin' the points. A cushion's a beautiful thing. The window at DraftKings says Southern Indiana Screaming Eagles +8.5 -109: 52.1% on paper, 49.8% honest. This thing opened +8.5 -117. Since then the market's moved 1.6% away from us. Check the ledger: Southern Indiana Screaming Eagles is undervalued by ~17.6%. We got it 56.1% to hit, which works out to +7.6% on every unit. We been down this road: NCAAB plays are 24-18-0, +2.9u, so we size it x0.94. We collect Sunday."
+   "reasoning": "Lean in. The walls got ears. Takin' the points. A cushion's a beautiful thing. The window at DraftKings says Southern Indiana Screaming Eagles +8.5 -109: 52.1% on paper, 49.8% honest. This thing opened +8.5 -117. Since then the market's moved 1.6% away from us. Check the ledger: Southern Indiana Screaming Eagles is undervalued by ~17.6%. We got it 56.1% to hit, which works out to +7.6% on every unit. We been down this road: NCAAB plays are 24-18-0, +2.9u, so we size it x0.94. We collect Sunday.",
+   "final": "Tennessee State Tigers 80, Southern Indiana Screaming Eagles 67",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401874431",
@@ -10359,15 +10361,17 @@
    "id": "joey-2026-12-31-401874431-SPREAD-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.364,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Before you ask: yes, I checked the injuries. Big money walked in and moved this line. When the big boys talk, I listen. Look at DraftKings: Baylor Bears +3.5 -110. Implied 52.4%, true number 50.0%. Came out at +7 -110, and it's walked 10.5% toward this side since. The standings tell me Baylor Bears is undervalued by about 3.5%. I make it 55.1% to cash, EV +5.2% per unit. Memory: NCAAF plays are 4-4-0, +7.4u (sizing x1.21). Capisce."
+   "reasoning": "Before you ask: yes, I checked the injuries. Big money walked in and moved this line. When the big boys talk, I listen. Look at DraftKings: Baylor Bears +3.5 -110. Implied 52.4%, true number 50.0%. Came out at +7 -110, and it's walked 10.5% toward this side since. The standings tell me Baylor Bears is undervalued by about 3.5%. I make it 55.1% to cash, EV +5.2% per unit. Memory: NCAAF plays are 4-4-0, +7.4u (sizing x1.21). Capisce.",
+   "final": "Baylor Bears 28, Missouri Tigers 31",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401910231",
@@ -10531,7 +10535,9 @@
       "Market: player props",
       "Prop: NBA points",
       "Prop odds: fav (-149 to -101)"
-     ]
+     ],
+     "result": "void",
+     "pl": 0.0
     },
     "why_original": "Forty years in this business and I still love a number like this. Top of my prop list today: Jr.. Here's where the ladder starts. DraftKings is hangin' Michael Porter Jr. Over 17.5 points at -103: 50.7% implied, 47.9% once you strip the juice. 47.7% it comes through; the expected take is -5.9% per unit. I remember every player props play: 12-20-0, -36.2u, so the size is x0.35. The family thanks you.",
     "rank": 2,
@@ -10548,14 +10554,368 @@
    "id": "joey-2026-12-31-401910232-PROP-over-alt-michaelporterjr",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
+   "result": "void",
    "pl": 0.0,
    "segments": [
     "Market: player props",
     "Prop: NBA points",
     "Prop odds: longshot (+400 to +1000)"
    ],
-   "reasoning": "I had my guy run this one twice. Alt prop. Jr. is one of my two favorite props today, so we climb the ladder to plus money. Over at DraftKings: Michael Porter Jr. Over 24.5 points +409. That's 19.7% implied, 18.6% no-vig. Bottom line: 18.4% to cash, EV -6.2% per unit. The ledger on player props plays reads 12-20-0, -36.2u; sizing x0.35. Tell the boys."
+   "reasoning": "I had my guy run this one twice. Alt prop. Jr. is one of my two favorite props today, so we climb the ladder to plus money. Over at DraftKings: Michael Porter Jr. Over 24.5 points +409. That's 19.7% implied, 18.6% no-vig. Bottom line: 18.4% to cash, EV -6.2% per unit. The ledger on player props plays reads 12-20-0, -36.2u; sizing x0.35. Tell the boys.",
+   "final": "Michael Porter Jr. did not play (void)",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
+  },
+  {
+   "event_id": "401910239",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T01:30Z",
+   "matchup": "Dallas Mavericks @ Houston Rockets",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Dallas Mavericks",
+   "pick": "Dallas Mavericks +13.5",
+   "line": 13.5,
+   "open_line": 16.5,
+   "price": -112,
+   "open_price": -110,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5749,
+   "ev": 0.0882,
+   "units": 1.5,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8400000000000001,
+    "rec": 0.7277199820282125,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.646,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910239",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2027-01-01-401910239-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "This stays between us. Somebody important moved this number. I respect that. DraftKings has Dallas Mavericks +13.5 -112 (52.8% implied, 50.4% no-vig). This thing opened +16.5 -110. Since then the market's moved 8.4% toward us. Check the ledger: Dallas Mavericks is undervalued by ~14.5%. 57.5% it comes through; the expected take is +8.8% per unit. History lesson, NBA plays: 7-9-0 for -5.4u. That's why it's x0.65. We collect Sunday."
+  },
+  {
+   "event_id": "401910236",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Orlando Magic",
+   "pick": "Orlando Magic +6.5",
+   "line": 6.5,
+   "open_line": 7.5,
+   "price": -108,
+   "open_price": -115,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5562,
+   "ev": 0.0713,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": 0.49320546639472385,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.582,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910236",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2027-01-01-401910236-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "I don't make house calls for nothin'. We don't chase longshots. We collect. Look at DraftKings: Orlando Magic +6.5 -108. Implied 51.9%, true number 49.6%. Opening number was +7.5 -115. The money's pushed it 2.8% toward our side. The standings tell me Orlando Magic is undervalued by about 9.9%. My number: 55.6% to cash, EV +7.1% per unit. Memory: record edge plays are 13-15-0, -6.2u (sizing x0.58). Bada bing."
+  },
+  {
+   "event_id": "401910240",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T02:30Z",
+   "matchup": "Boston Celtics @ Utah Jazz",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Boston Celtics",
+   "pick": "Boston Celtics -8.5",
+   "line": -8.5,
+   "open_line": -7.5,
+   "price": -106,
+   "open_price": -110,
+   "implied": 0.5146,
+   "fair": 0.4913,
+   "prob": 0.5346,
+   "ev": 0.039,
+   "units": 1.0,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": 0.13383664587205646,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.685,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910240",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "joey-2027-01-01-401910240-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Got a call from the old neighborhood about this one. You don't build an empire on hunches. You build it on favorites. DraftKings put up Boston Celtics -8.5 -106 (51.5% implied, 49.1% without the vig). Came out at -7.5 -110, and it's walked 2.8% toward this side since. Win-loss books have Boston Celtics undervalued by roughly 2.7%. The family's number: 53.5% to cash, +3.9% per unit in expectation. The ledger on NBA plays reads 7-9-0, -5.4u; sizing x0.69. This conversation never happened."
+  },
+  {
+   "event_id": "401910237",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "LA Clippers @ Toronto Raptors",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Immanuel Quickley Over 24.5 points",
+   "line": 24.5,
+   "open_line": null,
+   "price": 355,
+   "open_price": null,
+   "implied": 0.2198,
+   "fair": 0.2073,
+   "prob": 0.2061,
+   "ev": -0.0624,
+   "units": 3.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.352,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910237/competitions/401910237/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910237/competitions/401910237/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:16+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Immanuel Quickley Over 18.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 18.5,
+     "price": -101,
+     "implied": 0.5025,
+     "fair": 0.474,
+     "prob": 0.4721,
+     "ev": -0.0604,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910237/competitions/401910237/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910237/competitions/401910237/odds/100/propBets",
+     "read_at": "2027-01-01T21:40:16+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "I got a guy who knows a guy. Top of my prop list today: Quickley. Here's where the ladder starts. DraftKings is pricin' Immanuel Quickley Over 18.5 points at -101; that's 50.2% implied, 47.4% with the juice squeezed out. Way I figure it: 47.2% to cash, EV -6.0% a unit. The books on player props plays: 13-20-0, -33.3u (sizing x0.35). Go light a candle.",
+    "rank": 1,
+    "stake_why": "alt props -6% ROI over 24 graded: 3u each"
+   },
+   "player": "Immanuel Quickley",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2027-01-01-401910237-PROP-over-alt-immanuelquickley",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Word came down from the top floor. Quickley is on my short list today. The family takes the bigger number on him. The number at DraftKings: Immanuel Quickley Over 24.5 points +355, 22.0% implied, 20.7% fair. Bottom line: 20.6% to cash, EV -6.2% per unit. Family history on player props plays: 13-20-0, -33.3u (sizing x0.35). My door's always open. Knock first."
+  },
+  {
+   "event_id": "401910236",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "market": "PROP",
+   "side": "over",
+   "team": null,
+   "pick": "Kevin Huerter Over 14.5 points",
+   "line": 14.5,
+   "open_line": null,
+   "price": 387,
+   "open_price": null,
+   "implied": 0.2053,
+   "fair": 0.1937,
+   "prob": 0.1925,
+   "ev": -0.0624,
+   "units": 3.0,
+   "signal": "no strong signal",
+   "bucket": "dog (+200 to +399)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": 0.0,
+    "over": 1.0,
+    "long": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.352,
+   "book": "DraftKings",
+   "source_name": "ESPN (DraftKings)",
+   "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910236/competitions/401910236/odds/100/propBets",
+   "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910236/competitions/401910236/odds/100/propBets",
+   "read_at": "2027-01-01T21:40:15+00:00",
+   "books_checked": [
+    "DraftKings (ESPN (DraftKings))"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "alt_prop": {
+    "original": {
+     "pick": "Kevin Huerter Over 9.5 points",
+     "market": "PROP",
+     "side": "over",
+     "line": 9.5,
+     "price": -101,
+     "implied": 0.5025,
+     "fair": 0.474,
+     "prob": 0.4721,
+     "ev": -0.0604,
+     "book": "DraftKings",
+     "source_name": "ESPN (DraftKings)",
+     "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910236/competitions/401910236/odds/100/propBets",
+     "fetched_from": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910236/competitions/401910236/odds/100/propBets",
+     "read_at": "2027-01-01T21:40:15+00:00",
+     "books_checked": [
+      "DraftKings (ESPN (DraftKings))"
+     ],
+     "bucket": "fav (-149 to -101)",
+     "segments": [
+      "Market: player props",
+      "Prop: NBA points",
+      "Prop odds: fav (-149 to -101)"
+     ]
+    },
+    "why_original": "The family's been watchin' this one. Huerter is one of my two favorite props today. This is the main line we climb from. DraftKings is hangin' Kevin Huerter Over 9.5 points at -101: 50.2% implied, 47.4% once you strip the juice. My accountant says 47.2% to cash, EV -6.0% per unit. I keep a little black book. player props plays: 13-20-0, -33.3u. Size x0.35. Keep your mouth shut and your ticket safe.",
+    "rank": 2,
+    "stake_why": "alt props -6% ROI over 24 graded: 3u each"
+   },
+   "player": "Kevin Huerter",
+   "prop": {
+    "market": "player_points",
+    "group": null,
+    "stat": "PTS",
+    "label": "points"
+   },
+   "prop_of_day": false,
+   "id": "joey-2027-01-01-401910236-PROP-over-alt-kevinhuerter",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "Market: player props",
+    "Prop: NBA points",
+    "Prop odds: dog (+200 to +399)"
+   ],
+   "reasoning": "Close the door. Alt prop. Huerter is one of my two favorite props today, so we climb the ladder to plus money. Kevin Huerter Over 14.5 points sits at +387 over at DraftKings (20.5% implied, 19.4% once the house cut's gone). Run it through the family's math: 19.2% to cash, -6.2% per unit. The books on player props plays: 13-20-0, -33.3u (sizing x0.35). Lock it and leave it."
   }
  ],
  "brain": {
@@ -10568,45 +10928,45 @@
    "long": -0.3
   },
   "weights": {
-   "move": 0.17286,
-   "rec": 0.41556,
-   "dog": -0.24226,
-   "home": -0.02832,
-   "over": -0.00756,
+   "move": 0.20714,
+   "rec": 0.3905,
+   "dog": -0.24192,
+   "home": -0.08791,
+   "over": -0.00754,
    "long": -0.3
   },
   "segments": {
    "League: NCAAB": {
-    "n": 43,
+    "n": 44,
     "w": 24,
-    "l": 19,
+    "l": 20,
     "p": 0,
-    "risked": 59.5,
-    "pl": 0.946
+    "risked": 61.0,
+    "pl": -0.554
    },
    "Market: SPREAD": {
-    "n": 70,
-    "w": 33,
-    "l": 37,
+    "n": 72,
+    "w": 34,
+    "l": 38,
     "p": 0,
-    "risked": 106.0,
-    "pl": -3.631
+    "risked": 109.0,
+    "pl": -3.767
    },
    "Odds: fav (-149 to -101)": {
-    "n": 81,
-    "w": 40,
-    "l": 41,
+    "n": 83,
+    "w": 41,
+    "l": 42,
     "p": 0,
-    "risked": 119.5,
-    "pl": -2.619
+    "risked": 122.5,
+    "pl": -2.755
    },
    "Signal: steam (line moved our way)": {
-    "n": 44,
-    "w": 18,
+    "n": 45,
+    "w": 19,
     "l": 26,
     "p": 0,
-    "risked": 70.5,
-    "pl": -6.588
+    "risked": 72.0,
+    "pl": -5.224
    },
    "League: LALIGA": {
     "n": 1,
@@ -10649,12 +11009,12 @@
     "pl": -2.693
    },
    "Signal: record edge": {
-    "n": 27,
+    "n": 28,
     "w": 13,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 35.0,
-    "pl": -4.7
+    "risked": 36.5,
+    "pl": -6.2
    },
    "League: NHL": {
     "n": 8,
@@ -10697,12 +11057,12 @@
     "pl": -1.628
    },
    "League: NCAAF": {
-    "n": 8,
-    "w": 4,
+    "n": 9,
+    "w": 5,
     "l": 4,
     "p": 0,
-    "risked": 20.0,
-    "pl": 7.389
+    "risked": 21.5,
+    "pl": 8.753
    },
    "Market: player props": {
     "n": 33,
@@ -10818,6 +11178,112 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Note to the family: Graded 2: 1-1-0, -0.14u. Trusting home teams less now (weight -0.028 -> -0.088). Cold spot: Market: player props (13-20, -33.3u). Sizing it down. Hot spot: League: NCAAF (5-4, +8.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.14,
+      "picks": [
+       {
+        "pick": "Southern Indiana Screaming Eagles +8.5",
+        "price": -109,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "Tennessee State Tigers 80, Southern Indiana Screaming Eagles 67"
+       },
+       {
+        "pick": "Baylor Bears +3.5",
+        "price": -110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.36,
+        "final": "Baylor Bears 28, Missouri Tigers 31"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0283,
+      "new": -0.0879,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1729,
+      "new": 0.2071,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.4156,
+      "new": 0.3905,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 13,
+      "l": 15,
+      "p": 0,
+      "pl": -6.2,
+      "before": 0.852,
+      "after": 0.815
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 24,
+      "l": 20,
+      "p": 0,
+      "pl": -0.55,
+      "before": 1.021,
+      "after": 0.988
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 19,
+      "l": 26,
+      "p": 0,
+      "pl": -5.22,
+      "before": 0.88,
+      "after": 0.905
+     },
+     {
+      "kind": "cold",
+      "key": "Market: player props",
+      "w": 13,
+      "l": 20,
+      "pl": -33.27
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 5,
+      "l": 4,
+      "pl": 8.75
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Note to the family: Graded 2: 0-2-0, -5.00u. Trusting team records less now (weight +0.450 -> +0.416). Cold spot: Market: player props (13-20, -33.3u). Sizing it down. Hot spot: League: NCAAF (4-4, +7.4u). Leaning in.",
@@ -15830,7 +16296,7 @@
     "text": "Note to the family: Graded 2: 0-2-0, -3.50u. Trusting line movement less now (weight +0.550 -> +0.468)."
    }
   ],
-  "graded": 94,
+  "graded": 96,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -16084,20 +16550,31 @@
      "over": -0.00756,
      "long": -0.3
     }
+   },
+   {
+    "date": "2027-01-01",
+    "w": {
+     "move": 0.20714,
+     "rec": 0.3905,
+     "dog": -0.24192,
+     "home": -0.08791,
+     "over": -0.00754,
+     "long": -0.3
+    }
    }
   ]
  },
- "updated": "2027-01-01T02:36:20.449936+00:00",
+ "updated": "2027-01-01T21:39:58.949291+00:00",
  "summary": {
-  "wins": 24,
-  "losses": 36,
+  "wins": 25,
+  "losses": 37,
   "pushes": 1,
-  "voids": 1,
-  "pending": 3,
-  "units": 0.28,
-  "risked": 162.5,
-  "roi": 0.0017,
-  "win_pct": 0.4
+  "voids": 2,
+  "pending": 5,
+  "units": 0.14,
+  "risked": 165.5,
+  "roi": 0.0008,
+  "win_pct": 0.4032
  },
  "preseason": [
   {
@@ -16864,6 +17341,6 @@
     "original": -30.628
    }
   ],
-  "pending": 1
+  "pending": 2
  }
 }

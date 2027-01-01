@@ -3586,15 +3586,17 @@
    "id": "cartel-2026-12-31-401910234-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.786,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Ya revis\u00e9 todo el pizarr\u00f3n, y esto es lo que hay. La NBA es mi segundo amor. Mi favorita de la NBA para hoy. En DraftKings pagan Phoenix Suns -1.5 a -112: 52.8% impl\u00edcito, 50.4% ya sin el jugo. Arranc\u00f3 en +2.5 -111; desde entonces se ha movido 11.2% hacia nosotros. Mis cuentas: 56.2% de probabilidad, +6.3% de valor por unidad. As\u00ed me ha ido en apuestas de NBA: 5-13-0, -12.9u, por eso el tama\u00f1o va x0.40. El chamaco ya sali\u00f3 corriendo a apostar. Al final se cuentan los billetes."
+   "reasoning": "Ya revis\u00e9 todo el pizarr\u00f3n, y esto es lo que hay. La NBA es mi segundo amor. Mi favorita de la NBA para hoy. En DraftKings pagan Phoenix Suns -1.5 a -112: 52.8% impl\u00edcito, 50.4% ya sin el jugo. Arranc\u00f3 en +2.5 -111; desde entonces se ha movido 11.2% hacia nosotros. Mis cuentas: 56.2% de probabilidad, +6.3% de valor por unidad. As\u00ed me ha ido en apuestas de NBA: 5-13-0, -12.9u, por eso el tama\u00f1o va x0.40. El chamaco ya sali\u00f3 corriendo a apostar. Al final se cuentan los billetes.",
+   "final": "New York Knicks 102, Phoenix Suns 121",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401874431",
@@ -3643,15 +3645,17 @@
    "id": "cartel-2026-12-31-401874431-SPREAD-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 2.273,
    "segments": [
     "League: NCAAF",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "A ver, compadres, pongan atenci\u00f3n. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Baylor Bears +3.5 -110, que es 52.4% impl\u00edcito y 50.0% justo. La l\u00ednea de apertura fue +7 -110, y el dinero la empuj\u00f3 10.5% hacia este lado. Viendo los r\u00e9cords, Baylor Bears est\u00e1 subestimado por cerca de 3.5%. Mi n\u00famero: 56.5% de que pegue, valor esperado de +7.8% por unidad. Mi memoria en favoritos: 16-19-0, -10.0u (tama\u00f1o x0.69). Puro polvo levant\u00f3 el chamaco, como esta l\u00ednea. \u00c9chenle ganas."
+   "reasoning": "A ver, compadres, pongan atenci\u00f3n. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Baylor Bears +3.5 -110, que es 52.4% impl\u00edcito y 50.0% justo. La l\u00ednea de apertura fue +7 -110, y el dinero la empuj\u00f3 10.5% hacia este lado. Viendo los r\u00e9cords, Baylor Bears est\u00e1 subestimado por cerca de 3.5%. Mi n\u00famero: 56.5% de que pegue, valor esperado de +7.8% por unidad. Mi memoria en favoritos: 16-19-0, -10.0u (tama\u00f1o x0.69). Puro polvo levant\u00f3 el chamaco, como esta l\u00ednea. \u00c9chenle ganas.",
+   "final": "Baylor Bears 28, Missouri Tigers 31",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401905604",
@@ -3818,15 +3822,303 @@
    "id": "cartel-2026-12-31-401917389-SPREAD-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Les cuento lo que vi en las l\u00edneas de hoy. Le entro a lo universitario cuando el n\u00famero lo pide. En DraftKings pagan UC Santa Barbara Gauchos -9.5 a -106: 51.5% impl\u00edcito, 49.1% ya sin el jugo. La l\u00ednea de apertura fue -7.5 -109, y el dinero la empuj\u00f3 6.0% hacia este lado. Viendo los r\u00e9cords, UC Santa Barbara Gauchos est\u00e1 sobrevalorado por cerca de 11.9%. Mi n\u00famero: 53.1% de que pegue, valor esperado de +3.2% por unidad. Mi memoria en favoritos: 16-19-0, -10.0u (tama\u00f1o x0.55). Ya est\u00e1 escrito."
+   "reasoning": "Les cuento lo que vi en las l\u00edneas de hoy. Le entro a lo universitario cuando el n\u00famero lo pide. En DraftKings pagan UC Santa Barbara Gauchos -9.5 a -106: 51.5% impl\u00edcito, 49.1% ya sin el jugo. La l\u00ednea de apertura fue -7.5 -109, y el dinero la empuj\u00f3 6.0% hacia este lado. Viendo los r\u00e9cords, UC Santa Barbara Gauchos est\u00e1 sobrevalorado por cerca de 11.9%. Mi n\u00famero: 53.1% de que pegue, valor esperado de +3.2% por unidad. Mi memoria en favoritos: 16-19-0, -10.0u (tama\u00f1o x0.55). Ya est\u00e1 escrito.",
+   "final": "UC Santa Barbara Gauchos 64, California Baptist Lancers 57",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
+  },
+  {
+   "event_id": "401910239",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T01:30Z",
+   "matchup": "Dallas Mavericks @ Houston Rockets",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Dallas Mavericks",
+   "pick": "Dallas Mavericks +13.5",
+   "line": 13.5,
+   "open_line": 16.5,
+   "price": -112,
+   "open_price": -110,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5692,
+   "ev": 0.0775,
+   "units": 2.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.8400000000000001,
+    "rec": 0.7277199820282125,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.516,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910239",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Dallas Mavericks +13.5",
+   "love": "NBA",
+   "id": "cartel-2027-01-01-401910239-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "\u00a1\u00d3rale, raza! Aqu\u00ed va la quiniela. La NBA es mi segundo amor. La de la NBA no puede faltar. En DraftKings pagan Dallas Mavericks +13.5 a -112: 52.8% impl\u00edcito, 50.4% ya sin el jugo. Arranc\u00f3 en +16.5 -110; desde entonces se ha movido 8.4% hacia nosotros. Los r\u00e9cords dicen que Dallas Mavericks est\u00e1 subestimado por un 14.5%. Mis cuentas: 56.9% de probabilidad, +7.8% de valor por unidad. Llevo 6-13-0 en apuestas de NBA, -11.1u (tama\u00f1o x0.52). Nos vemos en la ventanilla."
+  },
+  {
+   "event_id": "401910235",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-01T22:00Z",
+   "matchup": "San Antonio Spurs @ Washington Wizards",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Washington Wizards",
+   "pick": "Washington Wizards +11.5",
+   "line": 11.5,
+   "open_line": 13.5,
+   "price": -104,
+   "open_price": -110,
+   "implied": 0.5098,
+   "fair": 0.486,
+   "prob": 0.5283,
+   "ev": 0.0363,
+   "units": 2.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.56,
+    "rec": 0.12204685339307461,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.516,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910235",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Washington Wizards +11.5",
+   "id": "cartel-2027-01-01-401910235-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Noche de NBA, noche de cobrar. La l\u00ednea en DraftKings: Washington Wizards +11.5 -104, que es 51.0% impl\u00edcito y 48.6% justo. La l\u00ednea de apertura fue +13.5 -110, y el dinero la empuj\u00f3 5.6% hacia este lado. Viendo los r\u00e9cords, Washington Wizards est\u00e1 subestimado por cerca de 2.4%. Yo lo tengo en 52.8% de que se cobre, +3.6% por unidad. Mi memoria en apuestas de NBA: 6-13-0, -11.1u (tama\u00f1o x0.52). En esta mesa no se apuesta con el coraz\u00f3n, se apuesta con la cabeza. Hasta la pr\u00f3xima ronda."
+  },
+  {
+   "event_id": "401910237",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "LA Clippers @ Toronto Raptors",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Toronto Raptors",
+   "pick": "Toronto Raptors -9.5",
+   "line": -9.5,
+   "open_line": -7.5,
+   "price": -112,
+   "open_price": -114,
+   "implied": 0.5283,
+   "fair": 0.5043,
+   "prob": 0.5424,
+   "ev": 0.0267,
+   "units": 2.0,
+   "signal": "steam (line moved our way)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.56,
+    "rec": -0.06573223983287046,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.516,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910237",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Toronto Raptors -9.5",
+   "id": "cartel-2027-01-01-401910237-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: steam (line moved our way)"
+   ],
+   "reasoning": "A ver, compadres, pongan atenci\u00f3n. Despu\u00e9s del futbol, la NBA manda. DraftKings tiene Toronto Raptors -9.5 en -112 (52.8% impl\u00edcito, 50.4% sin la comisi\u00f3n). Abri\u00f3 en -7.5 -114 y el mercado se movi\u00f3 5.6% hacia este lado. Mi n\u00famero: 54.2% de que pegue, valor esperado de +2.7% por unidad. As\u00ed me ha ido en apuestas de NBA: 6-13-0, -11.1u, por eso el tama\u00f1o va x0.52. Que se enfr\u00ede la cerveza, no la racha."
+  },
+  {
+   "event_id": "401910236",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T00:30Z",
+   "matchup": "Orlando Magic @ Detroit Pistons",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Orlando Magic",
+   "pick": "Orlando Magic +6.5",
+   "line": 6.5,
+   "open_line": 7.5,
+   "price": -108,
+   "open_price": -115,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5355,
+   "ev": 0.0313,
+   "units": 2.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.28,
+    "rec": 0.49320546639472385,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.43,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910236",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Orlando Magic +6.5",
+   "id": "cartel-2027-01-01-401910236-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Con la cerveza en una mano y los n\u00fameros en la otra. La NBA es mi segundo amor. En DraftKings pagan Orlando Magic +6.5 a -108: 51.9% impl\u00edcito, 49.6% ya sin el jugo. Arranc\u00f3 en +7.5 -115; desde entonces se ha movido 2.8% hacia nosotros. Seg\u00fan la tabla, a Orlando Magic lo tienen subestimado por un 9.9%. Mis cuentas: 53.5% de probabilidad, +3.1% de valor por unidad. Llevo 6-13-0 en apuestas de NBA, -11.1u (tama\u00f1o x0.43). La andadera del abuelo es m\u00e1s r\u00e1pida que esa defensa. Ah\u00ed se las dejo."
+  },
+  {
+   "event_id": "401924768",
+   "source": "espn",
+   "league": "NCAAB",
+   "league_name": "College Basketball",
+   "start": "2027-01-02T00:00Z",
+   "matchup": "Fairfield Stags @ Rider Broncs",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Rider Broncs",
+   "pick": "Rider Broncs +9.5",
+   "line": 9.5,
+   "open_line": 9.5,
+   "price": -116,
+   "open_price": -107,
+   "implied": 0.537,
+   "fair": 0.513,
+   "prob": 0.5415,
+   "ev": 0.0083,
+   "units": 2.0,
+   "signal": "record edge",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.19503321496259773,
+    "rec": 0.580516897241279,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.527,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924768",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&limit=500&groups=50",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "pick_en": "Rider Broncs +9.5",
+   "id": "cartel-2027-01-01-401924768-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAB",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Rider Broncs +9.5 -116, que es 53.7% impl\u00edcito y 51.3% justo. La l\u00ednea de apertura fue +9.5 -107, y el dinero la empuj\u00f3 1.9% hacia este lado. Los r\u00e9cords dicen que Rider Broncs est\u00e1 subestimado por un 11.6%. Yo lo tengo en 54.1% de que se cobre, +0.8% por unidad. Mi memoria en favoritos: 19-21-0, -7.7u (tama\u00f1o x0.53). Salud, y que caiga."
   }
  ],
  "brain": {
@@ -3839,21 +4131,21 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.31175,
-   "rec": 0.09871,
-   "dog": -0.09094,
-   "home": -0.05178,
+   "move": 0.34956,
+   "rec": 0.12285,
+   "dog": -0.09043,
+   "home": -0.01898,
    "over": 0.00072,
-   "long": -0.1288
+   "long": -0.12871
   },
   "segments": {
    "League: NCAAB": {
-    "n": 20,
+    "n": 21,
     "w": 8,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 43.5,
-    "pl": -5.07
+    "risked": 45.0,
+    "pl": -6.57
    },
    "Market: ML": {
     "n": 13,
@@ -3904,44 +4196,44 @@
     "pl": -4.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 32,
-    "w": 16,
-    "l": 16,
+    "n": 35,
+    "w": 18,
+    "l": 17,
     "p": 0,
-    "risked": 68.0,
-    "pl": -6.553
+    "risked": 74.0,
+    "pl": -3.994
    },
    "League: NBA": {
-    "n": 18,
-    "w": 5,
+    "n": 19,
+    "w": 6,
     "l": 13,
     "p": 0,
-    "risked": 32.0,
-    "pl": -12.918
+    "risked": 34.0,
+    "pl": -11.132
    },
    "Market: SPREAD": {
-    "n": 35,
-    "w": 16,
-    "l": 19,
-    "p": 0,
-    "risked": 66.5,
-    "pl": -6.104
-   },
-   "Odds: fav (-149 to -101)": {
-    "n": 37,
-    "w": 17,
+    "n": 38,
+    "w": 18,
     "l": 20,
     "p": 0,
-    "risked": 74.5,
-    "pl": -10.252
+    "risked": 72.5,
+    "pl": -3.545
+   },
+   "Odds: fav (-149 to -101)": {
+    "n": 40,
+    "w": 19,
+    "l": 21,
+    "p": 0,
+    "risked": 80.5,
+    "pl": -7.693
    },
    "League: NCAAF": {
-    "n": 9,
-    "w": 6,
+    "n": 10,
+    "w": 7,
     "l": 3,
     "p": 0,
-    "risked": 20.0,
-    "pl": 1.601
+    "risked": 22.5,
+    "pl": 3.874
    },
    "Signal: fade (line moved against)": {
     "n": 3,
@@ -3969,6 +4261,140 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Apuntes de la mesa: Calificadas 3: 2-1-0, +2.56u. Ahora conf\u00edo m\u00e1s en el movimiento de la l\u00ednea (peso +0.312 -> +0.350). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de F\u00fatbol americano universitario (7-3, +3.9u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 2.56,
+      "picks": [
+       {
+        "pick": "Phoenix Suns -1.5",
+        "price": -112,
+        "units": 2.0,
+        "result": "win",
+        "pl": 1.79,
+        "final": "New York Knicks 102, Phoenix Suns 121"
+       },
+       {
+        "pick": "Baylor Bears +3.5",
+        "price": -110,
+        "units": 2.5,
+        "result": "win",
+        "pl": 2.27,
+        "final": "Baylor Bears 28, Missouri Tigers 31"
+       },
+       {
+        "pick": "UC Santa Barbara Gauchos -9.5",
+        "price": -106,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "UC Santa Barbara Gauchos 64, California Baptist Lancers 57"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3118,
+      "new": 0.3496,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0518,
+      "new": -0.019,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0987,
+      "new": 0.1229,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAF",
+      "w": 7,
+      "l": 3,
+      "p": 0,
+      "pl": 3.87,
+      "before": 1.083,
+      "after": 1.197
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 6,
+      "l": 13,
+      "p": 0,
+      "pl": -11.13,
+      "before": 0.625,
+      "after": 0.679
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 18,
+      "l": 20,
+      "p": 0,
+      "pl": -3.54,
+      "before": 0.883,
+      "after": 0.935
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 18,
+      "l": 17,
+      "p": 0,
+      "pl": -3.99,
+      "before": 0.877,
+      "after": 0.928
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 19,
+      "l": 21,
+      "p": 0,
+      "pl": -7.69,
+      "before": 0.827,
+      "after": 0.875
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 7,
+      "l": 3,
+      "pl": 3.87
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Apuntes de la mesa: Calificadas 2: 1-1-0, -0.21u. Ahora conf\u00edo menos en los locales (peso -0.046 -> -0.052). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o.",
@@ -6893,7 +7319,7 @@
     ]
    }
   ],
-  "graded": 52,
+  "graded": 55,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -7015,21 +7441,32 @@
      "over": 0.00072,
      "long": -0.1288
     }
+   },
+   {
+    "date": "2027-01-01",
+    "w": {
+     "move": 0.34956,
+     "rec": 0.12285,
+     "dog": -0.09043,
+     "home": -0.01898,
+     "over": 0.00072,
+     "long": -0.12871
+    }
    }
   ]
  },
- "updated": "2027-01-01T02:36:20.449936+00:00",
+ "updated": "2027-01-01T21:39:58.949291+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 20,
-  "losses": 32,
+  "wins": 22,
+  "losses": 33,
   "pushes": 0,
   "voids": 0,
-  "pending": 3,
-  "units": -20.15,
-  "risked": 104.0,
-  "roi": -0.1937,
-  "win_pct": 0.3846
+  "pending": 5,
+  "units": -17.59,
+  "risked": 110.0,
+  "roi": -0.1599,
+  "win_pct": 0.4
  }
 }

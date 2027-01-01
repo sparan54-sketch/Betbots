@@ -7346,15 +7346,17 @@
    "id": "kok-2026-12-31-401912829-ML-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.98,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Pour the ros\u00e9, here's the tea. Everyone piled on the other side. Cute. I'll take the discount. Spotted at Kalshi: Ole Miss Rebels ML +198 (33.6% on paper, 32.6% without the juice). Opening look was +120; it's slid 11.2% away from our side. The records say Ole Miss Rebels is undervalued by about 32.6%. The receipts don't lie. The math says 39.1%, EV +16.6%. Numbers never lie to me, babe. I never forget a ML play: 18-41-0, -24.0u. Sizing x0.37. Don't be jealous when it hits."
+   "reasoning": "Pour the ros\u00e9, here's the tea. Everyone piled on the other side. Cute. I'll take the discount. Spotted at Kalshi: Ole Miss Rebels ML +198 (33.6% on paper, 32.6% without the juice). Opening look was +120; it's slid 11.2% away from our side. The records say Ole Miss Rebels is undervalued by about 32.6%. The receipts don't lie. The math says 39.1%, EV +16.6%. Numbers never lie to me, babe. I never forget a ML play: 18-41-0, -24.0u. Sizing x0.37. Don't be jealous when it hits.",
+   "final": "Oklahoma Sooners 77, Ole Miss Rebels 85",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401918276",
@@ -7521,15 +7523,17 @@
    "id": "kok-2026-12-31-401918271-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.339,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Hunty, listen. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings priced Virginia Cavaliers +14.5 at -112. That's 52.8% implied and only 50.4% real. Rude of them, honestly. Opening look was +13.5 -112; it's slid 3.0% away from our side. The records say Virginia Cavaliers is undervalued by about 28.6%. The receipts don't lie. My read: 57.3% to land, +8.5% on every unit. Memory: fade (line moved against) plays are 14-18-0, -8.7u (sizing x0.80). Put it on my tab."
+   "reasoning": "Hunty, listen. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. DraftKings priced Virginia Cavaliers +14.5 at -112. That's 52.8% implied and only 50.4% real. Rude of them, honestly. Opening look was +13.5 -112; it's slid 3.0% away from our side. The records say Virginia Cavaliers is undervalued by about 28.6%. The receipts don't lie. My read: 57.3% to land, +8.5% on every unit. Memory: fade (line moved against) plays are 14-18-0, -8.7u (sizing x0.80). Put it on my tab.",
+   "final": "Duke Blue Devils 90, Virginia Cavaliers 88",
+   "graded_at": "2027-01-01T21:39:58.106124+00:00"
   },
   {
    "event_id": "401918270",
@@ -7589,6 +7593,286 @@
    "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. California Golden Bears +18.5 at -105 on DraftKings, darling: 51.2% implied and 48.9% once you take the makeup off. It debuted at +15.5 -110, babe, and it's drifted 9.0% away from this side. Records read California Golden Bears as undervalued by ~22.2%. I'm just the messenger. 55.6% to hit by my count; +8.6% a unit. Delicious. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Toodles.",
    "final": "California Golden Bears 75, Notre Dame Fighting Irish 83",
    "graded_at": "2027-01-01T02:36:20.449936+00:00"
+  },
+  {
+   "event_id": "401916219",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T23:00Z",
+   "matchup": "Quinnipiac Bobcats @ Saint Peter's Peacocks",
+   "market": "ML",
+   "side": "home",
+   "team": "Saint Peter's Peacocks",
+   "pick": "Saint Peter's Peacocks ML",
+   "line": null,
+   "open_line": null,
+   "price": 189,
+   "open_price": null,
+   "implied": 0.346,
+   "fair": 0.3323,
+   "prob": 0.3896,
+   "ev": 0.1258,
+   "units": 1.5,
+   "signal": "record edge",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": 0.0,
+    "rec": 1.0663515070712006,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.505,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbgame",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBGAME&status=open&limit=1000",
+   "read_at": "2027-01-01T21:40:00+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2027-01-01-401916219-ML-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: record edge"
+   ],
+   "reasoning": "Okay, hold my iced latte. Everybody's fawning over the favorite. I'm here for the underdog with something to prove. Kalshi priced Saint Peter's Peacocks ML at +189. That's 34.6% implied and only 33.2% real. Rude of them, honestly. Saint Peter's Peacocks is undervalued by roughly 21.3% by the win-loss tea. The math says 39.0%, EV +12.6%. Numbers never lie to me, babe. My diary on ML plays: 19-41-0, -22.0u, so it's sized x0.51. Bye, haters."
+  },
+  {
+   "event_id": "401922390",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-02T00:00Z",
+   "matchup": "Valparaiso Beacons @ Bradley Braves",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Bradley Braves",
+   "pick": "Bradley Braves -8.5",
+   "line": -8.5,
+   "open_line": null,
+   "price": -126,
+   "open_price": null,
+   "implied": 0.5575,
+   "fair": 0.5333,
+   "prob": 0.5565,
+   "ev": -0.0019,
+   "units": 1.5,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": -0.25991071666863985,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.936,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2027-01-01T21:40:00+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2027-01-01-401922390-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "I woke up and chose underdogs. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Bradley Braves -8.5 at -126 on Kalshi, darling: 55.8% implied and 53.3% once you take the makeup off. Check the standings, sweetie: Bradley Braves is overvalued by ~5.2%. My number: 55.6% to cash, EV -0.2% per unit. Past no strong signal looks went 10-16-0, -8.7u; we size it x0.94, darling. We love an underdog era."
+  },
+  {
+   "event_id": "401903581",
+   "source": "espn",
+   "league": "NCAAW",
+   "league_name": "Women's College Basketball",
+   "start": "2027-01-01T23:00Z",
+   "matchup": "Monmouth Hawks @ UNC Wilmington Seahawks",
+   "market": "SPREAD",
+   "side": "away",
+   "team": "Monmouth Hawks",
+   "pick": "Monmouth Hawks -7.5",
+   "line": -7.5,
+   "open_line": null,
+   "price": -121,
+   "open_price": null,
+   "implied": 0.5475,
+   "fair": 0.5239,
+   "prob": 0.482,
+   "ev": -0.1196,
+   "units": 1.5,
+   "signal": "no strong signal",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": 0.0,
+    "rec": 0.0,
+    "dog": 0.0,
+    "home": -1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": true,
+   "seg_mult": 0.936,
+   "book": "Kalshi",
+   "source_name": "Kalshi",
+   "source_url": "https://kalshi.com/markets/kxncaawbspread",
+   "fetched_from": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXNCAAWBSPREAD&status=open&limit=1000",
+   "read_at": "2027-01-01T21:40:00+00:00",
+   "books_checked": [
+    "Kalshi (Kalshi)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2027-01-01-401903581-SPREAD-away",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NCAAW",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: no strong signal"
+   ],
+   "reasoning": "Babes, sit down for this one. Fine, a favorite. Even Kok Bot needs a sensible shoe now and then. Kalshi has Monmouth Hawks -7.5 -121 (54.8% implied, 52.4% no-vig). 48.2% to hit by my count; -12.0% a unit. Delicious. I never forget a no strong signal play: 10-16-0, -8.7u. Sizing x0.94. Thin board today, babe: no true edge, so it's the minimum play, kept tiny. The audacity, and I love it."
+  },
+  {
+   "event_id": "401893046",
+   "source": "espn",
+   "league": "NHL",
+   "league_name": "NHL",
+   "start": "2027-01-01T23:00Z",
+   "matchup": "Minnesota Wild @ Pittsburgh Penguins",
+   "market": "ML",
+   "side": "home",
+   "team": "Pittsburgh Penguins",
+   "pick": "Pittsburgh Penguins ML",
+   "line": null,
+   "open_line": null,
+   "price": 190,
+   "open_price": 145,
+   "implied": 0.3448,
+   "fair": 0.331,
+   "prob": 0.3838,
+   "ev": 0.1131,
+   "units": 1.5,
+   "signal": "fade (line moved against)",
+   "bucket": "short dog (+100 to +199)",
+   "features": {
+    "move": -0.5977078660493024,
+    "rec": 0.2085946343299902,
+    "dog": 1.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 0.364,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nhl/game/_/gameId/401893046",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": false,
+   "wildcard": false,
+   "id": "kok-2027-01-01-401893046-ML-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NHL",
+    "Market: ML",
+    "Odds: short dog (+100 to +199)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Darling, take off your sunglasses for this. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. The look at DraftKings: Pittsburgh Penguins ML +190. 34.5% implied, 33.1% fair. Gorgeous. Started at +145. 6.0% of movement away from us since. The market is gossiping. The records say Pittsburgh Penguins is undervalued by about 4.2%. The receipts don't lie. I'm seeing 38.4% to cash and +11.3% per unit. Mother is pleased. My diary on ML plays: 19-41-0, -22.0u, so it's sized x0.36. And that's on period."
+  },
+  {
+   "event_id": "401910239",
+   "source": "espn",
+   "league": "NBA",
+   "league_name": "NBA",
+   "start": "2027-01-02T01:30Z",
+   "matchup": "Dallas Mavericks @ Houston Rockets",
+   "market": "SPREAD",
+   "side": "home",
+   "team": "Houston Rockets",
+   "pick": "Houston Rockets -13.5",
+   "line": -13.5,
+   "open_line": -16.5,
+   "price": -108,
+   "open_price": -110,
+   "implied": 0.5192,
+   "fair": 0.4957,
+   "prob": 0.5513,
+   "ev": 0.0618,
+   "units": 2.0,
+   "signal": "fade (line moved against)",
+   "bucket": "fav (-149 to -101)",
+   "features": {
+    "move": -0.8400000000000001,
+    "rec": -0.7277199820282122,
+    "dog": 0.0,
+    "home": 1.0,
+    "over": 0.0,
+    "long": 0.0,
+    "sharp": 0.0
+   },
+   "forced": false,
+   "seg_mult": 1.115,
+   "book": "DraftKings",
+   "source_name": "ESPN",
+   "source_url": "https://www.espn.com/nba/game/_/gameId/401910239",
+   "fetched_from": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=500",
+   "read_at": "2027-01-01T21:39:59+00:00",
+   "books_checked": [
+    "DraftKings (ESPN)"
+   ],
+   "fallback": true,
+   "wildcard": false,
+   "id": "kok-2027-01-01-401910239-SPREAD-home",
+   "date": "2027-01-01",
+   "made_at": "2027-01-01T21:39:58.949291+00:00",
+   "result": null,
+   "pl": 0.0,
+   "segments": [
+    "League: NBA",
+    "Market: SPREAD",
+    "Odds: fav (-149 to -101)",
+    "Signal: fade (line moved against)"
+   ],
+   "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. DraftKings is serving Houston Rockets -13.5 at -108: 51.9% implied, 49.6% with the vig removed, sweetie. Opening look was -16.5 -110; it's slid 8.4% away from our side. Houston Rockets is overvalued by roughly 14.5% by the win-loss tea. My read: 55.1% to land, +6.2% on every unit. Memory: fav (-149 to -101) plays are 28-22-0, +4.9u (sizing x1.11). Slay or lay, babe."
   }
  ],
  "brain": {
@@ -7601,12 +7885,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.37821,
-   "rec": 0.26058,
-   "dog": -0.25159,
-   "home": 0.12801,
-   "over": 0.09651,
-   "long": 0.07364
+   "move": -0.42653,
+   "rec": 0.35667,
+   "dog": -0.21435,
+   "home": 0.1893,
+   "over": 0.09647,
+   "long": 0.0737
   },
   "segments": {
    "League: NCAAB": {
@@ -7618,28 +7902,28 @@
     "pl": -6.0
    },
    "Market: ML": {
-    "n": 59,
-    "w": 18,
+    "n": 60,
+    "w": 19,
     "l": 41,
     "p": 0,
-    "risked": 70.5,
-    "pl": -23.977
+    "risked": 71.5,
+    "pl": -21.997
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 37,
-    "w": 12,
+    "n": 38,
+    "w": 13,
     "l": 25,
     "p": 0,
-    "risked": 42.5,
-    "pl": -7.845
+    "risked": 43.5,
+    "pl": -5.865
    },
    "Signal: fade (line moved against)": {
-    "n": 35,
-    "w": 16,
+    "n": 37,
+    "w": 18,
     "l": 19,
     "p": 0,
-    "risked": 45.0,
-    "pl": -6.824
+    "risked": 47.5,
+    "pl": -3.505
    },
    "League: NFL": {
     "n": 8,
@@ -7666,12 +7950,12 @@
     "pl": -5.963
    },
    "League: NCAAW": {
-    "n": 84,
-    "w": 39,
+    "n": 86,
+    "w": 41,
     "l": 45,
     "p": 0,
-    "risked": 92.0,
-    "pl": -0.42
+    "risked": 94.5,
+    "pl": 2.899
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -7682,20 +7966,20 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 41,
-    "w": 22,
+    "n": 42,
+    "w": 23,
     "l": 19,
     "p": 0,
-    "risked": 45.0,
-    "pl": 2.813
+    "risked": 46.5,
+    "pl": 4.152
    },
    "Odds: fav (-149 to -101)": {
-    "n": 49,
-    "w": 27,
+    "n": 50,
+    "w": 28,
     "l": 22,
     "p": 0,
-    "risked": 54.5,
-    "pl": 3.601
+    "risked": 56.0,
+    "pl": 4.94
    },
    "Signal: no strong signal": {
     "n": 26,
@@ -7787,6 +8071,142 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Dear diary: Graded 2: 2-0-0, +3.32u. Trusting team records more now (weight +0.261 -> +0.357). Cold spot: Market: ML (19-41, -22.0u). Sizing it down. Hot spot: Odds: fav (-149 to -101) (28-22, +4.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 2,
+      "l": 0,
+      "p": 0,
+      "pl": 3.32,
+      "picks": [
+       {
+        "pick": "Ole Miss Rebels ML",
+        "price": 198,
+        "units": 1.0,
+        "result": "win",
+        "pl": 1.98,
+        "final": "Oklahoma Sooners 77, Ole Miss Rebels 85"
+       },
+       {
+        "pick": "Virginia Cavaliers +14.5",
+        "price": -112,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.34,
+        "final": "Duke Blue Devils 90, Virginia Cavaliers 88"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2606,
+      "new": 0.3567,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.128,
+      "new": 0.1893,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.3782,
+      "new": -0.4265,
+      "n": 2,
+      "w": 2,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.2516,
+      "new": -0.2144,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 18,
+      "l": 19,
+      "p": 0,
+      "pl": -3.5,
+      "before": 0.826,
+      "after": 0.91
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 41,
+      "l": 45,
+      "p": 0,
+      "pl": 2.9,
+      "before": 0.994,
+      "after": 1.045
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 13,
+      "l": 25,
+      "p": 0,
+      "pl": -5.87,
+      "before": 0.794,
+      "after": 0.844
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 23,
+      "l": 19,
+      "p": 0,
+      "pl": 4.15,
+      "before": 1.082,
+      "after": 1.12
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 28,
+      "l": 22,
+      "p": 0,
+      "pl": 4.94,
+      "before": 1.091,
+      "after": 1.123
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 19,
+      "l": 41,
+      "pl": -22.0
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 28,
+      "l": 22,
+      "pl": 4.94
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Dear diary: Graded 3: 2-1-0, +1.89u. Trusting team records more now (weight +0.203 -> +0.261). Cold spot: Market: ML (18-41, -24.0u). Sizing it down. Hot spot: Odds: fav (-149 to -101) (27-22, +3.6u). Leaning in.",
@@ -13175,7 +13595,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 115,
+  "graded": 117,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -13429,20 +13849,31 @@
      "over": 0.09651,
      "long": 0.07364
     }
+   },
+   {
+    "date": "2027-01-01",
+    "w": {
+     "move": -0.42653,
+     "rec": 0.35667,
+     "dog": -0.21435,
+     "home": 0.1893,
+     "over": 0.09647,
+     "long": 0.0737
+    }
    }
   ]
  },
- "updated": "2027-01-01T02:36:20.449936+00:00",
+ "updated": "2027-01-01T21:39:58.949291+00:00",
  "summary": {
-  "wins": 30,
+  "wins": 32,
   "losses": 33,
   "pushes": 0,
   "voids": 0,
-  "pending": 2,
-  "units": -6.74,
-  "risked": 73.5,
-  "roi": -0.0917,
-  "win_pct": 0.4762
+  "pending": 5,
+  "units": -3.42,
+  "risked": 76.0,
+  "roi": -0.045,
+  "win_pct": 0.4923
  },
  "preseason": [
   {
@@ -13914,7 +14345,8 @@
    "props paused: out of Odds API credits (0 left, 50 needed). No shots props tonight."
   ],
   "2026-12-30": [],
-  "2026-12-31": []
+  "2026-12-31": [],
+  "2027-01-01": []
  },
  "record_start": "2026-12-19"
 }

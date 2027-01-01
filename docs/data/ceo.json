@@ -12394,8 +12394,8 @@
    "id": "ceo-2026-12-31-1-401920582-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:52.671976+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.893,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -12503,7 +12503,9 @@
     "cut_votes": {},
     "cut_log": []
    },
-   "reasoning": "I have a hard stop, so let's be efficient. From El Chapo's card: DraftKings has Creighton Bluejays -1.5 -112. Every bot ranked all 28 picks on the table with its own model after the debate: Joey #2, El Chapo #3, Gunnin' #4, Chode #5, Lil Angry #5, Big Boys #6, Monkey #12, Kok #21. Then 10 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 8 back it. Pushed for it: Joey, El Chapo. On board: Chode, Gunnin', Big Boys, Lil Angry. Hesitant: Monkey. Opposed: Kok. Nobody voted to cut it in any of the 10 rounds. The board has spoken."
+   "reasoning": "I have a hard stop, so let's be efficient. From El Chapo's card: DraftKings has Creighton Bluejays -1.5 -112. Every bot ranked all 28 picks on the table with its own model after the debate: Joey #2, El Chapo #3, Gunnin' #4, Chode #5, Lil Angry #5, Big Boys #6, Monkey #12, Kok #21. Then 10 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 6 of 8 back it. Pushed for it: Joey, El Chapo. On board: Chode, Gunnin', Big Boys, Lil Angry. Hesitant: Monkey. Opposed: Kok. Nobody voted to cut it in any of the 10 rounds. The board has spoken.",
+   "final": "Marquette Golden Eagles 81, Creighton Bluejays 91",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401874431",
@@ -13123,12 +13125,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.07371,
-   "rec": 0.0766,
-   "dog": -0.05635,
-   "home": -0.07186,
-   "over": -0.03521,
-   "long": 0.05831
+   "move": -0.04524,
+   "rec": 0.08109,
+   "dog": -0.05628,
+   "home": -0.04023,
+   "over": -0.03517,
+   "long": 0.05824
   },
   "segments": {
    "Market: NHL player shots": {
@@ -13156,36 +13158,36 @@
     "pl": -1.0
    },
    "League: NCAAB": {
-    "n": 23,
-    "w": 10,
+    "n": 24,
+    "w": 11,
     "l": 13,
     "p": 0,
-    "risked": 28.0,
-    "pl": 28.278
+    "risked": 29.0,
+    "pl": 29.171
    },
    "Market: SPREAD": {
-    "n": 36,
-    "w": 19,
+    "n": 37,
+    "w": 20,
     "l": 17,
     "p": 0,
-    "risked": 40.0,
-    "pl": -0.575
+    "risked": 41.0,
+    "pl": 0.318
    },
    "Odds: fav (-149 to -101)": {
-    "n": 39,
-    "w": 19,
+    "n": 40,
+    "w": 20,
     "l": 20,
     "p": 0,
-    "risked": 43.0,
-    "pl": -3.183
+    "risked": 44.0,
+    "pl": -2.29
    },
    "Signal: steam (line moved our way)": {
-    "n": 17,
-    "w": 10,
+    "n": 18,
+    "w": 11,
     "l": 7,
     "p": 0,
-    "risked": 20.0,
-    "pl": 2.55
+    "risked": 21.0,
+    "pl": 3.443
    },
    "League: NCAAW": {
     "n": 9,
@@ -13445,6 +13447,104 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Board minutes: Graded 1: 1-0-0, +0.89u. Trusting home teams more now (weight -0.072 -> -0.040). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.89,
+      "picks": [
+       {
+        "pick": "Creighton Bluejays -1.5",
+        "price": -112,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.89,
+        "final": "Marquette Golden Eagles 81, Creighton Bluejays 91"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0719,
+      "new": -0.0402,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0737,
+      "new": -0.0452,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0766,
+      "new": 0.0811,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 11,
+      "l": 7,
+      "p": 0,
+      "pl": 3.44,
+      "before": 1.136,
+      "after": 1.182
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 20,
+      "l": 17,
+      "p": 0,
+      "pl": 0.32,
+      "before": 0.982,
+      "after": 1.01
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 20,
+      "l": 20,
+      "p": 0,
+      "pl": -2.29,
+      "before": 0.912,
+      "after": 0.937
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Board minutes: Graded 4: 2-2-0, -0.24u. Trusting team records more now (weight +0.050 -> +0.077). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -17534,7 +17634,7 @@
     ]
    }
   ],
-  "graded": 63,
+  "graded": 64,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -17715,12 +17815,12 @@
    {
     "date": "2026-12-31",
     "w": {
-     "move": -0.07371,
-     "rec": 0.0766,
-     "dog": -0.05635,
-     "home": -0.07186,
-     "over": -0.03521,
-     "long": 0.05831
+     "move": -0.04524,
+     "rec": 0.08109,
+     "dog": -0.05628,
+     "home": -0.04023,
+     "over": -0.03517,
+     "long": 0.05824
     }
    }
   ]
@@ -37879,17 +37979,17 @@
    ]
   }
  },
- "updated": "2026-12-31T21:18:52.671976+00:00",
+ "updated": "2027-01-01T02:36:20.449936+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 24,
+  "wins": 25,
   "losses": 41,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 14.96,
-  "risked": 74.0,
-  "roi": 0.2022,
-  "win_pct": 0.3692
+  "pending": 3,
+  "units": 15.86,
+  "risked": 75.0,
+  "roi": 0.2115,
+  "win_pct": 0.3788
  }
 }

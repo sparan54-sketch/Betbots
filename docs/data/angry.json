@@ -2229,15 +2229,17 @@
    "id": "angry-2026-12-31-401921528-ML-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: longshot (+400 to +1000)",
     "Signal: record edge"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "Cal State Fullerton Titans 69, UC San Diego Tritons 84",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401905604",
@@ -2287,15 +2289,17 @@
    "id": "angry-2026-12-31-401905604-ML-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Signal: no strong signal"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "Middle Tennessee Blue Raiders 61, Jacksonville State Gamecocks 62",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401917387",
@@ -2345,15 +2349,17 @@
    "id": "angry-2026-12-31-401917387-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "UC San Diego Tritons 101, Cal State Fullerton Titans 92",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   }
  ],
  "brain": {
@@ -2366,12 +2372,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.00604,
-   "rec": 0.0302,
-   "dog": 0.00205,
-   "home": 0.15615,
+   "move": -0.01061,
+   "rec": 0.02785,
+   "dog": -0.0302,
+   "home": 0.15471,
    "over": 0.0,
-   "long": -0.00671
+   "long": -0.01286
   },
   "segments": {
    "League: NBA": {
@@ -2383,28 +2389,28 @@
     "pl": -0.074
    },
    "Market: SPREAD": {
-    "n": 8,
+    "n": 9,
     "w": 5,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 8.0,
-    "pl": 1.465
+    "risked": 9.0,
+    "pl": 0.465
    },
    "Odds: fav (-149 to -101)": {
-    "n": 10,
+    "n": 11,
     "w": 7,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "risked": 10.0,
-    "pl": 2.947
+    "risked": 11.0,
+    "pl": 1.947
    },
    "Signal: steam (line moved our way)": {
-    "n": 3,
+    "n": 4,
     "w": 2,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 3.0,
-    "pl": 0.726
+    "risked": 4.0,
+    "pl": -0.274
    },
    "Market: player props": {
     "n": 16,
@@ -2463,28 +2469,28 @@
     "pl": 1.682
    },
    "Market: ML": {
+    "n": 7,
+    "w": 3,
+    "l": 4,
+    "p": 0,
+    "risked": 7.0,
+    "pl": -1.318
+   },
+   "Signal: record edge": {
+    "n": 4,
+    "w": 2,
+    "l": 2,
+    "p": 0,
+    "risked": 4.0,
+    "pl": -0.338
+   },
+   "Signal: no strong signal": {
     "n": 5,
     "w": 3,
     "l": 2,
     "p": 0,
     "risked": 5.0,
-    "pl": 0.682
-   },
-   "Signal: record edge": {
-    "n": 3,
-    "w": 2,
-    "l": 1,
-    "p": 0,
-    "risked": 3.0,
-    "pl": 0.662
-   },
-   "Signal: no strong signal": {
-    "n": 4,
-    "w": 3,
-    "l": 1,
-    "p": 0,
-    "risked": 4.0,
-    "pl": 1.889
+    "pl": 0.889
    },
    "Signal: fade (line moved against)": {
     "n": 3,
@@ -2503,20 +2509,20 @@
     "pl": 0.625
    },
    "League: NCAAB": {
-    "n": 4,
+    "n": 6,
     "w": 3,
-    "l": 1,
+    "l": 3,
     "p": 0,
-    "risked": 4.0,
-    "pl": 1.646
+    "risked": 6.0,
+    "pl": -0.354
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 2,
+    "n": 3,
     "w": 1,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 2.0,
-    "pl": 0.2
+    "risked": 3.0,
+    "pl": -0.8
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 4,
@@ -2527,23 +2533,160 @@
     "pl": 4.23
    },
    "League: NCAAW": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -2.0
    },
    "Odds: longshot (+400 to +1000)": {
-    "n": 1,
+    "n": 2,
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "risked": 1.0,
-    "pl": -1.0
+    "risked": 2.0,
+    "pl": -2.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "I lernd: Graded 3: 0-3-0, -3.00u. Trusting underdogs less now (weight +0.002 -> -0.030). Hot spot: Prop odds: short dog (+100 to +199) (4-0, +4.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Cal State Fullerton Titans ML",
+        "price": 756,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Cal State Fullerton Titans 69, UC San Diego Tritons 84"
+       },
+       {
+        "pick": "Middle Tennessee Blue Raiders ML",
+        "price": 102,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Middle Tennessee Blue Raiders 61, Jacksonville State Gamecocks 62"
+       },
+       {
+        "pick": "Cal State Fullerton Titans -6.5",
+        "price": -115,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "UC San Diego Tritons 101, Cal State Fullerton Titans 92"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": 0.0021,
+      "new": -0.0302,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0067,
+      "new": -0.0129,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.006,
+      "new": -0.0106,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0302,
+      "new": 0.0278,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -0.35,
+      "before": 1.179,
+      "after": 0.969
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 3,
+      "l": 4,
+      "p": 0,
+      "pl": -1.32,
+      "before": 1.066,
+      "after": 0.895
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: no strong signal",
+      "w": 3,
+      "l": 2,
+      "p": 0,
+      "pl": 0.89,
+      "before": 1.208,
+      "after": 1.087
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: steam (line moved our way)",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.27,
+      "before": 1.081,
+      "after": 0.973
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 2,
+      "p": 0,
+      "pl": -0.34,
+      "before": 1.073,
+      "after": 0.967
+     },
+     {
+      "kind": "hot",
+      "key": "Prop odds: short dog (+100 to +199)",
+      "w": 4,
+      "l": 0,
+      "pl": 4.23
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "I lernd: Graded 4: 3-1-0, +2.05u. Trusting team records more now (weight -0.008 -> +0.030). Hot spot: Prop odds: short dog (+100 to +199) (4-0, +4.2u). Leaning in.",
@@ -3897,7 +4040,7 @@
     ]
    }
   ],
-  "graded": 13,
+  "graded": 16,
   "weight_history": [
    {
     "date": "2026-12-25",
@@ -3968,28 +4111,28 @@
    {
     "date": "2026-12-31",
     "w": {
-     "move": -0.00604,
-     "rec": 0.0302,
-     "dog": 0.00205,
-     "home": 0.15615,
+     "move": -0.01061,
+     "rec": 0.02785,
+     "dog": -0.0302,
+     "home": 0.15471,
      "over": 0.0,
-     "long": -0.00671
+     "long": -0.01286
     }
    }
   ]
  },
- "updated": "2026-12-31T21:18:27.095149+00:00",
+ "updated": "2027-01-01T02:36:20.449936+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 18,
-  "losses": 11,
+  "losses": 14,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 5.31,
-  "risked": 29.0,
-  "roi": 0.1831,
-  "win_pct": 0.6207
+  "pending": 2,
+  "units": 2.31,
+  "risked": 32.0,
+  "roi": 0.0722,
+  "win_pct": 0.5625
  }
 }

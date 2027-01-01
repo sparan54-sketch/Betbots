@@ -7403,15 +7403,17 @@
    "id": "kok-2026-12-31-401918276-SPREAD-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Fluff the pillows, we're doing a deep dive. Everyone piled on the other side. Cute. I'll take the discount. Kalshi has Stanford Cardinal +12.5 +105 (48.8% implied, 46.7% no-vig). It debuted at +10.5 -110, babe, and it's drifted 6.0% away from this side. Check the standings, sweetie: Stanford Cardinal is undervalued by ~7.3%. I have it at 50.8%, darling, so +4.1% per unit. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Mwah."
+   "reasoning": "Fluff the pillows, we're doing a deep dive. Everyone piled on the other side. Cute. I'll take the discount. Kalshi has Stanford Cardinal +12.5 +105 (48.8% implied, 46.7% no-vig). It debuted at +10.5 -110, babe, and it's drifted 6.0% away from this side. Check the standings, sweetie: Stanford Cardinal is undervalued by ~7.3%. I have it at 50.8%, darling, so +4.1% per unit. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Mwah.",
+   "final": "Stanford Cardinal 49, Clemson Tigers 71",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401912824",
@@ -7460,15 +7462,17 @@
    "id": "kok-2026-12-31-401912824-SPREAD-home",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.456,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Not to be dramatic, but this is the one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. The look at Kalshi: Auburn Tigers +29.5 -103. 50.7% implied, 48.6% fair. Gorgeous. Opened +26.5 -108; the line's moved 9.0% away from us since, and I noticed. Auburn Tigers is undervalued by roughly 28.8% by the win-loss tea. My number: 55.9% to cash, EV +10.2% per unit. My diary on fade (line moved against) plays: 14-18-0, -8.7u, so it's sized x0.80. Iconic behavior, honestly."
+   "reasoning": "Not to be dramatic, but this is the one. The herd stampeded the other way and left this price on the clearance rack. I'm shopping. The look at Kalshi: Auburn Tigers +29.5 -103. 50.7% implied, 48.6% fair. Gorgeous. Opened +26.5 -108; the line's moved 9.0% away from us since, and I noticed. Auburn Tigers is undervalued by roughly 28.8% by the win-loss tea. My number: 55.9% to cash, EV +10.2% per unit. My diary on fade (line moved against) plays: 14-18-0, -8.7u, so it's sized x0.80. Iconic behavior, honestly.",
+   "final": "LSU Tigers 91, Auburn Tigers 64",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401918271",
@@ -7574,15 +7578,17 @@
    "id": "kok-2026-12-31-401918270-SPREAD-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.429,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: fade (line moved against)"
    ],
-   "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. California Golden Bears +18.5 at -105 on DraftKings, darling: 51.2% implied and 48.9% once you take the makeup off. It debuted at +15.5 -110, babe, and it's drifted 9.0% away from this side. Records read California Golden Bears as undervalued by ~22.2%. I'm just the messenger. 55.6% to hit by my count; +8.6% a unit. Delicious. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Toodles."
+   "reasoning": "Okay, gather 'round, darlings. Everyone piled on the other side. Cute. I'll take the discount. California Golden Bears +18.5 at -105 on DraftKings, darling: 51.2% implied and 48.9% once you take the makeup off. It debuted at +15.5 -110, babe, and it's drifted 9.0% away from this side. Records read California Golden Bears as undervalued by ~22.2%. I'm just the messenger. 55.6% to hit by my count; +8.6% a unit. Delicious. Past fade (line moved against) looks went 14-18-0, -8.7u; we size it x0.80, darling. Toodles.",
+   "final": "California Golden Bears 75, Notre Dame Fighting Irish 83",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   }
  ],
  "brain": {
@@ -7595,12 +7601,12 @@
    "long": 0.1
   },
   "weights": {
-   "move": -0.34873,
-   "rec": 0.20326,
-   "dog": -0.25294,
-   "home": 0.09769,
-   "over": 0.09657,
-   "long": 0.07355
+   "move": -0.37821,
+   "rec": 0.26058,
+   "dog": -0.25159,
+   "home": 0.12801,
+   "over": 0.09651,
+   "long": 0.07364
   },
   "segments": {
    "League: NCAAB": {
@@ -7628,12 +7634,12 @@
     "pl": -7.845
    },
    "Signal: fade (line moved against)": {
-    "n": 32,
-    "w": 14,
-    "l": 18,
+    "n": 35,
+    "w": 16,
+    "l": 19,
     "p": 0,
-    "risked": 41.0,
-    "pl": -8.709
+    "risked": 45.0,
+    "pl": -6.824
    },
    "League: NFL": {
     "n": 8,
@@ -7660,12 +7666,12 @@
     "pl": -5.963
    },
    "League: NCAAW": {
-    "n": 81,
-    "w": 37,
-    "l": 44,
+    "n": 84,
+    "w": 39,
+    "l": 45,
     "p": 0,
-    "risked": 88.0,
-    "pl": -2.305
+    "risked": 92.0,
+    "pl": -0.42
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 1,
@@ -7676,20 +7682,20 @@
     "pl": -1.5
    },
    "Market: SPREAD": {
-    "n": 38,
-    "w": 20,
-    "l": 18,
+    "n": 41,
+    "w": 22,
+    "l": 19,
     "p": 0,
-    "risked": 41.0,
-    "pl": 0.928
+    "risked": 45.0,
+    "pl": 2.813
    },
    "Odds: fav (-149 to -101)": {
-    "n": 46,
-    "w": 25,
-    "l": 21,
+    "n": 49,
+    "w": 27,
+    "l": 22,
     "p": 0,
-    "risked": 50.5,
-    "pl": 1.716
+    "risked": 54.5,
+    "pl": 3.601
    },
    "Signal: no strong signal": {
     "n": 26,
@@ -7781,6 +7787,130 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Dear diary: Graded 3: 2-1-0, +1.89u. Trusting team records more now (weight +0.203 -> +0.261). Cold spot: Market: ML (18-41, -24.0u). Sizing it down. Hot spot: Odds: fav (-149 to -101) (27-22, +3.6u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 1.89,
+      "picks": [
+       {
+        "pick": "Stanford Cardinal +12.5",
+        "price": 105,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Stanford Cardinal 49, Clemson Tigers 71"
+       },
+       {
+        "pick": "Auburn Tigers +29.5",
+        "price": -103,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.46,
+        "final": "LSU Tigers 91, Auburn Tigers 64"
+       },
+       {
+        "pick": "California Golden Bears +18.5",
+        "price": -105,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.43,
+        "final": "California Golden Bears 75, Notre Dame Fighting Irish 83"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.2033,
+      "new": 0.2606,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0977,
+      "new": 0.128,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.3487,
+      "new": -0.3782,
+      "n": 3,
+      "w": 2,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: fade (line moved against)",
+      "w": 16,
+      "l": 19,
+      "p": 0,
+      "pl": -6.82,
+      "before": 0.769,
+      "after": 0.826
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 22,
+      "l": 19,
+      "p": 0,
+      "pl": 2.81,
+      "before": 1.028,
+      "after": 1.082
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 27,
+      "l": 22,
+      "p": 0,
+      "pl": 3.6,
+      "before": 1.045,
+      "after": 1.091
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 39,
+      "l": 45,
+      "p": 0,
+      "pl": -0.42,
+      "before": 0.964,
+      "after": 0.994
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 18,
+      "l": 41,
+      "pl": -23.98
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 27,
+      "l": 22,
+      "pl": 3.6
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Dear diary: Graded 5: 1-4-0, -2.64u. Trusting home teams less now (weight +0.176 -> +0.098). Cold spot: Market: ML (18-41, -24.0u). Sizing it down.",
@@ -13045,7 +13175,7 @@
     "text": "Dear diary: Graded 5: 1-4-0, -5.53u. Trusting team records less now (weight +0.500 -> +0.417). Cold spot: Market: ML (1-4, -5.5u). Sizing it down."
    }
   ],
-  "graded": 112,
+  "graded": 115,
   "weight_history": [
    {
     "date": "2026-12-06",
@@ -13292,27 +13422,27 @@
    {
     "date": "2026-12-31",
     "w": {
-     "move": -0.34873,
-     "rec": 0.20326,
-     "dog": -0.25294,
-     "home": 0.09769,
-     "over": 0.09657,
-     "long": 0.07355
+     "move": -0.37821,
+     "rec": 0.26058,
+     "dog": -0.25159,
+     "home": 0.12801,
+     "over": 0.09651,
+     "long": 0.07364
     }
    }
   ]
  },
- "updated": "2026-12-31T21:18:27.095149+00:00",
+ "updated": "2027-01-01T02:36:20.449936+00:00",
  "summary": {
-  "wins": 28,
-  "losses": 32,
+  "wins": 30,
+  "losses": 33,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -8.62,
-  "risked": 69.5,
-  "roi": -0.124,
-  "win_pct": 0.4667
+  "pending": 2,
+  "units": -6.74,
+  "risked": 73.5,
+  "roi": -0.0917,
+  "win_pct": 0.4762
  },
  "preseason": [
   {

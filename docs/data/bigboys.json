@@ -6388,15 +6388,17 @@
    "id": "bigboys-2026-12-31-401910231-PROP-over",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.826,
    "segments": [
     "Play: Heaviest player",
     "Prop: NBA assists",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Tachiai! Here's the charge. 265 pounds of Sharpe. Heaviest priced player in the building. Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. Day'Ron Sharpe Over 3.5 assists tips the scale at -121 on Kalshi (54.8% implied, 52.4% lean). Scale says 56.7% to hit and +3.5% per unit. Memory: fav (-149 to -101) plays are 12-20-0, -10.2u (sizing x0.35). Throw the salt for luck. Weigh-in: Day'Ron Sharpe is listed at 265 lbs on the Brooklyn Nets roster (ESPN), the heaviest player with a prop posted in this game."
+   "reasoning": "Tachiai! Here's the charge. 265 pounds of Sharpe. Heaviest priced player in the building. Every great dynasty in sports history had a big man. I'm not saying it's science. I'm saying it's science. Day'Ron Sharpe Over 3.5 assists tips the scale at -121 on Kalshi (54.8% implied, 52.4% lean). Scale says 56.7% to hit and +3.5% per unit. Memory: fav (-149 to -101) plays are 12-20-0, -10.2u (sizing x0.35). Throw the salt for luck. Weigh-in: Day'Ron Sharpe is listed at 265 lbs on the Brooklyn Nets roster (ESPN), the heaviest player with a prop posted in this game.",
+   "final": "Day'Ron Sharpe: 5 assists",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401910233",
@@ -6591,15 +6593,17 @@
    "id": "bigboys-2026-12-31-401891812-ML-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Big side",
     "League: NHL",
     "Market: ML",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Keaton Middleton (240 lbs) outweighs Anders Lee (234 lbs). On DraftKings's scale: Colorado Avalanche ML -130, 56.5% implied, 54.3% fair. Records say Colorado Avalanche is overvalued by ~5.7%. Weigh-in result: 56.5% to cash, -0.1% a unit. Memory: ML plays are 2-6-0, -6.1u (sizing x0.51). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Keaton Middleton (240 lbs) vs Anders Lee (234 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Chanko's on the stove and the card's on the board. Not enough props today, so I take the big side: Keaton Middleton (240 lbs) outweighs Anders Lee (234 lbs). On DraftKings's scale: Colorado Avalanche ML -130, 56.5% implied, 54.3% fair. Records say Colorado Avalanche is overvalued by ~5.7%. Weigh-in result: 56.5% to cash, -0.1% a unit. Memory: ML plays are 2-6-0, -6.1u (sizing x0.51). Fallback play: not enough verified  plays today, so this one comes from outside the specialty. Out of the ring, into the money. Big side: Keaton Middleton (240 lbs) vs Anders Lee (234 lbs), heaviest on each roster (ESPN).",
+   "final": "Colorado Avalanche 1, Utah Mammoth 2",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   }
  ],
  "brain": {
@@ -6615,15 +6619,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.17608,
-   "rec": -0.02357,
-   "dog": -0.15084,
-   "home": -0.03081,
-   "over": 0.15981,
-   "long": -0.05079,
-   "heavy": 0.06087,
-   "philly": 0.07636,
-   "russian": -0.15016
+   "move": 0.17578,
+   "rec": -0.01374,
+   "dog": -0.15048,
+   "home": 0.00332,
+   "over": 0.18552,
+   "long": -0.05067,
+   "heavy": 0.04699,
+   "philly": 0.07642,
+   "russian": -0.14956
   },
   "segments": {
    "Play: Russian hockey": {
@@ -6643,28 +6647,28 @@
     "pl": -10.178
    },
    "Prop side: Over": {
-    "n": 22,
-    "w": 9,
+    "n": 23,
+    "w": 10,
     "l": 13,
     "p": 0,
-    "risked": 22.5,
-    "pl": -5.953
+    "risked": 23.5,
+    "pl": -5.127
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 32,
-    "w": 12,
+    "n": 33,
+    "w": 13,
     "l": 20,
     "p": 0,
-    "risked": 32.5,
-    "pl": -10.232
+    "risked": 33.5,
+    "pl": -9.406
    },
    "Play: Heaviest player": {
-    "n": 14,
-    "w": 4,
+    "n": 15,
+    "w": 5,
     "l": 10,
     "p": 0,
-    "risked": 15.0,
-    "pl": -7.928
+    "risked": 16.0,
+    "pl": -7.102
    },
    "Prop odds: short dog (+100 to +199)": {
     "n": 2,
@@ -6715,12 +6719,12 @@
     "pl": -9.0
    },
    "Prop: NBA assists": {
-    "n": 2,
-    "w": 1,
+    "n": 3,
+    "w": 2,
     "l": 1,
     "p": 0,
-    "risked": 2.0,
-    "pl": -0.138
+    "risked": 3.0,
+    "pl": 0.688
    },
    "Play: Philly grad": {
     "n": 5,
@@ -6739,36 +6743,36 @@
     "pl": -2.393
    },
    "Play: Big side": {
-    "n": 31,
+    "n": 32,
     "w": 17,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 52.0,
-    "pl": -1.167
+    "risked": 53.0,
+    "pl": -2.167
    },
    "League: NHL": {
-    "n": 8,
+    "n": 9,
     "w": 3,
-    "l": 5,
-    "p": 0,
-    "risked": 12.0,
-    "pl": -3.541
-   },
-   "Market: ML": {
-    "n": 8,
-    "w": 2,
     "l": 6,
     "p": 0,
-    "risked": 12.5,
-    "pl": -6.143
+    "risked": 13.0,
+    "pl": -4.541
+   },
+   "Market: ML": {
+    "n": 9,
+    "w": 2,
+    "l": 7,
+    "p": 0,
+    "risked": 13.5,
+    "pl": -7.143
    },
    "Odds: fav (-149 to -101)": {
-    "n": 31,
+    "n": 32,
     "w": 17,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 49.0,
-    "pl": -0.018
+    "risked": 50.0,
+    "pl": -1.018
    },
    "Play: Lightest on team": {
     "n": 9,
@@ -6860,6 +6864,142 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Dojo notes: Graded 2: 1-1-0, -0.17u. Trusting home teams more now (weight -0.031 -> +0.003). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-9, +4.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.17,
+      "picks": [
+       {
+        "pick": "Day'Ron Sharpe Over 3.5 assists",
+        "price": -121,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.83,
+        "final": "Day'Ron Sharpe: 5 assists"
+       },
+       {
+        "pick": "Colorado Avalanche ML",
+        "price": -130,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Colorado Avalanche 1, Utah Mammoth 2"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0308,
+      "new": 0.0033,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1598,
+      "new": 0.1855,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0609,
+      "new": 0.047,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0236,
+      "new": -0.0137,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA assists",
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "pl": 0.69,
+      "before": 0.984,
+      "after": 1.076
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 3,
+      "l": 6,
+      "p": 0,
+      "pl": -4.54,
+      "before": 0.79,
+      "after": 0.748
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Heaviest player",
+      "w": 5,
+      "l": 10,
+      "p": 0,
+      "pl": -7.1,
+      "before": 0.625,
+      "after": 0.666
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Over",
+      "w": 10,
+      "l": 13,
+      "p": 0,
+      "pl": -5.13,
+      "before": 0.759,
+      "after": 0.794
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 7,
+      "p": 0,
+      "pl": -7.14,
+      "before": 0.67,
+      "after": 0.639
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 15,
+      "l": 9,
+      "pl": 3.98
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Dojo notes: Graded 5: 0-5-0, -6.00u. Trusting overs less now (weight +0.261 -> +0.160). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (15-9, +4.0u). Leaning in.",
@@ -10992,7 +11132,7 @@
     ]
    }
   ],
-  "graded": 80,
+  "graded": 82,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11221,15 +11361,15 @@
    {
     "date": "2026-12-31",
     "w": {
-     "move": 0.17608,
-     "rec": -0.02357,
-     "dog": -0.15084,
-     "home": -0.03081,
-     "over": 0.15981,
-     "long": -0.05079,
-     "heavy": 0.06087,
-     "philly": 0.07636,
-     "russian": -0.15016
+     "move": 0.17578,
+     "rec": -0.01374,
+     "dog": -0.15048,
+     "home": 0.00332,
+     "over": 0.18552,
+     "long": -0.05067,
+     "heavy": 0.04699,
+     "philly": 0.07642,
+     "russian": -0.14956
     }
    }
   ]
@@ -11278,18 +11418,18 @@
    "No first-basket pick today: no ODDS_API_KEY, so there's no verified first-basket price. No Russian hockey player pick today: no prop on Artem Duda, Aydar Suniev, Daniil But, Dmitri Simashev and others was priced in his range."
   ]
  },
- "updated": "2026-12-31T21:18:27.095149+00:00",
+ "updated": "2027-01-01T02:36:20.449936+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 27,
-  "losses": 32,
+  "wins": 28,
+  "losses": 33,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -10.07,
-  "risked": 79.5,
-  "roi": -0.1267,
-  "win_pct": 0.4576
+  "pending": 3,
+  "units": -10.25,
+  "risked": 81.5,
+  "roi": -0.1258,
+  "win_pct": 0.459
  },
  "record_start": "2026-12-19"
 }

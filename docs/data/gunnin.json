@@ -6282,15 +6282,17 @@
    "id": "gunnin-2026-12-31-401918270-ML-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: High Noon (+500 or longer)",
     "League: NCAAW",
     "Market: ML",
     "Odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Lemme tell y'all a story. Clear the street, it's HIGH NOON. Today's long rifle shot. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Kalshi has California Golden Bears ML +1775 (5.3% implied, 5.2% no-vig). It was +750 at sunup; 3.3% of movement away from us since, darlin'. Records say California Golden Bears is undervalued by ~37.1%. I r-reckon 4.3% to cash, -19.5% a unit. Memory: moonshot (+1001 and up) plays are 5-18-0, +41.0u (sizing x0.91). Dry spell on the prairie. Daily-minimum play, small b-bet. Keep your powder dry. Takin' the juice out, the favorite's 95% to win."
+   "reasoning": "Lemme tell y'all a story. Clear the street, it's HIGH NOON. Today's long rifle shot. Favorite's priced like a sure thing. Ain't no such thing as sure on this ranch. Kalshi has California Golden Bears ML +1775 (5.3% implied, 5.2% no-vig). It was +750 at sunup; 3.3% of movement away from us since, darlin'. Records say California Golden Bears is undervalued by ~37.1%. I r-reckon 4.3% to cash, -19.5% a unit. Memory: moonshot (+1001 and up) plays are 5-18-0, +41.0u (sizing x0.91). Dry spell on the prairie. Daily-minimum play, small b-bet. Keep your powder dry. Takin' the juice out, the favorite's 95% to win.",
+   "final": "California Golden Bears 75, Notre Dame Fighting Irish 83",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401910232",
@@ -6410,15 +6412,17 @@
    "id": "gunnin-2026-12-31-401919340-ML-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: moonshot (+1001 and up)",
     "Signal: too obvious"
    ],
-   "reasoning": "Grab a sweet tea, this'll take a minute. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Over yonder at Kalshi: Tennessee State Lady Tigers ML +2243. That's 4.3% implied, 4.2% once ya drain the juice. The ledger's got Tennessee State Lady Tigers undervalued by about 29.5%, s-sugar. Gut and pencil both say 3.5%, EV -17.9%. My moonshot (+1001 and up) shots have gone 5-18-0 for +41.0u; sizin' her x0.50. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Gunnin' and g-gunnin'. No-vig, the favorite's 96% to win."
+   "reasoning": "Grab a sweet tea, this'll take a minute. Everybody's sayin' the favorite's a lock. That's exactly why it's t-too obvious. Over yonder at Kalshi: Tennessee State Lady Tigers ML +2243. That's 4.3% implied, 4.2% once ya drain the juice. The ledger's got Tennessee State Lady Tigers undervalued by about 29.5%, s-sugar. Gut and pencil both say 3.5%, EV -17.9%. My moonshot (+1001 and up) shots have gone 5-18-0 for +41.0u; sizin' her x0.50. Slim pickins on the board today: no true edge, so it's the minimum shot, kept small. Gunnin' and g-gunnin'. No-vig, the favorite's 96% to win.",
+   "final": "Tennessee State Lady Tigers 52, Southern Indiana Screaming Eagles 62",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401891812",
@@ -6480,14 +6484,16 @@
    "id": "gunnin-2026-12-31-401891812-PROP-over",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Market: player props",
     "Prop: NHL anytime goal",
     "Prop odds: moonshot (+1001 and up)"
    ],
-   "reasoning": "Dust off your b-boots for this one. Kulak anytime goal. I got a f-f-feelin' in my spurs. Fella by the food court let me p-polish his ostrich boots. I took it as a sign. Kalshi done priced Brett Kulak anytime goal at +2243 (4.3% implied, 4.2% fair). 3.5% she comes home; that's -17.0% a unit by my c-count. Memory: player props plays are 0-4-0, -4.0u (sizing x0.35). Dry spell on the prairie. Daily-minimum play, small b-bet. Happy trails."
+   "reasoning": "Dust off your b-boots for this one. Kulak anytime goal. I got a f-f-feelin' in my spurs. Fella by the food court let me p-polish his ostrich boots. I took it as a sign. Kalshi done priced Brett Kulak anytime goal at +2243 (4.3% implied, 4.2% fair). 3.5% she comes home; that's -17.0% a unit by my c-count. Memory: player props plays are 0-4-0, -4.0u (sizing x0.35). Dry spell on the prairie. Daily-minimum play, small b-bet. Happy trails.",
+   "final": "Brett Kulak: 0 goals",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401893041",
@@ -6573,25 +6579,25 @@
    "tennis": 0.12
   },
   "weights": {
-   "move": 0.09246,
-   "rec": -0.01638,
-   "dog": -0.17094,
-   "home": 0.04323,
+   "move": 0.0932,
+   "rec": -0.02406,
+   "dog": -0.17519,
+   "home": 0.04778,
    "over": 0.00107,
-   "long": -0.0362,
-   "due": 0.27171,
-   "hot": 0.34523,
-   "obvious": 0.13694,
+   "long": -0.04077,
+   "due": 0.27177,
+   "hot": 0.34513,
+   "obvious": 0.1357,
    "tennis": 0.12
   },
   "segments": {
    "Play: High Noon (+500 or longer)": {
-    "n": 15,
+    "n": 16,
     "w": 2,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 16.5,
-    "pl": 9.1
+    "risked": 17.5,
+    "pl": 8.1
    },
    "League: NCAAB": {
     "n": 34,
@@ -6602,12 +6608,12 @@
     "pl": 10.2
    },
    "Market: ML": {
-    "n": 56,
+    "n": 58,
     "w": 8,
-    "l": 48,
+    "l": 50,
     "p": 0,
-    "risked": 83.0,
-    "pl": -6.444
+    "risked": 85.0,
+    "pl": -8.444
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 12,
@@ -6626,12 +6632,12 @@
     "pl": -23.05
    },
    "Signal: too obvious": {
-    "n": 34,
+    "n": 35,
     "w": 5,
-    "l": 29,
+    "l": 30,
     "p": 0,
-    "risked": 51.5,
-    "pl": 0.85
+    "risked": 52.5,
+    "pl": -0.15
    },
    "League: NHL": {
     "n": 9,
@@ -6666,20 +6672,20 @@
     "pl": 3.45
    },
    "League: NCAAW": {
-    "n": 4,
+    "n": 6,
     "w": 0,
-    "l": 4,
+    "l": 6,
     "p": 0,
-    "risked": 4.5,
-    "pl": -4.5
+    "risked": 6.5,
+    "pl": -6.5
    },
    "Odds: moonshot (+1001 and up)": {
-    "n": 23,
+    "n": 25,
     "w": 5,
-    "l": 18,
+    "l": 20,
     "p": 0,
-    "risked": 23.0,
-    "pl": 41.0
+    "risked": 25.0,
+    "pl": 39.0
    },
    "League: NBA": {
     "n": 15,
@@ -6762,12 +6768,12 @@
     "pl": -0.074
    },
    "Market: player props": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 4.0,
-    "pl": -4.0
+    "risked": 5.0,
+    "pl": -5.0
    },
    "Prop: NFL anytime touchdown": {
     "n": 1,
@@ -6778,23 +6784,167 @@
     "pl": -1.0
    },
    "Prop odds: moonshot (+1001 and up)": {
+    "n": 5,
+    "w": 0,
+    "l": 5,
+    "p": 0,
+    "risked": 5.0,
+    "pl": -5.0
+   },
+   "Prop: NHL anytime goal": {
     "n": 4,
     "w": 0,
     "l": 4,
     "p": 0,
     "risked": 4.0,
     "pl": -4.0
-   },
-   "Prop: NHL anytime goal": {
-    "n": 3,
-    "w": 0,
-    "l": 3,
-    "p": 0,
-    "risked": 3.0,
-    "pl": -3.0
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Campfire notes: Graded 3: 0-3-0, -3.00u. Trusting team records less now (weight -0.016 -> -0.024). Cold spot: Odds: dog (+200 to +399) (6-31, -23.1u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-20, +39.0u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "California Golden Bears ML",
+        "price": 1775,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "California Golden Bears 75, Notre Dame Fighting Irish 83"
+       },
+       {
+        "pick": "Tennessee State Lady Tigers ML",
+        "price": 2243,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Tennessee State Lady Tigers 52, Southern Indiana Screaming Eagles 62"
+       },
+       {
+        "pick": "Brett Kulak anytime goal",
+        "price": 2243,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Brett Kulak: 0 goals"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0164,
+      "new": -0.0241,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "long",
+      "name": "longshots",
+      "old": -0.0362,
+      "new": -0.0408,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0432,
+      "new": 0.0478,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.1709,
+      "new": -0.1752,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NHL anytime goal",
+      "w": 0,
+      "l": 4,
+      "p": 0,
+      "pl": -4.0,
+      "before": 0.726,
+      "after": 0.67
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -5.0,
+      "before": 0.67,
+      "after": 0.625
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: moonshot (+1001 and up)",
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -5.0,
+      "before": 0.67,
+      "after": 0.625
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 6,
+      "p": 0,
+      "pl": -6.5,
+      "before": 0.646,
+      "after": 0.607
+     },
+     {
+      "kind": "segment",
+      "key": "Market: ML",
+      "w": 8,
+      "l": 50,
+      "p": 0,
+      "pl": -8.44,
+      "before": 0.897,
+      "after": 0.87
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 6,
+      "l": 31,
+      "pl": -23.05
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 5,
+      "l": 20,
+      "pl": 39.0
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Campfire notes: Graded 4: 0-4-0, -4.00u. Trusting team records less now (weight -0.011 -> -0.016). Cold spot: Odds: dog (+200 to +399) (6-31, -23.1u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (5-18, +41.0u). Leaning in.",
@@ -11352,7 +11502,7 @@
     ]
    }
   ],
-  "graded": 74,
+  "graded": 76,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11597,31 +11747,31 @@
    {
     "date": "2026-12-31",
     "w": {
-     "move": 0.09246,
-     "rec": -0.01638,
-     "dog": -0.17094,
-     "home": 0.04323,
+     "move": 0.0932,
+     "rec": -0.02406,
+     "dog": -0.17519,
+     "home": 0.04778,
      "over": 0.00107,
-     "long": -0.0362,
-     "due": 0.27171,
-     "hot": 0.34523,
-     "obvious": 0.13694,
+     "long": -0.04077,
+     "due": 0.27177,
+     "hot": 0.34513,
+     "obvious": 0.1357,
      "tennis": 0.12
     }
    }
   ]
  },
- "updated": "2026-12-31T21:18:27.095149+00:00",
+ "updated": "2027-01-01T02:36:20.449936+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 13,
-  "losses": 67,
+  "losses": 70,
   "pushes": 0,
   "voids": 3,
-  "pending": 5,
-  "units": -4.32,
-  "risked": 116.5,
-  "roi": -0.0371,
-  "win_pct": 0.1625
+  "pending": 2,
+  "units": -7.32,
+  "risked": 119.5,
+  "roi": -0.0613,
+  "win_pct": 0.1566
  }
 }

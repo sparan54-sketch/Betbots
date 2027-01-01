@@ -5675,15 +5675,17 @@
    "id": "monkey-2026-12-31-401912824-SPREAD-away",
    "date": "2026-12-31",
    "made_at": "2026-12-31T21:18:27.095149+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Badge on, beacon on. The tape says do not enter. The line says enter. Logged at DraftKings: LSU Tigers -29.5 -112, 52.8% implied, 50.4% no-vig. Opened -26.5 -112; market has shifted 9.0% toward this side. Records say LSU Tigers is overvalued by ~28.8%. On the record: 54.9%, +3.8% per unit. File on no back-to-back plays: 23-30-0, -11.6u; sized x0.55. Back on patrol."
+   "reasoning": "Badge on, beacon on. The tape says do not enter. The line says enter. Logged at DraftKings: LSU Tigers -29.5 -112, 52.8% implied, 50.4% no-vig. Opened -26.5 -112; market has shifted 9.0% toward this side. Records say LSU Tigers is overvalued by ~28.8%. On the record: 54.9%, +3.8% per unit. File on no back-to-back plays: 23-30-0, -11.6u; sized x0.55. Back on patrol.",
+   "final": "LSU Tigers 91, Auburn Tigers 64",
+   "graded_at": "2027-01-01T02:36:20.449936+00:00"
   },
   {
    "event_id": "401912829",
@@ -5874,23 +5876,23 @@
    "rest": 0.06
   },
   "weights": {
-   "move": 0.07166,
-   "rec": -0.03487,
-   "dog": -0.08421,
-   "home": -0.08997,
+   "move": 0.042,
+   "rec": 0.01257,
+   "dog": -0.08411,
+   "home": -0.05695,
    "over": 0.0,
-   "long": -0.02563,
-   "proj": 0.18681,
+   "long": -0.0256,
+   "proj": 0.18673,
    "rest": 0.06149
   },
   "segments": {
    "League: NCAAW": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 4.5,
-    "pl": -4.5
+    "risked": 5.5,
+    "pl": -5.5
    },
    "Market: ML": {
     "n": 14,
@@ -5909,12 +5911,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 53,
+    "n": 54,
     "w": 23,
-    "l": 30,
+    "l": 31,
     "p": 0,
-    "risked": 81.5,
-    "pl": -11.564
+    "risked": 82.5,
+    "pl": -12.564
    },
    "League: NFL": {
     "n": 15,
@@ -5925,20 +5927,20 @@
     "pl": 2.644
    },
    "Market: SPREAD": {
-    "n": 56,
+    "n": 57,
     "w": 30,
-    "l": 26,
+    "l": 27,
     "p": 0,
-    "risked": 92.5,
-    "pl": 1.907
+    "risked": 93.5,
+    "pl": 0.907
    },
    "Odds: fav (-149 to -101)": {
-    "n": 53,
+    "n": 54,
     "w": 27,
-    "l": 26,
+    "l": 27,
     "p": 0,
-    "risked": 89.5,
-    "pl": -0.105
+    "risked": 90.5,
+    "pl": -1.105
    },
    "Play: The Lock": {
     "n": 14,
@@ -6046,6 +6048,84 @@
    }
   },
   "lessons": [
+   {
+    "date": "2026-12-31",
+    "text": "Incident report: Graded 1: 0-1-0, -1.00u. Trusting team records more now (weight -0.035 -> +0.013). Cold spot: Rest: no back-to-back (23-31, -12.6u). Sizing it down. Hot spot: Play: The Lock (8-6, +5.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "LSU Tigers -29.5",
+        "price": -112,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "LSU Tigers 91, Auburn Tigers 64"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0349,
+      "new": 0.0126,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.09,
+      "new": -0.057,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.0717,
+      "new": 0.042,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAW",
+      "w": 0,
+      "l": 5,
+      "p": 0,
+      "pl": -5.5,
+      "before": 0.646,
+      "after": 0.607
+     },
+     {
+      "kind": "cold",
+      "key": "Rest: no back-to-back",
+      "w": 23,
+      "l": 31,
+      "pl": -12.56
+     },
+     {
+      "kind": "hot",
+      "key": "Play: The Lock",
+      "w": 8,
+      "l": 6,
+      "pl": 5.92
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "text": "Incident report: Graded 4: 0-4-0, -5.50u. Trusting home teams more now (weight -0.161 -> -0.090). Cold spot: Rest: no back-to-back (23-30, -11.6u). Sizing it down. Hot spot: Play: The Lock (8-6, +5.9u). Leaning in.",
@@ -10242,7 +10322,7 @@
     ]
    }
   ],
-  "graded": 70,
+  "graded": 71,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -10429,13 +10509,13 @@
    {
     "date": "2026-12-31",
     "w": {
-     "move": 0.07166,
-     "rec": -0.03487,
-     "dog": -0.08421,
-     "home": -0.08997,
+     "move": 0.042,
+     "rec": 0.01257,
+     "dog": -0.08411,
+     "home": -0.05695,
      "over": 0.0,
-     "long": -0.02563,
-     "proj": 0.18681,
+     "long": -0.0256,
+     "proj": 0.18673,
      "rest": 0.06149
     }
    }
@@ -10465,18 +10545,18 @@
    ]
   }
  },
- "updated": "2026-12-31T21:18:27.095149+00:00",
+ "updated": "2027-01-01T02:36:20.449936+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 30,
-  "losses": 30,
+  "losses": 31,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -2.16,
-  "risked": 101.0,
-  "roi": -0.0214,
-  "win_pct": 0.5
+  "pending": 4,
+  "units": -3.16,
+  "risked": 102.0,
+  "roi": -0.031,
+  "win_pct": 0.4918
  },
  "scoresheets": {
   "2026-12-18": [

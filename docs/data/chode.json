@@ -8673,15 +8673,17 @@
    "id": "chode-2027-01-01-401893046-SPREAD-away",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 1.65,
    "segments": [
     "Play: Kok Fade",
     "League: NHL",
     "Market: SPREAD",
     "Odds: short dog (+100 to +199)"
    ],
-   "reasoning": "*kicks the recliner back* KOK FADE. Somebody check on Kok Bot's owner, because Pittsburgh Penguins ML is a cry for help. I'm taking the other side and buying a new recliner with his money. Sittin' at DraftKings: Minnesota Wild -1.5 +110, 47.6% implied, 45.7% real. Line came out -1.5 +140. Moved 5.7% toward this side since. That's the money talkin'. Minnesota Wild is overvalued by ~2.5% going off the records. I got it 43.8% to hit, -8.1% a unit. Memory: SPREAD plays are 17-33-0, -27.0u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Wake me up when it cashes. Faded Kok's Pittsburgh Penguins ML +190: my number on it was 27.2%, EV -21.2%; the exact other side was out of range, so this is the in-range fade of the same game."
+   "reasoning": "*kicks the recliner back* KOK FADE. Somebody check on Kok Bot's owner, because Pittsburgh Penguins ML is a cry for help. I'm taking the other side and buying a new recliner with his money. Sittin' at DraftKings: Minnesota Wild -1.5 +110, 47.6% implied, 45.7% real. Line came out -1.5 +140. Moved 5.7% toward this side since. That's the money talkin'. Minnesota Wild is overvalued by ~2.5% going off the records. I got it 43.8% to hit, -8.1% a unit. Memory: SPREAD plays are 17-33-0, -27.0u (sizing x0.35). Thin board: no true edge here; this is the daily-minimum play, kept small. Wake me up when it cashes. Faded Kok's Pittsburgh Penguins ML +190: my number on it was 27.2%, EV -21.2%; the exact other side was out of range, so this is the in-range fade of the same game.",
+   "final": "Minnesota Wild 5, Pittsburgh Penguins 2",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910235",
@@ -8730,15 +8732,17 @@
    "id": "chode-2027-01-01-401910235-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.5,
    "segments": [
     "Play: Home Dog",
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "*finishes a cold one* HOME DOG of the night. Getting points at home? The couch loves a home dog. DraftKings's got Washington Wizards +11.5 at -104: 51.0% implied, 48.6% without the juice. It opened +13.5 -110 and the sharps pushed it 5.6% toward us. Looked it up between commercials: Washington Wizards, undervalued by ~2.4%. Call it 50.5% to land and -0.9% per unit. My SPREAD plays: 17-33-0, -27.0u, so it's x0.39. Thin board: no true edge here; this is the daily-minimum play, kept small. Back to the game."
+   "reasoning": "*finishes a cold one* HOME DOG of the night. Getting points at home? The couch loves a home dog. DraftKings's got Washington Wizards +11.5 at -104: 51.0% implied, 48.6% without the juice. It opened +13.5 -110 and the sharps pushed it 5.6% toward us. Looked it up between commercials: Washington Wizards, undervalued by ~2.4%. Call it 50.5% to land and -0.9% per unit. My SPREAD plays: 17-33-0, -27.0u, so it's x0.39. Thin board: no true edge here; this is the daily-minimum play, kept small. Back to the game.",
+   "final": "San Antonio Spurs 120, Washington Wizards 101",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910239",
@@ -8866,22 +8870,22 @@
    "sharp": 0.5
   },
   "weights": {
-   "move": 0.26759,
-   "rec": 0.12661,
-   "dog": -0.30547,
-   "home": -0.08786,
+   "move": 0.2701,
+   "rec": 0.11855,
+   "dog": -0.2713,
+   "home": -0.15135,
    "over": 0.00217,
-   "long": -0.23599,
-   "sharp": 0.26734
+   "long": -0.23591,
+   "sharp": 0.2679
   },
   "segments": {
    "Play: Kok Fade": {
-    "n": 23,
-    "w": 7,
+    "n": 24,
+    "w": 8,
     "l": 16,
     "p": 0,
-    "risked": 35.0,
-    "pl": -14.45
+    "risked": 36.5,
+    "pl": -12.8
    },
    "League: NCAAW": {
     "n": 22,
@@ -8892,20 +8896,20 @@
     "pl": -12.747
    },
    "Market: SPREAD": {
-    "n": 50,
-    "w": 17,
-    "l": 33,
+    "n": 52,
+    "w": 18,
+    "l": 34,
     "p": 0,
-    "risked": 75.0,
-    "pl": -27.038
+    "risked": 78.0,
+    "pl": -26.888
    },
    "Odds: fav (-149 to -101)": {
-    "n": 71,
+    "n": 72,
     "w": 30,
-    "l": 41,
+    "l": 42,
     "p": 0,
-    "risked": 100.5,
-    "pl": -21.272
+    "risked": 102.0,
+    "pl": -22.772
    },
    "League: NCAAB": {
     "n": 14,
@@ -8924,12 +8928,12 @@
     "pl": -19.936
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 35,
-    "w": 10,
+    "n": 36,
+    "w": 11,
     "l": 25,
     "p": 0,
-    "risked": 58.0,
-    "pl": -19.85
+    "risked": 59.5,
+    "pl": -18.2
    },
    "Signal: sharp money": {
     "n": 26,
@@ -8964,20 +8968,20 @@
     "pl": -4.2
    },
    "Play: Home Dog": {
-    "n": 22,
+    "n": 23,
     "w": 10,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "risked": 35.0,
-    "pl": -4.123
+    "risked": 36.5,
+    "pl": -5.623
    },
    "League: NHL": {
-    "n": 19,
-    "w": 5,
+    "n": 20,
+    "w": 6,
     "l": 14,
     "p": 0,
-    "risked": 30.5,
-    "pl": -14.803
+    "risked": 32.0,
+    "pl": -13.153
    },
    "League: UCL": {
     "n": 1,
@@ -9004,12 +9008,12 @@
     "pl": -5.193
    },
    "League: NBA": {
-    "n": 29,
+    "n": 30,
     "w": 15,
-    "l": 14,
+    "l": 15,
     "p": 0,
-    "risked": 44.5,
-    "pl": 0.486
+    "risked": 46.0,
+    "pl": -1.014
    },
    "Odds: longshot (+400 to +1000)": {
     "n": 6,
@@ -9061,6 +9065,125 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Chode notes: Graded 2: 1-1-0, +0.15u. Trusting home teams less now (weight -0.088 -> -0.151). Cold spot: Market: SPREAD (18-34, -26.9u). Sizing it down.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": 0.15,
+      "picks": [
+       {
+        "pick": "Minnesota Wild -1.5",
+        "price": 110,
+        "units": 1.5,
+        "result": "win",
+        "pl": 1.65,
+        "final": "Minnesota Wild 5, Pittsburgh Penguins 2"
+       },
+       {
+        "pick": "Washington Wizards +11.5",
+        "price": -104,
+        "units": 1.5,
+        "result": "loss",
+        "pl": -1.5,
+        "final": "San Antonio Spurs 120, Washington Wizards 101"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0879,
+      "new": -0.1514,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.3055,
+      "new": -0.2713,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1266,
+      "new": 0.1186,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.2676,
+      "new": 0.2701,
+      "n": 2,
+      "w": 1,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Kok Fade",
+      "w": 8,
+      "l": 16,
+      "p": 0,
+      "pl": -12.8,
+      "before": 0.611,
+      "after": 0.656
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 15,
+      "l": 15,
+      "p": 0,
+      "pl": -1.01,
+      "before": 1.014,
+      "after": 0.972
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Home Dog",
+      "w": 10,
+      "l": 13,
+      "p": 0,
+      "pl": -5.62,
+      "before": 0.869,
+      "after": 0.831
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 11,
+      "l": 25,
+      "p": 0,
+      "pl": -18.2,
+      "before": 0.635,
+      "after": 0.665
+     },
+     {
+      "kind": "cold",
+      "key": "Market: SPREAD",
+      "w": 18,
+      "l": 34,
+      "pl": -26.89
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "text": "Chode notes: Graded 4: 2-2-0, -0.68u. Trusting line movement less now (weight +0.323 -> +0.268). Cold spot: Market: SPREAD (17-33, -27.0u). Sizing it down.",
@@ -15093,7 +15216,7 @@
     ]
    }
   ],
-  "graded": 121,
+  "graded": 123,
   "weight_history": [
    {
     "date": "2026-12-08",
@@ -15362,28 +15485,28 @@
    {
     "date": "2027-01-01",
     "w": {
-     "move": 0.26759,
-     "rec": 0.12661,
-     "dog": -0.30547,
-     "home": -0.08786,
+     "move": 0.2701,
+     "rec": 0.11855,
+     "dog": -0.2713,
+     "home": -0.15135,
      "over": 0.00217,
-     "long": -0.23599,
-     "sharp": 0.26734
+     "long": -0.23591,
+     "sharp": 0.2679
     }
    }
   ]
  },
- "updated": "2027-01-01T21:39:58.949291+00:00",
+ "updated": "2027-01-02T02:34:57.539205+00:00",
  "summary": {
-  "wins": 21,
-  "losses": 44,
+  "wins": 22,
+  "losses": 45,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -36.06,
-  "risked": 94.5,
-  "roi": -0.3816,
-  "win_pct": 0.3231
+  "pending": 3,
+  "units": -35.91,
+  "risked": 97.5,
+  "roi": -0.3683,
+  "win_pct": 0.3284
  },
  "preseason": [],
  "season_start": "2026-12-07",

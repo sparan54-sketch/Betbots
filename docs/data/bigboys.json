@@ -6743,15 +6743,17 @@
    "id": "bigboys-2027-01-01-401910235-PROP-over",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.794,
    "segments": [
     "Play: Lightest on team",
     "Prop: NBA assists",
     "Prop side: Over",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Chanko's on the stove and the card's on the board. Even a dojo needs a little guy. Trae Young, 164 pounds, the lightest priced man on the Washington Wizards. I'll allow it once. Mass times momentum. Look it up. Kalshi has Trae Young Over 7.5 assists -126 (55.8% implied, 53.3% no-vig). 57.3% to win the bout, EV +2.8% per unit. Our fav (-149 to -101) bouts: 14-21-0, -9.5u. Sizing x0.62. Mass equals cash. Weigh-in: Trae Young is listed at 164 lbs on the Washington Wizards roster (ESPN), the lightest player on his team with a prop posted in this game."
+   "reasoning": "Chanko's on the stove and the card's on the board. Even a dojo needs a little guy. Trae Young, 164 pounds, the lightest priced man on the Washington Wizards. I'll allow it once. Mass times momentum. Look it up. Kalshi has Trae Young Over 7.5 assists -126 (55.8% implied, 53.3% no-vig). 57.3% to win the bout, EV +2.8% per unit. Our fav (-149 to -101) bouts: 14-21-0, -9.5u. Sizing x0.62. Mass equals cash. Weigh-in: Trae Young is listed at 164 lbs on the Washington Wizards roster (ESPN), the lightest player on his team with a prop posted in this game.",
+   "final": "Trae Young: 8 assists",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910238",
@@ -6941,15 +6943,17 @@
    "id": "bigboys-2027-01-01-401893046-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "Play: Big side",
     "League: NHL",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)"
    ],
-   "reasoning": "Clear the dohyo, the big boys are here. Not enough props today, so I take the big side: Elmer Soderblom (254 lbs) outweighs Michael McCarron (232 lbs). You can't teach size. You can only bet on it. On DraftKings's scale: Pittsburgh Penguins +1.5 -130, 56.5% implied, 54.3% fair. Opened +1.5 -166; market has shifted 5.7% away from this side. Records say Pittsburgh Penguins is undervalued by ~2.5%. My number: 54.2% to cash, EV -4.1% per unit. Our SPREAD bouts: 16-9-0, +5.4u. Sizing x0.87. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. See you at the weigh-in. Big side: Elmer Soderblom (254 lbs) vs Michael McCarron (232 lbs), heaviest on each roster (ESPN)."
+   "reasoning": "Clear the dohyo, the big boys are here. Not enough props today, so I take the big side: Elmer Soderblom (254 lbs) outweighs Michael McCarron (232 lbs). You can't teach size. You can only bet on it. On DraftKings's scale: Pittsburgh Penguins +1.5 -130, 56.5% implied, 54.3% fair. Opened +1.5 -166; market has shifted 5.7% away from this side. Records say Pittsburgh Penguins is undervalued by ~2.5%. My number: 54.2% to cash, EV -4.1% per unit. Our SPREAD bouts: 16-9-0, +5.4u. Sizing x0.87. Thin board: no true edge here; this is the daily-minimum play, kept small. Fallback play: not enough verified  plays today, so this one comes from outside the specialty. See you at the weigh-in. Big side: Elmer Soderblom (254 lbs) vs Michael McCarron (232 lbs), heaviest on each roster (ESPN).",
+   "final": "Minnesota Wild 5, Pittsburgh Penguins 2",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   }
  ],
  "brain": {
@@ -6965,15 +6969,15 @@
    "russian": 0.1
   },
   "weights": {
-   "move": 0.19129,
-   "rec": -0.01256,
-   "dog": -0.14994,
-   "home": 0.03181,
-   "over": 0.17868,
-   "long": -0.05049,
-   "heavy": 0.07547,
+   "move": 0.20945,
+   "rec": -0.01647,
+   "dog": -0.14958,
+   "home": -0.00079,
+   "over": 0.20397,
+   "long": -0.05037,
+   "heavy": 0.04325,
    "philly": 0.10396,
-   "russian": -0.14866
+   "russian": -0.14806
   },
   "segments": {
    "Play: Russian hockey": {
@@ -6993,20 +6997,20 @@
     "pl": -10.178
    },
    "Prop side: Over": {
-    "n": 25,
-    "w": 11,
+    "n": 26,
+    "w": 12,
     "l": 14,
     "p": 0,
-    "risked": 25.5,
-    "pl": -5.192
+    "risked": 26.5,
+    "pl": -4.398
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 35,
-    "w": 14,
+    "n": 36,
+    "w": 15,
     "l": 21,
     "p": 0,
-    "risked": 35.5,
-    "pl": -9.471
+    "risked": 36.5,
+    "pl": -8.677
    },
    "Play: Heaviest player": {
     "n": 15,
@@ -7065,12 +7069,12 @@
     "pl": -9.0
    },
    "Prop: NBA assists": {
-    "n": 5,
-    "w": 3,
+    "n": 6,
+    "w": 4,
     "l": 2,
     "p": 0,
-    "risked": 5.0,
-    "pl": 0.623
+    "risked": 6.0,
+    "pl": 1.417
    },
    "Play: Philly grad": {
     "n": 6,
@@ -7089,20 +7093,20 @@
     "pl": -2.393
    },
    "Play: Big side": {
-    "n": 33,
+    "n": 34,
     "w": 18,
-    "l": 15,
+    "l": 16,
     "p": 0,
-    "risked": 54.5,
-    "pl": -0.752
+    "risked": 55.5,
+    "pl": -1.752
    },
    "League: NHL": {
-    "n": 9,
+    "n": 10,
     "w": 3,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "risked": 13.0,
-    "pl": -4.541
+    "risked": 14.0,
+    "pl": -5.541
    },
    "Market: ML": {
     "n": 9,
@@ -7113,20 +7117,20 @@
     "pl": -7.143
    },
    "Odds: fav (-149 to -101)": {
-    "n": 33,
+    "n": 34,
     "w": 18,
-    "l": 15,
+    "l": 16,
     "p": 0,
-    "risked": 51.5,
-    "pl": 0.397
+    "risked": 52.5,
+    "pl": -0.603
    },
    "Play: Lightest on team": {
-    "n": 10,
-    "w": 6,
+    "n": 11,
+    "w": 7,
     "l": 4,
     "p": 0,
-    "risked": 10.0,
-    "pl": 1.41
+    "risked": 11.0,
+    "pl": 2.204
    },
    "Prop: NFL receiving yards": {
     "n": 4,
@@ -7153,12 +7157,12 @@
     "pl": 0.938
    },
    "Market: SPREAD": {
-    "n": 25,
+    "n": 26,
     "w": 16,
-    "l": 9,
+    "l": 10,
     "p": 0,
-    "risked": 42.0,
-    "pl": 5.391
+    "risked": 43.0,
+    "pl": 4.391
    },
    "League: NCAAF": {
     "n": 3,
@@ -7210,6 +7214,152 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Dojo notes: Graded 2: 1-1-0, -0.21u. Trusting home teams less now (weight +0.032 -> -0.001). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (16-10, +4.4u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "pl": -0.21,
+      "picks": [
+       {
+        "pick": "Trae Young Over 7.5 assists",
+        "price": -126,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.79,
+        "final": "Trae Young: 8 assists"
+       },
+       {
+        "pick": "Pittsburgh Penguins +1.5",
+        "price": -130,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Minnesota Wild 5, Pittsburgh Penguins 2"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0318,
+      "new": -0.0008,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "heavy",
+      "name": "the bigger the better",
+      "old": 0.0755,
+      "new": 0.0432,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "over",
+      "name": "overs",
+      "old": 0.1787,
+      "new": 0.204,
+      "n": 1,
+      "w": 1,
+      "l": 0
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.1913,
+      "new": 0.2094,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": -0.0126,
+      "new": -0.0165,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA assists",
+      "w": 4,
+      "l": 2,
+      "p": 0,
+      "pl": 1.42,
+      "before": 1.06,
+      "after": 1.134
+     },
+     {
+      "kind": "segment",
+      "key": "Play: Lightest on team",
+      "w": 7,
+      "l": 4,
+      "p": 0,
+      "pl": 2.2,
+      "before": 1.108,
+      "after": 1.166
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 16,
+      "l": 10,
+      "p": 0,
+      "pl": 4.39,
+      "before": 1.173,
+      "after": 1.136
+     },
+     {
+      "kind": "segment",
+      "key": "League: NHL",
+      "w": 3,
+      "l": 7,
+      "p": 0,
+      "pl": -5.54,
+      "before": 0.748,
+      "after": 0.711
+     },
+     {
+      "kind": "segment",
+      "key": "Prop side: Over",
+      "w": 12,
+      "l": 14,
+      "p": 0,
+      "pl": -4.4,
+      "before": 0.801,
+      "after": 0.833
+     },
+     {
+      "kind": "cold",
+      "key": "Prop side: Under",
+      "w": 3,
+      "l": 20,
+      "pl": -17.78
+     },
+     {
+      "kind": "hot",
+      "key": "Market: SPREAD",
+      "w": 16,
+      "l": 10,
+      "pl": 4.39
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "text": "Dojo notes: Graded 3: 2-1-0, +1.35u. Trusting home teams more now (weight +0.003 -> +0.032). Cold spot: Prop side: Under (3-20, -17.8u). Sizing it down. Hot spot: Market: SPREAD (16-9, +5.4u). Leaning in.",
@@ -11632,7 +11782,7 @@
     ]
    }
   ],
-  "graded": 85,
+  "graded": 87,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -11875,15 +12025,15 @@
    {
     "date": "2027-01-01",
     "w": {
-     "move": 0.19129,
-     "rec": -0.01256,
-     "dog": -0.14994,
-     "home": 0.03181,
-     "over": 0.17868,
-     "long": -0.05049,
-     "heavy": 0.07547,
+     "move": 0.20945,
+     "rec": -0.01647,
+     "dog": -0.14958,
+     "home": -0.00079,
+     "over": 0.20397,
+     "long": -0.05037,
+     "heavy": 0.04325,
      "philly": 0.10396,
-     "russian": -0.14866
+     "russian": -0.14806
     }
    }
   ]
@@ -11935,18 +12085,18 @@
    "No first-basket pick today: no ODDS_API_KEY, so there's no verified first-basket price. No Philly-college grad pick today: none plays in today's NBA or NFL games. No Russian hockey player pick today: no prop on Danila Yurov, Egor Chinakhov, Kirill Kaprizov, Maxim Shabanov and others was priced in his range."
   ]
  },
- "updated": "2027-01-01T21:39:58.949291+00:00",
+ "updated": "2027-01-02T02:34:57.539205+00:00",
  "season_start": "2026-12-07",
  "summary": {
-  "wins": 30,
-  "losses": 34,
+  "wins": 31,
+  "losses": 35,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": -8.9,
-  "risked": 85.0,
-  "roi": -0.1047,
-  "win_pct": 0.4688
+  "pending": 3,
+  "units": -9.1,
+  "risked": 87.0,
+  "roi": -0.1046,
+  "win_pct": 0.4697
  },
  "record_start": "2026-12-19"
 }

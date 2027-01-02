@@ -13593,8 +13593,8 @@
    "id": "ceo-2027-01-01-3-401910235-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:40:20.077427+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "units": 1.0,
    "ceo": {
     "format": "debate",
@@ -13730,7 +13730,9 @@
      ]
     ]
    },
-   "reasoning": "Nobody leaves this room until four are left. From Monkey and El Chapo's card: DraftKings has Washington Wizards +11.5 -104. Every bot ranked all 20 picks on the table with its own model after the debate: Monkey #1, El Chapo #2, Chode #4, Gunnin' #4, Big Boys #4, Joey #5, Kok #12, Lil Angry #18. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 8 back it. Pushed for it: Monkey, El Chapo. On board: Chode, Big Boys. Hesitant: Joey, Kok, Gunnin'. Opposed: Lil Angry. Votes to cut it: Lil Angry (rounds 2, 3, 4, 5, 6, 7). Never enough to knock it off in 7 rounds. Great alignment today."
+   "reasoning": "Nobody leaves this room until four are left. From Monkey and El Chapo's card: DraftKings has Washington Wizards +11.5 -104. Every bot ranked all 20 picks on the table with its own model after the debate: Monkey #1, El Chapo #2, Chode #4, Gunnin' #4, Big Boys #4, Joey #5, Kok #12, Lil Angry #18. Then 7 rounds of debate and vote-off, two cut at a time, until four were left. After the debate 4 of 8 back it. Pushed for it: Monkey, El Chapo. On board: Chode, Big Boys. Hesitant: Joey, Kok, Gunnin'. Opposed: Lil Angry. Votes to cut it: Lil Angry (rounds 2, 3, 4, 5, 6, 7). Never enough to knock it off in 7 rounds. Great alignment today.",
+   "final": "San Antonio Spurs 120, Washington Wizards 101",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910237",
@@ -13951,12 +13953,12 @@
    "long": 0.0
   },
   "weights": {
-   "move": -0.0349,
-   "rec": 0.09662,
-   "dog": -0.05607,
-   "home": -0.06633,
-   "over": -0.03505,
-   "long": 0.05803
+   "move": -0.05058,
+   "rec": 0.09308,
+   "dog": -0.056,
+   "home": -0.09432,
+   "over": -0.03501,
+   "long": 0.05796
   },
   "segments": {
    "Market: NHL player shots": {
@@ -13992,20 +13994,20 @@
     "pl": 29.171
    },
    "Market: SPREAD": {
-    "n": 40,
+    "n": 41,
     "w": 22,
-    "l": 18,
+    "l": 19,
     "p": 0,
-    "risked": 44.0,
-    "pl": 1.12
+    "risked": 45.0,
+    "pl": 0.12
    },
    "Odds: fav (-149 to -101)": {
-    "n": 43,
+    "n": 44,
     "w": 22,
-    "l": 21,
+    "l": 22,
     "p": 0,
-    "risked": 47.0,
-    "pl": -1.488
+    "risked": 48.0,
+    "pl": -2.488
    },
    "Signal: steam (line moved our way)": {
     "n": 21,
@@ -14112,12 +14114,12 @@
     "pl": -0.507
    },
    "League: NBA": {
-    "n": 16,
+    "n": 17,
     "w": 6,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 16.0,
-    "pl": -4.54
+    "risked": 17.0,
+    "pl": -5.54
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -14270,9 +14272,125 @@
     "p": 0,
     "risked": 1.0,
     "pl": 0.901
+   },
+   "Rest: backed rested team vs a back-to-back": {
+    "n": 1,
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "risked": 1.0,
+    "pl": -1.0
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Board minutes: Graded 1: 0-1-0, -1.00u. Trusting home teams less now (weight -0.066 -> -0.094). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "picks": [
+       {
+        "pick": "Washington Wizards +11.5",
+        "price": -104,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 120, Washington Wizards 101"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.0663,
+      "new": -0.0943,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0349,
+      "new": -0.0506,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.0966,
+      "new": 0.0931,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed rested team vs a back-to-back",
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "pl": -1.0,
+      "before": 1.0,
+      "after": 0.884
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 6,
+      "l": 11,
+      "p": 0,
+      "pl": -5.54,
+      "before": 0.771,
+      "after": 0.737
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 22,
+      "l": 19,
+      "p": 0,
+      "pl": 0.12,
+      "before": 1.033,
+      "after": 1.003
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 22,
+      "l": 22,
+      "p": 0,
+      "pl": -2.49,
+      "before": 0.96,
+      "after": 0.936
+     },
+     {
+      "kind": "cold",
+      "key": "Odds: dog (+200 to +399)",
+      "w": 1,
+      "l": 10,
+      "pl": -10.34
+     },
+     {
+      "kind": "hot",
+      "key": "Odds: moonshot (+1001 and up)",
+      "w": 2,
+      "l": 2,
+      "pl": 34.2
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "text": "Board minutes: Graded 3: 2-1-0, +0.80u. Trusting home teams less now (weight -0.040 -> -0.066). Cold spot: Odds: dog (+200 to +399) (1-10, -10.3u). Sizing it down. Hot spot: Odds: moonshot (+1001 and up) (2-2, +34.2u). Leaning in.",
@@ -18594,7 +18712,7 @@
     ]
    }
   ],
-  "graded": 67,
+  "graded": 68,
   "weight_history": [
    {
     "date": "2026-12-15",
@@ -18786,12 +18904,12 @@
    {
     "date": "2027-01-01",
     "w": {
-     "move": -0.0349,
-     "rec": 0.09662,
-     "dog": -0.05607,
-     "home": -0.06633,
-     "over": -0.03505,
-     "long": 0.05803
+     "move": -0.05058,
+     "rec": 0.09308,
+     "dog": -0.056,
+     "home": -0.09432,
+     "over": -0.03501,
+     "long": 0.05796
     }
    }
   ]
@@ -40351,17 +40469,17 @@
    ]
   }
  },
- "updated": "2027-01-01T21:40:20.077427+00:00",
+ "updated": "2027-01-02T02:34:57.539205+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 27,
-  "losses": 42,
+  "losses": 43,
   "pushes": 0,
   "voids": 0,
-  "pending": 4,
-  "units": 16.66,
-  "risked": 78.0,
-  "roi": 0.2136,
-  "win_pct": 0.3913
+  "pending": 3,
+  "units": 15.66,
+  "risked": 79.0,
+  "roi": 0.1982,
+  "win_pct": 0.3857
  }
 }

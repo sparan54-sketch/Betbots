@@ -6001,15 +6001,17 @@
    "id": "monkey-2027-01-01-401910235-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: backed rested team vs a back-to-back"
    ],
-   "reasoning": "Shift starts now. Scooter's charged. Score Sheet: San Antonio Spurs 114.6, Washington Wizards 105.5, so this covers by +2.4 (58% to cover by my numbers). Back-to-back alert: San Antonio Spurs played last night. Incident report: DraftKings posting Washington Wizards +11.5 at -104 (51.0% implied, 48.6% fair). Opened +13.5 -110; market has shifted 5.6% toward this side. Records say Washington Wizards is undervalued by ~2.4%. Report says 52.5% to cash, +3.0% a unit. File on NBA plays: 13-10-0, +2.6u; sized x0.97. Over and out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.20 typical margins. B2B tracker: second-night teams are 18-37 straight up and 24-31-0 against the spread since he started tracking."
+   "reasoning": "Shift starts now. Scooter's charged. Score Sheet: San Antonio Spurs 114.6, Washington Wizards 105.5, so this covers by +2.4 (58% to cover by my numbers). Back-to-back alert: San Antonio Spurs played last night. Incident report: DraftKings posting Washington Wizards +11.5 at -104 (51.0% implied, 48.6% fair). Opened +13.5 -110; market has shifted 5.6% toward this side. Records say Washington Wizards is undervalued by ~2.4%. Report says 52.5% to cash, +3.0% a unit. File on NBA plays: 13-10-0, +2.6u; sized x0.97. Over and out. Projection: built from both teams' points scored and allowed per game this season (ESPN standings), home edge and the back-to-back penalty; edge +0.20 typical margins. B2B tracker: second-night teams are 18-37 straight up and 24-31-0 against the spread since he started tracking.",
+   "final": "San Antonio Spurs 120, Washington Wizards 101",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910237",
@@ -6131,15 +6133,17 @@
    "id": "monkey-2027-01-01-401924768-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Scooter battery's at 40%, confidence is at 100%. Spotted Rider Broncs +9.5 -116 at DraftKings. 53.7% implied, 51.3% after the vig. Opened +9.5 -107; market has shifted 1.9% toward this side. Records say Rider Broncs is undervalued by ~11.6%. Assessment: 54.1% to hit, EV +0.8% per unit. Prior incidents, no back-to-back plays: 24-34-0, -13.7u. Sizing x0.61. Stay behind the tape."
+   "reasoning": "Sir, this is a restricted area. Unless you're here for picks. Scooter battery's at 40%, confidence is at 100%. Spotted Rider Broncs +9.5 -116 at DraftKings. 53.7% implied, 51.3% after the vig. Opened +9.5 -107; market has shifted 1.9% toward this side. Records say Rider Broncs is undervalued by ~11.6%. Assessment: 54.1% to hit, EV +0.8% per unit. Prior incidents, no back-to-back plays: 24-34-0, -13.7u. Sizing x0.61. Stay behind the tape.",
+   "final": "Fairfield Stags 87, Rider Broncs 67",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401916219",
@@ -6189,15 +6193,17 @@
    "id": "monkey-2027-01-01-401916219-ML-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -1.0,
    "segments": [
     "League: NCAAW",
     "Market: ML",
     "Odds: short dog (+100 to +199)",
     "Rest: no back-to-back"
    ],
-   "reasoning": "Walked the whole perimeter twice for this one. Wrote up a kid for skateboarding by the fountain. Still had time for this. Incident report: Kalshi posting Saint Peter's Peacocks ML at +189 (34.6% implied, 33.2% fair). Records say Saint Peter's Peacocks is undervalued by ~21.3%. Report says 35.1% to cash, +1.5% a unit. File on no back-to-back plays: 24-34-0, -13.7u; sized x0.35. End of shift report submitted."
+   "reasoning": "Walked the whole perimeter twice for this one. Wrote up a kid for skateboarding by the fountain. Still had time for this. Incident report: Kalshi posting Saint Peter's Peacocks ML at +189 (34.6% implied, 33.2% fair). Records say Saint Peter's Peacocks is undervalued by ~21.3%. Report says 35.1% to cash, +1.5% a unit. File on no back-to-back plays: 24-34-0, -13.7u; sized x0.35. End of shift report submitted.",
+   "final": "Quinnipiac Bobcats 64, Saint Peter's Peacocks 47",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   }
  ],
  "brain": {
@@ -6212,31 +6218,31 @@
    "rest": 0.06
   },
   "weights": {
-   "move": -0.00287,
-   "rec": 0.10202,
-   "dog": -0.08371,
-   "home": 0.0617,
+   "move": -0.02646,
+   "rec": 0.0577,
+   "dog": -0.10401,
+   "home": -0.02205,
    "over": 0.0,
-   "long": -0.02548,
-   "proj": 0.19376,
-   "rest": 0.06149
+   "long": -0.02539,
+   "proj": 0.18721,
+   "rest": 0.03007
   },
   "segments": {
    "League: NCAAW": {
-    "n": 7,
+    "n": 8,
     "w": 0,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "risked": 7.5,
-    "pl": -7.5
+    "risked": 8.5,
+    "pl": -8.5
    },
    "Market: ML": {
-    "n": 14,
+    "n": 15,
     "w": 4,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 20.5,
-    "pl": -7.13
+    "risked": 21.5,
+    "pl": -8.13
    },
    "Odds: dog (+200 to +399)": {
     "n": 9,
@@ -6247,12 +6253,12 @@
     "pl": -5.24
    },
    "Rest: no back-to-back": {
-    "n": 58,
+    "n": 60,
     "w": 24,
-    "l": 34,
+    "l": 36,
     "p": 0,
-    "risked": 87.5,
-    "pl": -13.677
+    "risked": 89.5,
+    "pl": -15.677
    },
    "League: NFL": {
     "n": 15,
@@ -6263,20 +6269,20 @@
     "pl": 2.644
    },
    "Market: SPREAD": {
-    "n": 61,
+    "n": 63,
     "w": 31,
-    "l": 30,
+    "l": 32,
     "p": 0,
-    "risked": 98.5,
-    "pl": -0.206
+    "risked": 100.5,
+    "pl": -2.206
    },
    "Odds: fav (-149 to -101)": {
-    "n": 58,
+    "n": 60,
     "w": 28,
-    "l": 30,
+    "l": 32,
     "p": 0,
-    "risked": 95.5,
-    "pl": -2.218
+    "risked": 97.5,
+    "pl": -4.218
    },
    "Play: The Lock": {
     "n": 15,
@@ -6287,20 +6293,20 @@
     "pl": 7.807
    },
    "League: NBA": {
-    "n": 23,
+    "n": 24,
     "w": 13,
-    "l": 10,
+    "l": 11,
     "p": 0,
-    "risked": 44.0,
-    "pl": 2.625
+    "risked": 45.0,
+    "pl": 1.625
    },
    "League: NCAAB": {
-    "n": 6,
+    "n": 7,
     "w": 2,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "risked": 6.5,
-    "pl": -2.682
+    "risked": 7.5,
+    "pl": -3.682
    },
    "League: BUNDESLIGA": {
     "n": 1,
@@ -6311,12 +6317,12 @@
     "pl": -1.0
    },
    "Odds: short dog (+100 to +199)": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 2.0,
-    "pl": -2.0
+    "risked": 3.0,
+    "pl": -3.0
    },
    "League: NCAAF": {
     "n": 7,
@@ -6359,12 +6365,12 @@
     "pl": 2.66
    },
    "Rest: backed rested team vs a back-to-back": {
-    "n": 5,
+    "n": 6,
     "w": 3,
-    "l": 2,
+    "l": 3,
     "p": 0,
-    "risked": 8.5,
-    "pl": -0.882
+    "risked": 9.5,
+    "pl": -1.882
    },
    "Rest: backed the back-to-back team": {
     "n": 7,
@@ -6384,6 +6390,170 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Incident report: Graded 3: 0-3-0, -3.00u. Trusting home teams less now (weight +0.062 -> -0.022). Cold spot: Rest: no back-to-back (24-36, -15.7u). Sizing it down. Hot spot: Play: The Lock (9-6, +7.8u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "picks": [
+       {
+        "pick": "Washington Wizards +11.5",
+        "price": -104,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "San Antonio Spurs 120, Washington Wizards 101"
+       },
+       {
+        "pick": "Rider Broncs +9.5",
+        "price": -116,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Fairfield Stags 87, Rider Broncs 67"
+       },
+       {
+        "pick": "Saint Peter's Peacocks ML",
+        "price": 189,
+        "units": 1.0,
+        "result": "loss",
+        "pl": -1.0,
+        "final": "Quinnipiac Bobcats 64, Saint Peter's Peacocks 47"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": 0.0617,
+      "new": -0.0221,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.102,
+      "new": 0.0577,
+      "n": 3,
+      "w": 0,
+      "l": 3
+     },
+     {
+      "kind": "weight",
+      "feature": "rest",
+      "name": "Rest edge (back-to-backs)",
+      "old": 0.0615,
+      "new": 0.0301,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": -0.0029,
+      "new": -0.0265,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "dog",
+      "name": "underdogs",
+      "old": -0.0837,
+      "new": -0.104,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "weight",
+      "feature": "proj",
+      "name": "Score Sheet edge",
+      "old": 0.1938,
+      "new": 0.1872,
+      "n": 1,
+      "w": 0,
+      "l": 1
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: short dog (+100 to +199)",
+      "w": 0,
+      "l": 3,
+      "p": 0,
+      "pl": -3.0,
+      "before": 0.796,
+      "after": 0.726
+     },
+     {
+      "kind": "segment",
+      "key": "Rest: backed rested team vs a back-to-back",
+      "w": 3,
+      "l": 3,
+      "p": 0,
+      "pl": -1.88,
+      "before": 0.933,
+      "after": 0.869
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 2,
+      "l": 5,
+      "p": 0,
+      "pl": -3.68,
+      "before": 0.793,
+      "after": 0.739
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 13,
+      "l": 11,
+      "p": 0,
+      "pl": 1.62,
+      "before": 1.078,
+      "after": 1.047
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 31,
+      "l": 32,
+      "p": 0,
+      "pl": -2.21,
+      "before": 0.997,
+      "after": 0.969
+     },
+     {
+      "kind": "cold",
+      "key": "Rest: no back-to-back",
+      "w": 24,
+      "l": 36,
+      "pl": -15.68
+     },
+     {
+      "kind": "hot",
+      "key": "Play: The Lock",
+      "w": 9,
+      "l": 6,
+      "pl": 7.81
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "text": "Incident report: Graded 4: 1-3-0, -1.11u. Trusting home teams more now (weight -0.057 -> +0.062). Cold spot: Rest: no back-to-back (24-34, -13.7u). Sizing it down. Hot spot: Play: The Lock (9-6, +7.8u). Leaning in.",
@@ -10790,7 +10960,7 @@
     ]
    }
   ],
-  "graded": 75,
+  "graded": 78,
   "weight_history": [
    {
     "date": "2026-12-17",
@@ -10990,14 +11160,14 @@
    {
     "date": "2027-01-01",
     "w": {
-     "move": -0.00287,
-     "rec": 0.10202,
-     "dog": -0.08371,
-     "home": 0.0617,
+     "move": -0.02646,
+     "rec": 0.0577,
+     "dog": -0.10401,
+     "home": -0.02205,
      "over": 0.0,
-     "long": -0.02548,
-     "proj": 0.19376,
-     "rest": 0.06149
+     "long": -0.02539,
+     "proj": 0.18721,
+     "rest": 0.03007
     }
    }
   ]
@@ -11005,11 +11175,11 @@
  "b2b_trend": {
   "NBA": {
    "su": [
-    10,
+    11,
     23
    ],
    "ats": [
-    14,
+    15,
     19,
     0
    ]
@@ -11017,27 +11187,27 @@
   "NHL": {
    "su": [
     8,
-    14
+    15
    ],
    "ats": [
     10,
-    12,
+    13,
     0
    ]
   }
  },
- "updated": "2027-01-01T21:39:58.949291+00:00",
+ "updated": "2027-01-02T02:34:57.539205+00:00",
  "season_start": "2026-12-07",
  "summary": {
   "wins": 31,
-  "losses": 34,
+  "losses": 37,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -4.27,
-  "risked": 107.0,
-  "roi": -0.0399,
-  "win_pct": 0.4769
+  "pending": 2,
+  "units": -7.27,
+  "risked": 110.0,
+  "roi": -0.0661,
+  "win_pct": 0.4559
  },
  "scoresheets": {
   "2026-12-19": [
@@ -16881,7 +17051,10 @@
     "away": "San Antonio Spurs"
    },
    "home_line": 11.5,
-   "result": null
+   "result": {
+    "home": 101,
+    "away": 120
+   }
   },
   {
    "date": "2027-01-01",
@@ -16945,7 +17118,10 @@
     "away": "Minnesota Wild"
    },
    "home_line": 1.5,
-   "result": null
+   "result": {
+    "home": 2,
+    "away": 5
+   }
   }
  ],
  "record_start": "2026-12-19"

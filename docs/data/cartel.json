@@ -3939,15 +3939,17 @@
    "id": "cartel-2027-01-01-401910235-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NBA",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: steam (line moved our way)"
    ],
-   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Noche de NBA, noche de cobrar. La l\u00ednea en DraftKings: Washington Wizards +11.5 -104, que es 51.0% impl\u00edcito y 48.6% justo. La l\u00ednea de apertura fue +13.5 -110, y el dinero la empuj\u00f3 5.6% hacia este lado. Viendo los r\u00e9cords, Washington Wizards est\u00e1 subestimado por cerca de 2.4%. Yo lo tengo en 52.8% de que se cobre, +3.6% por unidad. Mi memoria en apuestas de NBA: 6-13-0, -11.1u (tama\u00f1o x0.52). En esta mesa no se apuesta con el coraz\u00f3n, se apuesta con la cabeza. Hasta la pr\u00f3xima ronda."
+   "reasoning": "S\u00edrvanse otra fr\u00eda, que ya traigo el boleto. Noche de NBA, noche de cobrar. La l\u00ednea en DraftKings: Washington Wizards +11.5 -104, que es 51.0% impl\u00edcito y 48.6% justo. La l\u00ednea de apertura fue +13.5 -110, y el dinero la empuj\u00f3 5.6% hacia este lado. Viendo los r\u00e9cords, Washington Wizards est\u00e1 subestimado por cerca de 2.4%. Yo lo tengo en 52.8% de que se cobre, +3.6% por unidad. Mi memoria en apuestas de NBA: 6-13-0, -11.1u (tama\u00f1o x0.52). En esta mesa no se apuesta con el coraz\u00f3n, se apuesta con la cabeza. Hasta la pr\u00f3xima ronda.",
+   "final": "San Antonio Spurs 120, Washington Wizards 101",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910237",
@@ -4110,15 +4112,17 @@
    "id": "cartel-2027-01-01-401924768-SPREAD-home",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "loss",
+   "pl": -2.0,
    "segments": [
     "League: NCAAB",
     "Market: SPREAD",
     "Odds: fav (-149 to -101)",
     "Signal: record edge"
    ],
-   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Rider Broncs +9.5 -116, que es 53.7% impl\u00edcito y 51.3% justo. La l\u00ednea de apertura fue +9.5 -107, y el dinero la empuj\u00f3 1.9% hacia este lado. Los r\u00e9cords dicen que Rider Broncs est\u00e1 subestimado por un 11.6%. Yo lo tengo en 54.1% de que se cobre, +0.8% por unidad. Mi memoria en favoritos: 19-21-0, -7.7u (tama\u00f1o x0.53). Salud, y que caiga."
+   "reasoning": "Ya saben c\u00f3mo es la cosa en esta mesa. Le entro a lo universitario cuando el n\u00famero lo pide. La l\u00ednea en DraftKings: Rider Broncs +9.5 -116, que es 53.7% impl\u00edcito y 51.3% justo. La l\u00ednea de apertura fue +9.5 -107, y el dinero la empuj\u00f3 1.9% hacia este lado. Los r\u00e9cords dicen que Rider Broncs est\u00e1 subestimado por un 11.6%. Yo lo tengo en 54.1% de que se cobre, +0.8% por unidad. Mi memoria en favoritos: 19-21-0, -7.7u (tama\u00f1o x0.53). Salud, y que caiga.",
+   "final": "Fairfield Stags 87, Rider Broncs 67",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   }
  ],
  "brain": {
@@ -4131,21 +4135,21 @@
    "long": -0.1
   },
   "weights": {
-   "move": 0.34956,
-   "rec": 0.12285,
-   "dog": -0.09043,
-   "home": -0.01898,
+   "move": 0.32571,
+   "rec": 0.10083,
+   "dog": -0.09009,
+   "home": -0.08247,
    "over": 0.00072,
-   "long": -0.12871
+   "long": -0.12865
   },
   "segments": {
    "League: NCAAB": {
-    "n": 21,
+    "n": 22,
     "w": 8,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 45.0,
-    "pl": -6.57
+    "risked": 47.0,
+    "pl": -8.57
    },
    "Market: ML": {
     "n": 13,
@@ -4164,12 +4168,12 @@
     "pl": -5.135
    },
    "Signal: record edge": {
-    "n": 10,
+    "n": 11,
     "w": 2,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "risked": 20.0,
-    "pl": -5.135
+    "risked": 22.0,
+    "pl": -7.135
    },
    "League: EPL": {
     "n": 4,
@@ -4196,36 +4200,36 @@
     "pl": -4.76
    },
    "Signal: steam (line moved our way)": {
-    "n": 35,
+    "n": 36,
     "w": 18,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "risked": 74.0,
-    "pl": -3.994
+    "risked": 76.0,
+    "pl": -5.994
    },
    "League: NBA": {
-    "n": 19,
+    "n": 20,
     "w": 6,
-    "l": 13,
+    "l": 14,
     "p": 0,
-    "risked": 34.0,
-    "pl": -11.132
+    "risked": 36.0,
+    "pl": -13.132
    },
    "Market: SPREAD": {
-    "n": 38,
+    "n": 40,
     "w": 18,
-    "l": 20,
+    "l": 22,
     "p": 0,
-    "risked": 72.5,
-    "pl": -3.545
+    "risked": 76.5,
+    "pl": -7.545
    },
    "Odds: fav (-149 to -101)": {
-    "n": 40,
+    "n": 42,
     "w": 19,
-    "l": 21,
+    "l": 23,
     "p": 0,
-    "risked": 80.5,
-    "pl": -7.693
+    "risked": 84.5,
+    "pl": -11.693
    },
    "League: NCAAF": {
     "n": 10,
@@ -4261,6 +4265,132 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "Apuntes de la mesa: Calificadas 2: 0-2-0, -4.00u. Ahora conf\u00edo menos en los locales (peso -0.019 -> -0.082). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de F\u00fatbol americano universitario (7-3, +3.9u). Le subo.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "p": 0,
+      "pl": -4.0,
+      "picks": [
+       {
+        "pick": "Washington Wizards +11.5",
+        "price": -104,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "San Antonio Spurs 120, Washington Wizards 101"
+       },
+       {
+        "pick": "Rider Broncs +9.5",
+        "price": -116,
+        "units": 2.0,
+        "result": "loss",
+        "pl": -2.0,
+        "final": "Fairfield Stags 87, Rider Broncs 67"
+       }
+      ]
+     },
+     {
+      "kind": "weight",
+      "feature": "home",
+      "name": "home teams",
+      "old": -0.019,
+      "new": -0.0825,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "move",
+      "name": "line movement",
+      "old": 0.3496,
+      "new": 0.3257,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "weight",
+      "feature": "rec",
+      "name": "team records",
+      "old": 0.1229,
+      "new": 0.1008,
+      "n": 2,
+      "w": 0,
+      "l": 2
+     },
+     {
+      "kind": "segment",
+      "key": "Market: SPREAD",
+      "w": 18,
+      "l": 22,
+      "p": 0,
+      "pl": -7.54,
+      "before": 0.935,
+      "after": 0.872
+     },
+     {
+      "kind": "segment",
+      "key": "Signal: record edge",
+      "w": 2,
+      "l": 9,
+      "p": 0,
+      "pl": -7.13,
+      "before": 0.774,
+      "after": 0.715
+     },
+     {
+      "kind": "segment",
+      "key": "Odds: fav (-149 to -101)",
+      "w": 19,
+      "l": 23,
+      "p": 0,
+      "pl": -11.69,
+      "before": 0.875,
+      "after": 0.824
+     },
+     {
+      "kind": "segment",
+      "key": "League: NCAAB",
+      "w": 8,
+      "l": 14,
+      "p": 0,
+      "pl": -8.57,
+      "before": 0.832,
+      "after": 0.793
+     },
+     {
+      "kind": "segment",
+      "key": "League: NBA",
+      "w": 6,
+      "l": 14,
+      "p": 0,
+      "pl": -13.13,
+      "before": 0.679,
+      "after": 0.645
+     },
+     {
+      "kind": "cold",
+      "key": "Market: ML",
+      "w": 2,
+      "l": 11,
+      "pl": -15.13
+     },
+     {
+      "kind": "hot",
+      "key": "League: NCAAF",
+      "w": 7,
+      "l": 3,
+      "pl": 3.87
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "text": "Apuntes de la mesa: Calificadas 3: 2-1-0, +2.56u. Ahora conf\u00edo m\u00e1s en el movimiento de la l\u00ednea (peso +0.312 -> +0.350). Zona fr\u00eda: apuestas de a ganar (2-11, -15.1u). Le bajo al tama\u00f1o. Zona caliente: apuestas de F\u00fatbol americano universitario (7-3, +3.9u). Le subo.",
@@ -7319,7 +7449,7 @@
     ]
    }
   ],
-  "graded": 55,
+  "graded": 57,
   "weight_history": [
    {
     "date": "2026-12-21",
@@ -7445,28 +7575,28 @@
    {
     "date": "2027-01-01",
     "w": {
-     "move": 0.34956,
-     "rec": 0.12285,
-     "dog": -0.09043,
-     "home": -0.01898,
+     "move": 0.32571,
+     "rec": 0.10083,
+     "dog": -0.09009,
+     "home": -0.08247,
      "over": 0.00072,
-     "long": -0.12871
+     "long": -0.12865
     }
    }
   ]
  },
- "updated": "2027-01-01T21:39:58.949291+00:00",
+ "updated": "2027-01-02T02:34:57.539205+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
   "wins": 22,
-  "losses": 33,
+  "losses": 35,
   "pushes": 0,
   "voids": 0,
-  "pending": 5,
-  "units": -17.59,
-  "risked": 110.0,
-  "roi": -0.1599,
-  "win_pct": 0.4
+  "pending": 3,
+  "units": -21.59,
+  "risked": 114.0,
+  "roi": -0.1894,
+  "win_pct": 0.386
  }
 }

@@ -2608,14 +2608,16 @@
    "id": "angry-2027-01-01-401910235-PROP-over",
    "date": "2027-01-01",
    "made_at": "2027-01-01T21:39:58.949291+00:00",
-   "result": null,
-   "pl": 0.0,
+   "result": "win",
+   "pl": 0.84,
    "segments": [
     "Market: player props",
     "Prop: NBA points",
     "Prop odds: fav (-149 to -101)"
    ],
-   "reasoning": "Roy Williams"
+   "reasoning": "Roy Williams",
+   "final": "AJ Dybantsa: 23 points",
+   "graded_at": "2027-01-02T02:34:57.539205+00:00"
   },
   {
    "event_id": "401910240",
@@ -2732,12 +2734,12 @@
     "pl": 0.669
    },
    "Market: player props": {
-    "n": 17,
-    "w": 11,
+    "n": 18,
+    "w": 12,
     "l": 6,
     "p": 0,
-    "risked": 17.0,
-    "pl": 4.109
+    "risked": 18.0,
+    "pl": 4.949
    },
    "Prop: NBA assists": {
     "n": 2,
@@ -2748,12 +2750,12 @@
     "pl": 0.0
    },
    "Prop odds: fav (-149 to -101)": {
-    "n": 12,
-    "w": 6,
+    "n": 13,
+    "w": 7,
     "l": 6,
     "p": 0,
-    "risked": 12.0,
-    "pl": -0.746
+    "risked": 13.0,
+    "pl": 0.094
    },
    "Prop: NBA rebounds": {
     "n": 9,
@@ -2772,12 +2774,12 @@
     "pl": -0.107
    },
    "Prop: NBA points": {
-    "n": 6,
-    "w": 3,
+    "n": 7,
+    "w": 4,
     "l": 3,
     "p": 0,
-    "risked": 6.0,
-    "pl": -0.1
+    "risked": 7.0,
+    "pl": 0.74
    },
    "League: NHL": {
     "n": 4,
@@ -2869,6 +2871,67 @@
    }
   },
   "lessons": [
+   {
+    "date": "2027-01-01",
+    "text": "I lernd: Graded 1: 1-0-0, +0.84u. Hot spot: Market: player props (12-6, +4.9u). Leaning in.",
+    "items": [
+     {
+      "kind": "results",
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "pl": 0.84,
+      "picks": [
+       {
+        "pick": "AJ Dybantsa Over 17.5 points",
+        "price": -119,
+        "units": 1.0,
+        "result": "win",
+        "pl": 0.84,
+        "final": "AJ Dybantsa: 23 points"
+       }
+      ]
+     },
+     {
+      "kind": "segment",
+      "key": "Prop: NBA points",
+      "w": 4,
+      "l": 3,
+      "p": 0,
+      "pl": 0.74,
+      "before": 0.991,
+      "after": 1.064
+     },
+     {
+      "kind": "segment",
+      "key": "Prop odds: fav (-149 to -101)",
+      "w": 7,
+      "l": 6,
+      "p": 0,
+      "pl": 0.09,
+      "before": 0.951,
+      "after": 1.006
+     },
+     {
+      "kind": "segment",
+      "key": "Market: player props",
+      "w": 12,
+      "l": 6,
+      "p": 0,
+      "pl": 4.95,
+      "before": 1.254,
+      "after": 1.302
+     },
+     {
+      "kind": "hot",
+      "key": "Market: player props",
+      "w": 12,
+      "l": 6,
+      "pl": 4.95
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "text": "I lernd: Graded 2: 2-0-0, +1.89u. Trusting home teams more now (weight +0.155 -> +0.183). Hot spot: Prop odds: short dog (+100 to +199) (4-0, +4.2u). Leaning in.",
@@ -4560,18 +4623,18 @@
    }
   ]
  },
- "updated": "2027-01-01T21:39:58.949291+00:00",
+ "updated": "2027-01-02T02:34:57.539205+00:00",
  "season_start": "2026-12-07",
  "record_start": "2026-12-19",
  "summary": {
-  "wins": 20,
+  "wins": 21,
   "losses": 14,
   "pushes": 0,
   "voids": 1,
-  "pending": 5,
-  "units": 4.2,
-  "risked": 34.0,
-  "roi": 0.1235,
-  "win_pct": 0.5882
+  "pending": 4,
+  "units": 5.04,
+  "risked": 35.0,
+  "roi": 0.144,
+  "win_pct": 0.6
  }
 }
